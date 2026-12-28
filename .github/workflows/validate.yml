@@ -12,6 +12,7 @@ jobs:
       - run: python3 tools/jcs.py validate
       - run: python3 tools/lexical_probes.py
       - run: python3 tools/seedbed.py
+      - run: python3 tools/anthropology.py
       - run: python3 -m unittest discover -s tests -v
       - run: python3 tools/jcs.py render
       - run: git diff --exit-code

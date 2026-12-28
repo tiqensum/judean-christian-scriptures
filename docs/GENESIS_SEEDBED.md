@@ -17,6 +17,10 @@ Genesis establishes the first canonical contexts of creation, life, death, human
 
 Read [the full evidence dossier](NEPHESH_CHAYYAH.md) alongside the [machine-checkable receipt](../evidence/genesis-nephesh-seedbed.json).
 
+## Second seed: GEN-LIFE-002
+
+[Death, human nature and resurrection](DEATH_LIFE_RESURRECTION.md) develops the first seed across Hebrew, Old Greek, and Greek NT source witnesses. [Lean model](../formal/DeathLifeResurrection.lean); [source-bound receipt](../evidence/anthropology-study-receipt.json). Further Genesis translation remains at the 1–5 checkpoint while the foundation is reviewed.
+
 ## Investigation order
 
 These are dependencies to investigate, not pre-established findings.

@@ -1,0 +1,18 @@
+{
+  "schema_version":1,
+  "module":"formal/DeathLifeResurrection.lean",
+  "sha256":"d8a35d56ba042187d276e0cf85f6d1a9740047fb3459d87f935ed277576fcc96",
+  "lean_version":"4.19.0",
+  "lean_commit":"6caaee842e94",
+  "platform":"x86_64-w64-windows-gnu",
+  "exit_code":0,
+  "theorem_count":13,
+  "inspected_axioms":{
+    "interval_is_not_entailed_by_seed":[],
+    "literal_destruction_conflicts_with_indestructibility":[],
+    "projection_conflicts_with_universal_unawareness":[],
+    "immediate_presence_with_awareness_conflicts_with_rule":[],
+    "raised_does_not_entail_deathless":[]
+  },
+  "scope":"Standalone source-scoped relationship module compiled on an authorized device. Initial attempt failed on decidability synthesis; repaired definitions and reran successfully. Archive full build not rerun; no linguistic or metaphysical truth implied."
+}

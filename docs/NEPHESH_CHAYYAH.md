@@ -58,4 +58,4 @@ The lexical correspondence does not make ψυχή and nephesh identical in every
 - The published Old Greek source blob was checked against the archived source; the Greek epistle extract is pinned to the edition but not independently collated in this checkpoint.
 - The evidence does not yet include a full variant apparatus, wider Hebrew or Greek corpus study, or independently authenticated scholarly review. No new formal proof run is claimed.
 - Reopen the candidate upon evidenced grammatical or manuscript alternatives, a materially discriminating new contextual witness, or independent review. Store revisions, retain rejected alternatives with reasons, and test dependent passages again.
-- Next: complete Genesis 6–9 in light of the living-being/blood/flesh relations, then evaluate the full death/life/resurrection claim across source contexts. Keep the scoped phrase decision distinct from that larger question.
+- Follow-up: [death, life and resurrection](DEATH_LIFE_RESURRECTION.md) now tests the holistic pattern, including the adverse cases, before extending Genesis. Keep the scoped phrase decision distinct from that larger question.

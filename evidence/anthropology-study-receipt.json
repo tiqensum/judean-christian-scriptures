@@ -1,0 +1,1628 @@
+{
+  "seed_id": "GEN-LIFE-002",
+  "scope": "Selected source corpus, not exhaustive canonical scan or independent manuscript collation",
+  "status": "draft; unresolved boundaries retained; no publication approval",
+  "genesis_source_blob": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+  "source_hashes": {
+    "sources/anthropology/hebrew-selected.xml": "7da4038dd7250b457d7a1eb8cfd724dd7d41ee31eec5934e4a4360ac76e5d6a2",
+    "sources/anthropology/greek-selected.txt": "1b97c7625e909537881ac536a2df1482a35db26beaf2660c184fb755766c9586",
+    "sources/anthropology/old-greek-selected.tsv": "73b82a666fc11870aea51b51aa4d1fc1ff72a9aafe335f171bc7014d1f21d5d5",
+    "sources/anthropology/luke-acts-today.txt": "c7b78727f2f36cef37dad96353ad9a89c681744dcccb154f546fedc5bb2a2580",
+    "sources/anthropology/gospels-amen-say.tsv": "3507d9d9f0d30366ff3b2af1285e9ca26a1fdb02a48b06b219bc0d7bd57c7088",
+    "sources/anthropology/deut-today.xml": "064f307273cc568e8712c9d6f37477915ea736b90274f1c244c955e8d337e8ba",
+    "sources/anthropology/swete-deut-today.tsv": "816f4f27900c91b7c0018eabf0648f1ea21206b23fd63ad20856e8de7c924c36"
+  },
+  "claims": [
+    {
+      "id": "C01",
+      "status": "preferred_scoped_translation",
+      "statement": "Human becomes a living being; the clause does not contain a grant of an immortal component.",
+      "refs": [
+        "Gen.2.7",
+        "Gen.1.20",
+        "Gen.1.24",
+        "Gen.2.19"
+      ],
+      "falsifier": "Materially different witnessed source reading or supported syntactic analysis.",
+      "anchors": [
+        {
+          "ref": "Gen.2.7",
+          "witness": "oshb-genesis",
+          "token_ids": [
+            "01MDX",
+            "01pPp",
+            "01ieN",
+            "01Csj",
+            "01rHn",
+            "01ViB",
+            "01CFo",
+            "015Ja",
+            "01UXS",
+            "01YQ8",
+            "01Abd",
+            "012UV",
+            "01ZtS",
+            "01gMU",
+            "01nWb",
+            "01GXk"
+          ]
+        },
+        {
+          "ref": "Gen.1.20",
+          "witness": "oshb-genesis",
+          "token_ids": [
+            "01GvF",
+            "01dAC",
+            "01i4W",
+            "01chR",
+            "01Ddq",
+            "01dSp",
+            "01ecS",
+            "012tG",
+            "01Xzm",
+            "01CCj",
+            "01gV8",
+            "01Czz",
+            "01uXX",
+            "01xCL",
+            "01Qnr"
+          ]
+        },
+        {
+          "ref": "Gen.1.24",
+          "witness": "oshb-genesis",
+          "token_ids": [
+            "01ErQ",
+            "014fv",
+            "01yDv",
+            "01jyT",
+            "01Unh",
+            "01QH2",
+            "01xxn",
+            "01ou4",
+            "013KZ",
+            "01jNE",
+            "01hj3",
+            "01iDs",
+            "016Lo",
+            "01JZq"
+          ]
+        },
+        {
+          "ref": "Gen.2.19",
+          "witness": "oshb-genesis",
+          "token_ids": [
+            "01njg",
+            "01L6G",
+            "01EDP",
+            "01QUP",
+            "01fv8",
+            "012SX",
+            "01pwZ",
+            "01KKJ",
+            "01U9v",
+            "013V4",
+            "01gJ1",
+            "01rWk",
+            "016gQ",
+            "01mSF",
+            "01awX",
+            "01wik",
+            "01CVM",
+            "01gbT",
+            "01wMq",
+            "012GY",
+            "01Doj",
+            "01m3h",
+            "01Djb",
+            "01F5r",
+            "01V4p",
+            "01HsZ",
+            "01DgA",
+            "01QCa"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C02",
+      "status": "preferred_scoped_translation",
+      "statement": "Death warning is emphatic, followed by return to dust, barred access to enduring life, and eventual death. Preserve temporal wording without a supplemental mechanism.",
+      "refs": [
+        "Gen.2.4",
+        "Gen.2.17",
+        "Gen.3.19",
+        "Gen.3.22",
+        "Gen.3.24",
+        "Gen.5.5"
+      ],
+      "falsifier": "Evidence that the grammatical construction itself unambiguously specifies a different mechanism or elapsed interval.",
+      "anchors": [
+        {
+          "ref": "Gen.2.4",
+          "witness": "oshb-genesis",
+          "token_ids": [
+            "01idA",
+            "01Z4D",
+            "01VMC",
+            "01K8W",
+            "016RX",
+            "01bYm",
+            "01M7H",
+            "01gcK",
+            "01p7s",
+            "01ZBR",
+            "01ACh"
+          ]
+        },
+        {
+          "ref": "Gen.2.17",
+          "witness": "oshb-genesis",
+          "token_ids": [
+            "01AFs",
+            "01aJe",
+            "01g2t",
+            "018HV",
+            "01j8W",
+            "01h73",
+            "019Yh",
+            "01SkM",
+            "01yXK",
+            "01hDf",
+            "01PuA",
+            "01myi",
+            "01YLn"
+          ]
+        },
+        {
+          "ref": "Gen.3.19",
+          "witness": "oshb-genesis",
+          "token_ids": [
+            "01TD8",
+            "016R1",
+            "01c7o",
+            "012Ss",
+            "01JyU",
+            "01uF7",
+            "01fbk",
+            "01RxS",
+            "01PTT",
+            "011bY",
+            "01GMz",
+            "01uCN",
+            "01Wmn",
+            "01Lri",
+            "01ymB",
+            "01fac",
+            "01X2q"
+          ]
+        },
+        {
+          "ref": "Gen.3.22",
+          "witness": "oshb-genesis",
+          "token_ids": [
+            "01sFr",
+            "01Q98",
+            "01e6Q",
+            "01Zzk",
+            "01Ynf",
+            "015pP",
+            "01Xxj",
+            "01eNB",
+            "01r8g",
+            "01sJk",
+            "01wBJ",
+            "01tvR",
+            "01Uoi",
+            "01H29",
+            "01m2e",
+            "01WQ1",
+            "017uv",
+            "01Z1J",
+            "01KZa",
+            "012u6",
+            "01CGY",
+            "01cy3"
+          ]
+        },
+        {
+          "ref": "Gen.3.24",
+          "witness": "oshb-genesis",
+          "token_ids": [
+            "01rnW",
+            "01to2",
+            "01XrY",
+            "014De",
+            "01dPn",
+            "01Qve",
+            "013dz",
+            "01vcq",
+            "014Ed",
+            "01kfR",
+            "01FUa",
+            "01RZP",
+            "01qLo",
+            "01UwQ",
+            "01EG9",
+            "01fSj",
+            "01LGP",
+            "01oYa"
+          ]
+        },
+        {
+          "ref": "Gen.5.5",
+          "witness": "oshb-genesis",
+          "token_ids": [
+            "01Eq3",
+            "014c8",
+            "01Npb",
+            "01ETF",
+            "01TmV",
+            "01tBT",
+            "01BBm",
+            "01qKL",
+            "01qip",
+            "01p4D",
+            "01G5R",
+            "01GXr"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C03",
+      "status": "preferred_scoped_translation",
+      "statement": "Nephesh denotes life in blood/flesh contexts and accountable persons who can die; no invariant intrinsic immortality feature.",
+      "refs": [
+        "Gen.9.4",
+        "Gen.9.5",
+        "Lev.17.11",
+        "Lev.17.14",
+        "Ezek.18.4",
+        "Ezek.18.20"
+      ],
+      "falsifier": "Discriminating evidence requiring the claimed invariant sense across these occurrences.",
+      "anchors": [
+        {
+          "ref": "Gen.9.4",
+          "witness": "oshb-genesis",
+          "token_ids": [
+            "01CV5",
+            "01KuH",
+            "01174",
+            "01Nyn",
+            "01L6v",
+            "01mn4"
+          ]
+        },
+        {
+          "ref": "Gen.9.5",
+          "witness": "oshb-genesis",
+          "token_ids": [
+            "01Sga",
+            "01zPm",
+            "01dP1",
+            "01G4w",
+            "01bsJ",
+            "01WFx",
+            "01fnp",
+            "0131T",
+            "01CPt",
+            "01beX",
+            "01RAc",
+            "011AV",
+            "014TA",
+            "01Dxr",
+            "01Xre",
+            "019xv",
+            "01wci",
+            "01MpA"
+          ]
+        },
+        {
+          "ref": "Lev.17.11",
+          "witness": "oshb-selected",
+          "token_ids": [
+            "03Mcf",
+            "03uXp",
+            "038qn",
+            "03DX6",
+            "03A18",
+            "03iSv",
+            "03qx9",
+            "03qBT",
+            "03jYZ",
+            "03Az7",
+            "03d3f",
+            "03byp",
+            "03pWc",
+            "03GcR",
+            "03NKo",
+            "03qzH",
+            "03ADc",
+            "03p3z"
+          ]
+        },
+        {
+          "ref": "Lev.17.14",
+          "witness": "oshb-selected",
+          "token_ids": [
+            "03Naj",
+            "03mc7",
+            "03HDd",
+            "036Lu",
+            "03Bre",
+            "03wyD",
+            "039v5",
+            "03uBa",
+            "036e3",
+            "03Gmz",
+            "034Zj",
+            "035jS",
+            "032oN",
+            "03xTt",
+            "039sn",
+            "03Hwe",
+            "03pQs",
+            "036DP",
+            "03t2h",
+            "032HK",
+            "03Ews",
+            "03PUW",
+            "03zuK",
+            "03JQu"
+          ]
+        },
+        {
+          "ref": "Ezek.18.4",
+          "witness": "oshb-selected",
+          "token_ids": [
+            "26nDg",
+            "26A6M",
+            "26RP4",
+            "26D9w",
+            "26TJQ",
+            "266yq",
+            "26Kqr",
+            "26248",
+            "265vz",
+            "26cN2",
+            "262jd",
+            "26K5Z",
+            "26n6n",
+            "26T41",
+            "26Bjn"
+          ]
+        },
+        {
+          "ref": "Ezek.18.20",
+          "witness": "oshb-selected",
+          "token_ids": [
+            "262v1",
+            "26zJL",
+            "26RMN",
+            "26eF6",
+            "263VC",
+            "264tQ",
+            "26mn8",
+            "26k1n",
+            "26LbT",
+            "2618q",
+            "26MDc",
+            "26Yeh",
+            "26khD",
+            "261Qt",
+            "26onH",
+            "262Kd",
+            "26LPE",
+            "26Anu",
+            "26YWY",
+            "26FkQ",
+            "26y8F",
+            "26uwa"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C04",
+      "status": "preferred_scoped_translation",
+      "statement": "Death and renewed life involve dust and withdrawal/return of breath or spirit; lexical identities and personal-state claims are not automatic.",
+      "refs": [
+        "Ps.104.29",
+        "Ps.104.30",
+        "Ps.146.4",
+        "Eccl.3.19",
+        "Eccl.3.21",
+        "Eccl.12.7",
+        "Gen.35.18",
+        "1Kgs.17.21",
+        "1Kgs.17.22",
+        "03.08.55"
+      ],
+      "falsifier": "A source-bound counteranalysis of the local distinctions.",
+      "anchors": [
+        {
+          "ref": "Ps.104.29",
+          "witness": "oshb-selected",
+          "token_ids": [
+            "19q89",
+            "19T93",
+            "19TzH",
+            "197LU",
+            "19qPv",
+            "196vN",
+            "19eN9",
+            "199FH",
+            "19wtn"
+          ]
+        },
+        {
+          "ref": "Ps.104.30",
+          "witness": "oshb-selected",
+          "token_ids": [
+            "19UqK",
+            "19Vif",
+            "19tiY",
+            "19dC9",
+            "19yuT",
+            "199HE"
+          ]
+        },
+        {
+          "ref": "Ps.146.4",
+          "witness": "oshb-selected",
+          "token_ids": [
+            "19ofb",
+            "19zcp",
+            "19kNX",
+            "19GHX",
+            "19rKC",
+            "19apu",
+            "19a53",
+            "19Cne"
+          ]
+        },
+        {
+          "ref": "Eccl.3.19",
+          "witness": "oshb-selected",
+          "token_ids": [
+            "21sEP",
+            "21BYi",
+            "21K78",
+            "21LG5",
+            "21pvY",
+            "21B6g",
+            "21UDg",
+            "21Baw",
+            "21MZ9",
+            "21Svn",
+            "21x62",
+            "21dQK",
+            "21dDm",
+            "21XwG",
+            "21iPC",
+            "218E1",
+            "214vF",
+            "21y7z",
+            "21bvs",
+            "21Gxe",
+            "21Qjd",
+            "21t98",
+            "21YfW",
+            "21P1s",
+            "21a9X"
+          ]
+        },
+        {
+          "ref": "Eccl.3.21",
+          "witness": "oshb-selected",
+          "token_ids": [
+            "21r66",
+            "21TW5",
+            "21KaN",
+            "21FsE",
+            "217Np",
+            "21965",
+            "21MeK",
+            "21Pw8",
+            "21Bxn",
+            "21Gne",
+            "21uXm",
+            "21Cmf",
+            "21K6T",
+            "21XFF"
+          ]
+        },
+        {
+          "ref": "Eccl.12.7",
+          "witness": "oshb-selected",
+          "token_ids": [
+            "21WbS",
+            "21JSM",
+            "21LLT",
+            "219QD",
+            "21Wuu",
+            "21Pyy",
+            "21pqj",
+            "212yD",
+            "21ydy",
+            "21Au7",
+            "21GwZ"
+          ]
+        },
+        {
+          "ref": "Gen.35.18",
+          "witness": "oshb-genesis",
+          "token_ids": [
+            "01eqw",
+            "01MGT",
+            "016JN",
+            "01yuX",
+            "011Nj",
+            "01ELE",
+            "013X1",
+            "01NtW",
+            "015Ta",
+            "01Uy8",
+            "01Vfn",
+            "01yG4",
+            "01bpG"
+          ]
+        },
+        {
+          "ref": "1Kgs.17.21",
+          "witness": "oshb-selected",
+          "token_ids": [
+            "11vJQ",
+            "11Svx",
+            "11fdR",
+            "11QnD",
+            "11Np6",
+            "119D7",
+            "11Zzo",
+            "11kr3",
+            "11wiP",
+            "11MA8",
+            "11DTM",
+            "11pcc",
+            "11HG2",
+            "11A13",
+            "11vHy",
+            "11717",
+            "11k6g",
+            "11eGQ"
+          ]
+        },
+        {
+          "ref": "1Kgs.17.22",
+          "witness": "oshb-selected",
+          "token_ids": [
+            "11Pk7",
+            "11R3Z",
+            "11Ky7",
+            "117pW",
+            "11ubK",
+            "11weN",
+            "11oFq",
+            "11pDi",
+            "11NHC",
+            "116Cr"
+          ]
+        },
+        {
+          "ref": "03.08.55",
+          "witness": "nestle1904-verse-format",
+          "text_sha256": "c998d19db6a4721bdfb1d3ace5a7eb959b898480a8788e6cacc73a8b1d1c4d17"
+        }
+      ]
+    },
+    {
+      "id": "C05",
+      "status": "preferred_explanatory_model",
+      "statement": "The ordinary death as inactivity/unawareness reading is strongly supported by Hebrew descriptions; universal scope is an additional premise.",
+      "refs": [
+        "Ps.6.6",
+        "Ps.115.17",
+        "Ps.146.4",
+        "Eccl.9.5",
+        "Eccl.9.6",
+        "Eccl.9.10",
+        "Job.14.12"
+      ],
+      "falsifier": "Evidence establishing routine awareness in the same actual-state scope, or a materially different reading of these descriptions.",
+      "anchors": [
+        {
+          "ref": "Ps.6.6",
+          "witness": "oshb-selected",
+          "token_ids": [
+            "19jP7",
+            "19vCn",
+            "19jv3",
+            "19ggL",
+            "19MVq",
+            "19g1y",
+            "19CBH",
+            "193t6"
+          ]
+        },
+        {
+          "ref": "Ps.115.17",
+          "witness": "oshb-selected",
+          "token_ids": [
+            "19mXi",
+            "19KQ6",
+            "19J4G",
+            "19FXg",
+            "19QwX",
+            "196RS",
+            "19i3K",
+            "19kNa"
+          ]
+        },
+        {
+          "ref": "Ps.146.4",
+          "witness": "oshb-selected",
+          "token_ids": [
+            "19ofb",
+            "19zcp",
+            "19kNX",
+            "19GHX",
+            "19rKC",
+            "19apu",
+            "19a53",
+            "19Cne"
+          ]
+        },
+        {
+          "ref": "Eccl.9.5",
+          "witness": "oshb-selected",
+          "token_ids": [
+            "21Q1t",
+            "21pZm",
+            "21qGV",
+            "21TBs",
+            "21sYk",
+            "21yZ9",
+            "21Ee6",
+            "21LvK",
+            "21NsV",
+            "21spB",
+            "21QM1",
+            "21WMi",
+            "21p5C",
+            "21pLh",
+            "215n2"
+          ]
+        },
+        {
+          "ref": "Eccl.9.6",
+          "witness": "oshb-selected",
+          "token_ids": [
+            "21WG2",
+            "21ddN",
+            "21oga",
+            "21yLm",
+            "21mAF",
+            "2193w",
+            "21XGn",
+            "21gnt",
+            "21Ycp",
+            "21kGw",
+            "218xG",
+            "21X9f",
+            "21gBY",
+            "21JSS",
+            "21hzi",
+            "21xKZ",
+            "21GD6",
+            "21e1w"
+          ]
+        },
+        {
+          "ref": "Eccl.9.10",
+          "witness": "oshb-selected",
+          "token_ids": [
+            "21JQf",
+            "21aoK",
+            "21HF8",
+            "21WMt",
+            "21tCm",
+            "21ibj",
+            "21KiT",
+            "21ovU",
+            "21H8i",
+            "21kBK",
+            "218p9",
+            "21Vib",
+            "21FXw",
+            "21ZWD",
+            "21roj",
+            "21dta",
+            "21vv9",
+            "21bPu"
+          ]
+        },
+        {
+          "ref": "Job.14.12",
+          "witness": "oshb-selected",
+          "token_ids": [
+            "18yeC",
+            "18Wj8",
+            "18reX",
+            "18Lng",
+            "18CzS",
+            "18RCv",
+            "18x1h",
+            "18YBK",
+            "18GL3",
+            "18r2t",
+            "18rWe",
+            "18zto"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C06",
+      "status": "preferred_scoped_translation",
+      "statement": "Prophetic awakening and raising links Hebrew death/creation imagery to future restoration; corporate and individual contexts are distinct.",
+      "refs": [
+        "Isa.26.19",
+        "Dan.12.2",
+        "Ezek.37.11",
+        "Ezek.37.14",
+        "04.05.28",
+        "04.05.29"
+      ],
+      "falsifier": "Evidence that an aligned passage uses the relevant imagery for a materially different local referent.",
+      "anchors": [
+        {
+          "ref": "Isa.26.19",
+          "witness": "oshb-selected",
+          "token_ids": [
+            "23zPq",
+            "238Mb",
+            "23DU5",
+            "23GoH",
+            "23Rco",
+            "23qxv",
+            "23teJ",
+            "23Yjt",
+            "23RDD",
+            "23Y1A",
+            "239gc",
+            "23DDp",
+            "23w2a",
+            "2352N",
+            "233Jb"
+          ]
+        },
+        {
+          "ref": "Dan.12.2",
+          "witness": "oshb-selected",
+          "token_ids": [
+            "27Fdk",
+            "27Pwi",
+            "27kSx",
+            "27488",
+            "27Mix",
+            "27Nt6",
+            "27JC3",
+            "27ieh",
+            "27ASQ",
+            "27NoG",
+            "27CEp",
+            "27ngB"
+          ]
+        },
+        {
+          "ref": "Ezek.37.11",
+          "witness": "oshb-selected",
+          "token_ids": [
+            "2691S",
+            "26kEf",
+            "26em7",
+            "26B4o",
+            "26JhZ",
+            "26bga",
+            "267bY",
+            "26QB6",
+            "269Lx",
+            "26ccD",
+            "26m7G",
+            "26otq",
+            "26QYy",
+            "26hX1",
+            "26Zc5",
+            "26Wpy",
+            "26BVC",
+            "26N7c"
+          ]
+        },
+        {
+          "ref": "Ezek.37.14",
+          "witness": "oshb-selected",
+          "token_ids": [
+            "26ZdL",
+            "26Dd6",
+            "2614S",
+            "26Hms",
+            "26Ynh",
+            "26Y5R",
+            "261iU",
+            "26jhs",
+            "26hfC",
+            "26UAk",
+            "261wT",
+            "26eqw",
+            "26MGT",
+            "266JN",
+            "26yuX",
+            "261Nj"
+          ]
+        },
+        {
+          "ref": "04.05.28",
+          "witness": "nestle1904-verse-format",
+          "text_sha256": "9e6babd3e8246cc29bc5b6d13f70695e7fea10a2288846631cf3107244c5eeb2"
+        },
+        {
+          "ref": "04.05.29",
+          "witness": "nestle1904-verse-format",
+          "text_sha256": "f9132a1fe964a453cb18c3b17a19463ca4dfe041ea7c9ebe8e3cc9558d5af9b0"
+        }
+      ]
+    },
+    {
+      "id": "C07",
+      "status": "preferred_scoped_translation",
+      "statement": "Paul's Genesis reception and resurrection explicitly retain body, transformation and newly received deathlessness.",
+      "refs": [
+        "Gen.2.7",
+        "07.15.18",
+        "07.15.23",
+        "07.15.44",
+        "07.15.45",
+        "07.15.50",
+        "07.15.52",
+        "07.15.53",
+        "07.15.54"
+      ],
+      "falsifier": "Material source variant or linguistic evidence defeating the body/condition distinction.",
+      "anchors": [
+        {
+          "ref": "Gen.2.7",
+          "witness": "oshb-genesis",
+          "token_ids": [
+            "01MDX",
+            "01pPp",
+            "01ieN",
+            "01Csj",
+            "01rHn",
+            "01ViB",
+            "01CFo",
+            "015Ja",
+            "01UXS",
+            "01YQ8",
+            "01Abd",
+            "012UV",
+            "01ZtS",
+            "01gMU",
+            "01nWb",
+            "01GXk"
+          ]
+        },
+        {
+          "ref": "07.15.18",
+          "witness": "nestle1904-verse-format",
+          "text_sha256": "9f0eccb1399b78a1c01c650c9dcf3b66f358fef12d24f350a3a6066693ef7bf3"
+        },
+        {
+          "ref": "07.15.23",
+          "witness": "nestle1904-verse-format",
+          "text_sha256": "ef1cb4a614c71a7163fdd531b6912535257f87b8794f896a62c32fc126ddcdfc"
+        },
+        {
+          "ref": "07.15.44",
+          "witness": "nestle1904-verse-format",
+          "text_sha256": "a254e7ab79583e33268acf4966fe5a60f688f2686268f8218ea703b2aa9ce814"
+        },
+        {
+          "ref": "07.15.45",
+          "witness": "nestle1904-verse-format",
+          "text_sha256": "fc9cb638a887cff628e8eb99523ac2a02d2a2ad618ceb04e6f8a1383f1da0c5b"
+        },
+        {
+          "ref": "07.15.50",
+          "witness": "nestle1904-verse-format",
+          "text_sha256": "8644db95e973ffc30530522a54992a9fa2418d7390ae93784f8539084193e578"
+        },
+        {
+          "ref": "07.15.52",
+          "witness": "nestle1904-verse-format",
+          "text_sha256": "68b88a80907e8ea03802382ee42cdeb61c99fc436417b74f9abfa2e49159c2be"
+        },
+        {
+          "ref": "07.15.53",
+          "witness": "nestle1904-verse-format",
+          "text_sha256": "89c80bfc23972e934e708537d9c29f4955f157cd85699e5c1d341800ec5b965d"
+        },
+        {
+          "ref": "07.15.54",
+          "witness": "nestle1904-verse-format",
+          "text_sha256": "5b2c69a571626812ae733a4e19202b85bd544e03f694415de9c435c50c1f88a5"
+        }
+      ]
+    },
+    {
+      "id": "C08",
+      "status": "preferred_explanatory_model",
+      "statement": "Gift of life, death's defeat and embodied resurrection cohere across the Adam–Messiah pattern.",
+      "refs": [
+        "06.05.12",
+        "06.05.21",
+        "06.06.23",
+        "07.15.22",
+        "07.15.26",
+        "19.02.14",
+        "16.01.10",
+        "27.21.04",
+        "27.22.02"
+      ],
+      "falsifier": "A countermodel that explains the same explicit relations with fewer unsupported bridge premises.",
+      "anchors": [
+        {
+          "ref": "06.05.12",
+          "witness": "nestle1904-verse-format",
+          "text_sha256": "094c771b41d85a603124a5def2382fd38b62ed5e91443f197eca8535cd1a3b0a"
+        },
+        {
+          "ref": "06.05.21",
+          "witness": "nestle1904-verse-format",
+          "text_sha256": "8d2e5d57f2e1df1f3f37f069c3315eb316c1d13833f61f3377fcca2b70005532"
+        },
+        {
+          "ref": "06.06.23",
+          "witness": "nestle1904-verse-format",
+          "text_sha256": "722a4426840d6a4a6887c3bf70141ae28a984fde0d1ed86a306e9c6e3e82e57d"
+        },
+        {
+          "ref": "07.15.22",
+          "witness": "nestle1904-verse-format",
+          "text_sha256": "038a41bca53b992c0c5f354213fa363db0f26612018d00747b7085bf83658289"
+        },
+        {
+          "ref": "07.15.26",
+          "witness": "nestle1904-verse-format",
+          "text_sha256": "cf74dca3e76cb79f18bacb6182ffc3e8703e56cbbeac9e065c53846f60cb1254"
+        },
+        {
+          "ref": "19.02.14",
+          "witness": "nestle1904-verse-format",
+          "text_sha256": "7c2164505dcc0e758ef144234f5158c9c521d06f16852b2d6fa1ad878eb1155a"
+        },
+        {
+          "ref": "16.01.10",
+          "witness": "nestle1904-verse-format",
+          "text_sha256": "59f3a5a1fda3bd46fdefa5ac120458ee408e9b8babbb7ec9d175f38704ac51bd"
+        },
+        {
+          "ref": "27.21.04",
+          "witness": "nestle1904-verse-format",
+          "text_sha256": "352af2cd26900663e277736118f87ebd15d00639dfd4a04bc2687868d701bb57"
+        },
+        {
+          "ref": "27.22.02",
+          "witness": "nestle1904-verse-format",
+          "text_sha256": "bc35c0dc205a42df69ffbdfa6dba228f7d9fc235d8e6412cb84c8c3577c88b36"
+        }
+      ]
+    },
+    {
+      "id": "C09",
+      "status": "preferred_scoped_translation",
+      "statement": "Future common fulfillment, resurrection and gathering are distinguishable from earlier death.",
+      "refs": [
+        "19.11.13",
+        "19.11.39",
+        "19.11.40",
+        "13.04.14",
+        "13.04.16",
+        "13.04.17",
+        "04.11.25"
+      ],
+      "falsifier": "Source-level evidence requiring an incompatible event ordering.",
+      "anchors": [
+        {
+          "ref": "19.11.13",
+          "witness": "nestle1904-verse-format",
+          "text_sha256": "2ed90b5c85a65bae07715463b1991fa51738f0e70a6aa5f42746f9986edaf6cb"
+        },
+        {
+          "ref": "19.11.39",
+          "witness": "nestle1904-verse-format",
+          "text_sha256": "ba285d07f2e200d21ab9cba4ba1d6f37c80bf4ecf3069e60884efccb7d9d1a85"
+        },
+        {
+          "ref": "19.11.40",
+          "witness": "nestle1904-verse-format",
+          "text_sha256": "76b9210420c598ef1152f956f1427db7b09aa1b411d15260e312cd9d7864b5f4"
+        },
+        {
+          "ref": "13.04.14",
+          "witness": "nestle1904-verse-format",
+          "text_sha256": "2c1d2a74083a9019aa9aef11cea6770336a5f70069bb68bd19a71c6572cdaa47"
+        },
+        {
+          "ref": "13.04.16",
+          "witness": "nestle1904-verse-format",
+          "text_sha256": "97174218c7c97fdda7695cab8126c64b11ebf86df598eef7ca6651bf2153c072"
+        },
+        {
+          "ref": "13.04.17",
+          "witness": "nestle1904-verse-format",
+          "text_sha256": "193227169b1d809129c959c95475dac8bd3b402e518c99bf2a288656bcd98dfb"
+        },
+        {
+          "ref": "04.11.25",
+          "witness": "nestle1904-verse-format",
+          "text_sha256": "0f631aa8e93447a03339861f3cfe69d65275968a6266984e8dd256d26d7e2bfe"
+        }
+      ]
+    },
+    {
+      "id": "C10",
+      "status": "preferred_scoped_translation",
+      "statement": "Resurrection, verdict, transformation and final deathlessness must not be conflated; event populations remain distinct until demonstrated.",
+      "refs": [
+        "Dan.12.2",
+        "04.05.29",
+        "05.24.15",
+        "08.05.10",
+        "07.15.23",
+        "07.15.26",
+        "27.20.05",
+        "27.20.06",
+        "27.20.12",
+        "27.20.14"
+      ],
+      "falsifier": "Evidence entailing identical verdicts or identical populations across all cited scopes.",
+      "anchors": [
+        {
+          "ref": "Dan.12.2",
+          "witness": "oshb-selected",
+          "token_ids": [
+            "27Fdk",
+            "27Pwi",
+            "27kSx",
+            "27488",
+            "27Mix",
+            "27Nt6",
+            "27JC3",
+            "27ieh",
+            "27ASQ",
+            "27NoG",
+            "27CEp",
+            "27ngB"
+          ]
+        },
+        {
+          "ref": "04.05.29",
+          "witness": "nestle1904-verse-format",
+          "text_sha256": "f9132a1fe964a453cb18c3b17a19463ca4dfe041ea7c9ebe8e3cc9558d5af9b0"
+        },
+        {
+          "ref": "05.24.15",
+          "witness": "nestle1904-verse-format",
+          "text_sha256": "e3d23b295ff5bd402ce7f08911d6b92ab6608d5ba126495d4709c8cb1d7ffae0"
+        },
+        {
+          "ref": "08.05.10",
+          "witness": "nestle1904-verse-format",
+          "text_sha256": "459076cc28c21707ff12efb9ef4dde6b8013ea4e42528544444f0b6db34201fd"
+        },
+        {
+          "ref": "07.15.23",
+          "witness": "nestle1904-verse-format",
+          "text_sha256": "ef1cb4a614c71a7163fdd531b6912535257f87b8794f896a62c32fc126ddcdfc"
+        },
+        {
+          "ref": "07.15.26",
+          "witness": "nestle1904-verse-format",
+          "text_sha256": "cf74dca3e76cb79f18bacb6182ffc3e8703e56cbbeac9e065c53846f60cb1254"
+        },
+        {
+          "ref": "27.20.05",
+          "witness": "nestle1904-verse-format",
+          "text_sha256": "639569249db361d6dc8aa51053a27630f60ff0e44189d450ac4382a02c32397d"
+        },
+        {
+          "ref": "27.20.06",
+          "witness": "nestle1904-verse-format",
+          "text_sha256": "bc8cdabe105fb2e07f2e3e119c04d2339bbe981f5d1f6d13b4f8f1a1487db794"
+        },
+        {
+          "ref": "27.20.12",
+          "witness": "nestle1904-verse-format",
+          "text_sha256": "509ccd5dab29a4dec12ef4420c345b7805e56eac557d22649116f1f2d878952b"
+        },
+        {
+          "ref": "27.20.14",
+          "witness": "nestle1904-verse-format",
+          "text_sha256": "77280e4b6d2956e71c4b9b0ed9a3bc114981fa45f6f6bdfa31187974fa8a66cb"
+        }
+      ]
+    },
+    {
+      "id": "C11",
+      "status": "bounded_open",
+      "statement": "Whether all dead are invariably unaware; story/vision projection and exceptional Hebrew episode are substantial adverse cases.",
+      "refs": [
+        "Eccl.9.5",
+        "Eccl.9.10",
+        "1Sam.28.12",
+        "1Sam.28.15",
+        "1Sam.28.19",
+        "03.16.22",
+        "03.16.23",
+        "03.16.31",
+        "27.06.09",
+        "27.06.10"
+      ],
+      "falsifier": "Independent evidence resolving the actual-state projection and universal quantifier without suppressing a contrary source clause.",
+      "anchors": [
+        {
+          "ref": "Eccl.9.5",
+          "witness": "oshb-selected",
+          "token_ids": [
+            "21Q1t",
+            "21pZm",
+            "21qGV",
+            "21TBs",
+            "21sYk",
+            "21yZ9",
+            "21Ee6",
+            "21LvK",
+            "21NsV",
+            "21spB",
+            "21QM1",
+            "21WMi",
+            "21p5C",
+            "21pLh",
+            "215n2"
+          ]
+        },
+        {
+          "ref": "Eccl.9.10",
+          "witness": "oshb-selected",
+          "token_ids": [
+            "21JQf",
+            "21aoK",
+            "21HF8",
+            "21WMt",
+            "21tCm",
+            "21ibj",
+            "21KiT",
+            "21ovU",
+            "21H8i",
+            "21kBK",
+            "218p9",
+            "21Vib",
+            "21FXw",
+            "21ZWD",
+            "21roj",
+            "21dta",
+            "21vv9",
+            "21bPu"
+          ]
+        },
+        {
+          "ref": "1Sam.28.12",
+          "witness": "oshb-selected",
+          "token_ids": [
+            "09nDP",
+            "095jz",
+            "09oTs",
+            "09c3Z",
+            "09YN2",
+            "09xEd",
+            "09QmT",
+            "096iT",
+            "09L7x",
+            "09W1c",
+            "09EwZ",
+            "09wM3",
+            "09dCp",
+            "09ivg",
+            "09Y4F",
+            "09ygV"
+          ]
+        },
+        {
+          "ref": "1Sam.28.15",
+          "witness": "oshb-selected",
+          "token_ids": [
+            "09mKZ",
+            "09iAd",
+            "09Txm",
+            "09Xgj",
+            "09ufW",
+            "09s5d",
+            "09j66",
+            "09LMw",
+            "0965r",
+            "098Ft",
+            "09CnH",
+            "09XiN",
+            "09aCj",
+            "09pnG",
+            "09nS1",
+            "09ZKF",
+            "09vFE",
+            "09znW",
+            "09SpV",
+            "09a57",
+            "097eS",
+            "09oaX",
+            "09bxJ",
+            "09W4L",
+            "09HnG",
+            "09fQb",
+            "09c5G",
+            "097Hc",
+            "09zUt",
+            "097fp",
+            "09mRt",
+            "09mJe"
+          ]
+        },
+        {
+          "ref": "1Sam.28.19",
+          "witness": "oshb-selected",
+          "token_ids": [
+            "09Yis",
+            "09Szh",
+            "09n5U",
+            "09azV",
+            "0962s",
+            "09hY7",
+            "09k6Z",
+            "09Utm",
+            "09SpF",
+            "09NT2",
+            "09Tj4",
+            "09Zyo",
+            "09x1j",
+            "09WiY",
+            "09XNU",
+            "093de",
+            "097Ei",
+            "09C6x",
+            "09p2N",
+            "09TFr"
+          ]
+        },
+        {
+          "ref": "03.16.22",
+          "witness": "nestle1904-verse-format",
+          "text_sha256": "8c6f3993cb242ff580d1713b845e7dacb505eaaf038d3304532126041c099ad3"
+        },
+        {
+          "ref": "03.16.23",
+          "witness": "nestle1904-verse-format",
+          "text_sha256": "819f635a6a50b58b9abf959d605a469e52a529eb6e4872a0f75e99151b57e06d"
+        },
+        {
+          "ref": "03.16.31",
+          "witness": "nestle1904-verse-format",
+          "text_sha256": "9ae088e7ed8767329c07bdbbcbaa4548c802d414b8674fa479bc8fc547382afa"
+        },
+        {
+          "ref": "27.06.09",
+          "witness": "nestle1904-verse-format",
+          "text_sha256": "26571c229db16296af545fbbe39212668e39c06f2af1cf6179056828fdb778db"
+        },
+        {
+          "ref": "27.06.10",
+          "witness": "nestle1904-verse-format",
+          "text_sha256": "d1b8de4e5f2bae1781d44e8d849fdeb3b17e632d5b2dce8b360458cce076b1bb"
+        }
+      ]
+    },
+    {
+      "id": "C12",
+      "status": "bounded_open",
+      "statement": "Psyche/body contrast must be preserved; the literal-loss versus ruin reading of divine destruction bears on indestructibility, not automatically conscious interval.",
+      "refs": [
+        "01.10.28",
+        "Ezek.18.4",
+        "Gen.2.7"
+      ],
+      "falsifier": "Contextual evidence that fixes the destruction sense and exact referent required by this contrast.",
+      "anchors": [
+        {
+          "ref": "01.10.28",
+          "witness": "nestle1904-verse-format",
+          "text_sha256": "38ce2319c8b187776bd3219260fd4d1ff0d0679c2b01a9f93d4977712c7f0e9e"
+        },
+        {
+          "ref": "Ezek.18.4",
+          "witness": "oshb-selected",
+          "token_ids": [
+            "26nDg",
+            "26A6M",
+            "26RP4",
+            "26D9w",
+            "26TJQ",
+            "266yq",
+            "26Kqr",
+            "26248",
+            "265vz",
+            "26cN2",
+            "262jd",
+            "26K5Z",
+            "26n6n",
+            "26T41",
+            "26Bjn"
+          ]
+        },
+        {
+          "ref": "Gen.2.7",
+          "witness": "oshb-genesis",
+          "token_ids": [
+            "01MDX",
+            "01pPp",
+            "01ieN",
+            "01Csj",
+            "01rHn",
+            "01ViB",
+            "01CFo",
+            "015Ja",
+            "01UXS",
+            "01YQ8",
+            "01Abd",
+            "012UV",
+            "01ZtS",
+            "01gMU",
+            "01nWb",
+            "01GXk"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C13",
+      "status": "bounded_open",
+      "statement": "Promise of paradise today, and departure/presence with Christ, require preserving temporal and relational wording; interval implications are disputed.",
+      "refs": [
+        "03.23.42",
+        "03.23.43",
+        "03.23.46",
+        "04.20.17",
+        "08.05.04",
+        "08.05.08",
+        "11.01.23",
+        "03.20.38"
+      ],
+      "falsifier": "Textual/syntactic evidence resolving today attachment, paradise timing/location, and awareness bridges, or explicit duration of the departure-presence interval.",
+      "anchors": [
+        {
+          "ref": "03.23.42",
+          "witness": "nestle1904-verse-format",
+          "text_sha256": "2ea60426cda95fcad6f4565a5830cc9a7be449ef9c6e54c398471094526cc73a"
+        },
+        {
+          "ref": "03.23.43",
+          "witness": "nestle1904-verse-format",
+          "text_sha256": "bb1563be030c49a69a3abc342f28e8265e2d8358b55674a34b87ce7c99976a8a"
+        },
+        {
+          "ref": "03.23.46",
+          "witness": "nestle1904-verse-format",
+          "text_sha256": "541a2f96b212e0a49cf9d24c6ed29767b0557763e83c95a25cab86648da1fddb"
+        },
+        {
+          "ref": "04.20.17",
+          "witness": "nestle1904-verse-format",
+          "text_sha256": "57d2f792c6d24d69fb39b562b896d8af74fda94bed50ef2254d92461756e264a"
+        },
+        {
+          "ref": "08.05.04",
+          "witness": "nestle1904-verse-format",
+          "text_sha256": "9e055db42d09f81eccfa9121941bc27c113bbe86fab22e1d220a1d001a37d708"
+        },
+        {
+          "ref": "08.05.08",
+          "witness": "nestle1904-verse-format",
+          "text_sha256": "916dd1fff8d61b0c1382eab1ea7ca17774569b9c9f48742802112d3005098022"
+        },
+        {
+          "ref": "11.01.23",
+          "witness": "nestle1904-verse-format",
+          "text_sha256": "4c4746b3ec3fd10b164a661069be86004722a94cc7457af4363a030a64fa8965"
+        },
+        {
+          "ref": "03.20.38",
+          "witness": "nestle1904-verse-format",
+          "text_sha256": "d131efe53754cbe9d332727db604bb7465346dc9ec5bb00b48a7399c46c6751f"
+        }
+      ]
+    },
+    {
+      "id": "C14",
+      "status": "bounded_open",
+      "statement": "Spirits in prison and proclamation: referent and timing require their own evidence; eight psychai in the same passage are eight persons.",
+      "refs": [
+        "21.03.18",
+        "21.03.19",
+        "21.03.20",
+        "21.03.21",
+        "21.03.22"
+      ],
+      "falsifier": "Evidence that fixes those referents and timing against competing accounts.",
+      "anchors": [
+        {
+          "ref": "21.03.18",
+          "witness": "nestle1904-verse-format",
+          "text_sha256": "ceb8b8acc6498f534361e2277f182717e91020f8cb1a3e4a609f31d41eb6f7d6"
+        },
+        {
+          "ref": "21.03.19",
+          "witness": "nestle1904-verse-format",
+          "text_sha256": "ef1e9fe5fa9feb835c50fb80e2858fe59f3fbd3e01a16f26d6ffe0af0a458480"
+        },
+        {
+          "ref": "21.03.20",
+          "witness": "nestle1904-verse-format",
+          "text_sha256": "3d276eb6aa42fc32e98d2a090a1ad2ac6b1f30cb50356353ce57a28365fabce0"
+        },
+        {
+          "ref": "21.03.21",
+          "witness": "nestle1904-verse-format",
+          "text_sha256": "df52ccd2a99299542a7e2b894e11fd8bce6f68c9eda293236f0ff6f337ba834a"
+        },
+        {
+          "ref": "21.03.22",
+          "witness": "nestle1904-verse-format",
+          "text_sha256": "8e80b766c12162df7fa3ecd1521d8e1d61ba680c13b38d4d83047eb248f66a2a"
+        }
+      ]
+    },
+    {
+      "id": "C15",
+      "status": "bounded_open",
+      "statement": "Final punishment: retain actual ascriptions, enduring duration, second death and distinct subjects; the scope of ongoing conscious affliction needs further study.",
+      "refs": [
+        "Dan.12.2",
+        "Isa.66.24",
+        "01.25.46",
+        "02.09.48",
+        "14.01.09",
+        "27.14.10",
+        "27.14.11",
+        "27.19.03",
+        "27.20.10",
+        "27.20.14",
+        "27.21.08"
+      ],
+      "falsifier": "Independent source evidence establishing identical duration and affliction predicates for each subject or materially disconfirming the destruction reading.",
+      "anchors": [
+        {
+          "ref": "Dan.12.2",
+          "witness": "oshb-selected",
+          "token_ids": [
+            "27Fdk",
+            "27Pwi",
+            "27kSx",
+            "27488",
+            "27Mix",
+            "27Nt6",
+            "27JC3",
+            "27ieh",
+            "27ASQ",
+            "27NoG",
+            "27CEp",
+            "27ngB"
+          ]
+        },
+        {
+          "ref": "Isa.66.24",
+          "witness": "oshb-selected",
+          "token_ids": [
+            "235kD",
+            "23xvY",
+            "23XMU",
+            "23S25",
+            "23HEs",
+            "23JAA",
+            "23vy9",
+            "23sBq",
+            "233WT",
+            "231rr",
+            "23BNx",
+            "23isY",
+            "23tC4",
+            "23XNS",
+            "23ttH",
+            "23Qka",
+            "23rdo"
+          ]
+        },
+        {
+          "ref": "01.25.46",
+          "witness": "nestle1904-verse-format",
+          "text_sha256": "d8c66bcb0fbc4b450b9d319100a3c6f2e8ce0fef6169ec819f89151856bf2935"
+        },
+        {
+          "ref": "02.09.48",
+          "witness": "nestle1904-verse-format",
+          "text_sha256": "566d415dcfd2add55d11049cc66bd01c01aa4f114ad4a67e118719ad1350395e"
+        },
+        {
+          "ref": "14.01.09",
+          "witness": "nestle1904-verse-format",
+          "text_sha256": "91a0fddf6aa9dc6d016dc8121a4cf5144e3d9680f6a5895bd25e87a090fb7447"
+        },
+        {
+          "ref": "27.14.10",
+          "witness": "nestle1904-verse-format",
+          "text_sha256": "a5c99b098c62ed39358afce4204b0929d5fe700f89526da1c1b308f8bbd2a897"
+        },
+        {
+          "ref": "27.14.11",
+          "witness": "nestle1904-verse-format",
+          "text_sha256": "e67a95e9c3253607ce87bcd74f56681c6c6fea2e7e207bb0affe20ab3ad23d93"
+        },
+        {
+          "ref": "27.19.03",
+          "witness": "nestle1904-verse-format",
+          "text_sha256": "ebefd45b3d18df0afe1b418fbefb61b7af4dbeabb99ca29383520aedb5a5be24"
+        },
+        {
+          "ref": "27.20.10",
+          "witness": "nestle1904-verse-format",
+          "text_sha256": "a1043f830c787345c6afa32280570699259514d7429b908c7af544a28523f212"
+        },
+        {
+          "ref": "27.20.14",
+          "witness": "nestle1904-verse-format",
+          "text_sha256": "77280e4b6d2956e71c4b9b0ed9a3bc114981fa45f6f6bdfa31187974fa8a66cb"
+        },
+        {
+          "ref": "27.21.08",
+          "witness": "nestle1904-verse-format",
+          "text_sha256": "981d5c4cd3acd3f66424d8631ebdcf3214a99650631004c1ab1ea6f346324c1d"
+        }
+      ]
+    }
+  ],
+  "counts": {
+    "hebrew_selected_verses": 98,
+    "greek_selected_verses": 299,
+    "old_greek_rows": 5,
+    "claims": 15
+  },
+  "governed_candidates": {
+    "Gen.2.7": "4169a07a29fa88d77d87ae62cc794aa302ae556496297c4b8fe3a47c91c3552e",
+    "Gen.2.17": "ae9a8b4b1d2c1c2ad8dff17ecbfae8909a51e52adafd083b4a6d06dba44cd49f",
+    "Gen.3.19": "dbac796b5b0ab74f126b2d38b9ec8c2f3fdafe6d780cbffa52949c5db5b19ec8",
+    "Gen.3.22": "5431a19f8380bb0f9b9b53e664734f736356857006f0a89592982d44ebd454fb",
+    "Gen.3.24": "42592f4aebaa1648b7521b639212824f4573554292a8ee860ac6f04ae08e941a",
+    "Gen.5.5": "3fc9605c4792f43d6cfd6fee643a38b88928149af4055151cfcb6861e13badaf"
+  },
+  "today_probe": {
+    "gospel_lexical_candidates": 77,
+    "luke_acts_today_rows": 20,
+    "amen_and_say_and_today": [
+      "02.14.30",
+      "03.23.43"
+    ],
+    "recipient_before_verb_contiguous_formula": [
+      "03.23.43"
+    ],
+    "deuteronomy_controls": 4,
+    "status": "both attachment readings retained; no doctrinal punctuation rule"
+  },
+  "lean_receipt_sha256": "91b9f4b740486160c17e54c7f8e2a2f428940a904df3f8763493cabc2cb083d6"
+}
