@@ -1,0 +1,383 @@
+{
+  "id": "SCRIPTURE-GLORY-EVIDENCE-006",
+  "retained_sources": [
+    {
+      "file": "Correspondence/pinned_anchor_rows.tsv",
+      "sha256": "050d7c382e2ac9fd24cae0b3c0a99ed4415c689b1a5b1ed09346d408f907e9da",
+      "key": "reference",
+      "selected": [
+        {
+          "reference": "1 Cor 15:45",
+          "edition": "Nestle1904",
+          "source": "Corpus/GenesisFoundation/Nestle1904-GenesisLinks.tsv",
+          "text": "οὕτως καὶ γέγραπται Ἐγένετο ὁ πρῶτος ἄνθρωπος Ἀδὰμ εἰς ψυχὴν ζῶσαν· ὁ ἔσχατος Ἀδὰμ εἰς πνεῦμα ζωοποιοῦν."
+        },
+        {
+          "reference": "1 Cor 15:49",
+          "edition": "Nestle1904",
+          "source": "Corpus/GenesisFoundation/Nestle1904-GenesisLinks.tsv",
+          "text": "καὶ καθὼς ἐφορέσαμεν τὴν εἰκόνα τοῦ χοϊκοῦ, φορέσωμεν καὶ τὴν εἰκόνα τοῦ ἐπουρανίου."
+        },
+        {
+          "reference": "1 Cor 15:50",
+          "edition": "Nestle1904",
+          "source": "JCS agnostic:sources/promises/greek-selected.txt",
+          "text": "Τοῦτο δέ φημι, ἀδελφοί, ὅτι σὰρξ καὶ αἷμα βασιλείαν Θεοῦ κληρονομῆσαι οὐ δύναται, οὐδὲ ἡ φθορὰ τὴν ἀφθαρσίαν κληρονομεῖ."
+        },
+        {
+          "reference": "1 Cor 15:53",
+          "edition": "Nestle1904",
+          "source": "JCS agnostic:sources/promises/greek-selected.txt",
+          "text": "δεῖ γὰρ τὸ φθαρτὸν τοῦτο ἐνδύσασθαι ἀφθαρσίαν καὶ τὸ θνητὸν τοῦτο ἐνδύσασθαι ἀθανασίαν."
+        },
+        {
+          "reference": "1 Cor 15:54",
+          "edition": "Nestle1904",
+          "source": "Corpus/IsaiahPaul/1Cor_15_54.nestle1904.tsv",
+          "text": "ὅταν δὲ τὸ φθαρτὸν τοῦτο ἐνδύσηται ἀφθαρσίαν καὶ τὸ θνητὸν τοῦτο ἐνδύσηται ἀθανασίαν, τότε γενήσεται ὁ λόγος ὁ γεγραμμένος Κατεπόθη ὁ θάνατος εἰς νῖκος."
+        },
+        {
+          "reference": "2 Pet 2:4",
+          "edition": "Nestle1904",
+          "source": "Corpus/GenesisFoundation/Nestle1904-NoahFlood.tsv",
+          "text": "εἰ γὰρ ὁ Θεὸς ἀγγέλων ἁμαρτησάντων οὐκ ἐφείσατο, ἀλλὰ σειροῖς ζόφου ταρταρώσας παρέδωκεν εἰς κρίσιν τηρουμένους,"
+        },
+        {
+          "reference": "Gen 3:22",
+          "edition": "OSHB/WLC",
+          "source": "Corpus/GenesisFoundation/Genesis.oshb.tsv",
+          "text": "וַיֹּ֣אמֶר ׀ יְהוָ֣ה אֱלֹהִ֗ים הֵ֤ן הָֽאָדָם֙ הָיָה֙ כְּאַחַ֣ד מִמֶּ֔נּוּ לָדַ֖עַת ט֣וֹב וָרָ֑ע וְעַתָּ֣ה ׀ פֶּן־יִשְׁלַ֣ח יָד֗וֹ וְלָקַח֙ גַּ֚ם מֵעֵ֣ץ הַֽחַיִּ֔ים וְאָכַ֖ל וָחַ֥י לְעֹלָֽם׃"
+        },
+        {
+          "reference": "Gen 3:23",
+          "edition": "OSHB/WLC",
+          "source": "Corpus/GenesisFoundation/Genesis.oshb.tsv",
+          "text": "וַֽיְשַׁלְּחֵ֛הוּ יְהוָ֥ה אֱלֹהִ֖ים מִגַּן־עֵ֑דֶן לַֽעֲבֹד֙ אֶת־הָ֣אֲדָמָ֔ה אֲשֶׁ֥ר לֻקַּ֖ח מִשָּֽׁם׃"
+        },
+        {
+          "reference": "Gen 3:24",
+          "edition": "OSHB/WLC",
+          "source": "Corpus/GenesisFoundation/Genesis.oshb.tsv",
+          "text": "וַיְגָ֖רֶשׁ אֶת־הָֽאָדָ֑ם וַיַּשְׁכֵּן֩ מִקֶּ֨דֶם לְגַן־עֵ֜דֶן אֶת־הַכְּרֻבִ֗ים וְאֵ֨ת לַ֤הַט הַחֶ֨רֶב֙ הַמִּתְהַפֶּ֔כֶת לִשְׁמֹ֕ר אֶת־דֶּ֖רֶךְ עֵ֥ץ הַֽחַיִּֽים׃ ס"
+        },
+        {
+          "reference": "Luke 20:36",
+          "edition": "Nestle1904",
+          "source": "JCS agnostic:sources/promises/greek-selected.txt",
+          "text": "οὐδὲ γὰρ ἀποθανεῖν ἔτι δύνανται, ἰσάγγελοι γάρ εἰσιν, καὶ υἱοί εἰσιν Θεοῦ τῆς ἀναστάσεως υἱοὶ ὄντες."
+        },
+        {
+          "reference": "Rev 21:1",
+          "edition": "Nestle1904",
+          "source": "Corpus/Revelation21Context/Rev_21_1.nestle1904.tsv",
+          "text": "Καὶ εἶδον οὐρανὸν καινὸν καὶ γῆν καινήν· ὁ γὰρ πρῶτος οὐρανὸς καὶ ἡ πρώτη γῆ ἀπῆλθαν, καὶ ἡ θάλασσα οὐκ ἔστιν ἔτι."
+        },
+        {
+          "reference": "Rev 21:2",
+          "edition": "Nestle1904",
+          "source": "Corpus/Revelation21Context/Rev_21_2.nestle1904.tsv",
+          "text": "καὶ τὴν πόλιν τὴν ἁγίαν Ἱερουσαλὴμ καινὴν εἶδον καταβαίνουσαν ἐκ τοῦ οὐρανοῦ ἀπὸ τοῦ Θεοῦ, ἡτοιμασμένην ὡς νύμφην κεκοσμημένην τῷ ἀνδρὶ αὐτῆς."
+        },
+        {
+          "reference": "Rev 21:3",
+          "edition": "Nestle1904",
+          "source": "Corpus/Revelation21Context/Rev_21_3.nestle1904.tsv",
+          "text": "καὶ ἤκουσα φωνῆς μεγάλης ἐκ τοῦ θρόνου λεγούσης Ἰδοὺ ἡ σκηνὴ τοῦ Θεοῦ μετὰ τῶν ἀνθρώπων, καὶ σκηνώσει μετ’ αὐτῶν, καὶ αὐτοὶ λαοὶ αὐτοῦ ἔσονται, καὶ αὐτὸς ὁ Θεὸς μετ’ αὐτῶν ἔσται,"
+        },
+        {
+          "reference": "Rev 21:4",
+          "edition": "Nestle1904",
+          "source": "Corpus/RestorationRevelation/Rev_21_4.nestle1904.tsv",
+          "text": "καὶ ἐξαλείψει πᾶν δάκρυον ἐκ τῶν ὀφθαλμῶν αὐτῶν, καὶ ὁ θάνατος οὐκ ἔσται ἔτι, οὔτε πένθος οὔτε κραυγὴ οὔτε πόνος οὐκ ἔσται ἔτι· ὅτι τὰ πρῶτα ἀπῆλθαν."
+        },
+        {
+          "reference": "Rev 21:5",
+          "edition": "Nestle1904",
+          "source": "JCS agnostic:sources/promises/greek-selected.txt",
+          "text": "καὶ εἶπεν ὁ καθήμενος ἐπὶ τῷ θρόνῳ Ἰδοὺ καινὰ ποιῶ πάντα. καὶ λέγει Γράψον, ὅτι οὗτοι οἱ λόγοι πιστοὶ καὶ ἀληθινοί εἰσιν."
+        },
+        {
+          "reference": "Rev 22:3",
+          "edition": "Nestle1904",
+          "source": "JCS agnostic:sources/promises/greek-selected.txt",
+          "text": "καὶ πᾶν κατάθεμα οὐκ ἔσται ἔτι. καὶ ὁ θρόνος τοῦ Θεοῦ καὶ τοῦ Ἀρνίου ἐν αὐτῇ ἔσται, καὶ οἱ δοῦλοι αὐτοῦ λατρεύσουσιν αὐτῷ,"
+        },
+        {
+          "reference": "Rev 22:4",
+          "edition": "Nestle1904",
+          "source": "JCS agnostic:sources/promises/greek-selected.txt",
+          "text": "καὶ ὄψονται τὸ πρόσωπον αὐτοῦ, καὶ τὸ ὄνομα αὐτοῦ ἐπὶ τῶν μετώπων αὐτῶν."
+        },
+        {
+          "reference": "Rev 22:5",
+          "edition": "Nestle1904",
+          "source": "JCS agnostic:sources/promises/greek-selected.txt",
+          "text": "καὶ νὺξ οὐκ ἔσται ἔτι, καὶ οὐκ ἔχουσιν χρείαν φωτὸς λύχνου καὶ φωτὸς ἡλίου, ὅτι Κύριος ὁ Θεὸς φωτίσει ἐπ’ αὐτούς, καὶ βασιλεύσουσιν εἰς τοὺς αἰῶνας τῶν αἰώνων."
+        }
+      ]
+    },
+    {
+      "file": "Correspondence/Studies/angel-nature-study/text_projections.tsv",
+      "sha256": "e6cba56d920f9fc0def53c910a6cc019c4872354c0afa30878c1aedaee8f4f29",
+      "key": "id",
+      "selected": [
+        {
+          "id": "gHeb1_14",
+          "lane": "supplemental",
+          "source": "https://biblehub.com/text/hebrews/1-14.htm",
+          "normalized_tokens": "οὐχὶ πάντες εἰσὶν λειτουργικὰ πνεύματα εἰς διακονίαν ἀποστελλόμενα"
+        },
+        {
+          "id": "gLuke20_36",
+          "lane": "supplemental",
+          "source": "https://biblehub.com/text/luke/20-36.htm",
+          "normalized_tokens": "οὐδὲ γὰρ ἀποθανεῖν ἔτι δύνανται ἰσάγγελοι γάρ εἰσιν"
+        },
+        {
+          "id": "g1Tim6_16",
+          "lane": "supplemental",
+          "source": "https://biblehub.com/text/1_timothy/6-16.htm",
+          "normalized_tokens": "ὁ μόνος ἔχων ἀθανασίαν"
+        },
+        {
+          "id": "gHeb2_16",
+          "lane": "supplemental",
+          "source": "https://biblehub.com/text/hebrews/2-16.htm",
+          "normalized_tokens": "οὐ γὰρ δήπου ἀγγέλων ἐπιλαμβάνεται ἀλλὰ σπέρματος Ἀβραὰμ ἐπιλαμβάνεται"
+        },
+        {
+          "id": "gRom6_23",
+          "lane": "supplemental",
+          "source": "https://biblehub.com/text/romans/6-23.htm",
+          "normalized_tokens": "τὰ γὰρ ὀψώνια τῆς ἁμαρτίας θάνατος τὸ δὲ χάρισμα τοῦ Θεοῦ ζωὴ αἰώνιος"
+        },
+        {
+          "id": "g2Pet1_4",
+          "lane": "supplemental",
+          "source": "https://biblehub.com/text/2_peter/1-4.htm",
+          "normalized_tokens": "θείας κοινωνοὶ φύσεως ἀποφυγόντες τῆς ἐν τῷ κόσμῳ ἐν ἐπιθυμίᾳ φθορᾶς"
+        },
+        {
+          "id": "g1Cor15_53",
+          "lane": "supplemental",
+          "source": "https://biblehub.com/text/1_corinthians/15-53.htm",
+          "normalized_tokens": "ἐνδύσασθαι ἀφθαρσίαν καὶ τὸ θνητὸν τοῦτο ἐνδύσασθαι ἀθανασίαν"
+        },
+        {
+          "id": "gRev21_4",
+          "lane": "supplemental",
+          "source": "https://biblehub.com/text/revelation/21-4.htm",
+          "normalized_tokens": "ὁ θάνατος οὐκ ἔσται ἔτι"
+        },
+        {
+          "id": "gRev21_27",
+          "lane": "supplemental",
+          "source": "https://biblehub.com/text/revelation/21-27.htm",
+          "normalized_tokens": "οὐ μὴ εἰσέλθῃ εἰς αὐτὴν πᾶν κοινὸν"
+        }
+      ]
+    }
+  ],
+  "pinned_token_projection": {
+    "source_file": "Corpus/Revelation1To3/Rev_3.nestle1904.tsv",
+    "source_sha256": "c0c68f9506d5a45e07798dbaef10582d24622b987a8ead7ecd4d9d45a512b33b",
+    "projection": "Rev3_12_pinned_token_rows.json",
+    "projection_sha256": "6bd03be7201a7ed7a13d1ed55a07d9e0ec7e777fb5e72d7f12973e0609039d54",
+    "reference": "Rev 3:12",
+    "row_count": 52
+  },
+  "supplemental_clauses": [
+    {
+      "reference": "2 Pet 1:4",
+      "language": "Greek",
+      "clause": "γένησθε θείας κοινωνοὶ φύσεως",
+      "source": "https://biblehub.com/text/2_peter/1-4.htm",
+      "lane": "supplemental",
+      "note": "Short clause or lexeme; normalized typography; not whole corpus acquisition"
+    },
+    {
+      "reference": "2 Pet 1:4",
+      "language": "Greek",
+      "clause": "ἀποφυγόντες",
+      "source": "https://biblehub.com/text/2_peter/1-4.htm",
+      "lane": "supplemental",
+      "note": "Short clause or lexeme; normalized typography; not whole corpus acquisition"
+    },
+    {
+      "reference": "2 Pet 2:20",
+      "language": "Greek",
+      "clause": "ἀποφυγόντες τὰ μιάσματα τοῦ κόσμου",
+      "source": "https://biblehub.com/text/2_peter/2-20.htm",
+      "lane": "supplemental",
+      "note": "Short clause or lexeme; normalized typography; not whole corpus acquisition"
+    },
+    {
+      "reference": "2 Pet 2:20",
+      "language": "Greek",
+      "clause": "πάλιν ἐμπλακέντες ἡττῶνται",
+      "source": "https://biblehub.com/text/2_peter/2-20.htm",
+      "lane": "supplemental",
+      "note": "Short clause or lexeme; normalized typography; not whole corpus acquisition"
+    },
+    {
+      "reference": "2 Pet 2:19",
+      "language": "Greek",
+      "clause": "φθορᾶς",
+      "source": "https://biblehub.com/text/2_peter/2-19.htm",
+      "lane": "supplemental",
+      "note": "Short clause or lexeme; normalized typography; not whole corpus acquisition"
+    },
+    {
+      "reference": "2 Pet 1:10",
+      "language": "Greek",
+      "clause": "βεβαίαν",
+      "source": "https://biblehub.com/text/2_peter/1-10.htm",
+      "lane": "supplemental",
+      "note": "Short clause or lexeme; normalized typography; not whole corpus acquisition"
+    },
+    {
+      "reference": "2 Pet 1:11",
+      "language": "Greek",
+      "clause": "ἐπιχορηγηθήσεται",
+      "source": "https://biblehub.com/text/2_peter/1-11.htm",
+      "lane": "supplemental",
+      "note": "Short clause or lexeme; normalized typography; not whole corpus acquisition"
+    },
+    {
+      "reference": "2 Pet 3:13",
+      "language": "Greek",
+      "clause": "δικαιοσύνη κατοικεῖ",
+      "source": "https://biblehub.com/text/2_peter/3-13.htm",
+      "lane": "supplemental",
+      "note": "Short clause or lexeme; normalized typography; not whole corpus acquisition"
+    },
+    {
+      "reference": "1 Tim 6:16",
+      "language": "Greek",
+      "clause": "ὁ μόνος ἔχων ἀθανασίαν",
+      "source": "https://biblehub.com/text/1_timothy/6-16.htm",
+      "lane": "supplemental",
+      "note": "Short clause or lexeme; normalized typography; not whole corpus acquisition"
+    },
+    {
+      "reference": "2 Cor 3:18",
+      "language": "Greek",
+      "clause": "μεταμορφούμεθα ἀπὸ δόξης εἰς δόξαν",
+      "source": "https://biblehub.com/text/2_corinthians/3-18.htm",
+      "lane": "supplemental",
+      "note": "Short clause or lexeme; normalized typography; not whole corpus acquisition"
+    },
+    {
+      "reference": "Phil 3:21",
+      "language": "Greek",
+      "clause": "σύμμορφον τῷ σώματι τῆς δόξης αὐτοῦ",
+      "source": "https://biblehub.com/text/philippians/3-21.htm",
+      "lane": "supplemental",
+      "note": "Short clause or lexeme; normalized typography; not whole corpus acquisition"
+    },
+    {
+      "reference": "Heb 2:5",
+      "language": "Greek",
+      "clause": "Οὐ γὰρ ἀγγέλοις ὑπέταξεν",
+      "source": "https://biblehub.com/text/hebrews/2-5.htm",
+      "lane": "supplemental",
+      "note": "Short clause or lexeme; normalized typography; not whole corpus acquisition"
+    },
+    {
+      "reference": "Heb 2:10",
+      "language": "Greek",
+      "clause": "πολλοὺς υἱοὺς εἰς δόξαν ἀγαγόντα",
+      "source": "https://biblehub.com/text/hebrews/2-10.htm",
+      "lane": "supplemental",
+      "note": "Short clause or lexeme; normalized typography; not whole corpus acquisition"
+    },
+    {
+      "reference": "Heb 2:14",
+      "language": "Greek",
+      "clause": "κεκοινώνηκεν",
+      "source": "https://biblehub.com/text/hebrews/2-14.htm",
+      "lane": "supplemental",
+      "note": "Short clause or lexeme; normalized typography; not whole corpus acquisition"
+    },
+    {
+      "reference": "Heb 2:14",
+      "language": "Greek",
+      "clause": "μετέσχεν",
+      "source": "https://biblehub.com/text/hebrews/2-14.htm",
+      "lane": "supplemental",
+      "note": "Short clause or lexeme; normalized typography; not whole corpus acquisition"
+    },
+    {
+      "reference": "Heb 2:16",
+      "language": "Greek",
+      "clause": "ἀγγέλων ἐπιλαμβάνεται",
+      "source": "https://biblehub.com/text/hebrews/2-16.htm",
+      "lane": "supplemental",
+      "note": "Short clause or lexeme; normalized typography; not whole corpus acquisition"
+    },
+    {
+      "reference": "Heb 12:23",
+      "language": "Greek",
+      "clause": "δικαίων τετελειωμένων",
+      "source": "https://biblehub.com/text/hebrews/12-23.htm",
+      "lane": "supplemental",
+      "note": "Short clause or lexeme; normalized typography; not whole corpus acquisition"
+    },
+    {
+      "reference": "Rev 3:12",
+      "language": "Greek",
+      "clause": "ἔξω οὐ μὴ ἐξέλθῃ ἔτι",
+      "source": "https://biblehub.com/text/revelation/3-12.htm",
+      "lane": "supplemental",
+      "note": "Short clause or lexeme; normalized typography; not whole corpus acquisition"
+    },
+    {
+      "reference": "Rev 21:27",
+      "language": "Greek",
+      "clause": "οὐ μὴ εἰσέλθῃ",
+      "source": "https://biblehub.com/text/revelation/21-27.htm",
+      "lane": "supplemental",
+      "note": "Short clause or lexeme; normalized typography; not whole corpus acquisition"
+    },
+    {
+      "reference": "Rev 22:15",
+      "language": "Greek",
+      "clause": "ἔξω",
+      "source": "https://biblehub.com/text/revelation/22-15.htm",
+      "lane": "supplemental",
+      "note": "Short clause or lexeme; normalized typography; not whole corpus acquisition"
+    },
+    {
+      "reference": "Rev 21:23",
+      "language": "Greek",
+      "clause": "δόξα",
+      "source": "https://biblehub.com/text/revelation/21-23.htm",
+      "lane": "supplemental",
+      "note": "Short clause or lexeme; normalized typography; not whole corpus acquisition"
+    },
+    {
+      "reference": "Matt 18:10",
+      "language": "Greek",
+      "clause": "πρόσωπον",
+      "source": "https://biblehub.com/text/matthew/18-10.htm",
+      "lane": "supplemental",
+      "note": "Short clause or lexeme; normalized typography; not whole corpus acquisition"
+    },
+    {
+      "reference": "Luke 1:19",
+      "language": "Greek",
+      "clause": "Γαβριὴλ",
+      "source": "https://biblehub.com/text/luke/1-19.htm",
+      "lane": "supplemental",
+      "note": "Short clause or lexeme; normalized typography; not whole corpus acquisition"
+    },
+    {
+      "reference": "Exod 33:20",
+      "language": "Hebrew",
+      "clause": "לא תוכל לראות את פני",
+      "source": "https://biblehub.com/text/exodus/33-20.htm",
+      "lane": "supplemental",
+      "note": "Short clause or lexeme; normalized typography; not whole corpus acquisition"
+    }
+  ]
+}
