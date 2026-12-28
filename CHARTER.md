@@ -1,4 +1,4 @@
-# Translation constitution, v0.1
+# Translation constitution, v0.2
 
 ## Starting point
 We begin in the Jewish scriptural world. The inquiry is: what if Jesus of Nazareth is the promised Messiah of Israel? It is an investigation, not an axiom used to alter source wording. Judaism and the Jewish historical context must be studied in their own textual and historical diversity; neither later Christian nor later Jewish doctrinal systems govern the rendering.
@@ -13,5 +13,8 @@ We begin in the Jewish scriptural world. The inquiry is: what if Jesus of Nazare
 8. No harmonization that obscures a genuine difference; no interpolation without marking. Maintain original versification; supply mappings separately.
 9. Model output is a candidate, never evidence or scholarly approval. All published final readings require independently inspectable witnesses and human review.
 10. Every decision remains corrigible. Record disagreements; if evidence is insufficient, block final approval rather than resolve by authority or model majority.
+
+11. Genesis is the semantic seedbed. Derive initial concepts and relations in context, test later uses and counterexamples, and revisit seed decisions when discriminating evidence changes. See [Genesis seedbed method](docs/GENESIS_SEEDBED.md).
+12. Test coherent explanatory hypotheses holistically, including their strongest countermodels. Formal relationship checks and explanatory models may clarify consequences; neither can replace primary textual evidence or human approval.
 
 Canonical scope for this pilot: Genesis. No decision has been made here about the complete canon, order of books, or final title.

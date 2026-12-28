@@ -16,3 +16,6 @@ Draft → linguistic_review → variant_review → approved. Disputed readings c
 
 ## Release gate
 Validate coverage and exact source identity; require an approved record for every verse in declared release scope, independent human review, explicit variant-review completion including witnesses and reasoning, and an approval bound to the candidate hash. A machine gate passing is necessary, not sufficient. The entire pilot remains open to correction.
+
+## Seedbed dependency control
+Maintain source-bound seed IDs with competing hypotheses, falsifiers, contextual occurrence coverage, reception relationships, candidate hashes and explicit limits. A scoped preferred draft is not a doctrinal or release verdict. Reopen dependent decisions when a seed changes; do not silently propagate lexical uniformity. Preserve private research provenance outside this public repo; publish independently inspectable source evidence and its derivation. See [method](docs/GENESIS_SEEDBED.md).

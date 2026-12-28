@@ -1,0 +1,579 @@
+{
+  "schema_version": 1,
+  "seed_id": "GEN-NEPHESH-001",
+  "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+  "scope": "Complete Genesis main text; selected Greek comparison; contextual groups provisional, not a universal dictionary.",
+  "state": "preferred scoped draft; independent linguistic and variant review pending",
+  "pair_occurrences": [
+    {
+      "verse": "Gen.1.20",
+      "token_ids": [
+        "01dSp",
+        "01ecS"
+      ],
+      "hebrew": "נֶ֣פֶשׁ חַיָּ֑ה",
+      "lemma_codes": [
+        "5315",
+        "2416 a"
+      ]
+    },
+    {
+      "verse": "Gen.1.21",
+      "token_ids": [
+        "01qg1",
+        "016w9"
+      ],
+      "hebrew": "נֶ֣פֶשׁ הַֽחַיָּ֣ה",
+      "lemma_codes": [
+        "5315",
+        "d/2416 a"
+      ]
+    },
+    {
+      "verse": "Gen.1.24",
+      "token_ids": [
+        "01Unh",
+        "01QH2"
+      ],
+      "hebrew": "נֶ֤פֶשׁ חַיָּה֙",
+      "lemma_codes": [
+        "5315",
+        "2416 a"
+      ]
+    },
+    {
+      "verse": "Gen.1.30",
+      "token_ids": [
+        "01c58",
+        "01MRA"
+      ],
+      "hebrew": "נֶ֣פֶשׁ חַיָּ֔ה",
+      "lemma_codes": [
+        "5315",
+        "2416 a"
+      ]
+    },
+    {
+      "verse": "Gen.2.7",
+      "token_ids": [
+        "01nWb",
+        "01GXk"
+      ],
+      "hebrew": "לְנֶ֥פֶשׁ חַיָּֽה",
+      "lemma_codes": [
+        "l/5315",
+        "2416 a"
+      ]
+    },
+    {
+      "verse": "Gen.2.19",
+      "token_ids": [
+        "01V4p",
+        "01HsZ"
+      ],
+      "hebrew": "נֶ֥פֶשׁ חַיָּ֖ה",
+      "lemma_codes": [
+        "5315",
+        "2416 a"
+      ]
+    },
+    {
+      "verse": "Gen.9.10",
+      "token_ids": [
+        "01c6H",
+        "01aZW"
+      ],
+      "hebrew": "נֶ֤פֶשׁ הַֽחַיָּה֙",
+      "lemma_codes": [
+        "5315",
+        "d/2416 a"
+      ]
+    },
+    {
+      "verse": "Gen.9.12",
+      "token_ids": [
+        "012yD",
+        "01ydy"
+      ],
+      "hebrew": "נֶ֥פֶשׁ חַיָּ֖ה",
+      "lemma_codes": [
+        "5315",
+        "2416 a"
+      ]
+    },
+    {
+      "verse": "Gen.9.15",
+      "token_ids": [
+        "01Hpm",
+        "01U2e"
+      ],
+      "hebrew": "נֶ֥פֶשׁ חַיָּ֖ה",
+      "lemma_codes": [
+        "5315",
+        "2416 a"
+      ]
+    },
+    {
+      "verse": "Gen.9.16",
+      "token_ids": [
+        "01tUv",
+        "01VQ4"
+      ],
+      "hebrew": "נֶ֣פֶשׁ חַיָּ֔ה",
+      "lemma_codes": [
+        "5315",
+        "2416 a"
+      ]
+    }
+  ],
+  "nephesh_token_occurrences": [
+    {
+      "verse": "Gen.1.20",
+      "token_id": "01dSp",
+      "hebrew": "נֶ֣פֶשׁ",
+      "lemma": "5315",
+      "morphology": "HNcbsa",
+      "contextual_group": "living_being",
+      "rationale": "Living being/creature; Gen 1:30 locative construction permits idiomatic 'in which there is life'."
+    },
+    {
+      "verse": "Gen.1.21",
+      "token_id": "01qg1",
+      "hebrew": "נֶ֣פֶשׁ",
+      "lemma": "5315",
+      "morphology": "HNcbsa",
+      "contextual_group": "living_being",
+      "rationale": "Living being/creature; Gen 1:30 locative construction permits idiomatic 'in which there is life'."
+    },
+    {
+      "verse": "Gen.1.24",
+      "token_id": "01Unh",
+      "hebrew": "נֶ֤פֶשׁ",
+      "lemma": "5315",
+      "morphology": "HNcbsa",
+      "contextual_group": "living_being",
+      "rationale": "Living being/creature; Gen 1:30 locative construction permits idiomatic 'in which there is life'."
+    },
+    {
+      "verse": "Gen.1.30",
+      "token_id": "01c58",
+      "hebrew": "נֶ֣פֶשׁ",
+      "lemma": "5315",
+      "morphology": "HNcbsa",
+      "contextual_group": "living_being",
+      "rationale": "Living being/creature; Gen 1:30 locative construction permits idiomatic 'in which there is life'."
+    },
+    {
+      "verse": "Gen.2.7",
+      "token_id": "01nWb",
+      "hebrew": "לְנֶ֥פֶשׁ",
+      "lemma": "l/5315",
+      "morphology": "HR/Ncbsa",
+      "contextual_group": "living_being",
+      "rationale": "Living being/creature; Gen 1:30 locative construction permits idiomatic 'in which there is life'."
+    },
+    {
+      "verse": "Gen.2.19",
+      "token_id": "01V4p",
+      "hebrew": "נֶ֥פֶשׁ",
+      "lemma": "5315",
+      "morphology": "HNcbsa",
+      "contextual_group": "living_being",
+      "rationale": "Living being/creature; Gen 1:30 locative construction permits idiomatic 'in which there is life'."
+    },
+    {
+      "verse": "Gen.9.4",
+      "token_id": "01174",
+      "hebrew": "בְּנַפְשׁ֥וֹ",
+      "lemma": "b/5315",
+      "morphology": "HR/Ncbsc/Sp3ms",
+      "contextual_group": "life_blood",
+      "rationale": "Blood/life relationship and accountability for taking human life; distinguish blood and nephesh lexically."
+    },
+    {
+      "verse": "Gen.9.5",
+      "token_id": "01G4w",
+      "hebrew": "לְנַפְשֹֽׁתֵיכֶם֙",
+      "lemma": "l/5315",
+      "morphology": "HR/Ncbpc/Sp2mp",
+      "contextual_group": "life_blood",
+      "rationale": "Blood/life relationship and accountability for taking human life; distinguish blood and nephesh lexically."
+    },
+    {
+      "verse": "Gen.9.5",
+      "token_id": "01wci",
+      "hebrew": "נֶ֥פֶשׁ",
+      "lemma": "5315",
+      "morphology": "HNcbsc",
+      "contextual_group": "life_blood",
+      "rationale": "Blood/life relationship and accountability for taking human life; distinguish blood and nephesh lexically."
+    },
+    {
+      "verse": "Gen.9.10",
+      "token_id": "01c6H",
+      "hebrew": "נֶ֤פֶשׁ",
+      "lemma": "5315",
+      "morphology": "HNcbsc",
+      "contextual_group": "living_being",
+      "rationale": "Living being/creature; Gen 1:30 locative construction permits idiomatic 'in which there is life'."
+    },
+    {
+      "verse": "Gen.9.12",
+      "token_id": "012yD",
+      "hebrew": "נֶ֥פֶשׁ",
+      "lemma": "5315",
+      "morphology": "HNcbsa",
+      "contextual_group": "living_being",
+      "rationale": "Living being/creature; Gen 1:30 locative construction permits idiomatic 'in which there is life'."
+    },
+    {
+      "verse": "Gen.9.15",
+      "token_id": "01Hpm",
+      "hebrew": "נֶ֥פֶשׁ",
+      "lemma": "5315",
+      "morphology": "HNcbsa",
+      "contextual_group": "living_being",
+      "rationale": "Living being/creature; Gen 1:30 locative construction permits idiomatic 'in which there is life'."
+    },
+    {
+      "verse": "Gen.9.16",
+      "token_id": "01tUv",
+      "hebrew": "נֶ֣פֶשׁ",
+      "lemma": "5315",
+      "morphology": "HNcbsa",
+      "contextual_group": "living_being",
+      "rationale": "Living being/creature; Gen 1:30 locative construction permits idiomatic 'in which there is life'."
+    },
+    {
+      "verse": "Gen.12.5",
+      "token_id": "01GoM",
+      "hebrew": "הַנֶּ֖פֶשׁ",
+      "lemma": "d/5315",
+      "morphology": "HTd/Ncbsa",
+      "contextual_group": "persons",
+      "rationale": "Person(s), household members or counted individuals. The being cut off in 17:14 is the covenant member."
+    },
+    {
+      "verse": "Gen.12.13",
+      "token_id": "01PiF",
+      "hebrew": "נַפְשִׁ֖י",
+      "lemma": "5315",
+      "morphology": "HNcbsc/Sp1cs",
+      "contextual_group": "life_survival",
+      "rationale": "Life/survival in threats, rescue and killing; 37:21 is an idiom for taking a life."
+    },
+    {
+      "verse": "Gen.14.21",
+      "token_id": "01rYe",
+      "hebrew": "הַנֶּ֔פֶשׁ",
+      "lemma": "d/5315",
+      "morphology": "HTd/Ncbsa",
+      "contextual_group": "persons",
+      "rationale": "Person(s), household members or counted individuals. The being cut off in 17:14 is the covenant member."
+    },
+    {
+      "verse": "Gen.17.14",
+      "token_id": "01c7R",
+      "hebrew": "הַנֶּ֥פֶשׁ",
+      "lemma": "d/5315",
+      "morphology": "HTd/Ncbsa",
+      "contextual_group": "persons",
+      "rationale": "Person(s), household members or counted individuals. The being cut off in 17:14 is the covenant member."
+    },
+    {
+      "verse": "Gen.19.17",
+      "token_id": "019UL",
+      "hebrew": "נַפְשֶׁ֔ךָ",
+      "lemma": "5315",
+      "morphology": "HNcbsc/Sp2ms",
+      "contextual_group": "life_survival",
+      "rationale": "Life/survival in threats, rescue and killing; 37:21 is an idiom for taking a life."
+    },
+    {
+      "verse": "Gen.19.19",
+      "token_id": "01LDD",
+      "hebrew": "נַפְשִׁ֑י",
+      "lemma": "5315",
+      "morphology": "HNcbsc/Sp1cs",
+      "contextual_group": "life_survival",
+      "rationale": "Life/survival in threats, rescue and killing; 37:21 is an idiom for taking a life."
+    },
+    {
+      "verse": "Gen.19.20",
+      "token_id": "017Pd",
+      "hebrew": "נַפְשִֽׁי",
+      "lemma": "5315",
+      "morphology": "HNcbsc/Sp1cs",
+      "contextual_group": "life_survival",
+      "rationale": "Life/survival in threats, rescue and killing; 37:21 is an idiom for taking a life."
+    },
+    {
+      "verse": "Gen.23.8",
+      "token_id": "01bgn",
+      "hebrew": "נַפְשְׁכֶ֗ם",
+      "lemma": "5315",
+      "morphology": "HNcbsc/Sp2mp",
+      "contextual_group": "will_affection_self",
+      "rationale": "Willingness, self acting, attachment, distress, life bound to life or personal participation; distinguish local idioms, not one automatic gloss."
+    },
+    {
+      "verse": "Gen.27.4",
+      "token_id": "01eqC",
+      "hebrew": "נַפְשִׁ֖י",
+      "lemma": "5315",
+      "morphology": "HNcbsc/Sp1cs",
+      "contextual_group": "will_affection_self",
+      "rationale": "Willingness, self acting, attachment, distress, life bound to life or personal participation; distinguish local idioms, not one automatic gloss."
+    },
+    {
+      "verse": "Gen.27.19",
+      "token_id": "01DtU",
+      "hebrew": "נַפְשֶֽׁךָ",
+      "lemma": "5315",
+      "morphology": "HNcbsc/Sp2ms",
+      "contextual_group": "will_affection_self",
+      "rationale": "Willingness, self acting, attachment, distress, life bound to life or personal participation; distinguish local idioms, not one automatic gloss."
+    },
+    {
+      "verse": "Gen.27.25",
+      "token_id": "011Ku",
+      "hebrew": "נַפְשִׁ֑י",
+      "lemma": "5315",
+      "morphology": "HNcbsc/Sp1cs",
+      "contextual_group": "will_affection_self",
+      "rationale": "Willingness, self acting, attachment, distress, life bound to life or personal participation; distinguish local idioms, not one automatic gloss."
+    },
+    {
+      "verse": "Gen.27.31",
+      "token_id": "01AMc",
+      "hebrew": "נַפְשֶֽׁךָ",
+      "lemma": "5315",
+      "morphology": "HNcbsc/Sp2ms",
+      "contextual_group": "will_affection_self",
+      "rationale": "Willingness, self acting, attachment, distress, life bound to life or personal participation; distinguish local idioms, not one automatic gloss."
+    },
+    {
+      "verse": "Gen.32.31",
+      "token_id": "01NmV",
+      "hebrew": "נַפְשִֽׁי",
+      "lemma": "5315",
+      "morphology": "HNcbsc/Sp1cs",
+      "contextual_group": "life_survival",
+      "rationale": "Life/survival in threats, rescue and killing; 37:21 is an idiom for taking a life."
+    },
+    {
+      "verse": "Gen.34.3",
+      "token_id": "018D2",
+      "hebrew": "נַפְשׁ֔וֹ",
+      "lemma": "5315",
+      "morphology": "HNcbsc/Sp3ms",
+      "contextual_group": "will_affection_self",
+      "rationale": "Willingness, self acting, attachment, distress, life bound to life or personal participation; distinguish local idioms, not one automatic gloss."
+    },
+    {
+      "verse": "Gen.34.8",
+      "token_id": "01UwH",
+      "hebrew": "נַפְשׁוֹ֙",
+      "lemma": "5315",
+      "morphology": "HNcbsc/Sp3ms",
+      "contextual_group": "will_affection_self",
+      "rationale": "Willingness, self acting, attachment, distress, life bound to life or personal participation; distinguish local idioms, not one automatic gloss."
+    },
+    {
+      "verse": "Gen.35.18",
+      "token_id": "016JN",
+      "hebrew": "נַפְשָׁהּ֙",
+      "lemma": "5315",
+      "morphology": "HNcbsc/Sp3fs",
+      "contextual_group": "death_departure",
+      "rationale": "Life departing as Rachel dies. Preserve departure imagery; the clause supplies no destination or continued independent agency."
+    },
+    {
+      "verse": "Gen.36.6",
+      "token_id": "01NaD",
+      "hebrew": "נַפְשׁ֣וֹת",
+      "lemma": "5315",
+      "morphology": "HNcbpc",
+      "contextual_group": "persons",
+      "rationale": "Person(s), household members or counted individuals. The being cut off in 17:14 is the covenant member."
+    },
+    {
+      "verse": "Gen.37.21",
+      "token_id": "011SH",
+      "hebrew": "נָֽפֶשׁ",
+      "lemma": "5315",
+      "morphology": "HNcbsa",
+      "contextual_group": "life_survival",
+      "rationale": "Life/survival in threats, rescue and killing; 37:21 is an idiom for taking a life."
+    },
+    {
+      "verse": "Gen.42.21",
+      "token_id": "01mmE",
+      "hebrew": "נַפְשׁ֛וֹ",
+      "lemma": "5315",
+      "morphology": "HNcbsc/Sp3ms",
+      "contextual_group": "will_affection_self",
+      "rationale": "Willingness, self acting, attachment, distress, life bound to life or personal participation; distinguish local idioms, not one automatic gloss."
+    },
+    {
+      "verse": "Gen.44.30",
+      "token_id": "01Cus",
+      "hebrew": "וְנַפְשׁ֖וֹ",
+      "lemma": "c/5315",
+      "morphology": "HC/Ncbsc/Sp3ms",
+      "contextual_group": "will_affection_self",
+      "rationale": "Willingness, self acting, attachment, distress, life bound to life or personal participation; distinguish local idioms, not one automatic gloss."
+    },
+    {
+      "verse": "Gen.44.30",
+      "token_id": "01tUH",
+      "hebrew": "בְנַפְשֽׁוֹ",
+      "lemma": "b/5315",
+      "morphology": "HR/Ncbsc/Sp3ms",
+      "contextual_group": "will_affection_self",
+      "rationale": "Willingness, self acting, attachment, distress, life bound to life or personal participation; distinguish local idioms, not one automatic gloss."
+    },
+    {
+      "verse": "Gen.46.15",
+      "token_id": "017oH",
+      "hebrew": "נֶ֧פֶשׁ",
+      "lemma": "5315",
+      "morphology": "HNcbsc",
+      "contextual_group": "persons",
+      "rationale": "Person(s), household members or counted individuals. The being cut off in 17:14 is the covenant member."
+    },
+    {
+      "verse": "Gen.46.18",
+      "token_id": "01M2U",
+      "hebrew": "נָֽפֶשׁ",
+      "lemma": "5315",
+      "morphology": "HNcbsa",
+      "contextual_group": "persons",
+      "rationale": "Person(s), household members or counted individuals. The being cut off in 17:14 is the covenant member."
+    },
+    {
+      "verse": "Gen.46.22",
+      "token_id": "01fzF",
+      "hebrew": "נֶ֖פֶשׁ",
+      "lemma": "5315",
+      "morphology": "HNcbsa",
+      "contextual_group": "persons",
+      "rationale": "Person(s), household members or counted individuals. The being cut off in 17:14 is the covenant member."
+    },
+    {
+      "verse": "Gen.46.25",
+      "token_id": "01VSB",
+      "hebrew": "נֶ֥פֶשׁ",
+      "lemma": "5315",
+      "morphology": "HNcbsa",
+      "contextual_group": "persons",
+      "rationale": "Person(s), household members or counted individuals. The being cut off in 17:14 is the covenant member."
+    },
+    {
+      "verse": "Gen.46.26",
+      "token_id": "01Hdc",
+      "hebrew": "הַ֠נֶּפֶשׁ",
+      "lemma": "d/5315",
+      "morphology": "HTd/Ncbsa",
+      "contextual_group": "persons",
+      "rationale": "Person(s), household members or counted individuals. The being cut off in 17:14 is the covenant member."
+    },
+    {
+      "verse": "Gen.46.26",
+      "token_id": "01KnM",
+      "hebrew": "נֶ֖פֶשׁ",
+      "lemma": "5315",
+      "morphology": "HNcbsa",
+      "contextual_group": "persons",
+      "rationale": "Person(s), household members or counted individuals. The being cut off in 17:14 is the covenant member."
+    },
+    {
+      "verse": "Gen.46.27",
+      "token_id": "01cBJ",
+      "hebrew": "נֶ֣פֶשׁ",
+      "lemma": "5315",
+      "morphology": "HNcbsa",
+      "contextual_group": "persons",
+      "rationale": "Person(s), household members or counted individuals. The being cut off in 17:14 is the covenant member."
+    },
+    {
+      "verse": "Gen.46.27",
+      "token_id": "011NJ",
+      "hebrew": "הַנֶּ֧פֶשׁ",
+      "lemma": "d/5315",
+      "morphology": "HTd/Ncbsa",
+      "contextual_group": "persons",
+      "rationale": "Person(s), household members or counted individuals. The being cut off in 17:14 is the covenant member."
+    },
+    {
+      "verse": "Gen.49.6",
+      "token_id": "012Dh",
+      "hebrew": "נַפְשִׁ֔י",
+      "lemma": "5315",
+      "morphology": "HNcbsc/Sp1cs",
+      "contextual_group": "will_affection_self",
+      "rationale": "Willingness, self acting, attachment, distress, life bound to life or personal participation; distinguish local idioms, not one automatic gloss."
+    }
+  ],
+  "result_clause_tokens": [
+    {
+      "id": "01ZtS",
+      "raw": "וַֽ/יְהִ֥י",
+      "display": "וַֽיְהִ֥י",
+      "lemma": "c/1961",
+      "morph": "HC/Vqw3ms"
+    },
+    {
+      "id": "01gMU",
+      "raw": "הָֽ/אָדָ֖ם",
+      "display": "הָֽאָדָ֖ם",
+      "lemma": "d/120",
+      "morph": "HTd/Ncmsa"
+    },
+    {
+      "id": "01nWb",
+      "raw": "לְ/נֶ֥פֶשׁ",
+      "display": "לְנֶ֥פֶשׁ",
+      "lemma": "l/5315",
+      "morph": "HR/Ncbsa"
+    },
+    {
+      "id": "01GXk",
+      "raw": "חַיָּֽה",
+      "display": "חַיָּֽה",
+      "lemma": "2416 a",
+      "morph": "HAafsa"
+    }
+  ],
+  "candidate_sha256": "4169a07a29fa88d77d87ae62cc794aa302ae556496297c4b8fe3a47c91c3552e",
+  "greek_witness_files": [
+    {
+      "path": "sources/greek/swete-nephesh.tsv",
+      "sha256": "3a07608ee379a8d16fb7eba9338ddd5618c5f0f0370f4df0c2b6c892494a93c8"
+    },
+    {
+      "path": "sources/greek/nestle1904-1cor15.tsv",
+      "sha256": "0faeea8579c5878679d35bccd6c9c233acf14d9a04b97873c387a481086e1a12"
+    }
+  ],
+  "reception": {
+    "source": "Gen.2.7",
+    "comparison": "1Cor.15.45",
+    "relationship": "explicit adapted quotation; last-Adam clause is Paul's further argument"
+  },
+  "constraints": [
+    "Keep the becoming construction and shared living-being category; no added giving of an immortal entity.",
+    "Distinguish breath of life, living being, dust, life, blood and spirit; cross-language equivalents are contextual.",
+    "For later uses preserve supported senses and test counterexamples, not a mechanically uniform English word."
+  ],
+  "falsifiers": [
+    "A materially different source reading or syntactic analysis with evidence",
+    "A demonstrable context where this candidate excludes meaning required by the source"
+  ],
+  "open_tests": [
+    "Full variant collation",
+    "Independent review of each sense classification",
+    "Gen 35:18 life departure; 1 Kgs 17:21–22 return; Ezek 18:4; Matt 10:28; 1 Cor 15:42–49",
+    "Test death warning, return to dust, loss of tree access, resurrection relationships; do not infer a complete metaphysics from a lexical pair."
+  ]
+}
