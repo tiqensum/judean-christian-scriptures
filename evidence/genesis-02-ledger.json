@@ -1,0 +1,1272 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "verse": "Gen.2.1",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01NLD",
+        "01GUh",
+        "015aF",
+        "01taY",
+        "01EZz"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "e914d0ce259a0056950fdc5ab7e2a964acef9a42e1b5d6f0da3b650a24442e60",
+      "candidate": "And the heavens and the earth were completed, and all their array.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "The plural passive verb includes heavens, earth and their host; array does not presuppose a celestial personification.",
+        "alternatives": [
+          "all their host",
+          "all their multitude"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.2.2",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01Hnw",
+        "01pXi",
+        "01Nq4",
+        "01rZH",
+        "01GtT",
+        "01kwz",
+        "01tc4",
+        "01CMD",
+        "015eq",
+        "01Cj2",
+        "01Ttm",
+        "016Vi",
+        "01V8W",
+        "01zg2"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "58578c6482c063c979f7a424d3427cabb9b084c3d09eca49fa93466ba595fa78",
+      "candidate": "And on the seventh day God completed his work that he had done, and on the seventh day he ceased from all his work that he had done.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Preserve the two occurrences of seventh day in this source. Shabat can indicate ceasing; do not infer exhaustion. Other textual witnesses must be collated before deciding variant treatment.",
+        "alternatives": [
+          "rested from all his work"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.2.3",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01gXh",
+        "013iR",
+        "01RoG",
+        "01jP7",
+        "01vCn",
+        "01jv3",
+        "01ggL",
+        "01MVq",
+        "01g1y",
+        "01CBH",
+        "013t6",
+        "01g33",
+        "01LDn",
+        "013jG",
+        "01WDP",
+        "01eeF"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "690ccc499e404f1e4f046425b0dcb878746791467f315c4bdc59de80396e0985",
+      "candidate": "And God blessed the seventh day and made it holy, because on it he ceased from all his work that God had created to do.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "The final infinitive la'asot is syntactically awkward in English; preserve the aspect of making/doing without silently replacing it.",
+        "alternatives": [
+          "all his work which God had created by making",
+          "all his work that God had created and made"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.2.4",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01idA",
+        "01Z4D",
+        "01VMC",
+        "01K8W",
+        "016RX",
+        "01bYm",
+        "01M7H",
+        "01gcK",
+        "01p7s",
+        "01ZBR",
+        "01ACh"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "fa71f1097d8d858cb296d2d4c512a7cde2d497fce35fa62ff8b36b5f0d639f71",
+      "candidate": "These are the accounts of the origins of the heavens and the earth when they were created, in the day YHWH God made earth and heavens.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Toledot recurs as a structural heading. Whether the latter clause introduces 2:5 onward needs discourse analysis; original word order reverses earth/heavens. YHWH is a transliteration, not a claim about pronunciation.",
+        "alternatives": [
+          "These are the generations of the heavens and the earth",
+          "This is the account of the heavens and the earth"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.2.5",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01mnL",
+        "0189r",
+        "01GmF",
+        "01fcv",
+        "01knb",
+        "01Qpj",
+        "01MDS",
+        "01YBx",
+        "01kMZ",
+        "01uqC",
+        "01VY5",
+        "01WJY",
+        "01brh",
+        "01w1U",
+        "01aqT",
+        "01zXi",
+        "01H8a",
+        "01Sjh",
+        "01oYp",
+        "01Pht",
+        "01idy",
+        "01PU6",
+        "01FCP"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "45008af51c45a26b95a8dff75bbe4f1b002bb0d09fb08b59342ac271ecf06819",
+      "candidate": "Now no shrub of the field was yet in the earth, and no plant of the field had yet sprouted, because YHWH God had not sent rain upon the earth, and there was no human to work the ground.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Field qualifiers matter; do not generalize to all vegetation. Earth/ground distinctions should be compared with 2:7, 3:17. Determine how 2:4–6 function together.",
+        "alternatives": [
+          "no human to cultivate the soil"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.2.6",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01YuY",
+        "018Js",
+        "01FyK",
+        "01XjR",
+        "01jaD",
+        "01W7V",
+        "01U2Y",
+        "018na",
+        "01sgw"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "56b23ab12a8dfe55781c5566efab85f5588de7cc1b5db92f29b8a13f288c2215",
+      "candidate": "But a flow would rise from the earth and water the whole surface of the ground.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "The rare word ed is uncertain; flow is a provisional non-specific rendering. The verb form permits discussion of habitual/background action.",
+        "alternatives": [
+          "a mist would rise",
+          "a stream would rise"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.2.7",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01MDX",
+        "01pPp",
+        "01ieN",
+        "01Csj",
+        "01rHn",
+        "01ViB",
+        "01CFo",
+        "015Ja",
+        "01UXS",
+        "01YQ8",
+        "01Abd",
+        "012UV",
+        "01ZtS",
+        "01gMU",
+        "01nWb",
+        "01GXk"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "4169a07a29fa88d77d87ae62cc794aa302ae556496297c4b8fe3a47c91c3552e",
+      "candidate": "And YHWH God formed the human, dust from the ground, and breathed into his nostrils the breath of life; and the human became a living being.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Preserve the distinction ha-adam/adamah (human/ground) and their sound relationship in a note. Nishmat chayyim is breath of life. Nephesh chayyah is also used of creatures in 1:20,24 and 2:19; grammar says the human became a living being, not that a separate entity was inserted. No metaphysical conclusion is added.",
+        "alternatives": [
+          "the human became a living creature"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.2.8",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01TZa",
+        "015qp",
+        "01uHZ",
+        "01pAL",
+        "01hSr",
+        "01ZMk",
+        "01irW",
+        "01x72",
+        "01FYV",
+        "01Uoo",
+        "01sC3",
+        "014CS"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "6dce7491da506d694a225e09b66aac178e085bab975b04c4f19f5ddbbe91f3f9",
+      "candidate": "And YHWH God planted a garden in Eden, to the east, and placed there the human whom he had formed.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Miqqedem can have spatial or temporal force; investigate what the reference point is rather than supplying a location not present.",
+        "alternatives": [
+          "eastward",
+          "in ancient times"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.2.9",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "016n2",
+        "01HqY",
+        "01BFZ",
+        "01shy",
+        "01nzj",
+        "01vpT",
+        "013Sx",
+        "01qVv",
+        "01Kov",
+        "01HNy",
+        "01Ta6",
+        "01ER2",
+        "01yP1",
+        "01w4T",
+        "01Cyx",
+        "01qTT",
+        "01m55",
+        "01AF1",
+        "015ED"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "36db9255af0eedfeed66903611e28d85d0ba80d9fc982bdc7c86cc4429e7c36f",
+      "candidate": "And YHWH God made every tree grow from the ground, desirable in appearance and good for food, and the tree of life in the midst of the garden, and the tree of the knowledge of good and evil.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Retain the distinct tree designations and repeated and. The meanings of good/evil and knowledge need contextual inquiry, not theological paraphrase.",
+        "alternatives": [
+          "knowledge of good and bad"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.2.10",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01zCS",
+        "01LsC",
+        "01B4x",
+        "01JB6",
+        "01LzS",
+        "0183E",
+        "01hQD",
+        "01LZD",
+        "016bH",
+        "01Ekx",
+        "01PG7"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "1da8c8050e221e88de78c00ee398fdccf64c3cc076e24b98490db6bc1bb3e7c1",
+      "candidate": "And a river went out from Eden to water the garden; and from there it divided and became four heads.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Heads is an image that may mean branches, headwaters or starting points; retain the geography's uncertainty.",
+        "alternatives": [
+          "four branches",
+          "four headwaters"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.2.11",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01EL8",
+        "01ufm",
+        "01XSi",
+        "01ELV",
+        "01Y6w",
+        "01qLR",
+        "01vfq",
+        "01Qsx",
+        "018KZ",
+        "01GXq",
+        "01iCi",
+        "01vwH"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "8938b323f66d72fb72378ee0aec30f5f38603291533b1ffd20cf8af33f9a3782",
+      "candidate": "The name of the first is Pishon; it is the one that goes around all the land of Havilah, where there is gold.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "No modern geographical identification inserted.",
+        "alternatives": [
+          "the river that winds through the whole land"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.2.12",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01dbM",
+        "01Dqb",
+        "01kCD",
+        "01XgW",
+        "016PV",
+        "01qGs",
+        "01w7p",
+        "01k7H"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "058a5c0083ba637edc7ec33d772a0ec910a49db0094f7215d1415332a2eaa300",
+      "candidate": "And the gold of that land is good; bdellium and the shoham stone are there.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Material identifications are uncertain; preserve shoham as transliteration rather than selecting a specific gemstone without evidence. Bdellium is a provisional traditional identification.",
+        "alternatives": [
+          "the onyx stone",
+          "the bdellach and shoham stone"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.2.13",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01r6F",
+        "01Ugz",
+        "01Mjg",
+        "01mdR",
+        "01eWA",
+        "01CqN",
+        "01Cpt",
+        "01aSi",
+        "017VU",
+        "01eK3"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "36bc04751afd1ca01f56a1145f56f693da593dd360320effeba12164eac572a1",
+      "candidate": "And the name of the second river is Gihon; it is the one that goes around all the land of Cush.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Cush is retained as an ancient place-name without equating it to a modern state.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.2.14",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01c63",
+        "01TuL",
+        "01emQ",
+        "01uf4",
+        "01jQv",
+        "01ME1",
+        "01ht4",
+        "013Yo",
+        "01pYb",
+        "01g5u",
+        "01w6U",
+        "01ifL"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "4bcfab29543a553ab5c1a5b76da3087b8fcd36e18deb7d0f31590149eef8e25b",
+      "candidate": "And the name of the third river is Hiddekel; it is the one that goes east of Asshur. And the fourth river is Perat.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Preserve source names; common geographic identifications are Tigris and Euphrates but their relation to the narrative geography requires separate analysis. Qidmat is spatially ambiguous.",
+        "alternatives": [
+          "the Tigris",
+          "the Euphrates",
+          "in front of Asshur"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.2.15",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01LZU",
+        "01yHT",
+        "019Dq",
+        "017Vg",
+        "013LR",
+        "01vdQ",
+        "01zAa",
+        "01HK3",
+        "01sCi",
+        "01S3d"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "4585532a22c7f1bed39a0f8f099a22ceaa0b7744b40797a6c05060e3caab79d7",
+      "candidate": "And YHWH God took the human and settled him in the garden of Eden to work it and to keep it.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Abad/shamar can carry other senses such as serve/guard; candidate follows immediate context. Feminine object suffixes do not transparently match the masculine noun garden; assess referent, potentially ground.",
+        "alternatives": [
+          "to cultivate it and guard it",
+          "to serve it and watch over it"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.2.16",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01RFe",
+        "01PfQ",
+        "01AwN",
+        "01khc",
+        "01kYA",
+        "01u6F",
+        "01PYJ",
+        "011Za",
+        "01gam",
+        "01un5",
+        "01WSe"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "ed71e1a50827c2bf8a6ea1b4c73975d5e2d24ad92b49abd9759445c7446942c4",
+      "candidate": "And YHWH God commanded the human, saying, ‘From every tree of the garden you may indeed eat.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "The Hebrew infinitive absolute plus finite verb gives emphasis, which is reflected by indeed. The English modal follows permission in context.",
+        "alternatives": [
+          "you may freely eat"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.2.17",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01AFs",
+        "01aJe",
+        "01g2t",
+        "018HV",
+        "01j8W",
+        "01h73",
+        "019Yh",
+        "01SkM",
+        "01yXK",
+        "01hDf",
+        "01PuA",
+        "01myi",
+        "01YLn"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "ae9a8b4b1d2c1c2ad8dff17ecbfae8909a51e52adafd083b4a6d06dba44cd49f",
+      "candidate": "‘But from the tree of the knowledge of good and evil you shall not eat, for in the day you eat from it you shall surely die.’",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Mot tamut is an infinitive absolute plus finite verb; emphasis is not itself evidence of a particular death mechanism or precise time interval. Compare the language of 3:4 and 3:19.",
+        "alternatives": [
+          "you shall certainly die",
+          "when you eat from it, you shall die"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.2.18",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01AXU",
+        "01reD",
+        "01VFM",
+        "01SGf",
+        "019jX",
+        "016t4",
+        "01Yu7",
+        "01vL9",
+        "01G2d",
+        "01xY3",
+        "01Zmd",
+        "01Wyn"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "5d9dd092d40128e34f790b803364f2b36e563b757c0c0260cfbdc39257b56da0",
+      "candidate": "And YHWH God said, ‘It is not good for the human to be alone; I will make for him a help corresponding to him.’",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Ezer is help, including in other contexts help from God, so the noun is not inherently subordinate. Kenegdo expresses correspondence/opposition; the precise relation is under review.",
+        "alternatives": [
+          "a helper matching him",
+          "a help facing him"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.2.19",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01njg",
+        "01L6G",
+        "01EDP",
+        "01QUP",
+        "01fv8",
+        "012SX",
+        "01pwZ",
+        "01KKJ",
+        "01U9v",
+        "013V4",
+        "01gJ1",
+        "01rWk",
+        "016gQ",
+        "01mSF",
+        "01awX",
+        "01wik",
+        "01CVM",
+        "01gbT",
+        "01wMq",
+        "012GY",
+        "01Doj",
+        "01m3h",
+        "01Djb",
+        "01F5r",
+        "01V4p",
+        "01HsZ",
+        "01DgA",
+        "01QCa"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "9c12531385bc556d8ac6f490227a34a4a1464cd07830bb2e70e1121ba220b499",
+      "candidate": "And YHWH God formed from the ground every wild animal of the field and every flying creature of the heavens, and brought them to the human to see what he would call each one; and whatever the human called a living being, that was its name.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "The narrative verb may be interpreted relative to the preceding context; do not harmonize chronology by silently imposing pluperfect. Nephesh chayyah again includes animals.",
+        "alternatives": [
+          "had formed",
+          "living creature"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.2.20",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01nps",
+        "01oA2",
+        "01CYW",
+        "01TDs",
+        "01fhx",
+        "01JPp",
+        "01dWm",
+        "01BYg",
+        "019by",
+        "01VRt",
+        "01CPS",
+        "01fiV",
+        "01vAa",
+        "018Na",
+        "01RZN"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "bb606428beb1e2e8975a5f7d2cb279ac8ec8b7c696b25f6703f725be1c67e092",
+      "candidate": "And the human called names for all the livestock and for the flying creatures of the heavens and for every wild animal of the field, but for Adam he found no help corresponding to him.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "The unarticulated adam here may be a personal name or a human referent; the verb has an implicit subject. Avoid assigning the subject beyond what syntax requires.",
+        "alternatives": [
+          "but for the human no corresponding help was found",
+          "but he found no help corresponding to himself"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.2.21",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01krV",
+        "01sQy",
+        "01asy",
+        "01rxG",
+        "016fj",
+        "01oGi",
+        "01PrG",
+        "01Ao4",
+        "01fjK",
+        "01Dwm",
+        "0131Z",
+        "01nRw",
+        "01qjY"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "00ac38cc5520497347bc7eee78701a2662abce1ccd98cc47af529a7524f609eb",
+      "candidate": "And YHWH God caused a deep sleep to fall upon the human, and he slept; and he took one of his sides and closed up flesh in its place.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Tsela can denote a side, rib or architectural side; context and the body's anatomy require investigation. The Hebrew leaves the size of the part unspecified.",
+        "alternatives": [
+          "one of his ribs",
+          "one of his side parts"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.2.22",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "012oH",
+        "01H3W",
+        "01wQL",
+        "014LW",
+        "01q4j",
+        "01Jdu",
+        "01cgg",
+        "01x5W",
+        "01s3h",
+        "01ymv",
+        "0162T",
+        "01NmZ",
+        "01RD4"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "733017bb80303228994470fac67d267c84897a8b7c89eba63bb77e29a889ab50",
+      "candidate": "And YHWH God built the side that he had taken from the human into a woman, and brought her to the human.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Preserve the verb built and the term selected in 2:21. Do not smooth away the distinct verb from formed in 2:7,19.",
+        "alternatives": [
+          "built the rib into a woman"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.2.23",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01Xjv",
+        "01WVH",
+        "01WMK",
+        "01ctU",
+        "01CmP",
+        "01LY2",
+        "01k7w",
+        "01JFy",
+        "01Amf",
+        "01i9m",
+        "01FCo",
+        "01wNS",
+        "01XPV",
+        "01K9E",
+        "01sNR"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "637a4cf745be40e822b247c3b8a20ec3aca8788859ad644e2c56a3e62ffa1573",
+      "candidate": "And the human said, ‘This one, this time, is bone from my bones and flesh from my flesh. This one shall be called woman, because from man this one was taken.’",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Ishshah/ish is explicit wordplay. The English woman/man provides partial correspondence, not an etymological proof of the Hebrew terms.",
+        "alternatives": [
+          "this at last is bone of my bones"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.2.24",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01pww",
+        "01d1k",
+        "01Gpp",
+        "01T85",
+        "01E2x",
+        "01vUM",
+        "01pMW",
+        "01fiZ",
+        "01FQf",
+        "01Gbx",
+        "01H82",
+        "01XaZ",
+        "01RGz"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "43701b54a9753ea2e711850bba77cad16713b78dca5be690b46cd9bfbaa75495",
+      "candidate": "Therefore a man leaves his father and his mother and clings to his wife, and they become one flesh.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "The singular/future-form verbs can support a general statement. Flesh is retained rather than expanded into a doctrinal or legal conclusion.",
+        "alternatives": [
+          "will leave",
+          "holds fast to his wife"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.2.25",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01tQ1",
+        "01oSR",
+        "01rUR",
+        "01NME",
+        "01eQs",
+        "01fE2",
+        "01rio"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "3093d6342b419f7c9606f92338f82f13945e6bdc3f70d02e778dbe3a0e6cf357",
+      "candidate": "And both were naked, the human and his wife, and they were not ashamed.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "The adjective arummim sounds like arum in 3:1; mark the narrative wordplay without collapsing distinct senses.",
+        "alternatives": [
+          "they felt no shame"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    }
+  ]
+}

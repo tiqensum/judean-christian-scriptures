@@ -41,8 +41,14 @@ def ingest():
     print(json.dumps(stats))
     return c
 
-def make_ledger(c):
-    drafts=read("translation/genesis-01.json")["verses"]
+def chapter_paths():
+    return sorted((ROOT/"translation").glob("genesis-*.json"))
+def drafts_for(chapter):
+    return read(f"translation/genesis-{chapter:02d}.json")["verses"]
+def ledger_path(chapter):
+    return f"evidence/genesis-{chapter:02d}-ledger.json"
+def make_ledger(c, chapter):
+    drafts=drafts_for(chapter)
     records=[]
     for ref,rendering,note,alts in drafts:
         v=c[ref]
@@ -57,28 +63,33 @@ def make_ledger(c):
             "repair":{"state":"not yet performed","history":[]},
             "verify":{"state":"blocked","independent_human_review":None,"variant_review":None,"approval":None}
         })
-    write("evidence/genesis-01-ledger.json",{"schema_version":1,"records":records})
+    write(ledger_path(chapter),{"schema_version":1,"records":records})
     return records
 
 def validate(c=None):
     c=c or corpus()
-    drafts=read("translation/genesis-01.json")["verses"]
-    records=read("evidence/genesis-01-ledger.json")["records"]
-    required=[f"Gen.1.{i}" for i in range(1,32)]
-    assert [v[0] for v in drafts]==required, "missing/duplicate/out-of-order chapter-one drafts"
-    assert [r["verse"] for r in records]==required, "missing/duplicate ledger rows"
-    for d,r in zip(drafts,records):
-        ref, candidate, note, alts=d
-        assert c[ref]["source_blob_sha1"]==r["source_blob_sha1"]
-        assert c[ref]["source_id"]==r["source_id"]
-        assert [t["id"] for t in c[ref]["tokens"]]==r["source_token_ids"]
-        assert candidate==r["candidate"] and digest(candidate)==r["candidate_sha256"]
-        assert r["model"]["hypothesis"]==note and r["model"]["alternatives"]==alts
-        assert r["model"]["status"] in {"draft","linguistic_review","variant_review","approved"}
-        assert r["probe"]["tests"] and r["repair"]["history"] is not None
-        assert r["verify"]["state"] in {"blocked","pending","verified"}
-    print(f"Validated {len(records)} draft records; {len(c)} source verses; not a scholarly approval.")
-    return records
+    chapters=[read(p.relative_to(ROOT))["chapter"] for p in chapter_paths()]
+    assert chapters and chapters==list(range(1,max(chapters)+1)), "chapters must be contiguous and unique"
+    all_records=[]
+    for chapter in chapters:
+        drafts=drafts_for(chapter)
+        records=read(ledger_path(chapter))["records"]
+        required=[ref for ref in c if ref.startswith(f"Gen.{chapter}.")]
+        assert [v[0] for v in drafts]==required, f"missing/duplicate/out-of-order chapter {chapter} drafts"
+        assert [r["verse"] for r in records]==required, f"missing/duplicate ledger chapter {chapter}"
+        for d,r in zip(drafts,records):
+            ref, candidate, note, alts=d
+            assert c[ref]["source_blob_sha1"]==r["source_blob_sha1"]
+            assert c[ref]["source_id"]==r["source_id"]
+            assert [t["id"] for t in c[ref]["tokens"]]==r["source_token_ids"]
+            assert candidate==r["candidate"] and digest(candidate)==r["candidate_sha256"]
+            assert r["model"]["hypothesis"]==note and r["model"]["alternatives"]==alts
+            assert r["model"]["status"] in {"draft","linguistic_review","variant_review","approved"}
+            assert r["probe"]["tests"] and r["repair"]["history"] is not None
+            assert r["verify"]["state"] in {"blocked","pending","verified"}
+        all_records.extend(records)
+    print(f"Validated {len(all_records)} draft records across {len(chapters)} chapters; {len(c)} source verses; not a scholarly approval.")
+    return all_records
 
 def release_errors(records):
     errors=[]
@@ -99,7 +110,12 @@ def render():
     c=corpus(); records=validate(c)
     esc=lambda s:html.escape(str(s))
     blocks=[]
+    previous_chapter=None
     for r in records:
+        chapter=r["verse"].split(".")[1]
+        if chapter!=previous_chapter:
+            blocks.append(f'<h1 class="chapter" id="chapter-{chapter}">Genesis {chapter}</h1>')
+            previous_chapter=chapter
         v=c[r["verse"]]
         words=" ".join(f'<span class="token" title="{esc(t["lemma"])} / {esc(t["morph"])}">{esc(t["display"])}</span>' for t in v["tokens"])
         details="".join(f'<tr><td dir="rtl">{esc(t["display"])}</td><td>{esc(t["id"])}</td><td>{esc(t["lemma"])}</td><td>{esc(t["morph"])}</td></tr>' for t in v["tokens"])
@@ -107,8 +123,8 @@ def render():
         alt_html=f"<ul>{alts}</ul>" if alts else ""
         blocks.append(f'<article id="{r["verse"]}"><h2>{r["verse"].replace("Gen.","Genesis ").replace(".",":")} <small>Draft · unreviewed</small></h2><div class="he" dir="rtl" lang="he">{words}</div><p class="en">{esc(r["candidate"])}</p><details><summary>Evidence, morphology and open questions</summary><p>{esc(r["model"]["hypothesis"])}</p>{alt_html}<p>Verse-level anchor only; no English word alignment. Source notes: {v["source_note_count"]}. Manuscript collation and human review pending.</p><table><thead><tr><th>Hebrew</th><th>Token ID</th><th>Lemma code</th><th>Morphology code</th></tr></thead><tbody>{details}</tbody></table></details></article>')
     content='''<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Judean Christian Scriptures — Genesis</title><style>
-    :root{color-scheme:light;--ink:#20252a;--muted:#535d62;--paper:#faf8f1;--rule:#dedbd3;--accent:#345c59}*{box-sizing:border-box}body{background:var(--paper);color:var(--ink);font-family:system-ui,sans-serif;margin:0}main{max-width:850px;margin:auto;padding:36px 22px}header{border-bottom:2px solid var(--accent);padding-bottom:20px}h1{font:2.6rem Georgia,serif;margin:.3em 0}.lede,p{line-height:1.55}.tag{font-weight:700;color:var(--accent)}h2{font-size:1.15rem;display:flex;gap:12px;align-items:baseline}small{font-weight:400;color:var(--muted)}article{border-bottom:1px solid var(--rule);padding:15px 0 22px}.he{font-family:Georgia,"Times New Roman",serif;font-size:1.8rem;line-height:2;text-align:right}.token{white-space:nowrap}.en{font:1.22rem/1.5 Georgia,serif}summary{cursor:pointer;color:var(--accent);font-weight:650}table{width:100%;border-collapse:collapse;font-size:.85rem;overflow-wrap:anywhere}td,th{border-top:1px solid var(--rule);padding:6px;text-align:left}footer{font-size:.85rem;color:var(--muted);margin-top:30px}a{color:var(--accent)}details{padding:5px 0}header nav{display:flex;gap:8px;flex-wrap:wrap}nav a{padding:3px 7px;border:1px solid var(--rule);text-decoration:none;border-radius:4px}
-    </style><main><header><div class="tag">TIQEN · OPEN SCRIPTURE</div><h1>Genesis 1</h1><p class="lede">First-pass Hebrew translation candidates. All 31 verses remain unapproved; this preview is not a published Bible edition.</p><nav>'''+ " ".join(f'<a href="#Gen.1.{i}">{i}</a>' for i in range(1,32))+'''</nav></header>'''+ "\n".join(blocks)+'''<footer>Hebrew source and morphological data: Original work of the Open Scriptures Hebrew Bible available at <a href="https://github.com/openscriptures/morphhb">https://github.com/openscriptures/morphhb</a>. WLC public domain; OSHB annotations CC BY 4.0; original draft CC BY 4.0. Source words are grouped by verse; this is not a word-to-word English interlinear.</footer></main></html>'''
+    :root{color-scheme:light;--ink:#20252a;--muted:#535d62;--paper:#faf8f1;--rule:#dedbd3;--accent:#345c59}*{box-sizing:border-box}body{background:var(--paper);color:var(--ink);font-family:system-ui,sans-serif;margin:0}main{max-width:850px;margin:auto;padding:36px 22px}header{border-bottom:2px solid var(--accent);padding-bottom:20px}h1{font:2.6rem Georgia,serif;margin:.3em 0}.lede,p{line-height:1.55}.tag{font-weight:700;color:var(--accent)}h2{font-size:1.15rem;display:flex;gap:12px;align-items:baseline}small{font-weight:400;color:var(--muted)}.chapter{margin-top:40px;padding-bottom:9px;border-bottom:1px solid var(--accent)}article{border-bottom:1px solid var(--rule);padding:15px 0 22px}.he{font-family:Georgia,"Times New Roman",serif;font-size:1.8rem;line-height:2;text-align:right}.token{white-space:nowrap}.en{font:1.22rem/1.5 Georgia,serif}summary{cursor:pointer;color:var(--accent);font-weight:650}table{width:100%;border-collapse:collapse;font-size:.85rem;overflow-wrap:anywhere}td,th{border-top:1px solid var(--rule);padding:6px;text-align:left}footer{font-size:.85rem;color:var(--muted);margin-top:30px}a{color:var(--accent)}details{padding:5px 0}header nav{display:flex;gap:8px;flex-wrap:wrap}nav a{padding:3px 7px;border:1px solid var(--rule);text-decoration:none;border-radius:4px}
+    </style><main><header><div class="tag">TIQEN · OPEN SCRIPTURE</div><h1>Genesis — working draft</h1><p class="lede">First-pass Hebrew translation candidates. All displayed verses remain unapproved; this preview is not a published Bible edition.</p><nav>'''+ " ".join(f'<a href="#chapter-{i}">Chapter {i}</a>' for i in sorted({int(r["verse"].split(".")[1]) for r in records}))+'''</nav></header>'''+ "\n".join(blocks)+'''<footer>Hebrew source and morphological data: Original work of the Open Scriptures Hebrew Bible available at <a href="https://github.com/openscriptures/morphhb">https://github.com/openscriptures/morphhb</a>. WLC public domain; OSHB annotations CC BY 4.0; original draft CC BY 4.0. Source words are grouped by verse; this is not a word-to-word English interlinear.</footer></main></html>'''
     (ROOT/"genesis-pilot.html").write_text(content,encoding="utf-8")
     print("Rendered genesis-pilot.html")
 
@@ -116,9 +132,14 @@ def main():
     p=argparse.ArgumentParser();p.add_argument("command",choices=["ingest","bootstrap-ledger","validate","render","release-check"]);a=p.parse_args()
     if a.command=="ingest": ingest()
     elif a.command=="bootstrap-ledger":
-        target=ROOT/"evidence/genesis-01-ledger.json"
-        if target.exists(): p.error("ledger already exists; update via reviewed revision rather than overwrite")
-        make_ledger(corpus())
+        c=corpus()
+        created=0
+        for path in chapter_paths():
+            chapter=read(path.relative_to(ROOT))["chapter"]
+            if (ROOT/ledger_path(chapter)).exists():
+                continue
+            make_ledger(c, chapter);created+=1
+        if not created: p.error("all ledgers already exist; update via reviewed revision rather than overwrite")
     elif a.command=="validate": validate()
     elif a.command=="render": render()
     elif a.command=="release-check":
