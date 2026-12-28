@@ -1,0 +1,1525 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "verse": "Gen.11.1",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01BBL",
+        "01JW8",
+        "01uiW",
+        "01dve",
+        "01xj3",
+        "0142S",
+        "01rNq"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "9f23f548b36ccc344fad079c4623544bd5d5d6395deaa2735bb5e9ae4003a7a9",
+      "candidate": "Now all the earth had one language and the same words.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Literally one lip and common/one words. Compare the distinct languages in 10:5,20,31; the order of narration does not decide historical sequence.",
+        "alternatives": [
+          "one lip and one set of words"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.11.2",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01iqd",
+        "01QZU",
+        "01Fnj",
+        "01F7f",
+        "01aPG",
+        "01k2V",
+        "01fyM",
+        "01LMG",
+        "013Ju"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "0b01feba0b9dc95e2f6d4e225011650372f95ef94eb09da8fc85423a29c95c7a",
+      "candidate": "And it happened as they traveled from the east that they found a plain in the land of Shinar and settled there.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Miqqedem can express direction from the east or eastward; compare Gen 2:8 and 13:11.",
+        "alternatives": [
+          "as they traveled eastward"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.11.3",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "013rQ",
+        "01DaL",
+        "01Y6J",
+        "01pyb",
+        "01wLg",
+        "01cAP",
+        "01cSt",
+        "01D4i",
+        "01qRk",
+        "01n62",
+        "01jjF",
+        "01ygr",
+        "01qTN",
+        "01Wwg",
+        "01eyj",
+        "01JBd",
+        "01CYn"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "d6ef1445fc046ee03e2dc8136a512ace60c19f493ed860e07f706c02e24d6d8e",
+      "candidate": "They said to one another, “Come, let us make bricks and burn them thoroughly.” Brick served them for stone, and bitumen served them for mortar.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Retain the emphatic verbal constructions and contrast of building materials; Hebrew sound-play links brickmaking and bricks, bitumen and mortar.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.11.4",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01fze",
+        "01bKv",
+        "01MUZ",
+        "01W4g",
+        "01Dz4",
+        "017Fu",
+        "016Dy",
+        "01Zik",
+        "01G5G",
+        "017C8",
+        "01KjQ",
+        "01wVX",
+        "01FD2",
+        "01wMc",
+        "01srH",
+        "01Fvm",
+        "01wn4"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "32460e3582dbf92a16f4b4a8f015b5ba5143470946e63ef83c135c076db66eb0",
+      "candidate": "And they said, “Come, let us build ourselves a city and a tower with its top in the heavens, and let us make ourselves a name, lest we be scattered over the face of all the earth.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "The stated aim is making a name and avoiding scattering. Contrast YHWH’s pledge in 12:2; no explicit personal identification with Nimrod.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.11.5",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "011w4",
+        "01cem",
+        "01ngH",
+        "01vGA",
+        "01nx3",
+        "01tVG",
+        "014Qa",
+        "01WJt",
+        "01L5d",
+        "01ZeR",
+        "01hgx"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "3f66b122166e418efeb4b4228c142df8cb1944383e5cc21ee33cb012d5e796b5",
+      "candidate": "And YHWH came down to see the city and the tower that the sons of humanity had built.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Sons of humanity refers to the builders here; the descent of YHWH is narrative wording, not an asserted spatial theory.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.11.6",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01og7",
+        "01egd",
+        "01LrY",
+        "01WQT",
+        "01m63",
+        "01pfS",
+        "013aE",
+        "013rZ",
+        "01Utw",
+        "01fdq",
+        "01sSt",
+        "01o26",
+        "01hex",
+        "01uGG",
+        "012V5",
+        "01UQx",
+        "01rB8",
+        "01SGD",
+        "01YJd"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "b3202d12b093772889da6f09097066b2df8668a6b53fa3a3ccac4d2d284bf878",
+      "candidate": "And YHWH said, “Behold, they are one people, and they all have one language; this is only the beginning of what they do. Now nothing they plan to do will be withheld from them.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "The assertion concerns the collective project and its plans; do not turn it into a timeless assertion of unlimited human capability.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.11.7",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01v6S",
+        "01v1o",
+        "01JVz",
+        "01bm5",
+        "01WDC",
+        "01ZQ7",
+        "01Xbu",
+        "01JZB",
+        "017QY",
+        "01o5y",
+        "01mvb"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "f8db9af0e2b336579dae1736e00613c4975ac07209ffff7015b06ba02e00bc83",
+      "candidate": "Come, let us go down and confuse their language there, so that one will not understand the language of another.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Literally hear the lip of his fellow. Plural speech is preserved without assigning identity to its addressees.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.11.8",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01W2N",
+        "0139a",
+        "012VQ",
+        "01gJa",
+        "01fqt",
+        "01JGt",
+        "01Us4",
+        "01Bwu",
+        "012RT",
+        "01tgM",
+        "01d4t"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "817552408c8fada4b8335e5756767964f7218decb2eba64be0dd3b4e43b0890a",
+      "candidate": "So YHWH scattered them from there over the face of all the earth, and they ceased building the city.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "The narrated outcome is scattering and cessation of city building; no account of the destruction or completion of the tower is supplied.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.11.9",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01jU8",
+        "01raX",
+        "01dm8",
+        "01L5p",
+        "01vru",
+        "01Kbe",
+        "01tHL",
+        "01qZL",
+        "01qwh",
+        "01iMv",
+        "01DuZ",
+        "01fLk",
+        "01ACT",
+        "014RB",
+        "01pid",
+        "01uiv",
+        "01HVX",
+        "01Mk2",
+        "01aoG"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "9420c8bcf6aa5472280f0a09619d5baa69c2362ffd51176af17b5df05b5f9625",
+      "candidate": "Therefore its name was called Babel, because there YHWH confused the language of all the earth, and from there YHWH scattered them over the face of all the earth.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Babel is linked in the narrative to balal, confuse; this is a narrative wordplay, not necessarily the historical etymology of the place-name.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.11.10",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01c8D",
+        "019se",
+        "01rn8",
+        "01nqT",
+        "01wMG",
+        "01MNS",
+        "01Y7c",
+        "01ohk",
+        "01ujT",
+        "01sac",
+        "01URC",
+        "01uyH",
+        "019oK"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "85a5b36421a1f7761a0a4e4dadc3452cb56f6599d0aea6521f8abd572b3f3480",
+      "candidate": "These are the generations of Shem. Shem was 100 years old when he fathered Arpachshad, two years after the flood.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Two years after the flood anchors this specific named birth; do not equate the 100-year age with a universal chronology across editions.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.11.11",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01nuG",
+        "01Uae",
+        "015P4",
+        "01pNa",
+        "01xdk",
+        "01aQh",
+        "016HC",
+        "01Pz9",
+        "01Hq3",
+        "01Rne",
+        "01AFm",
+        "01CqQ"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "5cd4ca4b355d871f474f4660a878370ae538506ce2707172b517392e6ce4dd46",
+      "candidate": "And Shem lived 500 years after fathering Arpachshad, and fathered sons and daughters.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Remaining years distinguish the named birth from the lifespan and other offspring.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.11.12",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "014pF",
+        "01uJp",
+        "01TaS",
+        "01LLF",
+        "01bDy",
+        "01iov",
+        "01sPA",
+        "01CJX"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "4893e8e6fc1b69a029bb4952d941117b259ccebc60376adc746454d24fa2e136",
+      "candidate": "And Arpachshad lived 35 years and fathered Shelah.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Hebrew Arpachshad-to-Shelah link and age; Swete places Cainan between them and gives a distinct age. Preserve this witness.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.11.13",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01ANN",
+        "0195S",
+        "018xm",
+        "01gX2",
+        "01r7E",
+        "01bzy",
+        "01Zd9",
+        "018Dv",
+        "01NTZ",
+        "01775",
+        "01Fmt",
+        "01eCW",
+        "012pa",
+        "01kxp"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "30d6b7f30185a7dc89f969c01766f6c95de1e1c7657c4361850199564c351412",
+      "candidate": "And Arpachshad lived 403 years after fathering Shelah, and fathered sons and daughters.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Hebrew remaining-years report, not a separate statement of an absolute year.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.11.14",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01vnr",
+        "01SfR",
+        "01PA5",
+        "016gb",
+        "01or6",
+        "01Zed",
+        "01u6X"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "5da1a0431cf5aa33cb4958289b03e6707099d9c2d95a1d02e0831db5c8d843dc",
+      "candidate": "And Shelah lived 30 years and fathered Eber.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Hebrew age at the named birth; compare the distinct Old Greek age reports. No absolute calendar date inferred.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.11.15",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01nm9",
+        "013PJ",
+        "015ZM",
+        "01fYy",
+        "01UBS",
+        "011iG",
+        "01ZqA",
+        "01dKb",
+        "01qiR",
+        "01amo",
+        "014Xh",
+        "015e5",
+        "01p9R",
+        "01dTq"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "4d128cfceaeddc917745540a348b28b9d273d2593ed5ffced9c91ca565759541",
+      "candidate": "And Shelah lived 403 years after fathering Eber, and fathered sons and daughters.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Hebrew remaining-years report, not a separate statement of an absolute year.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.11.16",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01wep",
+        "01Uo7",
+        "01Y7e",
+        "01Hgx",
+        "01G3x",
+        "01s67",
+        "01YC8",
+        "01krY"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "e10035ffd87c1e4be0ba79fecb032fdf39deee732c257c235ea1fee9bd000897",
+      "candidate": "And Eber lived 34 years and fathered Peleg.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Hebrew age at the named birth; compare the distinct Old Greek age reports. No absolute calendar date inferred.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.11.17",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01Cym",
+        "01jbf",
+        "01VGV",
+        "01PMB",
+        "01NJt",
+        "01vsz",
+        "01mgi",
+        "01nDb",
+        "01gDS",
+        "01Efv",
+        "01DVj",
+        "01YCE",
+        "01JsT",
+        "014Jj"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "a39883a1dca8666fb9d96121f1a61e623fb8f7b4779c4c4480a50f9803735e15",
+      "candidate": "And Eber lived 430 years after fathering Peleg, and fathered sons and daughters.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Hebrew remaining-years report, not a separate statement of an absolute year.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.11.18",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01FjR",
+        "01h6T",
+        "01wu9",
+        "014Gx",
+        "01Bj7",
+        "01sAN",
+        "01MhW"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "40fd487e9d14fdab14ccbe72b2c170fef7f92a49238c7dadef4faabe31fdc1c4",
+      "candidate": "And Peleg lived 30 years and fathered Reu.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Hebrew age at the named birth; compare the distinct Old Greek age reports. No absolute calendar date inferred.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.11.19",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01b4t",
+        "01KbS",
+        "01ymY",
+        "011iQ",
+        "01zDJ",
+        "01bUs",
+        "01dcV",
+        "01gAL",
+        "01VXy",
+        "01GXL",
+        "01KEX",
+        "01Try",
+        "01d7i"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "1cba8b28bdff2b73967c6c548973d7a9f67a372c8fcecc656fdf9d3ffc2d3d97",
+      "candidate": "And Peleg lived 209 years after fathering Reu, and fathered sons and daughters.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Hebrew remaining-years report, not a separate statement of an absolute year.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.11.20",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01512",
+        "01MzY",
+        "01kXM",
+        "01Hj8",
+        "01zFY",
+        "01Rhm",
+        "01hnf",
+        "01eM1"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "ca973c80c58da99490623aceab9b76427321711ca8bb23e7722d216f950e6af5",
+      "candidate": "And Reu lived 32 years and fathered Serug.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Hebrew age at the named birth; compare the distinct Old Greek age reports. No absolute calendar date inferred.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.11.21",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01hk3",
+        "01W1U",
+        "018Um",
+        "01G4t",
+        "01VzB",
+        "011ou",
+        "01bjQ",
+        "01A2U",
+        "01ZM7",
+        "01jY6",
+        "01XbX",
+        "01jxp",
+        "01ox4"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "a1ac1f604d16ff8e581fcbff631fbe201598c24103fa251c2d0cac7983a4e928",
+      "candidate": "And Reu lived 207 years after fathering Serug, and fathered sons and daughters.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Hebrew remaining-years report, not a separate statement of an absolute year.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.11.22",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01gSB",
+        "01mv8",
+        "01xW5",
+        "01X8c",
+        "01Kyc",
+        "01MpC",
+        "01s71"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "19117fe5ee5a05ad7365ee813c72141de9bc23707a1490f6d1434d17eab86ac7",
+      "candidate": "And Serug lived 30 years and fathered Nahor.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Hebrew age at the named birth; compare the distinct Old Greek age reports. No absolute calendar date inferred.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.11.23",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "0178H",
+        "01BwW",
+        "01xmm",
+        "01QWv",
+        "01onS",
+        "013CX",
+        "01kSN",
+        "01M79",
+        "019PJ",
+        "01psZ",
+        "01jXT"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "24dc3a78b5121dfcaae5d9b458609c48bf496ea9a29e20a511ef5fe968fa5a00",
+      "candidate": "And Serug lived 200 years after fathering Nahor, and fathered sons and daughters.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Hebrew remaining-years report, not a separate statement of an absolute year.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.11.24",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "013i9",
+        "0186G",
+        "019x4",
+        "01FES",
+        "01f4y",
+        "01H8b",
+        "01C81",
+        "01G5J"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "32e0c08a372c194ffd85479c6db7197e448b7f40e9daa7a517f6685138b9150f",
+      "candidate": "And Nahor lived 29 years and fathered Terah.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Hebrew age at the named birth; compare the distinct Old Greek age reports. No absolute calendar date inferred.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.11.25",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "016Fc",
+        "01x3P",
+        "011wp",
+        "01aq2",
+        "01U9g",
+        "01D2c",
+        "01EMa",
+        "01ef3",
+        "01saN",
+        "01U8A",
+        "01Pdw",
+        "01c8h",
+        "01vjE",
+        "01JgM"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "bbe70d5ecb55e99a6ac9d2047b1dbc0bcd6816cb791d11a49d1fab06b43ed373",
+      "candidate": "And Nahor lived 119 years after fathering Terah, and fathered sons and daughters.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Hebrew remaining-years report, not a separate statement of an absolute year.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.11.26",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01Tmi",
+        "01eRQ",
+        "01Ky8",
+        "01Xnm",
+        "01V6c",
+        "0183z",
+        "01gBP",
+        "01PP6",
+        "01rfQ",
+        "011kz",
+        "01qBP"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "d3b01d93f04593af15e39bfd4148eb8ab383601cc47ccc56217b6281d7e910f4",
+      "candidate": "And Terah lived 70 years and fathered Abram, Nahor and Haran.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "A three-son notice does not state that all were born simultaneously or identify which son was born at 70. Compare 12:4 and Acts 7:4.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.11.27",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "012rB",
+        "01Hxg",
+        "019fZ",
+        "01SCH",
+        "01anU",
+        "01DJC",
+        "01u5x",
+        "01YgF",
+        "01p1g",
+        "01g1i",
+        "01Wdi",
+        "01YMa",
+        "01xEe",
+        "01z48",
+        "01fDm"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "c122549a4652fef20cbe41fb4826177bd24c733a80447119eed29f8252e7f53c",
+      "candidate": "And these are the generations of Terah. Terah fathered Abram, Nahor and Haran, and Haran fathered Lot.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "The repeated generation notice gives the household relation of Lot to Abram.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.11.28",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01FEx",
+        "01aSS",
+        "01iAj",
+        "01aWd",
+        "01Vuh",
+        "014nG",
+        "01D7R",
+        "01fw9",
+        "01znQ",
+        "01ZdC"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "18e1af4b44aa7c2bf9ad9bcc7197dc88568fee11225e9e3d7bb40991955f055d",
+      "candidate": "And Haran died in the presence of Terah his father in the land of his birth, in Ur of the Chaldeans.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "The expression “in the presence of” can mean during his father’s lifetime; the name Haran here is a person, distinguish the settlement.",
+        "alternatives": [
+          "Haran died during the lifetime of Terah his father"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.11.29",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "012MP",
+        "01Exz",
+        "013Cy",
+        "01EDb",
+        "01xv7",
+        "01r5Y",
+        "01nEK",
+        "01B86",
+        "01CK1",
+        "01jAF",
+        "01Gr7",
+        "01sWN",
+        "01DbU",
+        "01eDs",
+        "01M1k",
+        "01nt9",
+        "01uo8",
+        "01wi3",
+        "01mK4"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "7e79bfbde058646746cf5c7625a2d89c3ad57adf68b37294ce809987de67775f",
+      "candidate": "And Abram and Nahor took wives for themselves. The name of Abram’s wife was Sarai, and the name of Nahor’s wife was Milcah, daughter of Haran, father of Milcah and father of Iscah.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Preserve the named relationships; the passage does not explicitly identify Sarai with Iscah.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.11.30",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01dSA",
+        "01P8j",
+        "01b9e",
+        "017pd",
+        "01B4V",
+        "01ikF"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "3deb85c51274b3cde63a64781b9229ed531253c009e938064f56d361f8cebe0e",
+      "candidate": "And Sarai was barren; she had no child.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "A specific narrative constraint before the promise of offspring; no cause or duration supplied.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.11.31",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "0166C",
+        "014bg",
+        "01Kgg",
+        "01M2B",
+        "01NU6",
+        "01ukR",
+        "01ojb",
+        "01Ft6",
+        "01fja",
+        "01phB",
+        "01Fww",
+        "01wY4",
+        "0191B",
+        "01qim",
+        "01bDb",
+        "01bJB",
+        "01LbJ",
+        "01pwG",
+        "01pBV",
+        "01mui",
+        "0111H",
+        "01Yer",
+        "01Ua5",
+        "01drz",
+        "01mWC",
+        "01euh",
+        "01iWd",
+        "01tJY",
+        "01wX7"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "6938c91b8f77b491f82bed75f24e4117be8d47baeb5a8bb0d3e2d6559809b0be",
+      "candidate": "And Terah took Abram his son, and Lot son of Haran, his grandson, and Sarai his daughter-in-law, wife of his son Abram. They went out with them from Ur of the Chaldeans to go to the land of Canaan; they came as far as Haran and settled there.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "The Hebrew plural wording “they went out with them” admits difficulty; preserve the stated destination and actual stopping place.",
+        "alternatives": [
+          "They set out together from Ur of the Chaldeans"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.11.32",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01264",
+        "01nWK",
+        "01FhW",
+        "01xwC",
+        "01Gfv",
+        "01pu7",
+        "01NZd",
+        "01SP9",
+        "018M7",
+        "01dJj"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "8021573843452b3dd5eacaba1474b4708883cf07b7a05a646f4ba0196ec9ba33",
+      "candidate": "And the days of Terah were 205 years, and Terah died in Haran.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "This closes Terah’s account; sequence relative to Abram’s departure requires an explicit bridge, not merely the chapter order.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    }
+  ]
+}

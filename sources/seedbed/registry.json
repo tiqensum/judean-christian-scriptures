@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "sources": [
+    {
+      "path": "sources/seedbed/swete-genesis-10-12.tsv",
+      "sha256": "eb232625971291149a7db4b8a6384ee7d9d1161967d032a7de2f0ca645c4cd43",
+      "parent_source_sha256": "2005aab9dd61a6056486a6d36081db849a4eff94104b795fd3c1336f06f082c8",
+      "rows": 84,
+      "edition": "Swete Old Testament in Greek Vol I, 1909",
+      "upstream": "https://github.com/openlxx/openlxx.org/blob/3cdcb910b1574976428fc24c1914f42267411c47/data/sources/swete/01-gen.tsv",
+      "license": "Public-domain edition; CC0 transcription"
+    },
+    {
+      "path": "sources/seedbed/nestle1904-nations-babel.tsv",
+      "sha256": "e4b6f22eaafc60f1a2b314f34499d791ca3eccc683075233805192db8c5244e4",
+      "parent_source_sha256": "e4b6f22eaafc60f1a2b314f34499d791ca3eccc683075233805192db8c5244e4",
+      "rows": 20,
+      "edition": "Nestle 1904",
+      "upstream": "https://github.com/biblicalhumanities/Nestle1904/blob/713f28a3b7d4d66132f5aa809fa223fe79762e5d/morph/Nestle1904.csv",
+      "license": "Public-domain Greek text and transcription; source annotations CC0"
+    }
+  ],
+  "limit": "Exact archived source projections, not independently retrieved or manuscript collated. OSHB Genesis source identical across projects."
+}

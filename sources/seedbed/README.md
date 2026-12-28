@@ -1,0 +1,2 @@
+# Source controls for Genesis 10–12
+Original WLC source and OSHB annotations are pinned in the main sources registry. The 84 Swete Old Greek rows and 20 Nestle 1904 NT rows here are exact retained projections from the prior checksum-verified corpus. The source edition and upstream revision are identified in the adjacent registry; the Greek edition text is public domain and the digital transcriptions are CC0. None of these copies is a new independent witness. The extracts do not amount to full manuscript collation.

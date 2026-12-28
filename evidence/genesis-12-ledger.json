@@ -1,0 +1,986 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "verse": "Gen.12.1",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01edC",
+        "01mRn",
+        "01axV",
+        "01o7u",
+        "01ihd",
+        "01vRG",
+        "01fGs",
+        "015QH",
+        "01R1Q",
+        "01ckh",
+        "01z9U",
+        "01ySc",
+        "01hPW",
+        "01CfY"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "3e32917eec70c804189e102eed9b986c01cfdb0b245c3cf60353f7321a479536",
+      "candidate": "And YHWH said to Abram, “Go from your land, from your kindred and from your father’s household, to the land that I will show you.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Lek leka is an emphatic address. The land is unnamed in this speech; distinguish command and later arrival.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.12.2",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01b31",
+        "01PmK",
+        "01DVx",
+        "01XEf",
+        "0156w",
+        "01h2d",
+        "01GLn",
+        "012mU"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "c55ca24c23f535cb603f6b988c03b52237c5ae19206889d6e05a6e78fe8b65f7",
+      "candidate": "And I will make you into a great nation, and I will bless you and make your name great; and be a blessing.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Contrast making a name for ourselves (11:4) with the divine promise. Final imperative is preserved.",
+        "alternatives": [
+          "and you shall be a blessing"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.12.3",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01gjo",
+        "01jvq",
+        "01kmi",
+        "01uRv",
+        "01YCW",
+        "01uJ1",
+        "0171E",
+        "01kBH",
+        "01tFR"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "a65b9d52eeac111c2e84b503ce09f049c8c98729e068ad3c87d006f0e696de6f",
+      "candidate": "And I will bless those who bless you, and the one who treats you with contempt I will curse; and in you all the families of the ground will be blessed.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Plural blessers, singular opponent; Hebrew qll differs from divine arr. Niphal of brk admits a reflexive/middle proposal; compare 48:20 and Galatians 3:8 without forcing the Hebrew.",
+        "alternatives": [
+          "and by you all the families of the ground will bless themselves",
+          "and the one who curses you I will curse"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.12.4",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01oGq",
+        "01REV",
+        "01XBk",
+        "01WEz",
+        "01b9h",
+        "01jKo",
+        "015EL",
+        "01CTs",
+        "01Cz7",
+        "014NJ",
+        "01nWS",
+        "01CJ3",
+        "01Ymk",
+        "01fAS",
+        "01x3S",
+        "014tb",
+        "01a6P"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "43caaf8f5c3761fd93b975ae036a8a6a62f551bd8f51a5aadca264b65108f0d6",
+      "candidate": "And Abram went as YHWH had spoken to him, and Lot went with him. Abram was 75 years old when he went out from Haran.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Age belongs to departure from Haran, not necessarily Ur; compare 11:26,32 with Acts 7:4.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.12.5",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01nWj",
+        "01eKZ",
+        "01tM8",
+        "01CrC",
+        "01q3W",
+        "01yMr",
+        "018Ci",
+        "01jsc",
+        "01kGg",
+        "01miQ",
+        "01Q6Z",
+        "01auq",
+        "01Nmy",
+        "01HXq",
+        "01Prq",
+        "01GoM",
+        "01Qit",
+        "01EWH",
+        "01v1C",
+        "01tNG",
+        "01Hag",
+        "01n52",
+        "01eDt",
+        "018jm",
+        "01o98",
+        "015ax"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "b99c5b38a16792117f3653e34a04365b9fdf07ce859325ed3dae8ae9055d7f72",
+      "candidate": "And Abram took Sarai his wife and Lot his brother’s son, all their possessions that they had acquired, and the persons they had acquired in Haran. They went out to go to the land of Canaan, and they came to the land of Canaan.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Nephesh is collective here and paired with asah, make/acquire; persons, not disembodied souls. Exact acquisition relationship remains open.",
+        "alternatives": [
+          "and the people they had gathered in Haran"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.12.6",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01ce1",
+        "01iyi",
+        "019mB",
+        "011yE",
+        "01kZi",
+        "01XWn",
+        "01N3v",
+        "01WjB",
+        "01z8A",
+        "01CqV",
+        "01gaD",
+        "01iXd"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "ff8680d49b9ae313dfa0f06db4549e6d1d648c89800d9119d67e9869d22df92a",
+      "candidate": "And Abram passed through the land as far as the place of Shechem, as far as the oak of Moreh. And the Canaanite was then in the land.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Elon may denote an oak, terebinth or notable tree; existing presence is explicit.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.12.7",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01MD3",
+        "01HgW",
+        "01ns5",
+        "01jBp",
+        "01YWJ",
+        "01SNT",
+        "013ye",
+        "01sN7",
+        "01X85",
+        "01oVd",
+        "01Qiq",
+        "01hE4",
+        "01pej",
+        "01Y5A",
+        "01ti3",
+        "01XtY"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "4a36b51e30c262349e32f082396052dc84e385558bf1155ceb2f86e7c20a5139",
+      "candidate": "And YHWH appeared to Abram and said, “To your offspring I will give this land.” And he built an altar there to YHWH, who had appeared to him.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Zera may be collective; preserve offspring and distinguish promise to offspring from later personal receipt. Compare 13:15; 17:8 and Gal 3:16.",
+        "alternatives": [
+          "To your seed I will give this land"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.12.8",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01kBb",
+        "01CAc",
+        "01dWV",
+        "01atD",
+        "01Uit",
+        "01mrd",
+        "018NY",
+        "01BdS",
+        "017d1",
+        "01iGP",
+        "01LXv",
+        "01YrG",
+        "01SBB",
+        "01EcU",
+        "01Yth",
+        "01fZb",
+        "01G6t",
+        "014zB",
+        "01DaG",
+        "01USD"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "b6385da702dafdd1077aca9f7b2e9d108b234a306b06d72196366b87c1b76d2c",
+      "candidate": "And he moved from there to the hill country east of Bethel and pitched his tent, with Bethel to the west and Ai to the east. There he built an altar to YHWH and called on the name of YHWH.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "The directional idiom literally uses sea/west. Compare 4:26 and 13:3–4.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.12.9",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "012W4",
+        "01Uzr",
+        "015bQ",
+        "01whG",
+        "01Ztm"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "25a5efcba184b0d10de79d6ccdf1cd3e3cdf136c31464b5ce4d2056cbb82c43a",
+      "candidate": "And Abram journeyed on, traveling toward the Negev.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Repeated movement form marks continued travel, without specifying duration.",
+        "alternatives": [
+          "Abram traveled on by stages toward the south"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.12.10",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01gob",
+        "01QLb",
+        "01CzH",
+        "01SRf",
+        "01aUL",
+        "01ABu",
+        "01Qno",
+        "01faU",
+        "01xJG",
+        "01mUS",
+        "01rbb",
+        "017s1"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "bbfcb0d59417841b647c9d6e94f202a1780d327ed7d6d7cf5ba4cf38a6ecff8a",
+      "candidate": "And there was a famine in the land, and Abram went down to Egypt to reside there as a foreigner, for the famine was severe in the land.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Gur indicates sojourning; the reason is explicitly the famine.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.12.11",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01g7p",
+        "01SNp",
+        "01Fjh",
+        "01aH9",
+        "01kv5",
+        "01RUm",
+        "01NJw",
+        "01pgX",
+        "01pvp",
+        "01g9e",
+        "01qtY",
+        "01mno",
+        "015Ne",
+        "01kfA",
+        "01o9X",
+        "01qEq",
+        "01FMs"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "c82269e2b3839fe6fd37ab0a217834d39bdbeaee5e5c6fb134957dcf2afa7bac",
+      "candidate": "And it happened when he drew near to enter Egypt that he said to Sarai his wife, “Look, I know that you are a woman beautiful in appearance.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Abram’s speech, not a report of an already-occurring threat.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.12.12",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01uss",
+        "01LSu",
+        "01X7L",
+        "01acK",
+        "01Bfx",
+        "01Jcq",
+        "01yxB",
+        "01EMh",
+        "01oSC",
+        "01x6j",
+        "01sqj",
+        "01U8L"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "3b488d4784eb09f56142831378fe7a33fd40af6a7158d0bd2f1b68daed8ebb81",
+      "candidate": "And when the Egyptians see you, they will say, ‘This is his wife,’ and they will kill me but keep you alive.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Prediction in Abram’s own speech; the narrative has not yet reported that action.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.12.13",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01N1A",
+        "01S7G",
+        "01jyn",
+        "01K1A",
+        "01uDX",
+        "01xoq",
+        "01p8s",
+        "01u7q",
+        "01WtS",
+        "01PiF",
+        "01wyB"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "fa05dcb6cd4532a3b46b680d17636c5ee60e34edb8212d00566ade1a7f2a240c",
+      "candidate": "Please say that you are my sister, so that it may go well with me because of you, and my life may be preserved on your account.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Nephesh here is Abram’s life in contrast with anticipated killing; compare 2:7; 12:5. The rendering does not resolve his moral responsibility.",
+        "alternatives": [
+          "and I may stay alive on your account"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.12.14",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01uBF",
+        "01wqi",
+        "01Fm8",
+        "015Sy",
+        "012gS",
+        "01Jut",
+        "01p3n",
+        "01d68",
+        "01qeT",
+        "012pY",
+        "01hYY",
+        "01gz6"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "9941cf6540fad0b008c50740e3a7b27cd20ab459852154aea512778a76675dcc",
+      "candidate": "And when Abram entered Egypt, the Egyptians saw that the woman was very beautiful.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "The observed beauty echoes 12:11; the narrative distinguishes actual observation from Abram’s prediction.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.12.15",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01YKe",
+        "01LnX",
+        "01fBS",
+        "01r2p",
+        "01RiY",
+        "01ZhF",
+        "01M4z",
+        "01t9s",
+        "01ubY",
+        "01hDs",
+        "01tti",
+        "01Ht3"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "2e30f7910d331772886ab4c25fd9645aaba149be55da6ed88c299e5e1e5edefe",
+      "candidate": "And Pharaoh’s officials saw her and praised her to Pharaoh, and the woman was taken into Pharaoh’s house.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Passive taking; consent, marriage consummation or its absence is not stated here.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.12.16",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "0137A",
+        "01ZhJ",
+        "01SmQ",
+        "01MZa",
+        "01zKB",
+        "01eLd",
+        "01o5N",
+        "01S8J",
+        "01wdY",
+        "014qA",
+        "01vHo",
+        "01JGD"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "391d8c86d2d0726b310752494a64f3e48e197217714dfe43cdeead1d66586e6c",
+      "candidate": "And he treated Abram well because of her. Abram had flocks and cattle, male donkeys, enslaved men and women, female donkeys and camels.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "The material list and treatment echo 12:13. Distinguish the narrative description from an endorsement.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.12.17",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "016uD",
+        "01CXt",
+        "01Pwy",
+        "018Dn",
+        "01avv",
+        "01bKm",
+        "014Vj",
+        "011Ae",
+        "01Kmu",
+        "01yUJ",
+        "01UZY",
+        "01t13",
+        "01SW7"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "36a65684fe83dc32014129c755ad5611129c3781ec37a3a3dcb72815abd4dd43",
+      "candidate": "And YHWH struck Pharaoh and his household with great plagues on account of Sarai, Abram’s wife.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "The cause is explicit and she is expressly identified as Abram’s wife.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.12.18",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01znf",
+        "0112R",
+        "01Wm7",
+        "01Jxk",
+        "01zc3",
+        "01hE9",
+        "01NHf",
+        "01d3H",
+        "01hmj",
+        "01GSJ",
+        "01RMB",
+        "012am",
+        "01Pwx",
+        "01sNu",
+        "01SGp"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "a74aae36eb1d9410981fe5434378cec3dae5016edd4ffc93c79fe2e3b7fc508c",
+      "candidate": "And Pharaoh called Abram and said, “What is this you have done to me? Why did you not tell me that she was your wife?",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "The mechanism by which Pharaoh learned the relationship is unstated.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.12.19",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01AKE",
+        "01BdE",
+        "01Z58",
+        "01sXJ",
+        "01nEL",
+        "01LDB",
+        "01Lsc",
+        "014Se",
+        "01KM8",
+        "019DU",
+        "014Q5",
+        "01NAz",
+        "01xWi"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "fef0acd74b4e71ed9e7d5f1a83f14e74a05d5611d5d17f8bde39dc202c186ce9",
+      "candidate": "Why did you say, ‘She is my sister,’ so that I took her for myself as a wife? Now here is your wife. Take her and go.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Pharaoh’s own report of taking as wife; no additional facts about events in the household supplied.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.12.20",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01kqa",
+        "01Awb",
+        "01Us6",
+        "01XWb",
+        "01AzE",
+        "01zMc",
+        "01f4L",
+        "01zMh",
+        "01uRx",
+        "01u5G",
+        "01V2c",
+        "01GoD"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "23e2e94284949a6b215d6c5645fa0792ebf3f4ac7d7143a748ed9cbe73c808da",
+      "candidate": "And Pharaoh gave men orders concerning him, and they sent him away, with his wife and all that belonged to him.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "The commanded escort/sending is reported, followed by departure in 13:1.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    }
+  ]
+}

@@ -26,3 +26,7 @@ The [promise structure graph](evidence/promise-structure.json) establishes Abrah
 ## Flood and covenant dependency control
 
 [GEN-FLOOD-005](docs/FLOOD_COVENANT.md) records contextual breath/life, identity, timing, blood, covenant and family-oracle controls. The Noahic covenant is structurally related to but distinct from Abrahamic and Davidic promises. Preserve witness-specific differences and reopen dependent candidate hashes when new evidence changes a reading.
+
+## Cross-project seedbed handoff
+
+The [shared seedbed dossier](docs/SHARED_SEEDBED.md) assigns stable observation and premise IDs and binds the current draft hashes to exact source locators. Reuse the same evidence packet across independent proof assistants, but keep their proof receipts, semantic review and editorial review separate. A source edit or changed candidate invalidates dependent receipts; unresolved conditional bridges cannot promote a translation or prove that a hypothesis is true.

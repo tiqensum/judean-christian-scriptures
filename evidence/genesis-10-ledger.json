@@ -1,0 +1,1420 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "verse": "Gen.10.1",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "016vs",
+        "01Neq",
+        "01ESF",
+        "014Rb",
+        "01f3R",
+        "01eYe",
+        "01tse",
+        "01T7X",
+        "01Ao9",
+        "01dNk",
+        "016Vu",
+        "01UqP"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "39eeaaebda731f3cd557e2fd462035be3a0461b368234e9c5421679f08cf5fb8",
+      "candidate": "These are the generations of the sons of Noah: Shem, Ham and Japheth. Sons were born to them after the flood.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "The heading connects Noah’s family to post-flood births; the subsequent branch order is different.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.10.2",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01y9h",
+        "011wY",
+        "01eab",
+        "01woG",
+        "019sB",
+        "01Sgi",
+        "01CEB",
+        "012MH",
+        "01mz9"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "53cfcb89d2200b7f5f846b71fb0b4a4285759b5eeaaec0730ab846e1eb7b1ba5",
+      "candidate": "The sons of Japheth: Gomer, Magog, Madai, Javan, Tubal, Meshech and Tiras.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Preserve the Hebrew names and their order; this list does not state a modern ethnic identification.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.10.3",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01HHZ",
+        "01JA2",
+        "01Scx",
+        "01gFo",
+        "016MJ"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "3b127e68a057592967126e132cc718024c80b3d8067df3cc3be43164c485e4a9",
+      "candidate": "And the sons of Gomer: Ashkenaz, Riphath and Togarmah.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Riphath is the Hebrew reading here; 1 Chronicles 1:6 has Diphath.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.10.4",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01ybQ",
+        "0146t",
+        "01vWK",
+        "01B91",
+        "01GeY",
+        "01WDj"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "0edc3cdbde2d907fc00a75db6b7fd47f896d00c79f13692cdaa6cc4329798346",
+      "candidate": "And the sons of Javan: Elishah, Tarshish, Kittim and Dodanim.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Dodanim is the Hebrew reading here; compare Rodanim in 1 Chronicles 1:7 and the Old Greek.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.10.5",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01HnC",
+        "01y8y",
+        "01b5P",
+        "01adv",
+        "01tpc",
+        "019g8",
+        "01ud1",
+        "01ZMC",
+        "01EHt"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "70b702019f20962db0ba72552d0ebd4e5a66980d16c6974074125dba928c7a94",
+      "candidate": "From these the coastland peoples separated into their lands, each according to his language, according to their families, in their nations.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Iyyim may denote islands or coastlands. Preserve the four distinctions: land, language, family, nation.",
+        "alternatives": [
+          "From these the islands of the nations were distributed"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.10.6",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01YsZ",
+        "016p4",
+        "013FP",
+        "01GfA",
+        "01eA1",
+        "01cQD"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "886c354755e51d5a0ad36c91a1f43a6255631752e59b9225b75f39d8d1104537",
+      "candidate": "And the sons of Ham: Cush, Mizraim, Put and Canaan.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Preserve the Hebrew names and their order; this list does not state a modern ethnic identification.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.10.7",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01RMQ",
+        "01WdN",
+        "01jG1",
+        "0185m",
+        "01iMR",
+        "013NL",
+        "01YEU",
+        "01Cch",
+        "01gkB",
+        "01Kpe",
+        "017Zk"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "2a0a9f64b9f784258bdba9178f00c9f5ad4a88d6cda8f9a6036d81006b23ce23",
+      "candidate": "And the sons of Cush: Seba, Havilah, Sabtah, Raamah and Sabteca. And the sons of Raamah: Sheba and Dedan.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Preserve the Hebrew names and their order; this list does not state a modern ethnic identification.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.10.8",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01Ajz",
+        "01UQk",
+        "01tfV",
+        "0143s",
+        "01Ghn",
+        "01ZYn",
+        "019F4",
+        "0162h",
+        "01huk"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "9bc5604463bf55c7c0f6ee10afeb75a7a3dfd52c322076d1de37baec15ef5882",
+      "candidate": "And Cush fathered Nimrod; he began to be a mighty one on the earth.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Gibbor is shared with 6:4; the adjective alone does not establish shared ancestry or kind.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.10.9",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01UDk",
+        "01QuN",
+        "01VQo",
+        "017dP",
+        "01CUv",
+        "01JqX",
+        "01iVc",
+        "01z3B",
+        "01GFA",
+        "01Wq6",
+        "01hEi",
+        "01NJx",
+        "01YXv",
+        "01dTc"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "aaa808ecfd436699aee63aa23dc851ec83116a095b4a9d68930b115fd62b4e69",
+      "candidate": "He was a mighty hunter before YHWH. Therefore it is said, “Like Nimrod, a mighty hunter before YHWH.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "The evaluative force of before YHWH and the nature of the hunting are not specified.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.10.10",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "013yW",
+        "011Xj",
+        "01gCC",
+        "01nPn",
+        "01men",
+        "01Uos",
+        "01gzF",
+        "01z6v",
+        "01o1v"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "645458a7b940708f85df216ec2c884a2b4962db688a938b14229386bd344c652",
+      "candidate": "And the beginning of his kingdom was Babel, Erech, Accad and Calneh in the land of Shinar.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Babel and Shinar recur in 11:2,9; the text does not explicitly name Nimrod as builder of the tower.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.10.11",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "018kX",
+        "01VLR",
+        "01PN4",
+        "01T6a",
+        "01ywW",
+        "01aNz",
+        "01f9a",
+        "0165i",
+        "01fh4",
+        "01Zxj",
+        "01byd",
+        "014Ma",
+        "01gyw"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "5a04399ab2f62c7ee6c55b07f3846efbf02fdd9c823ebda9998626e48d5e5e56",
+      "candidate": "From that land Asshur went out, and built Nineveh, Rehoboth-ir and Calah,",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Asshur may be the subject, or the destination of Nimrod’s movement.",
+        "alternatives": [
+          "From that land he went out into Assyria and built Nineveh"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.10.12",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01M2C",
+        "01CL8",
+        "01uZX",
+        "01NYw",
+        "01NKz",
+        "01V99",
+        "01o3Y",
+        "01n3z",
+        "01hkq"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "ccd7fc8dc3a8b4a17230b1a6f4a3174d771b6cdf243126725cf4dc05addb635c",
+      "candidate": "and Resen between Nineveh and Calah; that is the great city.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "The antecedent of the great city is not uniquely fixed by the English rendering.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.10.13",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01vp6",
+        "01NvP",
+        "01ciJ",
+        "015L4",
+        "01i2j",
+        "01YPx",
+        "01FHp",
+        "01AKQ",
+        "01c7n",
+        "01qqw"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "19dd2f240d73e92ed6aa0c893bb7d1affce6675236d64a559720db2679708885",
+      "candidate": "And Mizraim fathered the Ludim, the Anamim, the Lehabim and the Naphtuhim,",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Preserve the Hebrew names and their order; this list does not state a modern ethnic identification.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.10.14",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01tnE",
+        "01M4D",
+        "01kz5",
+        "011Pz",
+        "01fz6",
+        "01EX2",
+        "01j2V",
+        "019Bj",
+        "014gZ",
+        "01Zbw"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "19e154751ffa1af6dfc645d5369b11bde3afd39da62a71eb7111a542f5231b25",
+      "candidate": "and the Pathrusim, the Casluhim (from there the Philistines came out), and the Caphtorim.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Keep the origin clause where it stands; compare Amos 9:7 on Caphtor. A descent notice and migration notice need not describe the same relationship.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.10.15",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01dMH",
+        "01agv",
+        "01n4g",
+        "01JoF",
+        "01f82",
+        "01YnB",
+        "01wpu"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "2ef1e49621db63b0b466890d35b33f301585e44d4d896a0f58657dac56934a9f",
+      "candidate": "And Canaan fathered Sidon his firstborn, and Heth,",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "The firstborn designation explicitly belongs to Sidon.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.10.16",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01E97",
+        "019vy",
+        "01q1D",
+        "01RyE",
+        "01iBM",
+        "01HhJ"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "2273b1d68342a12c1a747ea0fc52d9bf3ab2909e029e35e45e47bdff0a7be79f",
+      "candidate": "and the Jebusite, the Amorite and the Girgashite,",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Preserve the Hebrew names and their order; this list does not state a modern ethnic identification.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.10.17",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01H6z",
+        "01UDW",
+        "01TRf",
+        "01LcF",
+        "01xJK",
+        "01kBm"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "b96c98d568ff1c56ffc9b158dc71310815d70de1086d210be4dd820f677ad352",
+      "candidate": "and the Hivite, the Arkite and the Sinite,",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Preserve the Hebrew names and their order; this list does not state a modern ethnic identification.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.10.18",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01yGN",
+        "01GMF",
+        "01CG8",
+        "013jX",
+        "01DX8",
+        "01yZK",
+        "01Ps4",
+        "01jCy",
+        "01gAT",
+        "01Lva"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "0f6d70bde5fea963a6b9c6c767523a1151e1843051b44e8116bf9c8cebb4cc69",
+      "candidate": "and the Arvadite, the Zemarite and the Hamathite. Afterward the families of the Canaanite scattered.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "The scattering root recurs in 11:4,8–9; no absolute date is stated.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.10.19",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01sCe",
+        "01tYs",
+        "01SFu",
+        "01TPm",
+        "01VnF",
+        "01mUe",
+        "01EBm",
+        "01xzw",
+        "01Mj5",
+        "01JHF",
+        "016fJ",
+        "01TPR",
+        "01N8B",
+        "01LP1",
+        "01T1d"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "7cdfb655c318ac9de84ee2ec9ca8d7dd02b0e05494c1b3d09c49c793477afcdb",
+      "candidate": "And the border of the Canaanite extended from Sidon as you go toward Gerar, as far as Gaza, and as you go toward Sodom, Gomorrah, Admah and Zeboiim, as far as Lasha.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Preserve the directional boundary language; precise locations of some place-names remain open.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.10.20",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01i6M",
+        "01YXc",
+        "01feJ",
+        "012oS",
+        "01iQ7",
+        "01etD",
+        "01AJ9"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "4dac264d1d9fa8ffacf1e225cf10448ce011e94e11683e3acec1a32af52d1e6f",
+      "candidate": "These are the sons of Ham, according to their families, according to their languages, in their lands, in their nations.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Four relational categories; compare 10:5 and 10:31.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.10.21",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01Y2o",
+        "01zZV",
+        "01Mcm",
+        "01NSu",
+        "01KVb",
+        "01KEV",
+        "011pu",
+        "01fNB",
+        "01uQ9",
+        "01SCW",
+        "017iT"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "ad7347b7ceb46c739569471801af7e5bb09f09afe3b672ecf0dd0a3051fdc339",
+      "candidate": "And sons were born also to Shem, ancestor of all the sons of Eber, brother of Japheth the elder.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "The Hebrew adjective elder can attach to Shem or Japheth; retain the alternative rather than deriving birth order from the listing.",
+        "alternatives": [
+          "Shem, the elder brother of Japheth"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.10.22",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01aZB",
+        "01Jjb",
+        "01DZq",
+        "01iNw",
+        "01edn",
+        "018b9",
+        "012Bh"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "95ff25225353bc19d590cfd59a44ea5ff86847631c137b1d33a269aaab07b61b",
+      "candidate": "The sons of Shem: Elam, Asshur, Arpachshad, Lud and Aram.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Preserve the Hebrew names and their order; this list does not state a modern ethnic identification.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.10.23",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "015eC",
+        "0144r",
+        "015CX",
+        "01pdB",
+        "01NS8",
+        "017ET"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "92281a6bb6ecda51d97911e7de82006fd5cdf3cf038d03b8fefaceb60ee996ee",
+      "candidate": "And the sons of Aram: Uz, Hul, Gether and Mash.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Mash here; 1 Chronicles 1:17 has Meshech in the corresponding list.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.10.24",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "014Jq",
+        "01hA6",
+        "01Lzj",
+        "01QZt",
+        "01FUV",
+        "01eDe",
+        "013fc",
+        "01TYP"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "2b664a1ca2543d40332afbec721d5e40c1542a777a56d35b60062e0b0a66495f",
+      "candidate": "And Arpachshad fathered Shelah, and Shelah fathered Eber.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "The Hebrew sequence does not include Cainan here; Swete and the Luke genealogy have an additional link. Do not merge the editions.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.10.25",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01pVN",
+        "01Nku",
+        "01ypK",
+        "01Yts",
+        "011in",
+        "01JDW",
+        "01wBA",
+        "01Jon",
+        "01eep",
+        "01548",
+        "01Wut",
+        "01pLk",
+        "01DJ2",
+        "01gco"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "f7529e559d892fd569c102de707f326ac85c1ac16de791164d4345af21ca0773",
+      "candidate": "And to Eber two sons were born. The name of the one was Peleg, because in his days the earth was divided, and the name of his brother was Joktan.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Peleg/divided is wordplay. In his days gives a lifespan reference, not an exact year or an explicit identification of the Babel event.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.10.26",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01kQS",
+        "01tuE",
+        "01uja",
+        "01GwE",
+        "01XRt",
+        "01Wxh",
+        "01bfm",
+        "01my2",
+        "01Cn7",
+        "0143d"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "ba203e6ebdf32fcdb4e8716420dd17e97df67820adf7df86ac16659a19e63d3d",
+      "candidate": "And Joktan fathered Almodad, Sheleph, Hazarmaveth and Jerah,",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Preserve the Hebrew names and their order; this list does not state a modern ethnic identification.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.10.27",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01KUk",
+        "01ssc",
+        "01EV7",
+        "018aA",
+        "01xWZ",
+        "01cXS"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "311ca1131d349ab5ab7ee5cabecd0474b188f14933853bbfc01f62b9edc3506e",
+      "candidate": "and Hadoram, Uzal and Diklah,",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Preserve the Hebrew names and their order; this list does not state a modern ethnic identification.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.10.28",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01tBh",
+        "01eyN",
+        "01SSh",
+        "0163d",
+        "01R11",
+        "01pNu"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "e87f543ef18cf771e6ca7936f955b650a199a94e981582925d803e50b62acdaf",
+      "candidate": "and Obal, Abimael and Sheba,",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Retain Obal in this Hebrew witness; Swete omits the corresponding name here. Sheba also occurs in 10:7.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.10.29",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "017VF",
+        "01zUM",
+        "01zd9",
+        "01FAY",
+        "01Pfc",
+        "01iza",
+        "01AYM",
+        "01GmN",
+        "01pSh",
+        "01C37"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "193e9629d9b38dcb7f5a82795a13cf75a470155e061d49091f6cf0afbc9bc6dc",
+      "candidate": "and Ophir, Havilah and Jobab. All these were the sons of Joktan.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Havilah also occurs in 10:7; identical spelling alone does not establish identity.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.10.30",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01yoT",
+        "01LMx",
+        "0123n",
+        "01Cb2",
+        "017qP",
+        "01FVN",
+        "01jaF"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "54dbf2491b1865ccbeb9aa06160e05f1481b444edf084e1122e80c00a38ddb7c",
+      "candidate": "And their dwelling extended from Mesha as you go toward Sephar, the mountain country of the east.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Exact geographical identification and the syntactic relation of the final phrase are open.",
+        "alternatives": [
+          "toward Sephar, the mountain of the east"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.10.31",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01rR2",
+        "01BLG",
+        "01bNh",
+        "0161z",
+        "01Qhh",
+        "01VkB",
+        "01NxJ"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "a963bfaa550a4f3bc03680fe1ce8ea219a42deea9f15596db24c10cbd82b612a",
+      "candidate": "These are the sons of Shem, according to their families, according to their languages, in their lands, according to their nations.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Final preposition differs from 10:20; retain the parallel dimensions.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.10.32",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01u2w",
+        "01s85",
+        "0154v",
+        "01xWQ",
+        "01ksV",
+        "01k9V",
+        "01isA",
+        "016cS",
+        "01KP7",
+        "01sYq",
+        "01dVu",
+        "01erv"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "4fa2dbeb8b576e015eccea4f1a0c0c9820bf4ac903b3d0e77146ef740d128a1a",
+      "candidate": "These are the families of the sons of Noah according to their generations, in their nations. From these the nations separated on the earth after the flood.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "The closing echoes 10:1,5. The table of named descent positions is not itself a dated census or exhaustive map of modern peoples.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    }
+  ]
+}

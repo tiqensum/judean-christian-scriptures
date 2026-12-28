@@ -1,0 +1,502 @@
+{
+  "schema_version": 1,
+  "id": "SCRIPTURE-SEEDBED-001",
+  "scope": "Genesis 6 and 10–12; evidence reused across implementations. Same digital source is not independent corroboration.",
+  "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+  "cases": [
+    {
+      "id": "GEN-SON-001",
+      "kind": "source_observation",
+      "claim": "The Hebrew repeated son title and wife-taking are two source observations; they do not name the fathers’ ontological kind.",
+      "anchors": [
+        {
+          "witness": "OSHB WLC",
+          "ref": "Gen.6.2",
+          "source": "sources/oshb/Gen.xml",
+          "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+          "lemmas": [
+            "1121",
+            "430"
+          ],
+          "matching_token_ids": [
+            [
+              "01qmD",
+              "01T54"
+            ]
+          ]
+        },
+        {
+          "witness": "OSHB WLC",
+          "ref": "Gen.6.4",
+          "source": "sources/oshb/Gen.xml",
+          "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+          "lemmas": [
+            "1121",
+            "430"
+          ],
+          "matching_token_ids": [
+            [
+              "01wbu",
+              "01Bav"
+            ]
+          ]
+        },
+        {
+          "witness": "OSHB WLC",
+          "ref": "Gen.6.2",
+          "source": "sources/oshb/Gen.xml",
+          "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+          "lemmas": [
+            "3947",
+            "l",
+            "802"
+          ],
+          "matching_token_ids": [
+            [
+              "01NXB",
+              "01cv9",
+              "018HL"
+            ]
+          ]
+        }
+      ],
+      "limit": "Human covenant, human ruler and heavenly readings remain hypotheses pending evaluation of historical-nature bridge."
+    },
+    {
+      "id": "GEN-SON-002",
+      "kind": "source_observation",
+      "claim": "The Luke genealogy includes Adam under God; the resurrection comparison speaks of deathlessness, nonmarriage and sons of resurrection.",
+      "anchors": [
+        {
+          "witness": "Nestle 1904",
+          "ref": "Luke.3.38",
+          "source": "sources/seedbed/nestle1904-nations-babel.tsv",
+          "source_sha256": "e4b6f22eaafc60f1a2b314f34499d791ca3eccc683075233805192db8c5244e4",
+          "row_sha256": "521296b654ccdbb4cfa3183d2006df8dd4cd68135f9b630a3939cc7c3668cbd6",
+          "phrase": "τοῦ Ἀδὰμ τοῦ Θεοῦ"
+        },
+        {
+          "witness": "Nestle 1904",
+          "ref": "03.20.35",
+          "source": "sources/anthropology/greek-selected.txt",
+          "source_sha256": "1b97c7625e909537881ac536a2df1482a35db26beaf2660c184fb755766c9586",
+          "row_sha256": "4ffdabe03784a3758ebee2431a780a14957d343bc5394d36c8d8b7b089305eee",
+          "phrase": "οὔτε γαμοῦσιν οὔτε γαμίζονται"
+        },
+        {
+          "witness": "Nestle 1904",
+          "ref": "03.20.36",
+          "source": "sources/anthropology/greek-selected.txt",
+          "source_sha256": "1b97c7625e909537881ac536a2df1482a35db26beaf2660c184fb755766c9586",
+          "row_sha256": "f9314558858ab3e8d8682c41a79d88c3dd42a14a4b35f41dfaec451b72c51034",
+          "phrase": "ἰσάγγελοι γάρ εἰσιν"
+        },
+        {
+          "witness": "Nestle 1904",
+          "ref": "03.20.36",
+          "source": "sources/anthropology/greek-selected.txt",
+          "source_sha256": "1b97c7625e909537881ac536a2df1482a35db26beaf2660c184fb755766c9586",
+          "row_sha256": "f9314558858ab3e8d8682c41a79d88c3dd42a14a4b35f41dfaec451b72c51034",
+          "phrase": "υἱοί εἰσιν Θεοῦ"
+        }
+      ],
+      "limit": "The comparison does not by itself assert a universal history of the heavenly servants."
+    },
+    {
+      "id": "GEN-SON-003",
+      "kind": "source_observation",
+      "claim": "Jude and 2 Peter describe judged messengers; the investigation includes human and angelic identity proposals, without naming the Genesis fathers.",
+      "anchors": [
+        {
+          "witness": "Nestle 1904",
+          "ref": "2Pet.2.4",
+          "source": "sources/flood/nestle1904-noah-flood.tsv",
+          "source_sha256": "50bd08c924354f817d3e0d07e726d5cf250809cd4e8a72b6ed6c13e01126aba8",
+          "row_sha256": "aff67a18e2cc3ef14a2d11fac29064a4c89082ebba94ca9cc90ffd0fb66f75d8",
+          "phrase": "ἀγγέλων ἁμαρτησάντων"
+        },
+        {
+          "witness": "Nestle 1904",
+          "ref": "Jude.1.6",
+          "source": "sources/flood/nestle1904-noah-flood.tsv",
+          "source_sha256": "50bd08c924354f817d3e0d07e726d5cf250809cd4e8a72b6ed6c13e01126aba8",
+          "row_sha256": "ab8828fd41421a4c6e4d7c0b842b31118ae20b75624b4e0dbacde20727e12ee6",
+          "phrase": "ἀγγέλους"
+        },
+        {
+          "witness": "Nestle 1904",
+          "ref": "07.15.53",
+          "source": "sources/anthropology/greek-selected.txt",
+          "source_sha256": "1b97c7625e909537881ac536a2df1482a35db26beaf2660c184fb755766c9586",
+          "row_sha256": "89c80bfc23972e934e708537d9c29f4955f157cd85699e5c1d341800ec5b965d",
+          "phrase": "ἐνδύσασθαι ἀθανασίαν"
+        }
+      ],
+      "limit": "Do not infer impeccability from immortality alone or identify the judged group by chronology alone."
+    },
+    {
+      "id": "GEN-NATIONS-001",
+      "kind": "source_observation",
+      "claim": "The Hebrew and Swete retain distinct post-flood lineage links, including Cainan in Swete.",
+      "anchors": [
+        {
+          "witness": "OSHB WLC",
+          "ref": "Gen.10.24",
+          "source": "sources/oshb/Gen.xml",
+          "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+          "lemmas": [
+            "775",
+            "3205",
+            "853",
+            "7974"
+          ],
+          "matching_token_ids": [
+            [
+              "014Jq",
+              "01hA6",
+              "01Lzj",
+              "01QZt"
+            ]
+          ]
+        },
+        {
+          "witness": "Swete Old Greek",
+          "ref": "Gen.10.24",
+          "source": "sources/seedbed/swete-genesis-10-12.tsv",
+          "source_sha256": "eb232625971291149a7db4b8a6384ee7d9d1161967d032a7de2f0ca645c4cd43",
+          "row_sha256": "3ea0551b0a87c80131455f0488a7b38efa17796c850cc6419522310e527804af",
+          "phrase": "τὸν Καινάμ"
+        },
+        {
+          "witness": "OSHB WLC",
+          "ref": "Gen.11.12",
+          "source": "sources/oshb/Gen.xml",
+          "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+          "lemmas": [
+            "775",
+            "2421",
+            "2568",
+            "7970"
+          ],
+          "matching_token_ids": [
+            [
+              "014pF",
+              "01uJp",
+              "01TaS",
+              "01LLF"
+            ]
+          ]
+        },
+        {
+          "witness": "Swete Old Greek",
+          "ref": "Gen.11.12",
+          "source": "sources/seedbed/swete-genesis-10-12.tsv",
+          "source_sha256": "eb232625971291149a7db4b8a6384ee7d9d1161967d032a7de2f0ca645c4cd43",
+          "row_sha256": "6caec175715589f40202b960ebb3ce015792784617f27c96a32bfce82005b912",
+          "phrase": "ἑκατὸν τριάκοντα πέντε"
+        },
+        {
+          "witness": "Nestle 1904",
+          "ref": "Luke.3.36",
+          "source": "sources/seedbed/nestle1904-nations-babel.tsv",
+          "source_sha256": "e4b6f22eaafc60f1a2b314f34499d791ca3eccc683075233805192db8c5244e4",
+          "row_sha256": "3883b02579bd0d93be48a36324245c687d5beddd960656764ec2abc700f1fdc8",
+          "phrase": "τοῦ Καϊνὰμ τοῦ Ἀρφαξὰδ"
+        }
+      ],
+      "limit": "Witness-specific age reports and lines remain distinct; no blended chronology."
+    },
+    {
+      "id": "GEN-NAME-001",
+      "kind": "source_observation",
+      "claim": "Human builders seek a name; YHWH promises to enlarge Abram’s name. Distinguish agents and purposes.",
+      "anchors": [
+        {
+          "witness": "OSHB WLC",
+          "ref": "Gen.11.4",
+          "source": "sources/oshb/Gen.xml",
+          "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+          "lemmas": [
+            "6213",
+            "l",
+            "8034"
+          ],
+          "matching_token_ids": [
+            [
+              "01G5G",
+              "017C8",
+              "01KjQ"
+            ]
+          ]
+        },
+        {
+          "witness": "OSHB WLC",
+          "ref": "Gen.12.2",
+          "source": "sources/oshb/Gen.xml",
+          "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+          "lemmas": [
+            "1431",
+            "8034"
+          ],
+          "matching_token_ids": [
+            [
+              "0156w",
+              "01h2d"
+            ]
+          ]
+        },
+        {
+          "witness": "OSHB WLC",
+          "ref": "Gen.12.3",
+          "source": "sources/oshb/Gen.xml",
+          "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+          "lemmas": [
+            "3605",
+            "4940",
+            "127"
+          ],
+          "matching_token_ids": [
+            [
+              "0171E",
+              "01kBH",
+              "01tFR"
+            ]
+          ]
+        }
+      ],
+      "limit": "Literary relation, not a claim about all human institutions or historical motives."
+    },
+    {
+      "id": "GEN-PROMISE-002",
+      "kind": "source_observation",
+      "claim": "Abram’s name and family blessing are distinct from the land promise to his offspring.",
+      "anchors": [
+        {
+          "witness": "OSHB WLC",
+          "ref": "Gen.12.7",
+          "source": "sources/oshb/Gen.xml",
+          "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+          "lemmas": [
+            "2233",
+            "5414",
+            "853",
+            "776"
+          ],
+          "matching_token_ids": [
+            [
+              "01SNT",
+              "013ye",
+              "01sN7",
+              "01X85"
+            ]
+          ]
+        },
+        {
+          "witness": "Swete Old Greek",
+          "ref": "Gen.12.7",
+          "source": "sources/seedbed/swete-genesis-10-12.tsv",
+          "source_sha256": "eb232625971291149a7db4b8a6384ee7d9d1161967d032a7de2f0ca645c4cd43",
+          "row_sha256": "27ac9af94fa6011644eeb3b4ef5a72cd7b7002d75d53fc8f4eb3e0e2a6a94222",
+          "phrase": "Τῷ σπέρματί σου δώσω τὴν γῆν"
+        },
+        {
+          "witness": "Nestle 1904",
+          "ref": "09.03.08",
+          "source": "sources/promises/greek-selected.txt",
+          "source_sha256": "8193d74c1e948f4c50994852e4ac5b37cba7dcccf0c5ce1e056fb180c7f2069a",
+          "row_sha256": "5720dcfd9ce119f2fea1dae8626a9258878dcee4f070322be23a147a8d5269ca",
+          "phrase": "ἐνευλογηθήσονται"
+        }
+      ],
+      "limit": "Collective and representative uses of seed must be assessed in context; land promise and later possession are not identical."
+    },
+    {
+      "id": "GEN-LIFE-003",
+      "kind": "source_observation",
+      "claim": "Nephesh refers contextually to persons acquired in Haran and Abram’s own threatened life; compare Genesis 2:7.",
+      "anchors": [
+        {
+          "witness": "OSHB WLC",
+          "ref": "Gen.12.5",
+          "source": "sources/oshb/Gen.xml",
+          "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+          "lemmas": [
+            "5315",
+            "834",
+            "6213"
+          ],
+          "matching_token_ids": [
+            [
+              "01GoM",
+              "01Qit",
+              "01EWH"
+            ]
+          ]
+        },
+        {
+          "witness": "OSHB WLC",
+          "ref": "Gen.12.13",
+          "source": "sources/oshb/Gen.xml",
+          "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+          "lemmas": [
+            "2421",
+            "5315"
+          ],
+          "matching_token_ids": [
+            [
+              "01WtS",
+              "01PiF"
+            ]
+          ]
+        },
+        {
+          "witness": "OSHB WLC",
+          "ref": "Gen.2.7",
+          "source": "sources/oshb/Gen.xml",
+          "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+          "lemmas": [
+            "5315",
+            "2416"
+          ],
+          "matching_token_ids": [
+            [
+              "01nWb",
+              "01GXk"
+            ]
+          ]
+        },
+        {
+          "witness": "Swete Old Greek",
+          "ref": "Gen.12.5",
+          "source": "sources/seedbed/swete-genesis-10-12.tsv",
+          "source_sha256": "eb232625971291149a7db4b8a6384ee7d9d1161967d032a7de2f0ca645c4cd43",
+          "row_sha256": "92113f61c3cea57fb9c1566862dd7964fbf70fddf5dbb1f6efef18a577ae5eb1",
+          "phrase": "πᾶσαν ψυχὴν ἣν ἐκτήσαντο"
+        }
+      ],
+      "limit": "Lexical relations do not independently adjudicate an ontology of the interval between death and resurrection."
+    }
+  ],
+  "premises": [
+    {
+      "id": "HIST",
+      "status": "hypothesis",
+      "meaning": "All relevant heavenly agents were already in the completed state at the time of the narrated acts.",
+      "depends_on": [
+        "GEN-SON-002"
+      ],
+      "closure": "Requires a historical scope argument beyond Luke 20’s comparison."
+    },
+    {
+      "id": "NO_MARRIAGE",
+      "status": "hypothesis",
+      "meaning": "The completed state excludes marriage for all relevant completed agents.",
+      "depends_on": [
+        "GEN-SON-002"
+      ],
+      "closure": "The resurrection scope is explicit; extension to all relevant completed agents is separately scoped."
+    },
+    {
+      "id": "NO_SIN",
+      "status": "hypothesis",
+      "meaning": "The completed state excludes sin permanently for all relevant completed agents.",
+      "depends_on": [
+        "GEN-SON-002",
+        "GEN-SON-003"
+      ],
+      "closure": "Do not derive from mortality alone; requires a separate permanence argument."
+    }
+  ],
+  "draft_chapters": [
+    10,
+    11,
+    12
+  ],
+  "draft_hashes": {
+    "Gen.10.1": "39eeaaebda731f3cd557e2fd462035be3a0461b368234e9c5421679f08cf5fb8",
+    "Gen.10.2": "53cfcb89d2200b7f5f846b71fb0b4a4285759b5eeaaec0730ab846e1eb7b1ba5",
+    "Gen.10.3": "3b127e68a057592967126e132cc718024c80b3d8067df3cc3be43164c485e4a9",
+    "Gen.10.4": "0edc3cdbde2d907fc00a75db6b7fd47f896d00c79f13692cdaa6cc4329798346",
+    "Gen.10.5": "70b702019f20962db0ba72552d0ebd4e5a66980d16c6974074125dba928c7a94",
+    "Gen.10.6": "886c354755e51d5a0ad36c91a1f43a6255631752e59b9225b75f39d8d1104537",
+    "Gen.10.7": "2a0a9f64b9f784258bdba9178f00c9f5ad4a88d6cda8f9a6036d81006b23ce23",
+    "Gen.10.8": "9bc5604463bf55c7c0f6ee10afeb75a7a3dfd52c322076d1de37baec15ef5882",
+    "Gen.10.9": "aaa808ecfd436699aee63aa23dc851ec83116a095b4a9d68930b115fd62b4e69",
+    "Gen.10.10": "645458a7b940708f85df216ec2c884a2b4962db688a938b14229386bd344c652",
+    "Gen.10.11": "5a04399ab2f62c7ee6c55b07f3846efbf02fdd9c823ebda9998626e48d5e5e56",
+    "Gen.10.12": "ccd7fc8dc3a8b4a17230b1a6f4a3174d771b6cdf243126725cf4dc05addb635c",
+    "Gen.10.13": "19dd2f240d73e92ed6aa0c893bb7d1affce6675236d64a559720db2679708885",
+    "Gen.10.14": "19e154751ffa1af6dfc645d5369b11bde3afd39da62a71eb7111a542f5231b25",
+    "Gen.10.15": "2ef1e49621db63b0b466890d35b33f301585e44d4d896a0f58657dac56934a9f",
+    "Gen.10.16": "2273b1d68342a12c1a747ea0fc52d9bf3ab2909e029e35e45e47bdff0a7be79f",
+    "Gen.10.17": "b96c98d568ff1c56ffc9b158dc71310815d70de1086d210be4dd820f677ad352",
+    "Gen.10.18": "0f6d70bde5fea963a6b9c6c767523a1151e1843051b44e8116bf9c8cebb4cc69",
+    "Gen.10.19": "7cdfb655c318ac9de84ee2ec9ca8d7dd02b0e05494c1b3d09c49c793477afcdb",
+    "Gen.10.20": "4dac264d1d9fa8ffacf1e225cf10448ce011e94e11683e3acec1a32af52d1e6f",
+    "Gen.10.21": "ad7347b7ceb46c739569471801af7e5bb09f09afe3b672ecf0dd0a3051fdc339",
+    "Gen.10.22": "95ff25225353bc19d590cfd59a44ea5ff86847631c137b1d33a269aaab07b61b",
+    "Gen.10.23": "92281a6bb6ecda51d97911e7de82006fd5cdf3cf038d03b8fefaceb60ee996ee",
+    "Gen.10.24": "2b664a1ca2543d40332afbec721d5e40c1542a777a56d35b60062e0b0a66495f",
+    "Gen.10.25": "f7529e559d892fd569c102de707f326ac85c1ac16de791164d4345af21ca0773",
+    "Gen.10.26": "ba203e6ebdf32fcdb4e8716420dd17e97df67820adf7df86ac16659a19e63d3d",
+    "Gen.10.27": "311ca1131d349ab5ab7ee5cabecd0474b188f14933853bbfc01f62b9edc3506e",
+    "Gen.10.28": "e87f543ef18cf771e6ca7936f955b650a199a94e981582925d803e50b62acdaf",
+    "Gen.10.29": "193e9629d9b38dcb7f5a82795a13cf75a470155e061d49091f6cf0afbc9bc6dc",
+    "Gen.10.30": "54dbf2491b1865ccbeb9aa06160e05f1481b444edf084e1122e80c00a38ddb7c",
+    "Gen.10.31": "a963bfaa550a4f3bc03680fe1ce8ea219a42deea9f15596db24c10cbd82b612a",
+    "Gen.10.32": "4fa2dbeb8b576e015eccea4f1a0c0c9820bf4ac903b3d0e77146ef740d128a1a",
+    "Gen.11.1": "9f23f548b36ccc344fad079c4623544bd5d5d6395deaa2735bb5e9ae4003a7a9",
+    "Gen.11.2": "0b01feba0b9dc95e2f6d4e225011650372f95ef94eb09da8fc85423a29c95c7a",
+    "Gen.11.3": "d6ef1445fc046ee03e2dc8136a512ace60c19f493ed860e07f706c02e24d6d8e",
+    "Gen.11.4": "32460e3582dbf92a16f4b4a8f015b5ba5143470946e63ef83c135c076db66eb0",
+    "Gen.11.5": "3f66b122166e418efeb4b4228c142df8cb1944383e5cc21ee33cb012d5e796b5",
+    "Gen.11.6": "b3202d12b093772889da6f09097066b2df8668a6b53fa3a3ccac4d2d284bf878",
+    "Gen.11.7": "f8db9af0e2b336579dae1736e00613c4975ac07209ffff7015b06ba02e00bc83",
+    "Gen.11.8": "817552408c8fada4b8335e5756767964f7218decb2eba64be0dd3b4e43b0890a",
+    "Gen.11.9": "9420c8bcf6aa5472280f0a09619d5baa69c2362ffd51176af17b5df05b5f9625",
+    "Gen.11.10": "85a5b36421a1f7761a0a4e4dadc3452cb56f6599d0aea6521f8abd572b3f3480",
+    "Gen.11.11": "5cd4ca4b355d871f474f4660a878370ae538506ce2707172b517392e6ce4dd46",
+    "Gen.11.12": "4893e8e6fc1b69a029bb4952d941117b259ccebc60376adc746454d24fa2e136",
+    "Gen.11.13": "30d6b7f30185a7dc89f969c01766f6c95de1e1c7657c4361850199564c351412",
+    "Gen.11.14": "5da1a0431cf5aa33cb4958289b03e6707099d9c2d95a1d02e0831db5c8d843dc",
+    "Gen.11.15": "4d128cfceaeddc917745540a348b28b9d273d2593ed5ffced9c91ca565759541",
+    "Gen.11.16": "e10035ffd87c1e4be0ba79fecb032fdf39deee732c257c235ea1fee9bd000897",
+    "Gen.11.17": "a39883a1dca8666fb9d96121f1a61e623fb8f7b4779c4c4480a50f9803735e15",
+    "Gen.11.18": "40fd487e9d14fdab14ccbe72b2c170fef7f92a49238c7dadef4faabe31fdc1c4",
+    "Gen.11.19": "1cba8b28bdff2b73967c6c548973d7a9f67a372c8fcecc656fdf9d3ffc2d3d97",
+    "Gen.11.20": "ca973c80c58da99490623aceab9b76427321711ca8bb23e7722d216f950e6af5",
+    "Gen.11.21": "a1ac1f604d16ff8e581fcbff631fbe201598c24103fa251c2d0cac7983a4e928",
+    "Gen.11.22": "19117fe5ee5a05ad7365ee813c72141de9bc23707a1490f6d1434d17eab86ac7",
+    "Gen.11.23": "24dc3a78b5121dfcaae5d9b458609c48bf496ea9a29e20a511ef5fe968fa5a00",
+    "Gen.11.24": "32e0c08a372c194ffd85479c6db7197e448b7f40e9daa7a517f6685138b9150f",
+    "Gen.11.25": "bbe70d5ecb55e99a6ac9d2047b1dbc0bcd6816cb791d11a49d1fab06b43ed373",
+    "Gen.11.26": "d3b01d93f04593af15e39bfd4148eb8ab383601cc47ccc56217b6281d7e910f4",
+    "Gen.11.27": "c122549a4652fef20cbe41fb4826177bd24c733a80447119eed29f8252e7f53c",
+    "Gen.11.28": "18e1af4b44aa7c2bf9ad9bcc7197dc88568fee11225e9e3d7bb40991955f055d",
+    "Gen.11.29": "7e79bfbde058646746cf5c7625a2d89c3ad57adf68b37294ce809987de67775f",
+    "Gen.11.30": "3deb85c51274b3cde63a64781b9229ed531253c009e938064f56d361f8cebe0e",
+    "Gen.11.31": "6938c91b8f77b491f82bed75f24e4117be8d47baeb5a8bb0d3e2d6559809b0be",
+    "Gen.11.32": "8021573843452b3dd5eacaba1474b4708883cf07b7a05a646f4ba0196ec9ba33",
+    "Gen.12.1": "3e32917eec70c804189e102eed9b986c01cfdb0b245c3cf60353f7321a479536",
+    "Gen.12.2": "c55ca24c23f535cb603f6b988c03b52237c5ae19206889d6e05a6e78fe8b65f7",
+    "Gen.12.3": "a65b9d52eeac111c2e84b503ce09f049c8c98729e068ad3c87d006f0e696de6f",
+    "Gen.12.4": "43caaf8f5c3761fd93b975ae036a8a6a62f551bd8f51a5aadca264b65108f0d6",
+    "Gen.12.5": "b99c5b38a16792117f3653e34a04365b9fdf07ce859325ed3dae8ae9055d7f72",
+    "Gen.12.6": "ff8680d49b9ae313dfa0f06db4549e6d1d648c89800d9119d67e9869d22df92a",
+    "Gen.12.7": "4a36b51e30c262349e32f082396052dc84e385558bf1155ceb2f86e7c20a5139",
+    "Gen.12.8": "b6385da702dafdd1077aca9f7b2e9d108b234a306b06d72196366b87c1b76d2c",
+    "Gen.12.9": "25a5efcba184b0d10de79d6ccdf1cd3e3cdf136c31464b5ce4d2056cbb82c43a",
+    "Gen.12.10": "bbfcb0d59417841b647c9d6e94f202a1780d327ed7d6d7cf5ba4cf38a6ecff8a",
+    "Gen.12.11": "c82269e2b3839fe6fd37ab0a217834d39bdbeaee5e5c6fb134957dcf2afa7bac",
+    "Gen.12.12": "3b488d4784eb09f56142831378fe7a33fd40af6a7158d0bd2f1b68daed8ebb81",
+    "Gen.12.13": "fa05dcb6cd4532a3b46b680d17636c5ee60e34edb8212d00566ade1a7f2a240c",
+    "Gen.12.14": "9941cf6540fad0b008c50740e3a7b27cd20ab459852154aea512778a76675dcc",
+    "Gen.12.15": "2e30f7910d331772886ab4c25fd9645aaba149be55da6ed88c299e5e1e5edefe",
+    "Gen.12.16": "391d8c86d2d0726b310752494a64f3e48e197217714dfe43cdeead1d66586e6c",
+    "Gen.12.17": "36a65684fe83dc32014129c755ad5611129c3781ec37a3a3dcb72815abd4dd43",
+    "Gen.12.18": "a74aae36eb1d9410981fe5434378cec3dae5016edd4ffc93c79fe2e3b7fc508c",
+    "Gen.12.19": "fef0acd74b4e71ed9e7d5f1a83f14e74a05d5611d5d17f8bde39dc202c186ce9",
+    "Gen.12.20": "23e2e94284949a6b215d6c5645fa0792ebf3f4ac7d7143a748ed9cbe73c808da"
+  },
+  "promotion": "NO: draft and conditional model only; variant collation and external review pending."
+}
