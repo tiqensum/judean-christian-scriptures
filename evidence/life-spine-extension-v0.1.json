@@ -1,0 +1,127 @@
+{
+  "id": "SCRIPTURE-LIFE-SPINE-004",
+  "parent": "SCRIPTURE-SPINE-001",
+  "parent_sha256": "19db58df72270bb609ae91bc09a680896f83c05bde4404533a68fee9d6a9ab99",
+  "nodes": [
+    {
+      "id": "L01",
+      "name": "Created life and death-capability",
+      "lane": "text/candidate",
+      "dependencies": [
+        "F02",
+        "F04"
+      ],
+      "anchors": [
+        "Gen 2:7",
+        "Gen 3:22\u201324",
+        "1 Cor 15:45\u201346"
+      ]
+    },
+    {
+      "id": "L02",
+      "name": "Life in Son before bodily completion",
+      "lane": "reception",
+      "dependencies": [
+        "F06",
+        "C04"
+      ],
+      "anchors": [
+        "1 John 3:2,14",
+        "1 John 5:11\u201313",
+        "Rom 8:23"
+      ]
+    },
+    {
+      "id": "L03",
+      "name": "Sin act, confession, remission and death distinguished",
+      "lane": "reception",
+      "dependencies": [
+        "F03",
+        "F04",
+        "L02"
+      ],
+      "anchors": [
+        "1 John 1:8\u20132:2",
+        "1 John 5:16\u201318",
+        "Rom 6:23"
+      ]
+    },
+    {
+      "id": "L04",
+      "name": "Sinless mortal Christ, death, resurrection",
+      "lane": "reception",
+      "dependencies": [
+        "C02",
+        "C03",
+        "L01"
+      ],
+      "anchors": [
+        "Heb 4:15",
+        "Phil 2:8",
+        "Rom 6:9"
+      ]
+    },
+    {
+      "id": "L05",
+      "name": "Bodily incorruption and mature sonship",
+      "lane": "reception",
+      "dependencies": [
+        "L02",
+        "L04",
+        "R03"
+      ],
+      "anchors": [
+        "1 Cor 15:53\u201354",
+        "Luke 20:35\u201336"
+      ]
+    },
+    {
+      "id": "L06",
+      "name": "Permanent abiding route to completed nonsin",
+      "lane": "bridge",
+      "dependencies": [
+        "L02",
+        "L03",
+        "L05",
+        "B04"
+      ],
+      "anchors": [
+        "1 John 2:28",
+        "1 John 3:6,9",
+        "Rev 22:3\u20135"
+      ]
+    },
+    {
+      "id": "L07",
+      "name": "Unremitted executed-death route to completed nonsin",
+      "lane": "bridge",
+      "dependencies": [
+        "L03",
+        "L05",
+        "B04"
+      ],
+      "anchors": [
+        "Rom 6:23",
+        "1 John 5:16\u201318",
+        "Luke 20:36"
+      ]
+    },
+    {
+      "id": "L08",
+      "name": "Apply completed nonsin to historical heavenly messengers",
+      "lane": "bridge",
+      "dependencies": [
+        "L06",
+        "L07",
+        "B02"
+      ],
+      "anchors": [
+        "Ps 103:20\u201321",
+        "Luke 20:36",
+        "Jude 6",
+        "2 Pet 2:4"
+      ]
+    }
+  ],
+  "note": "Research dependencies; routes L06 and L07 are alternatives, not both required; L08 additionally requires historical scope."
+}
