@@ -1,0 +1,89 @@
+{
+  "id": "SCRIPTURE-LIFE-CORRESPONDENCE-004",
+  "lean_sha256": "a6af016a4d8af895ec5388792dbc60d55ac89954a5c164e1b0980d3dceb18c89",
+  "hol_sha256": "0925f5c4dc474474b44aef60f843427f34a7199d10d9ab984bd48d54dd38afac",
+  "matched": [
+    {
+      "lean": "ScriptureLean.AdamChristLife.constructive_witness_coherent",
+      "hol": "Adam_Christ_Life.constructive_witness_coherent"
+    },
+    {
+      "lean": "ScriptureLean.AdamChristLife.created_life_not_irreversible_immortality",
+      "hol": "Adam_Christ_Life.created_life_not_irreversible_immortality"
+    },
+    {
+      "lean": "ScriptureLean.AdamChristLife.sinless_mortal_then_dead_then_immortal",
+      "hol": "Adam_Christ_Life.sinless_mortal_then_dead_then_immortal"
+    },
+    {
+      "lean": "ScriptureLean.AdamChristLife.present_life_and_forgiveness_not_bodily_immortality",
+      "hol": "Adam_Christ_Life.present_life_and_forgiveness_not_bodily_immortality"
+    },
+    {
+      "lean": "ScriptureLean.AdamChristLife.child_can_abide_after_confession",
+      "hol": "Adam_Christ_Life.child_can_abide_after_confession"
+    },
+    {
+      "lean": "ScriptureLean.AdamChristLife.bodily_completion_adds_what_present_life_does_not",
+      "hol": "Adam_Christ_Life.bodily_completion_adds_what_present_life_does_not"
+    },
+    {
+      "lean": "ScriptureLean.AdamChristLife.raising_not_itself_incorruptibility",
+      "hol": "Adam_Christ_Life.raising_not_itself_incorruptibility"
+    },
+    {
+      "lean": "ScriptureLean.AdamChristLife.all_bridge_sets_nonempty",
+      "hol": "Adam_Christ_Life.all_bridge_sets_nonempty"
+    },
+    {
+      "lean": "ScriptureLean.AdamChristLife.exact_two_routes",
+      "hol": "Adam_Christ_Life.exact_two_routes"
+    },
+    {
+      "lean": "ScriptureLean.AdamChristLife.abiding_route_without_penalty_route",
+      "hol": "Adam_Christ_Life.abiding_route_without_penalty_route"
+    },
+    {
+      "lean": "ScriptureLean.AdamChristLife.death_route_without_abiding_route",
+      "hol": "Adam_Christ_Life.death_route_without_abiding_route"
+    },
+    {
+      "lean": "ScriptureLean.AdamChristLife.remission_blocks_death_only_route",
+      "hol": "Adam_Christ_Life.remission_blocks_death_only_route"
+    },
+    {
+      "lean": "ScriptureLean.AdamChristLife.permanent_abiding_without_act_scope_insufficient",
+      "hol": "Adam_Christ_Life.permanent_abiding_without_act_scope_insufficient"
+    },
+    {
+      "lean": "ScriptureLean.AdamChristLife.permanent_abiding_excludes_sin",
+      "hol": "Adam_Christ_Life.permanent_abiding_excludes_sin"
+    },
+    {
+      "lean": "ScriptureLean.AdamChristLife.completion_unremitted_execution_route",
+      "hol": "Adam_Christ_Life.completion_unremitted_execution_route"
+    },
+    {
+      "lean": "ScriptureLean.AdamChristLife.historical_heavenly_scope_still_needed",
+      "hol": "Adam_Christ_Life.historical_heavenly_scope_still_needed"
+    },
+    {
+      "lean": "ScriptureLean.AdamChristLife.pattern_scope_does_not_exclude_act",
+      "hol": "Adam_Christ_Life.pattern_scope_does_not_exclude_act"
+    },
+    {
+      "lean": "ScriptureLean.AdamChristLife.exact_signature",
+      "hol": "Adam_Christ_Life.exact_signature"
+    },
+    {
+      "lean": "ScriptureLean.AdamChristLife.exact_counts",
+      "hol": "Adam_Christ_Life.exact_counts"
+    }
+  ],
+  "hol_extra": [
+    "exact_matrix"
+  ],
+  "certificate_sha256": "84a71bc0cb9a0732fe8b7bc998deb577aa1c34127ab2a8af7e4e213f4c2af638",
+  "evidence_sha256": "bf3e426837cdb47b2d2c37fc755ef05d2e4d56cfbd30c8aaaaaed861f3debfab",
+  "scope": "Named obligations and exact finite matrix; no claim arbitrary theorem-language equivalence."
+}
