@@ -22,3 +22,7 @@ Maintain source-bound seed IDs with competing hypotheses, falsifiers, contextual
 
 ## Structural promise dependencies
 The [promise structure graph](evidence/promise-structure.json) establishes Abrahamic and Davidic source-bound axes alongside the Genesis life/death seed. Review affected downstream nodes when a seed changes; distinguish direct Hebrew source, explicit Greek reception, scope distinctions and hypothesis bridges. Never enforce a proposed theological conclusion against materially contrary wording or conflate fulfillment, heirship and personal receipt.
+
+## Flood and covenant dependency control
+
+[GEN-FLOOD-005](docs/FLOOD_COVENANT.md) records contextual breath/life, identity, timing, blood, covenant and family-oracle controls. The Noahic covenant is structurally related to but distinct from Abrahamic and Davidic promises. Preserve witness-specific differences and reopen dependent candidate hashes when new evidence changes a reading.

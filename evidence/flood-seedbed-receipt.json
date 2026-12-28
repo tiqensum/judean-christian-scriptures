@@ -1,0 +1,2150 @@
+{
+  "schema_version": 1,
+  "id": "GEN-FLOOD-005",
+  "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+  "seed_dependencies": [
+    "GEN-NEPHESH-001",
+    "GEN-LIFE-002",
+    "GEN-PROM-003",
+    "DAV-PROM-004"
+  ],
+  "state": "provisional translation and scoped source probes; release blocked",
+  "witnesses": [
+    {
+      "id": "swete-flood",
+      "path": "sources/flood/swete-genesis-06-09.tsv",
+      "edition": "Swete, The Old Testament in Greek, Vol. I, 4th edition (1909; reprinted 1925)",
+      "upstream": "https://github.com/openlxx/openlxx.org/blob/3cdcb910b1574976428fc24c1914f42267411c47/data/sources/swete/01-gen.tsv",
+      "license": "public domain edition; CC0 transcription",
+      "sha256": "fa051bc62e702a28904b58b09d293176db97f53636425b48b337bcbc6c2be4b7",
+      "parent_archive_source_sha256": "2005aab9dd61a6056486a6d36081db849a4eff94104b795fd3c1336f06f082c8",
+      "rows": 97,
+      "extraction": "header and exact byte lines with chapter 6,7,8,9 from archived pinned complete file"
+    },
+    {
+      "id": "nestle1904-flood",
+      "path": "sources/flood/nestle1904-noah-flood.tsv",
+      "edition": "Nestle 1904",
+      "upstream": "https://github.com/biblicalhumanities/Nestle1904/blob/713f28a3b7d4d66132f5aa809fa223fe79762e5d/morph/Nestle1904.csv",
+      "license": "public domain edition and transcription; source annotations CC0",
+      "sha256": "50bd08c924354f817d3e0d07e726d5cf250809cd4e8a72b6ed6c13e01126aba8",
+      "parent_archive_source_sha256": "50bd08c924354f817d3e0d07e726d5cf250809cd4e8a72b6ed6c13e01126aba8",
+      "rows": 24,
+      "extraction": "byte-identical archived projection of 441 source words in 24 verse rows (single spaces)"
+    }
+  ],
+  "source_scope": 97,
+  "cases": [
+    {
+      "id": "identity",
+      "translation_anchors": [
+        {
+          "verse": "Gen.6.2",
+          "token_ids": [
+            "01BTq",
+            "01qmD",
+            "01T54",
+            "01KK7",
+            "01xrB",
+            "012tb",
+            "01AAU",
+            "01fKo",
+            "01hrP",
+            "01NXB",
+            "01cv9",
+            "018HL",
+            "01sDr",
+            "01Xyc",
+            "01nYo"
+          ],
+          "candidate_sha256": "3862423c5360e66b9a1123f4ad4d37d94ef170643776f04987730639c304dc3d"
+        },
+        {
+          "verse": "Gen.6.4",
+          "token_ids": [
+            "01Z3e",
+            "01Kzf",
+            "01orc",
+            "0162Y",
+            "01k5t",
+            "01KZM",
+            "01rez",
+            "01HUJ",
+            "01psq",
+            "01WRG",
+            "01wbu",
+            "01Bav",
+            "01GVi",
+            "01Csn",
+            "01R9z",
+            "01tn3",
+            "01uiF",
+            "01hmQ",
+            "01pj9",
+            "01gza",
+            "01nh4",
+            "01yip",
+            "01yhX"
+          ],
+          "candidate_sha256": "3f15120dbdc242f75d11cbb896e20d1b163a3b12024b22e89bd95853a469e492"
+        }
+      ],
+      "context_anchors": [
+        {
+          "verse": "Gen.3.6",
+          "token_ids": [
+            "01yMS",
+            "01RZD",
+            "01T97",
+            "015L1",
+            "01nY7",
+            "01S83",
+            "01SDb",
+            "01DKS",
+            "01YKr",
+            "01r66",
+            "01TW5",
+            "01KaN",
+            "01FsE",
+            "017Np",
+            "01965",
+            "01MeK",
+            "01Pw8",
+            "01Bxn",
+            "01Gne",
+            "01uXm",
+            "01Cmf"
+          ]
+        },
+        {
+          "verse": "Gen.4.25",
+          "token_ids": [
+            "014VF",
+            "0172H",
+            "0125j",
+            "01Vo3",
+            "01dhD",
+            "016uw",
+            "01zjv",
+            "011Mn",
+            "016qW",
+            "01Zjx",
+            "01aoZ",
+            "01EJP",
+            "014HM",
+            "01EjA",
+            "01E1f",
+            "01Hwq",
+            "01MWU",
+            "01vD2",
+            "01ygZ",
+            "016YP",
+            "01UhH",
+            "01MSM"
+          ]
+        },
+        {
+          "verse": "Gen.4.26",
+          "token_ids": [
+            "01TYN",
+            "01cMr",
+            "014Up",
+            "01pa1",
+            "01GDg",
+            "01ZxK",
+            "01KpZ",
+            "01nwq",
+            "01Lgy",
+            "015AY",
+            "01HUX",
+            "01RYU",
+            "013Q1",
+            "01ikx"
+          ]
+        },
+        {
+          "verse": "Gen.5.22",
+          "token_ids": [
+            "01i8S",
+            "016z9",
+            "015Py",
+            "01AHL",
+            "01xF2",
+            "01rbR",
+            "01deN",
+            "01m4c",
+            "01Lrp",
+            "01c4q",
+            "01xqq",
+            "01XdH",
+            "01NvG",
+            "01vnB"
+          ]
+        },
+        {
+          "verse": "Gen.5.24",
+          "token_ids": [
+            "01bwc",
+            "01tSL",
+            "01HZZ",
+            "01Bo3",
+            "01Mos",
+            "01JJB",
+            "01yAj",
+            "01Gon",
+            "01Fu4"
+          ]
+        }
+      ],
+      "swete_probes": [
+        {
+          "verse": "Gen.6.2",
+          "matched_phrase": "ἄγγελοι τοῦ θεοῦ",
+          "row_sha256": "3a84355a6063fcccb14c9ffd5b16aba5100229467c1b0f7eb60580e5f1408190"
+        },
+        {
+          "verse": "Gen.6.4",
+          "matched_phrase": "υἱοὶ τοῦ θεοῦ",
+          "row_sha256": "474eae5197ca9ea898be64e1f975b2cce4f4ad22cf810b5353da56040206c7a8"
+        },
+        {
+          "verse": "Gen.6.4",
+          "matched_phrase": "γίγαντες",
+          "row_sha256": "474eae5197ca9ea898be64e1f975b2cce4f4ad22cf810b5353da56040206c7a8"
+        }
+      ],
+      "nestle_probes": [
+        {
+          "verse": "2Pet.2.4",
+          "matched_phrase": "ἀγγέλων ἁμαρτησάντων",
+          "row_sha256": "aff67a18e2cc3ef14a2d11fac29064a4c89082ebba94ca9cc90ffd0fb66f75d8"
+        },
+        {
+          "verse": "2Pet.2.5",
+          "matched_phrase": "Νῶε",
+          "row_sha256": "5731cc3353a36eec4428d658672a14446be2f8afe30d1559d5848d6ff477aab7"
+        },
+        {
+          "verse": "Jude.1.6",
+          "matched_phrase": "ἀγγέλους",
+          "row_sha256": "ab8828fd41421a4c6e4d7c0b842b31118ae20b75624b4e0dbacde20727e12ee6"
+        }
+      ],
+      "observation": "Repeated Hebrew title and seeing/good/taking echo; Old Greek distinguishes angels and sons, an early competing interpretation. The Greek epistles place angelic and Noah judgment in proximity but do not explicitly name the Genesis marriage participants.",
+      "preferred_draft": "Retain sons of God and Nephilim. Test human covenant-line, ruling class and heavenly-being models symmetrically; none identifies both groups by name in the Hebrew. Do not turn narrative analogy into genealogy.",
+      "reopen_if": "Further Job 1:6; 2:1; 38:7, Numbers 13:33, human divine sonship texts and Luke 20:35–36; independently collate Greek variants. A source-level naming or stronger referent constraint would reopen.",
+      "verify": "blocked pending independent linguistic review and variant collation"
+    },
+    {
+      "id": "mortality120",
+      "translation_anchors": [
+        {
+          "verse": "Gen.6.3",
+          "token_ids": [
+            "01pow",
+            "01j9W",
+            "01c3J",
+            "01a5b",
+            "01wEY",
+            "01EQ4",
+            "01avL",
+            "017ej",
+            "01amD",
+            "01VUr",
+            "01yB6",
+            "01c5N",
+            "01T55",
+            "01peT",
+            "01Ksj"
+          ],
+          "candidate_sha256": "b29d268bc87a782703c9c3ae6752801c9cdcb0e4ea74c0468aaa5aea862f1711"
+        },
+        {
+          "verse": "Gen.7.6",
+          "token_ids": [
+            "01aee",
+            "01CqB",
+            "01UWF",
+            "012Ha",
+            "01EnP",
+            "01nb6",
+            "01YMF",
+            "01BAm",
+            "01xLv",
+            "01ENs"
+          ],
+          "candidate_sha256": "10a5d1a26eb2c3977c8fd9d70b1255974e515744b5d70111f2d8f53e27d7872a"
+        },
+        {
+          "verse": "Gen.9.28",
+          "token_ids": [
+            "01grp",
+            "0162m",
+            "013iU",
+            "01VM7",
+            "01MLL",
+            "014Gd",
+            "01KJT",
+            "01usd",
+            "011WV"
+          ],
+          "candidate_sha256": "48fbe6bc3875870ac1aa78bdccbcd5db6764133eb6bb5763def83c3f43b13abe"
+        },
+        {
+          "verse": "Gen.9.29",
+          "token_ids": [
+            "01BBr",
+            "01mUf",
+            "01KL5",
+            "01ry1",
+            "01C5C",
+            "01hY2",
+            "01dNn",
+            "01T9N",
+            "01Fig",
+            "01h9t"
+          ],
+          "candidate_sha256": "3fbf13548bd758a230455456ede4b9bbda49d1cbeee1129caa54aaa7a0d4295d"
+        }
+      ],
+      "context_anchors": [
+        {
+          "verse": "Gen.5.32",
+          "token_ids": [
+            "01GBT",
+            "01h66",
+            "016Dk",
+            "01r7r",
+            "01oJg",
+            "01me1",
+            "01oxa",
+            "01YiJ",
+            "01Ypk",
+            "01C33",
+            "01W8V",
+            "012Z4",
+            "01uX2",
+            "01TPk"
+          ]
+        },
+        {
+          "verse": "Gen.11.10",
+          "token_ids": [
+            "01c8D",
+            "019se",
+            "01rn8",
+            "01nqT",
+            "01wMG",
+            "01MNS",
+            "01Y7c",
+            "01ohk",
+            "01ujT",
+            "01sac",
+            "01URC",
+            "01uyH",
+            "019oK"
+          ]
+        },
+        {
+          "verse": "Gen.11.11",
+          "token_ids": [
+            "01nuG",
+            "01Uae",
+            "015P4",
+            "01pNa",
+            "01xdk",
+            "01aQh",
+            "016HC",
+            "01Pz9",
+            "01Hq3",
+            "01Rne",
+            "01AFm",
+            "01CqQ"
+          ]
+        },
+        {
+          "verse": "Gen.11.12",
+          "token_ids": [
+            "014pF",
+            "01uJp",
+            "01TaS",
+            "01LLF",
+            "01bDy",
+            "01iov",
+            "01sPA",
+            "01CJX"
+          ]
+        },
+        {
+          "verse": "Gen.11.13",
+          "token_ids": [
+            "01ANN",
+            "0195S",
+            "018xm",
+            "01gX2",
+            "01r7E",
+            "01bzy",
+            "01Zd9",
+            "018Dv",
+            "01NTZ",
+            "01775",
+            "01Fmt",
+            "01eCW",
+            "012pa",
+            "01kxp"
+          ]
+        },
+        {
+          "verse": "Gen.25.7",
+          "token_ids": [
+            "01dbh",
+            "01YA5",
+            "01xjv",
+            "011dS",
+            "01E92",
+            "01Fys",
+            "01Xse",
+            "01aEj",
+            "01mGS",
+            "013Lv",
+            "01vrK",
+            "01k1r",
+            "01CZZ"
+          ]
+        }
+      ],
+      "swete_probes": [
+        {
+          "verse": "Gen.6.3",
+          "matched_phrase": "καταμείνῃ τὸ πνεῦμά μου",
+          "row_sha256": "e50aec0e2b708ce466908ec1fb1b7f81c8cfe80e681aad19064806a6a5402dfd"
+        },
+        {
+          "verse": "Gen.6.3",
+          "matched_phrase": "ἑκατὸν εἴκοσι ἔτη",
+          "row_sha256": "e50aec0e2b708ce466908ec1fb1b7f81c8cfe80e681aad19064806a6a5402dfd"
+        }
+      ],
+      "nestle_probes": [
+        {
+          "verse": "1Pet.3.20",
+          "matched_phrase": "μακροθυμία",
+          "row_sha256": "598ff84de40006ad73e7d847c8d46f405b0f975cbb4750de786b2a6153688a5b"
+        },
+        {
+          "verse": "Heb.11.7",
+          "matched_phrase": "Νῶε",
+          "row_sha256": "baff659e6c9fcfdb221ae5c855e54c914bf2e5586b1d852b36982ee2ac3db85c"
+        }
+      ],
+      "observation": "Swete supports remain as one early reading of yadon. Later post-flood humanity includes ages over 120. Patience and Noah's response are explicit in reception; no 120-year endpoint is named there.",
+      "preferred_draft": "Preserve the 120 years, my spirit and flesh; immediate universal lifespan cap incompatible with post-flood ages. Reprieve and gradual lifespan change remain possible.",
+      "reopen_if": "If the number were an additive reprieve ending at Noah's 600-year age, its announcement would be 480; that is a conditional, not a date in the text. Establish the lexical force of yadon and the intended endpoint before selecting.",
+      "verify": "blocked pending independent linguistic review and variant collation"
+    },
+    {
+      "id": "life_breath",
+      "translation_anchors": [
+        {
+          "verse": "Gen.6.17",
+          "token_ids": [
+            "01T4t",
+            "01CXn",
+            "01eoV",
+            "01z2s",
+            "01eW4",
+            "01Kox",
+            "01RGB",
+            "01Upn",
+            "01dXz",
+            "01Bbn",
+            "011Zv",
+            "01TB4",
+            "01oG9",
+            "01prm",
+            "01rwi",
+            "01EAA",
+            "01LxY",
+            "01Frb",
+            "01HJn",
+            "01LuD",
+            "01XnL"
+          ],
+          "candidate_sha256": "09d75f3509f8ee5741e8e90c71019f1f45c4ed7285504d84a729341338315378"
+        },
+        {
+          "verse": "Gen.7.15",
+          "token_ids": [
+            "01WPk",
+            "01J9S",
+            "01Uh6",
+            "01kWu",
+            "01r5S",
+            "01q8B",
+            "01HNg",
+            "01hZZ",
+            "01n3Z",
+            "01nVk",
+            "01cwR",
+            "01JQf",
+            "01aoK"
+          ],
+          "candidate_sha256": "897c4e54eee0ae94a967abde5b33924d4262de9ebc1bfc4d681ab250a65b3adc"
+        },
+        {
+          "verse": "Gen.7.21",
+          "token_ids": [
+            "01YXi",
+            "016gk",
+            "01YsR",
+            "01YJ7",
+            "01xNg",
+            "01SPi",
+            "01dr4",
+            "01ynz",
+            "01oiU",
+            "01uRP",
+            "01bJx",
+            "01etm",
+            "014jW",
+            "01M3G",
+            "01FQm",
+            "01DYw"
+          ],
+          "candidate_sha256": "6b4d179eab4c7fc8a9b01b3af7eccd1d0533f36078ee865b5f251152d97a0dbe"
+        },
+        {
+          "verse": "Gen.7.22",
+          "token_ids": [
+            "01oAy",
+            "013Rx",
+            "01rH2",
+            "012rT",
+            "01jsw",
+            "01VR2",
+            "01MrQ",
+            "01Fu8",
+            "01QCB",
+            "01VcL"
+          ],
+          "candidate_sha256": "4bba62a8bde76ff22642cf39b6ce185fe0b08185d0f2ce5f399ef1b134ac1644"
+        },
+        {
+          "verse": "Gen.8.1",
+          "token_ids": [
+            "01qyW",
+            "011vK",
+            "01vcs",
+            "01jVW",
+            "01q6h",
+            "01TXT",
+            "01i5i",
+            "01n6o",
+            "01V2Z",
+            "01vB3",
+            "01h8U",
+            "01HP6",
+            "01qeA",
+            "013Hf",
+            "017G6",
+            "012aw",
+            "01G9q",
+            "01TE9",
+            "015ne",
+            "01Pq7"
+          ],
+          "candidate_sha256": "5cfebc390690bc7932e99620d37c1e786802f5e67335a460c83c6ab9ce94207e"
+        },
+        {
+          "verse": "Gen.9.29",
+          "token_ids": [
+            "01BBr",
+            "01mUf",
+            "01KL5",
+            "01ry1",
+            "01C5C",
+            "01hY2",
+            "01dNn",
+            "01T9N",
+            "01Fig",
+            "01h9t"
+          ],
+          "candidate_sha256": "3fbf13548bd758a230455456ede4b9bbda49d1cbeee1129caa54aaa7a0d4295d"
+        }
+      ],
+      "context_anchors": [
+        {
+          "verse": "Gen.1.2",
+          "token_ids": [
+            "01LN3",
+            "01Qzf",
+            "01aPd",
+            "01eYX",
+            "01C5U",
+            "01qNN",
+            "01EVS",
+            "01PB6",
+            "0137c",
+            "01x9c",
+            "01yNB",
+            "0129t",
+            "01KZG",
+            "01TZE"
+          ]
+        },
+        {
+          "verse": "Gen.2.7",
+          "token_ids": [
+            "01MDX",
+            "01pPp",
+            "01ieN",
+            "01Csj",
+            "01rHn",
+            "01ViB",
+            "01CFo",
+            "015Ja",
+            "01UXS",
+            "01YQ8",
+            "01Abd",
+            "012UV",
+            "01ZtS",
+            "01gMU",
+            "01nWb",
+            "01GXk"
+          ]
+        },
+        {
+          "verse": "Gen.3.19",
+          "token_ids": [
+            "01TD8",
+            "016R1",
+            "01c7o",
+            "012Ss",
+            "01JyU",
+            "01uF7",
+            "01fbk",
+            "01RxS",
+            "01PTT",
+            "011bY",
+            "01GMz",
+            "01uCN",
+            "01Wmn",
+            "01Lri",
+            "01ymB",
+            "01fac",
+            "01X2q"
+          ]
+        },
+        {
+          "verse": "Gen.5.5",
+          "token_ids": [
+            "01Eq3",
+            "014c8",
+            "01Npb",
+            "01ETF",
+            "01TmV",
+            "01tBT",
+            "01BBm",
+            "01qKL",
+            "01qip",
+            "01p4D",
+            "01G5R",
+            "01GXr"
+          ]
+        }
+      ],
+      "swete_probes": [
+        {
+          "verse": "Gen.7.22",
+          "matched_phrase": "πνοὴν ζωῆς",
+          "row_sha256": "a117c5f0d76bfa96e369c22feb6a5c042e1414b663f0c88f65d43418e543e733"
+        },
+        {
+          "verse": "Gen.7.22",
+          "matched_phrase": "ἀπέθανεν",
+          "row_sha256": "a117c5f0d76bfa96e369c22feb6a5c042e1414b663f0c88f65d43418e543e733"
+        }
+      ],
+      "nestle_probes": [
+        {
+          "verse": "1Pet.3.20",
+          "matched_phrase": "ὀκτὼ ψυχαί",
+          "row_sha256": "598ff84de40006ad73e7d847c8d46f405b0f975cbb4750de786b2a6153688a5b"
+        },
+        {
+          "verse": "1Pet.3.21",
+          "matched_phrase": "ἀναστάσεως",
+          "row_sha256": "7c58b6a47c0f799744ca6b2e324747d6a0ba7702038dbbc7c82a052716c6eeeb"
+        }
+      ],
+      "observation": "Ruach chayyim is repeated in 6:17 and 7:15; 7:22 adds neshamah, nostrils and explicit death. The same Hebrew ruach lemma occurs at 8:1 with wind over earth. Greek 7:22 compresses the expression.",
+      "preferred_draft": "Preserve Hebrew distinctions among spirit, wind, breath, flesh and living being. Eight psychai in 1 Pet 3:20 are the saved persons, not entities disembodied by the flood.",
+      "reopen_if": "Neither preservation nor death vocabulary alone determines intermediate awareness. The referent/time of the imprisoned spirits in 1 Pet 3:19 remains open under GEN-LIFE-002.",
+      "verify": "blocked pending independent linguistic review and variant collation"
+    },
+    {
+      "id": "chronology",
+      "translation_anchors": [
+        {
+          "verse": "Gen.7.4",
+          "token_ids": [
+            "01yYE",
+            "01Aok",
+            "01uxn",
+            "017cw",
+            "01JhN",
+            "012Xh",
+            "01oMP",
+            "01fMQ",
+            "01ngx",
+            "019eB",
+            "01cbT",
+            "01u2m",
+            "01mwg",
+            "01YcV",
+            "01Yny",
+            "01orY",
+            "012jV",
+            "01w3o",
+            "01qch",
+            "01VmY",
+            "01uLw"
+          ],
+          "candidate_sha256": "d8f1d39dd34d2a856c394986de25f327fe5ac79633488e064ece0c363ab6255f"
+        },
+        {
+          "verse": "Gen.7.10",
+          "token_ids": [
+            "01gBQ",
+            "01gVx",
+            "01Q1t",
+            "01pZm",
+            "01qGV",
+            "01TBs",
+            "01sYk",
+            "01yZ9"
+          ],
+          "candidate_sha256": "7c825249571bdf650f5a3366a92dcf66c16e0986351ad9112fe76fe1769ee599"
+        },
+        {
+          "verse": "Gen.7.11",
+          "token_ids": [
+            "01Ee6",
+            "01LvK",
+            "01NsV",
+            "01spB",
+            "01QM1",
+            "01WMi",
+            "01p5C",
+            "01pLh",
+            "015n2",
+            "01WG2",
+            "01ddN",
+            "01oga",
+            "01yLm",
+            "01mAF",
+            "0193w",
+            "01XGn",
+            "01gnt",
+            "01Ycp",
+            "01kGw",
+            "018xG",
+            "01X9f",
+            "01gBY"
+          ],
+          "candidate_sha256": "b5c88d550750c48fa7b31fbafa5ed7c6d6a7feb961c467b0183cbac488bb564f"
+        },
+        {
+          "verse": "Gen.7.12",
+          "token_ids": [
+            "01JSS",
+            "01hzi",
+            "01xKZ",
+            "01GD6",
+            "01e1w",
+            "01fK1",
+            "01UV1",
+            "01pJ8"
+          ],
+          "candidate_sha256": "296027e88ad0036f52809fbdb275fb41f62a323eb2f1d0d1afd17c1658327137"
+        },
+        {
+          "verse": "Gen.7.17",
+          "token_ids": [
+            "01dta",
+            "01vv9",
+            "01bPu",
+            "01t52",
+            "012qG",
+            "01naz",
+            "01QW6",
+            "01vQm",
+            "01gSo",
+            "01ToF",
+            "01R76",
+            "015TM",
+            "01cH4",
+            "01ygk"
+          ],
+          "candidate_sha256": "d2a37b2c2bace11509e8cf16eff40a4412ee287d76bbdae4fb230dcf4409c61a"
+        },
+        {
+          "verse": "Gen.7.24",
+          "token_ids": [
+            "01Mwc",
+            "01kPm",
+            "01Gtv",
+            "01wvJ",
+            "01HWW",
+            "01fR1",
+            "01Z4q"
+          ],
+          "candidate_sha256": "9c430ab7a1f41c8583a384c9fd81dc072d04a9a0611546d7eb16586770eb5b29"
+        },
+        {
+          "verse": "Gen.8.3",
+          "token_ids": [
+            "017uo",
+            "01io8",
+            "01wub",
+            "017qB",
+            "01BM6",
+            "019ci",
+            "01wpi",
+            "01JEg",
+            "01pMT",
+            "01kMd",
+            "01Bqk",
+            "01hjj"
+          ],
+          "candidate_sha256": "146a858e3f2f621be267d0e8c7d93a0a39c46788f062b8ac78748deb3f57f3ac"
+        },
+        {
+          "verse": "Gen.8.4",
+          "token_ids": [
+            "01QL7",
+            "01cRW",
+            "01iWB",
+            "01u7g",
+            "01F46",
+            "01AFT",
+            "01c3h",
+            "01L9o",
+            "01JVQ",
+            "01xdb",
+            "01Moi"
+          ],
+          "candidate_sha256": "6ace0c6c09fcbb1394ecba58f3ad500f8867639aeed5e494c7c3a31a77fd13a0"
+        },
+        {
+          "verse": "Gen.8.5",
+          "token_ids": [
+            "01eqW",
+            "01x8B",
+            "01WgT",
+            "01e9Z",
+            "01fc3",
+            "01Ucu",
+            "018Vy",
+            "01rKw",
+            "01S1Z",
+            "01mBn",
+            "01Ney",
+            "012Bq",
+            "01nKy"
+          ],
+          "candidate_sha256": "b15a4e032bc96ad3b7120e6ca0ad65ba918f4515e3fa922080589d80ceafe3e3"
+        },
+        {
+          "verse": "Gen.8.13",
+          "token_ids": [
+            "014ga",
+            "01qZF",
+            "01o7p",
+            "01BQB",
+            "01dbJ",
+            "015tL",
+            "01Pj9",
+            "01YJJ",
+            "013Kp",
+            "01YWx",
+            "01d4u",
+            "016vh",
+            "01rLV",
+            "01PfL",
+            "01YQQ",
+            "01Dr2",
+            "01AAN",
+            "01FAQ",
+            "01bz3",
+            "01VeC",
+            "01gEf",
+            "011Vr"
+          ],
+          "candidate_sha256": "88f2d91724d215102b74e92876ba26a0e56d874bb30bdcba5c86857cb9d74324"
+        },
+        {
+          "verse": "Gen.8.14",
+          "token_ids": [
+            "01gUg",
+            "01xr5",
+            "01G11",
+            "01D9v",
+            "01ZoM",
+            "01bCV",
+            "01fVR",
+            "01aDa"
+          ],
+          "candidate_sha256": "ca7107cb7f75b1d7ace9e5ec0c7d26ea72f4ca2355745f623ee27f492810e51e"
+        }
+      ],
+      "context_anchors": [],
+      "swete_probes": [
+        {
+          "verse": "Gen.7.11",
+          "matched_phrase": "ἑβδόμῃ καὶ εἰκάδι",
+          "row_sha256": "1012478886fccdf9da08da5ace66f6e3228e864c6271d2c4b5e1cd69f7c17930"
+        },
+        {
+          "verse": "Gen.8.4",
+          "matched_phrase": "ἑβδόμῃ καὶ εἰκάδι",
+          "row_sha256": "68b3e0a67f71da7ea8974e759a2dcab5dfbada20210eaf051556466e9f17935d"
+        },
+        {
+          "verse": "Gen.8.5",
+          "matched_phrase": "ἑνδεκάτῳ μηνί",
+          "row_sha256": "c36ee39120f113541d23e21c7195204fb486c035dfe44fbd348acb26980b9e4d"
+        },
+        {
+          "verse": "Gen.8.14",
+          "matched_phrase": "ἑβδόμῃ καὶ εἰκάδι",
+          "row_sha256": "81abba5c0e9cb46d5de2ece9fd286c6903bf912a1764c2b1dc726fdccf8d6bba"
+        }
+      ],
+      "nestle_probes": [],
+      "observation": "Hebrew dates onset/rest day 17 while Swete has day 27; Hebrew peak visibility month 10 and Swete month 11. Both present onset/rest five month numbers apart. Rain is 40 days; prevailing waters 150 days.",
+      "preferred_draft": "Retain witness-specific dates and durations. Both a shared start and consecutive placement satisfy the duration lengths alone; calendar conversion needs a premise.",
+      "reopen_if": "Collate other witnesses, determine counting convention and month lengths. No exact chronology or construction period is promoted.",
+      "verify": "blocked pending independent linguistic review and variant collation"
+    },
+    {
+      "id": "creation_reprise",
+      "translation_anchors": [
+        {
+          "verse": "Gen.6.5",
+          "token_ids": [
+            "01Rr8",
+            "01q3q",
+            "01zBj",
+            "01mM8",
+            "01Boi",
+            "019tu",
+            "01cJ2",
+            "01qwa",
+            "01U6p",
+            "01gi1",
+            "01zuP",
+            "01RH3",
+            "01tap",
+            "01dpu",
+            "01bEm"
+          ],
+          "candidate_sha256": "a6ae0c577c922e32b746daf74adaa7b5e529ae44d22aa7c271d2f262346bdc26"
+        },
+        {
+          "verse": "Gen.8.17",
+          "token_ids": [
+            "01PUa",
+            "01r3q",
+            "01i7e",
+            "01Mem",
+            "01wNK",
+            "01bwY",
+            "015e6",
+            "01yr6",
+            "01ckn",
+            "01vA4",
+            "01KEn",
+            "01cPC",
+            "01Eoc",
+            "01Pdv",
+            "018F2",
+            "01T2K",
+            "01ouG",
+            "01xxG",
+            "01vin",
+            "01KSD",
+            "01Eiv"
+          ],
+          "candidate_sha256": "713d9549da8b765e90c25b8c9811a68d492107b07edc71a195306a1d0a936851"
+        },
+        {
+          "verse": "Gen.8.21",
+          "token_ids": [
+            "013Gd",
+            "01iWk",
+            "01mCg",
+            "01tq2",
+            "01V3N",
+            "01hKH",
+            "01NHj",
+            "01Pym",
+            "01D5E",
+            "01rsU",
+            "01nrb",
+            "01hgT",
+            "01ycN",
+            "018Zr",
+            "01Lrg",
+            "011L6",
+            "01159",
+            "01yeC",
+            "01Wj8",
+            "01reX",
+            "01Lng",
+            "01CzS",
+            "01RCv",
+            "01x1h",
+            "01YBK",
+            "01GL3",
+            "01r2t",
+            "01rWe",
+            "01zto",
+            "01pCR",
+            "017YV",
+            "01K4a"
+          ],
+          "candidate_sha256": "4b5c7e039be9249178cbc78a044dcdff02c02e8eabc22db9c31c8b503e7d0b2a"
+        },
+        {
+          "verse": "Gen.8.22",
+          "token_ids": [
+            "01N17",
+            "013Nb",
+            "01AES",
+            "01hh3",
+            "018xp",
+            "01wfD",
+            "01Lka",
+            "01irT",
+            "0122j",
+            "012eE",
+            "01sGR",
+            "01FKm",
+            "01eb4",
+            "01fqb"
+          ],
+          "candidate_sha256": "b3413cf520d4fdc171bcbd9d9ec9650531549c67b93efe3f85f94986c5d0c806"
+        },
+        {
+          "verse": "Gen.9.1",
+          "token_ids": [
+            "01DUs",
+            "01NwS",
+            "01SdY",
+            "011bU",
+            "01jno",
+            "01E7d",
+            "01z2B",
+            "01WGp",
+            "01CRu",
+            "01fwL",
+            "01FAr",
+            "01TtK",
+            "01Bqs"
+          ],
+          "candidate_sha256": "b98cad4deb9a9ca28c79c7c78f66df2aae08764569651971a700e434735819b3"
+        },
+        {
+          "verse": "Gen.9.2",
+          "token_ids": [
+            "01UA1",
+            "01gLR",
+            "01T3A",
+            "01tvs",
+            "01gbJ",
+            "01pr6",
+            "01T9M",
+            "01P1q",
+            "01LYS",
+            "01SKN",
+            "01BbD",
+            "01VEJ",
+            "01yhg",
+            "01T7C",
+            "01smW",
+            "01DB1",
+            "01Uz3",
+            "017xd",
+            "01We7",
+            "01ab8"
+          ],
+          "candidate_sha256": "ff239d65a18983a9acef61d174b3055acf215151d62aa04f0c289a076feddc0c"
+        },
+        {
+          "verse": "Gen.9.3",
+          "token_ids": [
+            "01umg",
+            "01DQn",
+            "01Pv1",
+            "01qti",
+            "01y7b",
+            "01mPV",
+            "01X7Q",
+            "01Ls7",
+            "01pbK",
+            "01bd9",
+            "0166B",
+            "01UxB",
+            "01EQ6",
+            "01Hsg"
+          ],
+          "candidate_sha256": "389c8212f3690580ed3e5bba98b6c020848835f22f66bc0e19947ae46ed49db0"
+        },
+        {
+          "verse": "Gen.9.7",
+          "token_ids": [
+            "01kHE",
+            "013yK",
+            "018ib",
+            "01cZW",
+            "01qur",
+            "01kHk",
+            "016Dh"
+          ],
+          "candidate_sha256": "33632c1b549acda5417ae306df45f5ada5a827671eccc764340793cc38f74bc9"
+        }
+      ],
+      "context_anchors": [
+        {
+          "verse": "Gen.1.20",
+          "token_ids": [
+            "01GvF",
+            "01dAC",
+            "01i4W",
+            "01chR",
+            "01Ddq",
+            "01dSp",
+            "01ecS",
+            "012tG",
+            "01Xzm",
+            "01CCj",
+            "01gV8",
+            "01Czz",
+            "01uXX",
+            "01xCL",
+            "01Qnr"
+          ]
+        },
+        {
+          "verse": "Gen.1.28",
+          "token_ids": [
+            "01RuM",
+            "01WFU",
+            "01BJv",
+            "01ExP",
+            "01ypu",
+            "01mP3",
+            "01V8b",
+            "01suQ",
+            "011Su",
+            "01MEz",
+            "01Q2u",
+            "01yT5",
+            "01b5Q",
+            "01F88",
+            "01AXb",
+            "01Wjz",
+            "01bPJ",
+            "01hS1",
+            "01h53",
+            "01vpK",
+            "01G6E",
+            "014vX"
+          ]
+        },
+        {
+          "verse": "Gen.1.29",
+          "token_ids": [
+            "01X1R",
+            "01bsu",
+            "01Ygn",
+            "012gM",
+            "01pAw",
+            "01mVV",
+            "01FMa",
+            "01KPU",
+            "01ki2",
+            "015pZ",
+            "01HWo",
+            "01zkA",
+            "01JMT",
+            "01jEX",
+            "01uUA",
+            "01tKf",
+            "01awE",
+            "01yNT",
+            "01Azu",
+            "01884",
+            "01XMu",
+            "01mrn",
+            "01Xh9",
+            "01D3a",
+            "01wEr",
+            "01Rvc",
+            "01c6V"
+          ]
+        },
+        {
+          "verse": "Gen.1.30",
+          "token_ids": [
+            "018eM",
+            "01xkK",
+            "01rGa",
+            "01fp1",
+            "01Y9g",
+            "01mGU",
+            "01gBW",
+            "01eLD",
+            "0193F",
+            "01eyL",
+            "01pm7",
+            "01teU",
+            "01c58",
+            "01MRA",
+            "01xp4",
+            "01Hki",
+            "01QvZ",
+            "01S38",
+            "01eN1",
+            "01HoD",
+            "01P5s"
+          ]
+        },
+        {
+          "verse": "Gen.3.17",
+          "token_ids": [
+            "01xmV",
+            "01ZvX",
+            "017Ch",
+            "01S67",
+            "01Hmd",
+            "014Yz",
+            "01zbA",
+            "01koP",
+            "01Mdv",
+            "01TXv",
+            "01pbV",
+            "01MSY",
+            "01GXC",
+            "01Y6k",
+            "01ctR",
+            "01Qq3",
+            "01GdR",
+            "01kV4",
+            "01Zy7",
+            "01ozy",
+            "01H6W",
+            "01297",
+            "01Eyi"
+          ]
+        },
+        {
+          "verse": "Gen.5.29",
+          "token_ids": [
+            "01ZK9",
+            "01yjm",
+            "01yxA",
+            "017ug",
+            "01PGz",
+            "01wpp",
+            "01PeV",
+            "01zGh",
+            "018sY",
+            "01Jdo",
+            "016E3",
+            "016P5",
+            "01apQ",
+            "01BqY",
+            "0149o"
+          ]
+        }
+      ],
+      "swete_probes": [
+        {
+          "verse": "Gen.9.1",
+          "matched_phrase": "κατακυριεύσατε αὐτῆς",
+          "row_sha256": "05033ba0a09ffb9f798d29700374b10fc58737fa25c1aba6f5fb8ada568b5860"
+        }
+      ],
+      "nestle_probes": [],
+      "observation": "The three creation imperatives are repeated in 9:1; 6:5 and 8:21 share inclination and heart, with different temporal descriptions. Swete adds rule at 9:1.",
+      "preferred_draft": "Keep the Hebrew renewed commission, added fear and food grant, explicit scope of the ground promise, and persistence of human evil. Do not add the Greek rule clause or inherited-guilt theory.",
+      "reopen_if": "Further Hebrew semantic and manuscript review; differentiate yetser from later doctrinal categories.",
+      "verify": "blocked pending independent linguistic review and variant collation"
+    },
+    {
+      "id": "lifeblood",
+      "translation_anchors": [
+        {
+          "verse": "Gen.9.4",
+          "token_ids": [
+            "01CV5",
+            "01KuH",
+            "01174",
+            "01Nyn",
+            "01L6v",
+            "01mn4"
+          ],
+          "candidate_sha256": "e14a32de6a797d1a144854a528e68527a81603ea02d5115ba3a97a0fb2621b8f"
+        },
+        {
+          "verse": "Gen.9.5",
+          "token_ids": [
+            "01Sga",
+            "01zPm",
+            "01dP1",
+            "01G4w",
+            "01bsJ",
+            "01WFx",
+            "01fnp",
+            "0131T",
+            "01CPt",
+            "01beX",
+            "01RAc",
+            "011AV",
+            "014TA",
+            "01Dxr",
+            "01Xre",
+            "019xv",
+            "01wci",
+            "01MpA"
+          ],
+          "candidate_sha256": "c4d905571ebc183e9d57a6f278971675779daba97e0c867cd9674120737b207d"
+        },
+        {
+          "verse": "Gen.9.6",
+          "token_ids": [
+            "01Una",
+            "01jgC",
+            "01EC9",
+            "01Ati",
+            "01BDF",
+            "01cw6",
+            "01xcg",
+            "013hZ",
+            "01Gh2",
+            "01tTX",
+            "01Khz",
+            "01A9P"
+          ],
+          "candidate_sha256": "8f89ae4ccc95fbe9aceeda4c8d1181e5b7b923c97aafa4dd03968368f86173c9"
+        },
+        {
+          "verse": "Gen.9.10",
+          "token_ids": [
+            "01FX1",
+            "01eb2",
+            "01c6H",
+            "01aZW",
+            "015aX",
+            "01U87",
+            "01NqP",
+            "01mnj",
+            "013KS",
+            "01MZD",
+            "018qW",
+            "01FvR",
+            "01G9D",
+            "01VL7",
+            "016Zy",
+            "01S9D",
+            "01PJd",
+            "01nWN"
+          ],
+          "candidate_sha256": "0eac152a30b0302e9a27430746dcc4bee99b6348c2d4e5c249432bff58ab1b3a"
+        },
+        {
+          "verse": "Gen.9.12",
+          "token_ids": [
+            "01VLE",
+            "01RRT",
+            "011WQ",
+            "01GpM",
+            "01sbU",
+            "01WbS",
+            "01JSM",
+            "01LLT",
+            "019QD",
+            "01Wuu",
+            "01Pyy",
+            "01pqj",
+            "012yD",
+            "01ydy",
+            "01Au7",
+            "01GwZ",
+            "01dXD",
+            "013Wn"
+          ],
+          "candidate_sha256": "c49dcb8f34b6b53c2d36ddee4a5a4a68131ed842f8d006eb4e7b3b7f47967200"
+        },
+        {
+          "verse": "Gen.9.15",
+          "token_ids": [
+            "01Mxg",
+            "01UVY",
+            "01ive",
+            "01m9N",
+            "01Gyf",
+            "01j6U",
+            "01T8G",
+            "01h69",
+            "01Hpm",
+            "01U2e",
+            "01UaK",
+            "01FLe",
+            "01TjF",
+            "01tFS",
+            "01wv4",
+            "011QE",
+            "01HFk",
+            "01bMt",
+            "01fjp",
+            "01hSe"
+          ],
+          "candidate_sha256": "389dc1a467efbf1ff299dbb0c58b86081d7c6bf191a3666a17e3ad9ac2924a18"
+        },
+        {
+          "verse": "Gen.9.16",
+          "token_ids": [
+            "01JDi",
+            "01pLR",
+            "01UUk",
+            "01FGD",
+            "01cjX",
+            "01BD2",
+            "01fQf",
+            "01cFY",
+            "01czF",
+            "01BK6",
+            "01drG",
+            "01tUv",
+            "01VQ4",
+            "01S5J",
+            "01bwb",
+            "01gNm",
+            "01ZtA",
+            "01u1F"
+          ],
+          "candidate_sha256": "70d392c89284d988985d65ffbf039cdc4613602677e6b171fdaeecdde8f3e531"
+        }
+      ],
+      "context_anchors": [
+        {
+          "verse": "Gen.1.26",
+          "token_ids": [
+            "01YhQ",
+            "01azZ",
+            "01oiy",
+            "01gPX",
+            "01gtq",
+            "01HSQ",
+            "01fbB",
+            "01k1L",
+            "012tS",
+            "01EVu",
+            "01ygU",
+            "01swV",
+            "01HjU",
+            "01d3U",
+            "01NtK",
+            "01U94",
+            "01zqr",
+            "016JA",
+            "01JyD"
+          ]
+        },
+        {
+          "verse": "Gen.1.27",
+          "token_ids": [
+            "01jjy",
+            "0179E",
+            "01Zuo",
+            "01LXS",
+            "01mR4",
+            "01MC8",
+            "01BnR",
+            "01PUg",
+            "01pUN",
+            "01gc8",
+            "01Lsp",
+            "01SAE",
+            "013gY"
+          ]
+        },
+        {
+          "verse": "Gen.2.7",
+          "token_ids": [
+            "01MDX",
+            "01pPp",
+            "01ieN",
+            "01Csj",
+            "01rHn",
+            "01ViB",
+            "01CFo",
+            "015Ja",
+            "01UXS",
+            "01YQ8",
+            "01Abd",
+            "012UV",
+            "01ZtS",
+            "01gMU",
+            "01nWb",
+            "01GXk"
+          ]
+        },
+        {
+          "verse": "Gen.4.9",
+          "token_ids": [
+            "01MZK",
+            "01Hx4",
+            "01f6t",
+            "01BzF",
+            "01mrv",
+            "01TVv",
+            "01ZUH",
+            "01HWF",
+            "01rhu",
+            "017YX",
+            "01caE",
+            "01w2r",
+            "01j2a"
+          ]
+        },
+        {
+          "verse": "Gen.4.10",
+          "token_ids": [
+            "014ei",
+            "01iQS",
+            "01pu1",
+            "019Gr",
+            "01jGA",
+            "01Q9B",
+            "018LK",
+            "01aWe",
+            "01JRh",
+            "01iqH"
+          ]
+        }
+      ],
+      "swete_probes": [
+        {
+          "verse": "Gen.9.4",
+          "matched_phrase": "αἵματι ψυχῆς",
+          "row_sha256": "64a68cd713cfbc11ad5165b83ff56b89f7c1e8ca1b8c89e7ccdb3551afad0bcf"
+        },
+        {
+          "verse": "Gen.9.5",
+          "matched_phrase": "ψυχὴν τοῦ ἀνθρώπου",
+          "row_sha256": "67c94d0aadc7408a439fd81e7a387b830a1019b149c1060746edcbc96e483f39"
+        },
+        {
+          "verse": "Gen.9.6",
+          "matched_phrase": "ἀντὶ τοῦ αἵματος",
+          "row_sha256": "ffe16645e4d87de83087c03ca7cfa06a7efce720d0860212acaf460c0aa0f9ef"
+        },
+        {
+          "verse": "Gen.9.6",
+          "matched_phrase": "ἐποίησα",
+          "row_sha256": "ffe16645e4d87de83087c03ca7cfa06a7efce720d0860212acaf460c0aa0f9ef"
+        },
+        {
+          "verse": "Gen.9.10",
+          "matched_phrase": "ψυχῇ ζώσῃ",
+          "row_sha256": "380bd00d917f5f76cbb6e87a1a32f2aa9da2c3bf7ea46e9d0bd11269d1e1007e"
+        }
+      ],
+      "nestle_probes": [],
+      "observation": "Three darash clauses in 9:5, blood and nephesh juxtaposed in 9:4, image rationale in 9:6, and repeated living-being phrase in covenant. Greek differs in 9:6 in agency and person.",
+      "preferred_draft": "Life where blood/accounting governs; living being in creature phrases. Preserve dam, nephesh and flesh as distinct. The law's stated accountability is not a complete procedural code.",
+      "reopen_if": "Lev 17:10–14 is already retained in GEN-LIFE-002; narrower legal applications, agentive syntax and variants need independent review.",
+      "verify": "blocked pending independent linguistic review and variant collation"
+    },
+    {
+      "id": "covenant_scope",
+      "translation_anchors": [
+        {
+          "verse": "Gen.6.18",
+          "token_ids": [
+            "01sUy",
+            "017nT",
+            "01yyf",
+            "014Zw",
+            "01JqE",
+            "01rnt",
+            "01DiF",
+            "01eUy",
+            "01Vak",
+            "01oiN",
+            "01vnQ",
+            "01gEr",
+            "01WLF"
+          ],
+          "candidate_sha256": "1b3e498b79618087d654b2aec277ea89b715eae5e1c4745f3069356f8ff204bd"
+        },
+        {
+          "verse": "Gen.9.9",
+          "token_ids": [
+            "01hrb",
+            "011hG",
+            "01qmG",
+            "01VX8",
+            "019yf",
+            "014wk",
+            "01wip",
+            "01cyY",
+            "01vHx"
+          ],
+          "candidate_sha256": "c53ad22b493bc9d957daebfb77c58043ae009055bef127b8f9607dc2c1eb4c74"
+        },
+        {
+          "verse": "Gen.9.10",
+          "token_ids": [
+            "01FX1",
+            "01eb2",
+            "01c6H",
+            "01aZW",
+            "015aX",
+            "01U87",
+            "01NqP",
+            "01mnj",
+            "013KS",
+            "01MZD",
+            "018qW",
+            "01FvR",
+            "01G9D",
+            "01VL7",
+            "016Zy",
+            "01S9D",
+            "01PJd",
+            "01nWN"
+          ],
+          "candidate_sha256": "0eac152a30b0302e9a27430746dcc4bee99b6348c2d4e5c249432bff58ab1b3a"
+        },
+        {
+          "verse": "Gen.9.11",
+          "token_ids": [
+            "01Jus",
+            "01WyJ",
+            "01AS9",
+            "01Kp3",
+            "019db",
+            "01o7X",
+            "01WoY",
+            "011bu",
+            "01cWZ",
+            "01c5u",
+            "01LeR",
+            "01vkF",
+            "01skP",
+            "01MnR",
+            "016Ze",
+            "01oeq",
+            "01XJ4"
+          ],
+          "candidate_sha256": "ade78fcea35bb82a1841a1f6c2943a9bf9dfd21060a643af6a4f5e10315a3736"
+        },
+        {
+          "verse": "Gen.9.12",
+          "token_ids": [
+            "01VLE",
+            "01RRT",
+            "011WQ",
+            "01GpM",
+            "01sbU",
+            "01WbS",
+            "01JSM",
+            "01LLT",
+            "019QD",
+            "01Wuu",
+            "01Pyy",
+            "01pqj",
+            "012yD",
+            "01ydy",
+            "01Au7",
+            "01GwZ",
+            "01dXD",
+            "013Wn"
+          ],
+          "candidate_sha256": "c49dcb8f34b6b53c2d36ddee4a5a4a68131ed842f8d006eb4e7b3b7f47967200"
+        },
+        {
+          "verse": "Gen.9.13",
+          "token_ids": [
+            "016dK",
+            "01sKp",
+            "01icY",
+            "01bVT",
+            "01Vdb",
+            "01GEn",
+            "01JcF",
+            "01GWd",
+            "01S7b",
+            "01FMA"
+          ],
+          "candidate_sha256": "c1c5fb4b4edb1c3102eb91fa67c3a0bee24d4557b69f9961f52aae99c6a0366b"
+        },
+        {
+          "verse": "Gen.9.15",
+          "token_ids": [
+            "01Mxg",
+            "01UVY",
+            "01ive",
+            "01m9N",
+            "01Gyf",
+            "01j6U",
+            "01T8G",
+            "01h69",
+            "01Hpm",
+            "01U2e",
+            "01UaK",
+            "01FLe",
+            "01TjF",
+            "01tFS",
+            "01wv4",
+            "011QE",
+            "01HFk",
+            "01bMt",
+            "01fjp",
+            "01hSe"
+          ],
+          "candidate_sha256": "389dc1a467efbf1ff299dbb0c58b86081d7c6bf191a3666a17e3ad9ac2924a18"
+        },
+        {
+          "verse": "Gen.9.16",
+          "token_ids": [
+            "01JDi",
+            "01pLR",
+            "01UUk",
+            "01FGD",
+            "01cjX",
+            "01BD2",
+            "01fQf",
+            "01cFY",
+            "01czF",
+            "01BK6",
+            "01drG",
+            "01tUv",
+            "01VQ4",
+            "01S5J",
+            "01bwb",
+            "01gNm",
+            "01ZtA",
+            "01u1F"
+          ],
+          "candidate_sha256": "70d392c89284d988985d65ffbf039cdc4613602677e6b171fdaeecdde8f3e531"
+        },
+        {
+          "verse": "Gen.9.17",
+          "token_ids": [
+            "01agt",
+            "01csz",
+            "01wNM",
+            "01rRN",
+            "01Ade",
+            "01KH4",
+            "01kAt",
+            "01JGi",
+            "01KWf",
+            "01mD6",
+            "01xhB",
+            "0175Z",
+            "01vHP",
+            "01CmX",
+            "01rpF",
+            "0117V"
+          ],
+          "candidate_sha256": "435ac3f7985e2649a653ebacc6d86fbb90c19d4cf2d48929350d080b2afe446b"
+        }
+      ],
+      "context_anchors": [
+        {
+          "verse": "Gen.3.15",
+          "token_ids": [
+            "01Xh3",
+            "01EyU",
+            "01aci",
+            "01kbc",
+            "01baF",
+            "01ZNU",
+            "01KqQ",
+            "01gLV",
+            "01KTp",
+            "01rzR",
+            "01bh3",
+            "01duZ",
+            "01YHi",
+            "01GV7",
+            "01A76"
+          ]
+        },
+        {
+          "verse": "Gen.12.1",
+          "token_ids": [
+            "01edC",
+            "01mRn",
+            "01axV",
+            "01o7u",
+            "01ihd",
+            "01vRG",
+            "01fGs",
+            "015QH",
+            "01R1Q",
+            "01ckh",
+            "01z9U",
+            "01ySc",
+            "01hPW",
+            "01CfY"
+          ]
+        },
+        {
+          "verse": "Gen.12.3",
+          "token_ids": [
+            "01gjo",
+            "01jvq",
+            "01kmi",
+            "01uRv",
+            "01YCW",
+            "01uJ1",
+            "0171E",
+            "01kBH",
+            "01tFR"
+          ]
+        },
+        {
+          "verse": "Gen.12.7",
+          "token_ids": [
+            "01MD3",
+            "01HgW",
+            "01ns5",
+            "01jBp",
+            "01YWJ",
+            "01SNT",
+            "013ye",
+            "01sN7",
+            "01X85",
+            "01oVd",
+            "01Qiq",
+            "01hE4",
+            "01pej",
+            "01Y5A",
+            "01ti3",
+            "01XtY"
+          ]
+        },
+        {
+          "verse": "Gen.17.7",
+          "token_ids": [
+            "01F8v",
+            "016CL",
+            "01mjS",
+            "01dzV",
+            "01G8J",
+            "01pBn",
+            "01Ecc",
+            "01WaP",
+            "01x2T",
+            "01HSC",
+            "01sU3",
+            "01mBa",
+            "01XXV",
+            "01vSJ",
+            "01VpS",
+            "01hub"
+          ]
+        },
+        {
+          "verse": "Gen.17.8",
+          "token_ids": [
+            "01NfR",
+            "019bN",
+            "01k15",
+            "01UXx",
+            "01hup",
+            "017an",
+            "01MJY",
+            "01yhT",
+            "01PxD",
+            "01H1z",
+            "01kYj",
+            "01RHd",
+            "01LYs",
+            "015iP",
+            "01Wm3",
+            "01TsQ"
+          ]
+        }
+      ],
+      "swete_probes": [
+        {
+          "verse": "Gen.9.11",
+          "matched_phrase": "κατακλυσμὸς ὕδατος",
+          "row_sha256": "1dad07122b57b5d8fecff5c7cc799520c42adff3d2bc759a2341fb3365224f14"
+        },
+        {
+          "verse": "Gen.9.16",
+          "matched_phrase": "διαθήκην αἰώνιον",
+          "row_sha256": "46defbbf92ed1abb695cab88641305b9a4dc7fa560f854cba9c202c2617b8441"
+        }
+      ],
+      "nestle_probes": [
+        {
+          "verse": "2Pet.3.6",
+          "matched_phrase": "ὕδατι κατακλυσθείς",
+          "row_sha256": "f61466012b8ca2497247bb9aa35430035ab89eb1a7136982dae8fb2c1e22de67"
+        },
+        {
+          "verse": "2Pet.3.7",
+          "matched_phrase": "πυρί",
+          "row_sha256": "5d6180f5cb158b844737b93c60a231ff6b111d1f70c2531cfc8c3b1845db0f92"
+        },
+        {
+          "verse": "Rev.4.3",
+          "matched_phrase": "ἶρις",
+          "row_sha256": "f71d16b3157dca59d7de06e429d453b650fe341546a932c140592e3b595dda6a"
+        },
+        {
+          "verse": "Rev.10.1",
+          "matched_phrase": "ἶρις",
+          "row_sha256": "268b47096f668e21040630c1b0d7d9f407752a3c17bbb28cc96ffb442b34cce5"
+        }
+      ],
+      "observation": "Covenant with Noah, offspring, creatures and earth; sign, duration and excluded flood outcome are separate. Second Peter distinguishes water judgment and fire; Revelation's iris differs lexically from Genesis bow.",
+      "preferred_draft": "Covenant forbids again destroying earth or all flesh by flood waters. A preserved lineage is a necessary narrative bridge to later human promises, not identity of covenants. Do not turn bow imagery into a universal kingdom equation.",
+      "reopen_if": "Test explicit Isaiah 54:9–10 relation and land/seed/throne promise distinctions under GEN-PROM-003 and DAV-PROM-004. No final judgment chronology inferred.",
+      "verify": "blocked pending independent linguistic review and variant collation"
+    },
+    {
+      "id": "family_oracle",
+      "translation_anchors": [
+        {
+          "verse": "Gen.9.18",
+          "token_ids": [
+            "01qbi",
+            "01WH5",
+            "01Wu9",
+            "01Wfj",
+            "01MRr",
+            "01d46",
+            "01vGY",
+            "01MDm",
+            "01dCq",
+            "01cAA",
+            "01UYM",
+            "01NZQ",
+            "01afe"
+          ],
+          "candidate_sha256": "b828fe8c9cfa7fbffe9347306f1fae7065d99ed8476e1e12eacdabd755c65fc8"
+        },
+        {
+          "verse": "Gen.9.22",
+          "token_ids": [
+            "01dp9",
+            "01ERi",
+            "01riL",
+            "01qeW",
+            "012Cm",
+            "01juK",
+            "01CyD",
+            "01CuU",
+            "01fge",
+            "016Q1",
+            "01zHR"
+          ],
+          "candidate_sha256": "0b0db97b394e2768175990258f53b5ec490933bb86da103230b4239335312969"
+        },
+        {
+          "verse": "Gen.9.23",
+          "token_ids": [
+            "01tip",
+            "01KkZ",
+            "01hTx",
+            "01ZqW",
+            "01kWc",
+            "01gXQ",
+            "01qr9",
+            "01TFW",
+            "012cg",
+            "01G6q",
+            "01E2j",
+            "01tXV",
+            "017Ee",
+            "014LF",
+            "018Ur",
+            "01UB3",
+            "015iK",
+            "01Der",
+            "01e1m",
+            "01JA6",
+            "01ZJi"
+          ],
+          "candidate_sha256": "3cba581b73318b062b85259a81d661d55e46ae1cdae9eff90be2c0c1cc91a58a"
+        },
+        {
+          "verse": "Gen.9.24",
+          "token_ids": [
+            "01gKV",
+            "014qd",
+            "01LEv",
+            "01N84",
+            "01rBZ",
+            "01uki",
+            "01uaL",
+            "017ay",
+            "01VmT",
+            "01f8e"
+          ],
+          "candidate_sha256": "e8b9083fcb6b3fa16213c3be736f04a446f2a859e69729917fc4254432dc13b2"
+        },
+        {
+          "verse": "Gen.9.25",
+          "token_ids": [
+            "01rZF",
+            "01HRi",
+            "01cpy",
+            "01N1Q",
+            "01g1a",
+            "01sKY",
+            "01CQw"
+          ],
+          "candidate_sha256": "aff0e6cd01fa5c19f59675d9454e74c6e230d6b018791eceef3da018ebe2364a"
+        },
+        {
+          "verse": "Gen.9.26",
+          "token_ids": [
+            "01C3C",
+            "01bgL",
+            "01NPP",
+            "01son",
+            "01g5s",
+            "01xyw",
+            "01UeH",
+            "01LdR",
+            "01LmR"
+          ],
+          "candidate_sha256": "1a0119f4c2d15c3f3103074498325461985da8a8bb05856e30dbd25a29094985"
+        },
+        {
+          "verse": "Gen.9.27",
+          "token_ids": [
+            "01NJs",
+            "01AjX",
+            "014wq",
+            "01Xv2",
+            "01sVg",
+            "01qDj",
+            "01A47",
+            "01zoe",
+            "01hNP",
+            "01vwy"
+          ],
+          "candidate_sha256": "1ac46a7b050e66943bdbed81cad707c449eb06255b145df21cbc24c0d51a990d"
+        }
+      ],
+      "context_anchors": [
+        {
+          "verse": "Gen.10.6",
+          "token_ids": [
+            "01YsZ",
+            "016p4",
+            "013FP",
+            "01GfA",
+            "01eA1",
+            "01cQD"
+          ]
+        }
+      ],
+      "swete_probes": [
+        {
+          "verse": "Gen.9.25",
+          "matched_phrase": "Χανάαν",
+          "row_sha256": "b422cab14bbba8f4813ceda953dda89fa55923f4ec5d3335706c002d28087eb8"
+        },
+        {
+          "verse": "Gen.9.27",
+          "matched_phrase": "κατοικησάτω",
+          "row_sha256": "68516f3595ff98637a17814a2cc665ce864fed53e6c13286e59f5675cc58d492"
+        }
+      ],
+      "nestle_probes": [],
+      "observation": "Ham sees/tells, Canaan named in curse and both subsequent service clauses; Genesis 10:6 distinctly names other sons of Ham. Dwell verb has no separate named subject.",
+      "preferred_draft": "Keep Canaan as the named recipient, do not generalize the curse to peoples or ethnicity. Preserve ambiguous he in 9:27.",
+      "reopen_if": "What the younger son did beyond the narration, why Canaan is named, whether God or Japheth dwells, and later application require separate evidence.",
+      "verify": "blocked pending independent linguistic review and variant collation"
+    }
+  ],
+  "model_checks": {
+    "promise_countermodels": [
+      {
+        "water_flood": false,
+        "all_flesh_cut_off": false,
+        "earth_destroyed": false,
+        "excluded": false
+      },
+      {
+        "water_flood": false,
+        "all_flesh_cut_off": false,
+        "earth_destroyed": true,
+        "excluded": false
+      },
+      {
+        "water_flood": false,
+        "all_flesh_cut_off": true,
+        "earth_destroyed": false,
+        "excluded": false
+      },
+      {
+        "water_flood": false,
+        "all_flesh_cut_off": true,
+        "earth_destroyed": true,
+        "excluded": false
+      },
+      {
+        "water_flood": true,
+        "all_flesh_cut_off": false,
+        "earth_destroyed": false,
+        "excluded": false
+      },
+      {
+        "water_flood": true,
+        "all_flesh_cut_off": false,
+        "earth_destroyed": true,
+        "excluded": true
+      },
+      {
+        "water_flood": true,
+        "all_flesh_cut_off": true,
+        "earth_destroyed": false,
+        "excluded": true
+      },
+      {
+        "water_flood": true,
+        "all_flesh_cut_off": true,
+        "earth_destroyed": true,
+        "excluded": true
+      }
+    ],
+    "month_difference_models": {
+      "thirty_day_months": 150,
+      "alternating_29_30_from_month2": 147
+    },
+    "conditional_reprieve_announcement_age": 480,
+    "year_level_noah_total": 950
+  },
+  "limits": [
+    "Source locators, lemma checks and Greek phrase checks are mechanical; semantic judgments are reasoned candidates.",
+    "Selected Greek comparisons, not full variant collation.",
+    "Parallel Scripture Lean models consulted, not newly compiled. Python countermodels check stated premises only.",
+    "No reviewer or approval asserted."
+  ]
+}

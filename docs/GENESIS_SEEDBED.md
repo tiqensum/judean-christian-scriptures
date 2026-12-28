@@ -19,11 +19,15 @@ Read [the full evidence dossier](NEPHESH_CHAYYAH.md) alongside the [machine-chec
 
 ## Second seed: GEN-LIFE-002
 
-[Death, human nature and resurrection](DEATH_LIFE_RESURRECTION.md) develops the first seed across Hebrew, Old Greek, and Greek NT source witnesses. [Lean model](../formal/DeathLifeResurrection.lean); [source-bound receipt](../evidence/anthropology-study-receipt.json). Further Genesis translation remains at the 1–5 checkpoint while the foundation is reviewed.
+[Death, human nature and resurrection](DEATH_LIFE_RESURRECTION.md) develops the first seed across Hebrew, Old Greek, and Greek NT source witnesses. [Lean model](../formal/DeathLifeResurrection.lean); [source-bound receipt](../evidence/anthropology-study-receipt.json). The original study held translation at Genesis 1–5; the resumed working branch has now applied its scoped constraints to 6–9 without claiming full resolution or review.
 
 ## Structural seeds: GEN-PROM-003 / DAV-PROM-004
 
 [Abrahamic and Davidic promises](PROMISE_STRUCTURE.md) are coequal structural axes with creation, mortality and resurrection. Follow the named participants, collective and representative offspring, land and inheritance, throne and reign, blessing to nations, historical realization and personal receipt. [Typed relation graph](../evidence/promise-structure.json) and [source-bound receipt](../evidence/promise-structure-receipt.json). The next translation increments inherit these controls.
+
+## Flood seed: GEN-FLOOD-005
+
+[Life preserved, judgment and covenant](FLOOD_COVENANT.md) binds Genesis 6–9 to the preceding life/death and structural promise seeds. The flood-water scope and participant distinctions, chronological witnesses, and contextual nephesh/ruach meanings are separately testable. [Receipt](../evidence/flood-seedbed-receipt.json).
 
 ## Investigation order
 

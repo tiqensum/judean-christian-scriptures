@@ -1,6 +1,6 @@
 # GEN-LIFE-002 — Death, human nature and resurrection
 
-**Status:** strong source-derived translation decisions; preferred explanatory model; explicitly bounded unresolved questions. No final human or manuscript-variant approval. Genesis 1–5 remains the only translated scope. The next Genesis chapter is deliberately held pending review of the seedbed.
+**Status:** strong source-derived translation decisions; preferred explanatory model; explicitly bounded unresolved questions. No final human or manuscript-variant approval. At the v0.5 study checkpoint Genesis 1–5 was the translated scope. The v0.7 working branch extends preliminary translation through Genesis 9 using these scoped constraints; see [flood study](FLOOD_COVENANT.md).
 
 ## 1. Hebrew-first synthesis
 

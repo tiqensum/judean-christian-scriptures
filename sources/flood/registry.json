@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "sources": [
+    {
+      "id": "swete-flood",
+      "path": "sources/flood/swete-genesis-06-09.tsv",
+      "edition": "Swete, The Old Testament in Greek, Vol. I, 4th edition (1909; reprinted 1925)",
+      "upstream": "https://github.com/openlxx/openlxx.org/blob/3cdcb910b1574976428fc24c1914f42267411c47/data/sources/swete/01-gen.tsv",
+      "license": "public domain edition; CC0 transcription",
+      "sha256": "fa051bc62e702a28904b58b09d293176db97f53636425b48b337bcbc6c2be4b7",
+      "parent_archive_source_sha256": "2005aab9dd61a6056486a6d36081db849a4eff94104b795fd3c1336f06f082c8",
+      "rows": 97,
+      "extraction": "header and exact byte lines with chapter 6,7,8,9 from archived pinned complete file"
+    },
+    {
+      "id": "nestle1904-flood",
+      "path": "sources/flood/nestle1904-noah-flood.tsv",
+      "edition": "Nestle 1904",
+      "upstream": "https://github.com/biblicalhumanities/Nestle1904/blob/713f28a3b7d4d66132f5aa809fa223fe79762e5d/morph/Nestle1904.csv",
+      "license": "public domain edition and transcription; source annotations CC0",
+      "sha256": "50bd08c924354f817d3e0d07e726d5cf250809cd4e8a72b6ed6c13e01126aba8",
+      "parent_archive_source_sha256": "50bd08c924354f817d3e0d07e726d5cf250809cd4e8a72b6ed6c13e01126aba8",
+      "rows": 24,
+      "extraction": "byte-identical archived projection of 441 source words in 24 verse rows (single spaces)"
+    }
+  ],
+  "provenance_limit": "Archived source witness hashes matched their manifest; no fresh upstream retrieval or manuscript collation. The Hebrew XML in the archive is byte-identical to the JCS source, not an independent witness."
+}

@@ -1,0 +1,1188 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "verse": "Gen.7.1",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01s9A",
+        "01vhV",
+        "01kFL",
+        "01xfx",
+        "01aHo",
+        "01pSV",
+        "01LrK",
+        "013sH",
+        "01vzR",
+        "01ZCZ",
+        "01SJf",
+        "01wVm",
+        "01Qmg",
+        "01n9A",
+        "01dXa",
+        "019Nr"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "33e81a1f7cdfc19af24d0c5fcfa231d2957b7a4ac28ac216f045c66119cde256",
+      "candidate": "And YHWH said to Noah, “Enter the ark, you and all your household, for you I have seen to be righteous before me in this generation.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "The singular you is emphatic before the family instruction. Compare 6:9 without extending the explicit righteousness verdict to every household member.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.7.2",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01FSa",
+        "011UN",
+        "01cin",
+        "01bE5",
+        "01qW4",
+        "01S49",
+        "01TSp",
+        "01Vea",
+        "01Ca6",
+        "01tEM",
+        "01qkk",
+        "01CTn",
+        "01EJ6",
+        "01bDE",
+        "01Q8d",
+        "01vNa",
+        "013VZ",
+        "01WTF"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "06278675463ae40571efa34df7d9abf3d4e3d1659311e31cdd0af66f42a9ecde",
+      "candidate": "From every clean animal you shall take for yourself seven by seven, a male and his mate; and from the animal that is not clean, two, a male and his mate.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "The distributive seven seven and pair wording support seven pairs; distinguish the exact number expression from 6:19–20 and 7:9. Clean/unclean categories are present before later Torah regulations.",
+        "alternatives": [
+          "seven pairs, male and female",
+          "seven of each clean animal"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.7.3",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01Cbt",
+        "01cnB",
+        "01dS2",
+        "01ckH",
+        "01rGf",
+        "01NLP",
+        "01aVA",
+        "01FZ7",
+        "01ML5",
+        "01vua",
+        "01v3n",
+        "01zNk",
+        "01W9D"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "8b8753f77117efb5bd7fb813b3e23f07a507e93e3dd30789f267d803d0f2ffbc",
+      "candidate": "Also from the flying creatures of the heavens seven by seven, male and female, to keep offspring alive on the face of all the earth.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Zera, offspring/seed, is an animal collective here. Do not import Abraham's later designated offspring into this verse.",
+        "alternatives": [
+          "seven pairs, male and female, to preserve seed"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.7.4",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01yYE",
+        "01Aok",
+        "01uxn",
+        "017cw",
+        "01JhN",
+        "012Xh",
+        "01oMP",
+        "01fMQ",
+        "01ngx",
+        "019eB",
+        "01cbT",
+        "01u2m",
+        "01mwg",
+        "01YcV",
+        "01Yny",
+        "01orY",
+        "012jV",
+        "01w3o",
+        "01qch",
+        "01VmY",
+        "01uLw"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "d8f1d39dd34d2a856c394986de25f327fe5ac79633488e064ece0c363ab6255f",
+      "candidate": "For in seven more days I will send rain upon the earth for forty days and forty nights, and I will wipe away every living thing that I made from the face of the ground.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Yeqûm refers to what stands/exists in the narrative; wipe away echoes 6:7. This explicit seven-day interval is not automatically the 120 years of 6:3.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.7.5",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01eWY",
+        "01BaQ",
+        "0198x",
+        "01jFf",
+        "01GR3",
+        "01qQN"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "ff7359840b09b4baea82834d7228a0ce086622dc7df4a3c809ea079a959eca7d",
+      "candidate": "And Noah did according to everything YHWH commanded him.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Obedience refrain; preserve divine name distinct from elohim in 6:22.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.7.6",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01aee",
+        "01CqB",
+        "01UWF",
+        "012Ha",
+        "01EnP",
+        "01nb6",
+        "01YMF",
+        "01BAm",
+        "01xLv",
+        "01ENs"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "10a5d1a26eb2c3977c8fd9d70b1255974e515744b5d70111f2d8f53e27d7872a",
+      "candidate": "Now Noah was 600 years old when the flood of waters came upon the earth.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Age at flood; compare 9:28–29 without assuming exact birthday. Source numbers remain subject to collating witnesses.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.7.7",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01f29",
+        "01nbb",
+        "013zy",
+        "01UBC",
+        "012Bp",
+        "01YVx",
+        "012iX",
+        "01kav",
+        "01enN",
+        "01vBq",
+        "01xhr",
+        "0192H"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "8d219a881873a112a80ccf4ffc54f94554ee750c3e656a7c38572049589835fa",
+      "candidate": "And Noah, his sons, his wife and his sons’ wives with him entered the ark because of the waters of the flood.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Household group corresponds to 6:18; mipnei can convey avoidance/because of the waters.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.7.8",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01xhx",
+        "01TLE",
+        "016mu",
+        "01zyy",
+        "01KhN",
+        "01zbv",
+        "01nXx",
+        "01RhB",
+        "01HmR",
+        "01XWV",
+        "01jR8",
+        "017jg",
+        "01m9m",
+        "01aDj",
+        "01oib"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "dcf25f841b1e67019e47830647d7f58d5bb38eeed409085333026fcf27d6e1bf",
+      "candidate": "Of the clean animals and of the animals that were not clean, and of the flying creatures and of all that moves upon the ground,",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Clause continues into 7:9; do not merge clean and unclean.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.7.9",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01sBE",
+        "014BE",
+        "01t8g",
+        "01gsX",
+        "01yBx",
+        "01vE1",
+        "01896",
+        "01Xy3",
+        "01TH8",
+        "015Ve",
+        "01t5T",
+        "01ssX",
+        "017TK",
+        "01wiu"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "1a3b84892ef894e97e23b680cda308bc789864f0916ff00961d136727d20af16",
+      "candidate": "two by two they came to Noah into the ark, male and female, as God had commanded Noah.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Two by two describes entry; it need not settle the total number of clean pairs. Preserve the earlier distinct number language.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.7.10",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01gBQ",
+        "01gVx",
+        "01Q1t",
+        "01pZm",
+        "01qGV",
+        "01TBs",
+        "01sYk",
+        "01yZ9"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "7c825249571bdf650f5a3366a92dcf66c16e0986351ad9112fe76fe1769ee599",
+      "candidate": "And it happened after the seven days that the waters of the flood were upon the earth.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "The source has a defined seven-day interval, referring naturally to 7:4.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.7.11",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01Ee6",
+        "01LvK",
+        "01NsV",
+        "01spB",
+        "01QM1",
+        "01WMi",
+        "01p5C",
+        "01pLh",
+        "015n2",
+        "01WG2",
+        "01ddN",
+        "01oga",
+        "01yLm",
+        "01mAF",
+        "0193w",
+        "01XGn",
+        "01gnt",
+        "01Ycp",
+        "01kGw",
+        "018xG",
+        "01X9f",
+        "01gBY"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "b5c88d550750c48fa7b31fbafa5ed7c6d6a7feb961c467b0183cbac488bb564f",
+      "candidate": "In the 600th year of Noah’s life, in the second month, on the seventeenth day of the month, on that day all the springs of the great deep burst open, and the openings of the heavens were opened.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Deep echoes 1:2. Hebrew dates this on month 2, day 17; Swete gives day 27. Preserve each witness separately. No absolute calendar conversion. Openings of heavens describes the narrative imagery.",
+        "alternatives": [
+          "floodgates of the heavens opened"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.7.12",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01JSS",
+        "01hzi",
+        "01xKZ",
+        "01GD6",
+        "01e1w",
+        "01fK1",
+        "01UV1",
+        "01pJ8"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "296027e88ad0036f52809fbdb275fb41f62a323eb2f1d0d1afd17c1658327137",
+      "candidate": "And the rain was upon the earth forty days and forty nights.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Duration of rain specified, distinguish prevailing-water duration in 7:24.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.7.13",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01d2D",
+        "01pY9",
+        "01GAq",
+        "01ViK",
+        "01bs2",
+        "0165v",
+        "01ULQ",
+        "01B9j",
+        "01bWi",
+        "01xoF",
+        "01hCv",
+        "01Mci",
+        "01f9n",
+        "014Rf",
+        "01Qyd",
+        "01C76",
+        "01CYo",
+        "01Bra"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "b6c66f67d29249a54aa6121c660b98333a757633f8f9fc900b1fb5995f896a01",
+      "candidate": "On that very day Noah entered the ark, with Shem, Ham and Japheth, Noah’s sons, and Noah’s wife and the three wives of his sons with them.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Explicit on that day and full household list; preserve the repeated entry notice rather than harmonize away.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.7.14",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "0159X",
+        "01j6b",
+        "01KgL",
+        "01BFU",
+        "01Js9",
+        "018Do",
+        "01m6D",
+        "01agh",
+        "01xGb",
+        "01Vmg",
+        "01GWL",
+        "01adp",
+        "01mEM",
+        "01t5b",
+        "01MmC",
+        "01VtE",
+        "018yT",
+        "01YE4",
+        "01gwY",
+        "01um2"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "56453c6b595a7c7c211ed972e8abfa2452635846845f88424673d41e83da5c61",
+      "candidate": "They and every wild animal according to its kind, all livestock according to its kind, every moving creature moving on the earth according to its kind, and every flying creature according to its kind—every bird, every winged creature—",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Retain all categories and repetition. Last two noun phrases may be appositional; no modern species identification.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.7.15",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01WPk",
+        "01J9S",
+        "01Uh6",
+        "01kWu",
+        "01r5S",
+        "01q8B",
+        "01HNg",
+        "01hZZ",
+        "01n3Z",
+        "01nVk",
+        "01cwR",
+        "01JQf",
+        "01aoK"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "897c4e54eee0ae94a967abde5b33924d4262de9ebc1bfc4d681ab250a65b3adc",
+      "candidate": "came to Noah into the ark, two by two, of all flesh in which was the breath of life.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Ruach chayyim links 6:17; 7:22 and 2:7 but is not the same lexical expression as nishmat chayyim.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.7.16",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01HF8",
+        "01WMt",
+        "01tCm",
+        "01ibj",
+        "01KiT",
+        "01ovU",
+        "01H8i",
+        "01kBK",
+        "018p9",
+        "01Vib",
+        "01FXw",
+        "01ZWD",
+        "01roj"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "aaf425c1fc1c5fa2ab33ff3cb40cfe0a1baba68bd37d0d6bce6f5a9a5e1f5ede",
+      "candidate": "And those that entered, male and female of all flesh, entered as God had commanded him. And YHWH shut him in.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Preserve elohim and YHWH as distinct designations in the same verse. The shutting expression is idiomatic, no explicit subject change beyond YHWH.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.7.17",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01dta",
+        "01vv9",
+        "01bPu",
+        "01t52",
+        "012qG",
+        "01naz",
+        "01QW6",
+        "01vQm",
+        "01gSo",
+        "01ToF",
+        "01R76",
+        "015TM",
+        "01cH4",
+        "01ygk"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "d2a37b2c2bace11509e8cf16eff40a4412ee287d76bbdae4fb230dcf4409c61a",
+      "candidate": "And the flood was upon the earth forty days, and the waters increased and lifted the ark, and it rose above the earth.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Retain the forty-day statement without inserting a chronological harmonization with 7:24.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.7.18",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "0172b",
+        "01Qs2",
+        "01X1j",
+        "01pMk",
+        "01E9Z",
+        "01DJR",
+        "01ov1",
+        "01wXN",
+        "01Nnf",
+        "01eJu",
+        "01uoD"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "4d22cc236514804754902adf21a82e39067000f1b54fc2a22c6af5549e9846b9",
+      "candidate": "And the waters prevailed and increased greatly upon the earth, and the ark moved on the surface of the waters.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Gabar is strength/prevalence and rabah is increase; preserve distinction.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.7.19",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01vu4",
+        "01YQo",
+        "01f8m",
+        "01BZr",
+        "01k2R",
+        "01cC4",
+        "01f6y",
+        "01Gy9",
+        "01etw",
+        "01GQd",
+        "01tAQ",
+        "01Yrt",
+        "01SbN",
+        "01B2y"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "a58ebb68890efc0c4f50345eff91744b11f18742cf21320d5c2c6cc6515af94b",
+      "candidate": "And the waters prevailed exceedingly upon the earth, and all the high mountains under all the heavens were covered.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "All and doubled meod are explicit. Translate narrative scope as stated; physical extent and geographical reconstruction are separate investigations.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.7.20",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01PYY",
+        "01bZi",
+        "01fXs",
+        "01dHg",
+        "01Cdu",
+        "01s9p",
+        "01Bxx",
+        "01wPL"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "4ad37649d1210c960838881ff861b9ee15638acf4f21057b757f24bfb08114c5",
+      "candidate": "Fifteen cubits upward the waters prevailed, and the mountains were covered.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "The source gives fifteen cubits and an upward/above relation. Exact datum is not separately named.",
+        "alternatives": [
+          "The waters prevailed fifteen cubits above"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.7.21",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01YXi",
+        "016gk",
+        "01YsR",
+        "01YJ7",
+        "01xNg",
+        "01SPi",
+        "01dr4",
+        "01ynz",
+        "01oiU",
+        "01uRP",
+        "01bJx",
+        "01etm",
+        "014jW",
+        "01M3G",
+        "01FQm",
+        "01DYw"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "6b4d179eab4c7fc8a9b01b3af7eccd1d0533f36078ee865b5f251152d97a0dbe",
+      "candidate": "And all flesh moving on the earth perished: flying creatures, livestock, wild animals, every swarming thing that swarms upon the earth, and all humanity.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Gava matches 6:17; the verse enumerates animate categories. The death pronouncement follows in 7:22.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.7.22",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01oAy",
+        "013Rx",
+        "01rH2",
+        "012rT",
+        "01jsw",
+        "01VR2",
+        "01MrQ",
+        "01Fu8",
+        "01QCB",
+        "01VcL"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "4bba62a8bde76ff22642cf39b6ce185fe0b08185d0f2ce5f399ef1b134ac1644",
+      "candidate": "Everything on dry ground in whose nostrils was the breath of the spirit of life died.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Nishmat ruach chayyim combines breath, ruach and life; the Hebrew nostrils and three-term phrase remain visible. Swete instead uses pnoe zoes and does not mention nostrils here. The dry-ground qualification is explicit.",
+        "alternatives": [
+          "all on dry ground in whose nostrils was the breath of life died"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.7.23",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01YS7",
+        "01ST2",
+        "01FHd",
+        "01WGC",
+        "018Jt",
+        "01s3S",
+        "01QE7",
+        "01JPF",
+        "01t2f",
+        "01AAs",
+        "01yit",
+        "01wBS",
+        "012sV",
+        "01FwG",
+        "01dCM",
+        "01H1T",
+        "01P6r",
+        "01tD1",
+        "016AA",
+        "01RNc",
+        "01veg",
+        "017W8",
+        "01zSa",
+        "01BQz",
+        "01GKS"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "01f1eff1644c42142d5a7c5bb0040432829d0b41cc099dbaba5b268547b01ab3",
+      "candidate": "And he wiped away every living thing upon the face of the ground, from human to livestock to moving creature and flying creature of the heavens. They were wiped away from the earth; only Noah and those with him in the ark remained.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Wiping away repeats 6:7; 7:4. The survivors are explicitly contrasted with what perished; no claim about postmortem consciousness is added.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.7.24",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01Mwc",
+        "01kPm",
+        "01Gtv",
+        "01wvJ",
+        "01HWW",
+        "01fR1",
+        "01Z4q"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "9c430ab7a1f41c8583a384c9fd81dc072d04a9a0611546d7eb16586770eb5b29",
+      "candidate": "And the waters prevailed upon the earth 150 days.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Preserve the stated duration, distinct from forty days of rain. Relationship to 8:3–4 is a timing probe, not a new calendar assumption.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    }
+  ]
+}

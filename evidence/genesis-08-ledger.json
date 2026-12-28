@@ -1,0 +1,1089 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "verse": "Gen.8.1",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01qyW",
+        "011vK",
+        "01vcs",
+        "01jVW",
+        "01q6h",
+        "01TXT",
+        "01i5i",
+        "01n6o",
+        "01V2Z",
+        "01vB3",
+        "01h8U",
+        "01HP6",
+        "01qeA",
+        "013Hf",
+        "017G6",
+        "012aw",
+        "01G9q",
+        "01TE9",
+        "015ne",
+        "01Pq7"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "5cfebc390690bc7932e99620d37c1e786802f5e67335a460c83c6ab9ce94207e",
+      "candidate": "And God remembered Noah and every wild animal and all the livestock that were with him in the ark. And God caused a wind to pass over the earth, and the waters subsided.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Ruach here acts in the water recession context; wind is the preferred contextual sense. Compare 1:2 without demanding identical English. Remembering is explicitly God's act, not an assertion of earlier forgetfulness.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.8.2",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "012XE",
+        "01k2P",
+        "01bQB",
+        "01hLv",
+        "01FwW",
+        "01ZCU",
+        "01f6s",
+        "0162L",
+        "01apE"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "4a74fb999234c753de2ac177539742562c0d4c0dc911bcbcb68e3f4d41d85fba",
+      "candidate": "The springs of the deep and the openings of the heavens were closed, and the rain from the heavens was restrained.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Reversal of 7:11–12; preserve matching source vocabulary.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.8.3",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "017uo",
+        "01io8",
+        "01wub",
+        "017qB",
+        "01BM6",
+        "019ci",
+        "01wpi",
+        "01JEg",
+        "01pMT",
+        "01kMd",
+        "01Bqk",
+        "01hjj"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "146a858e3f2f621be267d0e8c7d93a0a39c46788f062b8ac78748deb3f57f3ac",
+      "candidate": "And the waters receded continually from upon the earth, and the waters diminished at the end of 150 days.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Going and returning idiom describes progressive recession; distinct wording from prevailing in 7:24. Interval endpoints require chronological analysis.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.8.4",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01QL7",
+        "01cRW",
+        "01iWB",
+        "01u7g",
+        "01F46",
+        "01AFT",
+        "01c3h",
+        "01L9o",
+        "01JVQ",
+        "01xdb",
+        "01Moi"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "6ace0c6c09fcbb1394ecba58f3ad500f8867639aeed5e494c7c3a31a77fd13a0",
+      "candidate": "And the ark came to rest in the seventh month, on the seventeenth day of the month, upon the mountains of Ararat.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Plural mountains, not a named single peak. Hebrew date month 7, day 17; Swete gives day 27. Rest verb recalls Noah’s name and rest motif; no modern geographic location inferred.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.8.5",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01eqW",
+        "01x8B",
+        "01WgT",
+        "01e9Z",
+        "01fc3",
+        "01Ucu",
+        "018Vy",
+        "01rKw",
+        "01S1Z",
+        "01mBn",
+        "01Ney",
+        "012Bq",
+        "01nKy"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "b15a4e032bc96ad3b7120e6ca0ad65ba918f4515e3fa922080589d80ceafe3e3",
+      "candidate": "And the waters continued diminishing until the tenth month; in the tenth month, on the first of the month, the tops of the mountains became visible.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Hebrew dates visible tops in month 10, day 1. Swete places visibility in month 11, day 1, with recession through month 10. Preserve witness difference, not a harmonized date.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.8.6",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01aC7",
+        "01Sxm",
+        "013Cx",
+        "0153W",
+        "01nTK",
+        "01sBD",
+        "01ztw",
+        "01jaw",
+        "01zfC",
+        "01y6N",
+        "01cUK"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "e986a6035c2a4930f7743852086c56d94f70c02ef090062158f4ac1824c48924",
+      "candidate": "And it happened at the end of forty days that Noah opened the window of the ark that he had made.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Challon is window, different from tsohar in 6:16. Exact counting start is not explicitly repeated.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.8.7",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01F7R",
+        "01YQ7",
+        "015UP",
+        "01cDe",
+        "01BtX",
+        "018bP",
+        "01rbM",
+        "01gcX",
+        "01VzD",
+        "01Lnv",
+        "01FN2"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "097c9b2f39943daa74ba1d66a891aae9bf8622c50a1924ec225d34e771c8580a",
+      "candidate": "And he sent out the raven, and it went out, going to and fro until the waters had dried from upon the earth.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Infinitive pair going and returning expresses repeated motion; do not assert that the raven never came back or definitely reentered the ark.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.8.8",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01kTA",
+        "01bQM",
+        "01rRy",
+        "01HcR",
+        "019vS",
+        "01mbL",
+        "014U9",
+        "01Vvg",
+        "01oYz",
+        "01dD2"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "c714bd3d67c45fa2f518be46ec5e1ad8a619ab685ea54bde138eaa0932a362e2",
+      "candidate": "And he sent out the dove from himself to see whether the waters had diminished from the face of the ground.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "No duration between raven and dove is supplied in this Hebrew verse.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.8.9",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "012t9",
+        "01fou",
+        "01DL4",
+        "01vkx",
+        "01SdW",
+        "019jg",
+        "01mAC",
+        "01LKt",
+        "01Q5x",
+        "01TaA",
+        "014d7",
+        "01jMY",
+        "01eip",
+        "01jhu",
+        "012fr",
+        "015Aa",
+        "01zuz",
+        "01BTS",
+        "01Hdk",
+        "01tbG",
+        "018hT",
+        "011EK",
+        "01UYd",
+        "01w2J"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "adebcb3421f0d9aef67a6aad1ddeff3af3b7fad61e08eb02a6b4b3bd4a63312b",
+      "candidate": "But the dove found no resting place for the sole of her foot, and she returned to him in the ark because waters were upon the face of all the earth. And he stretched out his hand, took her and brought her to himself into the ark.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Manoach is resting place, related to rest imagery. Preserve her as the grammatical feminine dove.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.8.10",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01UcZ",
+        "01SZA",
+        "01WeX",
+        "01FoN",
+        "01BK2",
+        "01qoQ",
+        "01DV4",
+        "01iex",
+        "01LMe",
+        "01zuk",
+        "015hm"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "fa6dfd0bb9f213ee4b455f05aef8d4216e9954aa51abecf40ad1c709148458c6",
+      "candidate": "And he waited another seven days and again sent the dove out of the ark.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Preserve another seven days; a preceding seven-day interval is implied by wording but not assigned an exact starting event here.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.8.11",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01a8a",
+        "01Avd",
+        "016nG",
+        "01p6C",
+        "01Dn5",
+        "017mc",
+        "01icW",
+        "01WQu",
+        "01rMa",
+        "01H5x",
+        "01Lft",
+        "01bTD",
+        "01W19",
+        "01CUd",
+        "01dBb",
+        "01oQH",
+        "01FgV"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "dced3d12dd070f9046f47b25ee510251d48f3a4a58b32ccb39f6fe64ea7e2ac6",
+      "candidate": "And the dove came to him at evening time, and behold, a plucked olive leaf was in her mouth. Then Noah knew that the waters had diminished from upon the earth.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Taraf suggests plucked/torn; not a branch. The evidence changes Noah's knowledge in the narrative; it is not yet a statement that all the ground is dry.",
+        "alternatives": [
+          "a freshly plucked olive leaf"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.8.12",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01sAH",
+        "01fPE",
+        "01kFY",
+        "01oVM",
+        "01DD6",
+        "01T6s",
+        "01UTG",
+        "01TjC",
+        "01B7W",
+        "01ggZ",
+        "01sDo",
+        "01hQe",
+        "01Fmq"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "7df62ade71d20551fa7d9e15d2450f4dbaab57467c4556dcf79b0dd1d92bb663",
+      "candidate": "And he waited another seven days and sent out the dove, and she did not return to him again.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "The dove's nonreturn differs from the raven's repeated motion in 8:7.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.8.13",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "014ga",
+        "01qZF",
+        "01o7p",
+        "01BQB",
+        "01dbJ",
+        "015tL",
+        "01Pj9",
+        "01YJJ",
+        "013Kp",
+        "01YWx",
+        "01d4u",
+        "016vh",
+        "01rLV",
+        "01PfL",
+        "01YQQ",
+        "01Dr2",
+        "01AAN",
+        "01FAQ",
+        "01bz3",
+        "01VeC",
+        "01gEf",
+        "011Vr"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "88f2d91724d215102b74e92876ba26a0e56d874bb30bdcba5c86857cb9d74324",
+      "candidate": "And it happened in the 601st year, in the first month, on the first of the month, that the waters dried from upon the earth. Noah removed the covering of the ark and looked, and behold, the surface of the ground was dry.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Year belongs to Noah's chronology by context. Charev is repeated here; compare the different root yabesh in 8:14.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.8.14",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01gUg",
+        "01xr5",
+        "01G11",
+        "01D9v",
+        "01ZoM",
+        "01bCV",
+        "01fVR",
+        "01aDa"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "ca7107cb7f75b1d7ace9e5ec0c7d26ea72f4ca2355745f623ee27f492810e51e",
+      "candidate": "And in the second month, on the twenty-seventh day of the month, the earth had dried.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Source date and change of verb preserved; avoid conflating 8:13 and 8:14.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.8.15",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01ZXK",
+        "01frz",
+        "01EPL",
+        "01zXD",
+        "014tD"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "0f8de99a6c7f4d011a8f2e1b088dcc2774f46d8b7c8f2a464d5f1ae9cc717252",
+      "candidate": "And God spoke to Noah, saying,",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Speech introduction; retain separate verse.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.8.16",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "0164m",
+        "01juf",
+        "011Wx",
+        "01FjT",
+        "01fFL",
+        "01iyy",
+        "01fXN",
+        "01L79",
+        "012g9"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "fd86bb5981df57ee50be4088ad6eb64918f4be137818a164a1b4537f0d269ff2",
+      "candidate": "“Come out of the ark, you and your wife and your sons and your sons’ wives with you.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Named household and departure correspond to the entry list; no other human group supplied.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.8.17",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01PUa",
+        "01r3q",
+        "01i7e",
+        "01Mem",
+        "01wNK",
+        "01bwY",
+        "015e6",
+        "01yr6",
+        "01ckn",
+        "01vA4",
+        "01KEn",
+        "01cPC",
+        "01Eoc",
+        "01Pdv",
+        "018F2",
+        "01T2K",
+        "01ouG",
+        "01xxG",
+        "01vin",
+        "01KSD",
+        "01Eiv"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "713d9549da8b765e90c25b8c9811a68d492107b07edc71a195306a1d0a936851",
+      "candidate": "Bring out with you every animal that is with you, of all flesh—flying creatures, livestock and every moving creature moving upon the earth—so that they may swarm upon the earth and be fruitful and multiply upon the earth.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Ketiv/qere form of bring out is visible in the source notes; imperative sense provisional. Swarm, fructify, multiply reprise 1:20–22,28.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.8.18",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01xpK",
+        "01Nix",
+        "01q1J",
+        "01Vg9",
+        "01642",
+        "01sWs",
+        "01mUy"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "bc3b1a273b7bb26b577745a7d19dccc2f841dd34eda31d4e8f2dc726e66edff7",
+      "candidate": "And Noah went out, and his sons and his wife and his sons’ wives with him.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Keep order in the reported departure, distinct from God's instruction at 8:16.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.8.19",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01v3c",
+        "01m6p",
+        "01BZu",
+        "01bwe",
+        "01AWj",
+        "01z96",
+        "01ufK",
+        "013CT",
+        "01Uhd",
+        "011i2",
+        "01Lzv",
+        "01Lun",
+        "01PbF",
+        "01suR"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "148c738b5e9a038775c9885673ff6eb16cc5f5a86ee95f0da4f9feac242e7e44",
+      "candidate": "Every wild animal, every moving creature and every flying creature, everything moving upon the earth, went out of the ark according to their families.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Mishpachot, families, is not the min, kind, terminology in 7:14.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.8.20",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01LXw",
+        "01una",
+        "01em6",
+        "01157",
+        "01quT",
+        "016Vo",
+        "01E91",
+        "013Cf",
+        "01bsi",
+        "01MWq",
+        "0134f",
+        "01aVY",
+        "01hNg",
+        "01G8o"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "dda001a55dd7307392e60b5bf7e500ec6f80ce08ce89268c858b0883149d56ea",
+      "candidate": "And Noah built an altar to YHWH, and took from every clean animal and every clean flying creature and offered burnt offerings on the altar.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Clean categories connect 7:2–3 to the sacrifice. Olot, burnt offerings, is distinct from later broader sacrificial terms.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.8.21",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "013Gd",
+        "01iWk",
+        "01mCg",
+        "01tq2",
+        "01V3N",
+        "01hKH",
+        "01NHj",
+        "01Pym",
+        "01D5E",
+        "01rsU",
+        "01nrb",
+        "01hgT",
+        "01ycN",
+        "018Zr",
+        "01Lrg",
+        "011L6",
+        "01159",
+        "01yeC",
+        "01Wj8",
+        "01reX",
+        "01Lng",
+        "01CzS",
+        "01RCv",
+        "01x1h",
+        "01YBK",
+        "01GL3",
+        "01r2t",
+        "01rWe",
+        "01zto",
+        "01pCR",
+        "017YV",
+        "01K4a"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "4b5c7e039be9249178cbc78a044dcdff02c02e8eabc22db9c31c8b503e7d0b2a",
+      "candidate": "And YHWH smelled the pleasing aroma, and YHWH said in his heart, “I will not again curse the ground on account of humanity, for the inclination of the human heart is evil from youth; nor will I again strike every living thing as I have done.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Yetser and heart recall 6:5, but from youth is not from conception. Ki may be causal or concessive in context; 3:17 and 5:29 supply cursed-ground relations.",
+        "alternatives": [
+          "though the inclination of the human heart is evil from youth"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.8.22",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01N17",
+        "013Nb",
+        "01AES",
+        "01hh3",
+        "018xp",
+        "01wfD",
+        "01Lka",
+        "01irT",
+        "0122j",
+        "012eE",
+        "01sGR",
+        "01FKm",
+        "01eb4",
+        "01fqb"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "b3413cf520d4fdc171bcbd9d9ec9650531549c67b93efe3f85f94986c5d0c806",
+      "candidate": "As long as all the days of the earth continue, sowing and harvest, cold and heat, summer and winter, day and night shall not cease.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "The temporal scope is explicit; seed/zera here in agricultural pairing means sowing. No metaphysical assertion of never-ending earthly history is inserted.",
+        "alternatives": [
+          "Throughout all the days of the earth, seedtime and harvest"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    }
+  ]
+}

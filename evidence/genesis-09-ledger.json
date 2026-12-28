@@ -1,0 +1,1403 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "verse": "Gen.9.1",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01DUs",
+        "01NwS",
+        "01SdY",
+        "011bU",
+        "01jno",
+        "01E7d",
+        "01z2B",
+        "01WGp",
+        "01CRu",
+        "01fwL",
+        "01FAr",
+        "01TtK",
+        "01Bqs"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "b98cad4deb9a9ca28c79c7c78f66df2aae08764569651971a700e434735819b3",
+      "candidate": "And God blessed Noah and his sons and said to them, “Be fruitful and multiply and fill the earth.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Exact threefold imperative reprise of 1:28. Swete adds rule language; Hebrew does not. Preserve the difference.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.9.2",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01UA1",
+        "01gLR",
+        "01T3A",
+        "01tvs",
+        "01gbJ",
+        "01pr6",
+        "01T9M",
+        "01P1q",
+        "01LYS",
+        "01SKN",
+        "01BbD",
+        "01VEJ",
+        "01yhg",
+        "01T7C",
+        "01smW",
+        "01DB1",
+        "01Uz3",
+        "017xd",
+        "01We7",
+        "01ab8"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "ff239d65a18983a9acef61d174b3055acf215151d62aa04f0c289a076feddc0c",
+      "candidate": "And fear of you and dread of you shall be upon every wild animal of the earth and upon every flying creature of the heavens, upon everything that moves on the ground and upon all the fish of the sea. Into your hand they have been given.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Compare 1:26–28 rule; the source here specifies fear, dread and giving into the hand, not the same rule verb.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.9.3",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01umg",
+        "01DQn",
+        "01Pv1",
+        "01qti",
+        "01y7b",
+        "01mPV",
+        "01X7Q",
+        "01Ls7",
+        "01pbK",
+        "01bd9",
+        "0166B",
+        "01UxB",
+        "01EQ6",
+        "01Hsg"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "389c8212f3690580ed3e5bba98b6c020848835f22f66bc0e19947ae46ed49db0",
+      "candidate": "Every moving creature that is alive shall be food for you; as with green plants, I have given you everything.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Compare 1:29–30; expansion of food grant is followed immediately by the exception in 9:4.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.9.4",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01CV5",
+        "01KuH",
+        "01174",
+        "01Nyn",
+        "01L6v",
+        "01mn4"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "e14a32de6a797d1a144854a528e68527a81603ea02d5115ba3a97a0fb2621b8f",
+      "candidate": "But flesh with its life, its blood, you shall not eat.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Nephesh and dam are juxtaposed in an appositional relation; preserve both terms. Lev 17:10–14 corroborates blood/life association. Whether it exclusively prohibits eating from a live animal is a further legal question.",
+        "alternatives": [
+          "But you shall not eat flesh with its lifeblood"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.9.5",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01Sga",
+        "01zPm",
+        "01dP1",
+        "01G4w",
+        "01bsJ",
+        "01WFx",
+        "01fnp",
+        "0131T",
+        "01CPt",
+        "01beX",
+        "01RAc",
+        "011AV",
+        "014TA",
+        "01Dxr",
+        "01Xre",
+        "019xv",
+        "01wci",
+        "01MpA"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "c4d905571ebc183e9d57a6f278971675779daba97e0c867cd9674120737b207d",
+      "candidate": "And surely your blood, for your lives, I will require. From the hand of every animal I will require it; and from the hand of the human, from the hand of each one's brother, I will require the life of the human.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Naphshoteikhem and nephesh ha-adam denote human lives in the blood-accounting context. Three repeated darash verbs and brother-language recall 4:9–10. No procedural legal details added.",
+        "alternatives": [
+          "I will require an accounting for your lifeblood"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.9.6",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01Una",
+        "01jgC",
+        "01EC9",
+        "01Ati",
+        "01BDF",
+        "01cw6",
+        "01xcg",
+        "013hZ",
+        "01Gh2",
+        "01tTX",
+        "01Khz",
+        "01A9P"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "8f89ae4ccc95fbe9aceeda4c8d1181e5b7b923c97aafa4dd03968368f86173c9",
+      "candidate": "Whoever sheds the blood of the human, by the human shall his blood be shed, for in the image of God he made the human.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Mirrored blood-shedding clauses; ba-adam plausibly agentive. Swete has in return for his blood and first-person I made; Hebrew has third-person he made. Preserve Hebrew and the explicit image link to 1:26–27. No judicial procedure specified.",
+        "alternatives": [
+          "by a human shall his blood be shed"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.9.7",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01kHE",
+        "013yK",
+        "018ib",
+        "01cZW",
+        "01qur",
+        "01kHk",
+        "016Dh"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "33632c1b549acda5417ae306df45f5ada5a827671eccc764340793cc38f74bc9",
+      "candidate": "And you, be fruitful and multiply; swarm upon the earth and multiply on it.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Repetition after blood accountability resumes creation abundance. Swarm, sharats, applies here to human addressees.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.9.8",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01oAs",
+        "019eG",
+        "01PZV",
+        "01GDR",
+        "0183x",
+        "01JGH",
+        "01XV5",
+        "019Xx"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "de2efafe2b34e70d7a113b040ebffe7e997b0f4418af8eed212f1db74e7f545b",
+      "candidate": "And God said to Noah and to his sons with him, saying,",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "New speech identifies the human addressees.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.9.9",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01hrb",
+        "011hG",
+        "01qmG",
+        "01VX8",
+        "019yf",
+        "014wk",
+        "01wip",
+        "01cyY",
+        "01vHx"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "c53ad22b493bc9d957daebfb77c58043ae009055bef127b8f9607dc2c1eb4c74",
+      "candidate": "“And I, behold, I am establishing my covenant with you and with your offspring after you,",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Heqim berit reprises 6:18. Zera is collective descendants here, not limited to a particular later line.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.9.10",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01FX1",
+        "01eb2",
+        "01c6H",
+        "01aZW",
+        "015aX",
+        "01U87",
+        "01NqP",
+        "01mnj",
+        "013KS",
+        "01MZD",
+        "018qW",
+        "01FvR",
+        "01G9D",
+        "01VL7",
+        "016Zy",
+        "01S9D",
+        "01PJd",
+        "01nWN"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "0eac152a30b0302e9a27430746dcc4bee99b6348c2d4e5c249432bff58ab1b3a",
+      "candidate": "and with every living being that is with you, with the flying creatures, the livestock and every wild animal of the earth with you, from all those coming out of the ark to every wild animal of the earth.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Nephesh ha-chayyah includes creatures; maintain living being terminology of 1:20–24 and 2:7. Hebrew enumerates and expands scope in the final phrase.",
+        "alternatives": [
+          "every living creature"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.9.11",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01Jus",
+        "01WyJ",
+        "01AS9",
+        "01Kp3",
+        "019db",
+        "01o7X",
+        "01WoY",
+        "011bu",
+        "01cWZ",
+        "01c5u",
+        "01LeR",
+        "01vkF",
+        "01skP",
+        "01MnR",
+        "016Ze",
+        "01oeq",
+        "01XJ4"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "ade78fcea35bb82a1841a1f6c2943a9bf9dfd21060a643af6a4f5e10315a3736",
+      "candidate": "And I will establish my covenant with you, and all flesh shall no more be cut off by the waters of the flood, and there shall no more be a flood to destroy the earth.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Two specified effects of waters/flood, not an unconditional promise of no deaths, no local floods or no judgment. Preserve each negative separately.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.9.12",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01VLE",
+        "01RRT",
+        "011WQ",
+        "01GpM",
+        "01sbU",
+        "01WbS",
+        "01JSM",
+        "01LLT",
+        "019QD",
+        "01Wuu",
+        "01Pyy",
+        "01pqj",
+        "012yD",
+        "01ydy",
+        "01Au7",
+        "01GwZ",
+        "01dXD",
+        "013Wn"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "c49dcb8f34b6b53c2d36ddee4a5a4a68131ed842f8d006eb4e7b3b7f47967200",
+      "candidate": "And God said, “This is the sign of the covenant that I am giving between me and you and every living being with you, for enduring generations.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Olam modifies generations; enduring, not a speculative mathematical duration. Oth is the sign, distinct from the covenant itself.",
+        "alternatives": [
+          "for generations forever",
+          "for generations to come"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.9.13",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "016dK",
+        "01sKp",
+        "01icY",
+        "01bVT",
+        "01Vdb",
+        "01GEn",
+        "01JcF",
+        "01GWd",
+        "01S7b",
+        "01FMA"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "c1c5fb4b4edb1c3102eb91fa67c3a0bee24d4557b69f9961f52aae99c6a0366b",
+      "candidate": "I have set my bow in the cloud, and it shall be a sign of covenant between me and the earth.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Qeshet is bow, including weapon and rainbow senses; preserve bow and cloud context. This verse assigns a sign, not necessarily the first physical rainbow.",
+        "alternatives": [
+          "my rainbow"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.9.14",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "017jb",
+        "01acY",
+        "01kuq",
+        "0176D",
+        "01sYV",
+        "01fgo",
+        "01C3i",
+        "01K31"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "be7c91007abb328a727c135926b793fd6e31c98f334996ffdb733df02eb4565d",
+      "candidate": "And when I bring clouds over the earth, the bow will be seen in the cloud,",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Continue into 9:15; divine action and sight of the sign stated.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.9.15",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01Mxg",
+        "01UVY",
+        "01ive",
+        "01m9N",
+        "01Gyf",
+        "01j6U",
+        "01T8G",
+        "01h69",
+        "01Hpm",
+        "01U2e",
+        "01UaK",
+        "01FLe",
+        "01TjF",
+        "01tFS",
+        "01wv4",
+        "011QE",
+        "01HFk",
+        "01bMt",
+        "01fjp",
+        "01hSe"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "389dc1a467efbf1ff299dbb0c58b86081d7c6bf191a3666a17e3ad9ac2924a18",
+      "candidate": "and I will remember my covenant that is between me and you and every living being in all flesh; the waters shall no more become a flood to destroy all flesh.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "All flesh and every nephesh chayyah explicitly connected. The flood-water destructive outcome recurs from 9:11.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.9.16",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01JDi",
+        "01pLR",
+        "01UUk",
+        "01FGD",
+        "01cjX",
+        "01BD2",
+        "01fQf",
+        "01cFY",
+        "01czF",
+        "01BK6",
+        "01drG",
+        "01tUv",
+        "01VQ4",
+        "01S5J",
+        "01bwb",
+        "01gNm",
+        "01ZtA",
+        "01u1F"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "70d392c89284d988985d65ffbf039cdc4613602677e6b171fdaeecdde8f3e531",
+      "candidate": "And the bow shall be in the cloud; I will see it to remember the enduring covenant between God and every living being in all flesh that is upon the earth.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "First-person action followed by third-person God in covenant phrase. Do not recast speech viewpoint. Olam here describes covenant duration.",
+        "alternatives": [
+          "everlasting covenant"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.9.17",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01agt",
+        "01csz",
+        "01wNM",
+        "01rRN",
+        "01Ade",
+        "01KH4",
+        "01kAt",
+        "01JGi",
+        "01KWf",
+        "01mD6",
+        "01xhB",
+        "0175Z",
+        "01vHP",
+        "01CmX",
+        "01rpF",
+        "0117V"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "435ac3f7985e2649a653ebacc6d86fbb90c19d4cf2d48929350d080b2afe446b",
+      "candidate": "And God said to Noah, “This is the sign of the covenant that I have established between me and all flesh upon the earth.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Concluding recital of sign and all-flesh scope; distinguish Noahic covenant from later specified land/seed and kingship promises.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.9.18",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01qbi",
+        "01WH5",
+        "01Wu9",
+        "01Wfj",
+        "01MRr",
+        "01d46",
+        "01vGY",
+        "01MDm",
+        "01dCq",
+        "01cAA",
+        "01UYM",
+        "01NZQ",
+        "01afe"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "b828fe8c9cfa7fbffe9347306f1fae7065d99ed8476e1e12eacdabd755c65fc8",
+      "candidate": "Now the sons of Noah who came out of the ark were Shem, Ham and Japheth. And Ham was the father of Canaan.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Parentage stated explicitly in preparation for 9:22–27; do not infer ethnic characteristics.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.9.19",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01jFT",
+        "01VEv",
+        "01dWK",
+        "01MeB",
+        "01kAx",
+        "01cC6",
+        "01AoQ",
+        "01TQ4"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "d98d6bdee441d686dbd815eb06d042ac6ac696f53e17c47b255bf0596fb038a7",
+      "candidate": "These three were the sons of Noah, and from these the whole earth was dispersed.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Metonymic earth for inhabitants is likely here. Keep the spread of people rather than imply physical fragmentation of the planet.",
+        "alternatives": [
+          "from these the whole earth was populated"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.9.20",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01pM2",
+        "01fTE",
+        "01BxX",
+        "013b7",
+        "0162B",
+        "01MnE"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "edafb473d013c47e6816ba3140e3c5f9af775930ea082a5e8135ab709399931a",
+      "candidate": "And Noah, a man of the ground, began, and he planted a vineyard.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Hechel syntax is difficult: began as a man of the ground/started to cultivate; ground links 3:17; 5:29. Avoid unsupported moral pun.",
+        "alternatives": [
+          "And Noah began to be a cultivator of the ground, and planted a vineyard"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.9.21",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "015dP",
+        "01sJH",
+        "01Wke",
+        "018Vg",
+        "01NwX",
+        "01VVb",
+        "01BJi"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "31da8279c783b64300022340ed4e33443a50bb72d6e604df24c82043676c7c4b",
+      "candidate": "And he drank of the wine and became drunk, and uncovered himself within his tent.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "The reflexive/uncovering wording is preserved; no unstated sexual act or date added.",
+        "alternatives": [
+          "he lay uncovered inside his tent"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.9.22",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01dp9",
+        "01ERi",
+        "01riL",
+        "01qeW",
+        "012Cm",
+        "01juK",
+        "01CyD",
+        "01CuU",
+        "01fge",
+        "016Q1",
+        "01zHR"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "0b0db97b394e2768175990258f53b5ec490933bb86da103230b4239335312969",
+      "candidate": "And Ham, the father of Canaan, saw his father’s nakedness and told his two brothers outside.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Ham is the explicit subject of seeing and telling. Ervah can carry wider idiomatic senses in other contexts; the narrated covering/not seeing of 9:23 is discriminating local evidence.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.9.23",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01tip",
+        "01KkZ",
+        "01hTx",
+        "01ZqW",
+        "01kWc",
+        "01gXQ",
+        "01qr9",
+        "01TFW",
+        "012cg",
+        "01G6q",
+        "01E2j",
+        "01tXV",
+        "017Ee",
+        "014LF",
+        "018Ur",
+        "01UB3",
+        "015iK",
+        "01Der",
+        "01e1m",
+        "01JA6",
+        "01ZJi"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "3cba581b73318b062b85259a81d661d55e46ae1cdae9eff90be2c0c1cc91a58a",
+      "candidate": "And Shem and Japheth took the garment, placed it on both their shoulders, walked backward and covered their father’s nakedness. Their faces were turned backward, and they did not see their father’s nakedness.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Initial took is grammatically singular before compound subject; later plural actions explicit. Do not infer a sole actor for the whole action.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.9.24",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01gKV",
+        "014qd",
+        "01LEv",
+        "01N84",
+        "01rBZ",
+        "01uki",
+        "01uaL",
+        "017ay",
+        "01VmT",
+        "01f8e"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "e8b9083fcb6b3fa16213c3be736f04a446f2a859e69729917fc4254432dc13b2",
+      "candidate": "And Noah awoke from his wine and knew what his younger son had done to him.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "His son the small/young one is not named in this verse, and done is not elaborated. Context points to Ham but does not independently explain Canaan's later curse.",
+        "alternatives": [
+          "his youngest son"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.9.25",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01rZF",
+        "01HRi",
+        "01cpy",
+        "01N1Q",
+        "01g1a",
+        "01sKY",
+        "01CQw"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "aff0e6cd01fa5c19f59675d9454e74c6e230d6b018791eceef3da018ebe2364a",
+      "candidate": "And he said, “Cursed be Canaan; a slave of slaves shall he be to his brothers.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Canaan—not Ham or all Ham's descendants—is expressly named. Eved avadim intensifies servitude. No ethnicity, skin color or perpetual racial condition appears.",
+        "alternatives": [
+          "a servant of servants shall he be"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.9.26",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01C3C",
+        "01bgL",
+        "01NPP",
+        "01son",
+        "01g5s",
+        "01xyw",
+        "01UeH",
+        "01LdR",
+        "01LmR"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "1a0119f4c2d15c3f3103074498325461985da8a8bb05856e30dbd25a29094985",
+      "candidate": "And he said, “Blessed be YHWH, the God of Shem; and let Canaan be a slave to them.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "The blessing names YHWH; lamo is a poetic pronominal form, potentially singular or plural in context. No extension of Canaan's servitude to other families.",
+        "alternatives": [
+          "let Canaan be his servant"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.9.27",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01NJs",
+        "01AjX",
+        "014wq",
+        "01Xv2",
+        "01sVg",
+        "01qDj",
+        "01A47",
+        "01zoe",
+        "01hNP",
+        "01vwy"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "1ac46a7b050e66943bdbed81cad707c449eb06255b145df21cbc24c0d51a990d",
+      "candidate": "May God enlarge Japheth, and may he dwell in the tents of Shem; and let Canaan be a slave to them.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Wordplay yapht/Yephet retained in note. Unexpressed subject of dwell may be God or Japheth; preserve pronoun and alternatives. Wider Gentile/Israel application requires a distinct evidence bridge.",
+        "alternatives": [
+          "and may Japheth dwell in Shem’s tents",
+          "and may God dwell in Shem’s tents"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.9.28",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01grp",
+        "0162m",
+        "013iU",
+        "01VM7",
+        "01MLL",
+        "014Gd",
+        "01KJT",
+        "01usd",
+        "011WV"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "48fbe6bc3875870ac1aa78bdccbcd5db6764133eb6bb5763def83c3f43b13abe",
+      "candidate": "And Noah lived 350 years after the flood.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Year-level duration; no finer start date specified.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.9.29",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01BBr",
+        "01mUf",
+        "01KL5",
+        "01ry1",
+        "01C5C",
+        "01hY2",
+        "01dNn",
+        "01T9N",
+        "01Fig",
+        "01h9t"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "3fbf13548bd758a230455456ede4b9bbda49d1cbeee1129caa54aaa7a0d4295d",
+      "candidate": "And all the days of Noah were 950 years, and he died.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Death refrain from 5; compare 7:6 and 9:28 (600 + 350 = 950). No intermediate state or chronology beyond source stated.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    }
+  ]
+}

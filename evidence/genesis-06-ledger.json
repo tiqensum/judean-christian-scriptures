@@ -1,0 +1,1101 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "verse": "Gen.6.1",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01hdw",
+        "01LaJ",
+        "01ZkJ",
+        "01rrP",
+        "01fqW",
+        "01sNS",
+        "01Rij",
+        "01rq9",
+        "012pQ",
+        "01hDH",
+        "01zCX"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "34db5b52f2520f3f98dbb9c36bc83aedf75dd0d984caa5114907548c91455ef8",
+      "candidate": "And it happened, when humanity began to multiply upon the face of the ground and daughters were born to them,",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Collective ha-adam has plural recipients. Preserve the narrative opening into 6:2.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.6.2",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01BTq",
+        "01qmD",
+        "01T54",
+        "01KK7",
+        "01xrB",
+        "012tb",
+        "01AAU",
+        "01fKo",
+        "01hrP",
+        "01NXB",
+        "01cv9",
+        "018HL",
+        "01sDr",
+        "01Xyc",
+        "01nYo"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "3862423c5360e66b9a1123f4ad4d37d94ef170643776f04987730639c304dc3d",
+      "candidate": "that the sons of God saw the daughters of humanity, that they were beautiful, and took wives for themselves from all whom they chose.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Bene ha-elohim is the same Hebrew title in 6:4. Swete 6:2 reads angels of God while 6:4 reads sons of God. The seeing/good/taking sequence echoes 3:6. Human-line, ruler and angelic identifications are hypotheses; compare Job 1:6; 2:1; 38:7 as further probes. No identity supplied in translation.",
+        "alternatives": [
+          "sons of the divine beings",
+          "the sons of God saw that the daughters of humanity were good"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.6.3",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01pow",
+        "01j9W",
+        "01c3J",
+        "01a5b",
+        "01wEY",
+        "01EQ4",
+        "01avL",
+        "017ej",
+        "01amD",
+        "01VUr",
+        "01yB6",
+        "01c5N",
+        "01T55",
+        "01peT",
+        "01Ksj"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "b29d268bc87a782703c9c3ae6752801c9cdcb0e4ea74c0468aaa5aea862f1711",
+      "candidate": "And YHWH said, “My spirit will not remain in humanity indefinitely, since they too are flesh; their days shall be 120 years.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Yadon is lexically difficult; Swete has remain (katameine), favoring the provisional candidate. Beshaggam is uncertain. Ruach may denote divine spirit/life-breath. Gen 11:11,13 and 25:7 disconfirm an immediate universal 120-year lifespan ceiling. A reprieve or gradual lifespan change remains possible; neither countdown nor construction duration is stated.",
+        "alternatives": [
+          "My spirit will not contend with humanity forever",
+          "My spirit will not abide in humanity forever, for humanity is also flesh"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.6.4",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01Z3e",
+        "01Kzf",
+        "01orc",
+        "0162Y",
+        "01k5t",
+        "01KZM",
+        "01rez",
+        "01HUJ",
+        "01psq",
+        "01WRG",
+        "01wbu",
+        "01Bav",
+        "01GVi",
+        "01Csn",
+        "01R9z",
+        "01tn3",
+        "01uiF",
+        "01hmQ",
+        "01pj9",
+        "01gza",
+        "01nh4",
+        "01yip",
+        "01yhX"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "3f15120dbdc242f75d11cbb896e20d1b163a3b12024b22e89bd95853a469e492",
+      "candidate": "The Nephilim were on the earth in those days, and also afterward, when the sons of God came to the daughters of humanity and they bore children to them. These were the mighty ones of old, men of renown.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Retain the rare designation Nephilim (compare Num 13:33); Hebrew does not state their height or expressly identify the two groups with each other. Pronoun antecedent and relation to the children are to be tested.",
+        "alternatives": [
+          "These were the warriors of ancient times, men of name"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.6.5",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01Rr8",
+        "01q3q",
+        "01zBj",
+        "01mM8",
+        "01Boi",
+        "019tu",
+        "01cJ2",
+        "01qwa",
+        "01U6p",
+        "01gi1",
+        "01zuP",
+        "01RH3",
+        "01tap",
+        "01dpu",
+        "01bEm"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "a6ae0c577c922e32b746daf74adaa7b5e529ae44d22aa7c271d2f262346bdc26",
+      "candidate": "And YHWH saw that the evil of humanity was great on the earth, and every formation of the thoughts of their heart was only evil continually.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Yetser is formation/inclination, not a technical doctrine of inherited guilt. Compare the explicit reprise of yetser and heart at 8:21.",
+        "alternatives": [
+          "every inclination of the thoughts of their heart was only evil all day"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.6.6",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01jsC",
+        "01VLV",
+        "01RYi",
+        "01VMS",
+        "01WwP",
+        "019hJ",
+        "01wDc",
+        "011ME",
+        "01bxs",
+        "01Eya"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "9e866577229088244859f092aa2d42d2843de9a5e6acc787b14a84cd7c583842",
+      "candidate": "And YHWH regretted that he had made humanity on the earth, and he was grieved in his heart.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Nicham in this context and grief are preserved, not explained away by a theory of divine attributes.",
+        "alternatives": [
+          "And YHWH was sorry that he had made humanity"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.6.7",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01bTU",
+        "01Wzj",
+        "01xVG",
+        "01Ehm",
+        "01CAK",
+        "01o3f",
+        "01e88",
+        "01f25",
+        "01Hww",
+        "01TVz",
+        "01LRb",
+        "01HAt",
+        "01nGv",
+        "01iiv",
+        "01CVL",
+        "019vz",
+        "01NTb",
+        "01cvb",
+        "01B7J",
+        "01XBu",
+        "01uMM",
+        "01XBy"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "d274660dd942ec7e1dd961bf0b8fa07bd555fcc1c53c550463f5a081935dbb7d",
+      "candidate": "And YHWH said, “I will wipe away humanity whom I created from the face of the ground—from human to livestock to moving creature and flying creature of the heavens—for I regret that I made them.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Wiping away explicitly extends beyond humans and repeats creation language. Do not insert a mechanism not yet stated.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.6.8",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01Gch",
+        "01tZs",
+        "01Sx5",
+        "01mYa",
+        "01Fc9"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "c2f790084bda59b4a06b98fa4159efa89f3284000237225a3e00ba58f9ab44a4",
+      "candidate": "But Noah found favor in the eyes of YHWH.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Chen is favor in the idiom of finding favor; no theory about the mechanism of grace is supplied.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.6.9",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "0163V",
+        "01xVx",
+        "01ZMa",
+        "01K9n",
+        "01rsj",
+        "01QzN",
+        "01zQg",
+        "01s54",
+        "01ZxQ",
+        "01mBQ",
+        "01kmu",
+        "01Rpd",
+        "012xG"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "1a051046077ffb00056af679578100ded1f3b75209e67ef8991781f1dcfced43",
+      "candidate": "These are the generations of Noah. Noah was a righteous man, blameless among his generations; Noah walked with God.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Toldot formula links 2:4; 5:1 and subsequent family divisions. Tamim may mean whole or blameless in conduct; the clause does not explicitly describe genetic purity. Walking with God echoes 5:22,24.",
+        "alternatives": [
+          "Noah was a righteous man, whole in his generations"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.6.10",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01ex2",
+        "013VA",
+        "01XVR",
+        "01Lx1",
+        "017zA",
+        "01bE4",
+        "01qcU",
+        "018e9",
+        "01iuc",
+        "014pW"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "8fbb2795aaaf7a586b56d0832e7fbab3fbeb226cd67210685793c7eba80a3620",
+      "candidate": "And Noah fathered three sons: Shem, Ham and Japheth.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Preserve names and order without inferring birth sequence.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.6.11",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01tDy",
+        "01NLe",
+        "01GtD",
+        "01mwz",
+        "01v4c",
+        "01SkK",
+        "015xn"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "97454406939a3fd4c4f1d29b0e3ea407c51e929b3a01415c1e29e82daaa952d4",
+      "candidate": "And the earth was corrupted before God, and the earth was filled with violence.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Shachat and chamas recur in 6:12–13; maintain the corruption/destruction relation without equating violence with every possible kind of evil.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.6.12",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01U8y",
+        "01G3b",
+        "01i4K",
+        "01Vhq",
+        "018w5",
+        "01XKu",
+        "01N3Z",
+        "0172P",
+        "01u1j",
+        "01DBw",
+        "01KyH",
+        "01sK9",
+        "01soG",
+        "01Ggv"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "02ee41d896d54d76c1d8671a727434d42b136bbd6745764da6c1f05c2cb47236",
+      "candidate": "And God saw the earth, and behold, it was corrupted, for all flesh had corrupted its way upon the earth.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Same root shachat in both clauses. All flesh is the source's broad expression; narrative scope does not name each creature as individually culpable.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.6.13",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01NRv",
+        "01fdT",
+        "01qex",
+        "01GE5",
+        "014oz",
+        "016kG",
+        "01Wuj",
+        "016jv",
+        "01WSR",
+        "01xRq",
+        "01xiv",
+        "01Vhb",
+        "01Kra",
+        "01FB9",
+        "01WPN",
+        "01zbb",
+        "01W6k"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "ee166fb447f4ade1e560641b03d180199b5cef8366d4940140c9b105c352ad98",
+      "candidate": "And God said to Noah, “The end of all flesh has come before me, for the earth is filled with violence because of them. And behold, I am about to destroy them with the earth.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Same shachat root as 6:11–12; the final et ha-arets can be read comitatively or as an object relation.",
+        "alternatives": [
+          "I am about to destroy them and the earth"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.6.14",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01dcc",
+        "013fz",
+        "01pV4",
+        "01K76",
+        "01Xvh",
+        "01F23",
+        "01t9z",
+        "01whu",
+        "01ose",
+        "01min",
+        "01iic",
+        "01uQX",
+        "01fqr",
+        "01gRQ"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "5d589fc5787dd144c2803f7bb1cf31cc116e8cd526da3f86709282eaa5f4ec32",
+      "candidate": "Make yourself an ark of gopher wood. Make the ark with compartments, and coat it inside and outside with pitch.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Gopher wood is unidentified here; qinnim literally nests. Kaphar and kopher link coating and pitch; avoid forcing a later ritual sense onto this context.",
+        "alternatives": [
+          "make the ark with rooms"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.6.15",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01oC6",
+        "01AB9",
+        "016Bi",
+        "01TKQ",
+        "01sX9",
+        "01CNX",
+        "015Jx",
+        "01K8B",
+        "01qTM",
+        "01kST",
+        "019ok",
+        "01G8f",
+        "01bjL",
+        "01ant",
+        "014aq"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "363f1349cdbd94318bf42ba2e101e0f24743653ea3a3ed84e8bdec35fcd905bc",
+      "candidate": "And this is how you shall make it: the length of the ark, 300 cubits; its width, 50 cubits; and its height, 30 cubits.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Retain the named cubit and three source dimensions, without selecting a modern conversion.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.6.16",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01xLT",
+        "01fns",
+        "01p9L",
+        "01ZUC",
+        "01JCj",
+        "01cTb",
+        "01EZX",
+        "01Y8E",
+        "01WfP",
+        "01EHX",
+        "01htV",
+        "01dnq",
+        "01Bfr",
+        "01n3U",
+        "01UYs"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "c70ce860e6d1a3b8fde385bcd647dc1231d4f93b48c750f666b5dadf685ce640",
+      "candidate": "Make an opening for light in the ark, and finish it to a cubit from above; put the entrance of the ark in its side. Make it with lower, second and third levels.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Tsohar is rare; roof, window or light-opening are proposed. The cubit relation is syntactically obscure; the 8:6 window uses a different word.",
+        "alternatives": [
+          "Make a roof for the ark",
+          "Make a window for the ark"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.6.17",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01T4t",
+        "01CXn",
+        "01eoV",
+        "01z2s",
+        "01eW4",
+        "01Kox",
+        "01RGB",
+        "01Upn",
+        "01dXz",
+        "01Bbn",
+        "011Zv",
+        "01TB4",
+        "01oG9",
+        "01prm",
+        "01rwi",
+        "01EAA",
+        "01LxY",
+        "01Frb",
+        "01HJn",
+        "01LuD",
+        "01XnL"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "09d75f3509f8ee5741e8e90c71019f1f45c4ed7285504d84a729341338315378",
+      "candidate": "And I, behold, I am bringing the flood of waters upon the earth, to destroy all flesh in which is the breath of life from beneath the heavens. Everything on the earth shall perish.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Ruach chayyim is breath of life here, shared with creatures in 7:15; perish is gava, distinct from mut. Distinguish earth/ground scope from the later dry-land qualification in 7:22.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.6.18",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01sUy",
+        "017nT",
+        "01yyf",
+        "014Zw",
+        "01JqE",
+        "01rnt",
+        "01DiF",
+        "01eUy",
+        "01Vak",
+        "01oiN",
+        "01vnQ",
+        "01gEr",
+        "01WLF"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "1b3e498b79618087d654b2aec277ea89b715eae5e1c4745f3069356f8ff204bd",
+      "candidate": "But I will establish my covenant with you, and you shall enter the ark—you, your sons, your wife and your sons’ wives with you.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "First explicit berit in Genesis; heqim, establish, not the cut-a-covenant construction. The speech names Noah and his household; 9:9–17 states the covenant's enlarged explicit scope.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.6.19",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01wGZ",
+        "01HVd",
+        "01Fze",
+        "01ZHY",
+        "011sU",
+        "01CGv",
+        "01xTA",
+        "01isH",
+        "01nJS",
+        "01cUx",
+        "01a6i",
+        "01Jfc",
+        "01hEY",
+        "01ijZ"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "518ae15fbc0252d41937666139ec13c9a0ccd056ab32ae102a3696c7a93aa938",
+      "candidate": "And of every living creature, of all flesh, you shall bring two of each into the ark to keep them alive with you; they shall be male and female.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "The Hiphil of chayah indicates keeping alive; no resurrection is claimed. Keep the general pair instruction and the separate quantities in 7:2–3.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.6.20",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01u83",
+        "01NzX",
+        "0117r",
+        "01ZU1",
+        "01otL",
+        "01um7",
+        "01KjJ",
+        "01fiM",
+        "01dcf",
+        "01KEb",
+        "01hC2",
+        "014fq",
+        "01sEG",
+        "01HuD"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "baa66d3c39dec245d941899f4c0cce55f7ca828b8b1ba10fe2dd3b21682f0a8d",
+      "candidate": "Of the flying creature according to its kind, and of the livestock according to its kind, of every moving creature of the ground according to its kind, two of each shall come to you to be kept alive.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Repeated kinds echo 1:21,24–25. This is a preservation relation, not a modern taxonomy.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.6.21",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "013KB",
+        "01q7m",
+        "01bTg",
+        "01Aw1",
+        "01AqN",
+        "0176m",
+        "016a2",
+        "01g5k",
+        "01wJN",
+        "01bGZ",
+        "01pX4",
+        "01J7k",
+        "01AuP"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "8c3e4264e1b2112642e24cfaa9dbc490ea20f12a95ff54adcbf4fa6f219d4c11",
+      "candidate": "And you, take for yourself some of every food that is eaten, and gather it to yourself; it shall be food for you and for them.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "The food grant has two beneficiaries; no unstated dietary quantities are supplied.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.6.22",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01syM",
+        "01ayp",
+        "01zG9",
+        "01DUx",
+        "01G26",
+        "01r7o",
+        "01kDi",
+        "01VnV",
+        "01J24"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "ae21d698af092b71c6d8ebf69bcc6f58fe30566b12f8d78463a867cb862e311c",
+      "candidate": "And Noah did so; according to all that God commanded him, so he did.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Retain the repeated doing formula, echoed in 7:5.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    }
+  ]
+}
