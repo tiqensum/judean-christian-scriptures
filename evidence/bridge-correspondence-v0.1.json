@@ -1,0 +1,204 @@
+{
+  "id": "SCRIPTURE-CORRESPONDENCE-002",
+  "order": "lexicographic False,True, most significant bit first; bridge order historical, nonmarriage, nonsin, optional same_origin; model order father_heavenly, father_complete, judged_heavenly, judged_complete",
+  "scope": "Marriage and sin are recorded events; completed-state and historical scope premises conditional; same_origin is only an optional type-consistency premise, not actual identity.",
+  "model_assignments": 256,
+  "rows": [
+    {
+      "historical": false,
+      "nonmarriage": false,
+      "nonsin": false,
+      "same_origin": false,
+      "mask": 65535,
+      "count": 16,
+      "father_excluded": false,
+      "judged_excluded": false
+    },
+    {
+      "historical": false,
+      "nonmarriage": false,
+      "nonsin": false,
+      "same_origin": true,
+      "mask": 52275,
+      "count": 8,
+      "father_excluded": false,
+      "judged_excluded": false
+    },
+    {
+      "historical": false,
+      "nonmarriage": false,
+      "nonsin": true,
+      "same_origin": false,
+      "mask": 43690,
+      "count": 8,
+      "father_excluded": false,
+      "judged_excluded": false
+    },
+    {
+      "historical": false,
+      "nonmarriage": false,
+      "nonsin": true,
+      "same_origin": true,
+      "mask": 34850,
+      "count": 4,
+      "father_excluded": false,
+      "judged_excluded": false
+    },
+    {
+      "historical": false,
+      "nonmarriage": true,
+      "nonsin": false,
+      "same_origin": false,
+      "mask": 61680,
+      "count": 8,
+      "father_excluded": false,
+      "judged_excluded": false
+    },
+    {
+      "historical": false,
+      "nonmarriage": true,
+      "nonsin": false,
+      "same_origin": true,
+      "mask": 49200,
+      "count": 4,
+      "father_excluded": false,
+      "judged_excluded": false
+    },
+    {
+      "historical": false,
+      "nonmarriage": true,
+      "nonsin": true,
+      "same_origin": false,
+      "mask": 41120,
+      "count": 4,
+      "father_excluded": false,
+      "judged_excluded": false
+    },
+    {
+      "historical": false,
+      "nonmarriage": true,
+      "nonsin": true,
+      "same_origin": true,
+      "mask": 32800,
+      "count": 2,
+      "father_excluded": false,
+      "judged_excluded": false
+    },
+    {
+      "historical": true,
+      "nonmarriage": false,
+      "nonsin": false,
+      "same_origin": false,
+      "mask": 56589,
+      "count": 9,
+      "father_excluded": false,
+      "judged_excluded": false
+    },
+    {
+      "historical": true,
+      "nonmarriage": false,
+      "nonsin": false,
+      "same_origin": true,
+      "mask": 52225,
+      "count": 5,
+      "father_excluded": false,
+      "judged_excluded": false
+    },
+    {
+      "historical": true,
+      "nonmarriage": false,
+      "nonsin": true,
+      "same_origin": false,
+      "mask": 34824,
+      "count": 3,
+      "father_excluded": false,
+      "judged_excluded": true
+    },
+    {
+      "historical": true,
+      "nonmarriage": false,
+      "nonsin": true,
+      "same_origin": true,
+      "mask": 34816,
+      "count": 2,
+      "father_excluded": true,
+      "judged_excluded": true
+    },
+    {
+      "historical": true,
+      "nonmarriage": true,
+      "nonsin": false,
+      "same_origin": false,
+      "mask": 53248,
+      "count": 3,
+      "father_excluded": true,
+      "judged_excluded": false
+    },
+    {
+      "historical": true,
+      "nonmarriage": true,
+      "nonsin": false,
+      "same_origin": true,
+      "mask": 49152,
+      "count": 2,
+      "father_excluded": true,
+      "judged_excluded": true
+    },
+    {
+      "historical": true,
+      "nonmarriage": true,
+      "nonsin": true,
+      "same_origin": false,
+      "mask": 32768,
+      "count": 1,
+      "father_excluded": true,
+      "judged_excluded": true
+    },
+    {
+      "historical": true,
+      "nonmarriage": true,
+      "nonsin": true,
+      "same_origin": true,
+      "mask": 32768,
+      "count": 1,
+      "father_excluded": true,
+      "judged_excluded": true
+    }
+  ],
+  "signature": [
+    65535,
+    52275,
+    43690,
+    34850,
+    61680,
+    49200,
+    41120,
+    32800,
+    56589,
+    52225,
+    34824,
+    34816,
+    53248,
+    49152,
+    32768,
+    32768
+  ],
+  "counts": [
+    16,
+    8,
+    8,
+    4,
+    8,
+    4,
+    4,
+    2,
+    9,
+    5,
+    3,
+    2,
+    3,
+    2,
+    1,
+    1
+  ]
+}
