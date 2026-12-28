@@ -1,0 +1,133 @@
+{
+  "id": "SCRIPTURE-GLORY-SPINE-006",
+  "parent": "SCRIPTURE-HEAVEN-SPINE-005",
+  "parent_sha256": "c1b5f2da570d189a3a0c2d24bbedf7adffdec38e6fa46156d60bbffce23531d8",
+  "nodes": [
+    {
+      "id": "G01",
+      "name": "Unique source of life and received immortality",
+      "lane": "reception",
+      "dependencies": [
+        "F01",
+        "C03",
+        "L05"
+      ],
+      "anchors": [
+        "1 Tim 6:16",
+        "1 Cor 15:53–54",
+        "Rom 6:9",
+        "Rom 6:23"
+      ]
+    },
+    {
+      "id": "G02",
+      "name": "Glory in formation versus glorious bodily conformity",
+      "lane": "reception",
+      "dependencies": [
+        "L02",
+        "L05",
+        "G01"
+      ],
+      "anchors": [
+        "Exod 33:18–34:35",
+        "2 Cor 3:18",
+        "Phil 3:21",
+        "1 Cor 15:43"
+      ]
+    },
+    {
+      "id": "G03",
+      "name": "Abrahamic beneficiaries of Messiah’s sharing and glory",
+      "lane": "reception",
+      "dependencies": [
+        "P01",
+        "C02",
+        "C04",
+        "G02"
+      ],
+      "anchors": [
+        "Heb 2:5–17",
+        "Gal 3:26–29",
+        "Rom 8:17–23"
+      ]
+    },
+    {
+      "id": "G04",
+      "name": "Escape, participation and risk before final entrance",
+      "lane": "reception",
+      "dependencies": [
+        "L02",
+        "L03",
+        "G02"
+      ],
+      "anchors": [
+        "2 Pet 1:3–11",
+        "2 Pet 2:19–22",
+        "2 Pet 3:13"
+      ]
+    },
+    {
+      "id": "G05",
+      "name": "Heavenly Jerusalem, face, presence and differentiated roles",
+      "lane": "reception",
+      "dependencies": [
+        "H04",
+        "G03",
+        "R03"
+      ],
+      "anchors": [
+        "Matt 18:10",
+        "Luke 1:19",
+        "Heb 12:22–24",
+        "Rev 22:4–5"
+      ]
+    },
+    {
+      "id": "G06",
+      "name": "Permanent residence, purity and removal of curse",
+      "lane": "bridge",
+      "dependencies": [
+        "G05",
+        "K03",
+        "F04"
+      ],
+      "anchors": [
+        "Gen 3:19–24",
+        "Rev 3:12",
+        "Rev 21:27",
+        "Rev 22:3,15"
+      ]
+    },
+    {
+      "id": "G07",
+      "name": "Final order excludes sin under resident/act-scope bridges",
+      "lane": "bridge",
+      "dependencies": [
+        "G06",
+        "B04"
+      ],
+      "anchors": [
+        "Rev 3:12",
+        "Rev 21:27",
+        "Rev 22:3,15"
+      ]
+    },
+    {
+      "id": "G08",
+      "name": "Historical pure-order transfer; distinguish office from nature",
+      "lane": "bridge",
+      "dependencies": [
+        "H05",
+        "H07",
+        "G05",
+        "G07"
+      ],
+      "anchors": [
+        "Heb 12:22–24",
+        "Luke 20:36",
+        "Jude 6"
+      ]
+    }
+  ],
+  "note": "Research dependencies, not deductive edges; G07 includes alternative minimal sufficient bundles P+U+S or P+N+J. G08 requires historical scope."
+}
