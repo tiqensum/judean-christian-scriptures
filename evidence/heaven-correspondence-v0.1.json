@@ -1,0 +1,78 @@
+{
+  "id": "SCRIPTURE-HEAVEN-CORRESPONDENCE-005",
+  "lean_sha256": "aec56d25b0b70ed8fc452b0e30547e1c5c5c5ea4c78f82ce21ad5c9be3ec661e",
+  "hol_sha256": "b0104033f768eb521583302cc8def08ad52668a0739a6028b46d0061d0c31891",
+  "matched": [
+    {
+      "lean": "ScriptureLean.HeavenlyContinuity.nonempty_all_bundles",
+      "hol": "Heavenly_Continuity.nonempty_all_bundles"
+    },
+    {
+      "lean": "ScriptureLean.HeavenlyContinuity.exact_two_historical_routes",
+      "hol": "Heavenly_Continuity.exact_two_historical_routes"
+    },
+    {
+      "lean": "ScriptureLean.HeavenlyContinuity.creation_route",
+      "hol": "Heavenly_Continuity.creation_route"
+    },
+    {
+      "lean": "ScriptureLean.HeavenlyContinuity.continuity_route",
+      "hol": "Heavenly_Continuity.continuity_route"
+    },
+    {
+      "lean": "ScriptureLean.HeavenlyContinuity.retention_and_forward_do_not_backdate",
+      "hol": "Heavenly_Continuity.retention_and_forward_do_not_backdate"
+    },
+    {
+      "lean": "ScriptureLean.HeavenlyContinuity.order_preserved_not_member_retained",
+      "hol": "Heavenly_Continuity.order_preserved_not_member_retained"
+    },
+    {
+      "lean": "ScriptureLean.HeavenlyContinuity.creation_complete_without_forward_not_enough",
+      "hol": "Heavenly_Continuity.creation_complete_without_forward_not_enough"
+    },
+    {
+      "lean": "ScriptureLean.HeavenlyContinuity.continued_order_not_identical_members",
+      "hol": "Heavenly_Continuity.continued_order_not_identical_members"
+    },
+    {
+      "lean": "ScriptureLean.HeavenlyContinuity.from_creation_and_permanence",
+      "hol": "Heavenly_Continuity.from_creation_and_permanence"
+    },
+    {
+      "lean": "ScriptureLean.HeavenlyContinuity.from_later_and_no_acquisition",
+      "hol": "Heavenly_Continuity.from_later_and_no_acquisition"
+    },
+    {
+      "lean": "ScriptureLean.HeavenlyContinuity.historical_completion_excludes_both_actions",
+      "hol": "Heavenly_Continuity.historical_completion_excludes_both_actions"
+    },
+    {
+      "lean": "ScriptureLean.HeavenlyContinuity.prior_appointment_not_proof_of_completion",
+      "hol": "Heavenly_Continuity.prior_appointment_not_proof_of_completion"
+    },
+    {
+      "lean": "ScriptureLean.HeavenlyContinuity.kept_for_judgment_not_kept_assignment",
+      "hol": "Heavenly_Continuity.kept_for_judgment_not_kept_assignment"
+    },
+    {
+      "lean": "ScriptureLean.HeavenlyContinuity.office_and_completion_not_identical",
+      "hol": "Heavenly_Continuity.office_and_completion_not_identical"
+    },
+    {
+      "lean": "ScriptureLean.HeavenlyContinuity.culpable_departure_excludes_completed_state",
+      "hol": "Heavenly_Continuity.culpable_departure_excludes_completed_state"
+    },
+    {
+      "lean": "ScriptureLean.HeavenlyContinuity.exact_signature",
+      "hol": "Heavenly_Continuity.exact_signature"
+    },
+    {
+      "lean": "ScriptureLean.HeavenlyContinuity.exact_counts",
+      "hol": "Heavenly_Continuity.exact_counts"
+    }
+  ],
+  "hol_additional_matrix": "Heavenly_Continuity.exact_matrix",
+  "certificate_sha256": "721c596b4d84c74929b08ea66e7d4f9d50e4e4e3498cbb9f0782735b8230cac8",
+  "scope": "Same bridge/model order, exact acceptance signature and counts, mapped propositions, not global semantic equivalence."
+}
