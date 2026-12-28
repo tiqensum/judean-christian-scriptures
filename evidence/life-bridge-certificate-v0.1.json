@@ -1,0 +1,405 @@
+{
+  "id": "SCRIPTURE-LIFE-004",
+  "bridge_order": [
+    "permanent_abiding",
+    "abiding_excludes_individual_sin",
+    "completed_sin_unremitted",
+    "unremitted_sin_executed_death",
+    "completed_deathless"
+  ],
+  "model_order": [
+    "sin",
+    "abiding",
+    "unremitted",
+    "dies"
+  ],
+  "model_combinations": 512,
+  "compatible": 128,
+  "excluding_bridges": 11,
+  "rows": [
+    {
+      "bridges": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "mask": 52479,
+      "count": 12,
+      "sin_excluded": false
+    },
+    {
+      "bridges": [
+        false,
+        false,
+        false,
+        false,
+        true
+      ],
+      "mask": 34986,
+      "count": 6,
+      "sin_excluded": false
+    },
+    {
+      "bridges": [
+        false,
+        false,
+        false,
+        true,
+        false
+      ],
+      "mask": 52445,
+      "count": 10,
+      "sin_excluded": false
+    },
+    {
+      "bridges": [
+        false,
+        false,
+        false,
+        true,
+        true
+      ],
+      "mask": 34952,
+      "count": 4,
+      "sin_excluded": false
+    },
+    {
+      "bridges": [
+        false,
+        false,
+        true,
+        false,
+        false
+      ],
+      "mask": 52275,
+      "count": 8,
+      "sin_excluded": false
+    },
+    {
+      "bridges": [
+        false,
+        false,
+        true,
+        false,
+        true
+      ],
+      "mask": 34850,
+      "count": 4,
+      "sin_excluded": false
+    },
+    {
+      "bridges": [
+        false,
+        false,
+        true,
+        true,
+        false
+      ],
+      "mask": 52241,
+      "count": 6,
+      "sin_excluded": false
+    },
+    {
+      "bridges": [
+        false,
+        false,
+        true,
+        true,
+        true
+      ],
+      "mask": 34816,
+      "count": 2,
+      "sin_excluded": true
+    },
+    {
+      "bridges": [
+        false,
+        true,
+        false,
+        false,
+        false
+      ],
+      "mask": 52464,
+      "count": 8,
+      "sin_excluded": false
+    },
+    {
+      "bridges": [
+        false,
+        true,
+        false,
+        false,
+        true
+      ],
+      "mask": 34976,
+      "count": 4,
+      "sin_excluded": false
+    },
+    {
+      "bridges": [
+        false,
+        true,
+        false,
+        true,
+        false
+      ],
+      "mask": 52432,
+      "count": 7,
+      "sin_excluded": false
+    },
+    {
+      "bridges": [
+        false,
+        true,
+        false,
+        true,
+        true
+      ],
+      "mask": 34944,
+      "count": 3,
+      "sin_excluded": false
+    },
+    {
+      "bridges": [
+        false,
+        true,
+        true,
+        false,
+        false
+      ],
+      "mask": 52272,
+      "count": 6,
+      "sin_excluded": false
+    },
+    {
+      "bridges": [
+        false,
+        true,
+        true,
+        false,
+        true
+      ],
+      "mask": 34848,
+      "count": 3,
+      "sin_excluded": false
+    },
+    {
+      "bridges": [
+        false,
+        true,
+        true,
+        true,
+        false
+      ],
+      "mask": 52240,
+      "count": 5,
+      "sin_excluded": false
+    },
+    {
+      "bridges": [
+        false,
+        true,
+        true,
+        true,
+        true
+      ],
+      "mask": 34816,
+      "count": 2,
+      "sin_excluded": true
+    },
+    {
+      "bridges": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "mask": 3087,
+      "count": 6,
+      "sin_excluded": false
+    },
+    {
+      "bridges": [
+        true,
+        false,
+        false,
+        false,
+        true
+      ],
+      "mask": 2058,
+      "count": 3,
+      "sin_excluded": false
+    },
+    {
+      "bridges": [
+        true,
+        false,
+        false,
+        true,
+        false
+      ],
+      "mask": 3085,
+      "count": 5,
+      "sin_excluded": false
+    },
+    {
+      "bridges": [
+        true,
+        false,
+        false,
+        true,
+        true
+      ],
+      "mask": 2056,
+      "count": 2,
+      "sin_excluded": false
+    },
+    {
+      "bridges": [
+        true,
+        false,
+        true,
+        false,
+        false
+      ],
+      "mask": 3075,
+      "count": 4,
+      "sin_excluded": false
+    },
+    {
+      "bridges": [
+        true,
+        false,
+        true,
+        false,
+        true
+      ],
+      "mask": 2050,
+      "count": 2,
+      "sin_excluded": false
+    },
+    {
+      "bridges": [
+        true,
+        false,
+        true,
+        true,
+        false
+      ],
+      "mask": 3073,
+      "count": 3,
+      "sin_excluded": false
+    },
+    {
+      "bridges": [
+        true,
+        false,
+        true,
+        true,
+        true
+      ],
+      "mask": 2048,
+      "count": 1,
+      "sin_excluded": true
+    },
+    {
+      "bridges": [
+        true,
+        true,
+        false,
+        false,
+        false
+      ],
+      "mask": 3072,
+      "count": 2,
+      "sin_excluded": true
+    },
+    {
+      "bridges": [
+        true,
+        true,
+        false,
+        false,
+        true
+      ],
+      "mask": 2048,
+      "count": 1,
+      "sin_excluded": true
+    },
+    {
+      "bridges": [
+        true,
+        true,
+        false,
+        true,
+        false
+      ],
+      "mask": 3072,
+      "count": 2,
+      "sin_excluded": true
+    },
+    {
+      "bridges": [
+        true,
+        true,
+        false,
+        true,
+        true
+      ],
+      "mask": 2048,
+      "count": 1,
+      "sin_excluded": true
+    },
+    {
+      "bridges": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "mask": 3072,
+      "count": 2,
+      "sin_excluded": true
+    },
+    {
+      "bridges": [
+        true,
+        true,
+        true,
+        false,
+        true
+      ],
+      "mask": 2048,
+      "count": 1,
+      "sin_excluded": true
+    },
+    {
+      "bridges": [
+        true,
+        true,
+        true,
+        true,
+        false
+      ],
+      "mask": 3072,
+      "count": 2,
+      "sin_excluded": true
+    },
+    {
+      "bridges": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "mask": 2048,
+      "count": 1,
+      "sin_excluded": true
+    }
+  ]
+}
