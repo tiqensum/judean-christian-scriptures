@@ -21,6 +21,10 @@ Read [the full evidence dossier](NEPHESH_CHAYYAH.md) alongside the [machine-chec
 
 [Death, human nature and resurrection](DEATH_LIFE_RESURRECTION.md) develops the first seed across Hebrew, Old Greek, and Greek NT source witnesses. [Lean model](../formal/DeathLifeResurrection.lean); [source-bound receipt](../evidence/anthropology-study-receipt.json). Further Genesis translation remains at the 1–5 checkpoint while the foundation is reviewed.
 
+## Structural seeds: GEN-PROM-003 / DAV-PROM-004
+
+[Abrahamic and Davidic promises](PROMISE_STRUCTURE.md) are coequal structural axes with creation, mortality and resurrection. Follow the named participants, collective and representative offspring, land and inheritance, throne and reign, blessing to nations, historical realization and personal receipt. [Typed relation graph](../evidence/promise-structure.json) and [source-bound receipt](../evidence/promise-structure-receipt.json). The next translation increments inherit these controls.
+
 ## Investigation order
 
 These are dependencies to investigate, not pre-established findings.
@@ -34,6 +38,7 @@ These are dependencies to investigate, not pre-established findings.
 | Offspring and enmity | 3:15; 12:3, 7; 17; 22:18 | Distinguish collective and particular seed; Romans 16:20; Galatians 3; Revelation 12 |
 | One flesh and kinship | 2:24 | Matthew 19; Mark 10; 1 Corinthians 6; Ephesians 5 |
 | Rest and appointed time | 2:2–3 | Exodus 20; 31; Hebrews 4 |
+| Abrahamic inheritance and Davidic reign | 12:1–7; 13:15; 17:7–8; 22:17–18; 49:10 | 2 Samuel 7; Ezekiel 37; Luke 1; Acts 2, 7, 13; Romans 4, 11; Galatians 3; Hebrews 11 |
 | Covenant and righteousness | 6:18; 9; 12; 15:6; 17; 22 | Torah covenant contexts; Romans 4; Galatians 3; James 2 |
 
 Exploration may proceed into later passages immediately if they discriminate between candidate readings; translation publication remains Hebrew-first. All new evidence can flow back to revise earlier drafts.

@@ -87,3 +87,6 @@ The standalone module compiled with Lean 4.19.0; five principal theorem axiom in
 7. Keep the recovery of life and the granting of deathlessness distinguishable; interpret resurrection in full bodily and transformational context; no presupposed resurrection population or chronology.
 
 The preferred model is a reasoned hypothesis, not a creed enforced against contrary wording. Complete variant comparison and independent linguistic review remain release blockers. This checkpoint explicitly holds further translation until the user chooses to proceed; narrower unresolved debates can be pursued in parallel without changing source-constrained Genesis wording.
+
+## Structural extension: inheritance and kingdom
+[GEN-PROM-003 / DAV-PROM-004](PROMISE_STRUCTURE.md) follows Abraham’s outstanding personal receipt and the Davidic oath through the Hebrew promises and Greek reception. Heb 11, Acts 7 and Acts 13 distinguish historical and messianic fulfillment from completed personal receipt. This reinforces resurrection-centered restoration, but nonreceipt does not itself decide the intermediate-awareness question.

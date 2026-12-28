@@ -1,0 +1,2420 @@
+{
+  "seed_ids": [
+    "GEN-PROM-003",
+    "DAV-PROM-004"
+  ],
+  "status": "draft; no publication approval",
+  "source_hashes": {
+    "sources/promises/hebrew-selected.xml": "f9c67d36583d0880baf5293a9edec64cc80e466b7441292071c79bd4777bb6af",
+    "sources/promises/greek-selected.txt": "8193d74c1e948f4c50994852e4ac5b37cba7dcccf0c5ce1e056fb180c7f2069a",
+    "sources/promises/old-greek-selected.tsv": "77b3a6b7c253b76a8d4809171b6e37a74f6c8efcb80af661b48c1e9985259cae"
+  },
+  "genesis_source_blob": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+  "counts": {
+    "hebrew_selected_verses": 224,
+    "old_greek_selected_verses": 264,
+    "greek_nt_selected_verses": 385,
+    "nodes": 10,
+    "relations": 15
+  },
+  "dependency_order": [
+    "abraham",
+    "david",
+    "life",
+    "historical",
+    "lineage",
+    "messianic",
+    "restoration",
+    "nations",
+    "receipt",
+    "kingdom"
+  ],
+  "nodes": [
+    {
+      "id": "life",
+      "kind": "hebrew_foundation",
+      "label": "Life, death and restoration",
+      "refs": [
+        "Gen.2.7",
+        "Gen.3.19",
+        "Gen.3.22"
+      ],
+      "anchors": [
+        {
+          "ref": "Gen.2.7",
+          "witness": "oshb-genesis",
+          "token_ids": [
+            "01MDX",
+            "01pPp",
+            "01ieN",
+            "01Csj",
+            "01rHn",
+            "01ViB",
+            "01CFo",
+            "015Ja",
+            "01UXS",
+            "01YQ8",
+            "01Abd",
+            "012UV",
+            "01ZtS",
+            "01gMU",
+            "01nWb",
+            "01GXk"
+          ]
+        },
+        {
+          "ref": "Gen.3.19",
+          "witness": "oshb-genesis",
+          "token_ids": [
+            "01TD8",
+            "016R1",
+            "01c7o",
+            "012Ss",
+            "01JyU",
+            "01uF7",
+            "01fbk",
+            "01RxS",
+            "01PTT",
+            "011bY",
+            "01GMz",
+            "01uCN",
+            "01Wmn",
+            "01Lri",
+            "01ymB",
+            "01fac",
+            "01X2q"
+          ]
+        },
+        {
+          "ref": "Gen.3.22",
+          "witness": "oshb-genesis",
+          "token_ids": [
+            "01sFr",
+            "01Q98",
+            "01e6Q",
+            "01Zzk",
+            "01Ynf",
+            "015pP",
+            "01Xxj",
+            "01eNB",
+            "01r8g",
+            "01sJk",
+            "01wBJ",
+            "01tvR",
+            "01Uoi",
+            "01H29",
+            "01m2e",
+            "01WQ1",
+            "017uv",
+            "01Z1J",
+            "01KZa",
+            "012u6",
+            "01CGY",
+            "01cy3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "abraham",
+      "kind": "hebrew_foundation",
+      "label": "Abrahamic promise bundle",
+      "refs": [
+        "Gen.12.1",
+        "Gen.12.3",
+        "Gen.13.15",
+        "Gen.15.7",
+        "Gen.15.18",
+        "Gen.17.7",
+        "Gen.17.8",
+        "Gen.22.18"
+      ],
+      "anchors": [
+        {
+          "ref": "Gen.12.1",
+          "witness": "oshb-genesis",
+          "token_ids": [
+            "01edC",
+            "01mRn",
+            "01axV",
+            "01o7u",
+            "01ihd",
+            "01vRG",
+            "01fGs",
+            "015QH",
+            "01R1Q",
+            "01ckh",
+            "01z9U",
+            "01ySc",
+            "01hPW",
+            "01CfY"
+          ]
+        },
+        {
+          "ref": "Gen.12.3",
+          "witness": "oshb-genesis",
+          "token_ids": [
+            "01gjo",
+            "01jvq",
+            "01kmi",
+            "01uRv",
+            "01YCW",
+            "01uJ1",
+            "0171E",
+            "01kBH",
+            "01tFR"
+          ]
+        },
+        {
+          "ref": "Gen.13.15",
+          "witness": "oshb-genesis",
+          "token_ids": [
+            "01hfV",
+            "01K2f",
+            "01hMA",
+            "01g6w",
+            "01Dxg",
+            "01hDt",
+            "01JoU",
+            "01zcL",
+            "015eb",
+            "01E5V",
+            "01shT",
+            "01Gxb"
+          ]
+        },
+        {
+          "ref": "Gen.15.7",
+          "witness": "oshb-genesis",
+          "token_ids": [
+            "01ztj",
+            "01uxE",
+            "018qh",
+            "01zk3",
+            "01art",
+            "01XTQ",
+            "01pgc",
+            "01nnX",
+            "019fu",
+            "01gcE",
+            "01EgB",
+            "01NgL",
+            "01oX6",
+            "01JwH"
+          ]
+        },
+        {
+          "ref": "Gen.15.18",
+          "witness": "oshb-genesis",
+          "token_ids": [
+            "01jiK",
+            "01Vqg",
+            "01yTL",
+            "013Xt",
+            "01dTm",
+            "016o3",
+            "01cZp",
+            "01diR",
+            "01kEs",
+            "01bvu",
+            "01a1T",
+            "01TnP",
+            "01JjK",
+            "01PFs",
+            "013pH",
+            "01eEz",
+            "01RwK",
+            "01vTf",
+            "01jRy",
+            "01kAg"
+          ]
+        },
+        {
+          "ref": "Gen.17.7",
+          "witness": "oshb-genesis",
+          "token_ids": [
+            "01F8v",
+            "016CL",
+            "01mjS",
+            "01dzV",
+            "01G8J",
+            "01pBn",
+            "01Ecc",
+            "01WaP",
+            "01x2T",
+            "01HSC",
+            "01sU3",
+            "01mBa",
+            "01XXV",
+            "01vSJ",
+            "01VpS",
+            "01hub"
+          ]
+        },
+        {
+          "ref": "Gen.17.8",
+          "witness": "oshb-genesis",
+          "token_ids": [
+            "01NfR",
+            "019bN",
+            "01k15",
+            "01UXx",
+            "01hup",
+            "017an",
+            "01MJY",
+            "01yhT",
+            "01PxD",
+            "01H1z",
+            "01kYj",
+            "01RHd",
+            "01LYs",
+            "015iP",
+            "01Wm3",
+            "01TsQ"
+          ]
+        },
+        {
+          "ref": "Gen.22.18",
+          "witness": "oshb-genesis",
+          "token_ids": [
+            "01JvL",
+            "01kuj",
+            "01Eg2",
+            "01MeU",
+            "01Ap7",
+            "01SX8",
+            "01VEh",
+            "017PM",
+            "01S3p"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lineage",
+      "kind": "hebrew_foundation",
+      "label": "Isaac, Jacob, collective and individual offspring",
+      "refs": [
+        "Gen.17.19",
+        "Gen.17.20",
+        "Gen.17.21",
+        "Gen.21.12",
+        "Gen.21.13",
+        "Gen.26.4",
+        "Gen.28.14"
+      ],
+      "anchors": [
+        {
+          "ref": "Gen.17.19",
+          "witness": "oshb-genesis",
+          "token_ids": [
+            "01zYs",
+            "01t82",
+            "01Lnu",
+            "01ko3",
+            "01LAQ",
+            "01kre",
+            "014VQ",
+            "01vXv",
+            "01aca",
+            "01B8J",
+            "016iZ",
+            "01qCy",
+            "01jG7",
+            "01C4J",
+            "01Xc8",
+            "01q7V",
+            "013hw",
+            "01qQm",
+            "01tA2",
+            "019ZJ"
+          ]
+        },
+        {
+          "ref": "Gen.17.20",
+          "witness": "oshb-genesis",
+          "token_ids": [
+            "018mZ",
+            "013dL",
+            "01nqx",
+            "01kZH",
+            "016Ly",
+            "01Azm",
+            "01AuX",
+            "01gS3",
+            "01WLs",
+            "0172j",
+            "01JA8",
+            "0133v",
+            "01cuG",
+            "01F8H",
+            "012fZ",
+            "019FM",
+            "019zz",
+            "018WW"
+          ]
+        },
+        {
+          "ref": "Gen.17.21",
+          "witness": "oshb-genesis",
+          "token_ids": [
+            "01Ztw",
+            "01Rro",
+            "01ymu",
+            "01RrX",
+            "01omm",
+            "01LfE",
+            "01KT7",
+            "01fGo",
+            "01EoR",
+            "01LQH",
+            "01bmm",
+            "01oHh",
+            "01Wc4"
+          ]
+        },
+        {
+          "ref": "Gen.21.12",
+          "witness": "oshb-genesis",
+          "token_ids": [
+            "01Pxa",
+            "01bkq",
+            "01HHt",
+            "01q1a",
+            "01o7T",
+            "018B7",
+            "01e4G",
+            "01UMb",
+            "01sBg",
+            "01mtF",
+            "01saW",
+            "01s5y",
+            "01Ccr",
+            "01Q6y",
+            "01F3m",
+            "01Qnx",
+            "014CQ",
+            "01BgX",
+            "01i2o",
+            "01oyG",
+            "012nn",
+            "01nqZ",
+            "01xBh"
+          ]
+        },
+        {
+          "ref": "Gen.21.13",
+          "witness": "oshb-genesis",
+          "token_ids": [
+            "016MB",
+            "01fQv",
+            "01Dvr",
+            "01tYy",
+            "01Zje",
+            "014VK",
+            "01M3S",
+            "01nqN",
+            "01dMv"
+          ]
+        },
+        {
+          "ref": "Gen.26.4",
+          "witness": "oshb-genesis",
+          "token_ids": [
+            "01DwN",
+            "01geR",
+            "01XSs",
+            "01gF9",
+            "01jPg",
+            "01fmE",
+            "018Jb",
+            "01ow7",
+            "01FpJ",
+            "01oHD",
+            "01Gyh",
+            "01uZa",
+            "01Y9V",
+            "01n71",
+            "01qj9",
+            "01Yip"
+          ]
+        },
+        {
+          "ref": "Gen.28.14",
+          "witness": "oshb-genesis",
+          "token_ids": [
+            "01VNa",
+            "01J2H",
+            "01Y4B",
+            "01DWM",
+            "01Rxp",
+            "01Awt",
+            "01bTZ",
+            "01dzx",
+            "01fU1",
+            "01qg2",
+            "01Uja",
+            "01z9S",
+            "019ST",
+            "01pbz",
+            "01FE3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "david",
+      "kind": "hebrew_foundation",
+      "label": "David's seed, house, throne and reign",
+      "refs": [
+        "2Sam.7.12",
+        "2Sam.7.13",
+        "2Sam.7.14",
+        "2Sam.7.15",
+        "2Sam.7.16",
+        "1Chr.17.14"
+      ],
+      "anchors": [
+        {
+          "ref": "2Sam.7.12",
+          "witness": "oshb-promises",
+          "token_ids": [
+            "10PbF",
+            "10suR",
+            "10LXw",
+            "10una",
+            "10em6",
+            "10157",
+            "10quT",
+            "106Vo",
+            "10E91",
+            "103Cf",
+            "10bsi",
+            "10MWq",
+            "1034f",
+            "10aVY",
+            "10hNg",
+            "10G8o"
+          ]
+        },
+        {
+          "ref": "2Sam.7.13",
+          "witness": "oshb-promises",
+          "token_ids": [
+            "103Gd",
+            "10iWk",
+            "10mCg",
+            "10tq2",
+            "10V3N",
+            "10hKH",
+            "10NHj",
+            "10Pym",
+            "10D5E",
+            "10rsU"
+          ]
+        },
+        {
+          "ref": "2Sam.7.14",
+          "witness": "oshb-promises",
+          "token_ids": [
+            "10nrb",
+            "10hgT",
+            "10ycN",
+            "108Zr",
+            "10Lrg",
+            "101L6",
+            "10159",
+            "10yeC",
+            "10Wj8",
+            "10reX",
+            "10Lng",
+            "10CzS",
+            "10RCv",
+            "10x1h",
+            "10YBK",
+            "10GL3"
+          ]
+        },
+        {
+          "ref": "2Sam.7.15",
+          "witness": "oshb-promises",
+          "token_ids": [
+            "10r2t",
+            "10rWe",
+            "10zto",
+            "10pCR",
+            "107YV",
+            "10K4a",
+            "10N17",
+            "103Nb",
+            "10AES",
+            "10hh3",
+            "108xp"
+          ]
+        },
+        {
+          "ref": "2Sam.7.16",
+          "witness": "oshb-promises",
+          "token_ids": [
+            "10wfD",
+            "10Lka",
+            "10irT",
+            "1022j",
+            "102eE",
+            "10sGR",
+            "10FKm",
+            "10eb4",
+            "10fqb",
+            "10DUs",
+            "10NwS"
+          ]
+        },
+        {
+          "ref": "1Chr.17.14",
+          "witness": "oshb-promises",
+          "token_ids": [
+            "13e6W",
+            "13X9H",
+            "13TGD",
+            "13FoJ",
+            "135Ay",
+            "13BSJ",
+            "13j9y",
+            "13FZn",
+            "13HhN",
+            "13gtJ"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "historical",
+      "kind": "hebrew_development",
+      "label": "Historical possession and royal realization",
+      "refs": [
+        "Exod.6.8",
+        "Josh.21.43",
+        "Josh.21.45",
+        "1Kgs.8.20",
+        "Neh.9.8"
+      ],
+      "anchors": [
+        {
+          "ref": "Exod.6.8",
+          "witness": "oshb-promises",
+          "token_ids": [
+            "02peT",
+            "02Ksj",
+            "02Z3e",
+            "02Kzf",
+            "02orc",
+            "0262Y",
+            "02k5t",
+            "02KZM",
+            "02rez",
+            "02HUJ",
+            "02psq",
+            "02WRG",
+            "02wbu",
+            "02Bav",
+            "02GVi",
+            "02Csn",
+            "02R9z",
+            "02tn3",
+            "02uiF"
+          ]
+        },
+        {
+          "ref": "Josh.21.43",
+          "witness": "oshb-promises",
+          "token_ids": [
+            "06CWb",
+            "06DAv",
+            "06CSF",
+            "06PJu",
+            "066EF",
+            "06ght",
+            "06oxR",
+            "06aNV",
+            "06uoi",
+            "06ZxN",
+            "06bFj",
+            "06DVM",
+            "068FT"
+          ]
+        },
+        {
+          "ref": "Josh.21.45",
+          "witness": "oshb-promises",
+          "token_ids": [
+            "067Ry",
+            "06wFC",
+            "06HBS",
+            "06sf2",
+            "069dX",
+            "06N7N",
+            "06gKc",
+            "06vJ4",
+            "06LTG",
+            "06iWP",
+            "06L1p",
+            "06b2b",
+            "067zY",
+            "06wcC"
+          ]
+        },
+        {
+          "ref": "1Kgs.8.20",
+          "witness": "oshb-promises",
+          "token_ids": [
+            "11x2S",
+            "11Npq",
+            "113ti",
+            "11QoP",
+            "11i6S",
+            "112mi",
+            "11HbP",
+            "11Wi1",
+            "11beE",
+            "11DvH",
+            "116BE",
+            "11r7k",
+            "113kE",
+            "11UUW",
+            "11Jqs",
+            "1187K",
+            "11gvN",
+            "11Cye",
+            "11tsb",
+            "11RaB",
+            "112a9",
+            "11ob2",
+            "11jU7"
+          ]
+        },
+        {
+          "ref": "Neh.9.8",
+          "witness": "oshb-promises",
+          "token_ids": [
+            "162MH",
+            "16mz9",
+            "16HHZ",
+            "16JA2",
+            "16Scx",
+            "16gFo",
+            "166MJ",
+            "16ybQ",
+            "1646t",
+            "16vWK",
+            "16B91",
+            "16GeY",
+            "16WDj",
+            "16HnC",
+            "16y8y",
+            "16b5P",
+            "16adv",
+            "16tpc",
+            "169g8",
+            "16ud1",
+            "16ZMC",
+            "16EHt",
+            "16YsZ",
+            "166p4",
+            "163FP"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "restoration",
+      "kind": "hebrew_development",
+      "label": "Prophetic land, Israel and Davidic rule",
+      "refs": [
+        "Deut.30.3",
+        "Isa.9.6",
+        "Jer.23.5",
+        "Ezek.37.24",
+        "Ezek.37.25",
+        "Ezek.37.26",
+        "Amos.9.11"
+      ],
+      "anchors": [
+        {
+          "ref": "Deut.30.3",
+          "witness": "oshb-promises",
+          "token_ids": [
+            "05zZ1",
+            "05AkK",
+            "05jHo",
+            "05BoX",
+            "05vw5",
+            "05oGY",
+            "05iAz",
+            "05VZU",
+            "05JDK",
+            "05yyd",
+            "05tif",
+            "05w4Y",
+            "05Xup",
+            "052UZ",
+            "05hez"
+          ]
+        },
+        {
+          "ref": "Isa.9.6",
+          "witness": "oshb-promises",
+          "token_ids": [
+            "23ssX",
+            "23wiu",
+            "23gBQ",
+            "23gVx",
+            "23Q1t",
+            "23pZm",
+            "23qGV",
+            "23TBs",
+            "23sYk",
+            "23yZ9",
+            "23Ee6",
+            "23LvK",
+            "23NsV",
+            "23spB",
+            "23QM1",
+            "23WMi",
+            "23p5C",
+            "23pLh",
+            "235n2",
+            "23WG2",
+            "23ddN",
+            "23oga",
+            "23yLm"
+          ]
+        },
+        {
+          "ref": "Jer.23.5",
+          "witness": "oshb-promises",
+          "token_ids": [
+            "24Vwa",
+            "24FK5",
+            "24ZFM",
+            "248dM",
+            "24rPP",
+            "24d5t",
+            "24eig",
+            "24yZT",
+            "24jXo",
+            "24e9S",
+            "24Gak",
+            "24BhZ",
+            "24D7r",
+            "24QUi",
+            "24Zjd",
+            "246hx"
+          ]
+        },
+        {
+          "ref": "Ezek.37.24",
+          "witness": "oshb-promises",
+          "token_ids": [
+            "269bv",
+            "26PEh",
+            "2649p",
+            "26PNm",
+            "26Hvn",
+            "26kgY",
+            "26qhh",
+            "26x1E",
+            "26X9n",
+            "267jF",
+            "26XJg",
+            "26kRY",
+            "26wwA",
+            "26ecy"
+          ]
+        },
+        {
+          "ref": "Ezek.37.25",
+          "witness": "oshb-promises",
+          "token_ids": [
+            "26KW6",
+            "26egZ",
+            "269zj",
+            "26wDm",
+            "26XBL",
+            "2691A",
+            "26ShR",
+            "26ofP",
+            "26Ucb",
+            "261kC",
+            "26NaD",
+            "26Se2",
+            "26zk8",
+            "26KF6",
+            "26MQB",
+            "26qmg",
+            "26LhH",
+            "26haF",
+            "264cc",
+            "262sJ",
+            "26BAU",
+            "2642z",
+            "263nU",
+            "26gs1"
+          ]
+        },
+        {
+          "ref": "Ezek.37.26",
+          "witness": "oshb-promises",
+          "token_ids": [
+            "26mv1",
+            "26KRK",
+            "267Vu",
+            "26bru",
+            "26msw",
+            "26cVr",
+            "26Qeo",
+            "26tqQ",
+            "26KDK",
+            "26MYs",
+            "267Zb",
+            "26CeH",
+            "26fs7",
+            "262Pc",
+            "264Wc",
+            "263gW"
+          ]
+        },
+        {
+          "ref": "Amos.9.11",
+          "witness": "oshb-promises",
+          "token_ids": [
+            "30Vhq",
+            "308w5",
+            "30XKu",
+            "30N3Z",
+            "3072P",
+            "30u1j",
+            "30DBw",
+            "30KyH",
+            "30sK9",
+            "30soG",
+            "30Ggv",
+            "30NRv",
+            "30fdT",
+            "30qex",
+            "30GE5"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "messianic",
+      "kind": "greek_reception",
+      "label": "Messianic identification across both lines",
+      "refs": [
+        "01.01.01",
+        "03.01.32",
+        "03.01.33",
+        "09.03.16",
+        "05.02.30",
+        "05.02.31",
+        "05.13.23"
+      ],
+      "anchors": [
+        {
+          "ref": "01.01.01",
+          "witness": "nestle1904-verse-format",
+          "text_sha256": "ad47366c37d65ed4e8d88fb89f809f53750a95c4a30fb3ce29676989385c7195"
+        },
+        {
+          "ref": "03.01.32",
+          "witness": "nestle1904-verse-format",
+          "text_sha256": "fc87f5e58f21a3a995f69f8d96a26336e8bf5365a60f84cfdc5846e0db92a02e"
+        },
+        {
+          "ref": "03.01.33",
+          "witness": "nestle1904-verse-format",
+          "text_sha256": "daa829add2ac2ff615ad354d1dc5f435fe3cd17ae4d139cf43383c889dd67eb2"
+        },
+        {
+          "ref": "09.03.16",
+          "witness": "nestle1904-verse-format",
+          "text_sha256": "10763d60fc6bc5c897de1df1c0d820d74bf1d67f28bf2b249c6e0ebd258a28ed"
+        },
+        {
+          "ref": "05.02.30",
+          "witness": "nestle1904-verse-format",
+          "text_sha256": "b3b13c6cc5efb8b983d10237930489a525527293a5220a5ee338d78035536a44"
+        },
+        {
+          "ref": "05.02.31",
+          "witness": "nestle1904-verse-format",
+          "text_sha256": "08250b7865ee9a1b4eb9c2568f6c15347500ed2e98324ae68723e63153c40158"
+        },
+        {
+          "ref": "05.13.23",
+          "witness": "nestle1904-verse-format",
+          "text_sha256": "3ea929fd27193e53f797bd116e3684be177a84dd28e261a5e497c5582cd454f4"
+        }
+      ]
+    },
+    {
+      "id": "nations",
+      "kind": "greek_reception",
+      "label": "Blessing and inclusion of nations, Israel retained",
+      "refs": [
+        "09.03.08",
+        "09.03.29",
+        "05.15.16",
+        "05.15.17",
+        "06.11.28",
+        "06.11.29",
+        "06.15.08"
+      ],
+      "anchors": [
+        {
+          "ref": "09.03.08",
+          "witness": "nestle1904-verse-format",
+          "text_sha256": "5720dcfd9ce119f2fea1dae8626a9258878dcee4f070322be23a147a8d5269ca"
+        },
+        {
+          "ref": "09.03.29",
+          "witness": "nestle1904-verse-format",
+          "text_sha256": "69b1a3e75a9bb2e80e08050afd1c66832cf9faa677d4edb9b244cf8ea8beac2c"
+        },
+        {
+          "ref": "05.15.16",
+          "witness": "nestle1904-verse-format",
+          "text_sha256": "046463e823c9342f9195594788a667d4153c88ee565c0077afbfbc1747a0a998"
+        },
+        {
+          "ref": "05.15.17",
+          "witness": "nestle1904-verse-format",
+          "text_sha256": "a9147ca72afde77d7ff4c2fb864aa4bb43dc0e7d179a02d874991e054ab49c9d"
+        },
+        {
+          "ref": "06.11.28",
+          "witness": "nestle1904-verse-format",
+          "text_sha256": "5137cb08bb92733bdbc7dfc6d93ebf0ea860ec44d4717e11f9d7112c9b4284f6"
+        },
+        {
+          "ref": "06.11.29",
+          "witness": "nestle1904-verse-format",
+          "text_sha256": "a9b5c23a1adf938bbb4b80335a7b2807d03d1b53a1f9db7fe609ab08d4d3ac7e"
+        },
+        {
+          "ref": "06.15.08",
+          "witness": "nestle1904-verse-format",
+          "text_sha256": "992b18d9254e777c396352d53133bd890a5fa5dd2bb52d42fd1584eb9787a38d"
+        }
+      ]
+    },
+    {
+      "id": "receipt",
+      "kind": "greek_reception",
+      "label": "Promise, nonreceipt and shared future perfection",
+      "refs": [
+        "05.07.05",
+        "05.13.32",
+        "05.13.33",
+        "19.11.09",
+        "19.11.13",
+        "19.11.16",
+        "19.11.39",
+        "19.11.40"
+      ],
+      "anchors": [
+        {
+          "ref": "05.07.05",
+          "witness": "nestle1904-verse-format",
+          "text_sha256": "ae299b951fd2313de4d91061fb8f7224453054cc935d9ce55f92992c57765b36"
+        },
+        {
+          "ref": "05.13.32",
+          "witness": "nestle1904-verse-format",
+          "text_sha256": "008b71ae71b0297551a5e47853ea8b24e32d5867402b59f2560b596ffc12dbd3"
+        },
+        {
+          "ref": "05.13.33",
+          "witness": "nestle1904-verse-format",
+          "text_sha256": "828a18281722ab3c4c036547675446c34082668a6e73ebb737bf1c9fbec345a6"
+        },
+        {
+          "ref": "19.11.09",
+          "witness": "nestle1904-verse-format",
+          "text_sha256": "a70aaec918efa5fc7a3009b8663bf899730d57bf3b4959671700fc353d2ef308"
+        },
+        {
+          "ref": "19.11.13",
+          "witness": "nestle1904-verse-format",
+          "text_sha256": "2ed90b5c85a65bae07715463b1991fa51738f0e70a6aa5f42746f9986edaf6cb"
+        },
+        {
+          "ref": "19.11.16",
+          "witness": "nestle1904-verse-format",
+          "text_sha256": "f61ec4f968227926708570e52441fd26d32686a8522b1f49f03b938ea3551209"
+        },
+        {
+          "ref": "19.11.39",
+          "witness": "nestle1904-verse-format",
+          "text_sha256": "ba285d07f2e200d21ab9cba4ba1d6f37c80bf4ecf3069e60884efccb7d9d1a85"
+        },
+        {
+          "ref": "19.11.40",
+          "witness": "nestle1904-verse-format",
+          "text_sha256": "76b9210420c598ef1152f956f1427db7b09aa1b411d15260e312cd9d7864b5f4"
+        }
+      ]
+    },
+    {
+      "id": "kingdom",
+      "kind": "synthesis",
+      "label": "Restored life, inheritance and enduring reign",
+      "refs": [
+        "07.15.23",
+        "07.15.26",
+        "07.15.53",
+        "27.21.03",
+        "27.21.04",
+        "27.22.05"
+      ],
+      "anchors": [
+        {
+          "ref": "07.15.23",
+          "witness": "nestle1904-verse-format",
+          "text_sha256": "ef1cb4a614c71a7163fdd531b6912535257f87b8794f896a62c32fc126ddcdfc"
+        },
+        {
+          "ref": "07.15.26",
+          "witness": "nestle1904-verse-format",
+          "text_sha256": "cf74dca3e76cb79f18bacb6182ffc3e8703e56cbbeac9e065c53846f60cb1254"
+        },
+        {
+          "ref": "07.15.53",
+          "witness": "nestle1904-verse-format",
+          "text_sha256": "89c80bfc23972e934e708537d9c29f4955f157cd85699e5c1d341800ec5b965d"
+        },
+        {
+          "ref": "27.21.03",
+          "witness": "nestle1904-verse-format",
+          "text_sha256": "82e613c663672769aa4989590c91c62bd30308743a6e6d770ab6dc8f43a84647"
+        },
+        {
+          "ref": "27.21.04",
+          "witness": "nestle1904-verse-format",
+          "text_sha256": "352af2cd26900663e277736118f87ebd15d00639dfd4a04bc2687868d701bb57"
+        },
+        {
+          "ref": "27.22.05",
+          "witness": "nestle1904-verse-format",
+          "text_sha256": "b416bde039df71cd7f72cdd04e01ab820433dbd0dc9636ca8bdae9a7dccd5ec6"
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "id": "R01",
+      "from": "abraham",
+      "to": "lineage",
+      "type": "direct_hebrew",
+      "refs": [
+        "Gen.17.19",
+        "Gen.17.20",
+        "Gen.17.21",
+        "Gen.21.12",
+        "Gen.21.13"
+      ],
+      "statement": "Ishmael is blessed and is seed; the named covenant line runs through Isaac.",
+      "boundary": "Collective or representative referent in any other clause must be established locally.",
+      "anchors": [
+        {
+          "ref": "Gen.17.19",
+          "witness": "oshb-genesis",
+          "token_ids": [
+            "01zYs",
+            "01t82",
+            "01Lnu",
+            "01ko3",
+            "01LAQ",
+            "01kre",
+            "014VQ",
+            "01vXv",
+            "01aca",
+            "01B8J",
+            "016iZ",
+            "01qCy",
+            "01jG7",
+            "01C4J",
+            "01Xc8",
+            "01q7V",
+            "013hw",
+            "01qQm",
+            "01tA2",
+            "019ZJ"
+          ]
+        },
+        {
+          "ref": "Gen.17.20",
+          "witness": "oshb-genesis",
+          "token_ids": [
+            "018mZ",
+            "013dL",
+            "01nqx",
+            "01kZH",
+            "016Ly",
+            "01Azm",
+            "01AuX",
+            "01gS3",
+            "01WLs",
+            "0172j",
+            "01JA8",
+            "0133v",
+            "01cuG",
+            "01F8H",
+            "012fZ",
+            "019FM",
+            "019zz",
+            "018WW"
+          ]
+        },
+        {
+          "ref": "Gen.17.21",
+          "witness": "oshb-genesis",
+          "token_ids": [
+            "01Ztw",
+            "01Rro",
+            "01ymu",
+            "01RrX",
+            "01omm",
+            "01LfE",
+            "01KT7",
+            "01fGo",
+            "01EoR",
+            "01LQH",
+            "01bmm",
+            "01oHh",
+            "01Wc4"
+          ]
+        },
+        {
+          "ref": "Gen.21.12",
+          "witness": "oshb-genesis",
+          "token_ids": [
+            "01Pxa",
+            "01bkq",
+            "01HHt",
+            "01q1a",
+            "01o7T",
+            "018B7",
+            "01e4G",
+            "01UMb",
+            "01sBg",
+            "01mtF",
+            "01saW",
+            "01s5y",
+            "01Ccr",
+            "01Q6y",
+            "01F3m",
+            "01Qnx",
+            "014CQ",
+            "01BgX",
+            "01i2o",
+            "01oyG",
+            "012nn",
+            "01nqZ",
+            "01xBh"
+          ]
+        },
+        {
+          "ref": "Gen.21.13",
+          "witness": "oshb-genesis",
+          "token_ids": [
+            "016MB",
+            "01fQv",
+            "01Dvr",
+            "01tYy",
+            "01Zje",
+            "014VK",
+            "01M3S",
+            "01nqN",
+            "01dMv"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "R02",
+      "from": "abraham",
+      "to": "historical",
+      "type": "direct_hebrew",
+      "refs": [
+        "Gen.17.8",
+        "Exod.6.8",
+        "Josh.21.43",
+        "Josh.21.45",
+        "Neh.9.8"
+      ],
+      "statement": "The descendants historically receive land in fulfillment.",
+      "boundary": "Not identical to completed individual receipt.",
+      "anchors": [
+        {
+          "ref": "Gen.17.8",
+          "witness": "oshb-genesis",
+          "token_ids": [
+            "01NfR",
+            "019bN",
+            "01k15",
+            "01UXx",
+            "01hup",
+            "017an",
+            "01MJY",
+            "01yhT",
+            "01PxD",
+            "01H1z",
+            "01kYj",
+            "01RHd",
+            "01LYs",
+            "015iP",
+            "01Wm3",
+            "01TsQ"
+          ]
+        },
+        {
+          "ref": "Exod.6.8",
+          "witness": "oshb-promises",
+          "token_ids": [
+            "02peT",
+            "02Ksj",
+            "02Z3e",
+            "02Kzf",
+            "02orc",
+            "0262Y",
+            "02k5t",
+            "02KZM",
+            "02rez",
+            "02HUJ",
+            "02psq",
+            "02WRG",
+            "02wbu",
+            "02Bav",
+            "02GVi",
+            "02Csn",
+            "02R9z",
+            "02tn3",
+            "02uiF"
+          ]
+        },
+        {
+          "ref": "Josh.21.43",
+          "witness": "oshb-promises",
+          "token_ids": [
+            "06CWb",
+            "06DAv",
+            "06CSF",
+            "06PJu",
+            "066EF",
+            "06ght",
+            "06oxR",
+            "06aNV",
+            "06uoi",
+            "06ZxN",
+            "06bFj",
+            "06DVM",
+            "068FT"
+          ]
+        },
+        {
+          "ref": "Josh.21.45",
+          "witness": "oshb-promises",
+          "token_ids": [
+            "067Ry",
+            "06wFC",
+            "06HBS",
+            "06sf2",
+            "069dX",
+            "06N7N",
+            "06gKc",
+            "06vJ4",
+            "06LTG",
+            "06iWP",
+            "06L1p",
+            "06b2b",
+            "067zY",
+            "06wcC"
+          ]
+        },
+        {
+          "ref": "Neh.9.8",
+          "witness": "oshb-promises",
+          "token_ids": [
+            "162MH",
+            "16mz9",
+            "16HHZ",
+            "16JA2",
+            "16Scx",
+            "16gFo",
+            "166MJ",
+            "16ybQ",
+            "1646t",
+            "16vWK",
+            "16B91",
+            "16GeY",
+            "16WDj",
+            "16HnC",
+            "16y8y",
+            "16b5P",
+            "16adv",
+            "16tpc",
+            "169g8",
+            "16ud1",
+            "16ZMC",
+            "16EHt",
+            "16YsZ",
+            "166p4",
+            "163FP"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "R03",
+      "from": "david",
+      "to": "historical",
+      "type": "direct_hebrew",
+      "refs": [
+        "2Sam.7.12",
+        "2Sam.7.13",
+        "1Kgs.8.20",
+        "1Kgs.9.4",
+        "1Kgs.9.5"
+      ],
+      "statement": "Solomon's rule and temple instantiate elements of the royal promise.",
+      "boundary": "Conditions and subsequent historical failures remain visible.",
+      "anchors": [
+        {
+          "ref": "2Sam.7.12",
+          "witness": "oshb-promises",
+          "token_ids": [
+            "10PbF",
+            "10suR",
+            "10LXw",
+            "10una",
+            "10em6",
+            "10157",
+            "10quT",
+            "106Vo",
+            "10E91",
+            "103Cf",
+            "10bsi",
+            "10MWq",
+            "1034f",
+            "10aVY",
+            "10hNg",
+            "10G8o"
+          ]
+        },
+        {
+          "ref": "2Sam.7.13",
+          "witness": "oshb-promises",
+          "token_ids": [
+            "103Gd",
+            "10iWk",
+            "10mCg",
+            "10tq2",
+            "10V3N",
+            "10hKH",
+            "10NHj",
+            "10Pym",
+            "10D5E",
+            "10rsU"
+          ]
+        },
+        {
+          "ref": "1Kgs.8.20",
+          "witness": "oshb-promises",
+          "token_ids": [
+            "11x2S",
+            "11Npq",
+            "113ti",
+            "11QoP",
+            "11i6S",
+            "112mi",
+            "11HbP",
+            "11Wi1",
+            "11beE",
+            "11DvH",
+            "116BE",
+            "11r7k",
+            "113kE",
+            "11UUW",
+            "11Jqs",
+            "1187K",
+            "11gvN",
+            "11Cye",
+            "11tsb",
+            "11RaB",
+            "112a9",
+            "11ob2",
+            "11jU7"
+          ]
+        },
+        {
+          "ref": "1Kgs.9.4",
+          "witness": "oshb-promises",
+          "token_ids": [
+            "11Eb5",
+            "11hZ8",
+            "11iYK",
+            "11z3c",
+            "11B7n",
+            "11C22",
+            "11kX9",
+            "113n3",
+            "11cMk",
+            "11Jpy",
+            "11Nka",
+            "118Wu",
+            "11Jgp",
+            "11CXM",
+            "113R8",
+            "11d1m",
+            "11EHw",
+            "11hPq"
+          ]
+        },
+        {
+          "ref": "1Kgs.9.5",
+          "witness": "oshb-promises",
+          "token_ids": [
+            "11oBv",
+            "11FXM",
+            "11qQy",
+            "11vXa",
+            "116pa",
+            "11XBs",
+            "114Sd",
+            "11ic3",
+            "11Wo6",
+            "11EGe",
+            "11D3g",
+            "11ZxC",
+            "11ocE",
+            "115NY",
+            "11ZXC",
+            "11bW5",
+            "11ahu",
+            "11wEv",
+            "11owX",
+            "11ece"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "R04",
+      "from": "abraham",
+      "to": "restoration",
+      "type": "direct_hebrew",
+      "refs": [
+        "Gen.28.13",
+        "Ezek.37.21",
+        "Ezek.37.25"
+      ],
+      "statement": "Ezekiel names the land previously given to Jacob.",
+      "boundary": "The stated place and people may not be replaced without evidence.",
+      "anchors": [
+        {
+          "ref": "Gen.28.13",
+          "witness": "oshb-genesis",
+          "token_ids": [
+            "01zn9",
+            "01Mha",
+            "01N7b",
+            "01d2k",
+            "014SL",
+            "01mgz",
+            "01EqE",
+            "01hRU",
+            "01fkK",
+            "01G6m",
+            "01KKj",
+            "01wRc",
+            "017oV",
+            "01w65",
+            "01WrZ",
+            "01by8",
+            "01W3R",
+            "01nzB",
+            "01g2B",
+            "01And"
+          ]
+        },
+        {
+          "ref": "Ezek.37.21",
+          "witness": "oshb-promises",
+          "token_ids": [
+            "26eN9",
+            "269FH",
+            "26wtn",
+            "26UqK",
+            "26Vif",
+            "26tiY",
+            "26dC9",
+            "26yuT",
+            "269HE",
+            "261JH",
+            "26da7",
+            "26cre",
+            "26CDx",
+            "26nC8",
+            "26tXF",
+            "26c7T",
+            "26zT8",
+            "26KSt",
+            "268q7",
+            "26uRN",
+            "26GK7",
+            "26DsT",
+            "26HDg",
+            "26tey"
+          ]
+        },
+        {
+          "ref": "Ezek.37.25",
+          "witness": "oshb-promises",
+          "token_ids": [
+            "26KW6",
+            "26egZ",
+            "269zj",
+            "26wDm",
+            "26XBL",
+            "2691A",
+            "26ShR",
+            "26ofP",
+            "26Ucb",
+            "261kC",
+            "26NaD",
+            "26Se2",
+            "26zk8",
+            "26KF6",
+            "26MQB",
+            "26qmg",
+            "26LhH",
+            "26haF",
+            "264cc",
+            "262sJ",
+            "26BAU",
+            "2642z",
+            "263nU",
+            "26gs1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "R05",
+      "from": "david",
+      "to": "restoration",
+      "type": "direct_hebrew",
+      "refs": [
+        "2Sam.7.16",
+        "Isa.9.6",
+        "Jer.23.5",
+        "Ezek.37.24",
+        "Ezek.37.25"
+      ],
+      "statement": "Later Hebrew prophecy brings Davidic reign and restoration together.",
+      "boundary": "The precise identity and chronology of the later Davidic referent remains a separate question.",
+      "anchors": [
+        {
+          "ref": "2Sam.7.16",
+          "witness": "oshb-promises",
+          "token_ids": [
+            "10wfD",
+            "10Lka",
+            "10irT",
+            "1022j",
+            "102eE",
+            "10sGR",
+            "10FKm",
+            "10eb4",
+            "10fqb",
+            "10DUs",
+            "10NwS"
+          ]
+        },
+        {
+          "ref": "Isa.9.6",
+          "witness": "oshb-promises",
+          "token_ids": [
+            "23ssX",
+            "23wiu",
+            "23gBQ",
+            "23gVx",
+            "23Q1t",
+            "23pZm",
+            "23qGV",
+            "23TBs",
+            "23sYk",
+            "23yZ9",
+            "23Ee6",
+            "23LvK",
+            "23NsV",
+            "23spB",
+            "23QM1",
+            "23WMi",
+            "23p5C",
+            "23pLh",
+            "235n2",
+            "23WG2",
+            "23ddN",
+            "23oga",
+            "23yLm"
+          ]
+        },
+        {
+          "ref": "Jer.23.5",
+          "witness": "oshb-promises",
+          "token_ids": [
+            "24Vwa",
+            "24FK5",
+            "24ZFM",
+            "248dM",
+            "24rPP",
+            "24d5t",
+            "24eig",
+            "24yZT",
+            "24jXo",
+            "24e9S",
+            "24Gak",
+            "24BhZ",
+            "24D7r",
+            "24QUi",
+            "24Zjd",
+            "246hx"
+          ]
+        },
+        {
+          "ref": "Ezek.37.24",
+          "witness": "oshb-promises",
+          "token_ids": [
+            "269bv",
+            "26PEh",
+            "2649p",
+            "26PNm",
+            "26Hvn",
+            "26kgY",
+            "26qhh",
+            "26x1E",
+            "26X9n",
+            "267jF",
+            "26XJg",
+            "26kRY",
+            "26wwA",
+            "26ecy"
+          ]
+        },
+        {
+          "ref": "Ezek.37.25",
+          "witness": "oshb-promises",
+          "token_ids": [
+            "26KW6",
+            "26egZ",
+            "269zj",
+            "26wDm",
+            "26XBL",
+            "2691A",
+            "26ShR",
+            "26ofP",
+            "26Ucb",
+            "261kC",
+            "26NaD",
+            "26Se2",
+            "26zk8",
+            "26KF6",
+            "26MQB",
+            "26qmg",
+            "26LhH",
+            "26haF",
+            "264cc",
+            "262sJ",
+            "26BAU",
+            "2642z",
+            "263nU",
+            "26gs1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "R06",
+      "from": "abraham",
+      "to": "messianic",
+      "type": "explicit_reception",
+      "refs": [
+        "Gen.13.15",
+        "Gen.13.16",
+        "og:gen.13.15",
+        "09.03.16",
+        "09.03.29"
+      ],
+      "statement": "Galatians identifies the representative seed as Christ while also calling plural believers Abraham's seed.",
+      "boundary": "A collective singular noun in Hebrew does not inherently identify one individual.",
+      "anchors": [
+        {
+          "ref": "Gen.13.15",
+          "witness": "oshb-genesis",
+          "token_ids": [
+            "01hfV",
+            "01K2f",
+            "01hMA",
+            "01g6w",
+            "01Dxg",
+            "01hDt",
+            "01JoU",
+            "01zcL",
+            "015eb",
+            "01E5V",
+            "01shT",
+            "01Gxb"
+          ]
+        },
+        {
+          "ref": "Gen.13.16",
+          "witness": "oshb-genesis",
+          "token_ids": [
+            "01xdy",
+            "01xcf",
+            "01R9X",
+            "01gMk",
+            "01wFk",
+            "011yV",
+            "01UKs",
+            "01mMQ",
+            "01akU",
+            "01FdP",
+            "01fBN",
+            "01QgK",
+            "01aPN",
+            "01XHx",
+            "01xxk",
+            "01ShD"
+          ]
+        },
+        {
+          "ref": "og:gen.13.15",
+          "witness": "swete-openlxx",
+          "text_sha256": "216899358a0a094915dc836e65d0b00fac7b6d18ca07345bd8e90505d11f609b"
+        },
+        {
+          "ref": "09.03.16",
+          "witness": "nestle1904-verse-format",
+          "text_sha256": "10763d60fc6bc5c897de1df1c0d820d74bf1d67f28bf2b249c6e0ebd258a28ed"
+        },
+        {
+          "ref": "09.03.29",
+          "witness": "nestle1904-verse-format",
+          "text_sha256": "69b1a3e75a9bb2e80e08050afd1c66832cf9faa677d4edb9b244cf8ea8beac2c"
+        }
+      ]
+    },
+    {
+      "id": "R07",
+      "from": "david",
+      "to": "messianic",
+      "type": "explicit_reception",
+      "refs": [
+        "Ps.132.11",
+        "og:ps.131.11",
+        "05.02.30",
+        "05.02.31",
+        "05.02.32",
+        "05.02.36",
+        "03.01.32"
+      ],
+      "statement": "Acts relates David's throne oath to Christ's resurrection and names Jesus raised; Luke specifies David's throne.",
+      "boundary": "Exaltation does not by itself exhaust all reign predicates.",
+      "anchors": [
+        {
+          "ref": "Ps.132.11",
+          "witness": "oshb-promises",
+          "token_ids": [
+            "19CHT",
+            "19ZUV",
+            "19bMo",
+            "19zVj",
+            "19rAn",
+            "19cxQ",
+            "19zEQ",
+            "19hDA",
+            "19d2s",
+            "19BSu",
+            "19zDs",
+            "19eq2"
+          ]
+        },
+        {
+          "ref": "og:ps.131.11",
+          "witness": "swete-openlxx",
+          "text_sha256": "39cdd36da8cf16e357688cbba8e04a7061325df917c6624dd278bcc32c633619"
+        },
+        {
+          "ref": "05.02.30",
+          "witness": "nestle1904-verse-format",
+          "text_sha256": "b3b13c6cc5efb8b983d10237930489a525527293a5220a5ee338d78035536a44"
+        },
+        {
+          "ref": "05.02.31",
+          "witness": "nestle1904-verse-format",
+          "text_sha256": "08250b7865ee9a1b4eb9c2568f6c15347500ed2e98324ae68723e63153c40158"
+        },
+        {
+          "ref": "05.02.32",
+          "witness": "nestle1904-verse-format",
+          "text_sha256": "6fa8609275eb67d34f80ee177d734e3b8261dd89e657ea286dc2e46fa8a5c3e3"
+        },
+        {
+          "ref": "05.02.36",
+          "witness": "nestle1904-verse-format",
+          "text_sha256": "07d124c72152f26fca54e0082aeef17daaf62c32337b336738cb188d9e6c187f"
+        },
+        {
+          "ref": "03.01.32",
+          "witness": "nestle1904-verse-format",
+          "text_sha256": "fc87f5e58f21a3a995f69f8d96a26336e8bf5365a60f84cfdc5846e0db92a02e"
+        }
+      ]
+    },
+    {
+      "id": "R08",
+      "from": "abraham",
+      "to": "nations",
+      "type": "explicit_reception",
+      "refs": [
+        "Gen.12.3",
+        "Gen.18.18",
+        "Gen.22.18",
+        "og:gen.12.3",
+        "og:gen.18.18",
+        "09.03.08",
+        "09.03.14",
+        "09.03.29"
+      ],
+      "statement": "Galatians receives Abrahamic blessing as gospel to nations and heirs in Christ.",
+      "boundary": "Adapted quotation; neither original geographic promise nor Israel's identity disappears by translation.",
+      "anchors": [
+        {
+          "ref": "Gen.12.3",
+          "witness": "oshb-genesis",
+          "token_ids": [
+            "01gjo",
+            "01jvq",
+            "01kmi",
+            "01uRv",
+            "01YCW",
+            "01uJ1",
+            "0171E",
+            "01kBH",
+            "01tFR"
+          ]
+        },
+        {
+          "ref": "Gen.18.18",
+          "witness": "oshb-genesis",
+          "token_ids": [
+            "01q4F",
+            "01sh2",
+            "01A1q",
+            "017mG",
+            "015fE",
+            "01JNN",
+            "01TRZ",
+            "01c1k",
+            "01KKG",
+            "0131M",
+            "01PE3"
+          ]
+        },
+        {
+          "ref": "Gen.22.18",
+          "witness": "oshb-genesis",
+          "token_ids": [
+            "01JvL",
+            "01kuj",
+            "01Eg2",
+            "01MeU",
+            "01Ap7",
+            "01SX8",
+            "01VEh",
+            "017PM",
+            "01S3p"
+          ]
+        },
+        {
+          "ref": "og:gen.12.3",
+          "witness": "swete-openlxx",
+          "text_sha256": "b2e16c17a5c15d6ddd9b659ff69f07b9669d84cddb0df0af055c3f5c5b0847c5"
+        },
+        {
+          "ref": "og:gen.18.18",
+          "witness": "swete-openlxx",
+          "text_sha256": "f77f0ce256c2cac772f2d6e378dc9f3600eaa13e37613c8e964a66ab0cef1de1"
+        },
+        {
+          "ref": "09.03.08",
+          "witness": "nestle1904-verse-format",
+          "text_sha256": "5720dcfd9ce119f2fea1dae8626a9258878dcee4f070322be23a147a8d5269ca"
+        },
+        {
+          "ref": "09.03.14",
+          "witness": "nestle1904-verse-format",
+          "text_sha256": "9b4e8013329540f202ff1525af96c1dc29eae6ea977d5b2afac4ab7ced6ffbcb"
+        },
+        {
+          "ref": "09.03.29",
+          "witness": "nestle1904-verse-format",
+          "text_sha256": "69b1a3e75a9bb2e80e08050afd1c66832cf9faa677d4edb9b244cf8ea8beac2c"
+        }
+      ]
+    },
+    {
+      "id": "R09",
+      "from": "restoration",
+      "to": "nations",
+      "type": "explicit_reception",
+      "refs": [
+        "Amos.9.11",
+        "Amos.9.12",
+        "og:amos.9.12",
+        "05.15.16",
+        "05.15.17",
+        "06.11.28",
+        "06.11.29"
+      ],
+      "statement": "Acts invokes David's fallen dwelling and nations; Hebrew Edom/possess and Old Greek humans/seek differ.",
+      "boundary": "Keep Hebrew and Greek divergence; Gentile inclusion is not an erasure rule.",
+      "anchors": [
+        {
+          "ref": "Amos.9.11",
+          "witness": "oshb-promises",
+          "token_ids": [
+            "30Vhq",
+            "308w5",
+            "30XKu",
+            "30N3Z",
+            "3072P",
+            "30u1j",
+            "30DBw",
+            "30KyH",
+            "30sK9",
+            "30soG",
+            "30Ggv",
+            "30NRv",
+            "30fdT",
+            "30qex",
+            "30GE5"
+          ]
+        },
+        {
+          "ref": "Amos.9.12",
+          "witness": "oshb-promises",
+          "token_ids": [
+            "304oz",
+            "306kG",
+            "30Wuj",
+            "306jv",
+            "30WSR",
+            "30xRq",
+            "30xiv",
+            "30Vhb",
+            "30Kra",
+            "30FB9",
+            "30WPN",
+            "30zbb",
+            "30W6k",
+            "30dcc",
+            "303fz"
+          ]
+        },
+        {
+          "ref": "og:amos.9.12",
+          "witness": "swete-openlxx",
+          "text_sha256": "50aca380d16d46b521487503d73d930103d2940be257e4a71f1cf875bbe64c2d"
+        },
+        {
+          "ref": "05.15.16",
+          "witness": "nestle1904-verse-format",
+          "text_sha256": "046463e823c9342f9195594788a667d4153c88ee565c0077afbfbc1747a0a998"
+        },
+        {
+          "ref": "05.15.17",
+          "witness": "nestle1904-verse-format",
+          "text_sha256": "a9147ca72afde77d7ff4c2fb864aa4bb43dc0e7d179a02d874991e054ab49c9d"
+        },
+        {
+          "ref": "06.11.28",
+          "witness": "nestle1904-verse-format",
+          "text_sha256": "5137cb08bb92733bdbc7dfc6d93ebf0ea860ec44d4717e11f9d7112c9b4284f6"
+        },
+        {
+          "ref": "06.11.29",
+          "witness": "nestle1904-verse-format",
+          "text_sha256": "a9b5c23a1adf938bbb4b80335a7b2807d03d1b53a1f9db7fe609ab08d4d3ac7e"
+        }
+      ]
+    },
+    {
+      "id": "R10",
+      "from": "historical",
+      "to": "receipt",
+      "type": "scope_distinction",
+      "refs": [
+        "Josh.21.43",
+        "05.07.05",
+        "19.11.09",
+        "19.11.13",
+        "19.11.39",
+        "19.11.40"
+      ],
+      "statement": "Historical descendants' possession and Abraham's final personal receipt are distinct.",
+      "boundary": "A purchased burial plot is not the divine grant in Acts 7; future receipt details remain open.",
+      "anchors": [
+        {
+          "ref": "Josh.21.43",
+          "witness": "oshb-promises",
+          "token_ids": [
+            "06CWb",
+            "06DAv",
+            "06CSF",
+            "06PJu",
+            "066EF",
+            "06ght",
+            "06oxR",
+            "06aNV",
+            "06uoi",
+            "06ZxN",
+            "06bFj",
+            "06DVM",
+            "068FT"
+          ]
+        },
+        {
+          "ref": "05.07.05",
+          "witness": "nestle1904-verse-format",
+          "text_sha256": "ae299b951fd2313de4d91061fb8f7224453054cc935d9ce55f92992c57765b36"
+        },
+        {
+          "ref": "19.11.09",
+          "witness": "nestle1904-verse-format",
+          "text_sha256": "a70aaec918efa5fc7a3009b8663bf899730d57bf3b4959671700fc353d2ef308"
+        },
+        {
+          "ref": "19.11.13",
+          "witness": "nestle1904-verse-format",
+          "text_sha256": "2ed90b5c85a65bae07715463b1991fa51738f0e70a6aa5f42746f9986edaf6cb"
+        },
+        {
+          "ref": "19.11.39",
+          "witness": "nestle1904-verse-format",
+          "text_sha256": "ba285d07f2e200d21ab9cba4ba1d6f37c80bf4ecf3069e60884efccb7d9d1a85"
+        },
+        {
+          "ref": "19.11.40",
+          "witness": "nestle1904-verse-format",
+          "text_sha256": "76b9210420c598ef1152f956f1427db7b09aa1b411d15260e312cd9d7864b5f4"
+        }
+      ]
+    },
+    {
+      "id": "R11",
+      "from": "messianic",
+      "to": "receipt",
+      "type": "scope_distinction",
+      "refs": [
+        "05.13.32",
+        "05.13.33",
+        "05.13.34",
+        "19.11.39",
+        "19.11.40"
+      ],
+      "statement": "Promise fulfillment for descendants through Jesus can coexist with nonreceipt among earlier faithful.",
+      "boundary": "Receipt requires independent subject, object, and time mapping.",
+      "anchors": [
+        {
+          "ref": "05.13.32",
+          "witness": "nestle1904-verse-format",
+          "text_sha256": "008b71ae71b0297551a5e47853ea8b24e32d5867402b59f2560b596ffc12dbd3"
+        },
+        {
+          "ref": "05.13.33",
+          "witness": "nestle1904-verse-format",
+          "text_sha256": "828a18281722ab3c4c036547675446c34082668a6e73ebb737bf1c9fbec345a6"
+        },
+        {
+          "ref": "05.13.34",
+          "witness": "nestle1904-verse-format",
+          "text_sha256": "0c2288227c842e80f2509e7afa605170b2e2e9177c74d337e71e5da96efa5f33"
+        },
+        {
+          "ref": "19.11.39",
+          "witness": "nestle1904-verse-format",
+          "text_sha256": "ba285d07f2e200d21ab9cba4ba1d6f37c80bf4ecf3069e60884efccb7d9d1a85"
+        },
+        {
+          "ref": "19.11.40",
+          "witness": "nestle1904-verse-format",
+          "text_sha256": "76b9210420c598ef1152f956f1427db7b09aa1b411d15260e312cd9d7864b5f4"
+        }
+      ]
+    },
+    {
+      "id": "R12",
+      "from": "life",
+      "to": "kingdom",
+      "type": "hypothesis_bridge",
+      "refs": [
+        "Gen.3.19",
+        "07.15.23",
+        "07.15.26",
+        "07.15.53",
+        "27.21.04"
+      ],
+      "statement": "Resurrection and deathlessness provide renewed living heirs for the restored reign.",
+      "boundary": "Human mortality and resurrection are distinct from specific inheritance geography or the interval experience.",
+      "anchors": [
+        {
+          "ref": "Gen.3.19",
+          "witness": "oshb-genesis",
+          "token_ids": [
+            "01TD8",
+            "016R1",
+            "01c7o",
+            "012Ss",
+            "01JyU",
+            "01uF7",
+            "01fbk",
+            "01RxS",
+            "01PTT",
+            "011bY",
+            "01GMz",
+            "01uCN",
+            "01Wmn",
+            "01Lri",
+            "01ymB",
+            "01fac",
+            "01X2q"
+          ]
+        },
+        {
+          "ref": "07.15.23",
+          "witness": "nestle1904-verse-format",
+          "text_sha256": "ef1cb4a614c71a7163fdd531b6912535257f87b8794f896a62c32fc126ddcdfc"
+        },
+        {
+          "ref": "07.15.26",
+          "witness": "nestle1904-verse-format",
+          "text_sha256": "cf74dca3e76cb79f18bacb6182ffc3e8703e56cbbeac9e065c53846f60cb1254"
+        },
+        {
+          "ref": "07.15.53",
+          "witness": "nestle1904-verse-format",
+          "text_sha256": "89c80bfc23972e934e708537d9c29f4955f157cd85699e5c1d341800ec5b965d"
+        },
+        {
+          "ref": "27.21.04",
+          "witness": "nestle1904-verse-format",
+          "text_sha256": "352af2cd26900663e277736118f87ebd15d00639dfd4a04bc2687868d701bb57"
+        }
+      ]
+    },
+    {
+      "id": "R13",
+      "from": "receipt",
+      "to": "kingdom",
+      "type": "hypothesis_bridge",
+      "refs": [
+        "Gen.13.15",
+        "Gen.17.8",
+        "19.11.16",
+        "19.11.39",
+        "19.11.40",
+        "27.21.03"
+      ],
+      "statement": "A future restoration model relates still-outstanding personal receipt to the God-prepared city.",
+      "boundary": "The heavenly homeland, world inheritance and named land must remain distinct until a geographic relation is independently established.",
+      "anchors": [
+        {
+          "ref": "Gen.13.15",
+          "witness": "oshb-genesis",
+          "token_ids": [
+            "01hfV",
+            "01K2f",
+            "01hMA",
+            "01g6w",
+            "01Dxg",
+            "01hDt",
+            "01JoU",
+            "01zcL",
+            "015eb",
+            "01E5V",
+            "01shT",
+            "01Gxb"
+          ]
+        },
+        {
+          "ref": "Gen.17.8",
+          "witness": "oshb-genesis",
+          "token_ids": [
+            "01NfR",
+            "019bN",
+            "01k15",
+            "01UXx",
+            "01hup",
+            "017an",
+            "01MJY",
+            "01yhT",
+            "01PxD",
+            "01H1z",
+            "01kYj",
+            "01RHd",
+            "01LYs",
+            "015iP",
+            "01Wm3",
+            "01TsQ"
+          ]
+        },
+        {
+          "ref": "19.11.16",
+          "witness": "nestle1904-verse-format",
+          "text_sha256": "f61ec4f968227926708570e52441fd26d32686a8522b1f49f03b938ea3551209"
+        },
+        {
+          "ref": "19.11.39",
+          "witness": "nestle1904-verse-format",
+          "text_sha256": "ba285d07f2e200d21ab9cba4ba1d6f37c80bf4ecf3069e60884efccb7d9d1a85"
+        },
+        {
+          "ref": "19.11.40",
+          "witness": "nestle1904-verse-format",
+          "text_sha256": "76b9210420c598ef1152f956f1427db7b09aa1b411d15260e312cd9d7864b5f4"
+        },
+        {
+          "ref": "27.21.03",
+          "witness": "nestle1904-verse-format",
+          "text_sha256": "82e613c663672769aa4989590c91c62bd30308743a6e6d770ab6dc8f43a84647"
+        }
+      ]
+    },
+    {
+      "id": "R14",
+      "from": "nations",
+      "to": "kingdom",
+      "type": "hypothesis_bridge",
+      "refs": [
+        "09.03.29",
+        "07.15.23",
+        "06.11.28",
+        "06.11.29"
+      ],
+      "statement": "Belonging to Christ gives heirship and a resurrection relation for the dead in Christ if cohort scope is shared.",
+      "boundary": "Same-scope membership premise, not an exhaustive resurrection population or political claim.",
+      "anchors": [
+        {
+          "ref": "09.03.29",
+          "witness": "nestle1904-verse-format",
+          "text_sha256": "69b1a3e75a9bb2e80e08050afd1c66832cf9faa677d4edb9b244cf8ea8beac2c"
+        },
+        {
+          "ref": "07.15.23",
+          "witness": "nestle1904-verse-format",
+          "text_sha256": "ef1cb4a614c71a7163fdd531b6912535257f87b8794f896a62c32fc126ddcdfc"
+        },
+        {
+          "ref": "06.11.28",
+          "witness": "nestle1904-verse-format",
+          "text_sha256": "5137cb08bb92733bdbc7dfc6d93ebf0ea860ec44d4717e11f9d7112c9b4284f6"
+        },
+        {
+          "ref": "06.11.29",
+          "witness": "nestle1904-verse-format",
+          "text_sha256": "a9b5c23a1adf938bbb4b80335a7b2807d03d1b53a1f9db7fe609ab08d4d3ac7e"
+        }
+      ]
+    },
+    {
+      "id": "R15",
+      "from": "restoration",
+      "to": "kingdom",
+      "type": "hypothesis_bridge",
+      "refs": [
+        "Ezek.37.25",
+        "03.01.32",
+        "03.01.33",
+        "05.02.34",
+        "07.15.26"
+      ],
+      "statement": "The prophetic reign and apostolic enthronement can be integrated with future restoration.",
+      "boundary": "Historical, present exaltation and future consummation must not be collapsed.",
+      "anchors": [
+        {
+          "ref": "Ezek.37.25",
+          "witness": "oshb-promises",
+          "token_ids": [
+            "26KW6",
+            "26egZ",
+            "269zj",
+            "26wDm",
+            "26XBL",
+            "2691A",
+            "26ShR",
+            "26ofP",
+            "26Ucb",
+            "261kC",
+            "26NaD",
+            "26Se2",
+            "26zk8",
+            "26KF6",
+            "26MQB",
+            "26qmg",
+            "26LhH",
+            "26haF",
+            "264cc",
+            "262sJ",
+            "26BAU",
+            "2642z",
+            "263nU",
+            "26gs1"
+          ]
+        },
+        {
+          "ref": "03.01.32",
+          "witness": "nestle1904-verse-format",
+          "text_sha256": "fc87f5e58f21a3a995f69f8d96a26336e8bf5365a60f84cfdc5846e0db92a02e"
+        },
+        {
+          "ref": "03.01.33",
+          "witness": "nestle1904-verse-format",
+          "text_sha256": "daa829add2ac2ff615ad354d1dc5f435fe3cd17ae4d139cf43383c889dd67eb2"
+        },
+        {
+          "ref": "05.02.34",
+          "witness": "nestle1904-verse-format",
+          "text_sha256": "e9cdb672ee4cd1bc5923a6f00bc25f279a804e247d7adc6a5dfadece04dbb003"
+        },
+        {
+          "ref": "07.15.26",
+          "witness": "nestle1904-verse-format",
+          "text_sha256": "cf74dca3e76cb79f18bacb6182ffc3e8703e56cbbeac9e065c53846f60cb1254"
+        }
+      ]
+    }
+  ],
+  "unresolved": [
+    "personal versus corporate receipt and geographic realization",
+    "heavenly homeland and land/world relationship",
+    "royal throne horizons and prophetic referents",
+    "Genesis 49:10 variants and referent",
+    "intermediate awareness cannot be settled by promise nonreceipt"
+  ],
+  "lean_receipt_sha256": "bf917ecd484486db23beab5475e62d48b879fd57563912a0ea8cc07d5a4b2a22"
+}

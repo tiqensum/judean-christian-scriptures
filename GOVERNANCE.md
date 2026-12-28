@@ -19,3 +19,6 @@ Validate coverage and exact source identity; require an approved record for ever
 
 ## Seedbed dependency control
 Maintain source-bound seed IDs with competing hypotheses, falsifiers, contextual occurrence coverage, reception relationships, candidate hashes and explicit limits. A scoped preferred draft is not a doctrinal or release verdict. Reopen dependent decisions when a seed changes; do not silently propagate lexical uniformity. Preserve private research provenance outside this public repo; publish independently inspectable source evidence and its derivation. See [method](docs/GENESIS_SEEDBED.md).
+
+## Structural promise dependencies
+The [promise structure graph](evidence/promise-structure.json) establishes Abrahamic and Davidic source-bound axes alongside the Genesis life/death seed. Review affected downstream nodes when a seed changes; distinguish direct Hebrew source, explicit Greek reception, scope distinctions and hypothesis bridges. Never enforce a proposed theological conclusion against materially contrary wording or conflate fulfillment, heirship and personal receipt.
