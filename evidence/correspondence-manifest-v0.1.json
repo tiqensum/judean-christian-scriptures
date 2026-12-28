@@ -1,0 +1,772 @@
+{
+  "id": "SCRIPTURE-RECONCILIATION-003",
+  "version": "0.1.0",
+  "date": "2026-12-28",
+  "scope": "Shared Genesis 6, judgment, nature, sonship, seedbed, canonical spine, and new bridge closure; NOT whole-repository equivalence.",
+  "inherited": {
+    "lean_v0.30.0": "3fbb4a86c0c0016b187d688f5c7ca39f76568d15d79bf3ae95066f0ed7e605cb",
+    "isabelle_v0.2.0": "920de574f0491f487f71e2b0f0c714795697d7df42a0c186130ca34d0ce188c7"
+  },
+  "shared": {
+    "seedbed_sha256": "0a43bdd4f81fa32a11a73e556b6a7989d40ac2e6621018c89cc281e3fc610e3b",
+    "canonical_spine_sha256": "19db58df72270bb609ae91bc09a680896f83c05bde4404533a68fee9d6a9ab99",
+    "bridge_sha256": "6c42631eb8ab408cc34302d8de44fced4a9530a936fe698cec531125b9f6b4f8",
+    "anchor_correspondence_sha256": "2a1e8ac5da6ceecf3d2a01f04ec02bd92781bf8fa8c9e17dc9877c27066b5515"
+  },
+  "theorem_obligations": [
+    {
+      "lean_module": "Genesis/IdentityResolution.lean",
+      "lean": "three_identities_have_models",
+      "hol_theory": "Genesis6_Identity.thy",
+      "hol": "three_identities_have_models",
+      "kind": "named_obligation_mapping",
+      "note": "Compare semantic scope; not general translation equivalence."
+    },
+    {
+      "lean_module": "Genesis/IdentityResolution.lean",
+      "lean": "nephilim_coidentity_not_forced_even_on_heavenly_reading",
+      "hol_theory": "Genesis6_Identity.thy",
+      "hol": "nephilim_coidentity_not_forced_even_on_heavenly_reading",
+      "kind": "named_obligation_mapping",
+      "note": "Compare semantic scope; not general translation equivalence."
+    },
+    {
+      "lean_module": "Genesis/IdentityResolution.lean",
+      "lean": "report_accuracy_does_not_force_lineage",
+      "hol_theory": "Genesis6_Identity.thy",
+      "hol": "report_accuracy_does_not_force_lineage",
+      "kind": "named_obligation_mapping",
+      "note": "Compare semantic scope; not general translation equivalence."
+    },
+    {
+      "lean_module": "Genesis/IdentityResolution.lean",
+      "lean": "lineage_possible_only_with_explicit_bridge",
+      "hol_theory": "Genesis6_Identity.thy",
+      "hol": "lineage_possible_only_with_explicit_bridge",
+      "kind": "named_obligation_mapping",
+      "note": "Compare semantic scope; not general translation equivalence."
+    },
+    {
+      "lean_module": "Genesis/IdentityResolution.lean",
+      "lean": "universal_angel_nonmarriage_excludes_heavenly_fathers",
+      "hol_theory": "Genesis6_Identity.thy",
+      "hol": "universal_angel_nonmarriage_excludes_heavenly_fathers",
+      "kind": "named_obligation_mapping",
+      "note": "Compare semantic scope; not general translation equivalence."
+    },
+    {
+      "lean_module": "Genesis/IdentityResolution.lean",
+      "lean": "explicit_same_actors_premise_excludes_human_fathers",
+      "hol_theory": "Genesis6_Identity.thy",
+      "hol": "explicit_same_actors_premise_excludes_human_fathers",
+      "kind": "named_obligation_mapping",
+      "note": "Compare semantic scope; not general translation equivalence."
+    },
+    {
+      "lean_module": "Genesis/IdentityResolution.lean",
+      "lean": "both_scout_truth_and_continuity_need_no_hybrid_premise",
+      "hol_theory": "Genesis6_Identity.thy",
+      "hol": "both_scout_truth_and_continuity_need_no_hybrid_premise",
+      "kind": "named_obligation_mapping",
+      "note": "Compare semantic scope; not general translation equivalence."
+    },
+    {
+      "lean_module": "Genesis/IdentityResolution.lean",
+      "lean": "negative_controls",
+      "hol_theory": "Genesis6_Identity.thy",
+      "hol": "genesis_negative_controls",
+      "kind": "named_obligation_mapping",
+      "note": "Compare semantic scope; not general translation equivalence."
+    },
+    {
+      "lean_module": "SatanDevilAngelJudgment.lean",
+      "lean": "surviving_readings",
+      "hol_theory": "Angel_Judgment.thy",
+      "hol": "surviving_readings",
+      "kind": "named_obligation_mapping",
+      "note": "Compare semantic scope; not general translation equivalence."
+    },
+    {
+      "lean_module": "SatanDevilAngelJudgment.lean",
+      "lean": "genesis_identity_not_entailed",
+      "hol_theory": "Angel_Judgment.thy",
+      "hol": "genesis_identity_not_entailed",
+      "kind": "named_obligation_mapping",
+      "note": "Compare semantic scope; not general translation equivalence."
+    },
+    {
+      "lean_module": "SatanDevilAngelJudgment.lean",
+      "lean": "human_not_necessarily_korah",
+      "hol_theory": "Angel_Judgment.thy",
+      "hol": "human_not_necessarily_korah",
+      "kind": "named_obligation_mapping",
+      "note": "Compare semantic scope; not general translation equivalence."
+    },
+    {
+      "lean_module": "SatanDevilAngelJudgment.lean",
+      "lean": "strict_chronology_excludes_korah",
+      "hol_theory": "Angel_Judgment.thy",
+      "hol": "strict_chronology_excludes_korah",
+      "kind": "named_obligation_mapping",
+      "note": "Compare semantic scope; not general translation equivalence."
+    },
+    {
+      "lean_module": "SatanDevilAngelJudgment.lean",
+      "lean": "roaming_same_group_incompatible",
+      "hol_theory": "Angel_Judgment.thy",
+      "hol": "roaming_same_group_incompatible",
+      "kind": "named_obligation_mapping",
+      "note": "Compare semantic scope; not general translation equivalence."
+    },
+    {
+      "lean_module": "SatanDevilAngelJudgment.lean",
+      "lean": "different_group_not_excluded",
+      "hol_theory": "Angel_Judgment.thy",
+      "hol": "different_group_not_excluded",
+      "kind": "named_obligation_mapping",
+      "note": "Compare semantic scope; not general translation equivalence."
+    },
+    {
+      "lean_module": "SatanDevilAngelJudgment.lean",
+      "lean": "no_korah_and_genesis_identity",
+      "hol_theory": "Angel_Judgment.thy",
+      "hol": "no_korah_and_genesis_identity",
+      "kind": "named_obligation_mapping",
+      "note": "Compare semantic scope; not general translation equivalence."
+    },
+    {
+      "lean_module": "SatanDevilAngelJudgment.lean",
+      "lean": "universal_death_syllogism",
+      "hol_theory": "Angel_Judgment.thy",
+      "hol": "universal_death_syllogism",
+      "kind": "named_obligation_mapping",
+      "note": "Compare semantic scope; not general translation equivalence."
+    },
+    {
+      "lean_module": "SatanDevilAngelJudgment.lean",
+      "lean": "scope_countermodel",
+      "hol_theory": "Angel_Judgment.thy",
+      "hol": "scope_countermodel",
+      "kind": "named_obligation_mapping",
+      "note": "Compare semantic scope; not general translation equivalence."
+    },
+    {
+      "lean_module": "SatanDevilAngelJudgment.lean",
+      "lean": "adversary_not_ontological_kind",
+      "hol_theory": "Angel_Judgment.thy",
+      "hol": "adversary_not_ontological_kind",
+      "kind": "named_obligation_mapping",
+      "note": "Compare semantic scope; not general translation equivalence."
+    },
+    {
+      "lean_module": "SatanDevilAngelJudgment.lean",
+      "lean": "diabolos_can_be_human",
+      "hol_theory": "Angel_Judgment.thy",
+      "hol": "diabolos_can_be_human",
+      "kind": "named_obligation_mapping",
+      "note": "Compare semantic scope; not general translation equivalence."
+    },
+    {
+      "lean_module": "SatanDevilAngelJudgment.lean",
+      "lean": "common_effect_nonidentity",
+      "hol_theory": "Angel_Judgment.thy",
+      "hol": "common_effect_nonidentity",
+      "kind": "named_obligation_mapping",
+      "note": "Compare semantic scope; not general translation equivalence."
+    },
+    {
+      "lean_module": "SatanDevilAngelJudgment.lean",
+      "lean": "own_desire_does_not_exclude_external_occasion",
+      "hol_theory": "Angel_Judgment.thy",
+      "hol": "own_desire_does_not_exclude_external_occasion",
+      "kind": "named_obligation_mapping",
+      "note": "Compare semantic scope; not general translation equivalence."
+    },
+    {
+      "lean_module": "AngelNatureClosure.lean",
+      "lean": "independent_evidence_permits_both_origins",
+      "hol_theory": "Nature_Sonship.thy",
+      "hol": "independent_evidence_permits_both_origins",
+      "kind": "named_obligation_mapping",
+      "note": "Compare semantic scope; not general translation equivalence."
+    },
+    {
+      "lean_module": "AngelNatureClosure.lean",
+      "lean": "timeless_impeccability_not_derived",
+      "hol_theory": "Nature_Sonship.thy",
+      "hol": "timeless_impeccability_not_derived",
+      "kind": "named_obligation_mapping",
+      "note": "Compare semantic scope; not general translation equivalence."
+    },
+    {
+      "lean_module": "AngelNatureClosure.lean",
+      "lean": "added_timeless_no_sin_excludes_heavenly_offender",
+      "hol_theory": "Nature_Sonship.thy",
+      "hol": "added_timeless_no_sin_excludes_heavenly_offender",
+      "kind": "named_obligation_mapping",
+      "note": "Compare semantic scope; not general translation equivalence."
+    },
+    {
+      "lean_module": "AngelNatureClosure.lean",
+      "lean": "actual_obedience_not_modal_necessity",
+      "hol_theory": "Nature_Sonship.thy",
+      "hol": "actual_obedience_not_modal_necessity",
+      "kind": "named_obligation_mapping",
+      "note": "Compare semantic scope; not general translation equivalence."
+    },
+    {
+      "lean_module": "AngelNatureClosure.lean",
+      "lean": "debt_law_plus_deathlessness_not_enough",
+      "hol_theory": "Nature_Sonship.thy",
+      "hol": "debt_law_plus_deathlessness_not_enough",
+      "kind": "named_obligation_mapping",
+      "note": "Compare semantic scope; not general translation equivalence."
+    },
+    {
+      "lean_module": "AngelNatureClosure.lean",
+      "lean": "stronger_execution_bridge_fails_in_countermodel",
+      "hol_theory": "Nature_Sonship.thy",
+      "hol": "stronger_execution_bridge_fails_in_countermodel",
+      "kind": "named_obligation_mapping",
+      "note": "Compare semantic scope; not general translation equivalence."
+    },
+    {
+      "lean_module": "AngelNatureClosure.lean",
+      "lean": "true_modal_exclusion",
+      "hol_theory": "Nature_Sonship.thy",
+      "hol": "true_modal_exclusion",
+      "kind": "named_obligation_mapping",
+      "note": "Compare semantic scope; not general translation equivalence."
+    },
+    {
+      "lean_module": "AngelNatureClosure.lean",
+      "lean": "equality_in_two_respects_not_total_identity",
+      "hol_theory": "Nature_Sonship.thy",
+      "hol": "equality_in_two_respects_not_total_identity",
+      "kind": "named_obligation_mapping",
+      "note": "Compare semantic scope; not general translation equivalence."
+    },
+    {
+      "lean_module": "AngelNatureClosure.lean",
+      "lean": "transfer_with_explicit_bridge",
+      "hol_theory": "Nature_Sonship.thy",
+      "hol": "transfer_with_explicit_bridge",
+      "kind": "named_obligation_mapping",
+      "note": "Compare semantic scope; not general translation equivalence."
+    },
+    {
+      "lean_module": "AngelNatureClosure.lean",
+      "lean": "participation_not_total_identity",
+      "hol_theory": "Nature_Sonship.thy",
+      "hol": "participation_not_total_identity",
+      "kind": "named_obligation_mapping",
+      "note": "Compare semantic scope; not general translation equivalence."
+    },
+    {
+      "lean_module": "AngelNatureClosure.lean",
+      "lean": "conditional_not_existential",
+      "hol_theory": "Nature_Sonship.thy",
+      "hol": "conditional_not_existential",
+      "kind": "named_obligation_mapping",
+      "note": "Compare semantic scope; not general translation equivalence."
+    },
+    {
+      "lean_module": "AngelNatureClosure.lean",
+      "lean": "chosen_not_requires_sinful_complement",
+      "hol_theory": "Nature_Sonship.thy",
+      "hol": "chosen_not_requires_sinful_complement",
+      "kind": "named_obligation_mapping",
+      "note": "Compare semantic scope; not general translation equivalence."
+    },
+    {
+      "lean_module": "AngelNatureClosure.lean",
+      "lean": "no_forced_identity_bridge",
+      "hol_theory": "Nature_Sonship.thy",
+      "hol": "no_forced_identity_bridge",
+      "kind": "named_obligation_mapping",
+      "note": "Compare semantic scope; not general translation equivalence."
+    },
+    {
+      "lean_module": "AngelNatureClosure.lean",
+      "lean": "supplying_heavenly_identity_to_jude_is_decisive",
+      "hol_theory": "Nature_Sonship.thy",
+      "hol": "supplying_heavenly_identity_to_jude_is_decisive",
+      "kind": "named_obligation_mapping",
+      "note": "Compare semantic scope; not general translation equivalence."
+    },
+    {
+      "lean_module": "AngelNatureClosure.lean",
+      "lean": "ps82_celestial_bridge_has_consequences",
+      "hol_theory": "Nature_Sonship.thy",
+      "hol": "ps82_celestial_bridge_has_consequences",
+      "kind": "named_obligation_mapping",
+      "note": "Compare semantic scope; not general translation equivalence."
+    },
+    {
+      "lean_module": "AngelNatureClosure.lean",
+      "lean": "genesis_timeless_marriage_bridge_conditional",
+      "hol_theory": "Nature_Sonship.thy",
+      "hol": "genesis_timeless_marriage_bridge_conditional",
+      "kind": "named_obligation_mapping",
+      "note": "Compare semantic scope; not general translation equivalence."
+    },
+    {
+      "lean_module": "SonshipGenesis6Candidate.lean",
+      "lean": "candidate_passes",
+      "hol_theory": "Nature_Sonship.thy",
+      "hol": "candidate_passes",
+      "kind": "named_obligation_mapping",
+      "note": "Compare semantic scope; not general translation equivalence."
+    },
+    {
+      "lean_module": "SonshipGenesis6Candidate.lean",
+      "lean": "sonship_before_perfection",
+      "hol_theory": "Nature_Sonship.thy",
+      "hol": "sonship_before_perfection",
+      "kind": "named_obligation_mapping",
+      "note": "Compare semantic scope; not general translation equivalence."
+    },
+    {
+      "lean_module": "SonshipGenesis6Candidate.lean",
+      "lean": "disobedient_covenant_son",
+      "hol_theory": "Nature_Sonship.thy",
+      "hol": "disobedient_covenant_son",
+      "kind": "named_obligation_mapping",
+      "note": "Compare semantic scope; not general translation equivalence."
+    },
+    {
+      "lean_module": "SonshipGenesis6Candidate.lean",
+      "lean": "christ_sonship_preserved",
+      "hol_theory": "Nature_Sonship.thy",
+      "hol": "christ_sonship_preserved",
+      "kind": "named_obligation_mapping",
+      "note": "Compare semantic scope; not general translation equivalence."
+    },
+    {
+      "lean_module": "SonshipGenesis6Candidate.lean",
+      "lean": "sonship_not_species",
+      "hol_theory": "Nature_Sonship.thy",
+      "hol": "sonship_not_species",
+      "kind": "named_obligation_mapping",
+      "note": "Compare semantic scope; not general translation equivalence."
+    },
+    {
+      "lean_module": "SonshipGenesis6Candidate.lean",
+      "lean": "resurrection_not_change_of_origin",
+      "hol_theory": "Nature_Sonship.thy",
+      "hol": "resurrection_not_change_of_origin",
+      "kind": "named_obligation_mapping",
+      "note": "Compare semantic scope; not general translation equivalence."
+    },
+    {
+      "lean_module": "SonshipGenesis6Candidate.lean",
+      "lean": "no_pedigree_required",
+      "hol_theory": "Nature_Sonship.thy",
+      "hol": "no_pedigree_required",
+      "kind": "named_obligation_mapping",
+      "note": "Compare semantic scope; not general translation equivalence."
+    },
+    {
+      "lean_module": "SonshipGenesis6Candidate.lean",
+      "lean": "optional_identity_not_presupposed",
+      "hol_theory": "Nature_Sonship.thy",
+      "hol": "optional_identity_not_presupposed",
+      "kind": "named_obligation_mapping",
+      "note": "Compare semantic scope; not general translation equivalence."
+    },
+    {
+      "lean_module": "SonshipGenesis6Candidate.lean",
+      "lean": "no_completed_heavenly_marriage",
+      "hol_theory": "Nature_Sonship.thy",
+      "hol": "no_completed_heavenly_marriage",
+      "kind": "named_obligation_mapping",
+      "note": "Compare semantic scope; not general translation equivalence."
+    },
+    {
+      "lean_module": "SonshipGenesis6Candidate.lean",
+      "lean": "no_completed_heavenly_sin",
+      "hol_theory": "Nature_Sonship.thy",
+      "hol": "no_completed_heavenly_sin",
+      "kind": "named_obligation_mapping",
+      "note": "Compare semantic scope; not general translation equivalence."
+    },
+    {
+      "lean_module": "SonshipGenesis6Candidate.lean",
+      "lean": "genesis_human_resolution",
+      "hol_theory": "Nature_Sonship.thy",
+      "hol": "genesis_human_resolution",
+      "kind": "named_obligation_mapping",
+      "note": "Compare semantic scope; not general translation equivalence."
+    },
+    {
+      "lean_module": "SonshipGenesis6Candidate.lean",
+      "lean": "judged_messenger_resolution",
+      "hol_theory": "Nature_Sonship.thy",
+      "hol": "judged_messenger_resolution",
+      "kind": "named_obligation_mapping",
+      "note": "Compare semantic scope; not general translation equivalence."
+    },
+    {
+      "lean_module": "CanonicalSpine.lean",
+      "lean": "constructive_history_exists",
+      "hol_theory": "Canonical_Spine.thy",
+      "hol": "constructive_history_exists",
+      "kind": "named_obligation_mapping",
+      "note": "Compare semantic scope; not general translation equivalence."
+    },
+    {
+      "lean_module": "CanonicalSpine.lean",
+      "lean": "promises_converge",
+      "hol_theory": "Canonical_Spine.thy",
+      "hol": "promises_converge",
+      "kind": "named_obligation_mapping",
+      "note": "Compare semantic scope; not general translation equivalence."
+    },
+    {
+      "lean_module": "CanonicalSpine.lean",
+      "lean": "covenant_inheritance_and_life",
+      "hol_theory": "Canonical_Spine.thy",
+      "hol": "covenant_inheritance_and_life",
+      "kind": "named_obligation_mapping",
+      "note": "Compare semantic scope; not general translation equivalence."
+    },
+    {
+      "lean_module": "CanonicalSpine.lean",
+      "lean": "deceased_personal_receipt_requires_return_to_life",
+      "hol_theory": "Canonical_Spine.thy",
+      "hol": "deceased_personal_receipt_requires_return_to_life",
+      "kind": "named_obligation_mapping",
+      "note": "Compare semantic scope; not general translation equivalence."
+    },
+    {
+      "lean_module": "CanonicalSpine.lean",
+      "lean": "present_heirship_not_receipt",
+      "hol_theory": "Canonical_Spine.thy",
+      "hol": "present_heirship_not_receipt",
+      "kind": "named_obligation_mapping",
+      "note": "Compare semantic scope; not general translation equivalence."
+    },
+    {
+      "lean_module": "CanonicalSpine.lean",
+      "lean": "resurrection_not_universal_immortality",
+      "hol_theory": "Canonical_Spine.thy",
+      "hol": "resurrection_not_universal_immortality",
+      "kind": "named_obligation_mapping",
+      "note": "Compare semantic scope; not general translation equivalence."
+    },
+    {
+      "lean_module": "CanonicalSpine.lean",
+      "lean": "personal_immortality_not_realm_deathlessness",
+      "hol_theory": "Canonical_Spine.thy",
+      "hol": "personal_immortality_not_realm_deathlessness",
+      "kind": "named_obligation_mapping",
+      "note": "Compare semantic scope; not general translation equivalence."
+    },
+    {
+      "lean_module": "CanonicalSpine.lean",
+      "lean": "completed_realm_no_mortal",
+      "hol_theory": "Canonical_Spine.thy",
+      "hol": "completed_realm_no_mortal",
+      "kind": "named_obligation_mapping",
+      "note": "Compare semantic scope; not general translation equivalence."
+    },
+    {
+      "lean_module": "CanonicalSpine.lean",
+      "lean": "sonship_and_completion_distinct",
+      "hol_theory": "Canonical_Spine.thy",
+      "hol": "sonship_and_completion_distinct",
+      "kind": "named_obligation_mapping",
+      "note": "Compare semantic scope; not general translation equivalence."
+    },
+    {
+      "lean_module": "CanonicalSpine.lean",
+      "lean": "marriage_excludes_heavenly_if_completed",
+      "hol_theory": "Canonical_Spine.thy",
+      "hol": "marriage_excludes_heavenly_if_completed",
+      "kind": "named_obligation_mapping",
+      "note": "Compare semantic scope; not general translation equivalence."
+    },
+    {
+      "lean_module": "CanonicalSpine.lean",
+      "lean": "sin_excludes_heavenly_if_completed",
+      "hol_theory": "Canonical_Spine.thy",
+      "hol": "sin_excludes_heavenly_if_completed",
+      "kind": "named_obligation_mapping",
+      "note": "Compare semantic scope; not general translation equivalence."
+    },
+    {
+      "lean_module": "CanonicalSpine.lean",
+      "lean": "graph_integrity",
+      "hol_theory": "Canonical_Spine.thy",
+      "hol": "graph_integrity",
+      "kind": "named_obligation_mapping",
+      "note": "Compare semantic scope; not general translation equivalence."
+    },
+    {
+      "lean_module": "SharedSeedbed.lean",
+      "lean": "nonempty_for_every_bridge_choice",
+      "hol_theory": "Shared_Seedbed.thy",
+      "hol": "human_witness_accepts_all_b",
+      "kind": "named_obligation_mapping",
+      "note": "Compare semantic scope; not general translation equivalence."
+    },
+    {
+      "lean_module": "SharedSeedbed.lean",
+      "lean": "full_bridges_exclude_heavenly_fathers_and_judged",
+      "hol_theory": "Shared_Seedbed.thy",
+      "hol": "full_excludes_heavenly",
+      "kind": "named_obligation_mapping",
+      "note": "Compare semantic scope; not general translation equivalence."
+    },
+    {
+      "lean_module": "SharedSeedbed.lean",
+      "lean": "prior_state_still_possible_without_historical_bridge",
+      "hol_theory": "Shared_Seedbed.thy",
+      "hol": "prior_state_allowed",
+      "kind": "named_obligation_mapping",
+      "note": "Compare semantic scope; not general translation equivalence."
+    },
+    {
+      "lean_module": "SharedSeedbed.lean",
+      "lean": "historical_alone_does_not_exclude_marriage_or_sin",
+      "hol_theory": "Shared_Seedbed.thy",
+      "hol": "historical_alone_does_not_exclude_marriage_or_sin",
+      "kind": "named_obligation_mapping",
+      "note": "Compare semantic scope; not general translation equivalence."
+    },
+    {
+      "lean_module": "SharedSeedbed.lean",
+      "lean": "nonmarriage_does_not_prove_nonsin",
+      "hol_theory": "Shared_Seedbed.thy",
+      "hol": "no_marriage_not_no_sin",
+      "kind": "named_obligation_mapping",
+      "note": "Compare semantic scope; not general translation equivalence."
+    },
+    {
+      "lean_module": "SharedSeedbed.lean",
+      "lean": "nonsin_does_not_prove_nonmarriage",
+      "hol_theory": "Shared_Seedbed.thy",
+      "hol": "no_sin_not_no_marriage",
+      "kind": "named_obligation_mapping",
+      "note": "Compare semantic scope; not general translation equivalence."
+    },
+    {
+      "lean_module": "SharedSeedbed.lean",
+      "lean": "all_three_bridges_accept_human_witness",
+      "hol_theory": "Shared_Seedbed.thy",
+      "hol": "all_three_bridges_accept_human_witness",
+      "kind": "named_obligation_mapping",
+      "note": "Compare semantic scope; not general translation equivalence."
+    },
+    {
+      "lean_module": "SharedSeedbed.lean",
+      "lean": "father_not_heavenly",
+      "hol_theory": "Shared_Seedbed.thy",
+      "hol": "marriage_exclusion",
+      "kind": "named_obligation_mapping",
+      "note": "Compare semantic scope; not general translation equivalence."
+    },
+    {
+      "lean_module": "SharedSeedbed.lean",
+      "lean": "judged_not_heavenly",
+      "hol_theory": "Shared_Seedbed.thy",
+      "hol": "sin_exclusion",
+      "kind": "named_obligation_mapping",
+      "note": "Compare semantic scope; not general translation equivalence."
+    },
+    {
+      "lean_module": "SharedSeedbed.lean",
+      "lean": "sonship_not_completion",
+      "hol_theory": "Shared_Seedbed.thy",
+      "hol": "sonship_not_completion",
+      "kind": "named_obligation_mapping",
+      "note": "Compare semantic scope; not general translation equivalence."
+    },
+    {
+      "lean_module": "SharedSeedbed.lean",
+      "lean": "witness_specific_terah_offsets",
+      "hol_theory": "Shared_Seedbed.thy",
+      "hol": "typed_witness_offsets",
+      "kind": "named_obligation_mapping",
+      "note": "Compare semantic scope; not general translation equivalence."
+    },
+    {
+      "lean_module": "SharedSeedbed.lean",
+      "lean": "distinct_edition_offsets",
+      "hol_theory": "Shared_Seedbed.thy",
+      "hol": "witness_offsets_differ",
+      "kind": "named_obligation_mapping",
+      "note": "Compare semantic scope; not general translation equivalence."
+    },
+    {
+      "lean_module": "SharedSeedbed.lean",
+      "lean": "named_positions_under_wlc_count",
+      "hol_theory": "Shared_Seedbed.thy",
+      "hol": "wlc_count_under_rule",
+      "kind": "named_obligation_mapping",
+      "note": "Compare semantic scope; not general translation equivalence."
+    },
+    {
+      "lean_module": "SharedSeedbed.lean",
+      "lean": "exact_endpoint_implies_named_birth_age",
+      "hol_theory": "Shared_Seedbed.thy",
+      "hol": "exact_endpoint_only",
+      "kind": "named_obligation_mapping",
+      "note": "Compare semantic scope; not general translation equivalence."
+    },
+    {
+      "lean_module": "SharedSeedbed.lean",
+      "lean": "grant_without_receipt_is_compatible",
+      "hol_theory": "Shared_Seedbed.thy",
+      "hol": "grant_without_receipt_is_compatible",
+      "kind": "named_obligation_mapping",
+      "note": "Compare semantic scope; not general translation equivalence."
+    },
+    {
+      "lean_module": "CorrespondenceClosure.lean",
+      "lean": "no_empty_model_set",
+      "hol_theory": "Correspondence_Closure.thy",
+      "hol": "no_empty_model_set",
+      "kind": "named_obligation_mapping",
+      "note": "Compare semantic scope; not general translation equivalence."
+    },
+    {
+      "lean_module": "CorrespondenceClosure.lean",
+      "lean": "father_exact_minimal_bridge",
+      "hol_theory": "Correspondence_Closure.thy",
+      "hol": "father_exact_minimal_bridge",
+      "kind": "named_obligation_mapping",
+      "note": "Compare semantic scope; not general translation equivalence."
+    },
+    {
+      "lean_module": "CorrespondenceClosure.lean",
+      "lean": "judged_exact_minimal_bridge",
+      "hol_theory": "Correspondence_Closure.thy",
+      "hol": "judged_exact_minimal_bridge",
+      "kind": "named_obligation_mapping",
+      "note": "Compare semantic scope; not general translation equivalence."
+    },
+    {
+      "lean_module": "CorrespondenceClosure.lean",
+      "lean": "both_exact_minimal_bridge",
+      "hol_theory": "Correspondence_Closure.thy",
+      "hol": "both_exact_minimal_bridge",
+      "kind": "named_obligation_mapping",
+      "note": "Compare semantic scope; not general translation equivalence."
+    },
+    {
+      "lean_module": "CorrespondenceClosure.lean",
+      "lean": "optional_identity_makes_one_exclusion_propagate",
+      "hol_theory": "Correspondence_Closure.thy",
+      "hol": "optional_identity_makes_one_exclusion_propagate",
+      "kind": "named_obligation_mapping",
+      "note": "Compare semantic scope; not general translation equivalence."
+    },
+    {
+      "lean_module": "CorrespondenceClosure.lean",
+      "lean": "historical_bridge_necessary_even_with_identity",
+      "hol_theory": "Correspondence_Closure.thy",
+      "hol": "historical_bridge_necessary_even_with_identity",
+      "kind": "named_obligation_mapping",
+      "note": "Compare semantic scope; not general translation equivalence."
+    },
+    {
+      "lean_module": "CorrespondenceClosure.lean",
+      "lean": "promised_dead_heir_must_be_restored",
+      "hol_theory": "Correspondence_Closure.thy",
+      "hol": "promised_dead_heir_must_be_restored",
+      "kind": "named_obligation_mapping",
+      "note": "Compare semantic scope; not general translation equivalence."
+    },
+    {
+      "lean_module": "CorrespondenceClosure.lean",
+      "lean": "deceased_members_heirs_and_raised",
+      "hol_theory": "Correspondence_Closure.thy",
+      "hol": "deceased_members_heirs_and_raised",
+      "kind": "named_obligation_mapping",
+      "note": "Compare semantic scope; not general translation equivalence."
+    },
+    {
+      "lean_module": "CorrespondenceClosure.lean",
+      "lean": "inheritance_not_entitled_by_bare_sonship",
+      "hol_theory": "Correspondence_Closure.thy",
+      "hol": "inheritance_not_entitled_by_bare_sonship",
+      "kind": "named_obligation_mapping",
+      "note": "Compare semantic scope; not general translation equivalence."
+    },
+    {
+      "lean_module": "CorrespondenceClosure.lean",
+      "lean": "historical_fulfilment_not_final_personal_receipt",
+      "hol_theory": "Correspondence_Closure.thy",
+      "hol": "historical_fulfilment_not_final_personal_receipt",
+      "kind": "named_obligation_mapping",
+      "note": "Compare semantic scope; not general translation equivalence."
+    },
+    {
+      "lean_module": "CorrespondenceClosure.lean",
+      "lean": "deathlessness_plus_executed_penalty_excludes_sin",
+      "hol_theory": "Correspondence_Closure.thy",
+      "hol": "deathlessness_plus_executed_penalty_excludes_sin",
+      "kind": "named_obligation_mapping",
+      "note": "Compare semantic scope; not general translation equivalence."
+    },
+    {
+      "lean_module": "CorrespondenceClosure.lean",
+      "lean": "exact_signature",
+      "hol_theory": "Correspondence_Closure.thy",
+      "hol": "exact_signature",
+      "kind": "named_obligation_mapping",
+      "note": "Compare semantic scope; not general translation equivalence."
+    },
+    {
+      "lean_module": "CorrespondenceClosure.lean",
+      "lean": "exact_counts",
+      "hol_theory": "Correspondence_Closure.thy",
+      "hol": "exact_counts",
+      "kind": "named_obligation_mapping",
+      "note": "Compare semantic scope; not general translation equivalence."
+    },
+    {
+      "lean_module": "JointModels.lean",
+      "lean": "joint_human_model",
+      "hol_theory": "Joint_Models.thy",
+      "hol": "joint_human_model",
+      "kind": "named_obligation_mapping",
+      "note": "Compare semantic scope; not general translation equivalence."
+    },
+    {
+      "lean_module": "JointModels.lean",
+      "lean": "joint_heavenly_model",
+      "hol_theory": "Joint_Models.thy",
+      "hol": "joint_heavenly_model",
+      "kind": "named_obligation_mapping",
+      "note": "Compare semantic scope; not general translation equivalence."
+    },
+    {
+      "lean_module": "JointModels.lean",
+      "lean": "identity_bridge_rejects_mismatch",
+      "hol_theory": "Joint_Models.thy",
+      "hol": "identity_bridge_rejects_mismatch",
+      "kind": "named_obligation_mapping",
+      "note": "Compare semantic scope; not general translation equivalence."
+    },
+    {
+      "lean_module": "JointModels.lean",
+      "lean": "joint_identity_still_underdetermined",
+      "hol_theory": "Joint_Models.thy",
+      "hol": "joint_identity_still_underdetermined",
+      "kind": "named_obligation_mapping",
+      "note": "Compare semantic scope; not general translation equivalence."
+    }
+  ],
+  "source_guard_count": 90,
+  "source_projection_count": 70,
+  "finite_bridge_combinations": 256,
+  "compatible": 80,
+  "limits": [
+    "Named pairs are an explicit mapping, not a machine-checked equivalence of arbitrary definitions.",
+    "Identical source projections are not independent textual witnesses.",
+    "No textual authority assigned to model assumptions.",
+    "No new translation approval."
+  ]
+}
