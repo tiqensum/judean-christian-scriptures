@@ -1,1 +1,31 @@
-# judean-christian-scriptures
+# Judean Christian Scriptures (JCS)
+
+An independent Tiqen open-source project investigating the Hebrew and Aramaic Scriptures first, then the Greek Scriptures, from a historically Jewish starting point: **What if Jesus of Nazareth is the promised Messiah of Israel?**
+
+This is an inquiry, not a creed or a conclusion. No religious institution, denomination, established theology, commentator, or later doctrinal tradition governs translation. No endorsement is claimed.
+
+## Current state — v0.1 bootstrap
+- Complete Genesis source: 50 chapters, 1,533 verses, Westminster Leningrad Codex via Open Scriptures Hebrew Bible (OSHB).
+- Original source bytes and morphology preserved; Git blob and SHA-256 checks verified.
+- Genesis 1:1–31: preliminary English candidates, verse-level source anchors, and selected ambiguity records. No verse is human approved.
+- A SILO-inspired evidence-governance adapter implements an inspectable model → probe → repair → verify loop. It is a project-specific implementation, not a release of the SILO core.
+- No full manuscript collation, word-to-English alignment, external linguistic review, or doctrinal conclusions have been completed.
+
+## Run (Python 3.10+, standard library only)
+
+    python3 tools/jcs.py ingest
+    python3 tools/jcs.py validate
+    python3 -m unittest discover -s tests -v
+    python3 tools/jcs.py render
+    python3 tools/jcs.py release-check
+
+The last command intentionally fails until human review and independent source/variant verification have been recorded. Open `genesis-pilot.html` in a browser for the chapter-one draft and Hebrew word analyses.
+
+## Repository workflow
+- `main`: governance, pinned sources, validated infrastructure and explicitly unapproved pilot checkpoints.
+- `agnostic`: proposed working branch for draft translation and investigation. No theological branches or orthodoxy tests.
+- Propose changes by pull request with verse-level evidence records. A green automated test is not a scholarly approval.
+- Read [CHARTER.md](CHARTER.md), [GOVERNANCE.md](GOVERNANCE.md), [CONTRIBUTING.md](CONTRIBUTING.md), and [sources/registry.json](sources/registry.json).
+
+## Licensing
+Software: MIT. Original translation, documentation and original evidence notes: CC BY 4.0. Third-party data remains separately licensed. Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb. The underlying WLC text is public domain; OSHB annotations are CC BY 4.0. See `sources/oshb/LICENSE.md` for original terms.

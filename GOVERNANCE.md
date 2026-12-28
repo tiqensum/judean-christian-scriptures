@@ -1,0 +1,18 @@
+# Evidence governance
+
+## SILO application boundary
+This adapter applies the project-specific model → probe → repair → verify loop to translation hypotheses. It is not the SILO production runtime or an assertion of formal verification.
+
+- MODEL: capture the proposed reading, pinned source blob, verse and source token identifiers, and competing readings.
+- PROBE: choose discriminating tests (morphology, syntax, parallel usage, contrastive sense, textual witness).
+- REPAIR: revise candidate wording if the test undermines it. Do not overwrite the competing hypothesis or hide the reason.
+- VERIFY: require fresh source-level evidence, a completed variant review, independent human linguistic review, and specific approval for the exact candidate revision. If any condition is absent, remain draft or blocked.
+
+## Evidence rules
+A source anchor says exactly where the Hebrew is. It does not establish that a semantic claim has been confirmed. Morphological labels are unverified annotations; models, repeated quotations and summaries are not independent witnesses. Distinguish an ancient primary witness, digital transcription, derived annotation and interpretation. Independence and coverage must be assessed by reviewers.
+
+## State transitions
+Draft → linguistic_review → variant_review → approved. Disputed readings can remain unresolved. A revision after approval invalidates review receipts for that candidate. Reports cannot promote themselves. This bootstrap includes a mechanical gate and schema, not a cryptographic identity system or access-controlled workflow. Human review receipts are administrative records and must be verified externally before publication.
+
+## Release gate
+Validate coverage and exact source identity; require an approved record for every verse in declared release scope, independent human review, explicit variant-review completion including witnesses and reasoning, and an approval bound to the candidate hash. A machine gate passing is necessary, not sufficient. The entire pilot remains open to correction.

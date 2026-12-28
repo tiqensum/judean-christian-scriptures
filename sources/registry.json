@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "sources": [
+    {
+      "id": "oshb-genesis",
+      "repository": "https://github.com/openscriptures/morphhb",
+      "upstream_path": "wlc/Gen.xml",
+      "local_path": "sources/oshb/Gen.xml",
+      "edition": "Westminster Leningrad Codex (OSHB morphology)",
+      "retrieved": "2026-12-28",
+      "git_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "sha256": "0526e5c9a5fb4d907847645f954ed3d1268fa69decbd872056cedd2668d86449",
+      "text_license": "Public Domain",
+      "annotation_license": "CC BY 4.0",
+      "attribution": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb",
+      "license_path": "sources/oshb/LICENSE.md",
+      "license_git_blob_sha1": "906e051438bf66ef6f2f7f36110504cba2b6867f",
+      "role": "digital transcription and derived annotation; no claim of collated manuscript consensus"
+    }
+  ]
+}

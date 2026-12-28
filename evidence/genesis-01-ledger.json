@@ -1,0 +1,1562 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "verse": "Gen.1.1",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01xeN",
+        "01Nvk",
+        "01TyA",
+        "01vuQ",
+        "01TSc",
+        "01k5P",
+        "01nPh"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "9de37d0c9804d97f465de38de99acfbc3cff0e2b70d54f13386ef22c6511b6fa",
+      "candidate": "At the beginning God created the heavens and the earth.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Clause structure is contested: independent main clause versus temporal construction introducing the following clauses; compare the full syntax of 1:1–3. Heavens/sky and earth/land are context dependent.",
+        "alternatives": [
+          "When God began to create the heavens and the earth",
+          "In the beginning God created the heavens and the earth"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.1.2",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01LN3",
+        "01Qzf",
+        "01aPd",
+        "01eYX",
+        "01C5U",
+        "01qNN",
+        "01EVS",
+        "01PB6",
+        "0137c",
+        "01x9c",
+        "01yNB",
+        "0129t",
+        "01KZG",
+        "01TZE"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "e47837eb7be1ada0e8dd2d86406c546c9082f40d44ac7d2e727d45c64db6f247",
+      "candidate": "Now the earth was waste and emptiness, and darkness was over the surface of the deep, and the spirit of God was hovering over the surface of the waters.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Ruach permits wind, breath or spirit in context; the construct relation of God must be evaluated. Waste and emptiness preserve the paired expression provisionally; no cosmological doctrine is inferred.",
+        "alternatives": [
+          "a wind of God was hovering",
+          "a mighty wind was sweeping"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.1.3",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01thY",
+        "01JM7",
+        "01fpo",
+        "01W26",
+        "01yw4",
+        "01jbg"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "e483a794d602ace015ba1c72776aa0943360330687bbf599184c5f2653ffb359",
+      "candidate": "And God said, ‘Let light be,’ and light came to be.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Jussive and subsequent narrative verb; distinguish command from event.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.1.4",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01USR",
+        "01v6U",
+        "015SS",
+        "01GzE",
+        "01qCU",
+        "01g2y",
+        "01jQb",
+        "01794",
+        "01CsU",
+        "01XR4",
+        "01KvS",
+        "01dBc"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "4e0f373719a0509250fd257f10be6b4095c470973109b51484c9f0bd8a12c7c4",
+      "candidate": "And God saw the light, that it was good; and God separated the light from the darkness.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Retain the repeated subject and distinction.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.1.5",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01nAB",
+        "01kfX",
+        "01Wkf",
+        "01wrL",
+        "013TL",
+        "01LeN",
+        "01sMn",
+        "01Y3z",
+        "01NQN",
+        "01uLf",
+        "01kA7",
+        "013TS",
+        "01NFp"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "00ca079ca11aad133b646dc9df4d97af5674d7fd417386e8a25b073330b06a7f",
+      "candidate": "And God called the light Day, and the darkness he called Night. And there was evening and there was morning: one day.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "The cardinal one is not silently replaced by the ordinal first.",
+        "alternatives": [
+          "day one"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.1.6",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "017am",
+        "01hh7",
+        "01BsK",
+        "01fsu",
+        "018M6",
+        "01wM5",
+        "01qty",
+        "015gQ",
+        "01Xw6",
+        "01eHJ",
+        "01H6L"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "fe5d5c81552981d0f3b7fce41a64d6b09d544a2e09a7bfd0650c0f41ef58ddf6",
+      "candidate": "And God said, ‘Let there be an expanse in the midst of the waters, and let it separate waters from waters.’",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Raqia requires a physical-world and usage study; expanse is provisional and does not decide the structure's physical nature.",
+        "alternatives": [
+          "vault",
+          "spread-out structure"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.1.7",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01bmv",
+        "01FV9",
+        "01Xm1",
+        "01UE6",
+        "01goK",
+        "01CyH",
+        "01A4a",
+        "015Pr",
+        "01L4k",
+        "01Mnv",
+        "01mwU",
+        "01tKT",
+        "01NRT",
+        "01sRU",
+        "01Wxq",
+        "019qY",
+        "01n5f"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "2562d349b3ea390b2f042762536ea0930f5a209416edc565393db569155e7ddd",
+      "candidate": "And God made the expanse, and separated the waters beneath the expanse from the waters above the expanse; and it was so.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Preserve the contrast above/beneath.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.1.8",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01YUq",
+        "01fQr",
+        "01L7t",
+        "01A74",
+        "01dNE",
+        "01xdF",
+        "01AYg",
+        "01Ls9",
+        "01Snp",
+        "0187B"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "1fa39b02b8398ce80a768e8e2c7bfbceb27b1bc27d93d44e5539faa0c20185e4",
+      "candidate": "And God called the expanse Heavens. And there was evening and there was morning: a second day.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "The referent of heavens must remain linked to the expanse named here.",
+        "alternatives": [
+          "Sky"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.1.9",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01nLp",
+        "01PzC",
+        "01NPq",
+        "01d5m",
+        "01BYa",
+        "01LJh",
+        "01tRR",
+        "01Q7E",
+        "01dv1",
+        "01QwM",
+        "01a62",
+        "01KvD",
+        "01GLz"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "104e39ffc323fee1b650c4680287b1fd02ce515dde1a644023ebb6e902ac1a55",
+      "candidate": "And God said, ‘Let the waters beneath the heavens be gathered into one place, and let the dry ground appear.’ And it was so.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Dry ground is contrasted with collected waters.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.1.10",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01BU7",
+        "01iy2",
+        "01zQ2",
+        "01Wxx",
+        "01jQ8",
+        "01Haa",
+        "01fJN",
+        "019KV",
+        "01F1s",
+        "01dns",
+        "01GK3",
+        "01nRZ"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "23b36ad206a49d6ff9aefa336a8e7df2e01229d41e8e9acaf9df8d495fe31da4",
+      "candidate": "And God called the dry ground Earth, and the gathering of the waters he called Seas. And God saw that it was good.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Earth/land is context-sensitive; the named dry land should be compared with 1:1.",
+        "alternatives": [
+          "Land"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.1.11",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01cpb",
+        "01zio",
+        "01Qsh",
+        "01zTj",
+        "01fPi",
+        "01GYe",
+        "01Bbz",
+        "01VA9",
+        "01fV3",
+        "01Sov",
+        "01V27",
+        "01ifp",
+        "017ZG",
+        "01B2d",
+        "01ewe",
+        "01SV6",
+        "01G83",
+        "01vzS",
+        "01Gq9",
+        "013y8"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "e95dd261304c2ed24f0f5220a1cd518e5afd4e304aa97f9cb14e812a415a487e",
+      "candidate": "And God said, ‘Let the earth sprout vegetation: seed-bearing plants, and fruit trees making fruit according to their kind, with their seed in it, upon the earth.’ And it was so.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Kinds is an ordinary relational expression; do not import modern taxonomic categories.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.1.12",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01TXw",
+        "01Y4K",
+        "01C32",
+        "01aMT",
+        "01Cof",
+        "01YWU",
+        "01rAQ",
+        "01fLi",
+        "01Ptj",
+        "01AJj",
+        "019Hv",
+        "01j1i",
+        "01J9J",
+        "01U4n",
+        "012Kt",
+        "01RmH",
+        "01SWL",
+        "0175P"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "0cdefcc06ff10316b351b6f3762449f289c0c763210babd51a80ceeb8cbf2c82",
+      "candidate": "And the earth brought forth vegetation, plants bearing seed according to their kind, and trees making fruit with their seed in it according to their kind. And God saw that it was good.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Maintain repetition of seed and kind.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.1.13",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "013Lj",
+        "01Qa3",
+        "01WTe",
+        "016VM",
+        "01sKn",
+        "01oAj"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "b92e01687d11aebde8a22e4fc03898b58a4264cee67cb49451fa7a8b6ad20a96",
+      "candidate": "And there was evening and there was morning: a third day.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Recurring formula retained.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.1.14",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01AxB",
+        "01Ap3",
+        "01CEu",
+        "01zpy",
+        "01FiN",
+        "01cLk",
+        "0192v",
+        "01j63",
+        "01LFW",
+        "01FbT",
+        "01Bx7",
+        "01btu",
+        "01rTK",
+        "01SHw",
+        "01VuH",
+        "01Axb"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "cabd652c856435cdb477669bf7919fba450cd6fc4c82cb0a41a3c0b3e81d45b4",
+      "candidate": "And God said, ‘Let there be lights in the expanse of the heavens to separate the day from the night; and let them be for signs and appointed times, and for days and years.’",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Moed may denote appointed times or seasons; calendar function requires broader usage review.",
+        "alternatives": [
+          "seasons",
+          "appointed occasions"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.1.15",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01xva",
+        "01NrT",
+        "01iAD",
+        "01372",
+        "01FMU",
+        "01SaV",
+        "014W9",
+        "01MmM",
+        "01wJn"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "61eb0518593f6233328d9d830f5df73b078d426075c0f9c84f110f1d420a62c7",
+      "candidate": "‘And let them be lights in the expanse of the heavens to give light upon the earth.’ And it was so.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Preserve the functional infinitive.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.1.16",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01CQo",
+        "01XyU",
+        "01BG4",
+        "01YHH",
+        "01sHf",
+        "01iee",
+        "013eS",
+        "01ddd",
+        "01hxo",
+        "01TW6",
+        "01PVx",
+        "01PGK",
+        "01U4a",
+        "01dSQ",
+        "01Qbs",
+        "01ndZ",
+        "01Xa1",
+        "013yJ"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "05be67580f594f713d77d8bdce82bdc3fdf6b74be421063b6f90783612cf3ba3",
+      "candidate": "And God made the two great lights: the greater light to govern the day, and the lesser light to govern the night; and the stars.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "The source does not name the sun and moon in this verse. Preserve its descriptions.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.1.17",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01B6c",
+        "01bju",
+        "01cn3",
+        "017mS",
+        "01dJe",
+        "01WvG",
+        "01RXg",
+        "01pqY"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "c92f4a26bddc3844577ee29384d8a9e709793f1b978c15c190078a383eb13542",
+      "candidate": "And God placed them in the expanse of the heavens to give light upon the earth,",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Clause continues into 1:18.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.1.18",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01n9v",
+        "01gYe",
+        "01eXj",
+        "018ro",
+        "01v5z",
+        "01bCC",
+        "016By",
+        "01CZB",
+        "01VTb",
+        "016qf",
+        "01efz",
+        "01QG5"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "418db59645d0cbd36e2aa0e7004ca7d453666458f213d39dbc87454f9fec3005",
+      "candidate": "and to govern the day and the night, and to separate the light from the darkness. And God saw that it was good.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Preserve purposes of lights from previous verse.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.1.19",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "013k3",
+        "011rL",
+        "01W2c",
+        "01mL3",
+        "01zfc",
+        "01sYp"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "1b8177a9a3fae9c49401a3404450b3e2e372e664b34c805a86c55e116b640990",
+      "candidate": "And there was evening and there was morning: a fourth day.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Recurring formula retained.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.1.20",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01GvF",
+        "01dAC",
+        "01i4W",
+        "01chR",
+        "01Ddq",
+        "01dSp",
+        "01ecS",
+        "012tG",
+        "01Xzm",
+        "01CCj",
+        "01gV8",
+        "01Czz",
+        "01uXX",
+        "01xCL",
+        "01Qnr"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "ca333eec1100c29e7b7d4366d747324b320addcf2edda05b6bfed1421dc040f7",
+      "candidate": "And God said, ‘Let the waters swarm with swarms of living beings, and let flying creatures fly above the earth across the face of the expanse of the heavens.’",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Nephesh chayyah here refers to animate creatures; investigate continuity with Gen.1.24 and Gen.2.7. Flying creature need not map narrowly onto modern bird taxonomy.",
+        "alternatives": [
+          "living creatures",
+          "living beings"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.1.21",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "016kU",
+        "01qry",
+        "01bvP",
+        "01wjj",
+        "01Tn7",
+        "01hEs",
+        "01xAF",
+        "01qg1",
+        "016w9",
+        "01wA4",
+        "01ibe",
+        "01v8V",
+        "01T2S",
+        "01tkJ",
+        "01EXL",
+        "01ZPN",
+        "01q1G",
+        "01bYD",
+        "01v2F",
+        "017vt",
+        "01kDm",
+        "01doW",
+        "01eRa"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "cd8d7a08582b0c0c8d5c6e8e2e82d0a7600016c0420ee5aa5f6eb29277412724",
+      "candidate": "And God created the great sea creatures, and every living being that moves, with which the waters swarmed, according to their kinds, and every winged flying creature according to its kind. And God saw that it was good.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Tanninim can carry monstrous/serpentine associations; retain note rather than impose zoological identity.",
+        "alternatives": [
+          "great sea monsters",
+          "great sea serpents"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.1.22",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01kDf",
+        "0163G",
+        "01WPn",
+        "011jv",
+        "01cK8",
+        "01DDb",
+        "01RCg",
+        "015KE",
+        "01qVd",
+        "01koG",
+        "01e6B",
+        "018GY",
+        "01GpK"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "de6962c9849c642d9e8a4925d24b63bd3263e404ad4006e852c151757bf62887",
+      "candidate": "And God blessed them, saying, ‘Be fruitful and multiply, and fill the waters in the seas; and let the flying creatures multiply on the earth.’",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Distinguish imperative forms and third-person clause.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.1.23",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "0168C",
+        "01CMz",
+        "01D4c",
+        "01ta1",
+        "01JnD",
+        "01jfz"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "159e8010f806c9d745ae3c4a55f111affbca1e496db3f6ac2d3d8c6bf7c8311c",
+      "candidate": "And there was evening and there was morning: a fifth day.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Recurring formula retained.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.1.24",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01ErQ",
+        "014fv",
+        "01yDv",
+        "01jyT",
+        "01Unh",
+        "01QH2",
+        "01xxn",
+        "01ou4",
+        "013KZ",
+        "01jNE",
+        "01hj3",
+        "01iDs",
+        "016Lo",
+        "01JZq"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "f7d7f8cd83ae7ba6242e1cf806cdabb60e101314c4328e0858a72188f6d9a3b2",
+      "candidate": "And God said, ‘Let the earth bring forth living beings according to their kinds: livestock, moving creatures, and wild animals of the earth according to their kinds.’ And it was so.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Nephesh chayyah again applies to animals. The categories are ancient common-language distinctions.",
+        "alternatives": [
+          "living creatures",
+          "creeping things"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.1.25",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01ZpQ",
+        "019gS",
+        "01LAe",
+        "01qK3",
+        "011Cv",
+        "01PBQ",
+        "01mr5",
+        "01QDu",
+        "01PbY",
+        "01Ew6",
+        "0174R",
+        "016zt",
+        "01zEm",
+        "012dm",
+        "01uYh",
+        "01YxK",
+        "01aSJ",
+        "01Kz2"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "c9f59fc58a5c5146b9b0a9537263f957d1f38c2e7daebe526a65610ea17ab7d0",
+      "candidate": "And God made the wild animals of the earth according to their kinds, and the livestock according to their kinds, and everything moving on the ground according to its kind. And God saw that it was good.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Distinguish ground from earth where appropriate.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.1.26",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01YhQ",
+        "01azZ",
+        "01oiy",
+        "01gPX",
+        "01gtq",
+        "01HSQ",
+        "01fbB",
+        "01k1L",
+        "012tS",
+        "01EVu",
+        "01ygU",
+        "01swV",
+        "01HjU",
+        "01d3U",
+        "01NtK",
+        "01U94",
+        "01zqr",
+        "016JA",
+        "01JyD"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "bab99ebd65289658894ad7927ddfb43bbba60cc3476c890f27bac62ce4af4fec",
+      "candidate": "And God said, ‘Let us make humanity in our image, according to our likeness; and let them rule over the fish of the sea, and over the flying creatures of the heavens, and over the livestock, and over all the earth, and over every moving creature that moves upon the earth.’",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Plural speech retained without resolving the speaker/addressee. Adam here is collective with a plural verb in the following clause; the theological identity of the plural is not inserted.",
+        "alternatives": [
+          "humankind",
+          "human beings"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.1.27",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01jjy",
+        "0179E",
+        "01Zuo",
+        "01LXS",
+        "01mR4",
+        "01MC8",
+        "01BnR",
+        "01PUg",
+        "01pUN",
+        "01gc8",
+        "01Lsp",
+        "01SAE",
+        "013gY"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "72bc06de6410164af27d8b36f9684b094a18f0c4ec943a35ad074a6d16f33e22",
+      "candidate": "And God created the human in his image; in the image of God he created him; male and female he created them.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Hebrew shifts singular collective to plural. Retaining the singular masculine object pronoun makes the shift visible without settling the meaning of image or the nature of humanity.",
+        "alternatives": [
+          "God created humanity in his image",
+          "he created the human"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.1.28",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01RuM",
+        "01WFU",
+        "01BJv",
+        "01ExP",
+        "01ypu",
+        "01mP3",
+        "01V8b",
+        "01suQ",
+        "011Su",
+        "01MEz",
+        "01Q2u",
+        "01yT5",
+        "01b5Q",
+        "01F88",
+        "01AXb",
+        "01Wjz",
+        "01bPJ",
+        "01hS1",
+        "01h53",
+        "01vpK",
+        "01G6E",
+        "014vX"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "73b7a89b5a5b23e7f52fecbdda4dc1c5b47be03d8755cd4cfdaba23b80670c87",
+      "candidate": "And God blessed them, and God said to them, ‘Be fruitful and multiply, and fill the earth and subdue it; and rule over the fish of the sea, and over the flying creatures of the heavens, and over every living creature that moves upon the earth.’",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Preserve human plural addressees and the distinct subdue/rule verbs.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.1.29",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01X1R",
+        "01bsu",
+        "01Ygn",
+        "012gM",
+        "01pAw",
+        "01mVV",
+        "01FMa",
+        "01KPU",
+        "01ki2",
+        "015pZ",
+        "01HWo",
+        "01zkA",
+        "01JMT",
+        "01jEX",
+        "01uUA",
+        "01tKf",
+        "01awE",
+        "01yNT",
+        "01Azu",
+        "01884",
+        "01XMu",
+        "01mrn",
+        "01Xh9",
+        "01D3a",
+        "01wEr",
+        "01Rvc",
+        "01c6V"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "217d7f1255f855f94e396e46375f343b840c8a460d7bf653b950c91700a0599e",
+      "candidate": "And God said, ‘Look, I have given you every seed-bearing plant upon the face of all the earth, and every tree in which is the fruit of a tree bearing seed. It shall be food for you.’",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Hineh is a presentational marker. Collective food wording retained.",
+        "alternatives": [
+          "See"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.1.30",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "018eM",
+        "01xkK",
+        "01rGa",
+        "01fp1",
+        "01Y9g",
+        "01mGU",
+        "01gBW",
+        "01eLD",
+        "0193F",
+        "01eyL",
+        "01pm7",
+        "01teU",
+        "01c58",
+        "01MRA",
+        "01xp4",
+        "01Hki",
+        "01QvZ",
+        "01S38",
+        "01eN1",
+        "01HoD",
+        "01P5s"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "cbf7ef0a9f1845b92ea11241446044d69852af18a2a871520e83dc177134fb5a",
+      "candidate": "‘And to every wild animal of the earth, and to every flying creature of the heavens, and to everything that moves upon the earth in which there is life, every green plant for food.’ And it was so.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "The clause lacks an explicit repeated giving verb; nephesh chayyah is the same lexical pair as in Genesis 1:20, 1:24 and 2:7. The locative construction calls for contextual English rather than a fixed gloss.",
+        "alternatives": [
+          "in which there is a living being",
+          "in which there is living life"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.1.31",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "015QX",
+        "01Mxy",
+        "01w6u",
+        "01e3z",
+        "012c6",
+        "013RL",
+        "01JUf",
+        "01ce9",
+        "01dPK",
+        "01vLv",
+        "01UrG",
+        "01Sxc",
+        "01xwN",
+        "01GjY",
+        "01KNo"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "e6f30158f2caf0c6ced476e92a804b8ebad0a8ecbafe5d40560c29ef52cd9a8b",
+      "candidate": "And God saw all that he had made, and look, it was very good. And there was evening and there was morning: the sixth day.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "The sixth day has the article; the previous ordinal formulas do not. Retain distinction.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    }
+  ]
+}
