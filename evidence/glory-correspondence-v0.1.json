@@ -1,0 +1,94 @@
+{
+  "id": "SCRIPTURE-GLORY-CORRESPONDENCE-006",
+  "lean_sha256": "fb0e3fbcd7db0edab8e6013aabe620222a451e19e50091eb1222ce9746b1d9b9",
+  "hol_sha256": "17db07baadeb6f26e13ec6a8fb32df034f736f288fa5ab5c69217ad94b78075d",
+  "matched": [
+    {
+      "lean": "ScriptureLean.DivineGlory.all_bundles_nonempty",
+      "hol": "Divine_Glory.all_bundles_nonempty"
+    },
+    {
+      "lean": "ScriptureLean.DivineGlory.exact_two_final_order_routes",
+      "hol": "Divine_Glory.exact_two_final_order_routes"
+    },
+    {
+      "lean": "ScriptureLean.DivineGlory.purity_route",
+      "hol": "Divine_Glory.purity_route"
+    },
+    {
+      "lean": "ScriptureLean.DivineGlory.curse_route",
+      "hol": "Divine_Glory.curse_route"
+    },
+    {
+      "lean": "ScriptureLean.DivineGlory.entry_without_residence_insufficient",
+      "hol": "Divine_Glory.entry_without_residence_insufficient"
+    },
+    {
+      "lean": "ScriptureLean.DivineGlory.permanent_entry_without_resident_purity_insufficient",
+      "hol": "Divine_Glory.permanent_entry_without_resident_purity_insufficient"
+    },
+    {
+      "lean": "ScriptureLean.DivineGlory.purity_without_act_scope_insufficient",
+      "hol": "Divine_Glory.purity_without_act_scope_insufficient"
+    },
+    {
+      "lean": "ScriptureLean.DivineGlory.no_curse_without_act_scope_insufficient",
+      "hol": "Divine_Glory.no_curse_without_act_scope_insufficient"
+    },
+    {
+      "lean": "ScriptureLean.DivineGlory.permanent_purity_excludes_sin",
+      "hol": "Divine_Glory.permanent_purity_excludes_sin"
+    },
+    {
+      "lean": "ScriptureLean.DivineGlory.permanent_no_curse_excludes_sin",
+      "hol": "Divine_Glory.permanent_no_curse_excludes_sin"
+    },
+    {
+      "lean": "ScriptureLean.DivineGlory.derived_life_compatible_with_one_source",
+      "hol": "Divine_Glory.derived_life_compatible_with_one_source"
+    },
+    {
+      "lean": "ScriptureLean.DivineGlory.equal_life_not_equal_rule",
+      "hol": "Divine_Glory.equal_life_not_equal_rule"
+    },
+    {
+      "lean": "ScriptureLean.DivineGlory.equal_attribute_not_identity",
+      "hol": "Divine_Glory.equal_attribute_not_identity"
+    },
+    {
+      "lean": "ScriptureLean.DivineGlory.unqualified_unique_possession_inconsistent",
+      "hol": "Divine_Glory.unqualified_unique_possession_inconsistent"
+    },
+    {
+      "lean": "ScriptureLean.DivineGlory.intrinsic_uniqueness_does_not_forbid_received_life",
+      "hol": "Divine_Glory.intrinsic_uniqueness_does_not_forbid_received_life"
+    },
+    {
+      "lean": "ScriptureLean.DivineGlory.escape_without_completion",
+      "hol": "Divine_Glory.escape_without_completion"
+    },
+    {
+      "lean": "ScriptureLean.DivineGlory.escape_without_irreversibility",
+      "hol": "Divine_Glory.escape_without_irreversibility"
+    },
+    {
+      "lean": "ScriptureLean.DivineGlory.escape_shared_not_same_outcome",
+      "hol": "Divine_Glory.escape_shared_not_same_outcome"
+    },
+    {
+      "lean": "ScriptureLean.DivineGlory.historical_transfer_of_purity",
+      "hol": "Divine_Glory.historical_transfer_of_purity"
+    },
+    {
+      "lean": "ScriptureLean.DivineGlory.exact_signature",
+      "hol": "Divine_Glory.exact_signature"
+    },
+    {
+      "lean": "ScriptureLean.DivineGlory.exact_counts",
+      "hol": "Divine_Glory.exact_counts"
+    }
+  ],
+  "hol_additional_matrix": "Divine_Glory.exact_matrix",
+  "certificate_sha256": "d36e10948307d7d89c2866f67c2469994f8666f3730cc13d701fb8180dbde25b",
+  "scope": "Matching bridge/model order, acceptance signatures/counts and listed obligations; not global equivalence."
+}
