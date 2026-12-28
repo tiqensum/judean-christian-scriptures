@@ -1,0 +1,105 @@
+{
+  "id": "SCRIPTURE-HEAVEN-SPINE-005",
+  "parent": "SCRIPTURE-LIFE-SPINE-004",
+  "parent_sha256": "4a5340fd5aef6afb3634ead2c2f85d95d22208b9b297bc3e8c1ad203b32940cd",
+  "nodes": [
+    {
+      "id": "H01",
+      "name": "Original heavenly assembly and worship",
+      "lane": "text/candidate",
+      "dependencies": [
+        "F01",
+        "B02"
+      ],
+      "anchors": [
+        "Job 38:4–7",
+        "Neh 9:6"
+      ]
+    },
+    {
+      "id": "H02",
+      "name": "Enduring order distinguished from member or state identity",
+      "lane": "reception",
+      "dependencies": [
+        "H01"
+      ],
+      "anchors": [
+        "Ps 148:2–6",
+        "Ps 102:25–27",
+        "Heb 1:10–12"
+      ]
+    },
+    {
+      "id": "H03",
+      "name": "Assigned sphere and completed nature distinguished",
+      "lane": "reception",
+      "dependencies": [
+        "F06",
+        "L05"
+      ],
+      "anchors": [
+        "Jude 6",
+        "2 Cor 5:2–4"
+      ]
+    },
+    {
+      "id": "H04",
+      "name": "Later angelic comparison and perfected sonship",
+      "lane": "reception",
+      "dependencies": [
+        "B02",
+        "L05"
+      ],
+      "anchors": [
+        "Luke 20:35–36",
+        "Matt 22:30",
+        "Mark 12:25"
+      ]
+    },
+    {
+      "id": "H05",
+      "name": "Historical completion via creation or backward transfer",
+      "lane": "bridge",
+      "dependencies": [
+        "H01",
+        "H02",
+        "H04",
+        "L08"
+      ],
+      "anchors": [
+        "Job 38:7",
+        "Ps 148:6",
+        "Luke 20:36"
+      ]
+    },
+    {
+      "id": "H06",
+      "name": "Keeping responsibility and judicial reservation",
+      "lane": "reception",
+      "dependencies": [
+        "H03",
+        "B01"
+      ],
+      "anchors": [
+        "Jude 1,6,13,21,24",
+        "2 Pet 2:4–9"
+      ]
+    },
+    {
+      "id": "H07",
+      "name": "Conditional exclusion of Genesis/Jude acts in completed historical members",
+      "lane": "bridge",
+      "dependencies": [
+        "H05",
+        "H06",
+        "B04"
+      ],
+      "anchors": [
+        "Gen 6:1–5",
+        "Jude 6",
+        "2 Pet 2:4"
+      ]
+    }
+  ],
+  "note": "Research dependencies, not theorems; H05 has alternative minimal bridge bundles C+F or M+D+R. H07 remains historically conditional."
+}
