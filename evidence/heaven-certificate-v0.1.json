@@ -1,0 +1,405 @@
+{
+  "id": "SCRIPTURE-HEAVEN-005",
+  "bridge_order": [
+    "created_completed",
+    "forward_permanence",
+    "same_member_at_comparison",
+    "present_members_completed",
+    "no_postevent_acquisition"
+  ],
+  "model_order": [
+    "creation_complete",
+    "event_complete",
+    "comparison_complete",
+    "comparison_member"
+  ],
+  "model_combinations": 512,
+  "compatible": 152,
+  "closing_bundles": 11,
+  "rows": [
+    {
+      "bridges": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "mask": 65535,
+      "count": 16,
+      "event_completed": false
+    },
+    {
+      "bridges": [
+        false,
+        false,
+        false,
+        false,
+        true
+      ],
+      "mask": 53199,
+      "count": 12,
+      "event_completed": false
+    },
+    {
+      "bridges": [
+        false,
+        false,
+        false,
+        true,
+        false
+      ],
+      "mask": 48059,
+      "count": 12,
+      "event_completed": false
+    },
+    {
+      "bridges": [
+        false,
+        false,
+        false,
+        true,
+        true
+      ],
+      "mask": 35723,
+      "count": 8,
+      "event_completed": false
+    },
+    {
+      "bridges": [
+        false,
+        false,
+        true,
+        false,
+        false
+      ],
+      "mask": 21845,
+      "count": 8,
+      "event_completed": false
+    },
+    {
+      "bridges": [
+        false,
+        false,
+        true,
+        false,
+        true
+      ],
+      "mask": 17733,
+      "count": 6,
+      "event_completed": false
+    },
+    {
+      "bridges": [
+        false,
+        false,
+        true,
+        true,
+        false
+      ],
+      "mask": 4369,
+      "count": 4,
+      "event_completed": false
+    },
+    {
+      "bridges": [
+        false,
+        false,
+        true,
+        true,
+        true
+      ],
+      "mask": 257,
+      "count": 2,
+      "event_completed": true
+    },
+    {
+      "bridges": [
+        false,
+        true,
+        false,
+        false,
+        false
+      ],
+      "mask": 62211,
+      "count": 8,
+      "event_completed": false
+    },
+    {
+      "bridges": [
+        false,
+        true,
+        false,
+        false,
+        true
+      ],
+      "mask": 49923,
+      "count": 6,
+      "event_completed": false
+    },
+    {
+      "bridges": [
+        false,
+        true,
+        false,
+        true,
+        false
+      ],
+      "mask": 45827,
+      "count": 7,
+      "event_completed": false
+    },
+    {
+      "bridges": [
+        false,
+        true,
+        false,
+        true,
+        true
+      ],
+      "mask": 33539,
+      "count": 5,
+      "event_completed": false
+    },
+    {
+      "bridges": [
+        false,
+        true,
+        true,
+        false,
+        false
+      ],
+      "mask": 20737,
+      "count": 4,
+      "event_completed": false
+    },
+    {
+      "bridges": [
+        false,
+        true,
+        true,
+        false,
+        true
+      ],
+      "mask": 16641,
+      "count": 3,
+      "event_completed": false
+    },
+    {
+      "bridges": [
+        false,
+        true,
+        true,
+        true,
+        false
+      ],
+      "mask": 4353,
+      "count": 3,
+      "event_completed": false
+    },
+    {
+      "bridges": [
+        false,
+        true,
+        true,
+        true,
+        true
+      ],
+      "mask": 257,
+      "count": 2,
+      "event_completed": true
+    },
+    {
+      "bridges": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "mask": 255,
+      "count": 8,
+      "event_completed": false
+    },
+    {
+      "bridges": [
+        true,
+        false,
+        false,
+        false,
+        true
+      ],
+      "mask": 207,
+      "count": 6,
+      "event_completed": false
+    },
+    {
+      "bridges": [
+        true,
+        false,
+        false,
+        true,
+        false
+      ],
+      "mask": 187,
+      "count": 6,
+      "event_completed": false
+    },
+    {
+      "bridges": [
+        true,
+        false,
+        false,
+        true,
+        true
+      ],
+      "mask": 139,
+      "count": 4,
+      "event_completed": false
+    },
+    {
+      "bridges": [
+        true,
+        false,
+        true,
+        false,
+        false
+      ],
+      "mask": 85,
+      "count": 4,
+      "event_completed": false
+    },
+    {
+      "bridges": [
+        true,
+        false,
+        true,
+        false,
+        true
+      ],
+      "mask": 69,
+      "count": 3,
+      "event_completed": false
+    },
+    {
+      "bridges": [
+        true,
+        false,
+        true,
+        true,
+        false
+      ],
+      "mask": 17,
+      "count": 2,
+      "event_completed": false
+    },
+    {
+      "bridges": [
+        true,
+        false,
+        true,
+        true,
+        true
+      ],
+      "mask": 1,
+      "count": 1,
+      "event_completed": true
+    },
+    {
+      "bridges": [
+        true,
+        true,
+        false,
+        false,
+        false
+      ],
+      "mask": 3,
+      "count": 2,
+      "event_completed": true
+    },
+    {
+      "bridges": [
+        true,
+        true,
+        false,
+        false,
+        true
+      ],
+      "mask": 3,
+      "count": 2,
+      "event_completed": true
+    },
+    {
+      "bridges": [
+        true,
+        true,
+        false,
+        true,
+        false
+      ],
+      "mask": 3,
+      "count": 2,
+      "event_completed": true
+    },
+    {
+      "bridges": [
+        true,
+        true,
+        false,
+        true,
+        true
+      ],
+      "mask": 3,
+      "count": 2,
+      "event_completed": true
+    },
+    {
+      "bridges": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "mask": 1,
+      "count": 1,
+      "event_completed": true
+    },
+    {
+      "bridges": [
+        true,
+        true,
+        true,
+        false,
+        true
+      ],
+      "mask": 1,
+      "count": 1,
+      "event_completed": true
+    },
+    {
+      "bridges": [
+        true,
+        true,
+        true,
+        true,
+        false
+      ],
+      "mask": 1,
+      "count": 1,
+      "event_completed": true
+    },
+    {
+      "bridges": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "mask": 1,
+      "count": 1,
+      "event_completed": true
+    }
+  ]
+}
