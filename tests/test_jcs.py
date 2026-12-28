@@ -13,20 +13,30 @@ class TestJCS(unittest.TestCase):
         self.assertEqual(len({r.split(".")[1] for r in self.c}),50)
         self.assertIn("Gen.50.26",self.c)
     def test_contiguous_pilot(self):
-        self.assertEqual([r["verse"] for r in self.records],[v for v in self.c if v.startswith(("Gen.1.","Gen.2.","Gen.3."))])
-        self.assertEqual(self.records[-1]["verse"],"Gen.3.24")
+        self.assertEqual([r["verse"] for r in self.records],[v for v in self.c if v.startswith(("Gen.1.","Gen.2.","Gen.3.","Gen.4.","Gen.5."))])
+        self.assertEqual(self.records[-1]["verse"],"Gen.5.32")
     def test_pin(self):
         self.assertEqual(jcs.verify_source()["git_blob_sha1"],"09ac9cab0a47c5fae8d747c2868f1cf50d6d1131")
     def test_pilot(self):
-        self.assertEqual(len(jcs.validate(self.c)),80)
+        self.assertEqual(len(jcs.validate(self.c)),138)
     def test_every_draft_blocked(self):
-        self.assertEqual(len(jcs.release_errors(self.records)),80)
+        self.assertEqual(len(jcs.release_errors(self.records)),138)
     def test_lexical_probes(self):
         d=lexical_probes.probe(self.c)
         self.assertEqual(d,jcs.read("lexicon/genesis-lexical-probes.json"))
         self.assertTrue({"Gen.1.20","Gen.1.24","Gen.2.7","Gen.2.19"}.issubset({h["verse"] for h in d["nephesh_chayyah_adjacent_candidates"]}))
         shuf=next(q for q in d["queries"] if q["id"]=="shuf")
         self.assertEqual([h["verse"] for h in shuf["hits"]],["Gen.3.15","Gen.3.15"])
+    def test_genealogy_totals(self):
+        import re
+        d={v[0]:v[1] for v in jcs.drafts_for(5)}
+        for start in [3,6,9,12,15,18,21,25,28]:
+            def number(v):
+                return int(re.search(r"\d+",d[f"Gen.5.{v}"]).group())
+            # Lamech's naming passage interrupts the usual three-verse pattern.
+            after=start+2 if start==28 else start+1
+            total=after+1
+            self.assertEqual(number(start)+number(after),number(total),f"Gen.5.{start}")
     def test_fake_approval_status_not_enough(self):
         r=copy.deepcopy(self.records[0]);r["model"]["status"]="approved";r["verify"]["state"]="verified"
         self.assertEqual(jcs.release_errors([r]),[r["verse"]])

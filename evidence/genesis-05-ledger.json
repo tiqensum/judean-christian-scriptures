@@ -1,0 +1,1500 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "verse": "Gen.5.1",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "015Xt",
+        "018jj",
+        "013v4",
+        "01hFh",
+        "013it",
+        "01pf7",
+        "01Dne",
+        "01fqZ",
+        "017ev",
+        "01eWV",
+        "01DUZ",
+        "01abv"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "e180adc67714d378e5549b512472d348ed89e6c11e970c2e28c7eed257d7fa40",
+      "candidate": "This is the book of the generations of Adam. In the day God created humanity, in the likeness of God he made him.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Adam and adam are the same unarticulated Hebrew form. Context may distinguish name from humanity, but the word relationship must remain visible. Compare 1:26–27 and 2:4.",
+        "alternatives": [
+          "This is the record of Adam’s descendants",
+          "God created the human"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.5.2",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "019XH",
+        "01tui",
+        "015mW",
+        "019p4",
+        "011AP",
+        "01Dh6",
+        "01q22",
+        "01Z1p",
+        "014mF",
+        "01PJU",
+        "01eKG"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "5e574887b505c1fe6c2c111a35648e693090c930afa5a95bd55d5b39f09f0d7f",
+      "candidate": "Male and female he created them, and he blessed them and called their name Adam in the day they were created.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Adam here explicitly names both male and female; no male-exclusive translation is warranted. Retain the link to 5:1.",
+        "alternatives": [
+          "called their name Humanity",
+          "called them Human"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.5.3",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01Anx",
+        "01kWB",
+        "0126j",
+        "01ZiN",
+        "01NAb",
+        "01NJS",
+        "01S4e",
+        "01cZG",
+        "01Nqf",
+        "01tKV",
+        "01hpd",
+        "01CAC"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "115111b36624632db4cf604e4f05109a722c4e17cf54a4ed6756081fb74ef2f2",
+      "candidate": "And Adam lived 130 years and fathered a son in his likeness, according to his image, and called his name Seth.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Image/likeness deliberately echoes 1:26–27 and 5:1. Son is supplied by English context; the Hebrew does not repeat the noun.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.5.4",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01MBs",
+        "01uCk",
+        "01KHf",
+        "01bcM",
+        "01mry",
+        "01e4r",
+        "01rFe",
+        "01bu5",
+        "01nfi",
+        "01kkD",
+        "01EPr",
+        "01KoZ",
+        "01A4n"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "e6e5565a8d1fcacdb8b37f0457e0a2541fc35157dc5207a8c7cb11c12a525b6d",
+      "candidate": "And the days of Adam after he fathered Seth were 800 years, and he fathered sons and daughters.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Source number and repeated genealogical formula retained; alternate textual witnesses remain unchecked.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.5.5",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01Eq3",
+        "014c8",
+        "01Npb",
+        "01ETF",
+        "01TmV",
+        "01tBT",
+        "01BBm",
+        "01qKL",
+        "01qip",
+        "01p4D",
+        "01G5R",
+        "01GXr"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "3fc9605c4792f43d6cfd6fee643a38b88928149af4055151cfcb6861e13badaf",
+      "candidate": "And all the days of Adam that he lived were 930 years, and he died.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Source number retained; no chronological or biological explanation is inserted.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.5.6",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01XSa",
+        "01bsA",
+        "01nnJ",
+        "01b2r",
+        "01Tzx",
+        "01fTQ",
+        "01nCu",
+        "01Gds",
+        "019cC"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "509986202ce30c399fd2e0aa95011295b6a0395f528590e8f51748ad50d3dee9",
+      "candidate": "And Seth lived 105 years and fathered Enosh.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "The stated age and fathering formula are preserved from this Hebrew witness; compare other witnesses before chronology claims.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.5.7",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01Y4b",
+        "01RWu",
+        "01MLc",
+        "01DKB",
+        "01h2V",
+        "01Z2k",
+        "015VT",
+        "018JC",
+        "01Lqq",
+        "01qDM",
+        "01qqx",
+        "01Q3F",
+        "012Kw",
+        "01jCk"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "cd9bd60ac359e511c7dd10da315b2e204c0de885d2f5d2fc986800ca8737abfb",
+      "candidate": "And Seth lived after he fathered Enosh 807 years, and he fathered sons and daughters.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Preserve source number and formula; no relationship generation is assumed beyond the text.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.5.8",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01jJB",
+        "012Ur",
+        "01bTz",
+        "01CfS",
+        "01RZe",
+        "01jDT",
+        "01euw",
+        "01WXb",
+        "01KPQ",
+        "01wNE",
+        "01rtc"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "d70ee52537516928e6b8f8df97121ae2fd4f4ccfc0aee5b8776f3d1f97ba18c2",
+      "candidate": "And all the days of Seth were 912 years, and he died.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Source total and repeated death formula retained. No theological interpretation of death is added.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.5.9",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01xpP",
+        "01yvH",
+        "01456",
+        "01neV",
+        "01bEv",
+        "01yWa",
+        "01PL3"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "f77c84b9f86f6c623640a726e42bc8ac3b0794a7351b584e35c656a8f23fb856",
+      "candidate": "And Enosh lived 90 years and fathered Kenan.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "The stated age and fathering formula are preserved from this Hebrew witness; compare other witnesses before chronology claims.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.5.10",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "011SP",
+        "01TZB",
+        "01fd5",
+        "01GYA",
+        "01K5D",
+        "017rm",
+        "01aFY",
+        "01F4N",
+        "01Q12",
+        "01EF4",
+        "01pmF",
+        "01124",
+        "01rtz",
+        "01H8n",
+        "01dV3"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "84a4c533da6dde115cae1b0006802094619e1aea881211926f2caac4bcf2cf47",
+      "candidate": "And Enosh lived after he fathered Kenan 815 years, and he fathered sons and daughters.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Preserve source number and formula; no relationship generation is assumed beyond the text.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.5.11",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01QKM",
+        "017pu",
+        "01dwS",
+        "01A8T",
+        "01eKy",
+        "0199H",
+        "01Eat",
+        "01GJt",
+        "01aUT",
+        "01thm"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "4d9355fb0899791d4d85ddb640ffba036e20e5a2515980a727ffc5890ab7d8c6",
+      "candidate": "And all the days of Enosh were 905 years, and he died.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Source total and repeated death formula retained. No theological interpretation of death is added.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.5.12",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01o4f",
+        "01iaj",
+        "01BKq",
+        "01zK3",
+        "01rJJ",
+        "01uEK",
+        "0131Q"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "fe37133b00405444c43074e89713c369d26d8618e20d4c677278d4a77c2e8130",
+      "candidate": "And Kenan lived 70 years and fathered Mahalalel.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "The stated age and fathering formula are preserved from this Hebrew witness; compare other witnesses before chronology claims.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.5.13",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "018XT",
+        "01KRB",
+        "01Vir",
+        "01Bi2",
+        "01DdX",
+        "01FaQ",
+        "01MTx",
+        "01eeu",
+        "01u2K",
+        "01Ji5",
+        "01sRx",
+        "01oGS",
+        "01ojQ",
+        "018eL"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "18d895853cfcfe074f88ac190c2bd2c3770aef166b7dede1d34d0f53575326ec",
+      "candidate": "And Kenan lived after he fathered Mahalalel 840 years, and he fathered sons and daughters.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Preserve source number and formula; no relationship generation is assumed beyond the text.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.5.14",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01JUj",
+        "01Gmx",
+        "01zqp",
+        "01Z4n",
+        "01EBC",
+        "01Qrj",
+        "01zcn",
+        "01htk",
+        "01mPM",
+        "01rNM"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "d947be5fe405dd166db919b7620763430996428b75d3282373371c13027487de",
+      "candidate": "And all the days of Kenan were 910 years, and he died.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Source total and repeated death formula retained. No theological interpretation of death is added.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.5.15",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01mxT",
+        "01JFY",
+        "01tNW",
+        "01vVg",
+        "01GsN",
+        "01ESe",
+        "012xq",
+        "01Gta",
+        "01NA7"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "fa790c2eef176626493067708a8ec26d4b6474102ce75aed927abc6ef1a174c8",
+      "candidate": "And Mahalalel lived 65 years and fathered Jared.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "The stated age and fathering formula are preserved from this Hebrew witness; compare other witnesses before chronology claims.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.5.16",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "019KR",
+        "01R5N",
+        "01Rom",
+        "01L7X",
+        "01ZEr",
+        "01G6B",
+        "01a5r",
+        "01CBu",
+        "01h7x",
+        "01vJb",
+        "01aNN",
+        "01kZd",
+        "01p5b",
+        "01X2y"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "9a5cf6773d81a00cf2748c2ebf5e702c8bd58e8a70083e1edafe1c68d36dd1ae",
+      "candidate": "And Mahalalel lived after he fathered Jared 830 years, and he fathered sons and daughters.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Preserve source number and formula; no relationship generation is assumed beyond the text.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.5.17",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01PMj",
+        "01ZCR",
+        "01m4e",
+        "01PRD",
+        "01kKo",
+        "012fb",
+        "01NeN",
+        "015Jm",
+        "01GUj",
+        "01aUh",
+        "01ik6"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "aa0413db0103e311997a0d09b9698e98580f6fa9a76722cacea0a040e7abc41d",
+      "candidate": "And all the days of Mahalalel were 895 years, and he died.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Source total and repeated death formula retained. No theological interpretation of death is added.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.5.18",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01R15",
+        "01fmL",
+        "01Vez",
+        "015sh",
+        "01Dmo",
+        "01S76",
+        "013U9",
+        "013iN",
+        "015vj",
+        "01iTL"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "7a86a208ecfa628f8fe63342729082e284aa69c5f03e75a7c1c251c521674d59",
+      "candidate": "And Jared lived 162 years and fathered Enoch.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "The stated age and fathering formula are preserved from this Hebrew witness; compare other witnesses before chronology claims.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.5.19",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01Vwr",
+        "01Qra",
+        "01aLf",
+        "01B4a",
+        "01KJD",
+        "01wfG",
+        "01QVj",
+        "01tLr",
+        "01xhW",
+        "01UrB",
+        "01NGV",
+        "01GWv"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "daa2b8d0aa1934137c9677c5f6ceb1a424067fc46801a8dccf8e1a28622974b5",
+      "candidate": "And Jared lived after he fathered Enoch 800 years, and he fathered sons and daughters.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Preserve source number and formula; no relationship generation is assumed beyond the text.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.5.20",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01Eei",
+        "01L97",
+        "01uSP",
+        "01vkL",
+        "0164X",
+        "01UXX",
+        "01mec",
+        "01oQV",
+        "01NrV",
+        "01am3",
+        "01pwA"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "78f741f0fd34231d4ee015ed81931f6a91aec951211151e0a2f0d739b981e258",
+      "candidate": "And all the days of Jared were 962 years, and he died.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Source total and repeated death formula retained. No theological interpretation of death is added.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.5.21",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01tJ1",
+        "01wT4",
+        "014QP",
+        "01esN",
+        "01tos",
+        "01YNQ",
+        "01H41",
+        "01uyq"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "27aba5847171b78fe2b896bec0c440b463c21963d44fd864094b77869dfad528",
+      "candidate": "And Enoch lived 65 years and fathered Methuselah.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Source number and formula retained; distinguish Methuselah from Methushael of 4:18.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.5.22",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01i8S",
+        "016z9",
+        "015Py",
+        "01AHL",
+        "01xF2",
+        "01rbR",
+        "01deN",
+        "01m4c",
+        "01Lrp",
+        "01c4q",
+        "01xqq",
+        "01XdH",
+        "01NvG",
+        "01vnB"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "22ee309a72c6286e62eaaebb57e4624998a57502776abf57e5020ba0d94b53d9",
+      "candidate": "And Enoch walked with God after he fathered Methuselah 300 years, and he fathered sons and daughters.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "The verb differs from lived in surrounding formulas; preserve walked with God without explaining the character of that relationship.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.5.23",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01U2p",
+        "01SG8",
+        "01kbN",
+        "016mC",
+        "01jug",
+        "01Vkq",
+        "01kRy",
+        "014Jr",
+        "01AJD",
+        "01w7S"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "2a45398c2c815c668b705e505a999a82c6f4aeecc71ec996a76f2b43408e7575",
+      "candidate": "And all the days of Enoch were 365 years.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Source total retained. Unlike surrounding notices the death formula is absent.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.5.24",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01bwc",
+        "01tSL",
+        "01HZZ",
+        "01Bo3",
+        "01Mos",
+        "01JJB",
+        "01yAj",
+        "01Gon",
+        "01Fu4"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "32756ff72cf50fbaa62d80a0b43e0d21d2ca101b49278d7cac8904d03604f8f3",
+      "candidate": "And Enoch walked with God, and he was no more, for God took him.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "The text does not state a destination, a mode of taking, an intermediate state, or a cause of death. Do not supply any in the translation.",
+        "alternatives": [
+          "and he was not, for God took him"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.5.25",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01UxF",
+        "01u5M",
+        "01jQ2",
+        "0126m",
+        "01pu5",
+        "01eof",
+        "014Th",
+        "01x6W",
+        "01Dux",
+        "01txJ"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "872ec3f89caf32bc8629a81c50312df2f4a97b833fb847331603834be86e57c7",
+      "candidate": "And Methuselah lived 187 years and fathered Lamech.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Source number and genealogy retained; variant chronology is not yet collated.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.5.26",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01pBm",
+        "01HLf",
+        "01gJx",
+        "01rPn",
+        "01BPG",
+        "01jZJ",
+        "01xoW",
+        "01ZXZ",
+        "01ybM",
+        "01JT8",
+        "01T2X",
+        "012GL",
+        "01e2V",
+        "01dGs",
+        "012Mh"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "3222041794ff14cf744a56bf00eea1341c5eb6ec8945c52ed3947fdd1af9189a",
+      "candidate": "And Methuselah lived after he fathered Lamech 782 years, and he fathered sons and daughters.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Source number and formula retained.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.5.27",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01J1i",
+        "01xua",
+        "017BX",
+        "01mim",
+        "01Hbd",
+        "01SSi",
+        "01iS2",
+        "01Ua3",
+        "01X8d",
+        "01ASF",
+        "01qNw"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "b401eb80ed6b49c7fdee478a872442afe0d908faa47c6be19442338d73e7760d",
+      "candidate": "And all the days of Methuselah were 969 years, and he died.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Source total retained; no additional inference about historical chronology.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.5.28",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "013PW",
+        "01ZDB",
+        "01Fr5",
+        "0131V",
+        "01iWv",
+        "01vzh",
+        "01G27",
+        "01Jbv",
+        "01oWA"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "e1eb219158d117852f2c85cbf9f8c70e1b39cb318675a6c0ef4b8b7b16a7148b",
+      "candidate": "And Lamech lived 182 years and fathered a son.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "The son's name is introduced in the following verse, not supplied here.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.5.29",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01ZK9",
+        "01yjm",
+        "01yxA",
+        "017ug",
+        "01PGz",
+        "01wpp",
+        "01PeV",
+        "01zGh",
+        "018sY",
+        "01Jdo",
+        "016E3",
+        "016P5",
+        "01apQ",
+        "01BqY",
+        "0149o"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "e93be6768c781463977ba1b3e63bdb0c66829f4383079e4d6bed51755c1d048a",
+      "candidate": "And he called his name Noah, saying, “This one will comfort us from our work and from the hardship of our hands, from the ground that YHWH cursed.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "The naming wordplay between Noah and yenachamenu (comfort) is a phonetic association. Hardship and cursed ground recall 3:17; no prediction beyond the speech is inserted.",
+        "alternatives": [
+          "This one will bring us relief"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.5.30",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01fF6",
+        "0192K",
+        "01tGz",
+        "01YrC",
+        "01VrZ",
+        "01C6S",
+        "01vxb",
+        "01kjb",
+        "012Vu",
+        "01L3Q",
+        "01HGZ",
+        "0164C",
+        "016RY",
+        "01fA1",
+        "01pXr"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "381c6f7d7359282feab7f747b45dbf9a22d227e4ffded7cf4679943db987a6d9",
+      "candidate": "And Lamech lived after he fathered Noah 595 years, and he fathered sons and daughters.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Source number and formula retained.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.5.31",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01WEX",
+        "01e9D",
+        "01peZ",
+        "01CNe",
+        "01nm5",
+        "01orh",
+        "01Acg",
+        "01D85",
+        "01BUn",
+        "01UF1",
+        "01zco"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "df92d460694e25e5f7ee0b9990cae48fa114c78d4f78b3d0e718c8523e2c2622",
+      "candidate": "And all the days of Lamech were 777 years, and he died.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Source total retained; compare witnesses before chronological decisions.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.5.32",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01GBT",
+        "01h66",
+        "016Dk",
+        "01r7r",
+        "01oJg",
+        "01me1",
+        "01oxa",
+        "01YiJ",
+        "01Ypk",
+        "01C33",
+        "01W8V",
+        "012Z4",
+        "01uX2",
+        "01TPk"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "799e846f40d9e776fecde7eb9e591285afe88536d4bbb0fe705a839d73e40e23",
+      "candidate": "And Noah was 500 years old, and Noah fathered Shem, Ham and Japheth.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Hebrew uses son of 500 years idiom. No birth order or simultaneous birth is inferred from the list.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    }
+  ]
+}

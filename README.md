@@ -4,10 +4,10 @@ An independent Tiqen open-source project investigating the Hebrew and Aramaic Sc
 
 This is an inquiry, not a creed or a conclusion. No religious institution, denomination, established theology, commentator, or later doctrinal tradition governs translation. No endorsement is claimed.
 
-## Current state — v0.2 working branch
+## Current state — v0.3 working branch
 - Complete Genesis source: 50 chapters, 1,533 verses, Westminster Leningrad Codex via Open Scriptures Hebrew Bible (OSHB).
 - Original source bytes and morphology preserved; Git blob and SHA-256 checks verified.
-- Genesis 1–3 (80 verses): preliminary English candidates, verse-level source anchors, and selected ambiguity records. No verse is human approved.
+- Genesis 1–5 (138 verses): preliminary English candidates, verse-level source anchors, and selected ambiguity records. No verse is human approved.
 - A SILO-inspired evidence-governance adapter implements an inspectable model → probe → repair → verify loop. It is a project-specific implementation, not a release of the SILO core.
 - 13 reproducible Genesis-wide lexical probes establish exact occurrence locators, not semantic conclusions.
 - No full manuscript collation, word-to-English alignment, external linguistic review, or doctrinal conclusions have been completed.
@@ -21,7 +21,7 @@ This is an inquiry, not a creed or a conclusion. No religious institution, denom
     python3 tools/jcs.py render
     python3 tools/jcs.py release-check
 
-The last command intentionally fails until human review and independent source/variant verification have been recorded. Open `genesis-pilot.html` in a browser for the three-chapter draft and Hebrew word analyses.
+The last command intentionally fails until human review and independent source/variant verification have been recorded. Open `genesis-pilot.html` in a browser for the five-chapter draft and Hebrew word analyses.
 
 ## Repository workflow
 - `main`: governance, pinned sources, validated infrastructure and explicitly unapproved pilot checkpoints.

@@ -1,0 +1,1316 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "verse": "Gen.4.1",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01L3V",
+        "01Nkc",
+        "018qm",
+        "01XRb",
+        "01AkY",
+        "01e5T",
+        "01MGG",
+        "016q3",
+        "01MDa",
+        "01WBd",
+        "01jGt",
+        "01tyS",
+        "01k6N",
+        "01mY8"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "5d6974ab356f910882e855f2652a96f31f9c0778e5df175eabf343de1a724861",
+      "candidate": "And the human knew Chavvah his wife, and she conceived and bore Cain. And she said, ‘I have acquired a man with YHWH.’",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Knew is the Hebrew expression in this conception context; do not replace wordplay between Cain and qaniti. The final et YHWH is syntactically contested (with, help, or object marking); the relationship is not decided by later theology.",
+        "alternatives": [
+          "I have acquired a man with the help of YHWH",
+          "I have gained a man with YHWH"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.4.2",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01Hod",
+        "01LbG",
+        "01jJf",
+        "01zJw",
+        "01Sho",
+        "018zu",
+        "016TZ",
+        "01mQU",
+        "015oN",
+        "01HQC",
+        "01tFU",
+        "01QHV",
+        "01ot3",
+        "01HBY"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "ed92adeed9a60c8083afd1ebc85d8f159b1b8f3b704828bc7a6d63d173a15316",
+      "candidate": "And she again bore his brother Abel. And Abel became a shepherd of the flock, and Cain was a worker of the ground.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Retain the echo of working the ground in 2:5 and 3:23. The source does not specify the time between births.",
+        "alternatives": [
+          "a keeper of sheep"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.4.3",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "015H9",
+        "01eWk",
+        "01UNQ",
+        "01GX8",
+        "01pky",
+        "013N5",
+        "01gv9",
+        "0128H",
+        "01cog"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "67b864e61d1f68aa508d7a86bd7aa32ccb2d7263ea34542d1afd3dc3bbc86470",
+      "candidate": "And it happened at the end of some days that Cain brought from the fruit of the ground a gift to YHWH.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Minchah is a gift/offering; do not assume that the gift must involve blood. The time expression is indefinite.",
+        "alternatives": [
+          "in the course of time",
+          "an offering to YHWH"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.4.4",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01dVq",
+        "01SmU",
+        "01xRR",
+        "01NYp",
+        "01Gjw",
+        "019Na",
+        "01xjb",
+        "0178y",
+        "01Vgg",
+        "01F1H",
+        "01j2J",
+        "01ch4",
+        "01etU"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "5d45b9556e8ce522378926714515473e8e65e5aa278412c2b3d0abb30eee3f46",
+      "candidate": "And Abel also brought from the firstborn of his flock and from their fat portions. And YHWH looked with regard upon Abel and upon his gift.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Preserve firstborn and fat portions. The verb expresses regard; the text does not state precisely why God regarded this offering.",
+        "alternatives": [
+          "looked favorably upon Abel and his offering"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.4.5",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01ean",
+        "01aJG",
+        "01nF8",
+        "01wEW",
+        "01fJd",
+        "01eEh",
+        "01K1s",
+        "0176o",
+        "01omx",
+        "01XBe",
+        "018A2"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "db300bb8708a97d554dcdfe300004d93c51e809ddc4a6fa43341d33b60a6a953",
+      "candidate": "But upon Cain and upon his gift he did not look with regard. And it burned greatly for Cain, and his face fell.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Literal idiom 'it burned for Cain' corresponds to anger; preserve linkage with 4:6. No motivation beyond the text is supplied.",
+        "alternatives": [
+          "Cain became very angry, and his face fell"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.4.6",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "013Qm",
+        "01yeG",
+        "011NW",
+        "01f13",
+        "015on",
+        "01b2J",
+        "01MnD",
+        "012B3",
+        "01eAA",
+        "01usA"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "85858bdb9a56935c0fd0e9bf7ac757a71fbe781e2cdb91eb39704d9cb82164a9",
+      "candidate": "And YHWH said to Cain, ‘Why has it burned for you, and why has your face fallen?",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Retain the two questions and connection to the preceding idiom.",
+        "alternatives": [
+          "Why are you angry"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.4.7",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01bmL",
+        "01DK9",
+        "017vQ",
+        "01JoL",
+        "01Zzg",
+        "01k3m",
+        "01Q2N",
+        "01Ggr",
+        "01hnA",
+        "017tY",
+        "012Dp",
+        "01BQa",
+        "01qNm",
+        "014xx",
+        "01E57"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "33eec01c0158218ea6133d0435a934352fc47dcb538a5f686b3875858ae21217",
+      "candidate": "‘If you do well, is there not a lifting up? But if you do not do well, sin is crouching at the opening; and its desire is toward you, but you shall rule over it.’",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Se'et is lifting/bearing, with possible referent to the fallen face or acceptance. Chatta't can denote sin or a sin offering in other contexts; the masculine participle and subsequent pronouns complicate the syntax. Teshuqah and mashal echo 3:16. No single moral-psychological or sacrificial interpretation is imposed.",
+        "alternatives": [
+          "If you do well, will you not be lifted up?",
+          "sin is crouching at the door",
+          "you must master it"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.4.8",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01zfG",
+        "01y3Z",
+        "01vtM",
+        "01BNu",
+        "01QTj",
+        "01Tgd",
+        "01hAp",
+        "01KNK",
+        "01nk3",
+        "01wj3",
+        "01vFK",
+        "01QNk",
+        "01h1i",
+        "01c5a"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "4d1752fd25f6b95c6c81f5ef6164a8f4da7aa47118ca3f32a0c9f210b4b4b53e",
+      "candidate": "And Cain spoke to Abel his brother. And it happened while they were in the field that Cain rose against Abel his brother and killed him.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "In this pinned Hebrew source the speech content is absent; no missing speech is reconstructed from another witness. Compare variants before deciding a footnote or adopted reading.",
+        "alternatives": [
+          "And Cain said to Abel his brother [speech not given in this witness]"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.4.9",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01MZK",
+        "01Hx4",
+        "01f6t",
+        "01BzF",
+        "01mrv",
+        "01TVv",
+        "01ZUH",
+        "01HWF",
+        "01rhu",
+        "017YX",
+        "01caE",
+        "01w2r",
+        "01j2a"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "f1264f0e03ba9090bc5c3a24daff0425d970f5fdddc762943464c375344debaf",
+      "candidate": "And YHWH said to Cain, ‘Where is Abel your brother?’ And he said, ‘I do not know. Am I keeper of my brother?’",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Shomer shares the root of keeping/guarding in 2:15 and 3:24; the rhetorical question remains a question.",
+        "alternatives": [
+          "Am I my brother's guardian?"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.4.10",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "014ei",
+        "01iQS",
+        "01pu1",
+        "019Gr",
+        "01jGA",
+        "01Q9B",
+        "018LK",
+        "01aWe",
+        "01JRh",
+        "01iqH"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "714773f5c5e70f4308fa11d116115724f7e15a19bba90db3bed1218f850bc7b0",
+      "candidate": "And he said, ‘What have you done? The voice of your brother's blood cries out to me from the ground.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "The Hebrew blood form and participle are plural, literally bloods crying. English singular collective blood is provisional; preserve plurality in the apparatus.",
+        "alternatives": [
+          "The voice of your brother's bloods is crying out to me"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.4.11",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "014ze",
+        "01Eur",
+        "01e9g",
+        "01hHu",
+        "01C47",
+        "01TWu",
+        "01EWV",
+        "01nDr",
+        "01NH6",
+        "01PP2",
+        "01sgH",
+        "017YZ",
+        "01DLP",
+        "01Wgd"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "f2a8c358030787dd5858bb5d933f7ee8c2d4623d56f1b63016c6607db021a235",
+      "candidate": "‘And now cursed are you from the ground that opened its mouth to receive your brother's blood from your hand.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Min can indicate source/separation or comparison here; preserve personification of ground. Blood is plural in Hebrew.",
+        "alternatives": [
+          "cursed are you away from the ground",
+          "cursed are you more than the ground"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.4.12",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01tA5",
+        "01FQu",
+        "01rxc",
+        "01185",
+        "01ssA",
+        "01un2",
+        "014Ei",
+        "01wp8",
+        "01fZr",
+        "01qsm",
+        "01Yvd",
+        "01qo8",
+        "01Rvz"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "a5ccc9cc65c379ee0d1478d6d6175f64aae9dca0f114525856bd433037bdd551",
+      "candidate": "‘When you work the ground, it shall no longer give its strength to you. A wanderer and a fugitive you shall be on the earth.’",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Two coordinated terms na and nad express movement/instability; distinguish their semantic contribution. Ground/earth distinction retained.",
+        "alternatives": [
+          "a restless wanderer"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.4.13",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01UiP",
+        "01zc2",
+        "01jWU",
+        "01WRL",
+        "01MEe",
+        "01Lz7",
+        "01C5b"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "1b6cb7eac1adf9d6d8ed0a4f317533b976ea8a71240f5a13016bba6d0ca864c0",
+      "candidate": "And Cain said to YHWH, ‘My iniquity is greater than can be borne.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Avon can include wrongdoing, guilt and consequence; nasa can mean bearing or forgiving. The exact balance of guilt versus punishment is unresolved.",
+        "alternatives": [
+          "My punishment is too great to bear",
+          "My guilt is too great to be forgiven"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.4.14",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01KGK",
+        "01V8j",
+        "01PaR",
+        "01Env",
+        "018Dt",
+        "01iSw",
+        "01cX6",
+        "01nM3",
+        "017Xe",
+        "01noN",
+        "01hHR",
+        "01CoS",
+        "01KXg",
+        "01Gq2",
+        "01sk8",
+        "01Vfr",
+        "01tkY"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "a6319818dd5b4ccdc4c927970af613c3a8da14389c9dc9feb73980afba40619a",
+      "candidate": "‘Look, today you have driven me from the surface of the ground, and from your presence I shall be hidden; and I shall be a wanderer and a fugitive on the earth, and anyone who finds me shall kill me.’",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Retain Cain's prediction as speech, not a verified outcome. Presence renders the idiom face.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.4.15",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01r5i",
+        "012bH",
+        "01wCy",
+        "012ee",
+        "01b7E",
+        "0145a",
+        "01Gby",
+        "01t6e",
+        "014wi",
+        "01LNA",
+        "01bU4",
+        "01R6Q",
+        "01LiE",
+        "01uCS",
+        "01taS",
+        "01Erp",
+        "01azc",
+        "01HpH"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "aa17d0dd3bc20299830b41b51ca7ca5b3cfe48688aadaa28cb064867e0388bde",
+      "candidate": "And YHWH said to him, ‘Therefore, if anyone kills Cain, vengeance shall be taken sevenfold.’ And YHWH set a sign for Cain so that anyone finding him should not strike him.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "The passive vengeance expression leaves the implementing agent unexpressed. The English construction must not suggest the killer is the one avenged. The sign is set for Cain; the source does not specify it was on his body.",
+        "alternatives": [
+          "vengeance shall be taken sevenfold",
+          "YHWH appointed a sign for Cain"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "candidate revised; independent verification pending",
+        "history": [
+          {
+            "prior_candidate": "And YHWH said to him, ‘Therefore, anyone who kills Cain shall be avenged sevenfold.’ And YHWH set a sign for Cain so that anyone finding him should not strike him.",
+            "prior_candidate_sha256": "102a2c69415ad6b64caf77bb6f59bb2a8741a8a057c065023801fd1021e8e7f1",
+            "new_candidate_sha256": "aa17d0dd3bc20299830b41b51ca7ca5b3cfe48688aadaa28cb064867e0388bde",
+            "reason": "Avoid unintended English subject of vengeance; preserve agentless passive from the source clause.",
+            "status": "draft AI revision, not human verified"
+          }
+        ]
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.4.16",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01wcd",
+        "01DR2",
+        "018MF",
+        "015wJ",
+        "01AuA",
+        "01pa7",
+        "011Q7",
+        "01147",
+        "01qpX"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "a325af8c379234e8a0bb43603b0ff22e71f784e4566575633745cae537f027fb",
+      "candidate": "And Cain went out from before YHWH and settled in the land of Nod, east of Eden.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Nod is a place-name with sound relation to wandering in 4:12,14; no geographic identification inferred.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.4.17",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01eEg",
+        "01FHa",
+        "01ExS",
+        "0116M",
+        "01nj6",
+        "017hm",
+        "01yrZ",
+        "01cpd",
+        "01QR7",
+        "01388",
+        "01D9B",
+        "01KQr",
+        "01bRM",
+        "01TPs",
+        "01Mef",
+        "01UeD",
+        "01Ddz"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "8fbe22630d1af3146bbcd8b0df6956dcdb462379ededb44c1993d50405842ef4",
+      "candidate": "And Cain knew his wife, and she conceived and bore Enoch. And he was building a city, and called the name of the city according to his son's name, Enoch.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Preserve the progressive construction building; do not infer unstated city size or completion.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.4.18",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01VYG",
+        "01zd1",
+        "01mw6",
+        "014AV",
+        "01RJM",
+        "01ZPm",
+        "01aZX",
+        "01QJg",
+        "01P5E",
+        "01yrH",
+        "01sud",
+        "01id4",
+        "01rbK",
+        "01fQG",
+        "01HAz",
+        "01J4B"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "7d68ecd67c53905c84acaabcef647b1d89b3561b31df4ade3d847a1199e67c7d",
+      "candidate": "And to Enoch was born Irad, and Irad fathered Mehujael, and Mehujael fathered Methushael, and Methushael fathered Lamech.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Retain genealogical formula and distinguish Methushael from Methuselah in chapter 5. The repeated Mehujael spelling is not identical in this source and should be preserved in Hebrew.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.4.19",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01cc4",
+        "01oRq",
+        "01cUw",
+        "01MVU",
+        "01CE4",
+        "01Li4",
+        "01L6s",
+        "01g5n",
+        "01jmB",
+        "01kmE",
+        "01hyH"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "54c4bf208396bcdcffed96fb45f7a26fe19b16ef04ec11a164d82ef08ac5b92c",
+      "candidate": "And Lamech took two wives for himself; the name of the first was Adah, and the name of the second Zillah.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Reports action without adding an ethical verdict.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.4.20",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01DMx",
+        "01D1c",
+        "01sgn",
+        "01cLA",
+        "01Jrt",
+        "01jwP",
+        "01XZe",
+        "01dip",
+        "01f7v",
+        "015hr"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "30b122b64b7282d3da2f37f6cb80a763fbb2ed37d0f8d35ea284d6868cf7c3cc",
+      "candidate": "And Adah bore Jabal; he was the father of those who live in tents and keep livestock.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Father of may denote an ancestral or founding relationship; the second activity is supplied idiomatically from livestock without a separate Hebrew verb.",
+        "alternatives": [
+          "the father of tent dwellers and livestock keepers"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.4.21",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01RDs",
+        "01Tvm",
+        "011vy",
+        "01JzC",
+        "01Pv9",
+        "01u6Y",
+        "01iTM",
+        "01jDe",
+        "01uHz",
+        "012iJ"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "bd2f7c3801306de92081a36682096cbb3232c480e97e4ce5adb15b21d868527a",
+      "candidate": "And the name of his brother was Jubal; he was the father of all who handle the lyre and pipe.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Instrument identifications are approximate; preserve both distinct instrument names without assigning precise modern equivalents.",
+        "alternatives": [
+          "all who play the kinnor and ugav"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.4.22",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01evD",
+        "01vKo",
+        "01mvJ",
+        "01pDQ",
+        "01deG",
+        "01Nvj",
+        "01Gye",
+        "01qCo",
+        "01h3K",
+        "01USJ",
+        "01rMp",
+        "01sd2",
+        "01Ssu",
+        "01x1x",
+        "01w5T",
+        "01FrL"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "d6f7498f232adbcc872e25e199f959bebdf22e0b88043125ff25528174f43c9b",
+      "candidate": "And Zillah also bore Tubal-Cain, a sharpener of every worker in copper and iron; and the sister of Tubal-Cain was Naamah.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Lotesh and choresh present a grammatical and lexical difficulty; the English phrase is deliberately provisional. Nechoshet can refer to copper/bronze; no particular metallurgical technology is established by the translation alone.",
+        "alternatives": [
+          "a forger of implements of bronze and iron",
+          "an instructor of every worker in copper and iron"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.4.23",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01q3X",
+        "01YjW",
+        "014i9",
+        "01Afw",
+        "01Vcq",
+        "01eF7",
+        "01wPX",
+        "01tUi",
+        "01S6i",
+        "01KNH",
+        "01XUc",
+        "01KGa",
+        "01jzU",
+        "013ws",
+        "01nkE",
+        "01UeK",
+        "01CYD"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "aa47de9fa61ff2a5f4d9dd9e9f39b2ffa20f49e93d0b15abd07fa5d4e100c25e",
+      "candidate": "And Lamech said to his wives, ‘Adah and Zillah, hear my voice; wives of Lamech, listen to my utterance: for I have killed a man for my wound, and a young man for my bruise.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Poetic parallelism retained; the syntax permits debate about the relationship of injury to killing and whether the lines report one or multiple persons. No narrative reconstruction is added.",
+        "alternatives": [
+          "for a wound to me",
+          "for my injury"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.4.24",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "019gs",
+        "01GTQ",
+        "01gKo",
+        "01oZb",
+        "01KCy",
+        "01juz",
+        "01DH2"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "b449bd45add9f6f9d33d6ab854ade3c516d3c61f900ce6bbd1de4a8bda78678c",
+      "candidate": "‘For Cain is avenged sevenfold, and Lamech seventy-seven.’",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Hebrew states seventy and seven without the repeated fold suffix; the parallel suggests the measure of retribution. This is Lamech's speech, not a divine mandate.",
+        "alternatives": [
+          "seventy-sevenfold"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.4.25",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "014VF",
+        "0172H",
+        "0125j",
+        "01Vo3",
+        "01dhD",
+        "016uw",
+        "01zjv",
+        "011Mn",
+        "016qW",
+        "01Zjx",
+        "01aoZ",
+        "01EJP",
+        "014HM",
+        "01EjA",
+        "01E1f",
+        "01Hwq",
+        "01MWU",
+        "01vD2",
+        "01ygZ",
+        "016YP",
+        "01UhH",
+        "01MSM"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "4c9190058cdcb04b01bcb262b4b4873da4f05e04d3db0f9cadb35bc7799741a4",
+      "candidate": "And Adam knew his wife again, and she bore a son and called his name Seth, ‘For God has appointed for me another offspring in place of Abel, for Cain killed him.’",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Seth/shat is explicit naming wordplay. Zera is offspring/seed; retain continuity with 3:15 without choosing a messianic reading.",
+        "alternatives": [
+          "another seed"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.4.26",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01TYN",
+        "01cMr",
+        "014Up",
+        "01pa1",
+        "01GDg",
+        "01ZxK",
+        "01KpZ",
+        "01nwq",
+        "01Lgy",
+        "015AY",
+        "01HUX",
+        "01RYU",
+        "013Q1",
+        "01ikx"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "8722c5374aea44238596c333234f7bb26eb7f563af8f931478c65e0ded7b51bc",
+      "candidate": "And to Seth also a son was born, and he called his name Enosh. Then a beginning was made of calling on the name of YHWH.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "The passive formulation leaves the agent unstated. Huchal requires morphological and contextual review; competing interpretations include beginning and alleged profanation.",
+        "alternatives": [
+          "Then people began to call on the name of YHWH",
+          "Then the name of YHWH began to be invoked"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    }
+  ]
+}
