@@ -19,7 +19,7 @@ This is an inquiry, not a creed or a conclusion. No religious institution, denom
 - [Election and inheritance: Ishmael/Isaac](docs/ISAAC_ISHMAEL_ELECTION.md): 43 new drafts, 192 context Swete rows, 258 Nestle verses, 30 paired source tag controls and 22 paired scoped model obligations.
 - [Purpose of election, righteousness, justice and judgment](docs/ELECTION_JUSTICE_JUDGMENT.md): Genesis 18–19 (71 drafts), holistic prophetic and NT context, 52 paired tag vectors and 29 scoped formal model checks.
 - [Abraham’s test, offering, faith and resurrection](docs/ABRAHAM_TEST_OFFERING.md): Genesis 20–22 (76 drafts), 77 paired full tag vectors, 31 scoped model obligations and 11 edition phrase checks.
-- [Inheritance, death and covenant succession](docs/INHERITANCE_SUCCESSION.md): Genesis 23–25 (121 drafts), 110 paired full tag vectors, 32 scoped model obligations and 15 edition phrase checks; kernel execution pending, prior checkpoint remains latest verified.
+- [Inheritance, death and covenant succession](docs/INHERITANCE_SUCCESSION.md): Genesis 23–25 (121 drafts), 110 paired full tag vectors, 32 scoped model obligations and 15 edition phrase checks; standalone Lean and Isabelle PASS ([CI](https://github.com/tiqensum/judean-christian-scriptures/actions/runs/52538131811)); full cumulative kernel execution pending, prior checkpoint remains latest cumulatively verified.
 - No full manuscript collation, word-to-English alignment, external linguistic review, or doctrinal conclusions have been completed.
 
 ## Run (Python 3.10+, standard library only)
