@@ -1,0 +1,196 @@
+{
+  "id": "SCRIPTURE-JUDGMENT-SPINE-010",
+  "parent": "SCRIPTURE-REGENCY-SPINE-009",
+  "parent_sha256": "7afefdb7996f8eda47a907dead6ac052a0ae3f3f9069cedf710574733a386f51",
+  "nodes": [
+    {
+      "id": "J01",
+      "name": "Paired epistles complete morphological concordance",
+      "lane": "text",
+      "dependencies": [
+        "H06",
+        "Q08"
+      ],
+      "anchors": [
+        "Jude 1–25",
+        "2 Pet 1–3"
+      ]
+    },
+    {
+      "id": "J02",
+      "name": "Shared teacher frame, dominion, reviling and angelic restraint",
+      "lane": "text",
+      "dependencies": [
+        "J01",
+        "S04",
+        "V10"
+      ],
+      "anchors": [
+        "Jude 4,8–10",
+        "2 Pet 2:1–3,10–12"
+      ]
+    },
+    {
+      "id": "J03",
+      "name": "Judicial gloom and keeping applied to current humans",
+      "lane": "text",
+      "dependencies": [
+        "J01",
+        "H06",
+        "Q08",
+        "J02"
+      ],
+      "anchors": [
+        "Jude 6,13",
+        "2 Pet 2:4,9,17;3:7"
+      ]
+    },
+    {
+      "id": "J04",
+      "name": "Purpose of divine participation, escape and renewed entanglement",
+      "lane": "text/bridge",
+      "dependencies": [
+        "J01",
+        "L02",
+        "G04"
+      ],
+      "anchors": [
+        "2 Pet 1:4–11",
+        "2 Pet 2:18–22",
+        "Jude 21,24"
+      ]
+    },
+    {
+      "id": "J05",
+      "name": "Watchers contact versus scope of Enoch quotation",
+      "lane": "context",
+      "dependencies": [
+        "J01",
+        "J02"
+      ],
+      "anchors": [
+        "Jude 6–7,13–15",
+        "2 Pet 2:4",
+        "1 En 1,6,9,10,15,21"
+      ]
+    },
+    {
+      "id": "J06",
+      "name": "Conditional supposition versus assertive Jude framing",
+      "lane": "syntax",
+      "dependencies": [
+        "J01",
+        "J02",
+        "J05"
+      ],
+      "anchors": [
+        "2 Pet 2:4–9,20",
+        "Jude 5–7,14"
+      ]
+    },
+    {
+      "id": "J07",
+      "name": "Heavenly restraining rebuke versus report of wrongdoing",
+      "lane": "bridge",
+      "dependencies": [
+        "J02",
+        "J05",
+        "J06"
+      ],
+      "anchors": [
+        "Jude 9",
+        "2 Pet 2:11",
+        "Zech 3:1–2",
+        "Acts 23:2–5",
+        "1 En 9"
+      ]
+    },
+    {
+      "id": "J08",
+      "name": "Judicial imagery is not an exclusive nature predicate",
+      "lane": "reception",
+      "dependencies": [
+        "J03",
+        "S05",
+        "V07"
+      ],
+      "anchors": [
+        "Isa 14:4,12–16",
+        "Isa 24:21–22",
+        "Jude 7,13",
+        "2 Pet 2:6,17"
+      ]
+    },
+    {
+      "id": "J09",
+      "name": "Culpable historical human messenger route",
+      "lane": "candidate",
+      "dependencies": [
+        "J02",
+        "J04",
+        "J08",
+        "S09",
+        "V10",
+        "H07"
+      ],
+      "anchors": [
+        "Mal 2:7–9",
+        "Jude 6,11",
+        "2 Pet 2:4"
+      ]
+    },
+    {
+      "id": "J10",
+      "name": "Contextual Watchers-route under historical impeccability",
+      "lane": "candidate",
+      "dependencies": [
+        "J05",
+        "J06",
+        "J07",
+        "H07",
+        "J09"
+      ],
+      "anchors": [
+        "Jude 6–9,14–15",
+        "2 Pet 2:4–11"
+      ]
+    },
+    {
+      "id": "J11",
+      "name": "Composed historical exclusion and disjunctive routes",
+      "lane": "bridge",
+      "dependencies": [
+        "J09",
+        "J10",
+        "H05",
+        "H07",
+        "S09",
+        "Q09"
+      ],
+      "anchors": [
+        "Gen 6:1–5",
+        "Jude 6–7",
+        "2 Pet 2:4",
+        "Luke 20:34–36"
+      ]
+    },
+    {
+      "id": "J12",
+      "name": "Genesis 6 candidate without invented identity",
+      "lane": "candidate",
+      "dependencies": [
+        "J11",
+        "Q01",
+        "Q03",
+        "V10",
+        "J04"
+      ],
+      "anchors": [
+        "Gen 3:6;5:1–32;6:1–13",
+        "Jude 6",
+        "2 Pet 2:4"
+      ]
+    }
+  ],
+  "note": "Research dependency edges, not automatic entailments. Distinguish contextual literature, semantic framing and historically scoped completion. No asserted identification of exact actors."
+}
