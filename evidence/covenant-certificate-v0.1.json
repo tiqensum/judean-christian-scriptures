@@ -1,0 +1,155 @@
+{
+  "id": "SCRIPTURE-COVENANT-CHOICE-008",
+  "source": "Corpus/GenesisFoundation/Genesis.oshb.xml",
+  "source_sha256": "0526e5c9a5fb4d907847645f954ed3d1268fa69decbd872056cedd2668d86449",
+  "ledger_sha256": "9de35760cde3e97df3a9859860fae26410e3f511f5d345593f520d37891f53e9",
+  "verse_count": 1533,
+  "selected_lemma_ids": [
+    977,
+    1121,
+    1323,
+    2896,
+    3205,
+    3947,
+    7200,
+    7451
+  ],
+  "verse_encoding": "100*chapter+verse",
+  "birth_pair": "adjacent absolute plural son and daughter nouns (OSHB Ncmpa/Ncfpa) with H3205 somewhere in verse",
+  "summary": {
+    "see_good_rows": [
+      [
+        104,
+        [
+          7200,
+          2896
+        ]
+      ],
+      [
+        110,
+        [
+          7200,
+          2896
+        ]
+      ],
+      [
+        112,
+        [
+          7200,
+          2896
+        ]
+      ],
+      [
+        118,
+        [
+          7200,
+          2896
+        ]
+      ],
+      [
+        121,
+        [
+          7200,
+          2896
+        ]
+      ],
+      [
+        125,
+        [
+          7200,
+          2896
+        ]
+      ],
+      [
+        131,
+        [
+          7200,
+          2896
+        ]
+      ],
+      [
+        306,
+        [
+          7200,
+          2896,
+          3947
+        ]
+      ],
+      [
+        602,
+        [
+          7200,
+          2896,
+          3947,
+          977
+        ]
+      ],
+      [
+        4016,
+        [
+          7200,
+          2896
+        ]
+      ],
+      [
+        4122,
+        [
+          7200,
+          2896
+        ]
+      ],
+      [
+        4915,
+        [
+          7200,
+          2896
+        ]
+      ]
+    ],
+    "see_good_take": [
+      306,
+      602
+    ],
+    "choose": [
+      602,
+      1311
+    ],
+    "birth_plural_pair": [
+      504,
+      507,
+      510,
+      513,
+      516,
+      519,
+      522,
+      526,
+      530,
+      1111,
+      1113,
+      1115,
+      1117,
+      1119,
+      1121,
+      1123,
+      1125
+    ],
+    "see_evil": [
+      605,
+      2808,
+      4434,
+      5015
+    ],
+    "preflood_birth_pair": [
+      504,
+      507,
+      510,
+      513,
+      516,
+      519,
+      522,
+      526,
+      530
+    ]
+  },
+  "attribution": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0). Westminster Leningrad Codex base."
+}
