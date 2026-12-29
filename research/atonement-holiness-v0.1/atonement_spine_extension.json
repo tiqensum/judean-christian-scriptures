@@ -1,0 +1,273 @@
+{
+  "id": "SCRIPTURE-ATONEMENT-SPINE-014",
+  "parent": "SCRIPTURE-VOCATION-SPINE-013",
+  "parent_sha256": "9503720d63436485f662c6ae2b95d246dc29f2b19e631747d84b0291ff63cd5d",
+  "policy": "Dependencies are research integration prerequisites, not asserted entailments. Source, reception and conditional bridge lanes retained.",
+  "nodes": [
+    {
+      "id": "Y01",
+      "name": "Genesis offering, faith, obedience and provided ram",
+      "lane": "text/reception",
+      "dependencies": [
+        "L01",
+        "Q01",
+        "X01"
+      ],
+      "anchors": [
+        "Gen 4:3–7;8:20–21;22:1–18",
+        "Heb 11:4,17–19"
+      ]
+    },
+    {
+      "id": "Y02",
+      "name": "Passover blood sign and covenant inauguration",
+      "lane": "text/reception",
+      "dependencies": [
+        "Y01",
+        "U02",
+        "S02"
+      ],
+      "anchors": [
+        "Exod 12:13;24:8",
+        "Matt 26:28",
+        "1 Cor 5:7",
+        "Heb 9:18–20"
+      ]
+    },
+    {
+      "id": "Y03",
+      "name": "Atonement lexemes and objects: persons, altar and sanctuary",
+      "lane": "text",
+      "dependencies": [
+        "Y02",
+        "S02",
+        "S03"
+      ],
+      "anchors": [
+        "Lev 1;4;16:16,20,30,33",
+        "Exod 30:10"
+      ]
+    },
+    {
+      "id": "Y04",
+      "name": "Blood life given on altar; qualified local blood scope",
+      "lane": "text/bridge",
+      "dependencies": [
+        "Y03",
+        "L01",
+        "Y02"
+      ],
+      "anchors": [
+        "Lev 17:11;5:11–13",
+        "Num 17:11–13 MT",
+        "Heb 9:22"
+      ]
+    },
+    {
+      "id": "Y05",
+      "name": "Atonement, restitution and promised forgiveness",
+      "lane": "text/bridge",
+      "dependencies": [
+        "Y03",
+        "Y04",
+        "L03"
+      ],
+      "anchors": [
+        "Lev 4:20,26;5:11–16",
+        "Exod 30:15–16"
+      ]
+    },
+    {
+      "id": "Y06",
+      "name": "Day of Atonement: purification, confession and removal",
+      "lane": "text",
+      "dependencies": [
+        "Y03",
+        "Y04",
+        "S03"
+      ],
+      "anchors": [
+        "Lev 16:7–34;17:11"
+      ]
+    },
+    {
+      "id": "Y07",
+      "name": "Prophetic critique of unfaithful ritual; justice and contrition",
+      "lane": "text/bridge",
+      "dependencies": [
+        "Y01",
+        "Y05",
+        "Q05"
+      ],
+      "anchors": [
+        "Isa 1:11–17;58",
+        "Ps 40:7–9;51:18–21",
+        "Hos 6:6",
+        "Mic 6:6–8"
+      ]
+    },
+    {
+      "id": "Y08",
+      "name": "Servant bears sins, guilt offering and restorative purpose",
+      "lane": "text/reception",
+      "dependencies": [
+        "Y05",
+        "Y06",
+        "Y07",
+        "X08"
+      ],
+      "anchors": [
+        "Isa 52:13–53:12",
+        "1 Pet 2:24",
+        "Heb 9:28"
+      ]
+    },
+    {
+      "id": "Y09",
+      "name": "New covenant: forgiveness, inward law, cleansing and spirit",
+      "lane": "text/reception",
+      "dependencies": [
+        "Y05",
+        "Y07",
+        "U03",
+        "S08"
+      ],
+      "anchors": [
+        "Jer 31:31–34",
+        "Ezek 36:25–27",
+        "Heb 8:6–13;10:15–18"
+      ]
+    },
+    {
+      "id": "Y10",
+      "name": "Greek body prepared; obedient self-offering and appointed priest",
+      "lane": "reception",
+      "dependencies": [
+        "Y07",
+        "Y08",
+        "X09",
+        "X11"
+      ],
+      "anchors": [
+        "Ps 40:7 MT / Ps 39:7 Swete",
+        "Heb 10:5–10;7:27;9:14"
+      ]
+    },
+    {
+      "id": "Y11",
+      "name": "Flesh purity versus conscience cleansing; sacrifice once",
+      "lane": "text/bridge",
+      "dependencies": [
+        "Y06",
+        "Y09",
+        "Y10",
+        "X11"
+      ],
+      "anchors": [
+        "Heb 9:9–15,22,26–28;10:1–18"
+      ]
+    },
+    {
+      "id": "Y12",
+      "name": "God initiates justification and reconciliation through death",
+      "lane": "text/bridge",
+      "dependencies": [
+        "Y02",
+        "Y08",
+        "Y11",
+        "L04"
+      ],
+      "anchors": [
+        "Rom 3:23–26;5:8–11",
+        "2 Cor 5:14–21",
+        "1 John 4:10"
+      ]
+    },
+    {
+      "id": "Y13",
+      "name": "Reconciliation to living priest, one body and access",
+      "lane": "bridge",
+      "dependencies": [
+        "Y11",
+        "Y12",
+        "U06",
+        "X11"
+      ],
+      "anchors": [
+        "Rom 5:10",
+        "Eph 2:13–18",
+        "Heb 7:24–25;10:19–22",
+        "Col 1:20–23"
+      ]
+    },
+    {
+      "id": "Y14",
+      "name": "Participation in death and life; righteousness and holiness",
+      "lane": "text/bridge",
+      "dependencies": [
+        "Y09",
+        "Y12",
+        "Y13",
+        "L04"
+      ],
+      "anchors": [
+        "Rom 6:3–23",
+        "2 Cor 5:14–17",
+        "1 Pet 2:24"
+      ]
+    },
+    {
+      "id": "Y15",
+      "name": "Holy calling, God sanctifies, human response and confession",
+      "lane": "text/reception",
+      "dependencies": [
+        "Y09",
+        "Y14",
+        "U12",
+        "S07"
+      ],
+      "anchors": [
+        "Lev 19:2;20:7–8",
+        "1 Pet 1:15–16",
+        "1 John 1:7–9;2:1–2",
+        "Heb 10:14"
+      ]
+    },
+    {
+      "id": "Y16",
+      "name": "Lived spiritual offerings, not repeated sin offering",
+      "lane": "text/bridge",
+      "dependencies": [
+        "Y11",
+        "Y14",
+        "Y15"
+      ],
+      "anchors": [
+        "Heb 10:18;13:12,15–16",
+        "1 Pet 2:5,9"
+      ]
+    },
+    {
+      "id": "Y17",
+      "name": "Redeemed heirs, continued faith, resurrection and glory",
+      "lane": "bridge",
+      "dependencies": [
+        "Y12",
+        "Y13",
+        "Y14",
+        "Y15",
+        "X12",
+        "U11",
+        "W10"
+      ],
+      "anchors": [
+        "Heb 9:15",
+        "Rom 6:22–23",
+        "Col 1:22–23",
+        "Gal 3:29",
+        "1 Cor 15:23–28",
+        "Heb 2:10"
+      ]
+    }
+  ]
+}
