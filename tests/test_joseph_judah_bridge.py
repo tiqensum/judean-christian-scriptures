@@ -16,4 +16,4 @@ class JosephJudahTests(unittest.TestCase):
   d={r[0]:r for c in (37,38,39) for r in jcs.drafts_for(c)}
   for ref,phrase in {'Gen.37.21':'take his life','Gen.37.32':'Please identify','Gen.37.35':'Sheol','Gen.38.25':'Please identify','Gen.38.26':'more righteous than I','Gen.39.9':'sin against God','Gen.39.12':'fled','Gen.39.21':'YHWH was with Joseph'}.items():self.assertIn(phrase,d[ref][1])
   for ref in ('Gen.37.3','Gen.37.28','Gen.37.36','Gen.38.2','Gen.38.21','Gen.38.26','Gen.39.9'):self.assertTrue(d[ref][3])
-  self.assertEqual(len(jcs.release_errors(jcs.validate())),1291)
+  self.assertEqual(len(jcs.release_errors(jcs.validate())),1387)

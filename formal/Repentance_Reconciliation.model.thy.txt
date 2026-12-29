@@ -1,0 +1,220 @@
+text \<open>Scoped narrative relations and countervaluations, not imported doctrine.\<close>
+
+datatype pledge_episode = ReubenPledge | JudahPledge
+datatype liability_bearer = SonsBearer | SelfBearer
+fun liabilityBearer :: "pledge_episode => liability_bearer" where
+ "liabilityBearer ReubenPledge = SonsBearer" | "liabilityBearer JudahPledge = SelfBearer"
+fun offersSelf :: "pledge_episode => bool" where
+ "offersSelf ReubenPledge = False" | "offersSelf JudahPledge = True"
+
+lemma reuben_and_judah_different_liability_bearers: "liabilityBearer ReubenPledge ~= liabilityBearer JudahPledge & offersSelf JudahPledge & ~ offersSelf ReubenPledge" by simp
+
+record journey_frame =
+  famineSevere :: bool
+  benjaminCondition :: bool
+  judahPersonallyPledges :: bool
+  fatherAuthorizes :: bool
+  survivalAim :: bool
+
+definition journeyA :: journey_frame where "journeyA = (|famineSevere=True,benjaminCondition=True,judahPersonallyPledges=True,fatherAuthorizes=True,survivalAim=True|)"
+
+lemma personal_surety_precedes_authorized_survival_journey: "judahPersonallyPledges journeyA & fatherAuthorizes journeyA & survivalAim journeyA" by (simp add: journeyA_def)
+
+record silver_frame =
+  silverReturnedByJosephOrder :: bool
+  brothersReturnSilver :: bool
+  brothersKnowPlacer :: bool
+  stewardAttributesGiftToGod :: bool
+
+definition silverA :: silver_frame where "silverA = (|silverReturnedByJosephOrder=True,brothersReturnSilver=True,brothersKnowPlacer=False,stewardAttributesGiftToGod=True|)"
+
+definition silverB :: silver_frame where "silverB = (|silverReturnedByJosephOrder=True,brothersReturnSilver=True,brothersKnowPlacer=True,stewardAttributesGiftToGod=True|)"
+
+lemma returning_silver_does_not_entail_knowledge_of_placer: "silverReturnedByJosephOrder silverA = silverReturnedByJosephOrder silverB & brothersReturnSilver silverA = brothersReturnSilver silverB & stewardAttributesGiftToGod silverA = stewardAttributesGiftToGod silverB & brothersKnowPlacer silverA ~= brothersKnowPlacer silverB" by (simp add: silverA_def silverB_def)
+
+record hospitality_frame =
+  brothersFearEnslavement :: bool
+  josephOrdersMeal :: bool
+  simeonReleased :: bool
+  actualHostilePurpose :: bool
+
+definition hospitalA :: hospitality_frame where "hospitalA = (|brothersFearEnslavement=True,josephOrdersMeal=True,simeonReleased=True,actualHostilePurpose=False|)"
+
+definition hospitalB :: hospitality_frame where "hospitalB = (|brothersFearEnslavement=True,josephOrdersMeal=True,simeonReleased=True,actualHostilePurpose=True|)"
+
+lemma fear_and_observed_house_entry_do_not_determine_purpose: "brothersFearEnslavement hospitalA = brothersFearEnslavement hospitalB & actualHostilePurpose hospitalA ~= actualHostilePurpose hospitalB" by (simp add: hospitalA_def hospitalB_def)
+
+lemma narrated_hospitality_despite_fear: "brothersFearEnslavement hospitalA & josephOrdersMeal hospitalA & simeonReleased hospitalA" by (simp add: hospitalA_def)
+
+record meal_frame =
+  egyptiansRejectSharedMeal :: bool
+  narratorAttributesToEgyptians :: bool
+  divineUniversalProhibition :: bool
+
+definition mealA :: meal_frame where "mealA = (|egyptiansRejectSharedMeal=True,narratorAttributesToEgyptians=True,divineUniversalProhibition=False|)"
+
+definition mealB :: meal_frame where "mealB = (|egyptiansRejectSharedMeal=True,narratorAttributesToEgyptians=True,divineUniversalProhibition=True|)"
+
+lemma cultural_abomination_not_divine_universal_law: "egyptiansRejectSharedMeal mealA = egyptiansRejectSharedMeal mealB & narratorAttributesToEgyptians mealA = narratorAttributesToEgyptians mealB & divineUniversalProhibition mealA ~= divineUniversalProhibition mealB" by (simp add: mealA_def mealB_def)
+
+datatype cup_provenance = Planted | Taken
+definition cupFound :: "cup_provenance => bool" where "cupFound p = True"
+fun theftByHolder :: "cup_provenance => bool" where
+ "theftByHolder Planted = False" | "theftByHolder Taken = True"
+
+lemma same_observed_cup_different_causal_provenance: "cupFound Planted = cupFound Taken & theftByHolder Planted ~= theftByHolder Taken" by (simp add: cupFound_def)
+
+lemma possession_does_not_entail_theft: "~ (ALL p. cupFound p --> theftByHolder p)" by (rule notI, drule_tac x=Planted in spec, simp add: cupFound_def)
+
+record divination_frame =
+  divinationAssertedInSpeech :: bool
+  josephOrderedCupPlacement :: bool
+  actualDivinationNeeded :: bool
+  divinationUniversallyAuthorized :: bool
+
+definition divA :: divination_frame where "divA = (|divinationAssertedInSpeech=True,josephOrderedCupPlacement=True,actualDivinationNeeded=False,divinationUniversallyAuthorized=False|)"
+
+definition divB :: divination_frame where "divB = (|divinationAssertedInSpeech=True,josephOrderedCupPlacement=True,actualDivinationNeeded=True,divinationUniversallyAuthorized=False|)"
+
+definition divC :: divination_frame where "divC = (|divinationAssertedInSpeech=True,josephOrderedCupPlacement=True,actualDivinationNeeded=False,divinationUniversallyAuthorized=True|)"
+
+lemma divination_claim_not_required_cause_of_knowledge: "divinationAssertedInSpeech divA = divinationAssertedInSpeech divB & josephOrderedCupPlacement divA = josephOrderedCupPlacement divB & actualDivinationNeeded divA ~= actualDivinationNeeded divB" by (simp add: divA_def divB_def)
+
+lemma reported_divination_not_universal_authorization: "divinationAssertedInSpeech divA = divinationAssertedInSpeech divC & josephOrderedCupPlacement divA = josephOrderedCupPlacement divC & divinationUniversallyAuthorized divA ~= divinationUniversallyAuthorized divC" by (simp add: divA_def divC_def)
+
+datatype penalty_plan = BrothersPlan | StewardPlan | JosephPlan
+fun holderDeath :: "penalty_plan => bool" where "holderDeath BrothersPlan = True" | "holderDeath _ = False"
+fun otherBrothersEnslaved :: "penalty_plan => bool" where "otherBrothersEnslaved BrothersPlan = True" | "otherBrothersEnslaved _ = False"
+fun holderEnslaved :: "penalty_plan => bool" where "holderEnslaved BrothersPlan = False" | "holderEnslaved _ = True"
+
+lemma proposed_death_not_steward_or_joseph_terms: "holderDeath BrothersPlan & ~ holderDeath StewardPlan & ~ holderDeath JosephPlan" by simp
+
+lemma joseph_releases_other_brothers_under_terms: "holderEnslaved JosephPlan & ~ otherBrothersEnslaved JosephPlan" by simp
+
+record guilt_frame =
+  brothersAdmittedPreviousHarm :: bool
+  cupFound :: bool
+  judahAcknowledgesIniquity :: bool
+  benjaminStoleCup :: bool
+
+definition guiltA :: guilt_frame where "guiltA = (|brothersAdmittedPreviousHarm=True,cupFound=True,judahAcknowledgesIniquity=True,benjaminStoleCup=False|)"
+
+definition guiltB :: guilt_frame where "guiltB = (|brothersAdmittedPreviousHarm=True,cupFound=True,judahAcknowledgesIniquity=True,benjaminStoleCup=True|)"
+
+lemma acknowledged_earlier_guilt_not_confession_of_cup_theft: "brothersAdmittedPreviousHarm guiltA = brothersAdmittedPreviousHarm guiltB & cupFound guiltA = cupFound guiltB & judahAcknowledgesIniquity guiltA = judahAcknowledgesIniquity guiltB & benjaminStoleCup guiltA ~= benjaminStoleCup guiltB" by (simp add: guiltA_def guiltB_def)
+
+datatype judah_episode = Sale | Surety | Substitution
+datatype judah_response = ProfitThroughBrotherLoss | TakeResponsibility | OfferOwnService
+fun response :: "judah_episode => judah_response" where
+ "response Sale = ProfitThroughBrotherLoss" | "response Surety = TakeResponsibility" | "response Substitution = OfferOwnService"
+fun preservesBrotherAtOwnCost :: "judah_episode => bool" where
+ "preservesBrotherAtOwnCost Sale = False" | "preservesBrotherAtOwnCost _ = True"
+
+lemma judahs_later_response_differs_from_sale: "response Sale ~= response Substitution & ~ preservesBrotherAtOwnCost Sale & preservesBrotherAtOwnCost Substitution" by simp
+
+lemma surety_and_offered_service_distinct_acts: "response Surety ~= response Substitution" by simp
+
+record substitution_frame =
+  suretyPromised :: bool
+  ownServiceOffered :: bool
+  othersMayDepart :: bool
+  actualCompletedEnslavement :: bool
+  transferOfMoralGuilt :: bool
+  penalDeath :: bool
+
+definition subA :: substitution_frame where "subA = (|suretyPromised=True,ownServiceOffered=True,othersMayDepart=True,actualCompletedEnslavement=False,transferOfMoralGuilt=False,penalDeath=False|)"
+
+definition subB :: substitution_frame where "subB = (|suretyPromised=True,ownServiceOffered=True,othersMayDepart=True,actualCompletedEnslavement=True,transferOfMoralGuilt=False,penalDeath=False|)"
+
+definition subC :: substitution_frame where "subC = (|suretyPromised=True,ownServiceOffered=True,othersMayDepart=True,actualCompletedEnslavement=False,transferOfMoralGuilt=True,penalDeath=False|)"
+
+definition subD :: substitution_frame where "subD = (|suretyPromised=True,ownServiceOffered=True,othersMayDepart=True,actualCompletedEnslavement=False,transferOfMoralGuilt=False,penalDeath=True|)"
+
+lemma offered_service_not_completed_transfer: "suretyPromised subA = suretyPromised subB & ownServiceOffered subA = ownServiceOffered subB & othersMayDepart subA = othersMayDepart subB & actualCompletedEnslavement subA ~= actualCompletedEnslavement subB" by (simp add: subA_def subB_def)
+
+lemma substitution_of_service_not_transfer_of_moral_guilt: "suretyPromised subA = suretyPromised subC & ownServiceOffered subA = ownServiceOffered subC & transferOfMoralGuilt subA ~= transferOfMoralGuilt subC" by (simp add: subA_def subC_def)
+
+lemma substitution_of_service_not_penal_death: "suretyPromised subA = suretyPromised subD & ownServiceOffered subA = ownServiceOffered subD & penalDeath subA ~= penalDeath subD" by (simp add: subA_def subD_def)
+
+record attachment_frame =
+  fatherAlive :: bool
+  benjaminAlive :: bool
+  livesBoundInSpeech :: bool
+  fatherDeathAnticipated :: bool
+  detachableSoulEntailed :: bool
+
+definition attachmentA :: attachment_frame where "attachmentA = (|fatherAlive=True,benjaminAlive=True,livesBoundInSpeech=True,fatherDeathAnticipated=True,detachableSoulEntailed=False|)"
+
+definition attachmentB :: attachment_frame where "attachmentB = (|fatherAlive=True,benjaminAlive=True,livesBoundInSpeech=True,fatherDeathAnticipated=True,detachableSoulEntailed=True|)"
+
+lemma nephesh_attachment_not_detachable_ontology: "fatherAlive attachmentA = fatherAlive attachmentB & benjaminAlive attachmentA = benjaminAlive attachmentB & livesBoundInSpeech attachmentA = livesBoundInSpeech attachmentB & detachableSoulEntailed attachmentA ~= detachableSoulEntailed attachmentB" by (simp add: attachmentA_def attachmentB_def)
+
+datatype attributing_agent = Brothers | God
+datatype attributed_act = SaleAct | PurposefulSending
+datatype attributed_aim = Harm | Preservation
+fun act :: "attributing_agent => attributed_act" where "act Brothers = SaleAct" | "act God = PurposefulSending"
+fun aim :: "attributing_agent => attributed_aim" where "aim Brothers = Harm" | "aim God = Preservation"
+
+lemma human_sale_and_divine_sending_distinct_attribution: "act Brothers = SaleAct & act God = PurposefulSending" by simp
+
+lemma same_history_distinct_intended_ends: "aim Brothers ~= aim God & aim God = Preservation" by simp
+
+record providence_frame =
+  humanSaleOccurred :: bool
+  godSendingAffirmed :: bool
+  preservationAim :: bool
+  humanMoralApproval :: bool
+  humanResponsibilityErased :: bool
+
+definition provA :: providence_frame where "provA = (|humanSaleOccurred=True,godSendingAffirmed=True,preservationAim=True,humanMoralApproval=False,humanResponsibilityErased=False|)"
+
+definition provB :: providence_frame where "provB = (|humanSaleOccurred=True,godSendingAffirmed=True,preservationAim=True,humanMoralApproval=True,humanResponsibilityErased=False|)"
+
+definition provC :: providence_frame where "provC = (|humanSaleOccurred=True,godSendingAffirmed=True,preservationAim=True,humanMoralApproval=False,humanResponsibilityErased=True|)"
+
+lemma preservation_aim_not_moral_approval_of_sale: "humanSaleOccurred provA = humanSaleOccurred provB & godSendingAffirmed provA = godSendingAffirmed provB & preservationAim provA = preservationAim provB & humanMoralApproval provA ~= humanMoralApproval provB" by (simp add: provA_def provB_def)
+
+lemma divine_sending_not_erasure_of_human_responsibility: "humanSaleOccurred provA = humanSaleOccurred provC & godSendingAffirmed provA = godSendingAffirmed provC & preservationAim provA = preservationAim provC & humanResponsibilityErased provA ~= humanResponsibilityErased provC" by (simp add: provA_def provC_def)
+
+record reunion_frame =
+  identityDisclosed :: bool
+  brothersFear :: bool
+  embraceOccurred :: bool
+  speechResumed :: bool
+  completeFutureTrustEntailed :: bool
+
+definition reunionA :: reunion_frame where "reunionA = (|identityDisclosed=True,brothersFear=True,embraceOccurred=True,speechResumed=True,completeFutureTrustEntailed=False|)"
+
+definition reunionB :: reunion_frame where "reunionB = (|identityDisclosed=True,brothersFear=True,embraceOccurred=True,speechResumed=True,completeFutureTrustEntailed=True|)"
+
+lemma reconciliation_has_observed_interpersonal_acts: "identityDisclosed reunionA & embraceOccurred reunionA & speechResumed reunionA" by (simp add: reunionA_def)
+
+lemma reunion_not_guarantee_of_all_future_trust: "identityDisclosed reunionA = identityDisclosed reunionB & embraceOccurred reunionA = embraceOccurred reunionB & speechResumed reunionA = speechResumed reunionB & completeFutureTrustEntailed reunionA ~= completeFutureTrustEntailed reunionB" by (simp add: reunionA_def reunionB_def)
+
+record witness_frame =
+  josephAliveInNarrative :: bool
+  brothersReportAlive :: bool
+  wagonsSeen :: bool
+  jacobBelievesAlive :: bool
+  jacobAliveBefore :: bool
+  jacobAliveAfter :: bool
+
+definition witnessBefore :: witness_frame where "witnessBefore = (|josephAliveInNarrative=True,brothersReportAlive=True,wagonsSeen=False,jacobBelievesAlive=False,jacobAliveBefore=True,jacobAliveAfter=True|)"
+
+definition witnessAfter :: witness_frame where "witnessAfter = (|josephAliveInNarrative=True,brothersReportAlive=True,wagonsSeen=True,jacobBelievesAlive=True,jacobAliveBefore=True,jacobAliveAfter=True|)"
+
+lemma jacob_updates_belief_after_corroboration: "~ jacobBelievesAlive witnessBefore & wagonsSeen witnessAfter & jacobBelievesAlive witnessAfter" by (simp add: witnessBefore_def witnessAfter_def)
+
+lemma revived_spirit_not_bodily_resurrection: "jacobAliveBefore witnessAfter & jacobAliveAfter witnessAfter" by (simp add: witnessAfter_def)
+
+record provision_frame =
+  pharaohAuthorizesWagons :: bool
+  josephSuppliesWagons :: bool
+  faminePreservation :: bool
+  canaanPromiseCancelled :: bool
+
+definition provisionA :: provision_frame where "provisionA = (|pharaohAuthorizesWagons=True,josephSuppliesWagons=True,faminePreservation=True,canaanPromiseCancelled=False|)"
+
+definition provisionB :: provision_frame where "provisionB = (|pharaohAuthorizesWagons=True,josephSuppliesWagons=True,faminePreservation=True,canaanPromiseCancelled=True|)"
+
+lemma egyptian_provision_not_cancellation_of_covenant_land_promise: "pharaohAuthorizesWagons provisionA = pharaohAuthorizesWagons provisionB & josephSuppliesWagons provisionA = josephSuppliesWagons provisionB & faminePreservation provisionA = faminePreservation provisionB & canaanPromiseCancelled provisionA ~= canaanPromiseCancelled provisionB" by (simp add: provisionA_def provisionB_def)

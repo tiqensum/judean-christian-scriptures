@@ -25,3 +25,7 @@ Genesis 41:8 and Daniel 2:1,3 share the Hebrew root פעם in the reflexive stem
 ## Kernel checkpoint
 
 Lean 4.36.0 cumulative build, 103 regression files and audit of 35,794 compiled project declarations passed. First Isabelle session ended with one unfinished reserve-list arithmetic simplification; the statement is unchanged, and proof now uses explicit induction. The induction result is now applied directly to avoid numeral normalization by simp. Focused Reserve_Probe session PASS with quick_and_dirty=false (10 s). The intermediate failed repair was not promoted; corrected cumulative session restarted with exact manifest match, PID 22160; cumulative status pending. Do not represent the first run as a pass.
+
+### Final verification addendum
+
+The corrected cumulative Isabelle session on L-TUNNEL completed with exit code 0, 0:07:39 elapsed, with quick_and_dirty=false. Manifest b23433fd9a69953afb711ea7413b9c069636bf7fead89be6f2443f7adcd26175 (37 theory/config files) matched local. 36 theories; 3,149 named lemma source declarations. Checkpoint 027 is fully kernel verified; prior pending records above are historical.

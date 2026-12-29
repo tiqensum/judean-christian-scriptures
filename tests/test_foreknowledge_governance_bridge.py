@@ -16,4 +16,4 @@ class ForeknowledgeGovernanceTests(unittest.TestCase):
   d={r[0]:r for c in (40,41,42) for r in jcs.drafts_for(c)}
   for ref,phrase in {'Gen.40.8':'interpretations belong to God','Gen.41.25':'dream is one','Gen.41.38':'spirit of God','Gen.41.40':'throne','Gen.42.21':'guilty','Gen.42.28':'God has done','Gen.42.38':'Sheol'}.items():self.assertIn(phrase,d[ref][1])
   self.assertIn('no loaves',d['Gen.41.54'][2])
-  self.assertEqual(len(jcs.release_errors(jcs.validate())),1291)
+  self.assertEqual(len(jcs.release_errors(jcs.validate())),1387)

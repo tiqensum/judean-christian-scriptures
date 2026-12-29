@@ -1,0 +1,237 @@
+/-! Scoped narrative relations and countervaluations, not imported doctrine. -/
+
+inductive PledgeEpisode where | reuben | judah deriving DecidableEq
+inductive LiabilityBearer where | sons | self deriving DecidableEq
+def liabilityBearer : PledgeEpisode → LiabilityBearer
+ | .reuben => .sons | .judah => .self
+def offersSelf : PledgeEpisode → Bool
+ | .reuben => false | .judah => true
+
+theorem reuben_and_judah_different_liability_bearers : liabilityBearer .reuben ≠ liabilityBearer .judah ∧ offersSelf .judah = true ∧ offersSelf .reuben = false := by decide
+
+structure JourneyFrame where
+  famineSevere : Bool
+  benjaminCondition : Bool
+  judahPersonallyPledges : Bool
+  fatherAuthorizes : Bool
+  survivalAim : Bool
+  deriving DecidableEq
+
+def journeyA : JourneyFrame := ⟨true,true,true,true,true⟩
+
+theorem personal_surety_precedes_authorized_survival_journey : journeyA.judahPersonallyPledges = true ∧ journeyA.fatherAuthorizes = true ∧ journeyA.survivalAim = true := by decide
+
+structure SilverFrame where
+  silverReturnedByJosephOrder : Bool
+  brothersReturnSilver : Bool
+  brothersKnowPlacer : Bool
+  stewardAttributesGiftToGod : Bool
+  deriving DecidableEq
+
+def silverA : SilverFrame := ⟨true,true,false,true⟩
+
+def silverB : SilverFrame := ⟨true,true,true,true⟩
+
+theorem returning_silver_does_not_entail_knowledge_of_placer : silverA.silverReturnedByJosephOrder = silverB.silverReturnedByJosephOrder ∧ silverA.brothersReturnSilver = silverB.brothersReturnSilver ∧ silverA.stewardAttributesGiftToGod = silverB.stewardAttributesGiftToGod ∧ silverA.brothersKnowPlacer ≠ silverB.brothersKnowPlacer := by decide
+
+structure HospitalityFrame where
+  brothersFearEnslavement : Bool
+  josephOrdersMeal : Bool
+  simeonReleased : Bool
+  actualHostilePurpose : Bool
+  deriving DecidableEq
+
+def hospitalA : HospitalityFrame := ⟨true,true,true,false⟩
+
+def hospitalB : HospitalityFrame := ⟨true,true,true,true⟩
+
+theorem fear_and_observed_house_entry_do_not_determine_purpose : hospitalA.brothersFearEnslavement = hospitalB.brothersFearEnslavement ∧ hospitalA.actualHostilePurpose ≠ hospitalB.actualHostilePurpose := by decide
+
+theorem narrated_hospitality_despite_fear : hospitalA.brothersFearEnslavement = true ∧ hospitalA.josephOrdersMeal = true ∧ hospitalA.simeonReleased = true := by decide
+
+structure MealFrame where
+  egyptiansRejectSharedMeal : Bool
+  narratorAttributesToEgyptians : Bool
+  divineUniversalProhibition : Bool
+  deriving DecidableEq
+
+def mealA : MealFrame := ⟨true,true,false⟩
+
+def mealB : MealFrame := ⟨true,true,true⟩
+
+theorem cultural_abomination_not_divine_universal_law : mealA.egyptiansRejectSharedMeal = mealB.egyptiansRejectSharedMeal ∧ mealA.narratorAttributesToEgyptians = mealB.narratorAttributesToEgyptians ∧ mealA.divineUniversalProhibition ≠ mealB.divineUniversalProhibition := by decide
+
+inductive CupProvenance where | planted | taken deriving DecidableEq
+def cupFound (_ : CupProvenance) : Bool := true
+def theftByHolder : CupProvenance → Bool
+ | .planted => false | .taken => true
+
+theorem same_observed_cup_different_causal_provenance : cupFound .planted = cupFound .taken ∧ theftByHolder .planted ≠ theftByHolder .taken := by decide
+
+theorem possession_does_not_entail_theft : ¬ (∀ p, cupFound p = true → theftByHolder p = true) := by intro h; have bad := h .planted (by decide); exact (by decide : theftByHolder .planted ≠ true) bad
+
+structure DivinationFrame where
+  divinationAssertedInSpeech : Bool
+  josephOrderedCupPlacement : Bool
+  actualDivinationNeeded : Bool
+  divinationUniversallyAuthorized : Bool
+  deriving DecidableEq
+
+def divA : DivinationFrame := ⟨true,true,false,false⟩
+
+def divB : DivinationFrame := ⟨true,true,true,false⟩
+
+def divC : DivinationFrame := ⟨true,true,false,true⟩
+
+theorem divination_claim_not_required_cause_of_knowledge : divA.divinationAssertedInSpeech = divB.divinationAssertedInSpeech ∧ divA.josephOrderedCupPlacement = divB.josephOrderedCupPlacement ∧ divA.actualDivinationNeeded ≠ divB.actualDivinationNeeded := by decide
+
+theorem reported_divination_not_universal_authorization : divA.divinationAssertedInSpeech = divC.divinationAssertedInSpeech ∧ divA.josephOrderedCupPlacement = divC.josephOrderedCupPlacement ∧ divA.divinationUniversallyAuthorized ≠ divC.divinationUniversallyAuthorized := by decide
+
+inductive PenaltyPlan where | brothers | steward | joseph deriving DecidableEq
+def holderDeath : PenaltyPlan → Bool
+ | .brothers => true | _ => false
+def otherBrothersEnslaved : PenaltyPlan → Bool
+ | .brothers => true | _ => false
+def holderEnslaved : PenaltyPlan → Bool
+ | .brothers => false | _ => true
+
+theorem proposed_death_not_steward_or_joseph_terms : holderDeath .brothers = true ∧ holderDeath .steward = false ∧ holderDeath .joseph = false := by decide
+
+theorem joseph_releases_other_brothers_under_terms : holderEnslaved .joseph = true ∧ otherBrothersEnslaved .joseph = false := by decide
+
+structure GuiltFrame where
+  brothersAdmittedPreviousHarm : Bool
+  cupFound : Bool
+  judahAcknowledgesIniquity : Bool
+  benjaminStoleCup : Bool
+  deriving DecidableEq
+
+def guiltA : GuiltFrame := ⟨true,true,true,false⟩
+
+def guiltB : GuiltFrame := ⟨true,true,true,true⟩
+
+theorem acknowledged_earlier_guilt_not_confession_of_cup_theft : guiltA.brothersAdmittedPreviousHarm = guiltB.brothersAdmittedPreviousHarm ∧ guiltA.cupFound = guiltB.cupFound ∧ guiltA.judahAcknowledgesIniquity = guiltB.judahAcknowledgesIniquity ∧ guiltA.benjaminStoleCup ≠ guiltB.benjaminStoleCup := by decide
+
+inductive JudahEpisode where | sale | surety | substitution deriving DecidableEq
+inductive JudahResponse where | profitThroughBrotherLoss | takeResponsibility | offerOwnService deriving DecidableEq
+def response : JudahEpisode → JudahResponse
+ | .sale => .profitThroughBrotherLoss | .surety => .takeResponsibility | .substitution => .offerOwnService
+def preservesBrotherAtOwnCost : JudahEpisode → Bool
+ | .sale => false | .surety => true | .substitution => true
+
+theorem judahs_later_response_differs_from_sale : response .sale ≠ response .substitution ∧ preservesBrotherAtOwnCost .sale = false ∧ preservesBrotherAtOwnCost .substitution = true := by decide
+
+theorem surety_and_offered_service_distinct_acts : response .surety ≠ response .substitution := by decide
+
+structure SubstitutionFrame where
+  suretyPromised : Bool
+  ownServiceOffered : Bool
+  othersMayDepart : Bool
+  actualCompletedEnslavement : Bool
+  transferOfMoralGuilt : Bool
+  penalDeath : Bool
+  deriving DecidableEq
+
+def subA : SubstitutionFrame := ⟨true,true,true,false,false,false⟩
+
+def subB : SubstitutionFrame := ⟨true,true,true,true,false,false⟩
+
+def subC : SubstitutionFrame := ⟨true,true,true,false,true,false⟩
+
+def subD : SubstitutionFrame := ⟨true,true,true,false,false,true⟩
+
+theorem offered_service_not_completed_transfer : subA.suretyPromised = subB.suretyPromised ∧ subA.ownServiceOffered = subB.ownServiceOffered ∧ subA.othersMayDepart = subB.othersMayDepart ∧ subA.actualCompletedEnslavement ≠ subB.actualCompletedEnslavement := by decide
+
+theorem substitution_of_service_not_transfer_of_moral_guilt : subA.suretyPromised = subC.suretyPromised ∧ subA.ownServiceOffered = subC.ownServiceOffered ∧ subA.transferOfMoralGuilt ≠ subC.transferOfMoralGuilt := by decide
+
+theorem substitution_of_service_not_penal_death : subA.suretyPromised = subD.suretyPromised ∧ subA.ownServiceOffered = subD.ownServiceOffered ∧ subA.penalDeath ≠ subD.penalDeath := by decide
+
+structure AttachmentFrame where
+  fatherAlive : Bool
+  benjaminAlive : Bool
+  livesBoundInSpeech : Bool
+  fatherDeathAnticipated : Bool
+  detachableSoulEntailed : Bool
+  deriving DecidableEq
+
+def attachmentA : AttachmentFrame := ⟨true,true,true,true,false⟩
+
+def attachmentB : AttachmentFrame := ⟨true,true,true,true,true⟩
+
+theorem nephesh_attachment_not_detachable_ontology : attachmentA.fatherAlive = attachmentB.fatherAlive ∧ attachmentA.benjaminAlive = attachmentB.benjaminAlive ∧ attachmentA.livesBoundInSpeech = attachmentB.livesBoundInSpeech ∧ attachmentA.detachableSoulEntailed ≠ attachmentB.detachableSoulEntailed := by decide
+
+inductive AttributingAgent where | brothers | god deriving DecidableEq
+inductive AttributedAct where | sale | purposefulSending deriving DecidableEq
+inductive AttributedAim where | harm | preservation deriving DecidableEq
+def act : AttributingAgent → AttributedAct
+ | .brothers => .sale | .god => .purposefulSending
+def aim : AttributingAgent → AttributedAim
+ | .brothers => .harm | .god => .preservation
+
+theorem human_sale_and_divine_sending_distinct_attribution : act .brothers = .sale ∧ act .god = .purposefulSending := by decide
+
+theorem same_history_distinct_intended_ends : aim .brothers ≠ aim .god ∧ aim .god = .preservation := by decide
+
+structure ProvidenceFrame where
+  humanSaleOccurred : Bool
+  godSendingAffirmed : Bool
+  preservationAim : Bool
+  humanMoralApproval : Bool
+  humanResponsibilityErased : Bool
+  deriving DecidableEq
+
+def provA : ProvidenceFrame := ⟨true,true,true,false,false⟩
+
+def provB : ProvidenceFrame := ⟨true,true,true,true,false⟩
+
+def provC : ProvidenceFrame := ⟨true,true,true,false,true⟩
+
+theorem preservation_aim_not_moral_approval_of_sale : provA.humanSaleOccurred = provB.humanSaleOccurred ∧ provA.godSendingAffirmed = provB.godSendingAffirmed ∧ provA.preservationAim = provB.preservationAim ∧ provA.humanMoralApproval ≠ provB.humanMoralApproval := by decide
+
+theorem divine_sending_not_erasure_of_human_responsibility : provA.humanSaleOccurred = provC.humanSaleOccurred ∧ provA.godSendingAffirmed = provC.godSendingAffirmed ∧ provA.preservationAim = provC.preservationAim ∧ provA.humanResponsibilityErased ≠ provC.humanResponsibilityErased := by decide
+
+structure ReunionFrame where
+  identityDisclosed : Bool
+  brothersFear : Bool
+  embraceOccurred : Bool
+  speechResumed : Bool
+  completeFutureTrustEntailed : Bool
+  deriving DecidableEq
+
+def reunionA : ReunionFrame := ⟨true,true,true,true,false⟩
+
+def reunionB : ReunionFrame := ⟨true,true,true,true,true⟩
+
+theorem reconciliation_has_observed_interpersonal_acts : reunionA.identityDisclosed = true ∧ reunionA.embraceOccurred = true ∧ reunionA.speechResumed = true := by decide
+
+theorem reunion_not_guarantee_of_all_future_trust : reunionA.identityDisclosed = reunionB.identityDisclosed ∧ reunionA.embraceOccurred = reunionB.embraceOccurred ∧ reunionA.speechResumed = reunionB.speechResumed ∧ reunionA.completeFutureTrustEntailed ≠ reunionB.completeFutureTrustEntailed := by decide
+
+structure WitnessFrame where
+  josephAliveInNarrative : Bool
+  brothersReportAlive : Bool
+  wagonsSeen : Bool
+  jacobBelievesAlive : Bool
+  jacobAliveBefore : Bool
+  jacobAliveAfter : Bool
+  deriving DecidableEq
+
+def witnessBefore : WitnessFrame := ⟨true,true,false,false,true,true⟩
+
+def witnessAfter : WitnessFrame := ⟨true,true,true,true,true,true⟩
+
+theorem jacob_updates_belief_after_corroboration : witnessBefore.jacobBelievesAlive = false ∧ witnessAfter.wagonsSeen = true ∧ witnessAfter.jacobBelievesAlive = true := by decide
+
+theorem revived_spirit_not_bodily_resurrection : witnessAfter.jacobAliveBefore = true ∧ witnessAfter.jacobAliveAfter = true := by decide
+
+structure ProvisionFrame where
+  pharaohAuthorizesWagons : Bool
+  josephSuppliesWagons : Bool
+  faminePreservation : Bool
+  canaanPromiseCancelled : Bool
+  deriving DecidableEq
+
+def provisionA : ProvisionFrame := ⟨true,true,true,false⟩
+
+def provisionB : ProvisionFrame := ⟨true,true,true,true⟩
+
+theorem egyptian_provision_not_cancellation_of_covenant_land_promise : provisionA.pharaohAuthorizesWagons = provisionB.pharaohAuthorizesWagons ∧ provisionA.josephSuppliesWagons = provisionB.josephSuppliesWagons ∧ provisionA.faminePreservation = provisionB.faminePreservation ∧ provisionA.canaanPromiseCancelled ≠ provisionB.canaanPromiseCancelled := by decide

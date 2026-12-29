@@ -1,0 +1,1654 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "verse": "Gen.44.1",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "018Ko",
+        "01ce5",
+        "01mDP",
+        "014q6",
+        "01DP5",
+        "01B9f",
+        "01mKn",
+        "01Kno",
+        "01G2D",
+        "01V6n",
+        "01Ruv",
+        "01cd7",
+        "01qdB",
+        "01BMk",
+        "01UJ8",
+        "01Hn5",
+        "01fm3",
+        "01R4K",
+        "01cAh"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "791549e636107855e89979b1525e7df01de6709114ab1857c6a3221457dac82f",
+      "candidate": "He commanded the one over his house, saying, “Fill the men's sacks with food, as much as they can carry, and place each man's silver in the mouth of his sack.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Narrator states actual provenance.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.44.2",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01trr",
+        "01ou1",
+        "01hBT",
+        "01RLA",
+        "01YKE",
+        "016Ts",
+        "01mqM",
+        "01wGE",
+        "01Qxd",
+        "01kfY",
+        "013JR",
+        "017MQ",
+        "011w6",
+        "01QxW",
+        "01X3f",
+        "01s64"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "2d7944feb4112e9b332dfbb0a09a02a6fa068b5b92d1f0b5fafe623f98280d48",
+      "candidate": "Place my cup, the silver cup, in the mouth of the youngest one's sack, with the silver for his grain.” And he did according to the word Joseph had spoken.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Planted evidence; Benjamin's possession not evidence of voluntary theft.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.44.3",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01mTo",
+        "013Wr",
+        "0151V",
+        "01W6J",
+        "01Xjk",
+        "01GYx"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "1a9337b04e33d91d2d015d90e9d695fb8ce60de6e94394879ad5ad3434c9c2c7",
+      "candidate": "Morning was light, and the men were sent away, they and their donkeys.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Departure permitted before pursuit.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.44.4",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01skp",
+        "01ctZ",
+        "01htn",
+        "01xbn",
+        "01fV1",
+        "01SeH",
+        "01L88",
+        "016EY",
+        "0132u",
+        "01SZz",
+        "01oWQ",
+        "01d6u",
+        "01huA",
+        "01iMY",
+        "01Nae",
+        "01vSP",
+        "01nai",
+        "01pxq",
+        "01G9V",
+        "01dw3",
+        "01bbx",
+        "01sjt",
+        "01xsv"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "1e6ab254cb7f0165c32afc16b73f0fd559963d75837384451b41638adefe85b6",
+      "candidate": "They had gone out of the city and were not far away when Joseph said to the one over his house, “Arise, pursue the men, and when you overtake them say to them, ‘Why have you repaid evil for good?",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Scripted accusation, distinct from actual behavior; contrast 50:20.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.44.5",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01T56",
+        "01MM2",
+        "01Qsv",
+        "01dBx",
+        "01ijX",
+        "01tBy",
+        "01MUM",
+        "0175T",
+        "01NWQ",
+        "0155b",
+        "01XeD",
+        "01W9h",
+        "016uV"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "e96ee3cd053402e2d2f3c77485456c95376853cc1bbd9ce6305c938835bc1f4c",
+      "candidate": "Is this not the one from which my master drinks and by which he indeed divines? You have done evil in what you have done.’”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Nachash divination emphatic in reported instruction, not narrator asserting actual practice or endorsing it. Compare 30:27; Lev 19:26; Deut 18:10.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.44.6",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01ibm",
+        "01NNS",
+        "011cc",
+        "01L1c",
+        "01xB5",
+        "01YQz"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "1d0f3697c5c7024fcc0b6c947dba77816fac94c582228f0c724ab3a909ae53b0",
+      "candidate": "He overtook them and spoke these words to them.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Delivery of accusation.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.44.7",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01iQa",
+        "01yoQ",
+        "01WGo",
+        "01FpK",
+        "01bik",
+        "01sY6",
+        "01mxE",
+        "01PmS",
+        "01eqY",
+        "01gK1",
+        "01m4V",
+        "01XRN"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "cceccdd1bb0f0480c034e166578f8011101dd6badc44519e7e6258f5021e7a74",
+      "candidate": "They said to him, “Why does my lord speak such words? Far be it from your servants to do such a thing.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Denial consistent with narrated planting.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.44.8",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01qn7",
+        "01Vgm",
+        "01dkq",
+        "01Ti3",
+        "01vxY",
+        "01WW4",
+        "01aoh",
+        "01e2T",
+        "01WqA",
+        "01AWe",
+        "01yaR",
+        "01Ydz",
+        "01GYg",
+        "01p9i",
+        "01pe1",
+        "01YP6",
+        "01BMV"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "243544b150e4dfb70545ed2cba74fc4260080fff78e9b8137d90686ac4de6d36",
+      "candidate": "Look, the silver that we found in the mouths of our sacks we brought back to you from the land of Canaan. How then would we steal silver or gold from your master's house?",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Prior observed restitution offered as character evidence, not proof of universal innocence.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.44.9",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01PaV",
+        "01iZv",
+        "01jfC",
+        "01mTW",
+        "01Dxa",
+        "01en6",
+        "01Qy7",
+        "0131f",
+        "01T4E",
+        "01uEe"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "565b42e6bf04b731faec37b310f8d36127a6f508f107c664c7dbcf8159bf273a",
+      "candidate": "Whichever of your servants it is found with, let him die, and we also shall become slaves to my lord.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Self-proposed excessive penalty, not authoritative judgment.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.44.10",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01iyo",
+        "01arj",
+        "01Jnu",
+        "01PfY",
+        "01YXH",
+        "011YT",
+        "01UsV",
+        "01wLB",
+        "01W12",
+        "01FZ9",
+        "01rgN",
+        "01K2j",
+        "01d83",
+        "01fnY",
+        "01CcW"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "1944ea2e0a2cebc763d06331e88e8eae2227d9047c40c56944f243d3f072211b",
+      "candidate": "He said, “Even now, let it be according to your words: the one with whom it is found shall be my slave, and you shall be clear.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Actual stated terms differ from proposed death and collective slavery; naqi clear/free of liability.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.44.11",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "012a8",
+        "019RQ",
+        "01Gg3",
+        "01REc",
+        "01u5P",
+        "013ms",
+        "01kMf",
+        "01MKP",
+        "01iav"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "e0b227638b1917bf16f59616457d6e0f0cad5917b7d00590dfd7611ad8021dc2",
+      "candidate": "They hurried, each lowered his sack to the ground, and each opened his sack.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Search cooperation.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.44.12",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01QaW",
+        "01SP1",
+        "01nCb",
+        "01icQ",
+        "01zwS",
+        "01nEe",
+        "01RT4",
+        "01GVn",
+        "01a3g"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "0ca67d1df265e420f2338173fd884fa46c15d04abba05316bf5c2da28876d5ce",
+      "candidate": "He searched, beginning with the eldest and ending with the youngest, and the cup was found in Benjamin's sack.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Correct finding; false implication of theft due to planted cup. Order explicit.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.44.13",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01vYa",
+        "011DU",
+        "016i8",
+        "01ZGu",
+        "01Bnf",
+        "01UAU",
+        "0162v",
+        "01vbH"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "bf037caea4d0ff3c7ded288d441b2f3015fce8f9280c20af4e3cfaf4ee0f2d08",
+      "candidate": "They tore their garments, each loaded his donkey, and they returned to the city.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "All return, unlike abandonment of Joseph in 37:23–28; narrated solidarity under revised terms.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.44.14",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01ssz",
+        "013nT",
+        "01y2E",
+        "01syo",
+        "01HK9",
+        "01GVr",
+        "01hwe",
+        "01Dhe",
+        "01E9V",
+        "01nwT",
+        "01ytD"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "d053a1292c352a0ba456b8d6f50e58e6c5dfd816577cc67ad2587c2c2fcc2866",
+      "candidate": "Judah and his brothers came to Joseph's house; he was still there, and they fell before him to the ground.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Judah foregrounded.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.44.15",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01zQG",
+        "012Wx",
+        "01Ksi",
+        "01YNw",
+        "01E1S",
+        "01KvY",
+        "01kJy",
+        "012G1",
+        "01QYn",
+        "01nVT",
+        "01MV8",
+        "017UV",
+        "01vXk",
+        "01zzo",
+        "01Adf",
+        "01cTx"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "513f0db206cda588775d67ab52ca42b21ab067841f2998227bbf376d1e224815",
+      "candidate": "Joseph said to them, “What is this deed you have done? Did you not know that a man such as I can indeed divine?”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Claim in dialogue, not certification of divination; narrator supplies mundane knowledge source.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.44.16",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01cwJ",
+        "01tNf",
+        "01gG3",
+        "015JV",
+        "01pgz",
+        "01bRF",
+        "019Za",
+        "01nRD",
+        "01rJh",
+        "01YQZ",
+        "01CDP",
+        "01sFg",
+        "01LLL",
+        "01eNS",
+        "0176M",
+        "01heK",
+        "01GrW",
+        "01Uu8",
+        "019KM",
+        "01kXp",
+        "01V41",
+        "01s1a",
+        "01xC7",
+        "01Moj"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "d05d7158056f60508b7afef7678971f6b9464f44fcd397522d849609f131008c",
+      "candidate": "Judah said, “What shall we say to my lord? What shall we speak, and how shall we justify ourselves? God has found out the iniquity of your servants. Look, we are slaves to my lord, both we and the one in whose hand the cup was found.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Tsadaq reflexive justify self; avon iniquity unspecified in speech; compare actual guilt 42:21 and false cup allegation. Not confession of theft.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.44.17",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01zL2",
+        "01dy6",
+        "01q3j",
+        "01W5H",
+        "01E23",
+        "01aaX",
+        "01rwG",
+        "01DBQ",
+        "01xcs",
+        "01t2u",
+        "01sGq",
+        "016n3",
+        "01Euu",
+        "01Q3c",
+        "01GiG",
+        "017LF",
+        "015tQ",
+        "01Evg",
+        "01vVh"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "0ff04832ae962ed78551baf4e0c602d33f02b33615f4175d0ea61c5d69084719",
+      "candidate": "He said, “Far be it from me to do this! The man in whose hand the cup was found, he shall be my slave, and you, go up in peace to your father.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Joseph rejects collective penalty, allows others to leave; creates real choice for Judah.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.44.18",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01smj",
+        "01zD8",
+        "01YSK",
+        "01oNc",
+        "011ai",
+        "01NDK",
+        "0151c",
+        "01M1e",
+        "01PDU",
+        "01SJ6",
+        "01d1x",
+        "012d6",
+        "01bVJ",
+        "01G7C",
+        "01Gro",
+        "01pg5",
+        "01n1g",
+        "01DyQ",
+        "01PwV"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "a286140de425cbe8c50de7bec310a3a4b44d93000e491ae695648d943bd5556f",
+      "candidate": "Judah drew near to him and said, “Please, my lord, let your servant speak a word in my lord's ears, and let not your anger burn against your servant, for you are like Pharaoh.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "MT like Pharaoh, Swete with Pharaoh; comparative delegated authority, not identity or equality in every respect; 41:40.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.44.19",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01b2K",
+        "01bN6",
+        "01jFQ",
+        "01haf",
+        "01Mjx",
+        "01pr1",
+        "01Fd5",
+        "01tVx",
+        "01Kgz",
+        "01Z7W"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "03ef9074572b30d0275b5a6163460b22743040c2086f253e1f4ae8d3fb9cf6c4",
+      "candidate": "My lord asked his servants, saying, ‘Have you a father or a brother?’",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Judah's retelling.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.44.20",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01t6M",
+        "01KpH",
+        "01bzM",
+        "01fMS",
+        "01b6m",
+        "01qna",
+        "01QeH",
+        "01nxd",
+        "01wSG",
+        "01phD",
+        "01Mj9",
+        "018q1",
+        "01Kv9",
+        "01ptR",
+        "01YTq",
+        "01VzM",
+        "01MUY",
+        "015yJ"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "e0ee832750748612729ab8a651ae5707f67e766add1468292f6e69e7b5fa096f",
+      "candidate": "We said to my lord, ‘We have an elderly father and a young child of his old age. His brother is dead, he alone is left of his mother, and his father loves him.’",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Brother dead is belief/report, not actual Joseph's state; same maternal relationship v27.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.44.21",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01K4B",
+        "01xWt",
+        "01bVF",
+        "01qQS",
+        "01BzK",
+        "01Kzg",
+        "019pX",
+        "01mFR"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "9da98d3d913c463ff35d143889090ab7919f59cb9489b810731ce0ccc6768f84",
+      "candidate": "You said to your servants, ‘Bring him down to me, that I may set my eyes upon him.’",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Retelling includes stated purpose of seeing.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.44.22",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01C95",
+        "014ws",
+        "01GZj",
+        "01SZ8",
+        "01wnM",
+        "01Fn4",
+        "01hEa",
+        "012q8",
+        "01RkS",
+        "01vdv",
+        "017fY",
+        "01ugM",
+        "01unH"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "2c39dd35c44bd3933f931af861c5957ff909e4f4192c18229bbf30701c9f19dd",
+      "candidate": "We said to my lord, ‘The young man cannot leave his father; if he leaves his father, he will die.’",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Subject of death ambiguous in clause; following speech 44:30–31 clarifies father endangered.",
+        "alternatives": [
+          "if he leaves his father, his father will die"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.44.23",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01u16",
+        "01uCg",
+        "01XzF",
+        "01wUU",
+        "01SgP",
+        "01oAm",
+        "013uH",
+        "01hqb",
+        "01QVH",
+        "01EDM",
+        "015xa",
+        "01abt",
+        "01fHV"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "44d286034275a6c8643518d4552c785cbcef1695c1fa13cbe746751078c770da",
+      "candidate": "You said to your servants, ‘Unless your youngest brother comes down with you, you shall not see my face again.’",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Repeated condition.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.44.24",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01Cnh",
+        "01bWo",
+        "01ZDd",
+        "01CXT",
+        "01Uvp",
+        "01cz8",
+        "014C9",
+        "013bY",
+        "017Cu",
+        "01Y6d",
+        "01xm8"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "0c0cc8955b62257c306622e63d143bf0b83c85a72dca3c3e823f846ab4f71c27",
+      "candidate": "When we went up to your servant my father, we told him my lord's words.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Retelling.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.44.25",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01tGX",
+        "015oH",
+        "01NV2",
+        "01q5X",
+        "01q3f",
+        "01B6y",
+        "01pTC"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "3037e2c44cca3664d6e46f8dc4dac90b8caa6d3d199afca5fc354a00655ba250",
+      "candidate": "Our father said, ‘Return, buy us a little food.’",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Compare 43:2.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.44.26",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01u1Q",
+        "01rrr",
+        "01742",
+        "01BAV",
+        "01rFP",
+        "01ZHF",
+        "012XL",
+        "01UJZ",
+        "01L12",
+        "01x2B",
+        "01i2r",
+        "01gXd",
+        "01HF7",
+        "01MUV",
+        "018dG",
+        "01v9X",
+        "01oTg",
+        "01W6M",
+        "01GzM",
+        "01mGe"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "25d9298c8df314f1a2e881ca8f30b778d95c23ddb03fb09dbd93b9ce7216a47d",
+      "candidate": "We said, ‘We cannot go down. If our youngest brother is with us, we will go down, for we cannot see the man's face if our youngest brother is not with us.’",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Compare 43:3–5.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.44.27",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01tMQ",
+        "01CxH",
+        "014Nn",
+        "015KQ",
+        "01uNV",
+        "01JXC",
+        "01VJc",
+        "01Vqs",
+        "01v1M",
+        "011M7",
+        "01L72"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "9313a02170e0b571d617110f52c1a0058ce9775ca9d707fb2e28841e052a5117",
+      "candidate": "Your servant my father said to us, ‘You know that my wife bore me two sons.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Rachel in context; no denial of other wives or children.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.44.28",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01kWX",
+        "01u8v",
+        "018PZ",
+        "01fTe",
+        "01RAu",
+        "01Gue",
+        "013N8",
+        "01gz7",
+        "01ASE",
+        "01xbr",
+        "01jdd"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "40d782f3d7671cb3cd7e9c1e9f3ea52950f4021de0fc89a87e3ff00ae16caafd",
+      "candidate": "One went away from me, and I said, “Surely he has been torn to pieces,” and I have not seen him until now.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Report preserves Jacob's inference 37:33, not narrated death.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.44.29",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01Kuk",
+        "016uy",
+        "01JrU",
+        "01T5g",
+        "012tM",
+        "01Fo9",
+        "01aY5",
+        "01G1W",
+        "01n8M",
+        "01R2A",
+        "01abX",
+        "01VG8",
+        "018g9"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "4e2c4fd02c877420cc63d92c9350c42069d79eb7877a15586ce85d5decec171c",
+      "candidate": "If you take this one also from my presence and disaster befalls him, you will bring my gray hairs down in misery to Sheol.’",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Sheol mortal destination; compare 42:38. No claim of postmortem consciousness.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.44.30",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01Hnc",
+        "01Eb3",
+        "01LMj",
+        "01T5o",
+        "01GQA",
+        "01dqZ",
+        "01pw6",
+        "01XHj",
+        "01Cus",
+        "01DUy",
+        "01tUH"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "f712a109785bb31f2aea3bcf4f39769732738f20ba0ea52bb0b2e3d9d9826f06",
+      "candidate": "Now when I come to your servant my father and the young man is not with us, since his life is bound up with his life,",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Nephesh linked to nephesh; attachment of living persons, not evidence of detachable immortal substances.",
+        "alternatives": [
+          "his soul is bound up with his soul"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.44.31",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01tLd",
+        "01Pzo",
+        "01ieY",
+        "01uKH",
+        "01cJw",
+        "01RnL",
+        "01vr2",
+        "011Uz",
+        "01hyZ",
+        "01bjq",
+        "01S8i",
+        "01cqb",
+        "01zTR",
+        "016we"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "c8d9cd717531c72e0fc31fb32c09da664ff0871031b231b640cf36e1252002a2",
+      "candidate": "when he sees that the young man is not there, he will die, and your servants will bring the gray hairs of your servant our father down in grief to Sheol.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Father's anticipated death, not actual event.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.44.32",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01mqp",
+        "01M32",
+        "01j2k",
+        "01jkh",
+        "01N7y",
+        "01THS",
+        "01Cnt",
+        "01hNW",
+        "01GrN",
+        "01xPs",
+        "01wv8",
+        "01Cuj",
+        "018iX",
+        "01eGD",
+        "01Ltg",
+        "01cNA"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "9a74d6f5c3cd35a96ad94eb0f26fa8fc9236883263257589b41d3184da9abc73",
+      "candidate": "For your servant became surety for the young man with my father, saying, ‘If I do not bring him to you, I shall bear blame before my father all my days.’",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Arav repeats 43:9, responsibility personally borne.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.44.33",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01syi",
+        "01zuN",
+        "01x7z",
+        "01C5L",
+        "01BMm",
+        "016q5",
+        "01umq",
+        "01Z9p",
+        "015D5",
+        "01pLD",
+        "01TZH",
+        "0182p"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "4614e3d0858a62ba3b9139d1a62d57608330633e2c0efb45e0e766640ab911b4",
+      "candidate": "Now therefore please let your servant remain as a slave to my lord instead of the young man, and let the young man go up with his brothers.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Tachat instead of; voluntary offered substitution of service, not actual completed transfer or penal death; compare 22:13, Exod 32:32–33, Phlm 18–19.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.44.34",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01BSR",
+        "01K7v",
+        "01cna",
+        "01t22",
+        "01dDc",
+        "01ScL",
+        "01c4P",
+        "01giq",
+        "014AJ",
+        "01Nzn",
+        "01ago",
+        "01YSm",
+        "01d5x",
+        "01bod",
+        "01yRV"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "21df790f8f28daef1c92debe81e0b7c3a2f12dda6aea5efc6a1aecdb3e165763",
+      "candidate": "For how can I go up to my father when the young man is not with me? Lest I see the disaster that would befall my father.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Explicit concern for father; offered cost contrasts earlier profitable sale 37:26–27.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    }
+  ]
+}

@@ -14,4 +14,4 @@ class IsraelReconciliationTests(unittest.TestCase):
   d={r[0]:r for c in (32,33,34) for r in jcs.drafts_for(c)}
   for ref,phrase in {'Gen.32.2':'messengers of God','Gen.32.4':'sent messengers','Gen.32.25':'a man wrestled','Gen.32.29':'Israel','Gen.32.31':'my life has been rescued','Gen.33.4':'kissed him','Gen.33.11':'my blessing','Gen.34.2':'violated her','Gen.34.7':'outrage in Israel','Gen.34.13':'deceitfully','Gen.34.29':'took captive'}.items():self.assertIn(phrase,d[ref][1])
   for ref in ('Gen.32.11','Gen.32.21','Gen.33.18','Gen.34.25'):self.assertTrue(d[ref][3])
-  self.assertEqual(len(jcs.release_errors(jcs.validate())),1291)
+  self.assertEqual(len(jcs.release_errors(jcs.validate())),1387)
