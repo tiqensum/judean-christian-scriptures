@@ -1,0 +1,1773 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "verse": "Gen.37.1",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01Qdc",
+        "018kp",
+        "01V4i",
+        "01ZLb",
+        "018mE",
+        "01XsU",
+        "01TyV"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "bc71ada41c2f39e233312f29ee6d37d638793bf63d0a88a6ad30aca654c41401",
+      "candidate": "Jacob dwelt in the land of his father's sojournings, in the land of Canaan.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Sojourning remains distinct from possession; Gen 35:12 and Heb 11:13.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.37.2",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01Jot",
+        "0169e",
+        "01kXU",
+        "01BPU",
+        "01va8",
+        "017Pb",
+        "01A8x",
+        "01J1p",
+        "01dXx",
+        "01SBD",
+        "01UQE",
+        "01pzh",
+        "01wfi",
+        "01RpC",
+        "01nzn",
+        "01Ynr",
+        "01hEE",
+        "01BzL",
+        "01CV7",
+        "01dZ7",
+        "017Ek",
+        "01HCa",
+        "01aba",
+        "015ZE",
+        "01viN",
+        "01BDh",
+        "01V9s",
+        "01K1c",
+        "01tXR",
+        "01Ydi"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "0d89faf2eb45061acd3355f814acf0f83f1190b2d1b838e1da176ec739720ffd",
+      "candidate": "These are the generations of Jacob. Joseph, seventeen years old, was tending the flock with his brothers. He was a youth with the sons of Bilhah and the sons of Zilpah, his father's wives. And Joseph brought a bad report about them to their father.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Toledot introduces the Jacob-family account. Dibbah ra'ah is a bad report; its truth, content, and Joseph's intent are not independently established.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.37.3",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01KgB",
+        "01y1E",
+        "019B5",
+        "01eaS",
+        "01Pvf",
+        "01jLY",
+        "01sfH",
+        "01G35",
+        "01PB5",
+        "01RNC",
+        "01q5J",
+        "01Lgq",
+        "01pr2",
+        "01mtw",
+        "01sru"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "d328e88fa92ba15a62fe3d2f4c3f9a2b2f5655c00e9de1f90de826357d2af2eb",
+      "candidate": "Israel loved Joseph more than all his sons, because he was a son of his old age; and he made him a special tunic.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Ketonet passim uncertain: ornamented, long-sleeved, or distinctive tunic; 2Sam 13:18–19 parallel, Swete poikilos. Favoritism is reported, not divine endorsement.",
+        "alternatives": [
+          "he made him an ornamented tunic",
+          "he made him a long-sleeved tunic"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.37.4",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01oUL",
+        "01Mgm",
+        "01shL",
+        "01tT9",
+        "019L4",
+        "01YKR",
+        "01Hsk",
+        "01eER",
+        "01EqU",
+        "01qUe",
+        "01pDK",
+        "01JkN",
+        "01cdN",
+        "01MFW"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "9acb5a3053f324ee50c0a5ebeb847c5135ea70613405910d50f051bb69878d4d",
+      "candidate": "His brothers saw that their father loved him more than all his brothers, and they hated him and could not speak peaceably to him.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Their perception is grounded in 37:3. Hatred is their response, not a logically required consequence.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.37.5",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01bvn",
+        "01TLU",
+        "01UyY",
+        "01s3F",
+        "011tW",
+        "01eFg",
+        "01Tpv",
+        "01NBr",
+        "01P3p"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "5302c9a0eb0ca24c2b2ece7a8d1601922354a7cc94ffbbef270ddc1103b5c763",
+      "candidate": "Joseph dreamed a dream and told it to his brothers, and they hated him still more.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "MT increases hatred here and 37:8; Swete lacks increase at 37:5. Dream reported without naming its source here.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.37.6",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01bUu",
+        "01an3",
+        "01JNX",
+        "01iNz",
+        "01fM1",
+        "01qcu",
+        "01iXE",
+        "01wbr"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "ad58e081a5a61af60494dc3f672ddec8f4a4d19d7c5627745fcdefd4b675b2ef",
+      "candidate": "He said to them, “Please hear this dream that I dreamed:",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Request to hear, not an explicit claim of entitlement.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.37.7",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "016rm",
+        "01cue",
+        "01312",
+        "01Cuw",
+        "01nKN",
+        "01rD9",
+        "01xDy",
+        "01H8E",
+        "01voH",
+        "01tku",
+        "01T2h",
+        "01T3t",
+        "01KQA",
+        "01YF9",
+        "0178o",
+        "01g76"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "1d3bc0597031119f1940e4275816759e957a420e10e65529cbd522888cb32c85",
+      "candidate": "Look, we were binding sheaves in the field, and look, my sheaf rose up and stood upright, and look, your sheaves gathered around and bowed to my sheaf.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Symbolic content, distinct from interpretation in next verse.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.37.8",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01jLg",
+        "01aBW",
+        "01U2J",
+        "01eR9",
+        "01YPn",
+        "01c33",
+        "01KGw",
+        "01Emj",
+        "019Cp",
+        "01MPE",
+        "01vhr",
+        "01U5K",
+        "01fBY",
+        "01RKR",
+        "01R3W",
+        "01SdQ",
+        "01yXa",
+        "01YhX"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "0815c3f347bf608971de7140b5a6fa966afdffb53c8fda4b51e9645fea942d06",
+      "candidate": "His brothers said to him, “Will you really reign over us? Will you really rule over us?” And they hated him still more because of his dreams and because of his words.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Emphatic infinitive absolutes with reign and rule. Their interpretation is a question; compare 42:6, 43:26,28.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.37.9",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01jwS",
+        "01mUz",
+        "0121o",
+        "01YFX",
+        "01eHH",
+        "01q6n",
+        "01kem",
+        "018rf",
+        "017CV",
+        "01VAx",
+        "01kDj",
+        "01A7n",
+        "01oLX",
+        "01hj1",
+        "012Nj",
+        "01PLQ",
+        "018oJ",
+        "01HD2",
+        "01FrY",
+        "01Lb2"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "af995c6816eef7f82b89d8a52f419df05f5558c5935b1e43586101ec4aa7e5ea",
+      "candidate": "He dreamed yet another dream and recounted it to his brothers, saying, “Look, I dreamed another dream: look, the sun and the moon and eleven stars were bowing to me.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Swete specifies recounting to father and brothers already here. Count eleven explicit; referents are interpreted in v10.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.37.10",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01mjT",
+        "01ecc",
+        "014UY",
+        "01FdL",
+        "01BMG",
+        "01e8u",
+        "01Lzs",
+        "01m3o",
+        "01z1v",
+        "015z9",
+        "01ZSk",
+        "01Udn",
+        "01NZk",
+        "01EAG",
+        "01jrm",
+        "01oKm",
+        "011dW",
+        "016d5",
+        "01VRM",
+        "01TkW",
+        "01n9V",
+        "012Gy",
+        "01Pp8"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "6e06b84ff0527c4079cda52fb80c103363d2a2643189b4bd681a18a79120a109",
+      "candidate": "He recounted it to his father and to his brothers, and his father rebuked him and said to him, “What is this dream that you have dreamed? Will I and your mother and your brothers really come to bow down to you to the ground?”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Jacob's interpretation is recorded, not an explicit exhaustive fulfillment claim. Rachel's recorded death in Gen 35:19 and 48:7 creates tension with strictly literal referents; do not silently substitute a mother.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.37.11",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01DDM",
+        "01e5h",
+        "017qk",
+        "01pTF",
+        "01GWW",
+        "01QzY",
+        "01sUg"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "9242bcbae153fa6984dd9d2d66af1a08d69ba46377d89e2105207d5b92e78839",
+      "candidate": "His brothers were jealous of him, but his father kept the matter in mind.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Shamar to keep/guard; compare Luke 2:19,51 as thematic, not identity. Rebuke and keeping matter coexist.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.37.12",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01vWo",
+        "01xbx",
+        "01QsT",
+        "01Ljs",
+        "01ziF",
+        "01KSC",
+        "01eg2"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "ad86e2c9b9546115649c2f827526c869a65f10fba2627936f2ec8347cb7cf9c6",
+      "candidate": "His brothers went to tend their father's flock at Shechem.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Extraordinary dots over et in MT; retain ordinary reading, edition detail not reconstruction.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.37.13",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01aaN",
+        "01Jik",
+        "01W7g",
+        "01dna",
+        "01tRo",
+        "01TdH",
+        "016r8",
+        "01bdV",
+        "01zRj",
+        "01HfK",
+        "01Frk",
+        "01cmR",
+        "01SEE",
+        "01wB9"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "d8da273c5145b313f00ed801954a6bbc32bd65d0cfd41df3eeeae41c075f0fe0",
+      "candidate": "Israel said to Joseph, “Are not your brothers tending the flock at Shechem? Come, and I will send you to them.” He said to him, “Here I am.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Hineni as response to summons as Gen 22:1,7,11; context determines response, no universal obedience claim.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.37.14",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01pLj",
+        "01wVs",
+        "017jN",
+        "01oTG",
+        "01eMh",
+        "01aVP",
+        "01n9y",
+        "01Uu1",
+        "011V7",
+        "01QQ4",
+        "01NFy",
+        "01K1z",
+        "01bP8",
+        "01TG9",
+        "01yDT",
+        "01Ch7",
+        "01cpv",
+        "01RUz"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "36d5c33747d87df110a1b16906964af050eccf2b014791bb827f3360a24507fa",
+      "candidate": "He said to him, “Go, please, see the well-being of your brothers and the well-being of the flock, and bring me back word.” He sent him from the valley of Hebron, and he came to Shechem.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Shalom denotes welfare here; inspection and reporting, not foreknowledge of later harm.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.37.15",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01gqx",
+        "01VEF",
+        "01iCC",
+        "01ZBC",
+        "01tkb",
+        "01tNK",
+        "01cPh",
+        "01JJ6",
+        "01agN",
+        "01NcF"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "e2e65c00e67e58f154e031b7555dc772aa6aefc2b9e121270306f4f8029d5cdd",
+      "candidate": "A man found him, and look, he was wandering in the field. The man asked him, “What are you seeking?”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Man is unnamed; text does not identify him as an angel or divine intervention.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.37.16",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01CA9",
+        "012wA",
+        "01HvU",
+        "01rmU",
+        "01gaM",
+        "01BLR",
+        "01eT7",
+        "01dWF",
+        "01NHy",
+        "015au",
+        "01kdM"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "0c98de33884b5bb49b1599920a63da18be940de06445c7dca9585db1664bc7d5",
+      "candidate": "He said, “I am seeking my brothers. Tell me, please, where they are tending the flock.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Joseph's stated purpose, not motive beyond this.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.37.17",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "017aK",
+        "01a1m",
+        "01wBU",
+        "017T3",
+        "01tDP",
+        "01ePm",
+        "01kDa",
+        "01SfZ",
+        "01BSU",
+        "01hF5",
+        "01ucC",
+        "01DNL",
+        "01zig",
+        "01bXH",
+        "01zSU"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "d3542d16f78f0df1e8d0b3ab37ea9ed991dbfc45d53584c5404c6f97649eada4",
+      "candidate": "The man said, “They have departed from here, for I heard them saying, ‘Let us go to Dothan.’” Joseph went after his brothers and found them at Dothan.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Reported testimony leads to finding; no independent divine identity of informant.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.37.18",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01dQq",
+        "01Gff",
+        "01UQD",
+        "01Mwh",
+        "01SAP",
+        "01Ppo",
+        "01JeF",
+        "01Hji",
+        "01cHH"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "f9fd4daea3078ade8847774c31e601ea6c735c64002eb0f4e1842f125679685a",
+      "candidate": "They saw him from afar, and before he drew near to them they plotted against him to put him to death.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Their intent explicit; compare Gen 50:20, Acts 7:9. Do not transfer their intention to divine purpose.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.37.19",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01SpY",
+        "01Poq",
+        "01ps4",
+        "01s1Y",
+        "01Jb2",
+        "01xaA",
+        "01j1C",
+        "015Xc",
+        "01V3w"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "27329002f5812ff02c9c1b1e0b3831ab0a3e7b62b6e19cd4eef53c98ede99486",
+      "candidate": "They said to one another, “Look, that master of dreams is coming!",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Baal hachalomot, literally possessor/master of dreams; scorn in context.",
+        "alternatives": [
+          "Look, that dreamer is coming!"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.37.20",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "018Rg",
+        "01Peo",
+        "01y4N",
+        "01xZi",
+        "017qD",
+        "01PSi",
+        "01jUQ",
+        "01GiU",
+        "01ZuU",
+        "01WUn",
+        "01SQ8",
+        "01CkG",
+        "0117e",
+        "01FQP"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "c8cce31408bf7c02caec8feaab04d319b3859315894f7be82e798902e1e45262",
+      "candidate": "Now come, let us kill him and throw him into one of the pits, and say that an evil beast has devoured him. Then we will see what becomes of his dreams.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Proposed harm and false report explicit; attempt to defeat predicted outcome not proof dreams were false.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.37.21",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01fuY",
+        "011RC",
+        "01Htx",
+        "01cWi",
+        "01i7h",
+        "01n7W",
+        "01icZ",
+        "011SH"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "455ed2e7174de32dffa3bcdd8fd4719a4e14d0e4bd9f621f3e3e44e7cd5a6d1b",
+      "candidate": "Reuben heard and rescued him from their hand. He said, “Let us not take his life.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Nakkennu nephesh idiom strike a person mortally; Swete eis psychen. Contrast later failed return, distinct life/person use.",
+        "alternatives": [
+          "Let us not strike him mortally."
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.37.22",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "013gR",
+        "01t4g",
+        "01rUM",
+        "01bhs",
+        "01pRo",
+        "016tR",
+        "011ns",
+        "01rB6",
+        "01CSd",
+        "01MQX",
+        "01UMC",
+        "01d41",
+        "01vU3",
+        "01kHa",
+        "01kis",
+        "018he",
+        "01w8N",
+        "011Kh",
+        "01pQw",
+        "01fk5",
+        "019wE",
+        "01ouJ",
+        "01Fcy",
+        "011ve"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "ef48cc52e0214daee6452adb2e1e607c8eebdf03324a168b2b6e85e2dc95b7d8",
+      "candidate": "Reuben said to them, “Do not shed blood. Throw him into this pit in the wilderness, but do not lay a hand on him”—in order to rescue him from their hand and return him to his father.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Narrator supplies Reuben's particular rescue intent; prohibition of bloodshed plus risky proposal. Not full restoration.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.37.23",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01L6H",
+        "01YXb",
+        "01aGV",
+        "01Kw3",
+        "01a3s",
+        "01KkH",
+        "013wn",
+        "01pFV",
+        "01g6F",
+        "01Tnk",
+        "01cML",
+        "016N4",
+        "01CsR",
+        "01fKT",
+        "01jFR",
+        "01SuB"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "e5ced848104008f471b623c7064fca3cad45b594b9213874afeedd1cc187f177",
+      "candidate": "When Joseph came to his brothers, they stripped Joseph of his tunic, the special tunic that was upon him.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Tunic original object later misused as evidence.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.37.24",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "017yC",
+        "01XeN",
+        "0167C",
+        "0194L",
+        "01tFd",
+        "013BQ",
+        "01Rus",
+        "01rBi",
+        "01y9b"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "6c4bd98beecdb76e0f3bdda3606a1d39e7ea775c4fadf91cf5060e9e734a9fab",
+      "candidate": "They took him and threw him into the pit. The pit was empty; there was no water in it.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Physical conditions explicit, do not infer consent.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.37.25",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01v6z",
+        "01fhb",
+        "01j4h",
+        "01mnH",
+        "01iUM",
+        "01pKX",
+        "01tV8",
+        "01HoG",
+        "01YFZ",
+        "01gxk",
+        "01Zx3",
+        "01792",
+        "01zXQ",
+        "01iiq",
+        "01fSe",
+        "01JF6",
+        "01e9c",
+        "01czb",
+        "017VJ"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "c4be33cc8c9a07fac6bc339c6dbc55c4fa39e9db11513e0e13f30593f662b849",
+      "candidate": "They sat down to eat bread. They lifted their eyes and saw, and look, a caravan of Ishmaelites was coming from Gilead, their camels carrying gum, balm and resin, going to take them down to Egypt.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Three goods neko't, tseri, lot uncertain exact botanicals. Caravan identified as Ishmaelites.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.37.26",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01LSM",
+        "01NZ8",
+        "019ra",
+        "01Kxw",
+        "01JB7",
+        "017Xi",
+        "01hMq",
+        "01JJg",
+        "01SzK",
+        "01dHX",
+        "01faw",
+        "01reF",
+        "01P1C"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "8c0e973245ebe4bd3bda9ac82d5475a76de0e3036fffc9dcb786872b27ef1ea6",
+      "candidate": "Judah said to his brothers, “What profit is there if we kill our brother and conceal his blood?",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Betsa profit/gain; stated motive includes profit, not necessarily sole motive.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.37.27",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01RGN",
+        "01taf",
+        "01HZ9",
+        "01uij",
+        "01UED",
+        "01MWQ",
+        "017iK",
+        "01eYq",
+        "013St",
+        "01J5e",
+        "012HM",
+        "01UqM",
+        "01yHw"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "dc763f9f42c6b4ae06d6ff834080059d256ecf0dff0ae49959544eeed81e276e",
+      "candidate": "Come, let us sell him to the Ishmaelites, and let our hand not be upon him, for he is our brother, our flesh.” And his brothers listened.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Recognition of kinship does not excuse selling; juxtapose Reuben's rescue purpose and Judah's proposal.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.37.28",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01xWb",
+        "01Qhn",
+        "012L5",
+        "01i26",
+        "01VmF",
+        "01xUe",
+        "01YeX",
+        "01FUK",
+        "01ZrX",
+        "01Yyx",
+        "01svB",
+        "01iAP",
+        "01BGj",
+        "01BLZ",
+        "016kv",
+        "016F5",
+        "01Hxt",
+        "01i3b",
+        "019Ha",
+        "019s8"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "cd4ca79095c03249703d7ab842ea426fbf12f5692ca51d30a6be6e286a2953f3",
+      "candidate": "Midianite men, traders, passed by. They drew Joseph up out of the pit and sold Joseph to the Ishmaelites for twenty pieces of silver, and they brought Joseph to Egypt.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Hebrew plural subjects and ethnonyms require care; nearest subject Midianite traders, preceding brothers propose sale; Gen 45:4–5 and Acts 7:9 attribute sale to brothers, 39:1 names Ishmaelites. Do not force chain/identity. Swete explicitly twenty gold pieces.",
+        "alternatives": [
+          "Midianite traders passed by; Joseph was pulled up from the pit and sold to the Ishmaelites for twenty pieces of silver, and taken to Egypt."
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.37.29",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01ogP",
+        "011E5",
+        "01ALs",
+        "01AdL",
+        "0114y",
+        "01KLN",
+        "01bSm",
+        "01GEF",
+        "01UnB",
+        "01y9u",
+        "017o3"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "1dc694e2649c368ed0ed7c202c9d0ff0104b13c980a00f2aceb81b937345b220",
+      "candidate": "Reuben returned to the pit, and look, Joseph was not in the pit. And he tore his garments.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "His return and surprise established; precise prior movements not supplied.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.37.30",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01384",
+        "01Mnh",
+        "013S3",
+        "01zBF",
+        "01VSq",
+        "01qw7",
+        "01n9X",
+        "01pFh",
+        "01kbr",
+        "018jx"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "df5a1e409da25f5cfa4d773a66e15afad49887d96ffa9d8a941aad58008a6eb9",
+      "candidate": "He returned to his brothers and said, “The boy is gone! And I—where can I go?”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Despair at missing boy, not knowing the full transaction.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.37.31",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01z6F",
+        "01iB7",
+        "01GVV",
+        "01vnF",
+        "01tqP",
+        "01V3x",
+        "015Se",
+        "01hXM",
+        "0184u",
+        "014zn",
+        "01X5L"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "9f976749461f1c6ea4511b8c04e7e119e6bab89d6e80e4d28d15ab3e0eb238b6",
+      "candidate": "They took Joseph's tunic, slaughtered a male goat, and dipped the tunic in blood.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Genuine tunic, extraneous blood. Evidence can be authentic in identity yet manipulated in provenance.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.37.32",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01fs8",
+        "01TAW",
+        "01rZx",
+        "01WnH",
+        "01zA2",
+        "01tAr",
+        "018AN",
+        "01W6A",
+        "01Mhr",
+        "01yUc",
+        "01LBs",
+        "01AkA",
+        "01D6a",
+        "01efB",
+        "016i4",
+        "01sHm",
+        "01dEA"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "f697e155d9407145708cf6bd2b3e248fea2ed45080a03b6a358ef11de6d64710",
+      "candidate": "They sent the special tunic and brought it to their father, saying, “We found this. Please identify whether it is your son's tunic or not.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Hakker na recognition request repeats in Tamar's challenge 38:25. Speech avoids directly stating death but narrative establishes manipulation.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.37.33",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01ovG",
+        "01opX",
+        "01Xr5",
+        "018La",
+        "01x8A",
+        "01vb9",
+        "01kFw",
+        "01Asm",
+        "013tg",
+        "01LGG"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "c246b910a36c280b73b43314492c0575209b188d279bbb802a4cd744fca489f1",
+      "candidate": "He recognized it and said, “It is my son's tunic! An evil beast has devoured him. Joseph has surely been torn to pieces!”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Recognition correctly identifies garment; conclusion contradicted by 37:36 and 39:1. The text records Jacob's inference, not narrator's affirmation.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.37.34",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01Aad",
+        "01xDp",
+        "01Cki",
+        "01nb3",
+        "01jG8",
+        "01jNA",
+        "01Auy",
+        "01x4h",
+        "01Xay",
+        "01Ce9",
+        "01Vim"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "b10c99d651f77c9063c40294bb0f25063c37534481ac775726f15a6af36c963f",
+      "candidate": "Jacob tore his clothes, put sackcloth upon his loins, and mourned for his son many days.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Grief is real despite false underlying belief.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.37.35",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01KKr",
+        "01rJw",
+        "01693",
+        "01p4k",
+        "01mhR",
+        "013Kw",
+        "01YYF",
+        "01Cwd",
+        "01fbE",
+        "01SUQ",
+        "013iL",
+        "01nv3",
+        "01bRP",
+        "016Qb",
+        "01MDC",
+        "014rc",
+        "01cTV",
+        "01TQj"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "855a8c94d3e70d361ca85c8353f55d486d005bae0b0d5965304f470863450713",
+      "candidate": "All his sons and all his daughters rose to comfort him, but he refused to be comforted. He said, “For I will go down to my son, mourning, to Sheol.” His father wept for him.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Sheol retained, Swete Hades. Jacob wrongly believes Joseph dead; anticipated descent expresses mourning and mortality, not verified reunion with a conscious Joseph. Gen 42:38,44:29,31.",
+        "alternatives": [
+          "I will go down to the realm of the dead mourning for my son."
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.37.36",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "0136t",
+        "01f3m",
+        "01tzK",
+        "01uv9",
+        "01QwY",
+        "013qB",
+        "0169W",
+        "01HJb",
+        "012Kx",
+        "01fJr"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "d40986bbf631b708eb66e48280660f48d05db5d1cee9f53c717c25a66798ecc8",
+      "candidate": "The Medanites sold him in Egypt to Potiphar, an official of Pharaoh, commander of the guard.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "MT Medanites distinct spelling from Midianites 37:28; Swete Midianites. Saris official/eunuch uncertain, sar hattabbachim literally chief of slaughterers, guard/executioners or cooks. 39:1 purchase from Ishmaelites.",
+        "alternatives": [
+          "an officer of Pharaoh, chief of the executioners",
+          "The Midianites sold him in Egypt to Potiphar."
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    }
+  ]
+}

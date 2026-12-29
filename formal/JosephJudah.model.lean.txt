@@ -1,0 +1,319 @@
+/-! Scoped Joseph/Judah models. Observed narrative claims are encoded, not assumed as
+unrestricted generalizations. Countervaluations preserve the specified observations
+and are not rival historical claims or assertions of theological ontology. -/
+
+structure FavorFrame where
+  fatherPrefersJoseph : Bool
+  brothersSeePreference : Bool
+  brothersHateJoseph : Bool
+  preferenceDivinelyEndorsed : Bool
+  badReportAccurate : Bool
+  deriving DecidableEq
+
+def favorA : FavorFrame := ⟨true,true,true,false,false⟩
+
+def favorB : FavorFrame := ⟨true,true,true,true,false⟩
+
+def favorC : FavorFrame := ⟨true,true,true,false,true⟩
+
+theorem parental_preference_and_hatred_not_divine_endorsement : favorA.fatherPrefersJoseph = favorB.fatherPrefersJoseph ∧ favorA.brothersSeePreference = favorB.brothersSeePreference ∧ favorA.brothersHateJoseph = favorB.brothersHateJoseph ∧ favorA.preferenceDivinelyEndorsed ≠ favorB.preferenceDivinelyEndorsed := by decide
+
+theorem bad_report_not_independent_verification_of_contents : favorA.fatherPrefersJoseph = favorC.fatherPrefersJoseph ∧ favorA.brothersSeePreference = favorC.brothersSeePreference ∧ favorA.brothersHateJoseph = favorC.brothersHateJoseph ∧ favorA.badReportAccurate ≠ favorC.badReportAccurate := by decide
+
+structure DreamFrame where
+  twoDreamReports : Bool
+  brothersInterpretRule : Bool
+  fatherRebukes : Bool
+  fatherKeepsMatter : Bool
+  dreamSourceNamedInScene : Bool
+  allDreamReferentsLiterallyFulfilled : Bool
+  deriving DecidableEq
+
+def dreamA : DreamFrame := ⟨true,true,true,true,false,false⟩
+
+def dreamB : DreamFrame := ⟨true,true,true,true,false,true⟩
+
+theorem rebuke_and_keeping_matter_coexist : dreamA.fatherRebukes = true ∧ dreamA.fatherKeepsMatter = true := by decide
+
+theorem dream_report_and_interpretation_not_exhaustive_fulfillment : dreamA.twoDreamReports = dreamB.twoDreamReports ∧ dreamA.brothersInterpretRule = dreamB.brothersInterpretRule ∧ dreamA.fatherRebukes = dreamB.fatherRebukes ∧ dreamA.fatherKeepsMatter = dreamB.fatherKeepsMatter ∧ dreamA.dreamSourceNamedInScene = dreamB.dreamSourceNamedInScene ∧ dreamA.allDreamReferentsLiterallyFulfilled ≠ dreamB.allDreamReferentsLiterallyFulfilled := by decide
+
+structure MeetingFrame where
+  manFoundJoseph : Bool
+  manReportsBrothersRoute : Bool
+  josephFindsBrothers : Bool
+  manIdentifiedAsAngel : Bool
+  deriving DecidableEq
+
+def meetingA : MeetingFrame := ⟨true,true,true,false⟩
+
+def meetingB : MeetingFrame := ⟨true,true,true,true⟩
+
+theorem helpful_informant_not_angel_identity_proof : meetingA.manFoundJoseph = meetingB.manFoundJoseph ∧ meetingA.manReportsBrothersRoute = meetingB.manReportsBrothersRoute ∧ meetingA.josephFindsBrothers = meetingB.josephFindsBrothers ∧ meetingA.manIdentifiedAsAngel ≠ meetingB.manIdentifiedAsAngel := by decide
+
+inductive BrotherResponse where | killProposal | rescueReturn | saleForGain deriving DecidableEq
+inductive Intention where | harm | rescue | gain | preserve deriving DecidableEq
+def statedResponseIntention : BrotherResponse → Intention
+ | .killProposal => .harm | .rescueReturn => .rescue | .saleForGain => .gain
+def immediateDeathAvoided : BrotherResponse → Bool
+ | .killProposal => false | _ => true
+def intendedReturnToFather : BrotherResponse → Bool
+ | .rescueReturn => true | _ => false
+
+
+theorem reuben_rescue_and_judah_sale_distinguished : statedResponseIntention .rescueReturn ≠ statedResponseIntention .saleForGain ∧ intendedReturnToFather .rescueReturn = true ∧ intendedReturnToFather .saleForGain = false := by decide
+
+theorem avoiding_immediate_death_not_same_as_rescue_intention : immediateDeathAvoided .rescueReturn = immediateDeathAvoided .saleForGain ∧ statedResponseIntention .rescueReturn ≠ statedResponseIntention .saleForGain := by decide
+
+structure SellerFrame where
+  brothersProposedSale : Bool
+  midianiteTradersNamed : Bool
+  ishmaelitesNamed : Bool
+  medanitesNamed : Bool
+  josephAttributesSaleToBrothers : Bool
+  directSellerIdentifiedByPluralSubject : Bool
+  deriving DecidableEq
+
+def sellerA : SellerFrame := ⟨true,true,true,true,true,false⟩
+
+def sellerB : SellerFrame := ⟨true,true,true,true,true,true⟩
+
+theorem responsibility_attribution_not_unique_intermediate_seller_chain : sellerA.brothersProposedSale = sellerB.brothersProposedSale ∧ sellerA.midianiteTradersNamed = sellerB.midianiteTradersNamed ∧ sellerA.ishmaelitesNamed = sellerB.ishmaelitesNamed ∧ sellerA.medanitesNamed = sellerB.medanitesNamed ∧ sellerA.josephAttributesSaleToBrothers = sellerB.josephAttributesSaleToBrothers ∧ sellerA.directSellerIdentifiedByPluralSubject ≠ sellerB.directSellerIdentifiedByPluralSubject := by decide
+
+inductive AttributedAgent where | brothers | god deriving DecidableEq
+inductive IntendedEnd where | evilAgainstJoseph | preservationOfLife deriving DecidableEq
+def gen5020IntendedEnd : AttributedAgent → IntendedEnd
+ | .brothers => .evilAgainstJoseph | .god => .preservationOfLife
+def sameNarratedEvent (_ : AttributedAgent) : Bool := true
+
+
+theorem one_narrated_event_distinct_attributed_ends : sameNarratedEvent .brothers = sameNarratedEvent .god ∧ gen5020IntendedEnd .brothers ≠ gen5020IntendedEnd .god := by decide
+
+theorem genesis5020_does_not_identify_brothers_evil_with_divine_end : gen5020IntendedEnd .brothers = .evilAgainstJoseph ∧ gen5020IntendedEnd .god = .preservationOfLife := by decide
+
+structure ProvidenceFrame where
+  humanEvilIntentReported : Bool
+  divineGoodEndReported : Bool
+  livesPreserved : Bool
+  humanActMorallyApproved : Bool
+  divineCompulsionSpecified : Bool
+  deriving DecidableEq
+
+def providenceA : ProvidenceFrame := ⟨true,true,true,false,false⟩
+
+def providenceB : ProvidenceFrame := ⟨true,true,true,true,false⟩
+
+def providenceC : ProvidenceFrame := ⟨true,true,true,false,true⟩
+
+theorem preservation_outcome_not_moral_approval_of_sale : providenceA.humanEvilIntentReported = providenceB.humanEvilIntentReported ∧ providenceA.divineGoodEndReported = providenceB.divineGoodEndReported ∧ providenceA.livesPreserved = providenceB.livesPreserved ∧ providenceA.humanActMorallyApproved ≠ providenceB.humanActMorallyApproved := by decide
+
+theorem divine_good_end_does_not_specify_mechanism_of_compulsion : providenceA.humanEvilIntentReported = providenceC.humanEvilIntentReported ∧ providenceA.divineGoodEndReported = providenceC.divineGoodEndReported ∧ providenceA.livesPreserved = providenceC.livesPreserved ∧ providenceA.divineCompulsionSpecified ≠ providenceC.divineCompulsionSpecified := by decide
+
+structure TunicWorld where
+  genuineJosephTunic : Bool
+  bloodPresent : Bool
+  bloodFromJoseph : Bool
+  josephDead : Bool
+  deriving DecidableEq
+def observedTunic (w : TunicWorld) : Bool × Bool := (w.genuineJosephTunic,w.bloodPresent)
+def narratedTunic : TunicWorld := ⟨true,true,false,false⟩
+def inferredTunic : TunicWorld := ⟨true,true,true,true⟩
+
+
+theorem real_tunic_and_blood_with_false_death_conclusion : observedTunic narratedTunic = observedTunic inferredTunic ∧ narratedTunic.josephDead ≠ inferredTunic.josephDead := by decide
+
+theorem authentic_tunic_and_blood_do_not_entail_death : ¬ (∀ w : TunicWorld, observedTunic w = (true,true) → w.josephDead = true) := by intro h; have bad := h narratedTunic (by decide); exact (by decide : narratedTunic.josephDead ≠ true) bad
+
+structure SheolFrame where
+  jacobRecognizesTunic : Bool
+  jacobBelievesJosephDead : Bool
+  josephAliveInEgypt : Bool
+  jacobAnticipatesSheol : Bool
+  consciousReunionEstablished : Bool
+  deriving DecidableEq
+
+def sheolA : SheolFrame := ⟨true,true,true,true,false⟩
+
+def sheolB : SheolFrame := ⟨true,true,true,true,true⟩
+
+theorem jacobs_mourning_belief_and_narrated_reality_diverge : sheolA.jacobBelievesJosephDead = true ∧ sheolA.josephAliveInEgypt = true := by decide
+
+theorem sheol_utterance_not_verified_conscious_reunion : sheolA.jacobRecognizesTunic = sheolB.jacobRecognizesTunic ∧ sheolA.jacobBelievesJosephDead = sheolB.jacobBelievesJosephDead ∧ sheolA.josephAliveInEgypt = sheolB.josephAliveInEgypt ∧ sheolA.jacobAnticipatesSheol = sheolB.jacobAnticipatesSheol ∧ sheolA.consciousReunionEstablished ≠ sheolB.consciousReunionEstablished := by decide
+
+inductive RecognizedObject where | josephTunic | judahPledge | prisonAccusationGarment deriving DecidableEq
+inductive ObservationRole where | misdirectedInference | admittedOwnership | accusationToken deriving DecidableEq
+def narratedRole : RecognizedObject → ObservationRole
+ | .josephTunic => .misdirectedInference | .judahPledge => .admittedOwnership | .prisonAccusationGarment => .accusationToken
+def verifiedOwnership (_ : RecognizedObject) : Bool := true
+
+
+theorem authentic_objects_three_distinct_evidential_roles : verifiedOwnership .josephTunic = true ∧ verifiedOwnership .judahPledge = true ∧ verifiedOwnership .prisonAccusationGarment = true ∧ narratedRole .josephTunic ≠ narratedRole .judahPledge ∧ narratedRole .judahPledge ≠ narratedRole .prisonAccusationGarment := by decide
+
+inductive DutyParty where | er | onan | tamar deriving DecidableEq
+structure IntendedSeedRelation where
+  prospectiveBiologicalFather : DutyParty
+  attributedBrotherLine : DutyParty
+  mother : DutyParty
+def requestedSeed : IntendedSeedRelation := ⟨.onan,.er,.tamar⟩
+
+
+theorem requested_levirate_seed_distinguishes_biological_and_attributed_line : requestedSeed.prospectiveBiologicalFather ≠ requestedSeed.attributedBrotherLine ∧ requestedSeed.mother = .tamar := by decide
+
+structure OnanFrame where
+  brotherDutyRequested : Bool
+  knewSeedNotHis : Bool
+  refusalPurposeExplicit : Bool
+  physicalActReported : Bool
+  deedJudgedEvil : Bool
+  universalRuleForEverySimilarPhysicalAct : Bool
+  deriving DecidableEq
+
+def onanA : OnanFrame := ⟨true,true,true,true,true,false⟩
+
+def onanB : OnanFrame := ⟨true,true,true,true,true,true⟩
+
+theorem onan_judgment_has_explicit_duty_knowledge_and_purpose_context : onanA.brotherDutyRequested = true ∧ onanA.knewSeedNotHis = true ∧ onanA.refusalPurposeExplicit = true ∧ onanA.deedJudgedEvil = true := by decide
+
+theorem onan_episode_not_universal_reproductive_act_rule : onanA.brotherDutyRequested = onanB.brotherDutyRequested ∧ onanA.knewSeedNotHis = onanB.knewSeedNotHis ∧ onanA.refusalPurposeExplicit = onanB.refusalPurposeExplicit ∧ onanA.physicalActReported = onanB.physicalActReported ∧ onanA.deedJudgedEvil = onanB.deedJudgedEvil ∧ onanA.universalRuleForEverySimilarPhysicalAct ≠ onanB.universalRuleForEverySimilarPhysicalAct := by decide
+
+structure JudahFrame where
+  shelahPromise : Bool
+  shelahGrown : Bool
+  tamarNotGiven : Bool
+  judahInitialSentence : Bool
+  pledgeTransferReported : Bool
+  judahRecognizesPledge : Bool
+  judahAdmitsRelativeFault : Bool
+  tamarAbsolutelySinless : Bool
+  allMeansApproved : Bool
+  deriving DecidableEq
+
+def judahA : JudahFrame := ⟨true,true,true,true,true,true,true,false,false⟩
+
+def judahB : JudahFrame := ⟨true,true,true,true,true,true,true,true,false⟩
+
+def judahC : JudahFrame := ⟨true,true,true,true,true,true,true,false,true⟩
+
+theorem comparative_righteousness_grounded_in_judahs_admitted_failure : judahA.shelahGrown = true ∧ judahA.tamarNotGiven = true ∧ judahA.pledgeTransferReported = true ∧ judahA.judahRecognizesPledge = true ∧ judahA.judahAdmitsRelativeFault = true := by decide
+
+theorem relative_vindication_not_absolute_sinlessness : judahA.shelahPromise = judahB.shelahPromise ∧ judahA.shelahGrown = judahB.shelahGrown ∧ judahA.tamarNotGiven = judahB.tamarNotGiven ∧ judahA.judahRecognizesPledge = judahB.judahRecognizesPledge ∧ judahA.judahAdmitsRelativeFault = judahB.judahAdmitsRelativeFault ∧ judahA.tamarAbsolutelySinless ≠ judahB.tamarAbsolutelySinless := by decide
+
+theorem relative_vindication_not_approval_of_every_means : judahA.shelahPromise = judahC.shelahPromise ∧ judahA.shelahGrown = judahC.shelahGrown ∧ judahA.tamarNotGiven = judahC.tamarNotGiven ∧ judahA.judahRecognizesPledge = judahC.judahRecognizesPledge ∧ judahA.judahAdmitsRelativeFault = judahC.judahAdmitsRelativeFault ∧ judahA.allMeansApproved ≠ judahC.allMeansApproved := by decide
+
+inductive JudgmentState where | sentenceReported | recognizingPledge | relativeVindication deriving DecidableEq
+def judahJudgmentSequence : List JudgmentState := [.sentenceReported,.recognizingPledge,.relativeVindication]
+
+
+theorem judah_recognition_precedes_reported_judgment_revision : judahJudgmentSequence[0]? = some .sentenceReported ∧ judahJudgmentSequence[1]? = some .recognizingPledge ∧ judahJudgmentSequence[2]? = some .relativeVindication := by decide
+
+inductive Twin where | perez | zerah deriving DecidableEq
+def firstHand : Twin := .zerah
+def firstCompleteBirth : Twin := .perez
+def markedScarlet : Twin := .zerah
+inductive LinePerson where | judah | perez | hezron | ram | amminadab | nahshon | salmon | boaz | obed | jesse | david deriving DecidableEq
+def ruthDavidLine : List LinePerson := [.perez,.hezron,.ram,.amminadab,.nahshon,.salmon,.boaz,.obed,.jesse,.david]
+def judahDavidLine : List LinePerson := .judah :: ruthDavidLine
+def pairLine : List (LinePerson × LinePerson) := [(.judah,.perez),(.perez,.hezron),(.hezron,.ram),(.ram,.amminadab),(.amminadab,.nahshon),(.nahshon,.salmon),(.salmon,.boaz),(.boaz,.obed),(.obed,.jesse),(.jesse,.david)]
+
+
+theorem first_visible_hand_and_first_complete_birth_not_identical : firstHand = markedScarlet ∧ firstHand ≠ firstCompleteBirth := by decide
+
+theorem ruth_genealogy_joins_judah_perez_to_david : judahDavidLine.length = 11 ∧ judahDavidLine.Nodup ∧ judahDavidLine[0]? = some .judah ∧ judahDavidLine[1]? = some .perez ∧ judahDavidLine[10]? = some .david := by decide
+
+theorem genealogical_edge_list_matches_consecutive_named_positions : List.zip (judahDavidLine.take 10) (judahDavidLine.drop 1) = pairLine := by decide
+
+structure LineFrame where
+  judahRulingLineNamed : Bool
+  perezDavidLineNamed : Bool
+  josephBirthrightNamed : Bool
+  judahEarlierFaultReported : Bool
+  allAncestorsMorallyFaultless : Bool
+  deriving DecidableEq
+
+def lineA : LineFrame := ⟨true,true,true,true,false⟩
+
+def lineB : LineFrame := ⟨true,true,true,false,true⟩
+
+theorem genealogical_line_not_universal_ancestral_moral_approval : lineA.judahRulingLineNamed = lineB.judahRulingLineNamed ∧ lineA.perezDavidLineNamed = lineB.perezDavidLineNamed ∧ lineA.josephBirthrightNamed = lineB.josephBirthrightNamed ∧ lineA.allAncestorsMorallyFaultless ≠ lineB.allAncestorsMorallyFaultless := by decide
+
+inductive ServiceSetting where | potipharHouse | prison deriving DecidableEq
+def divinePresence : ServiceSetting → Bool
+ | _ => true
+def localResponsibility : ServiceSetting → Bool
+ | _ => true
+def freeFromBondage : ServiceSetting → Bool
+ | _ => false
+
+
+theorem divine_presence_local_responsibility_and_bondage_coexist : divinePresence .potipharHouse = true ∧ divinePresence .prison = true ∧ localResponsibility .potipharHouse = true ∧ localResponsibility .prison = true ∧ freeFromBondage .potipharHouse = false ∧ freeFromBondage .prison = false := by decide
+
+theorem presence_in_service_does_not_entail_freedom : ¬ (∀ s : ServiceSetting, divinePresence s = true → freeFromBondage s = true) := by intro h; exact (by decide : freeFromBondage .prison ≠ true) (h .prison (by decide))
+
+structure BenefitFrame where
+  egyptianHouseBlessed : Bool
+  becauseOfJoseph : Bool
+  josephHasCovenantLine : Bool
+  allCovenantGrantsTransferred : Bool
+  deriving DecidableEq
+
+def benefitA : BenefitFrame := ⟨true,true,true,false⟩
+
+def benefitB : BenefitFrame := ⟨true,true,true,true⟩
+
+theorem outsider_blessing_not_transfer_of_named_covenant_grant : benefitA.egyptianHouseBlessed = benefitB.egyptianHouseBlessed ∧ benefitA.becauseOfJoseph = benefitB.becauseOfJoseph ∧ benefitA.josephHasCovenantLine = benefitB.josephHasCovenantLine ∧ benefitA.allCovenantGrantsTransferred ≠ benefitB.allCovenantGrantsTransferred := by decide
+
+inductive Domain where | householdManagement | mastersWife deriving DecidableEq
+def delegatedPermission : Domain → Bool
+ | .householdManagement => true | .mastersWife => false
+def opportunityExists (_ : Domain) : Bool := true
+
+
+theorem delegated_household_authority_has_explicit_exception : delegatedPermission .householdManagement = true ∧ delegatedPermission .mastersWife = false := by decide
+
+theorem possible_access_is_not_authorization : opportunityExists .mastersWife = true ∧ delegatedPermission .mastersWife = false := by decide
+
+structure RefusalFrame where
+  requestMade : Bool
+  requestRepeated : Bool
+  josephRefused : Bool
+  josephFled : Bool
+  josephParticipated : Bool
+  committedProposedSin : Bool
+  deriving DecidableEq
+
+def refusalA : RefusalFrame := ⟨true,true,true,true,false,false⟩
+
+theorem repeated_external_pressure_and_refusal_not_participation : refusalA.requestRepeated = true ∧ refusalA.josephRefused = true ∧ refusalA.josephFled = true ∧ refusalA.josephParticipated = false := by decide
+
+structure GarmentWorld where
+  garmentWithWoman : Bool
+  josephFledHouse : Bool
+  accusationSpoken : Bool
+  josephInitiatedAssault : Bool
+  deriving DecidableEq
+def garmentObservation (w : GarmentWorld) : Bool × Bool × Bool := (w.garmentWithWoman,w.josephFledHouse,w.accusationSpoken)
+def narratedGarment : GarmentWorld := ⟨true,true,true,false⟩
+def allegedGarment : GarmentWorld := ⟨true,true,true,true⟩
+
+
+theorem garment_flight_and_report_observationally_compatible_with_different_causes : garmentObservation narratedGarment = garmentObservation allegedGarment ∧ narratedGarment.josephInitiatedAssault ≠ allegedGarment.josephInitiatedAssault := by decide
+
+theorem garment_and_repeated_report_do_not_entail_alleged_conduct : ¬ (∀ w : GarmentWorld, garmentObservation w = (true,true,true) → w.josephInitiatedAssault = true) := by intro h; exact (by decide : narratedGarment.josephInitiatedAssault ≠ true) (h narratedGarment (by decide))
+
+structure ConfinementFrame where
+  accusationReported : Bool
+  garmentRetained : Bool
+  masterAngerReported : Bool
+  josephConfined : Bool
+  narratorReportsJosephGuilt : Bool
+  masterBeliefCertain : Bool
+  deriving DecidableEq
+
+def confinementA : ConfinementFrame := ⟨true,true,true,true,false,false⟩
+
+def confinementB : ConfinementFrame := ⟨true,true,true,true,true,false⟩
+
+def confinementC : ConfinementFrame := ⟨true,true,true,true,false,true⟩
+
+theorem confinement_not_proof_of_guilt : confinementA.accusationReported = confinementB.accusationReported ∧ confinementA.garmentRetained = confinementB.garmentRetained ∧ confinementA.masterAngerReported = confinementB.masterAngerReported ∧ confinementA.josephConfined = confinementB.josephConfined ∧ confinementA.narratorReportsJosephGuilt ≠ confinementB.narratorReportsJosephGuilt := by decide
+
+theorem anger_and_confinement_not_proof_of_masters_private_belief : confinementA.accusationReported = confinementC.accusationReported ∧ confinementA.garmentRetained = confinementC.garmentRetained ∧ confinementA.masterAngerReported = confinementC.masterAngerReported ∧ confinementA.josephConfined = confinementC.josephConfined ∧ confinementA.masterBeliefCertain ≠ confinementC.masterBeliefCertain := by decide

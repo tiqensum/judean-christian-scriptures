@@ -1,0 +1,290 @@
+text \<open>Scoped Joseph/Judah models: specified observations and countervaluations, not rival histories.\<close>
+
+record favor_frame =
+  fatherPrefersJoseph :: bool
+  brothersSeePreference :: bool
+  brothersHateJoseph :: bool
+  preferenceDivinelyEndorsed :: bool
+  badReportAccurate :: bool
+
+definition favorA :: favor_frame where "favorA = (|fatherPrefersJoseph=True,brothersSeePreference=True,brothersHateJoseph=True,preferenceDivinelyEndorsed=False,badReportAccurate=False|)"
+
+definition favorB :: favor_frame where "favorB = (|fatherPrefersJoseph=True,brothersSeePreference=True,brothersHateJoseph=True,preferenceDivinelyEndorsed=True,badReportAccurate=False|)"
+
+definition favorC :: favor_frame where "favorC = (|fatherPrefersJoseph=True,brothersSeePreference=True,brothersHateJoseph=True,preferenceDivinelyEndorsed=False,badReportAccurate=True|)"
+
+lemma parental_preference_and_hatred_not_divine_endorsement: "fatherPrefersJoseph favorA = fatherPrefersJoseph favorB & brothersSeePreference favorA = brothersSeePreference favorB & brothersHateJoseph favorA = brothersHateJoseph favorB & preferenceDivinelyEndorsed favorA ~= preferenceDivinelyEndorsed favorB" by (simp add: favorA_def favorB_def)
+
+lemma bad_report_not_independent_verification_of_contents: "fatherPrefersJoseph favorA = fatherPrefersJoseph favorC & brothersSeePreference favorA = brothersSeePreference favorC & brothersHateJoseph favorA = brothersHateJoseph favorC & badReportAccurate favorA ~= badReportAccurate favorC" by (simp add: favorA_def favorC_def)
+
+record dream_frame =
+  twoDreamReports :: bool
+  brothersInterpretRule :: bool
+  fatherRebukes :: bool
+  fatherKeepsMatter :: bool
+  dreamSourceNamedInScene :: bool
+  allDreamReferentsLiterallyFulfilled :: bool
+
+definition dreamA :: dream_frame where "dreamA = (|twoDreamReports=True,brothersInterpretRule=True,fatherRebukes=True,fatherKeepsMatter=True,dreamSourceNamedInScene=False,allDreamReferentsLiterallyFulfilled=False|)"
+
+definition dreamB :: dream_frame where "dreamB = (|twoDreamReports=True,brothersInterpretRule=True,fatherRebukes=True,fatherKeepsMatter=True,dreamSourceNamedInScene=False,allDreamReferentsLiterallyFulfilled=True|)"
+
+lemma rebuke_and_keeping_matter_coexist: "fatherRebukes dreamA & fatherKeepsMatter dreamA" by (simp add: dreamA_def)
+
+lemma dream_report_and_interpretation_not_exhaustive_fulfillment: "twoDreamReports dreamA = twoDreamReports dreamB & brothersInterpretRule dreamA = brothersInterpretRule dreamB & fatherRebukes dreamA = fatherRebukes dreamB & fatherKeepsMatter dreamA = fatherKeepsMatter dreamB & dreamSourceNamedInScene dreamA = dreamSourceNamedInScene dreamB & allDreamReferentsLiterallyFulfilled dreamA ~= allDreamReferentsLiterallyFulfilled dreamB" by (simp add: dreamA_def dreamB_def)
+
+record meeting_frame =
+  manFoundJoseph :: bool
+  manReportsBrothersRoute :: bool
+  josephFindsBrothers :: bool
+  manIdentifiedAsAngel :: bool
+
+definition meetingA :: meeting_frame where "meetingA = (|manFoundJoseph=True,manReportsBrothersRoute=True,josephFindsBrothers=True,manIdentifiedAsAngel=False|)"
+
+definition meetingB :: meeting_frame where "meetingB = (|manFoundJoseph=True,manReportsBrothersRoute=True,josephFindsBrothers=True,manIdentifiedAsAngel=True|)"
+
+lemma helpful_informant_not_angel_identity_proof: "manFoundJoseph meetingA = manFoundJoseph meetingB & manReportsBrothersRoute meetingA = manReportsBrothersRoute meetingB & josephFindsBrothers meetingA = josephFindsBrothers meetingB & manIdentifiedAsAngel meetingA ~= manIdentifiedAsAngel meetingB" by (simp add: meetingA_def meetingB_def)
+
+datatype brother_response = KillProposal | RescueReturn | SaleForGain
+datatype intention = Harm | Rescue | Gain | Preserve
+fun statedResponseIntention :: "brother_response => intention" where
+ "statedResponseIntention KillProposal = Harm" | "statedResponseIntention RescueReturn = Rescue" | "statedResponseIntention SaleForGain = Gain"
+fun immediateDeathAvoided :: "brother_response => bool" where
+ "immediateDeathAvoided KillProposal = False" | "immediateDeathAvoided _ = True"
+fun intendedReturnToFather :: "brother_response => bool" where
+ "intendedReturnToFather RescueReturn = True" | "intendedReturnToFather _ = False"
+
+lemma reuben_rescue_and_judah_sale_distinguished: "statedResponseIntention RescueReturn ~= statedResponseIntention SaleForGain & intendedReturnToFather RescueReturn & ~ intendedReturnToFather SaleForGain" by simp
+
+lemma avoiding_immediate_death_not_same_as_rescue_intention: "immediateDeathAvoided RescueReturn = immediateDeathAvoided SaleForGain & statedResponseIntention RescueReturn ~= statedResponseIntention SaleForGain" by simp
+
+record seller_frame =
+  brothersProposedSale :: bool
+  midianiteTradersNamed :: bool
+  ishmaelitesNamed :: bool
+  medanitesNamed :: bool
+  josephAttributesSaleToBrothers :: bool
+  directSellerIdentifiedByPluralSubject :: bool
+
+definition sellerA :: seller_frame where "sellerA = (|brothersProposedSale=True,midianiteTradersNamed=True,ishmaelitesNamed=True,medanitesNamed=True,josephAttributesSaleToBrothers=True,directSellerIdentifiedByPluralSubject=False|)"
+
+definition sellerB :: seller_frame where "sellerB = (|brothersProposedSale=True,midianiteTradersNamed=True,ishmaelitesNamed=True,medanitesNamed=True,josephAttributesSaleToBrothers=True,directSellerIdentifiedByPluralSubject=True|)"
+
+lemma responsibility_attribution_not_unique_intermediate_seller_chain: "brothersProposedSale sellerA = brothersProposedSale sellerB & midianiteTradersNamed sellerA = midianiteTradersNamed sellerB & ishmaelitesNamed sellerA = ishmaelitesNamed sellerB & medanitesNamed sellerA = medanitesNamed sellerB & josephAttributesSaleToBrothers sellerA = josephAttributesSaleToBrothers sellerB & directSellerIdentifiedByPluralSubject sellerA ~= directSellerIdentifiedByPluralSubject sellerB" by (simp add: sellerA_def sellerB_def)
+
+datatype attributed_agent = Brothers | God
+datatype intended_end = EvilAgainstJoseph | PreservationOfLife
+fun gen5020IntendedEnd :: "attributed_agent => intended_end" where
+ "gen5020IntendedEnd Brothers = EvilAgainstJoseph" | "gen5020IntendedEnd God = PreservationOfLife"
+definition sameNarratedEvent :: "attributed_agent => bool" where "sameNarratedEvent a = True"
+
+lemma one_narrated_event_distinct_attributed_ends: "sameNarratedEvent Brothers = sameNarratedEvent God & gen5020IntendedEnd Brothers ~= gen5020IntendedEnd God" by (simp add: sameNarratedEvent_def)
+
+lemma genesis5020_does_not_identify_brothers_evil_with_divine_end: "gen5020IntendedEnd Brothers = EvilAgainstJoseph & gen5020IntendedEnd God = PreservationOfLife" by simp
+
+record providence_frame =
+  humanEvilIntentReported :: bool
+  divineGoodEndReported :: bool
+  livesPreserved :: bool
+  humanActMorallyApproved :: bool
+  divineCompulsionSpecified :: bool
+
+definition providenceA :: providence_frame where "providenceA = (|humanEvilIntentReported=True,divineGoodEndReported=True,livesPreserved=True,humanActMorallyApproved=False,divineCompulsionSpecified=False|)"
+
+definition providenceB :: providence_frame where "providenceB = (|humanEvilIntentReported=True,divineGoodEndReported=True,livesPreserved=True,humanActMorallyApproved=True,divineCompulsionSpecified=False|)"
+
+definition providenceC :: providence_frame where "providenceC = (|humanEvilIntentReported=True,divineGoodEndReported=True,livesPreserved=True,humanActMorallyApproved=False,divineCompulsionSpecified=True|)"
+
+lemma preservation_outcome_not_moral_approval_of_sale: "humanEvilIntentReported providenceA = humanEvilIntentReported providenceB & divineGoodEndReported providenceA = divineGoodEndReported providenceB & livesPreserved providenceA = livesPreserved providenceB & humanActMorallyApproved providenceA ~= humanActMorallyApproved providenceB" by (simp add: providenceA_def providenceB_def)
+
+lemma divine_good_end_does_not_specify_mechanism_of_compulsion: "humanEvilIntentReported providenceA = humanEvilIntentReported providenceC & divineGoodEndReported providenceA = divineGoodEndReported providenceC & livesPreserved providenceA = livesPreserved providenceC & divineCompulsionSpecified providenceA ~= divineCompulsionSpecified providenceC" by (simp add: providenceA_def providenceC_def)
+
+record tunic_world =
+  genuineJosephTunic :: bool
+  bloodPresent :: bool
+  bloodFromJoseph :: bool
+  josephDead :: bool
+definition observedTunic :: "tunic_world => bool * bool" where "observedTunic w = (genuineJosephTunic w,bloodPresent w)"
+definition narratedTunic :: tunic_world where "narratedTunic = (|genuineJosephTunic=True,bloodPresent=True,bloodFromJoseph=False,josephDead=False|)"
+definition inferredTunic :: tunic_world where "inferredTunic = (|genuineJosephTunic=True,bloodPresent=True,bloodFromJoseph=True,josephDead=True|)"
+
+lemma real_tunic_and_blood_with_false_death_conclusion: "observedTunic narratedTunic = observedTunic inferredTunic & josephDead narratedTunic ~= josephDead inferredTunic" by (simp add: observedTunic_def narratedTunic_def inferredTunic_def)
+
+lemma authentic_tunic_and_blood_do_not_entail_death: "~ (ALL w. observedTunic w = (True,True) --> josephDead w)" by (rule notI, drule_tac x=narratedTunic in spec, simp add: narratedTunic_def observedTunic_def)
+
+record sheol_frame =
+  jacobRecognizesTunic :: bool
+  jacobBelievesJosephDead :: bool
+  josephAliveInEgypt :: bool
+  jacobAnticipatesSheol :: bool
+  consciousReunionEstablished :: bool
+
+definition sheolA :: sheol_frame where "sheolA = (|jacobRecognizesTunic=True,jacobBelievesJosephDead=True,josephAliveInEgypt=True,jacobAnticipatesSheol=True,consciousReunionEstablished=False|)"
+
+definition sheolB :: sheol_frame where "sheolB = (|jacobRecognizesTunic=True,jacobBelievesJosephDead=True,josephAliveInEgypt=True,jacobAnticipatesSheol=True,consciousReunionEstablished=True|)"
+
+lemma jacobs_mourning_belief_and_narrated_reality_diverge: "jacobBelievesJosephDead sheolA & josephAliveInEgypt sheolA" by (simp add: sheolA_def)
+
+lemma sheol_utterance_not_verified_conscious_reunion: "jacobRecognizesTunic sheolA = jacobRecognizesTunic sheolB & jacobBelievesJosephDead sheolA = jacobBelievesJosephDead sheolB & josephAliveInEgypt sheolA = josephAliveInEgypt sheolB & jacobAnticipatesSheol sheolA = jacobAnticipatesSheol sheolB & consciousReunionEstablished sheolA ~= consciousReunionEstablished sheolB" by (simp add: sheolA_def sheolB_def)
+
+datatype recognized_object = JosephTunic | JudahPledge | PrisonAccusationGarment
+datatype observation_role = MisdirectedInference | AdmittedOwnership | AccusationToken
+fun narratedRole :: "recognized_object => observation_role" where
+ "narratedRole JosephTunic = MisdirectedInference" | "narratedRole JudahPledge = AdmittedOwnership" | "narratedRole PrisonAccusationGarment = AccusationToken"
+definition verifiedOwnership :: "recognized_object => bool" where "verifiedOwnership x = True"
+
+lemma authentic_objects_three_distinct_evidential_roles: "verifiedOwnership JosephTunic & verifiedOwnership JudahPledge & verifiedOwnership PrisonAccusationGarment & narratedRole JosephTunic ~= narratedRole JudahPledge & narratedRole JudahPledge ~= narratedRole PrisonAccusationGarment" by (simp add: verifiedOwnership_def)
+
+datatype duty_party = Er | Onan | Tamar
+record intended_seed_relation =
+  prospectiveBiologicalFather :: duty_party
+  attributedBrotherLine :: duty_party
+  mother :: duty_party
+definition requestedSeed :: intended_seed_relation where "requestedSeed = (|prospectiveBiologicalFather=Onan,attributedBrotherLine=Er,mother=Tamar|)"
+
+lemma requested_levirate_seed_distinguishes_biological_and_attributed_line: "prospectiveBiologicalFather requestedSeed ~= attributedBrotherLine requestedSeed & mother requestedSeed = Tamar" by (simp add: requestedSeed_def)
+
+record onan_frame =
+  brotherDutyRequested :: bool
+  knewSeedNotHis :: bool
+  refusalPurposeExplicit :: bool
+  physicalActReported :: bool
+  deedJudgedEvil :: bool
+  universalRuleForEverySimilarPhysicalAct :: bool
+
+definition onanA :: onan_frame where "onanA = (|brotherDutyRequested=True,knewSeedNotHis=True,refusalPurposeExplicit=True,physicalActReported=True,deedJudgedEvil=True,universalRuleForEverySimilarPhysicalAct=False|)"
+
+definition onanB :: onan_frame where "onanB = (|brotherDutyRequested=True,knewSeedNotHis=True,refusalPurposeExplicit=True,physicalActReported=True,deedJudgedEvil=True,universalRuleForEverySimilarPhysicalAct=True|)"
+
+lemma onan_judgment_has_explicit_duty_knowledge_and_purpose_context: "brotherDutyRequested onanA & knewSeedNotHis onanA & refusalPurposeExplicit onanA & deedJudgedEvil onanA" by (simp add: onanA_def)
+
+lemma onan_episode_not_universal_reproductive_act_rule: "brotherDutyRequested onanA = brotherDutyRequested onanB & knewSeedNotHis onanA = knewSeedNotHis onanB & refusalPurposeExplicit onanA = refusalPurposeExplicit onanB & physicalActReported onanA = physicalActReported onanB & deedJudgedEvil onanA = deedJudgedEvil onanB & universalRuleForEverySimilarPhysicalAct onanA ~= universalRuleForEverySimilarPhysicalAct onanB" by (simp add: onanA_def onanB_def)
+
+record judah_frame =
+  shelahPromise :: bool
+  shelahGrown :: bool
+  tamarNotGiven :: bool
+  judahInitialSentence :: bool
+  pledgeTransferReported :: bool
+  judahRecognizesPledge :: bool
+  judahAdmitsRelativeFault :: bool
+  tamarAbsolutelySinless :: bool
+  allMeansApproved :: bool
+
+definition judahA :: judah_frame where "judahA = (|shelahPromise=True,shelahGrown=True,tamarNotGiven=True,judahInitialSentence=True,pledgeTransferReported=True,judahRecognizesPledge=True,judahAdmitsRelativeFault=True,tamarAbsolutelySinless=False,allMeansApproved=False|)"
+
+definition judahB :: judah_frame where "judahB = (|shelahPromise=True,shelahGrown=True,tamarNotGiven=True,judahInitialSentence=True,pledgeTransferReported=True,judahRecognizesPledge=True,judahAdmitsRelativeFault=True,tamarAbsolutelySinless=True,allMeansApproved=False|)"
+
+definition judahC :: judah_frame where "judahC = (|shelahPromise=True,shelahGrown=True,tamarNotGiven=True,judahInitialSentence=True,pledgeTransferReported=True,judahRecognizesPledge=True,judahAdmitsRelativeFault=True,tamarAbsolutelySinless=False,allMeansApproved=True|)"
+
+lemma comparative_righteousness_grounded_in_judahs_admitted_failure: "shelahGrown judahA & tamarNotGiven judahA & pledgeTransferReported judahA & judahRecognizesPledge judahA & judahAdmitsRelativeFault judahA" by (simp add: judahA_def)
+
+lemma relative_vindication_not_absolute_sinlessness: "shelahPromise judahA = shelahPromise judahB & shelahGrown judahA = shelahGrown judahB & tamarNotGiven judahA = tamarNotGiven judahB & judahRecognizesPledge judahA = judahRecognizesPledge judahB & judahAdmitsRelativeFault judahA = judahAdmitsRelativeFault judahB & tamarAbsolutelySinless judahA ~= tamarAbsolutelySinless judahB" by (simp add: judahA_def judahB_def)
+
+lemma relative_vindication_not_approval_of_every_means: "shelahPromise judahA = shelahPromise judahC & shelahGrown judahA = shelahGrown judahC & tamarNotGiven judahA = tamarNotGiven judahC & judahRecognizesPledge judahA = judahRecognizesPledge judahC & judahAdmitsRelativeFault judahA = judahAdmitsRelativeFault judahC & allMeansApproved judahA ~= allMeansApproved judahC" by (simp add: judahA_def judahC_def)
+
+datatype judgment_state = SentenceReported | RecognizingPledge | RelativeVindication
+definition judahJudgmentSequence :: "judgment_state list" where "judahJudgmentSequence = [SentenceReported,RecognizingPledge,RelativeVindication]"
+
+lemma judah_recognition_precedes_reported_judgment_revision: "judahJudgmentSequence ! 0 = SentenceReported & judahJudgmentSequence ! 1 = RecognizingPledge & judahJudgmentSequence ! 2 = RelativeVindication" by (simp add: judahJudgmentSequence_def)
+
+datatype twin_id = PerezTwin | ZerahTwin
+definition firstHand :: twin_id where "firstHand = ZerahTwin"
+definition firstCompleteBirth :: twin_id where "firstCompleteBirth = PerezTwin"
+definition markedScarlet :: twin_id where "markedScarlet = ZerahTwin"
+datatype line_person = LJudah | LPerez | LHezron | LRam | LAmminadab | LNahshon | LSalmon | LBoaz | LObed | LJesse | LDavid
+definition ruthDavidLine :: "line_person list" where "ruthDavidLine = [LPerez,LHezron,LRam,LAmminadab,LNahshon,LSalmon,LBoaz,LObed,LJesse,LDavid]"
+definition judahDavidLine :: "line_person list" where "judahDavidLine = LJudah # ruthDavidLine"
+definition pairLine :: "(line_person * line_person) list" where "pairLine = [(LJudah,LPerez),(LPerez,LHezron),(LHezron,LRam),(LRam,LAmminadab),(LAmminadab,LNahshon),(LNahshon,LSalmon),(LSalmon,LBoaz),(LBoaz,LObed),(LObed,LJesse),(LJesse,LDavid)]"
+
+lemma first_visible_hand_and_first_complete_birth_not_identical: "firstHand = markedScarlet & firstHand ~= firstCompleteBirth" by (simp add: firstHand_def firstCompleteBirth_def markedScarlet_def)
+
+lemma ruth_genealogy_joins_judah_perez_to_david: "length judahDavidLine = 11 & distinct judahDavidLine & judahDavidLine ! 0 = LJudah & judahDavidLine ! 1 = LPerez & judahDavidLine ! 10 = LDavid" by (simp add: judahDavidLine_def ruthDavidLine_def)
+
+lemma genealogical_edge_list_matches_consecutive_named_positions: "zip (take 10 judahDavidLine) (drop 1 judahDavidLine) = pairLine" by (simp add: judahDavidLine_def ruthDavidLine_def pairLine_def)
+
+record line_frame =
+  judahRulingLineNamed :: bool
+  perezDavidLineNamed :: bool
+  josephBirthrightNamed :: bool
+  judahEarlierFaultReported :: bool
+  allAncestorsMorallyFaultless :: bool
+
+definition lineA :: line_frame where "lineA = (|judahRulingLineNamed=True,perezDavidLineNamed=True,josephBirthrightNamed=True,judahEarlierFaultReported=True,allAncestorsMorallyFaultless=False|)"
+
+definition lineB :: line_frame where "lineB = (|judahRulingLineNamed=True,perezDavidLineNamed=True,josephBirthrightNamed=True,judahEarlierFaultReported=False,allAncestorsMorallyFaultless=True|)"
+
+lemma genealogical_line_not_universal_ancestral_moral_approval: "judahRulingLineNamed lineA = judahRulingLineNamed lineB & perezDavidLineNamed lineA = perezDavidLineNamed lineB & josephBirthrightNamed lineA = josephBirthrightNamed lineB & allAncestorsMorallyFaultless lineA ~= allAncestorsMorallyFaultless lineB" by (simp add: lineA_def lineB_def)
+
+datatype service_setting = PotipharHouse | Prison
+definition divinePresence :: "service_setting => bool" where "divinePresence s = True"
+definition localResponsibility :: "service_setting => bool" where "localResponsibility s = True"
+definition freeFromBondage :: "service_setting => bool" where "freeFromBondage s = False"
+
+lemma divine_presence_local_responsibility_and_bondage_coexist: "divinePresence PotipharHouse & divinePresence Prison & localResponsibility PotipharHouse & localResponsibility Prison & ~ freeFromBondage PotipharHouse & ~ freeFromBondage Prison" by (simp add: divinePresence_def localResponsibility_def freeFromBondage_def)
+
+lemma presence_in_service_does_not_entail_freedom: "~ (ALL s. divinePresence s --> freeFromBondage s)" by (simp add: divinePresence_def freeFromBondage_def)
+
+record benefit_frame =
+  egyptianHouseBlessed :: bool
+  becauseOfJoseph :: bool
+  josephHasCovenantLine :: bool
+  allCovenantGrantsTransferred :: bool
+
+definition benefitA :: benefit_frame where "benefitA = (|egyptianHouseBlessed=True,becauseOfJoseph=True,josephHasCovenantLine=True,allCovenantGrantsTransferred=False|)"
+
+definition benefitB :: benefit_frame where "benefitB = (|egyptianHouseBlessed=True,becauseOfJoseph=True,josephHasCovenantLine=True,allCovenantGrantsTransferred=True|)"
+
+lemma outsider_blessing_not_transfer_of_named_covenant_grant: "egyptianHouseBlessed benefitA = egyptianHouseBlessed benefitB & becauseOfJoseph benefitA = becauseOfJoseph benefitB & josephHasCovenantLine benefitA = josephHasCovenantLine benefitB & allCovenantGrantsTransferred benefitA ~= allCovenantGrantsTransferred benefitB" by (simp add: benefitA_def benefitB_def)
+
+datatype domain_kind = HouseholdManagement | MastersWife
+fun delegatedPermission :: "domain_kind => bool" where
+ "delegatedPermission HouseholdManagement = True" | "delegatedPermission MastersWife = False"
+definition opportunityExists :: "domain_kind => bool" where "opportunityExists d = True"
+
+lemma delegated_household_authority_has_explicit_exception: "delegatedPermission HouseholdManagement & ~ delegatedPermission MastersWife" by simp
+
+lemma possible_access_is_not_authorization: "opportunityExists MastersWife & ~ delegatedPermission MastersWife" by (simp add: opportunityExists_def)
+
+record refusal_frame =
+  requestMade :: bool
+  requestRepeated :: bool
+  josephRefused :: bool
+  josephFled :: bool
+  josephParticipated :: bool
+  committedProposedSin :: bool
+
+definition refusalA :: refusal_frame where "refusalA = (|requestMade=True,requestRepeated=True,josephRefused=True,josephFled=True,josephParticipated=False,committedProposedSin=False|)"
+
+lemma repeated_external_pressure_and_refusal_not_participation: "requestRepeated refusalA & josephRefused refusalA & josephFled refusalA & ~ josephParticipated refusalA" by (simp add: refusalA_def)
+
+record garment_world =
+  garmentWithWoman :: bool
+  josephFledHouse :: bool
+  accusationSpoken :: bool
+  josephInitiatedAssault :: bool
+definition garmentObservation :: "garment_world => bool * bool * bool" where "garmentObservation w = (garmentWithWoman w,josephFledHouse w,accusationSpoken w)"
+definition narratedGarment :: garment_world where "narratedGarment = (|garmentWithWoman=True,josephFledHouse=True,accusationSpoken=True,josephInitiatedAssault=False|)"
+definition allegedGarment :: garment_world where "allegedGarment = (|garmentWithWoman=True,josephFledHouse=True,accusationSpoken=True,josephInitiatedAssault=True|)"
+
+lemma garment_flight_and_report_observationally_compatible_with_different_causes: "garmentObservation narratedGarment = garmentObservation allegedGarment & josephInitiatedAssault narratedGarment ~= josephInitiatedAssault allegedGarment" by (simp add: garmentObservation_def narratedGarment_def allegedGarment_def)
+
+lemma garment_and_repeated_report_do_not_entail_alleged_conduct: "~ (ALL w. garmentObservation w = (True,True,True) --> josephInitiatedAssault w)" by (rule notI, drule_tac x=narratedGarment in spec, simp add: narratedGarment_def garmentObservation_def)
+
+record confinement_frame =
+  accusationReported :: bool
+  garmentRetained :: bool
+  masterAngerReported :: bool
+  josephConfined :: bool
+  narratorReportsJosephGuilt :: bool
+  masterBeliefCertain :: bool
+
+definition confinementA :: confinement_frame where "confinementA = (|accusationReported=True,garmentRetained=True,masterAngerReported=True,josephConfined=True,narratorReportsJosephGuilt=False,masterBeliefCertain=False|)"
+
+definition confinementB :: confinement_frame where "confinementB = (|accusationReported=True,garmentRetained=True,masterAngerReported=True,josephConfined=True,narratorReportsJosephGuilt=True,masterBeliefCertain=False|)"
+
+definition confinementC :: confinement_frame where "confinementC = (|accusationReported=True,garmentRetained=True,masterAngerReported=True,josephConfined=True,narratorReportsJosephGuilt=False,masterBeliefCertain=True|)"
+
+lemma confinement_not_proof_of_guilt: "accusationReported confinementA = accusationReported confinementB & garmentRetained confinementA = garmentRetained confinementB & masterAngerReported confinementA = masterAngerReported confinementB & josephConfined confinementA = josephConfined confinementB & narratorReportsJosephGuilt confinementA ~= narratorReportsJosephGuilt confinementB" by (simp add: confinementA_def confinementB_def)
+
+lemma anger_and_confinement_not_proof_of_masters_private_belief: "accusationReported confinementA = accusationReported confinementC & garmentRetained confinementA = garmentRetained confinementC & masterAngerReported confinementA = masterAngerReported confinementC & josephConfined confinementA = josephConfined confinementC & masterBeliefCertain confinementA ~= masterBeliefCertain confinementC" by (simp add: confinementA_def confinementC_def)

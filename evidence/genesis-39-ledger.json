@@ -1,0 +1,1167 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "verse": "Gen.39.1",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01dRQ",
+        "01p3s",
+        "01cCA",
+        "014sY",
+        "01Tg7",
+        "012Du",
+        "01rRn",
+        "015wa",
+        "01rHG",
+        "01UYk",
+        "01zi4",
+        "01KVs",
+        "01NWz",
+        "01DgG",
+        "01fYp",
+        "01Bgt"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "17952bdd7540a36d47306a5d7d2710ba43ec4b10b3dfa20ebc96dd1bcee6b83a",
+      "candidate": "Joseph had been brought down to Egypt. Potiphar, an official of Pharaoh and commander of the guard, an Egyptian man, bought him from the hand of the Ishmaelites who had brought him down there.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Compare 37:28,36; seller chain uncertain, not harmonized by equating names. Saris office not definitive bodily status.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.39.2",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01P8k",
+        "01txG",
+        "01tM3",
+        "015xS",
+        "01sGD",
+        "01LXL",
+        "01MuN",
+        "01T3s",
+        "01MoC",
+        "01rVu",
+        "01g8F"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "9f74329929c7c57418e4c07ef9f003d74b20feb5fe66cf5266c56842663605e9",
+      "candidate": "YHWH was with Joseph, and he became a successful man, and he was in the house of his Egyptian master.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Presence and local success amid enslavement; not freedom from suffering.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.39.3",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01JdL",
+        "01kL5",
+        "01cPL",
+        "01pEE",
+        "01DJz",
+        "016kc",
+        "01PFY",
+        "01Efs",
+        "01MXn",
+        "01ris",
+        "01r9A",
+        "01JTd"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "fb15024a917228f9714148165da49ceed5e619d45805de5b7c6861aac9bf4720",
+      "candidate": "His master saw that YHWH was with him and that all he did YHWH caused to succeed in his hand.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Narrator reports master's recognition; no assertion of full conversion or universal prosperity.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.39.4",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01Uwz",
+        "01m4W",
+        "018Yw",
+        "01Z26",
+        "01YgJ",
+        "01wF3",
+        "01aEB",
+        "01Vuz",
+        "01kjd",
+        "01pWm",
+        "01JSR",
+        "01cuY",
+        "01jyE",
+        "01rTN"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "83f11f326394773d098e2cd0957e26070c5eb2c27ecdd48038a90d998f87859b",
+      "candidate": "Joseph found favor in his eyes and served him. He appointed him over his household and gave all that he had into his hand.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Delegated authority, not ownership or unlimited permission; explicit exception v9.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.39.5",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "014Td",
+        "01JVN",
+        "01HTu",
+        "01UqD",
+        "01iQZ",
+        "01YoU",
+        "01HWX",
+        "01yWZ",
+        "01aqk",
+        "01Jcj",
+        "01Y2u",
+        "01gER",
+        "01Joj",
+        "012xC",
+        "01dgh",
+        "01Lv9",
+        "01SEo",
+        "01QQV",
+        "01hQg",
+        "01Rqg",
+        "01uWB",
+        "01SXR",
+        "014qH",
+        "01CYY",
+        "016L2",
+        "01ZLM"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "983fdc0a10082927823a6936b1b7f903b7d17d285bf9730f6df7deeed9ebdb0f",
+      "candidate": "From the time he appointed him over his house and over all that he had, YHWH blessed the Egyptian's household because of Joseph. The blessing of YHWH was upon all that he had, in the house and in the field.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Blessing reaches outsider through covenant family member; Gen 12:3, 26:24, 30:27. Not transfer of all covenant promises or automatic personal righteousness.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.39.6",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01uW7",
+        "01hD3",
+        "01njY",
+        "012aD",
+        "01KZZ",
+        "01PZk",
+        "01htK",
+        "01srU",
+        "01a4E",
+        "01zCz",
+        "01XDP",
+        "01Gfb",
+        "01dzc",
+        "01dtY",
+        "01tt3",
+        "01Yr6",
+        "01bDJ",
+        "01pWA",
+        "01pqD",
+        "01kje",
+        "011gK",
+        "01yDB"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "741e3be30f830a557cf3b2d17531063946dde75f4412a4d962f89e1a8df6f06a",
+      "candidate": "He left all that he had in Joseph's hand and knew nothing with him except the bread that he ate. Joseph was beautiful in form and beautiful in appearance.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Scope of master's oversight; bread exception not independently identified as euphemism. Appearance contextual not blame.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.39.7",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01LeX",
+        "01WVX",
+        "01N1E",
+        "01QGH",
+        "01hrH",
+        "01KUG",
+        "01ETR",
+        "01DPx",
+        "013Ti",
+        "01kFu",
+        "01KYC",
+        "01gAt",
+        "01ZEn",
+        "01rBA"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "eb1f6e2cabf2f9150966ff56d305a530ee6a37fdcf7bb851a6bff4214e04b96b",
+      "candidate": "After these things his master's wife lifted her eyes toward Joseph and said, “Lie with me.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Her proposition distinct from Joseph's intent and action.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.39.8",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "017BJ",
+        "01AzR",
+        "01Adt",
+        "01Y1a",
+        "01HHS",
+        "01rym",
+        "01PEk",
+        "01aP7",
+        "01FAA",
+        "01TxR",
+        "01xie",
+        "019H2",
+        "01Krx",
+        "01rX5",
+        "01hMb",
+        "01rxY",
+        "01nis",
+        "01LCt"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "c3ac24786beedb9bd4226e14ff149db9ff114bf52ef3a9108ebea1f9d429fe9a",
+      "candidate": "But he refused and said to his master's wife, “Look, my master does not know with me what is in the house, and all that he has he has given into my hand.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Explicit refusal and trust relation; authority does not authorize every act.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.39.9",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "015y6",
+        "01uZ7",
+        "01ACr",
+        "01Rp2",
+        "01Zqf",
+        "013dZ",
+        "01qxE",
+        "01Us2",
+        "016ZG",
+        "01T9o",
+        "01x5k",
+        "01JBi",
+        "01fBU",
+        "01zof",
+        "01cNr",
+        "01hW5",
+        "01APA",
+        "01L5y",
+        "01HHr",
+        "01mQs",
+        "01zcy",
+        "01G1Y"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "bb6750ace562ed082199af94655cbc31d4e406cfb4fdcebdd5396883eca3fedd",
+      "candidate": "There is no one greater in this house than I, and he has withheld nothing from me except you, because you are his wife. How then can I do this great evil and sin against God?”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Express scope exception and moral evaluation. Sin against God despite interpersonal trust breach. Compare Gen 20:6, Ps 51:4, 1Cor 6:18; access distinct from authorization.",
+        "alternatives": [
+          "He is not greater in this house than I am."
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.39.10",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01UAX",
+        "01nhi",
+        "01byg",
+        "01RC1",
+        "01eTF",
+        "01spw",
+        "01UjQ",
+        "01JsP",
+        "014MZ",
+        "01cRX",
+        "01XTm",
+        "01w2p",
+        "01shk"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "90adccea5498ff892d143f4cefe789612cebebfaecd4a59fe8ff0fc6e3ba1831",
+      "candidate": "Although she spoke to Joseph day after day, he did not listen to her to lie beside her or to be with her.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Repeated pressure and continued refusal; temptation/proposition not participation; compare James 1:13–15 and Heb 4:15.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.39.11",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01peX",
+        "011pp",
+        "01HVR",
+        "01t1e",
+        "01RUb",
+        "013NC",
+        "01xj7",
+        "01sH2",
+        "01Xr8",
+        "01evS",
+        "01Koc",
+        "01ppZ",
+        "01jeD"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "c416db5bb8131b36f9bddca1dbf7908cbe00d73597ce6890aee5f29a29d3411b",
+      "candidate": "One day he entered the house to do his work, and none of the men of the household was there in the house.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Stated purpose work; lack of witnesses neither consent nor guilt.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.39.12",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01Wao",
+        "01J1H",
+        "01oWb",
+        "01V6M",
+        "015Xs",
+        "01maA",
+        "018XX",
+        "01DHE",
+        "01hiu",
+        "01xmM",
+        "01Nje"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "2b9ae5602d58ae952b6054cf52206a7e3ce0b0d3747509c4cf8c08bad6f6776f",
+      "candidate": "She seized him by his garment, saying, “Lie with me.” He left his garment in her hand, fled, and went outside.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Narrator records her seizure and his flight. Compare 2Tim 2:22 and 1Cor 6:18 where available.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.39.13",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01qcJ",
+        "01hYP",
+        "015vU",
+        "01Kxf",
+        "018fD",
+        "01esV",
+        "01b3y",
+        "01FFQ"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "ecf4cc0aeec1790809403aa015fa36808c76cff5eadc835ecf6ecebb5b507aac",
+      "candidate": "When she saw that he had left his garment in her hand and fled outside,",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Her observation true; ensuing explanation differs from narrated event.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.39.14",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01i2s",
+        "01CBy",
+        "01PBi",
+        "014La",
+        "011Pd",
+        "01eDf",
+        "01ML6",
+        "01iD7",
+        "01Fkd",
+        "01Wy1",
+        "01CRS",
+        "01nU4",
+        "0196a",
+        "015pE",
+        "01jgj",
+        "019vv",
+        "01UZr",
+        "01ajX",
+        "01DPX",
+        "01ezh"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "5e0d3a678db15216c413ec6e69f8152a78ffb1c66fcfa9484186e5e2033386fc",
+      "candidate": "she called to the men of her household and said to them, “Look, he brought us a Hebrew man to make sport of us. He came in to me to lie with me, and I cried out with a loud voice.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Speech is claim, contradicted by v7–12; l'tsacheq context insult/mock or sexual misconduct, not actual narrator-certified event.",
+        "alternatives": [
+          "a Hebrew man to abuse us"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.39.15",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01GS8",
+        "01moq",
+        "01LGN",
+        "01tEB",
+        "01kVa",
+        "01e2w",
+        "01iv9",
+        "01pQZ",
+        "01SVt",
+        "01eZ5",
+        "01pmx",
+        "011hQ"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "68442d4be6d4f9acd97f9b10d451983766ca4ad944e152913078f8f1d704c1e2",
+      "candidate": "When he heard that I raised my voice and cried out, he left his garment beside me, fled, and went outside.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Reported causation differs from narrator's account. Genuine garment and flight do not prove accusation.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.39.16",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "015zX",
+        "0187d",
+        "01E8D",
+        "01sgg",
+        "01tkL",
+        "01kNu",
+        "01gQo",
+        "01ZQk"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "01afc3098bae69b3297b37078994376023cc6008a99cce2dfaf4d34255906d0a",
+      "candidate": "She kept his garment beside her until his master came to his house.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Retention alone does not establish how it came into possession.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.39.17",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "016Ge",
+        "01Gf9",
+        "01qVP",
+        "01M6W",
+        "01z9p",
+        "01v9o",
+        "01oKD",
+        "01SFY",
+        "01CrS",
+        "01w6m",
+        "01BP3",
+        "01ejH",
+        "01tam",
+        "01uFF"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "b8b59467d39481f0311c35d456ef1f1f47ef1af48e103c64887a422e8cd11071",
+      "candidate": "She spoke to him according to these words, saying, “The Hebrew slave whom you brought to us came in to me to make sport of me.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "MT allegation; Swete adds spoken proposition. Distinguish speaker and narrator, not assumption about all accusers.",
+        "alternatives": [
+          "came in to abuse me."
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.39.18",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01XkY",
+        "01XXH",
+        "01ZFa",
+        "01viQ",
+        "01NWw",
+        "01mbN",
+        "01PyK",
+        "01qW6",
+        "01w6P"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "2f8c78b45138425c75538b07c4bbab9d1a3d0b42e8b9f3b12b8ced3681a5882b",
+      "candidate": "When I raised my voice and cried out, he left his garment beside me and fled outside.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Repetition not independent corroboration; clothing provenance narrated in v12.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.39.19",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01uhp",
+        "014qC",
+        "01E94",
+        "01DPc",
+        "01goD",
+        "01VMN",
+        "01TSZ",
+        "0166R",
+        "014uS",
+        "01ZfA",
+        "01V9i",
+        "01R43",
+        "01oc4",
+        "01pLY",
+        "01YBt",
+        "014Zo",
+        "011q7"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "ec0e8e6708f483d10dd5438db1b050b521d5766ab9213c915247536a2d595ee2",
+      "candidate": "When his master heard his wife's words that she spoke to him, saying, “According to these words your slave did to me,” his anger burned.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Anger explicit; target of anger, certainty of belief, and motives not specified.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.39.20",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01W5J",
+        "0183Z",
+        "01nN8",
+        "01P92",
+        "01KND",
+        "01PDj",
+        "01WeJ",
+        "01ugY",
+        "01ChB",
+        "01Csm",
+        "01Mbg",
+        "01kwd",
+        "01SUN",
+        "01aCw",
+        "01UAz",
+        "01wRD",
+        "01Ato"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "78388bfc0abdcf225fdc9911a01a2f578393a0c46d1ed35c97af5a4bd01a37c1",
+      "candidate": "Joseph's master took him and put him in the prison, the place where the king's prisoners were confined; and he was there in the prison.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Confinement as reported response, not proof of guilt. Bet hassohar obscure specific term; Swete fortress. No unstated trial procedure inferred.",
+        "alternatives": [
+          "put him in the fortress-prison"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.39.21",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "018ek",
+        "01WKB",
+        "01C9a",
+        "01CwL",
+        "01MpV",
+        "01daa",
+        "01NXV",
+        "01EUo",
+        "01cMu",
+        "01ehx",
+        "01y66",
+        "01mXi",
+        "01KQ6"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "d54fdb4165ac2040d8d4215777dac6ecfb5d2aff13ce4e4160cde8cca4410f99",
+      "candidate": "But YHWH was with Joseph and extended steadfast kindness to him, and gave him favor in the eyes of the commander of the prison.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Chesed kindness/loyal kindness; no assertion of new covenant here; presence coexists with confinement.",
+        "alternatives": [
+          "extended loyal kindness to him"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.39.22",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01J4G",
+        "01FXg",
+        "01QwX",
+        "016RS",
+        "01i3K",
+        "01kNa",
+        "012od",
+        "016i7",
+        "01b2G",
+        "01otA",
+        "01gz1",
+        "01ZtQ",
+        "01BX7",
+        "01UMy",
+        "01iXq",
+        "018wG",
+        "0115r",
+        "01RdU",
+        "01mfu",
+        "01AYE"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "a90340c749f682c60e092e01cfb1730be09c37dece7a83afefb4ab50130f39c3",
+      "candidate": "The commander of the prison gave into Joseph's hand all the prisoners who were in the prison, and whatever was done there, he was the one doing it.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Delegation in second constrained setting, not unrestricted power or release.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.39.23",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01QeM",
+        "01epw",
+        "01nQN",
+        "01Bd5",
+        "01uTd",
+        "01VTm",
+        "01kLf",
+        "01U1Y",
+        "01Ax6",
+        "01WS9",
+        "01w6B",
+        "01oag",
+        "01Pkr",
+        "015Eh",
+        "015iX",
+        "01MFx",
+        "014ok"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "e9eb544f102e9a34c42081635e9f07ebbde58765146723e85b5f66286a5fba8d",
+      "candidate": "The commander of the prison did not look after anything in his hand, because YHWH was with him; and what he did, YHWH caused to succeed.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "39:2–6 echoed while imprisoned. Success within condition differs from absence of suffering, and not a guarantee for every faithful person.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    }
+  ]
+}
