@@ -1,0 +1,254 @@
+datatype purification_act = RemoveForeignGods | PurifySelf | ChangeGarments
+definition bethelInstructions :: "purification_act list" where
+ "bethelInstructions = [RemoveForeignGods,PurifySelf,ChangeGarments]"
+
+lemma three_distinct_bethel_instructions: "length bethelInstructions = 3 & distinct bethelInstructions" by (simp add: bethelInstructions_def)
+
+record return_frame =
+  divineCommand :: bool
+  foreignGodsRemoved :: bool
+  personalPurificationCommand :: bool
+  garmentChangeCommand :: bool
+  altarBuilt :: bool
+  promiseLaterRenewed :: bool
+  purificationEarnedGrant :: bool
+  allPersonsPermanentlyPure :: bool
+
+definition returnA :: return_frame where "returnA = (|divineCommand=True,foreignGodsRemoved=True,personalPurificationCommand=True,garmentChangeCommand=True,altarBuilt=True,promiseLaterRenewed=True,purificationEarnedGrant=False,allPersonsPermanentlyPure=False|)"
+
+definition returnB :: return_frame where "returnB = (|divineCommand=True,foreignGodsRemoved=True,personalPurificationCommand=True,garmentChangeCommand=True,altarBuilt=True,promiseLaterRenewed=True,purificationEarnedGrant=True,allPersonsPermanentlyPure=False|)"
+
+definition returnC :: return_frame where "returnC = (|divineCommand=True,foreignGodsRemoved=True,personalPurificationCommand=True,garmentChangeCommand=True,altarBuilt=True,promiseLaterRenewed=True,purificationEarnedGrant=False,allPersonsPermanentlyPure=True|)"
+
+lemma return_response_has_distinct_worship_and_purification: "divineCommand returnA & foreignGodsRemoved returnA & personalPurificationCommand returnA & garmentChangeCommand returnA & altarBuilt returnA" by (simp add: returnA_def)
+
+lemma response_and_renewal_not_proof_of_earning_grant: "divineCommand returnA = divineCommand returnB & foreignGodsRemoved returnA = foreignGodsRemoved returnB & altarBuilt returnA = altarBuilt returnB & promiseLaterRenewed returnA = promiseLaterRenewed returnB & purificationEarnedGrant returnA ~= purificationEarnedGrant returnB" by (simp add: returnA_def returnB_def)
+
+lemma household_purification_not_guarantee_of_permanent_purity: "foreignGodsRemoved returnA = foreignGodsRemoved returnC & personalPurificationCommand returnA = personalPurificationCommand returnC & garmentChangeCommand returnA = garmentChangeCommand returnC & promiseLaterRenewed returnA = promiseLaterRenewed returnC & allPersonsPermanentlyPure returnA ~= allPersonsPermanentlyPure returnC" by (simp add: returnA_def returnC_def)
+
+record protection_frame =
+  terrorAttributed :: bool
+  pursuitPrevented :: bool
+  divineEndorsementOfPriorRetaliation :: bool
+
+definition protectionA :: protection_frame where "protectionA = (|terrorAttributed=True,pursuitPrevented=True,divineEndorsementOfPriorRetaliation=False|)"
+
+definition protectionB :: protection_frame where "protectionB = (|terrorAttributed=True,pursuitPrevented=True,divineEndorsementOfPriorRetaliation=True|)"
+
+lemma protection_not_proof_of_endorsement_of_prior_retaliation: "terrorAttributed protectionA = terrorAttributed protectionB & pursuitPrevented protectionA = pursuitPrevented protectionB & divineEndorsementOfPriorRetaliation protectionA ~= divineEndorsementOfPriorRetaliation protectionB" by (simp add: protectionA_def protectionB_def)
+
+record manifestation_frame =
+  pluralVerbMT :: bool
+  singularGreekRendering :: bool
+  priorAppearanceRecalled :: bool
+  multipleNumericallyDistinctDeities :: bool
+
+definition manifestationA :: manifestation_frame where "manifestationA = (|pluralVerbMT=True,singularGreekRendering=True,priorAppearanceRecalled=True,multipleNumericallyDistinctDeities=False|)"
+
+definition manifestationB :: manifestation_frame where "manifestationB = (|pluralVerbMT=True,singularGreekRendering=True,priorAppearanceRecalled=True,multipleNumericallyDistinctDeities=True|)"
+
+lemma grammatical_number_not_numerical_ontology: "pluralVerbMT manifestationA = pluralVerbMT manifestationB & singularGreekRendering manifestationA = singularGreekRendering manifestationB & priorAppearanceRecalled manifestationA = priorAppearanceRecalled manifestationB & multipleNumericallyDistinctDeities manifestationA ~= multipleNumericallyDistinctDeities manifestationB" by (simp add: manifestationA_def manifestationB_def)
+
+datatype patriarch = Abraham | Isaac | Jacob | Esau
+datatype land_kind = Canaan | Seir
+fun landGrant :: "patriarch => land_kind" where
+ "landGrant Abraham = Canaan" | "landGrant Isaac = Canaan" | "landGrant Jacob = Canaan" | "landGrant Esau = Seir"
+fun namedAbrahamicRecipient :: "patriarch => bool" where
+ "namedAbrahamicRecipient Abraham = True" | "namedAbrahamicRecipient Isaac = True"
+ | "namedAbrahamicRecipient Jacob = True" | "namedAbrahamicRecipient Esau = False"
+definition grantMatches :: "patriarch => land_kind => bool" where
+ "grantMatches p l = (landGrant p = l)"
+
+lemma reaffirmed_land_grant_continuity: "landGrant Abraham = Canaan & landGrant Isaac = Canaan & landGrant Jacob = Canaan" by simp
+
+lemma seir_grant_distinct_from_canaan_grant: "landGrant Esau = Seir & landGrant Jacob ~= landGrant Esau & ~ namedAbrahamicRecipient Esau" by simp
+
+lemma canaan_grant_does_not_match_seir: "~ grantMatches Jacob Seir" by (simp add: grantMatches_def)
+
+lemma grant_match_is_specific_to_land: "grantMatches p x ==> grantMatches p y ==> x = y" by (auto simp add: grantMatches_def)
+
+record possession_frame =
+  promisedToSeed :: bool
+  presentSojourn :: bool
+  allLandImmediatelyPossessed :: bool
+
+definition possessionA :: possession_frame where "possessionA = (|promisedToSeed=True,presentSojourn=True,allLandImmediatelyPossessed=False|)"
+
+definition possessionB :: possession_frame where "possessionB = (|promisedToSeed=True,presentSojourn=True,allLandImmediatelyPossessed=True|)"
+
+lemma land_promise_and_sojourn_not_immediate_total_possession: "promisedToSeed possessionA = promisedToSeed possessionB & presentSojourn possessionA = presentSojourn possessionB & allLandImmediatelyPossessed possessionA ~= allLandImmediatelyPossessed possessionB" by (simp add: possessionA_def possessionB_def)
+
+datatype pillar_purpose = DivineEncounterMemorial | GraveMemorial
+datatype pillar_site = Bethel | RachelGrave
+fun pillarPurpose :: "pillar_site => pillar_purpose" where
+ "pillarPurpose Bethel = DivineEncounterMemorial" | "pillarPurpose RachelGrave = GraveMemorial"
+
+lemma same_object_type_distinct_memorial_purposes: "pillarPurpose Bethel ~= pillarPurpose RachelGrave" by simp
+
+record death_frame =
+  nepheshGoingOut :: bool
+  dyingReported :: bool
+  deathReported :: bool
+  burialReported :: bool
+  destinationSpecified :: bool
+  consciousSurvival :: bool
+
+definition deathA :: death_frame where "deathA = (|nepheshGoingOut=True,dyingReported=True,deathReported=True,burialReported=True,destinationSpecified=False,consciousSurvival=False|)"
+
+definition deathB :: death_frame where "deathB = (|nepheshGoingOut=True,dyingReported=True,deathReported=True,burialReported=True,destinationSpecified=False,consciousSurvival=True|)"
+
+lemma rachel_nephesh_departure_explicitly_in_death_context: "nepheshGoingOut deathA & dyingReported deathA & deathReported deathA & burialReported deathA" by (simp add: deathA_def)
+
+lemma departure_with_death_and_burial_not_ontology_determination: "nepheshGoingOut deathA = nepheshGoingOut deathB & dyingReported deathA = dyingReported deathB & deathReported deathA = deathReported deathB & burialReported deathA = burialReported deathB & destinationSpecified deathA = destinationSpecified deathB & consciousSurvival deathA ~= consciousSurvival deathB" by (simp add: deathA_def deathB_def)
+
+record restoration_frame =
+  breathAbsent :: bool
+  nepheshReturnRequested :: bool
+  nepheshReturned :: bool
+  childLived :: bool
+  continuousConsciousnessDuringDeath :: bool
+
+definition restoredA :: restoration_frame where "restoredA = (|breathAbsent=True,nepheshReturnRequested=True,nepheshReturned=True,childLived=True,continuousConsciousnessDuringDeath=False|)"
+
+definition restoredB :: restoration_frame where "restoredB = (|breathAbsent=True,nepheshReturnRequested=True,nepheshReturned=True,childLived=True,continuousConsciousnessDuringDeath=True|)"
+
+lemma nephesh_return_and_restored_life_cooccur: "breathAbsent restoredA & nepheshReturned restoredA & childLived restoredA" by (simp add: restoredA_def)
+
+lemma nephesh_return_and_life_not_continuous_consciousness_proof: "breathAbsent restoredA = breathAbsent restoredB & nepheshReturnRequested restoredA = nepheshReturnRequested restoredB & nepheshReturned restoredA = nepheshReturned restoredB & childLived restoredA = childLived restoredB & continuousConsciousnessDuringDeath restoredA ~= continuousConsciousnessDuringDeath restoredB" by (simp add: restoredA_def restoredB_def)
+
+record lament_frame =
+  rachelBuriedEarlier :: bool
+  laterRachelLamentSpoken :: bool
+  childrenReturnPromised :: bool
+  laterTextAssertsLiteralConsciousRachel :: bool
+
+definition lamentA :: lament_frame where "lamentA = (|rachelBuriedEarlier=True,laterRachelLamentSpoken=True,childrenReturnPromised=True,laterTextAssertsLiteralConsciousRachel=False|)"
+
+definition lamentB :: lament_frame where "lamentB = (|rachelBuriedEarlier=True,laterRachelLamentSpoken=True,childrenReturnPromised=True,laterTextAssertsLiteralConsciousRachel=True|)"
+
+lemma later_rachel_lament_not_literal_intermediate_state_proof: "rachelBuriedEarlier lamentA = rachelBuriedEarlier lamentB & laterRachelLamentSpoken lamentA = laterRachelLamentSpoken lamentB & childrenReturnPromised lamentA = childrenReturnPromised lamentB & laterTextAssertsLiteralConsciousRachel lamentA ~= laterTextAssertsLiteralConsciousRachel lamentB" by (simp add: lamentA_def lamentB_def)
+
+datatype son_id = Reuben | Simeon | Levi | Judah | Issachar | Zebulun | Joseph | Benjamin | Dan | Naphtali | Gad | Asher
+datatype mother_id = Leah | Rachel | Bilhah | Zilpah
+definition leahSons :: "son_id list" where "leahSons = [Reuben,Simeon,Levi,Judah,Issachar,Zebulun]"
+definition rachelSons :: "son_id list" where "rachelSons = [Joseph,Benjamin]"
+definition bilhahSons :: "son_id list" where "bilhahSons = [Dan,Naphtali]"
+definition zilpahSons :: "son_id list" where "zilpahSons = [Gad,Asher]"
+definition listedSons :: "son_id list" where "listedSons = leahSons @ rachelSons @ bilhahSons @ zilpahSons"
+fun biologicalMother :: "son_id => mother_id" where
+ "biologicalMother Reuben = Leah" | "biologicalMother Simeon = Leah" | "biologicalMother Levi = Leah"
+ | "biologicalMother Judah = Leah" | "biologicalMother Issachar = Leah" | "biologicalMother Zebulun = Leah"
+ | "biologicalMother Joseph = Rachel" | "biologicalMother Benjamin = Rachel"
+ | "biologicalMother Dan = Bilhah" | "biologicalMother Naphtali = Bilhah"
+ | "biologicalMother Gad = Zilpah" | "biologicalMother Asher = Zilpah"
+datatype birth_region = PaddanAram | AfterBethel
+fun reportedBirthRegion :: "son_id => birth_region" where
+ "reportedBirthRegion Benjamin = AfterBethel" | "reportedBirthRegion _ = PaddanAram"
+definition birthOrderFirstborn :: son_id where "birthOrderFirstborn = Reuben"
+definition birthrightRecipient :: son_id where "birthrightRecipient = Joseph"
+definition rulingLine :: son_id where "rulingLine = Judah"
+
+lemma twelve_distinct_sons_partitioned_by_four_mothers: "length listedSons = 12 & distinct listedSons & length leahSons = 6 & length rachelSons = 2 & length bilhahSons = 2 & length zilpahSons = 2" by (simp add: listedSons_def leahSons_def rachelSons_def bilhahSons_def zilpahSons_def)
+
+lemma named_maternal_groups_agree_with_individual_links: "list_all (%s. biologicalMother s = Leah) leahSons & list_all (%s. biologicalMother s = Rachel) rachelSons & list_all (%s. biologicalMother s = Bilhah) bilhahSons & list_all (%s. biologicalMother s = Zilpah) zilpahSons" by (simp add: leahSons_def rachelSons_def bilhahSons_def zilpahSons_def)
+
+lemma benjamin_birth_is_after_bethel: "Benjamin : set listedSons & reportedBirthRegion Benjamin = AfterBethel & reportedBirthRegion Benjamin ~= PaddanAram" by (simp add: listedSons_def leahSons_def rachelSons_def bilhahSons_def zilpahSons_def)
+
+lemma literal_universal_birthplace_formula_conflicts_with_benjamin: "(ALL s. s : set listedSons --> reportedBirthRegion s = PaddanAram) ==> False" by (auto simp add: listedSons_def leahSons_def rachelSons_def bilhahSons_def zilpahSons_def)
+
+lemma birth_order_birthright_and_ruling_line_are_distinct: "birthOrderFirstborn ~= birthrightRecipient & birthrightRecipient ~= rulingLine & birthOrderFirstborn ~= rulingLine" by (simp add: birthOrderFirstborn_def birthrightRecipient_def rulingLine_def)
+
+lemma disqualified_reuben_retains_genealogical_firstborn: "birthOrderFirstborn = Reuben & birthrightRecipient = Joseph & Reuben : set listedSons" by (simp add: birthOrderFirstborn_def birthrightRecipient_def listedSons_def leahSons_def rachelSons_def bilhahSons_def zilpahSons_def)
+
+datatype tribe_label = TReuben | TSimeon | TLevi | TJudah | TIssachar | TZebulun | TJoseph | TBenjamin | TDan | TNaphtali | TGad | TAsher | TManasseh | TEphraim
+definition genesisLabels :: "tribe_label list" where "genesisLabels = [TReuben,TSimeon,TLevi,TJudah,TIssachar,TZebulun,TJoseph,TBenjamin,TDan,TNaphtali,TGad,TAsher]"
+definition revelationLabels :: "tribe_label list" where "revelationLabels = [TJudah,TReuben,TGad,TAsher,TNaphtali,TManasseh,TSimeon,TLevi,TIssachar,TZebulun,TJoseph,TBenjamin]"
+
+lemma equal_twelve_counts_do_not_imply_identical_named_sets: "length genesisLabels = 12 & length revelationLabels = 12 & distinct genesisLabels & distinct revelationLabels & TDan : set genesisLabels & TDan ~: set revelationLabels & TManasseh : set revelationLabels & TManasseh ~: set genesisLabels" by (simp add: genesisLabels_def revelationLabels_def)
+
+definition josephAtMigration :: nat where "josephAtMigration = 30 + 7 + 2"
+definition jacobAtJosephBirth :: nat where "jacobAtJosephBirth = 130 - josephAtMigration"
+definition jacobAtIsaacDeath :: nat where "jacobAtIsaacDeath = 180 - 60"
+definition josephAtIsaacDeath :: nat where "josephAtIsaacDeath = jacobAtIsaacDeath - jacobAtJosephBirth"
+
+lemma reported_age_arithmetic_isaac_death_after_joseph_seventeen: "josephAtMigration = 39 & jacobAtJosephBirth = 91 & jacobAtIsaacDeath = 120 & josephAtIsaacDeath = 29 & 17 < josephAtIsaacDeath" by (simp add: josephAtMigration_def jacobAtJosephBirth_def jacobAtIsaacDeath_def josephAtIsaacDeath_def)
+
+record kinship_frame =
+  brotherRelationship :: bool
+  seirGrantRecognized :: bool
+  israelForbiddenToSeizeSeir :: bool
+  edomiteAbhorrenceForbidden :: bool
+  namedCovenantLineEsau :: bool
+  universalIndividualCondemnation :: bool
+
+definition kinshipA :: kinship_frame where "kinshipA = (|brotherRelationship=True,seirGrantRecognized=True,israelForbiddenToSeizeSeir=True,edomiteAbhorrenceForbidden=True,namedCovenantLineEsau=False,universalIndividualCondemnation=False|)"
+
+definition kinshipB :: kinship_frame where "kinshipB = (|brotherRelationship=True,seirGrantRecognized=True,israelForbiddenToSeizeSeir=True,edomiteAbhorrenceForbidden=True,namedCovenantLineEsau=False,universalIndividualCondemnation=True|)"
+
+lemma distinct_inheritance_compatible_with_kinship_and_restraint: "brotherRelationship kinshipA & seirGrantRecognized kinshipA & israelForbiddenToSeizeSeir kinshipA & edomiteAbhorrenceForbidden kinshipA & ~ namedCovenantLineEsau kinshipA" by (simp add: kinshipA_def)
+
+lemma non_succession_not_sufficient_for_universal_personal_condemnation: "brotherRelationship kinshipA = brotherRelationship kinshipB & seirGrantRecognized kinshipA = seirGrantRecognized kinshipB & namedCovenantLineEsau kinshipA = namedCovenantLineEsau kinshipB & universalIndividualCondemnation kinshipA ~= universalIndividualCondemnation kinshipB" by (simp add: kinshipA_def kinshipB_def)
+
+record judgment_frame =
+  edomiteKinship :: bool
+  violenceAgainstBrotherCharged :: bool
+  judgmentAccordingToDeeds :: bool
+  allDescendantsIndividuallyGuilty :: bool
+
+definition judgmentA :: judgment_frame where "judgmentA = (|edomiteKinship=True,violenceAgainstBrotherCharged=True,judgmentAccordingToDeeds=True,allDescendantsIndividuallyGuilty=False|)"
+
+definition judgmentB :: judgment_frame where "judgmentB = (|edomiteKinship=True,violenceAgainstBrotherCharged=True,judgmentAccordingToDeeds=True,allDescendantsIndividuallyGuilty=True|)"
+
+lemma brother_kinship_coexists_with_conduct_based_judgment: "edomiteKinship judgmentA & violenceAgainstBrotherCharged judgmentA & judgmentAccordingToDeeds judgmentA" by (simp add: judgmentA_def)
+
+lemma collective_charge_not_individual_guilt_entailment: "edomiteKinship judgmentA = edomiteKinship judgmentB & violenceAgainstBrotherCharged judgmentA = violenceAgainstBrotherCharged judgmentB & judgmentAccordingToDeeds judgmentA = judgmentAccordingToDeeds judgmentB & allDescendantsIndividuallyGuilty judgmentA ~= allDescendantsIndividuallyGuilty judgmentB" by (simp add: judgmentA_def judgmentB_def)
+
+record names_frame =
+  sameFatherDescriptor :: bool
+  sameSiblingDescriptor :: bool
+  differentNameForms :: bool
+  samePerson :: bool
+
+definition namesA :: names_frame where "namesA = (|sameFatherDescriptor=True,sameSiblingDescriptor=True,differentNameForms=True,samePerson=False|)"
+
+definition namesB :: names_frame where "namesB = (|sameFatherDescriptor=True,sameSiblingDescriptor=True,differentNameForms=True,samePerson=True|)"
+
+lemma matching_kinship_descriptors_not_decisive_alias_proof: "sameFatherDescriptor namesA = sameFatherDescriptor namesB & sameSiblingDescriptor namesA = sameSiblingDescriptor namesB & differentNameForms namesA = differentNameForms namesB & samePerson namesA ~= samePerson namesB" by (simp add: namesA_def namesB_def)
+
+record chief_frame =
+  sameKorahName :: bool
+  differentListContext :: bool
+  chiefTitleRecorded :: bool
+  oneIndividual :: bool
+
+definition chiefA :: chief_frame where "chiefA = (|sameKorahName=True,differentListContext=True,chiefTitleRecorded=True,oneIndividual=False|)"
+
+definition chiefB :: chief_frame where "chiefB = (|sameKorahName=True,differentListContext=True,chiefTitleRecorded=True,oneIndividual=True|)"
+
+lemma same_chief_name_across_lists_not_individual_identity_proof: "sameKorahName chiefA = sameKorahName chiefB & differentListContext chiefA = differentListContext chiefB & chiefTitleRecorded chiefA = chiefTitleRecorded chiefB & oneIndividual chiefA ~= oneIndividual chiefB" by (simp add: chiefA_def chiefB_def)
+
+datatype edom_king = Bela | Jobab | Husham | Hadad | Samlah | Shaul | BaalHanan | Hadar
+definition edomKings :: "edom_king list" where "edomKings = [Bela,Jobab,Husham,Hadad,Samlah,Shaul,BaalHanan,Hadar]"
+fun predecessorDeathReported :: "edom_king => bool" where
+ "predecessorDeathReported Hadar = False" | "predecessorDeathReported _ = True"
+definition deathReportChronicles :: "edom_king => bool" where "deathReportChronicles _ = True"
+
+lemma eight_named_kings_seven_reported_predecessor_deaths: "length edomKings = 8 & distinct edomKings & length (filter predecessorDeathReported edomKings) = 7" by (simp add: edomKings_def)
+
+lemma genesis_ends_before_final_king_death_report_in_chronicles: "~ predecessorDeathReported Hadar & deathReportChronicles Hadar" by (simp add: deathReportChronicles_def)
+
+record kingship_frame =
+  edomKingsBeforeIsraelKings :: bool
+  kingsPromisedJacob :: bool
+  covenantPriorityByMonarchy :: bool
+  absoluteChronologyFixed :: bool
+
+definition kingshipA :: kingship_frame where "kingshipA = (|edomKingsBeforeIsraelKings=True,kingsPromisedJacob=True,covenantPriorityByMonarchy=False,absoluteChronologyFixed=False|)"
+
+definition kingshipB :: kingship_frame where "kingshipB = (|edomKingsBeforeIsraelKings=True,kingsPromisedJacob=True,covenantPriorityByMonarchy=True,absoluteChronologyFixed=False|)"
+
+definition kingshipC :: kingship_frame where "kingshipC = (|edomKingsBeforeIsraelKings=True,kingsPromisedJacob=True,covenantPriorityByMonarchy=False,absoluteChronologyFixed=True|)"
+
+lemma earlier_edomite_monarchy_not_covenant_priority_proof: "edomKingsBeforeIsraelKings kingshipA = edomKingsBeforeIsraelKings kingshipB & kingsPromisedJacob kingshipA = kingsPromisedJacob kingshipB & covenantPriorityByMonarchy kingshipA ~= covenantPriorityByMonarchy kingshipB" by (simp add: kingshipA_def kingshipB_def)
+
+lemma relative_kingship_order_not_absolute_chronology_proof: "edomKingsBeforeIsraelKings kingshipA = edomKingsBeforeIsraelKings kingshipC & kingsPromisedJacob kingshipA = kingsPromisedJacob kingshipC & absoluteChronologyFixed kingshipA ~= absoluteChronologyFixed kingshipC" by (simp add: kingshipA_def kingshipC_def)

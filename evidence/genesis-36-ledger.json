@@ -1,0 +1,2005 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "verse": "Gen.36.1",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01gSV",
+        "01YL9",
+        "01sqW",
+        "01Z3K",
+        "01CP1"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "6449fb8c861820d6d622b917395675cad7da06869750c76707f5abe0d4c3bb8c",
+      "candidate": "These are the generations of Esau, that is, Edom.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Toledot can cover descendants and successive histories. Person and collective name distinguished.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.36.2",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "012VA",
+        "01aYX",
+        "01njq",
+        "01Rnv",
+        "01PCr",
+        "01A64",
+        "018vJ",
+        "01Kxy",
+        "012J6",
+        "015Bz",
+        "01Bsz",
+        "01TAs",
+        "01UQv",
+        "01ZYA",
+        "01GTn",
+        "01Jpi",
+        "01N26",
+        "01PyS"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "49960d6bb55665356ff8237c450bd7d02e2d263798abb7e0299d3aebf37c0a61",
+      "candidate": "Esau took his wives from the daughters of Canaan: Adah daughter of Elon the Hittite, and Oholibamah daughter of Anah, daughter of Zibeon the Hivite,",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "MT bat Anah bat Zibeon; Swete son of Zibeon. Genealogical wording retained; compare differing names and affiliations 26:34, 28:9, 36:25.",
+        "alternatives": [
+          "Oholibamah daughter of Anah, granddaughter of Zibeon the Hivite"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.36.3",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "013wE",
+        "01BmC",
+        "01vbW",
+        "01VUb",
+        "01FCa",
+        "019YC"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "be2557a4a8d2f4963a8b13489986a95aa89e6ed24790ca491e8ed6efc87e92c1",
+      "candidate": "and Basemath daughter of Ishmael, sister of Nebaioth.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "28:9 calls a daughter of Ishmael, sister of Nebaioth, Mahalath. Same kinship descriptions make alias possible, not proven; names separately preserved.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.36.4",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01Ub9",
+        "0148w",
+        "01kz8",
+        "01VVi",
+        "01TZL",
+        "01joC",
+        "01ZR6",
+        "01hAW",
+        "0171f"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "40618e44a7503c3ff79c6e5ca9a7f9e9f9dc52bc5e8382819b8f9d27c1aebfd0",
+      "candidate": "Adah bore to Esau Eliphaz, and Basemath bore Reuel.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Maternal links explicit.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.36.5",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01zgE",
+        "019GF",
+        "01CoT",
+        "019bv",
+        "0149p",
+        "01PNm",
+        "01Hvn",
+        "01kgY",
+        "01qhh",
+        "01x1E",
+        "01X9n",
+        "017jF",
+        "01XJg",
+        "01kRY",
+        "01wwA",
+        "01ecy"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "f4749c9bc4b0cd74f3fcaaf01017753db83853d0143064d01c60a320be25d1a9",
+      "candidate": "Oholibamah bore Jeush, Jalam and Korah. These are the sons of Esau who were born to him in the land of Canaan.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Five direct sons distinguished from later chiefs; no count of all daughters.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.36.6",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01KW6",
+        "01egZ",
+        "019zj",
+        "01wDm",
+        "01XBL",
+        "0191A",
+        "01ShR",
+        "01ofP",
+        "01Ucb",
+        "011kC",
+        "01NaD",
+        "01Se2",
+        "01zk8",
+        "01KF6",
+        "01MQB",
+        "01qmg",
+        "01LhH",
+        "01haF",
+        "014cc",
+        "012sJ",
+        "01BAU",
+        "0142z",
+        "013nU",
+        "01gs1",
+        "01mv1",
+        "01KRK",
+        "017Vu",
+        "01bru",
+        "01msw",
+        "01cVr"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "e42e10622e40d7b73bd4ad7e9b9fb28b9e24caaf5d8efae90083292f071d6648",
+      "candidate": "Esau took his wives, his sons, his daughters and all the persons of his household, his livestock, all his animals and all the property he had acquired in the land of Canaan, and went to a land away from the face of Jacob his brother.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Nephashot denotes persons/household; land unspecified in MT clause, Swete out of Canaan; 36:8 names Seir.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.36.7",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01Qeo",
+        "01tqQ",
+        "01KDK",
+        "01MYs",
+        "017Zb",
+        "01CeH",
+        "01fs7",
+        "012Pc",
+        "014Wc",
+        "013gW",
+        "01hnp",
+        "013iK",
+        "01abT",
+        "01pRx"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "44e564609e0680ac96690bfad3df1c534e0f8a4552b3411b2a6c926ea7fcbf99",
+      "candidate": "For their possessions were too great for them to dwell together, and the land of their sojourns could not sustain them because of their livestock.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Narrated capacity constraint parallels Abraham and Lot 13:6; no moral verdict on Esau from separation.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.36.8",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01sbX",
+        "01Se6",
+        "01kBR",
+        "01JkL",
+        "01AuN",
+        "01Abp",
+        "01kFN"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "12af5bdf8871cfcaaaaa3b74a4c4e29f19062fc8ec0db7812dd2e9e46c75f5b2",
+      "candidate": "Esau settled in the hill country of Seir; Esau is Edom.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Deut 2:4–5 expressly recognizes divine grant of Seir to Esau; distinct from Abrahamic grant.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.36.9",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "011nB",
+        "01bub",
+        "0192o",
+        "01oSz",
+        "019HU",
+        "018Ee",
+        "01ZPw"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "67d7c7566607456c583214172a403b3f9e81e19c1fa7975e71b809d7db8397cd",
+      "candidate": "These are the generations of Esau, father of Edom in the hill country of Seir.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Person to people, not an exhaustive account of all inhabitants of Edom.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.36.10",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01iVf",
+        "01Jap",
+        "019ju",
+        "01vEh",
+        "01oKS",
+        "012XX",
+        "01Gk7",
+        "017pL",
+        "01VK3",
+        "01Xmd",
+        "01dHy",
+        "01oDM",
+        "01QmQ",
+        "01fEZ"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "05003c074e81127edd92913ab746f7fd484a6f703d170e9dd17c726c0893b4be",
+      "candidate": "These are the names of Esau's sons: Eliphaz son of Adah, Esau's wife, and Reuel son of Basemath, Esau's wife.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Repeat with maternal links.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.36.11",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01ScY",
+        "01zF1",
+        "012DY",
+        "01V2X",
+        "01aoH",
+        "01xTB",
+        "01c9W",
+        "015wE"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "a4ddf0833bc7c8ffd5e022ff082aac1e665f923263c0ceb9451482374ad6ae5f",
+      "candidate": "The sons of Eliphaz were Teman, Omar, Zepho, Gatam and Kenaz.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Five named sons in this row; 36:12 adds Amalek, 36:15–16 lists chiefs.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.36.12",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01Twf",
+        "01hHi",
+        "01cvU",
+        "01yHD",
+        "01BQ7",
+        "01HVA",
+        "01dTu",
+        "01fK4",
+        "01KUb",
+        "01MaM",
+        "01HEm",
+        "01Cuf",
+        "0156i",
+        "01HtA",
+        "01DY4"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "717e8fe0870be967cea795ed67246d93c0e0e016e0996797b3c308292144115c",
+      "candidate": "Timna was a concubine to Eliphaz son of Esau, and she bore to Eliphaz Amalek. These are the sons of Adah, Esau's wife.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Grandson through Eliphaz and Timna; summary sons of Adah includes descendants. Later hostile actions not inherited personal guilt.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.36.13",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01VwJ",
+        "01RBP",
+        "01N5H",
+        "01wF2",
+        "01Ee7",
+        "01WPj",
+        "01NGD",
+        "01rVy",
+        "011sc",
+        "01pMJ",
+        "01JUP",
+        "01xzE",
+        "016Jh"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "0e3afd54fbef3742df082e81e1bbd7f62a7d825f2751155c268f20f0ee3d134d",
+      "candidate": "These are the sons of Reuel: Nahath, Zerah, Shammah and Mizzah. These were the sons of Basemath, Esau's wife.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Descendant grouping.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.36.14",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01Lr7",
+        "01wZb",
+        "01fbm",
+        "01dL2",
+        "01Jnk",
+        "01SGv",
+        "01qEw",
+        "01tWu",
+        "01B9Z",
+        "015yS",
+        "013EJ",
+        "018K1",
+        "017XQ",
+        "01WTG",
+        "01yLT",
+        "01eXf",
+        "01JhX",
+        "01X8T"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "be47e71a3eed87cd8e3b3a4967d9decdeb6c873841afd186e14d079f37ad4d38",
+      "candidate": "These were the sons of Oholibamah daughter of Anah, daughter of Zibeon, Esau's wife: she bore to Esau Jeush, Jalam and Korah.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Repeated maternal affiliation; no forced resolution of bat/ben issue.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.36.15",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "014D5",
+        "01eFs",
+        "018f9",
+        "01knP",
+        "01t1F",
+        "01gB7",
+        "01MuJ",
+        "01yGU",
+        "01jBS",
+        "01xmn",
+        "01uni",
+        "019vH",
+        "015JN",
+        "013ii",
+        "01rLF",
+        "01oE6"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "ccca5aaa96e667846dced441d95427f9977d6633877a61af42ae3cc1734f271c",
+      "candidate": "These are the chiefs of Esau's sons: the sons of Eliphaz, Esau's firstborn—chief Teman, chief Omar, chief Zepho, chief Kenaz,",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Alluf leadership designation, not automatically biological son or king.",
+        "alternatives": [
+          "These are the clan leaders of Esau's descendants."
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.36.16",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01hZ5",
+        "01GMm",
+        "01Pea",
+        "01wD4",
+        "01qs9",
+        "01fnU",
+        "01nXh",
+        "01xAp",
+        "01jfE",
+        "01nJH",
+        "01ChM",
+        "01qKB",
+        "01huq",
+        "01JBt"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "3cc6c93cccde47f5a221c0a4f1056713d04b9f67028215dfd9ac9ed5ecffb519",
+      "candidate": "chief Korah, chief Gatam, chief Amalek. These are the chiefs of Eliphaz in the land of Edom; these are the sons of Adah.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Korah appears here and among Oholibamah's sons/chiefs 36:5,18. 36:11 lacks Korah; Swete includes chief Korah in 36:16. No forced single-person or different-person solution.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.36.17",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01Gzb",
+        "01Ks2",
+        "01e4v",
+        "01bMz",
+        "01mw3",
+        "01HTJ",
+        "01aUp",
+        "01gTS",
+        "01UPq",
+        "01Wjr",
+        "01vQV",
+        "01AHq",
+        "01A5h",
+        "01qcL",
+        "01DV1",
+        "01SnS",
+        "01jw1",
+        "016TX",
+        "01dco",
+        "01i2C",
+        "01BBo",
+        "014sm",
+        "01ZxZ"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "0fc768083a4e46213cbf9361c97feb45a10a7a8df17e04eeb701a392c9b0b856",
+      "candidate": "These are the sons of Reuel son of Esau: chief Nahath, chief Zerah, chief Shammah, chief Mizzah. These are the chiefs of Reuel in the land of Edom; these are the sons of Basemath, Esau's wife.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Grouping by clan leader and ancestor.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.36.18",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01kwV",
+        "01uZZ",
+        "019HJ",
+        "01irc",
+        "01H8U",
+        "01VMs",
+        "01Kvq",
+        "01ZwH",
+        "01LWa",
+        "01B8h",
+        "01bgi",
+        "012kB",
+        "01vuj",
+        "01vTn",
+        "01gW3",
+        "01f1A",
+        "01UVx",
+        "01yP8"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "a6b290728d8912aa81a7f933e3a485472607fb4e49245420ff730cb4309dde42",
+      "candidate": "These are the sons of Oholibamah, Esau's wife: chief Jeush, chief Jalam, chief Korah. These are the chiefs of Oholibamah daughter of Anah, Esau's wife.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Korah name overlap retained.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.36.19",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01CJz",
+        "01Wtd",
+        "01LaU",
+        "01E4D",
+        "0125D",
+        "01W8v",
+        "01gvU"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "d5e92d552c0d969e62f92e52889ec5611c8208765a5a232fc63bd7fc63c177e4",
+      "candidate": "These are Esau's sons and these are their chiefs; he is Edom.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Governance categories and genealogy both present.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.36.20",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01d6B",
+        "01wUz",
+        "01DUq",
+        "01jtK",
+        "01dbg",
+        "01XE3",
+        "015Ae",
+        "015LF",
+        "01EnA",
+        "01qo9"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "b006b7d7d8b0dae786a35df41d736811ceaac4bb19dfeaa6db80132b02ccb536",
+      "candidate": "These are the sons of Seir the Horite, inhabitants of the land: Lotan, Shobal, Zibeon and Anah,",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Separate Seir ancestral genealogy; compare 36:24 Anah son of Zibeon; same name need not be one person.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.36.21",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "012Ze",
+        "01VLD",
+        "013qz",
+        "01pN5",
+        "018Rn",
+        "01BbZ",
+        "01tiT",
+        "01JoR",
+        "01mjR",
+        "01p6B"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "a05174b7940663f8290321ff93afc57c6e8519ca46f77166ca35e41c27fd32df",
+      "candidate": "Dishon, Ezer and Dishan. These are the chiefs of the Horites, sons of Seir in the land of Edom.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Horite leadership list alongside Esau's line; does not prove every Edomite descended exclusively from Esau.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.36.22",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "0114q",
+        "01qL2",
+        "01BDU",
+        "01fAD",
+        "01dAs",
+        "01YU3",
+        "01FWw",
+        "01GqE"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "4b84145a68bcbc5754d271b128e448b06e4db2b0b2246d1ff468270ff1c5b819",
+      "candidate": "The sons of Lotan were Hori and Hemam; Lotan's sister was Timna.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Name repeated from 36:12, possible relation not explicitly equated here; compare 1Chr 1:39.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.36.23",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01j8b",
+        "01qW8",
+        "011MY",
+        "01ZjJ",
+        "011nr",
+        "01Ckg",
+        "012eF",
+        "01vy1"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "4b5f1b7f284d64deac870a2e3a9a67d2764ae9c578d2cef6e7ccec7b71be837b",
+      "candidate": "These are the sons of Shobal: Alvan, Manahath, Ebal, Shepho and Onam.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Compare spelling variants in 1Chr 1:40.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.36.24",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01WPF",
+        "01uxQ",
+        "01hWi",
+        "01TXB",
+        "01dMk",
+        "014Xq",
+        "01Lwc",
+        "01663",
+        "01sxr",
+        "01y6U",
+        "01fF9",
+        "01htb",
+        "01cqR",
+        "016QS",
+        "01JeE",
+        "01Krw",
+        "01xis"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "bcac9b40e51d0f9463e9526afcd31aff409e25071657fb2343e5edcf09fc1e01",
+      "candidate": "These are the sons of Zibeon: Aiah and Anah. This is the Anah who found the yemim in the wilderness while pasturing the donkeys for Zibeon his father.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Yemim obscure; Swete preserves Iamin as name; hot springs conjecture, no confident lexical identification.",
+        "alternatives": [
+          "found the hot springs in the wilderness"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.36.25",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01xgT",
+        "016L4",
+        "014Hf",
+        "01Ed4",
+        "013Dd",
+        "011PZ",
+        "01e2h"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "2e0dda687e3b51aac1dcc95e734cf8e0b504ec074f9d2728d4d4d8de2b112157",
+      "candidate": "These are the children of Anah: Dishon and Oholibamah daughter of Anah.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Bene can include daughter in this list; 36:2/14 relationship retained; no forced alias.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.36.26",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01ShJ",
+        "01xVt",
+        "01mo4",
+        "017X5",
+        "01smg",
+        "01XXv",
+        "01BuH"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "dc67a876c14252ad513a3d6d6c889249280d4bd53974524abdc1b60e61d259a6",
+      "candidate": "These are the sons of Dishan: Hemdan, Eshban, Ithran and Cheran.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "MT Dishan here vs Dishon in 36:25 and 1Chr 1:41; Swete Deson. Keep edition differences; not silently normalize.",
+        "alternatives": [
+          "These are the sons of Dishon."
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.36.27",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01qer",
+        "01o22",
+        "01619",
+        "01ng8",
+        "01bRb",
+        "011BG"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "3e317b977826aec093dc0501f1bc401251f91d8dfd665d385ed4e210fa71e4da",
+      "candidate": "These are the sons of Ezer: Bilhan, Zaavan and Akan.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Parallel 1Chr 1:42 has Jaakan spelling.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.36.28",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01Nrj",
+        "01bxk",
+        "01Us3",
+        "01Nmf",
+        "017pX"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "43075f41cd9785a9950e7b1ce43e6461ee56d2116f3be6f044c14973cb4ed4d6",
+      "candidate": "These are the sons of Dishan: Uz and Aran.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Second Dishan entry preserves MT; Swete distinct transliteration at 36:26/28.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.36.29",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01MWG",
+        "01s43",
+        "01RmU",
+        "01jtw",
+        "01br1",
+        "01EiE",
+        "01jA9",
+        "01tGZ",
+        "01nTH",
+        "018YN",
+        "01MZP"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "795109288e4dea8013d7fd0ccd07e5447826691cbbf56020dcdcd83ce4e5b01c",
+      "candidate": "These are the chiefs of the Horites: chief Lotan, chief Shobal, chief Zibeon, chief Anah,",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Leadership lists parallel names in 36:20.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.36.30",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01u1k",
+        "01KYu",
+        "01Nep",
+        "019di",
+        "01wFK",
+        "01tZn",
+        "011ex",
+        "01kkd",
+        "01XGe",
+        "01yzC",
+        "01YWW",
+        "011pN"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "5d65aa337e62687b9f403c62311e2ae176cdf9ff95cda6e5c7938bf1761d499b",
+      "candidate": "chief Dishon, chief Ezer, chief Dishan. These are the chiefs of the Horites according to their chiefs in the land of Seir.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Seven named chief entries; not interchangeable with kings list.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.36.31",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01LX7",
+        "01zGa",
+        "01MGv",
+        "01qCH",
+        "01jDg",
+        "012SV",
+        "0112D",
+        "01Lxy",
+        "019ut",
+        "01DTy",
+        "012Cp"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "58b27e734c2bb0d59f4905e27289bfe65676d828ed28fd73473ef6df8e6beb6a",
+      "candidate": "These are the kings who reigned in the land of Edom before a king reigned over the sons of Israel.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Relative ordering; Swete before king reigned in Jerusalem. No absolute chronology or authorship date forced; earlier monarchy not priority of covenant grant.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.36.32",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01xVz",
+        "01zLP",
+        "01eRE",
+        "01vQL",
+        "01su9",
+        "01QFy",
+        "01yVq",
+        "01wmE"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "3cec649c7e18f00332e93a58514d68fac7175908adfbc303bb6add94d7c47dee",
+      "candidate": "Bela son of Beor reigned in Edom, and the name of his city was Dinhabah.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Name and city distinct from Balaam son of Beor; shared patronymic insufficient for identity.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.36.33",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01w7b",
+        "012ZU",
+        "01cjp",
+        "01Lxw",
+        "018X9",
+        "01h6v",
+        "01u1C",
+        "01BZ7"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "d59aaa83a153fcfb862bb1003d2576a9aafb528d16d8acd970fe0684ea94308d",
+      "candidate": "Bela died, and Jobab son of Zerah from Bozrah reigned in his place.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Succession formula, not explicit father-son succession.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.36.34",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01Bag",
+        "01BPL",
+        "01PKq",
+        "01eGB",
+        "01NnE",
+        "01csg",
+        "01MoA"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "22f407524f5a2c6b06de6974828a537c939d72facac91f96443d00ea3c180985",
+      "candidate": "Jobab died, and Husham from the land of the Temanites reigned in his place.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Geographic association.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.36.35",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01dh4",
+        "01M71",
+        "01QF5",
+        "01hHd",
+        "01iQC",
+        "013HZ",
+        "01kZK",
+        "013Zh",
+        "01GTc",
+        "01emn",
+        "01keE",
+        "01DQr",
+        "01vYZ",
+        "01wcu",
+        "01ErB"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "1d0cddcfdfa2252ffae19d8a5ef4562aa7294eef80e8a2249cbfacc9de186146",
+      "candidate": "Husham died, and Hadad son of Bedad, who struck Midian in the field of Moab, reigned in his place; the name of his city was Avith.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Historical description; no approval of military conduct inferred.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.36.36",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01YfA",
+        "01Nj8",
+        "01TiZ",
+        "01FYi",
+        "01QLs",
+        "01FiY"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "d94c703d46508a513a9a045f0dcd1eb91a37f20a276b6726cd1311ca41736539",
+      "candidate": "Hadad died, and Samlah from Masrekah reigned in his place.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Succession, no dynasty inferred.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.36.37",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01eQf",
+        "01BTs",
+        "01KrB",
+        "01AgZ",
+        "01pH1",
+        "01jnM",
+        "01uLE"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "3d87b100add37f265f0efc873e0e0eb6b498b842bcacee70faa57e213e5a2cdd",
+      "candidate": "Samlah died, and Shaul from Rehoboth of the River reigned in his place.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "River reference not identified with certainty.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.36.38",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01MZd",
+        "01qBa",
+        "01fL7",
+        "017xq",
+        "01SpP",
+        "01qs7",
+        "01ZQj",
+        "01Uxi"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "d086afcc08aa4b87b86456b91a7cddc361f6ad07599abfce64e21f3909b7bc14",
+      "candidate": "Shaul died, and Baal-hanan son of Achbor reigned in his place.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Father named, not predecessor's son by stated evidence.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.36.39",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01LWG",
+        "01CNH",
+        "01A7f",
+        "01rH9",
+        "01gVa",
+        "01mgf",
+        "01Hi8",
+        "01Znf",
+        "01Pfi",
+        "011VM",
+        "01uuC",
+        "01HDV",
+        "019Cr",
+        "01Vvs",
+        "01EXR",
+        "01dHH",
+        "01Ydu",
+        "01Lny",
+        "01mDr"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "4c41567b4582de20faa3de76205ba141cb8ceedd5a2df99445363668c9a411cf",
+      "candidate": "Baal-hanan son of Achbor died, and Hadar reigned in his place. The name of his city was Pau, and his wife's name was Mehetabel daughter of Matred, daughter of Me-zahab.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "MT Hadar; 1Chr 1:50 Hadad; Swete Harath son of Barath and city Phogor; final king's death not recounted here; 1Chr 1:51 does record death.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.36.40",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "016PR",
+        "01W6d",
+        "01qKg",
+        "015CB",
+        "01bv8",
+        "01oFY",
+        "01xeJ",
+        "01MhG",
+        "01Puj",
+        "01r7c",
+        "01tTM",
+        "01cik",
+        "01ZPG"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "562326190ffa9b8f05ae7d7041183f31828afe09fb67461e176a00275c6553ea",
+      "candidate": "These are the names of Esau's chiefs by their clans, their places and their names: chief Timna, chief Alvah, chief Jetheth,",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Clan/place/name categories; not necessarily identical individuals to earlier genealogy.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.36.41",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01PUz",
+        "01JxN",
+        "01oqG",
+        "01yH9",
+        "01yWt",
+        "01zte"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "bd59db56ac65a7b66ee9c3c1a9ec5defcbaf696698aeab2cda2d053a94b7a935",
+      "candidate": "chief Oholibamah, chief Elah, chief Pinon,",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Repeated names do not independently establish identity.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.36.42",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01EcJ",
+        "01UhL",
+        "01jQJ",
+        "018Z8",
+        "012Lv",
+        "01bTa"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "548975877bba1ea58763597df08ff5b5bad6ecda9e59f14115063963675cb97d",
+      "candidate": "chief Kenaz, chief Teman, chief Mibzar,",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Leadership names, some overlap with earlier generations.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.36.43",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "019SL",
+        "01Epe",
+        "01Bay",
+        "01neE",
+        "01tFF",
+        "016nt",
+        "01Lgx",
+        "0111h",
+        "01mGn",
+        "01dLa",
+        "01Yfi",
+        "018u5",
+        "01kLb",
+        "01cNx"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "f05ca9d5d46f2beb24d25202c454ffc18fef2c741266930e40d58635db4cb7e2",
+      "candidate": "chief Magdiel, chief Iram. These are the chiefs of Edom by their settlements in the land of their possession; he is Esau, the father of Edom.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Achuzzah possession in its own land. Gen 17:8, 35:12 and Deut 2:5 distinguish grants and recipient; Deut 23:8 forbids abhorring Edomite as brother.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    }
+  ]
+}

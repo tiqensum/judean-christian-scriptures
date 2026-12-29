@@ -1,0 +1,1411 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "verse": "Gen.35.1",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01FLj",
+        "01exb",
+        "01aAR",
+        "01fqY",
+        "01nan",
+        "01DHb",
+        "01iuD",
+        "01hZm",
+        "017xK",
+        "01s5p",
+        "0155c",
+        "019hm",
+        "01bwL",
+        "01tFq",
+        "01Dkd",
+        "01PWV",
+        "019v2",
+        "01c5v",
+        "015WL",
+        "01JfN"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "691e85e33b66a7115b7ba130f85c93f70163eea1e94db2c6ae4898d0ca807c7f",
+      "candidate": "God said to Jacob, “Rise, go up to Bethel and dwell there, and make an altar there to the God who appeared to you when you fled from the face of Esau your brother.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Direct command recalls 28:10–22; worship and return to the prior place, not a new deity.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.35.2",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01VCc",
+        "01aeF",
+        "016Xg",
+        "01Kx4",
+        "01z9w",
+        "01qNL",
+        "01W8k",
+        "01CEX",
+        "01sDa",
+        "01PsQ",
+        "01MNk",
+        "01Fc2",
+        "01Fz5",
+        "018DJ",
+        "01Lmg",
+        "01R4v",
+        "01Ut7"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "d50a6f0c1572ed5d317447f1c1c31d410c1d06fdf81f0e14ab6824960832108c",
+      "candidate": "Jacob said to his household and to all who were with him, “Remove the foreign gods that are among you, purify yourselves, and change your garments.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Three distinct imperatives: removal, hitpael of taher (purify oneself), and change garments. Not a statement every individual had identical guilt.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.35.3",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01Xof",
+        "015uC",
+        "01EAw",
+        "01tQm",
+        "01DRQ",
+        "01pNN",
+        "01gBT",
+        "01Jk1",
+        "01Hn8",
+        "01Zse",
+        "01riF",
+        "01RmD",
+        "01pEW",
+        "01fvs",
+        "019N5",
+        "01R7n",
+        "01NCi"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "6dd79ef73d050dcb2d216c6d724825027f53731d787481795d38b04aad972a4c",
+      "candidate": "Let us rise and go up to Bethel, and I will make an altar there to the God who answered me in the day of my distress and was with me on the way that I went.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Jacob grounds his response in prior divine help, not purchase of covenant by purification.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.35.4",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01ejZ",
+        "01ntv",
+        "01A17",
+        "01DrV",
+        "01tHP",
+        "01pNL",
+        "01K8f",
+        "01M2d",
+        "01HUj",
+        "01AkQ",
+        "01qKA",
+        "01UvS",
+        "01byr",
+        "01UE2",
+        "01D7w",
+        "01Yz1",
+        "01m9p",
+        "01ih8",
+        "018hZ",
+        "01k4b",
+        "01ZXj"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "e20f370c49be69e39c478895d8988c377d740331755e0ae8712d8ddee8bb4762",
+      "candidate": "They gave Jacob all the foreign gods that were in their hands and the rings that were in their ears, and Jacob hid them beneath the terebinth that was near Shechem.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Hiding/burying explicit; no identification of every object with Rachel's stolen household gods. Swete adds their destruction to this day.",
+        "alternatives": [
+          "Jacob buried them under the terebinth near Shechem."
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.35.5",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01SRr",
+        "01Vun",
+        "01cyh",
+        "01AQ3",
+        "01NWB",
+        "011of",
+        "019Sr",
+        "012wD",
+        "019Ms",
+        "01GM9",
+        "01K43",
+        "01Nh3",
+        "01Pay"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "3fbb27d0657630c8ce247760145149560cd3cb4492b6aa3acee9887dcd10b1f4",
+      "candidate": "They set out, and a terror of God was upon the cities around them, and they did not pursue Jacob's sons.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Divinely attributed restraint after 34:30's feared retaliation, not approbation of prior conduct.",
+        "alternatives": [
+          "A mighty terror fell upon the cities around them."
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.35.6",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01tpq",
+        "011f1",
+        "01kVM",
+        "01bsZ",
+        "01TEL",
+        "01ytb",
+        "013ey",
+        "01RmL",
+        "01ci2",
+        "01a1E",
+        "019Ga",
+        "01ZVW",
+        "01w7w",
+        "019mv"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "7036e99c06d32ead70cef9b5e65e5561d25d203af42bb13b5d4c28c93620bf42",
+      "candidate": "Jacob came to Luz, which is in the land of Canaan, that is, Bethel, he and all the people who were with him.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Narrative identifies Luz/Bethel; 28:19 and 35:15.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.35.7",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01nRN",
+        "01vJe",
+        "01iPK",
+        "01n6v",
+        "01V76",
+        "01g48",
+        "01enX",
+        "019J8",
+        "01Gat",
+        "01kwx",
+        "01CFi",
+        "01Ksw",
+        "01s23",
+        "01ir2",
+        "01nKr",
+        "01Wfu"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "df54beb5476ae887b6bc54ddbffc1b85a0f94548bad6d4194fbea33da9858099",
+      "candidate": "He built an altar there and called the place El-Bethel, because there God had revealed himself to him when he fled from the face of his brother.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Niglu plural verb with Elohim; Swete singular God appeared and names Bethel. Preserve grammar without importing an ontology.",
+        "alternatives": [
+          "because there God was revealed to him",
+          "because there the divine beings were revealed to him"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.35.8",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01UgW",
+        "01eLU",
+        "01WcU",
+        "01ynw",
+        "01FA8",
+        "012Hj",
+        "01x4P",
+        "01NmG",
+        "01M3w",
+        "01yJa",
+        "01uhf",
+        "01dks",
+        "01ouy",
+        "01ehD"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "081fbd5b9235dbdd236c23beb2d9d84424551ecf4f5601f4313d35a62fe54f6a",
+      "candidate": "Deborah, Rebekah's nurse, died and was buried below Bethel under the oak; and its name was called Allon-bacuth.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Tree of weeping; the passage does not record Rebekah's death or explain how Deborah came with Jacob.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.35.9",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01KPB",
+        "01P7d",
+        "01kAs",
+        "01Fsp",
+        "018eB",
+        "01rzb",
+        "01zyM",
+        "01ReG",
+        "01fwY",
+        "01SRg"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "b606b56497d8e376beec6d42bdd335a0412d825af1ec9aaee8e8bbee69ab0a62",
+      "candidate": "God appeared to Jacob again, when he came from Paddan-aram, and blessed him.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Reaffirmation after return; Swete specifies Luz.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.35.10",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01cko",
+        "01fcp",
+        "01ZBs",
+        "016Z7",
+        "019vP",
+        "01SoK",
+        "01BZe",
+        "01nkd",
+        "012g5",
+        "01222",
+        "01pom",
+        "01gQa",
+        "01FPt",
+        "01si5",
+        "01ehc",
+        "01QET",
+        "01wtK",
+        "01WWz",
+        "01K8N"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "79e24fd3429493179ca7cd0e2c397d42498c8857c33e265e954fc7bbd452dea0",
+      "candidate": "God said to him, “Your name is Jacob. Your name shall no longer be called Jacob, but Israel shall be your name.” And he called his name Israel.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Reaffirmation of 32:29; narrative still uses Jacob (35:14–15,27). Name and person remain distinct.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.35.11",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01JnB",
+        "01sSb",
+        "01C3r",
+        "01Uet",
+        "01QiC",
+        "01HGx",
+        "01z2e",
+        "016Mg",
+        "01FGy",
+        "01nAJ",
+        "01uD2",
+        "01Mza",
+        "01Nnd",
+        "01fC6",
+        "01Cxm",
+        "01F22"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "cf100b2a8d2b275451cd0a47490383eb842c5ee32d297b9786888c339bd58cb0",
+      "candidate": "God said to him, “I am El Shaddai. Be fruitful and multiply. A nation and an assembly of nations shall come from you, and kings shall come forth from your loins.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "El Shaddai retained; conventional Almighty not certain lexical etymology. Fruitfulness echoes Gen 1:28, 17:1–6, 28:3. Qahal goyim assembly of nations; not automatic identity of every nation with Israel.",
+        "alternatives": [
+          "I am God Almighty. Be fruitful and multiply. A nation and a company of nations shall come from you."
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.35.12",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01LpP",
+        "01tUL",
+        "01k7V",
+        "016uY",
+        "01H6H",
+        "01fj8",
+        "01V5L",
+        "01L6Q",
+        "01R5T",
+        "01smN",
+        "01USM",
+        "0191S",
+        "01kEf"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "caf3fcc2ee1b0e5dd83df651d237f5f85997c957a0ccaa01457f8ae6784b7744",
+      "candidate": "The land that I gave to Abraham and Isaac I will give to you, and to your seed after you I will give the land.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Explicit continuity of grant and specified seed; Swete uses perfect for gift to Jacob as well as Abraham and Isaac; distinguish promise from immediate possession.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.35.13",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01em7",
+        "01B4o",
+        "01JhZ",
+        "01bga",
+        "017bY",
+        "01QB6",
+        "019Lx"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "4c02608d93d05e52e868dc78cb33ae97ffc559114d89efec41aa99215cd3513d",
+      "candidate": "God went up from him in the place where he spoke with him.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Ascent language as in 17:22; neither physical ontology nor a spatial mechanism decided.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.35.14",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01ccD",
+        "01m7G",
+        "01otq",
+        "01QYy",
+        "01hX1",
+        "01Zc5",
+        "01Wpy",
+        "01BVC",
+        "01N7c",
+        "01imt",
+        "01cV5",
+        "01DKm",
+        "01PYg",
+        "0114c",
+        "013L3"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "8319d4e84e6cd4abdd0fa7e179e1b6cb643016b9627a22375b25c2809d0c755b",
+      "candidate": "Jacob set up a pillar in the place where he spoke with him, a pillar of stone; he poured a drink offering upon it and poured oil upon it.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Memorial actions distinct from the later pillar over Rachel's grave; context controls.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.35.15",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01NP1",
+        "01tLg",
+        "01j2P",
+        "01t81",
+        "01h5A",
+        "01NAd",
+        "01VQE",
+        "01Nrc",
+        "01vYR",
+        "01L7e",
+        "01xhJ",
+        "01bvt"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "ad89c3ec67022c9baa7ef7c4a982e2e4bf29179ba4e7547c108ef847a35432f7",
+      "candidate": "Jacob called the name of the place where God spoke with him Bethel.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Named place recalls 28:19; no proof each appearance was identical in mode.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.35.16",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "011xx",
+        "016eW",
+        "01uxf",
+        "01vLL",
+        "01Wnx",
+        "01eyp",
+        "01Rqu",
+        "01aSL",
+        "01UeV",
+        "01BBV",
+        "019Jv",
+        "01hEG",
+        "01GnM"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "b28f73a6dfb9de21352ba96a6d5143b165176110c426788395a9c51926651450",
+      "candidate": "They set out from Bethel, and there was still a stretch of land before coming to Ephrath. Rachel gave birth, and she had difficulty in her childbirth.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Kivrat ha'aretz distance term uncertain; Swete transliterates; geographic sequence places Benjamin's birth after Bethel.",
+        "alternatives": [
+          "there was still some distance before coming to Ephrath"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.35.17",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "0199c",
+        "01S7P",
+        "01ZdL",
+        "01Dd6",
+        "0114S",
+        "01Hms",
+        "01Ynh",
+        "01Y5R",
+        "011iU",
+        "01jhs",
+        "01hfC",
+        "01UAk",
+        "011wT"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "bbd01646488b55069f7693182ae723a2c8c11324f36fcabe90f9b49f21e8215e",
+      "candidate": "When she was having difficulty in her childbirth, the midwife said to her, “Do not fear, for this also is a son for you.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Midwife's reassurance about son, not promise of survival.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.35.18",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01eqw",
+        "01MGT",
+        "016JN",
+        "01yuX",
+        "011Nj",
+        "01ELE",
+        "013X1",
+        "01NtW",
+        "015Ta",
+        "01Uy8",
+        "01Vfn",
+        "01yG4",
+        "01bpG"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "8bd1c6f99dfa64b1b706b08eaf96a722927b3931d4e52aee6787179fd39941cc",
+      "candidate": "As her life was going out—for she was dying—she called his name Ben-oni, but his father called him Benjamin.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "B'tset nepheshah literally as her nephesh went out, explicitly glossed by death; no destination, consciousness or independent substance asserted. Ben-oni son of my sorrow/trouble; Benjamin conventional son of the right hand or south.",
+        "alternatives": [
+          "As her nephesh was departing—for she was dying—she called his name Ben-oni."
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.35.19",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01QVv",
+        "01kHb",
+        "01pss",
+        "01y6V",
+        "018TT",
+        "01gt7",
+        "01dR3",
+        "01pmS"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "9dece7c1128da01ae2b5234ecf0995cf5513d8b6ccc068ddb785174bfcbc50f4",
+      "candidate": "Rachel died and was buried on the way to Ephrath, that is, Bethlehem.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Death and burial explicit; compare Gen 48:7; Jeremiah 31:15 Rachel's literary representation distinct from claim of conscious literal presence.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.35.20",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01rdU",
+        "01XHX",
+        "01HZ4",
+        "01phf",
+        "01thj",
+        "01Fgu",
+        "01s59",
+        "01mJ4",
+        "01mq1",
+        "015wY",
+        "01dRa"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "4b699ed6aac43122cb22490bf11d6f1a5b6392141d1ab1960d075b833c3063db",
+      "candidate": "Jacob set up a pillar over her grave; it is the pillar of Rachel's grave to this day.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Memorial identified by function, not inferred worship.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.35.21",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "015ba",
+        "01Kez",
+        "01QFW",
+        "017E1",
+        "01uQs",
+        "01DVy",
+        "019ax"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "8c8a63016b5bb536d0b8447c3f4c7512c5f1dff66e2d9b1249694901993a75e8",
+      "candidate": "Israel set out and pitched his tent beyond Migdal-eder.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Swete moves this verse before 35:16 and uses Jacob with departure from Bethel; MT narrative order retained.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.35.22",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "018xQ",
+        "01xax",
+        "01UrJ",
+        "01QfD",
+        "019bG",
+        "01UNy",
+        "01UXz",
+        "01xKb",
+        "01MJ2",
+        "01dj6",
+        "015ca",
+        "0167J",
+        "01qvy",
+        "01HKr",
+        "01EFM",
+        "01Z82",
+        "01g8w",
+        "01GY8",
+        "01Xad"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "a43d3af1a5fb9c2a254171c501df368de55113f99339a968710c026a4eac7bb5",
+      "candidate": "While Israel dwelt in that land, Reuben went and lay with Bilhah, his father's concubine, and Israel heard. Now the sons of Jacob were twelve.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "MT abrupt break; Swete adds evil appeared before him. Gen 49:3–4 and 1Chr 5:1–2 mark consequences for firstborn privileges; no claim of Bilhah's consent.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.35.23",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01FkD",
+        "013kN",
+        "01CVF",
+        "01YFH",
+        "01A6X",
+        "01csc",
+        "01HGd",
+        "01YoL",
+        "01hoh",
+        "01knm"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "e54ff6ea7f39e74ed67102607fb5d5ce349ea801fcce3685478167a138836401",
+      "candidate": "The sons of Leah: Reuben, Jacob's firstborn, and Simeon, Levi, Judah, Issachar and Zebulun.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Biological primogeniture explicit even after 35:22; later right of firstborn and rule distinguished.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.35.24",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01gaY",
+        "01kaH",
+        "0187n",
+        "01FHv"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "ea68a737125d75b2d6f486c3dcc656abbf8db742f9df59dc788f7e073f8602d5",
+      "candidate": "The sons of Rachel: Joseph and Benjamin.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Rachel's two sons; 35:16–19 fixes Benjamin's actual birth location.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.35.25",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01Lq6",
+        "01Qc3",
+        "01uUM",
+        "01F2x",
+        "01D4g",
+        "01aDm"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "e663aa2591bce6cd94e3869dcefbadd722c93bc14f7c0ce06207a496c03f3cd0",
+      "candidate": "The sons of Bilhah, Rachel's female servant: Dan and Naphtali.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Birth mother listed, not replaced by household mistress.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.35.26",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "013Qd",
+        "01N9M",
+        "01pMP",
+        "01FoR",
+        "01zFx",
+        "01LSR",
+        "01H6c",
+        "01oyW",
+        "015NW",
+        "01NM6",
+        "01iNv",
+        "01Smf",
+        "01nwK",
+        "01UEY"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "2a1190e8d6db77bc63ddac9dd01604cb96aedfc6556729bb595bbbf29efcff4a",
+      "candidate": "The sons of Zilpah, Leah's female servant: Gad and Asher. These are the sons of Jacob who were born to him in Paddan-aram.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Collective formula retained without forcing Benjamin's birth there; tension with explicit 35:16–19 and 48:7. Twelve sons does not mean twelve fixed tribal allotments or no daughters.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.35.27",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01q89",
+        "01T93",
+        "01TzH",
+        "017LU",
+        "01qPv",
+        "016vN",
+        "01eN9",
+        "019FH",
+        "01wtn",
+        "01UqK",
+        "01Vif",
+        "01tiY",
+        "01dC9",
+        "01yuT",
+        "019HE"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "96a0f147410f1f522430e21dccba01e47d9a86c15b6574d096c58e7b1dcc8d56",
+      "candidate": "Jacob came to Isaac his father at Mamre, Kiriath-arba, that is, Hebron, where Abraham and Isaac had sojourned.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Return to father and place of ancestral sojourn, not evidence of complete land possession.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.35.28",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "011JH",
+        "01da7",
+        "01cre",
+        "01CDx",
+        "01nC8",
+        "01tXF",
+        "01c7T"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "f0b2dbe805531e35fbb3500b953123b08b0db8d9875ee8b6e1abc5b10d833875",
+      "candidate": "The days of Isaac were a hundred and eighty years.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Isaac's stated age; with 25:26 and later reported ages supports family chronology; narrated death closure may anticipate Joseph events.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.35.29",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01zT8",
+        "01KSt",
+        "018q7",
+        "01uRN",
+        "01GK7",
+        "01DsT",
+        "01HDg",
+        "01tey",
+        "01jSe",
+        "01AzV",
+        "01LVv",
+        "01Twt",
+        "01FpV",
+        "01ZTF"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "6462e641c0676d1948b9f014faf89edbf0bf357143ffd3b9ee35e2337d6da9b9",
+      "candidate": "Isaac breathed his last and died, and was gathered to his people, old and full of days. Esau and Jacob his sons buried him.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Gava, mut, asaf el amav and burial distinguish actions and formula; no conscious intermediate-state details. Both sons bury him despite differentiated covenant succession.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    }
+  ]
+}

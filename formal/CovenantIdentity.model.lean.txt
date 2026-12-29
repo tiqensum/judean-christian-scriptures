@@ -1,0 +1,273 @@
+/-! Scoped covenant identity, genealogy, purity and life models.
+Countervaluations hold stated observations fixed; they are not competing historical
+accounts. Predicates express defined conditions, not imported theological axioms. -/
+inductive PurificationAct where | removeForeignGods | purifySelf | changeGarments deriving DecidableEq
+def bethelInstructions : List PurificationAct := [.removeForeignGods,.purifySelf,.changeGarments]
+
+
+theorem three_distinct_bethel_instructions : bethelInstructions.length = 3 ∧ bethelInstructions.Nodup := by decide
+
+structure ReturnFrame where
+  divineCommand : Bool
+  foreignGodsRemoved : Bool
+  personalPurificationCommand : Bool
+  garmentChangeCommand : Bool
+  altarBuilt : Bool
+  promiseLaterRenewed : Bool
+  purificationEarnedGrant : Bool
+  allPersonsPermanentlyPure : Bool
+  deriving DecidableEq
+
+def returnA : ReturnFrame := ⟨true,true,true,true,true,true,false,false⟩
+
+def returnB : ReturnFrame := ⟨true,true,true,true,true,true,true,false⟩
+
+def returnC : ReturnFrame := ⟨true,true,true,true,true,true,false,true⟩
+
+theorem return_response_has_distinct_worship_and_purification : returnA.divineCommand = true ∧ returnA.foreignGodsRemoved = true ∧ returnA.personalPurificationCommand = true ∧ returnA.garmentChangeCommand = true ∧ returnA.altarBuilt = true := by decide
+
+theorem response_and_renewal_not_proof_of_earning_grant : returnA.divineCommand = returnB.divineCommand ∧ returnA.foreignGodsRemoved = returnB.foreignGodsRemoved ∧ returnA.altarBuilt = returnB.altarBuilt ∧ returnA.promiseLaterRenewed = returnB.promiseLaterRenewed ∧ returnA.purificationEarnedGrant ≠ returnB.purificationEarnedGrant := by decide
+
+theorem household_purification_not_guarantee_of_permanent_purity : returnA.foreignGodsRemoved = returnC.foreignGodsRemoved ∧ returnA.personalPurificationCommand = returnC.personalPurificationCommand ∧ returnA.garmentChangeCommand = returnC.garmentChangeCommand ∧ returnA.promiseLaterRenewed = returnC.promiseLaterRenewed ∧ returnA.allPersonsPermanentlyPure ≠ returnC.allPersonsPermanentlyPure := by decide
+
+structure ProtectionFrame where
+  terrorAttributed : Bool
+  pursuitPrevented : Bool
+  divineEndorsementOfPriorRetaliation : Bool
+  deriving DecidableEq
+
+def protectionA : ProtectionFrame := ⟨true,true,false⟩
+
+def protectionB : ProtectionFrame := ⟨true,true,true⟩
+
+theorem protection_not_proof_of_endorsement_of_prior_retaliation : protectionA.terrorAttributed = protectionB.terrorAttributed ∧ protectionA.pursuitPrevented = protectionB.pursuitPrevented ∧ protectionA.divineEndorsementOfPriorRetaliation ≠ protectionB.divineEndorsementOfPriorRetaliation := by decide
+
+structure ManifestationFrame where
+  pluralVerbMT : Bool
+  singularGreekRendering : Bool
+  priorAppearanceRecalled : Bool
+  multipleNumericallyDistinctDeities : Bool
+  deriving DecidableEq
+
+def manifestationA : ManifestationFrame := ⟨true,true,true,false⟩
+
+def manifestationB : ManifestationFrame := ⟨true,true,true,true⟩
+
+theorem grammatical_number_not_numerical_ontology : manifestationA.pluralVerbMT = manifestationB.pluralVerbMT ∧ manifestationA.singularGreekRendering = manifestationB.singularGreekRendering ∧ manifestationA.priorAppearanceRecalled = manifestationB.priorAppearanceRecalled ∧ manifestationA.multipleNumericallyDistinctDeities ≠ manifestationB.multipleNumericallyDistinctDeities := by decide
+
+inductive Patriarch where | abraham | isaac | jacob | esau deriving DecidableEq
+inductive Land where | canaan | seir deriving DecidableEq
+def landGrant : Patriarch → Land
+ | .esau => .seir | _ => .canaan
+def namedAbrahamicRecipient : Patriarch → Bool
+ | .esau => false | _ => true
+def grantMatches (p : Patriarch) (l : Land) : Prop := landGrant p = l
+
+
+theorem reaffirmed_land_grant_continuity : landGrant .abraham = .canaan ∧ landGrant .isaac = .canaan ∧ landGrant .jacob = .canaan := by decide
+
+theorem seir_grant_distinct_from_canaan_grant : landGrant .esau = .seir ∧ landGrant .jacob ≠ landGrant .esau ∧ namedAbrahamicRecipient .esau = false := by decide
+
+theorem canaan_grant_does_not_match_seir : ¬ grantMatches .jacob .seir := by simp [grantMatches,landGrant]
+
+theorem grant_match_is_specific_to_land (p : Patriarch) (x y : Land) (h : grantMatches p x) (k : grantMatches p y) : x = y := by unfold grantMatches at h k; exact h.symm.trans k
+
+structure PossessionFrame where
+  promisedToSeed : Bool
+  presentSojourn : Bool
+  allLandImmediatelyPossessed : Bool
+  deriving DecidableEq
+
+def possessionA : PossessionFrame := ⟨true,true,false⟩
+
+def possessionB : PossessionFrame := ⟨true,true,true⟩
+
+theorem land_promise_and_sojourn_not_immediate_total_possession : possessionA.promisedToSeed = possessionB.promisedToSeed ∧ possessionA.presentSojourn = possessionB.presentSojourn ∧ possessionA.allLandImmediatelyPossessed ≠ possessionB.allLandImmediatelyPossessed := by decide
+
+inductive PillarPurpose where | divineEncounterMemorial | graveMemorial deriving DecidableEq
+inductive PillarSite where | bethel | rachelGrave deriving DecidableEq
+def pillarPurpose : PillarSite → PillarPurpose
+ | .bethel => .divineEncounterMemorial | .rachelGrave => .graveMemorial
+
+
+theorem same_object_type_distinct_memorial_purposes : pillarPurpose .bethel ≠ pillarPurpose .rachelGrave := by decide
+
+structure DeathFrame where
+  nepheshGoingOut : Bool
+  dyingReported : Bool
+  deathReported : Bool
+  burialReported : Bool
+  destinationSpecified : Bool
+  consciousSurvival : Bool
+  deriving DecidableEq
+
+def deathA : DeathFrame := ⟨true,true,true,true,false,false⟩
+
+def deathB : DeathFrame := ⟨true,true,true,true,false,true⟩
+
+theorem rachel_nephesh_departure_explicitly_in_death_context : deathA.nepheshGoingOut = true ∧ deathA.dyingReported = true ∧ deathA.deathReported = true ∧ deathA.burialReported = true := by decide
+
+theorem departure_with_death_and_burial_not_ontology_determination : deathA.nepheshGoingOut = deathB.nepheshGoingOut ∧ deathA.dyingReported = deathB.dyingReported ∧ deathA.deathReported = deathB.deathReported ∧ deathA.burialReported = deathB.burialReported ∧ deathA.destinationSpecified = deathB.destinationSpecified ∧ deathA.consciousSurvival ≠ deathB.consciousSurvival := by decide
+
+structure RestorationFrame where
+  breathAbsent : Bool
+  nepheshReturnRequested : Bool
+  nepheshReturned : Bool
+  childLived : Bool
+  continuousConsciousnessDuringDeath : Bool
+  deriving DecidableEq
+
+def restoredA : RestorationFrame := ⟨true,true,true,true,false⟩
+
+def restoredB : RestorationFrame := ⟨true,true,true,true,true⟩
+
+theorem nephesh_return_and_restored_life_cooccur : restoredA.breathAbsent = true ∧ restoredA.nepheshReturned = true ∧ restoredA.childLived = true := by decide
+
+theorem nephesh_return_and_life_not_continuous_consciousness_proof : restoredA.breathAbsent = restoredB.breathAbsent ∧ restoredA.nepheshReturnRequested = restoredB.nepheshReturnRequested ∧ restoredA.nepheshReturned = restoredB.nepheshReturned ∧ restoredA.childLived = restoredB.childLived ∧ restoredA.continuousConsciousnessDuringDeath ≠ restoredB.continuousConsciousnessDuringDeath := by decide
+
+structure LamentFrame where
+  rachelBuriedEarlier : Bool
+  laterRachelLamentSpoken : Bool
+  childrenReturnPromised : Bool
+  laterTextAssertsLiteralConsciousRachel : Bool
+  deriving DecidableEq
+
+def lamentA : LamentFrame := ⟨true,true,true,false⟩
+
+def lamentB : LamentFrame := ⟨true,true,true,true⟩
+
+theorem later_rachel_lament_not_literal_intermediate_state_proof : lamentA.rachelBuriedEarlier = lamentB.rachelBuriedEarlier ∧ lamentA.laterRachelLamentSpoken = lamentB.laterRachelLamentSpoken ∧ lamentA.childrenReturnPromised = lamentB.childrenReturnPromised ∧ lamentA.laterTextAssertsLiteralConsciousRachel ≠ lamentB.laterTextAssertsLiteralConsciousRachel := by decide
+
+inductive Son where | reuben | simeon | levi | judah | issachar | zebulun | joseph | benjamin | dan | naphtali | gad | asher deriving DecidableEq
+inductive Mother where | leah | rachel | bilhah | zilpah deriving DecidableEq
+def leahSons : List Son := [.reuben,.simeon,.levi,.judah,.issachar,.zebulun]
+def rachelSons : List Son := [.joseph,.benjamin]
+def bilhahSons : List Son := [.dan,.naphtali]
+def zilpahSons : List Son := [.gad,.asher]
+def listedSons : List Son := leahSons ++ rachelSons ++ bilhahSons ++ zilpahSons
+def biologicalMother : Son → Mother
+ | .reuben | .simeon | .levi | .judah | .issachar | .zebulun => .leah
+ | .joseph | .benjamin => .rachel
+ | .dan | .naphtali => .bilhah
+ | .gad | .asher => .zilpah
+inductive BirthRegion where | paddanAram | afterBethel deriving DecidableEq
+def reportedBirthRegion : Son → BirthRegion
+ | .benjamin => .afterBethel | _ => .paddanAram
+def birthOrderFirstborn : Son := .reuben
+def birthrightRecipient : Son := .joseph
+def rulingLine : Son := .judah
+
+
+theorem twelve_distinct_sons_partitioned_by_four_mothers : listedSons.length = 12 ∧ listedSons.Nodup ∧ leahSons.length = 6 ∧ rachelSons.length = 2 ∧ bilhahSons.length = 2 ∧ zilpahSons.length = 2 := by decide
+
+theorem named_maternal_groups_agree_with_individual_links : leahSons.all (fun s => decide (biologicalMother s = .leah)) = true ∧ rachelSons.all (fun s => decide (biologicalMother s = .rachel)) = true ∧ bilhahSons.all (fun s => decide (biologicalMother s = .bilhah)) = true ∧ zilpahSons.all (fun s => decide (biologicalMother s = .zilpah)) = true := by decide
+
+theorem benjamin_birth_is_after_bethel : Son.benjamin ∈ listedSons ∧ reportedBirthRegion .benjamin = .afterBethel ∧ reportedBirthRegion .benjamin ≠ .paddanAram := by decide
+
+theorem literal_universal_birthplace_formula_conflicts_with_benjamin (h : ∀ s : Son, s ∈ listedSons → reportedBirthRegion s = .paddanAram) : False := by have bm := h .benjamin (by decide); exact (by decide : reportedBirthRegion .benjamin ≠ .paddanAram) bm
+
+theorem birth_order_birthright_and_ruling_line_are_distinct : birthOrderFirstborn ≠ birthrightRecipient ∧ birthrightRecipient ≠ rulingLine ∧ birthOrderFirstborn ≠ rulingLine := by decide
+
+theorem disqualified_reuben_retains_genealogical_firstborn : birthOrderFirstborn = .reuben ∧ birthrightRecipient = .joseph ∧ Son.reuben ∈ listedSons := by decide
+
+inductive TribeLabel where | reuben | simeon | levi | judah | issachar | zebulun | joseph | benjamin | dan | naphtali | gad | asher | manasseh | ephraim deriving DecidableEq
+def genesisLabels : List TribeLabel := [.reuben,.simeon,.levi,.judah,.issachar,.zebulun,.joseph,.benjamin,.dan,.naphtali,.gad,.asher]
+def revelationLabels : List TribeLabel := [.judah,.reuben,.gad,.asher,.naphtali,.manasseh,.simeon,.levi,.issachar,.zebulun,.joseph,.benjamin]
+
+
+theorem equal_twelve_counts_do_not_imply_identical_named_sets : genesisLabels.length = 12 ∧ revelationLabels.length = 12 ∧ genesisLabels.Nodup ∧ revelationLabels.Nodup ∧ TribeLabel.dan ∈ genesisLabels ∧ TribeLabel.dan ∉ revelationLabels ∧ TribeLabel.manasseh ∈ revelationLabels ∧ TribeLabel.manasseh ∉ genesisLabels := by decide
+
+def josephAtMigration : Nat := 30 + 7 + 2
+def jacobAtJosephBirth : Nat := 130 - josephAtMigration
+def jacobAtIsaacDeath : Nat := 180 - 60
+def josephAtIsaacDeath : Nat := jacobAtIsaacDeath - jacobAtJosephBirth
+
+
+theorem reported_age_arithmetic_isaac_death_after_joseph_seventeen : josephAtMigration = 39 ∧ jacobAtJosephBirth = 91 ∧ jacobAtIsaacDeath = 120 ∧ josephAtIsaacDeath = 29 ∧ 17 < josephAtIsaacDeath := by decide
+
+structure KinshipFrame where
+  brotherRelationship : Bool
+  seirGrantRecognized : Bool
+  israelForbiddenToSeizeSeir : Bool
+  edomiteAbhorrenceForbidden : Bool
+  namedCovenantLineEsau : Bool
+  universalIndividualCondemnation : Bool
+  deriving DecidableEq
+
+def kinshipA : KinshipFrame := ⟨true,true,true,true,false,false⟩
+
+def kinshipB : KinshipFrame := ⟨true,true,true,true,false,true⟩
+
+theorem distinct_inheritance_compatible_with_kinship_and_restraint : kinshipA.brotherRelationship = true ∧ kinshipA.seirGrantRecognized = true ∧ kinshipA.israelForbiddenToSeizeSeir = true ∧ kinshipA.edomiteAbhorrenceForbidden = true ∧ kinshipA.namedCovenantLineEsau = false := by decide
+
+theorem non_succession_not_sufficient_for_universal_personal_condemnation : kinshipA.brotherRelationship = kinshipB.brotherRelationship ∧ kinshipA.seirGrantRecognized = kinshipB.seirGrantRecognized ∧ kinshipA.namedCovenantLineEsau = kinshipB.namedCovenantLineEsau ∧ kinshipA.universalIndividualCondemnation ≠ kinshipB.universalIndividualCondemnation := by decide
+
+structure JudgmentFrame where
+  edomiteKinship : Bool
+  violenceAgainstBrotherCharged : Bool
+  judgmentAccordingToDeeds : Bool
+  allDescendantsIndividuallyGuilty : Bool
+  deriving DecidableEq
+
+def judgmentA : JudgmentFrame := ⟨true,true,true,false⟩
+
+def judgmentB : JudgmentFrame := ⟨true,true,true,true⟩
+
+theorem brother_kinship_coexists_with_conduct_based_judgment : judgmentA.edomiteKinship = true ∧ judgmentA.violenceAgainstBrotherCharged = true ∧ judgmentA.judgmentAccordingToDeeds = true := by decide
+
+theorem collective_charge_not_individual_guilt_entailment : judgmentA.edomiteKinship = judgmentB.edomiteKinship ∧ judgmentA.violenceAgainstBrotherCharged = judgmentB.violenceAgainstBrotherCharged ∧ judgmentA.judgmentAccordingToDeeds = judgmentB.judgmentAccordingToDeeds ∧ judgmentA.allDescendantsIndividuallyGuilty ≠ judgmentB.allDescendantsIndividuallyGuilty := by decide
+
+structure NamesFrame where
+  sameFatherDescriptor : Bool
+  sameSiblingDescriptor : Bool
+  differentNameForms : Bool
+  samePerson : Bool
+  deriving DecidableEq
+
+def namesA : NamesFrame := ⟨true,true,true,false⟩
+
+def namesB : NamesFrame := ⟨true,true,true,true⟩
+
+theorem matching_kinship_descriptors_not_decisive_alias_proof : namesA.sameFatherDescriptor = namesB.sameFatherDescriptor ∧ namesA.sameSiblingDescriptor = namesB.sameSiblingDescriptor ∧ namesA.differentNameForms = namesB.differentNameForms ∧ namesA.samePerson ≠ namesB.samePerson := by decide
+
+structure ChiefFrame where
+  sameKorahName : Bool
+  differentListContext : Bool
+  chiefTitleRecorded : Bool
+  oneIndividual : Bool
+  deriving DecidableEq
+
+def chiefA : ChiefFrame := ⟨true,true,true,false⟩
+
+def chiefB : ChiefFrame := ⟨true,true,true,true⟩
+
+theorem same_chief_name_across_lists_not_individual_identity_proof : chiefA.sameKorahName = chiefB.sameKorahName ∧ chiefA.differentListContext = chiefB.differentListContext ∧ chiefA.chiefTitleRecorded = chiefB.chiefTitleRecorded ∧ chiefA.oneIndividual ≠ chiefB.oneIndividual := by decide
+
+inductive EdomKing where | bela | jobab | husham | hadad | samlah | shaul | baalHanan | hadar deriving DecidableEq
+def edomKings : List EdomKing := [.bela,.jobab,.husham,.hadad,.samlah,.shaul,.baalHanan,.hadar]
+def predecessorDeathReported : EdomKing → Bool
+ | .hadar => false | _ => true
+def deathReportChronicles : EdomKing → Bool
+ | _ => true
+
+
+theorem eight_named_kings_seven_reported_predecessor_deaths : edomKings.length = 8 ∧ edomKings.Nodup ∧ (edomKings.filter predecessorDeathReported).length = 7 := by decide
+
+theorem genesis_ends_before_final_king_death_report_in_chronicles : predecessorDeathReported .hadar = false ∧ deathReportChronicles .hadar = true := by decide
+
+structure KingshipFrame where
+  edomKingsBeforeIsraelKings : Bool
+  kingsPromisedJacob : Bool
+  covenantPriorityByMonarchy : Bool
+  absoluteChronologyFixed : Bool
+  deriving DecidableEq
+
+def kingshipA : KingshipFrame := ⟨true,true,false,false⟩
+
+def kingshipB : KingshipFrame := ⟨true,true,true,false⟩
+
+def kingshipC : KingshipFrame := ⟨true,true,false,true⟩
+
+theorem earlier_edomite_monarchy_not_covenant_priority_proof : kingshipA.edomKingsBeforeIsraelKings = kingshipB.edomKingsBeforeIsraelKings ∧ kingshipA.kingsPromisedJacob = kingshipB.kingsPromisedJacob ∧ kingshipA.covenantPriorityByMonarchy ≠ kingshipB.covenantPriorityByMonarchy := by decide
+
+theorem relative_kingship_order_not_absolute_chronology_proof : kingshipA.edomKingsBeforeIsraelKings = kingshipC.edomKingsBeforeIsraelKings ∧ kingshipA.kingsPromisedJacob = kingshipC.kingsPromisedJacob ∧ kingshipA.absoluteChronologyFixed ≠ kingshipC.absoluteChronologyFixed := by decide
