@@ -1,0 +1,1294 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "verse": "Gen.50.1",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01Fih",
+        "01zuo",
+        "01iXi",
+        "01okW",
+        "018no",
+        "01d8M",
+        "01tPZ",
+        "01oBT",
+        "01Ype"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "ec024aef952fcde59b6fcd205d22b74a1217ccc8f6c5ee571fc3747c2178a86e",
+      "candidate": "Joseph fell upon his father's face, wept over him and kissed him.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Grief after death.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.50.2",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "018Y5",
+        "01NJT",
+        "01rJA",
+        "01cWu",
+        "019RB",
+        "017gF",
+        "01hmH",
+        "01azy",
+        "01oRB",
+        "01HoC",
+        "01Gty",
+        "016t3",
+        "01UXd"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "81c4ac50bb37b78b69519bacf336f94c51bedae8d8fea1e8e9c4c1f290534e10",
+      "candidate": "Joseph commanded his servants, the physicians, to embalm his father; the physicians embalmed Israel.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Named material preparation; not life restoration.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.50.3",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01DjQ",
+        "01Mrb",
+        "01cgr",
+        "01mWy",
+        "01uvm",
+        "01533",
+        "0198n",
+        "01R3p",
+        "01hqd",
+        "01uco",
+        "01pTy",
+        "01PBJ",
+        "01xZ5",
+        "01jYf"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "d8d7dad0d88d8d9c2bb6f292ce2603e8e781dfc51e52b26e4df526724ed6f122",
+      "candidate": "Forty days were completed for him, for thus the days of embalming were completed; the Egyptians wept for him seventy days.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Two periods recorded; no automatic addition to 110 days.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.50.4",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01B8a",
+        "01MRK",
+        "01TMz",
+        "01fpT",
+        "01peF",
+        "01dAc",
+        "01XGT",
+        "01jsU",
+        "019cp",
+        "01srz",
+        "01Zhu",
+        "01pza",
+        "01bzA",
+        "01gKy",
+        "01i2h",
+        "01ymp",
+        "01DF4",
+        "01LhG",
+        "01oCP"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "59fa593b4e45ad56741cba082b1fec5e8f00e21491f7c1b320c37daa58569b31",
+      "candidate": "When the days of mourning for him had passed, Joseph spoke to Pharaoh's household, saying, “If I have found favor in your eyes, please speak in Pharaoh's ears, saying,",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Request through royal household.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.50.5",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01ood",
+        "01aVk",
+        "01sFQ",
+        "01ukh",
+        "01AUn",
+        "01gZK",
+        "01kLT",
+        "01Uw5",
+        "01sfg",
+        "0152c",
+        "01xp2",
+        "01Y7s",
+        "01pCm",
+        "01116",
+        "019Ke",
+        "01s9d",
+        "01duj",
+        "01259",
+        "01Vhy",
+        "01EQr",
+        "01ZhN"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "6786fe655cc6cd75da3404d4155accd0fd9ffca2f6b94d63807c5c33c0b31dc5",
+      "candidate": "‘My father made me swear, saying, “Look, I am dying; in my grave which I dug for myself in Canaan, there you shall bury me.” Now please let me go up and bury my father, and I will return.’”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Karah dig/prepare; compare purchase language; promised return to Egypt.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.50.6",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01ohS",
+        "01keR",
+        "01b8h",
+        "01SL3",
+        "01Ccc",
+        "01iou",
+        "01EGi",
+        "01CyP"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "418930c5e1c597bd361e11a63f77e77a3efb4b0ee3af8396fd9638a662070f57",
+      "candidate": "Pharaoh said, “Go up and bury your father as he made you swear.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Permission matches oath.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.50.7",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01whQ",
+        "01YwA",
+        "01oH8",
+        "01BKL",
+        "01Mk9",
+        "01fDR",
+        "01rs5",
+        "01has",
+        "01LRe",
+        "01RFF",
+        "01ZQK",
+        "01QTu",
+        "011Bw",
+        "01BhS",
+        "01UMN",
+        "01sLG"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "45ea1e1e402b26a794e0b9994c128bfc8cf4736066823fd52520df425457eff8",
+      "candidate": "Joseph went up to bury his father, and with him went all Pharaoh's servants, the elders of his house and all the elders of the land of Egypt,",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Procession participants.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.50.8",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01mYf",
+        "01wLS",
+        "011wK",
+        "01f6P",
+        "01gFa",
+        "01EDF",
+        "01Xbf",
+        "01m9o",
+        "01Toy",
+        "01ABn",
+        "01LXh",
+        "01Z2f",
+        "01aYj"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "d074bdf3fe4c2bf87f0b493611cbb3a235eb5d2c6a27cb789e40494a7c63b031",
+      "candidate": "and all Joseph's household, his brothers and his father's household; only their little ones, sheep and cattle they left in Goshen.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Not final collective exodus.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.50.9",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01Ris",
+        "01cRZ",
+        "01daH",
+        "01juN",
+        "01GRf",
+        "0169R",
+        "01rhs",
+        "01Jmv",
+        "01iCY",
+        "01oi4"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "e21b2f8cbaf2082462037fb144694df10c050b2c63d76f94cd92bab1ecbcdb21",
+      "candidate": "With him went also chariots and horsemen, and the company was very great.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Camp size described, not numbered.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.50.10",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01kdG",
+        "01kuY",
+        "01d7F",
+        "01gvE",
+        "01b6i",
+        "01fVE",
+        "016aT",
+        "01zyD",
+        "01HCh",
+        "01eR7",
+        "01at2",
+        "01447",
+        "015Ju",
+        "01o4F",
+        "01sjq",
+        "01Z9b",
+        "01AgM",
+        "01paY"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "26d621d60ede7212ca08d647f406e66103efb989766c612ac1f2d36efeaada90",
+      "candidate": "They came to the threshing floor of Atad, which is beyond the Jordan, and there they held a very great and heavy lamentation; he made mourning for his father seven days.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Beyond Jordan relative location; no route forced.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.50.11",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01P4c",
+        "01agq",
+        "01gr9",
+        "017oY",
+        "01bXd",
+        "01uMt",
+        "01vGD",
+        "013FL",
+        "018hG",
+        "01Xax",
+        "01hvA",
+        "01BMw",
+        "01ziW",
+        "01hZb",
+        "01GFk",
+        "01hY3",
+        "01Bwm",
+        "01P8J",
+        "01VXe",
+        "012Uw",
+        "01Tp9",
+        "01m3S"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "12e799a7d91396e8d00f8bb83ea1e5342dd54d117e43226836acb3cfb93bb5d3",
+      "candidate": "When the Canaanite inhabitant of the land saw the mourning at the threshing floor of Atad, they said, “This is a heavy mourning for Egypt.” Therefore its name was called Abel-mizraim, which is beyond the Jordan.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Wordplay mourning/Egypt; witnesses' description.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.50.12",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01EGK",
+        "01p7t",
+        "01Wdd",
+        "01oAL",
+        "01fUx",
+        "01pe3"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "df4372e064215ee2a0e2afae339a82baf8d78633e5e3777183d56351baf10929",
+      "candidate": "His sons did for him just as he had commanded them.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Reported fulfillment.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.50.13",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01NkF",
+        "017z5",
+        "015W2",
+        "01VUP",
+        "01sbp",
+        "01pTP",
+        "01osX",
+        "012wb",
+        "01GYW",
+        "01CHn",
+        "01HpK",
+        "01n9h",
+        "01oZC",
+        "01qgQ",
+        "014Pf",
+        "01Wvr",
+        "01J5u",
+        "01ScX",
+        "01H6i",
+        "01Aej",
+        "01W2u",
+        "01b3s",
+        "01pRf"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "edb5f68b2bfa25b51fba00865341c0e6a7b983b02891f650df341d0e7c8b90b3",
+      "candidate": "His sons carried him to the land of Canaan and buried him in the cave of the field of Machpelah, which Abraham had acquired as a burial holding from Ephron the Hittite, facing Mamre.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Personal bodily return, 46:4 relation candidate; burial not resurrection or final national return. Acts 7:16 alters location/purchaser/vendor in its compressed account; do not conflate Abraham/Ephron and Jacob/Hamor acquisitions.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.50.14",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01nc5",
+        "01sXA",
+        "01jh8",
+        "01zcD",
+        "018Vz",
+        "01CMe",
+        "01ytE",
+        "01RD9",
+        "01rrb",
+        "01p43",
+        "01aFP",
+        "01Dbj",
+        "01c18",
+        "01gDT",
+        "01pkp"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "09041f502e7dd368047b6bf5c00d748f961abedebf3fe2df7a9f793c93095b5d",
+      "candidate": "Joseph returned to Egypt, he and his brothers and all who had gone up with him to bury his father, after he buried his father.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Explicit return to Egypt confirms distinct event.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.50.15",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01eYS",
+        "01TQT",
+        "01gAn",
+        "01gKm",
+        "01dCU",
+        "01G9p",
+        "01mrB",
+        "017Qu",
+        "01LAu",
+        "01swz",
+        "01fwD",
+        "01Q94",
+        "01A7p",
+        "01pa6",
+        "012Uu",
+        "01pw8",
+        "015XL",
+        "01SSj",
+        "01z7t"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "fac0d0338e8e6d5a22298be384a451d4c01d6f3cf4f32401ceb2c1eccf717de0",
+      "candidate": "Joseph's brothers saw that their father was dead and said, “Perhaps Joseph will bear a grudge against us and surely return to us all the harm that we dealt him!”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Fear renewed despite 45:15 reconciliation; not proof Joseph plans revenge.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.50.16",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01Fsv",
+        "01EBx",
+        "01yH6",
+        "01ewM",
+        "01t5v",
+        "01uGU",
+        "01ix1",
+        "01xd5",
+        "01c4F"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "5e9701563599a7682f8c17298ac9e348485dbe9863f52009089b6b60d6189f24",
+      "candidate": "They sent word to Joseph, saying, “Your father commanded before his death, saying,",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Reported instruction by brothers; no independent narration of this command.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.50.17",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01yhF",
+        "01S26",
+        "01TJa",
+        "01iu3",
+        "01JWV",
+        "01m2k",
+        "0153n",
+        "01fy3",
+        "01R67",
+        "01eLj",
+        "01hd2",
+        "01ki3",
+        "01X2k",
+        "01YQN",
+        "012JN",
+        "01Kku",
+        "017T7",
+        "01C3f",
+        "01Jtq",
+        "01aCA",
+        "016U5",
+        "01An3",
+        "013Hi"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "4b3ebe7e9fb0cb9bc0a42624912b4829522c8612fb7187f735345b9fd2d45066",
+      "candidate": "‘Thus shall you say to Joseph: Please bear away the transgression of your brothers and their sin, for they dealt you harm.’ Now please bear away the transgression of the servants of the God of your father.” Joseph wept when they spoke to him.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Nasa sin idiom forgive/bear away; genuine past wrong acknowledged, no guilt transfer established.",
+        "alternatives": [
+          "Please forgive the transgression of your brothers"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.50.18",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01St4",
+        "01gNA",
+        "01wMK",
+        "01j4x",
+        "01Bsv",
+        "01toj",
+        "015sR",
+        "01CLg",
+        "01CxU"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "d1aa1046a4ead5f64844ec3fdabcb2ee80b139d8829084085ef6f89714233f32",
+      "candidate": "His brothers also went and fell before him and said, “Look, we are your servants.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Proposed servitude; compare 37 dreams and 44:16; not Joseph's acceptance.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.50.19",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01nDj",
+        "01k2d",
+        "01k9J",
+        "01EAP",
+        "01rZ5",
+        "01N61",
+        "01cMa",
+        "01Srk",
+        "01RFs"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "ffc4e5d8fbef5e69c8f219835e9e114114ab77f9bb0662659b9d98490f648831",
+      "candidate": "Joseph said to them, “Do not fear, for am I in the place of God?",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "MT rhetorical refusal of divine place; Swete 'for I am God's'; separate witness.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.50.20",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01kd9",
+        "01Jmh",
+        "01rP6",
+        "01gh8",
+        "016DK",
+        "01pWf",
+        "01Ww4",
+        "01qnv",
+        "01ooM",
+        "01mXv",
+        "01Q7g",
+        "01JqK",
+        "01izf",
+        "01JES"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "ea843163e3cf24cffddc7c8e07bec0f48ad2078c2a123e3ab70b8b70fcbc2f0a",
+      "candidate": "You intended harm against me, but God intended it for good, in order to bring about what is this day, to keep many people alive.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Chashav repeated for opposed intentions; preservation does not morally justify human harm.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.50.21",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "019Bc",
+        "01QTg",
+        "01Hoq",
+        "01LaL",
+        "017UZ",
+        "01VLp",
+        "01ChP",
+        "01EKj",
+        "0179q",
+        "01qpu",
+        "019zR",
+        "01uQ6",
+        "01RtL"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "52af577569ec6ed71598606394c2b3d4effdd151a3cfafe5df710e05f5e4dbbe",
+      "candidate": "Now do not fear; I myself will sustain you and your little ones.” He comforted them and spoke to their hearts.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Behavioral reassurance with provision; refusal of vengeance.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.50.22",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "016Vp",
+        "01oCZ",
+        "012NA",
+        "01XWG",
+        "01mfN",
+        "01C3b",
+        "01KUq",
+        "01d92",
+        "01Fe5",
+        "01Vj3",
+        "01SMn"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "55fd15a9ca544a16985338eaeedace9496f42d7f7a3babd00b9eaedaa57a9c3e",
+      "candidate": "Joseph dwelt in Egypt, he and his father's household, and Joseph lived one hundred and ten years.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Joseph's life span.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.50.23",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "014Ek",
+        "01m8B",
+        "017zm",
+        "01KAS",
+        "01owt",
+        "01fHH",
+        "01YDS",
+        "01fRs",
+        "01wLs",
+        "01ARf",
+        "01pDd",
+        "01hpa",
+        "01wQF",
+        "01D2U"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "8af68fa84b5ec9049f8f6c201fbfe7cacf6e30e033b3092b87c4729b2acaeb53",
+      "candidate": "Joseph saw Ephraim's children of the third generation; also the children of Machir son of Manasseh were born upon Joseph's knees.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Generational phrase and knees idiom; no literal birth location inferred.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.50.24",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01T3e",
+        "01VUJ",
+        "0151B",
+        "01uUu",
+        "01n6X",
+        "01UUf",
+        "01c1z",
+        "01Nqd",
+        "01q9t",
+        "01b4U",
+        "01KWX",
+        "01d73",
+        "01KR9",
+        "01LvG",
+        "01g2e",
+        "01vHX",
+        "01Lgu",
+        "01jRf",
+        "01Rm1",
+        "01xeM",
+        "01K5R",
+        "01kmB"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "eda3057db1b5d1078c5c1a65cc161a03203afca30b34e0f00c0b9d3d5df8e7d0",
+      "candidate": "Joseph said to his brothers, “I am dying, but God will surely attend to you and bring you up out of this land to the land he swore to Abraham, Isaac and Jacob.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Paqod yifqod emphatic visitation/attend; oath anchors promise continuing after death.",
+        "alternatives": [
+          "God will surely visit you"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.50.25",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01rT9",
+        "0152F",
+        "017vg",
+        "01KsN",
+        "01rdS",
+        "01ND4",
+        "01d3Z",
+        "01o4h",
+        "01VYz",
+        "01xfF",
+        "01HF3",
+        "01XAv",
+        "01snx",
+        "01sdQ"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "4589bff63df6987d60cdf35d5cc94acb27389b7fdfb463e061751a8068f48364",
+      "candidate": "Joseph made the sons of Israel swear, saying, “God will surely attend to you, and you shall carry up my bones from here.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Future bones carrying, compare Exod 13:19, Josh 24:32, Heb 11:22.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.50.26",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "013k7",
+        "01ozq",
+        "01PQe",
+        "01Exo",
+        "015td",
+        "01Qv6",
+        "012jX",
+        "015q3",
+        "01xuy",
+        "01dCe",
+        "01LoU"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "6f0feb459a43555217fa7fc6de77bac46396070ccb8e38ee29bfe22ce7fb1e0e",
+      "candidate": "Joseph died, a hundred and ten years old; they embalmed him, and he was placed in a coffin in Egypt.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "MT embalmed; Swete buried, both placed in a coffin. Genesis ends in mortality and an uncompleted future oath, not final land fulfillment.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    }
+  ]
+}

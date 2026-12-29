@@ -1,0 +1,1606 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "verse": "Gen.47.1",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01WGc",
+        "01Nah",
+        "01yQt",
+        "01aYG",
+        "0192j",
+        "01Akh",
+        "01GGL",
+        "01tvA",
+        "01zqQ",
+        "01Y2N",
+        "015c9",
+        "01yeK",
+        "01dB3",
+        "01Hfk",
+        "017ap",
+        "01dXG",
+        "01Vgh",
+        "01Ytw"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "a0b731e165225bd706da92150c33293127222d575fc00396182f03a8cf246473",
+      "candidate": "Joseph came and told Pharaoh, saying, “My father and my brothers, their sheep and cattle and all that they have, have come from the land of Canaan; look, they are in the land of Goshen.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Narrated report follows 46:31.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.47.2",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01pMH",
+        "018tT",
+        "01mNf",
+        "01qLe",
+        "01ZAW",
+        "01eh5",
+        "01wya",
+        "01xob"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "1a8feee4aa19a2c115a43ed76b6111dd3fa98dc87eed3528e71637db999baeda",
+      "candidate": "From among his brothers he took five men and presented them before Pharaoh.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Selection not named.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.47.3",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01baX",
+        "01pk9",
+        "01Ndn",
+        "01DSq",
+        "01xk5",
+        "01WW7",
+        "01gfY",
+        "01A58",
+        "01tLp",
+        "01fMd",
+        "01zn8",
+        "01fTA",
+        "01V4v",
+        "012zJ",
+        "01yaP",
+        "01a9Y"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "b6462990b48bdbc588f48cd91cc72d42e160c3314d3733737b963bc7e917af16",
+      "candidate": "Pharaoh said to his brothers, “What is your occupation?” They said to Pharaoh, “Your servants are shepherds of sheep, both we and our fathers.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Answer corresponds to prior instruction.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.47.4",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01U5Y",
+        "01qGa",
+        "01nuN",
+        "01nsJ",
+        "01TKd",
+        "01xyP",
+        "013pd",
+        "01fpR",
+        "0163n",
+        "01pZr",
+        "019Rk",
+        "01tbx",
+        "01q5R",
+        "01P47",
+        "01Fs7",
+        "01YxB",
+        "01WGB",
+        "01WEk",
+        "016fB",
+        "01gkD",
+        "01ayM",
+        "01tLH",
+        "01AA7"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "147dab083a2fe24cd8e3b79546c5e71ba9d76daa3dcc27e6620fb4928c9fe6dd",
+      "candidate": "They said to Pharaoh, “We have come to sojourn in the land, for there is no pasture for your servants' sheep because the famine in Canaan is severe. Now please let your servants dwell in Goshen.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Gur sojourn; purpose famine refuge.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.47.5",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01uUP",
+        "01Lrz",
+        "01u6A",
+        "01E6u",
+        "01r79",
+        "01D7f",
+        "01gFA",
+        "01bPT",
+        "01ro4"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "4e89b1b52a828b2f70d48ea68218188be6b02ac3f875049a79bf69240b370207",
+      "candidate": "Pharaoh said to Joseph, “Your father and your brothers have come to you.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Swete 47:5–6 rearranges speech and narrative.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.47.6",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01fNk",
+        "01DTZ",
+        "01ihR",
+        "01d8h",
+        "01pzy",
+        "01rGv",
+        "01wqw",
+        "01QvT",
+        "01cmh",
+        "01PyQ",
+        "01ZEY",
+        "01Pfz",
+        "01Na8",
+        "01ib9",
+        "01WSw",
+        "01rZT",
+        "01y63",
+        "01tbR",
+        "01X7D",
+        "01Z7Z",
+        "01GqZ",
+        "01eTe",
+        "01Umy",
+        "01W2m",
+        "01Cue",
+        "01bNU"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "54c121516bfac259982daa70d2262d45f9b83eb8fd7ea4453ba5379d54836d03",
+      "candidate": "The land of Egypt is before you. Settle your father and your brothers in the best of the land; let them dwell in Goshen. If you know there are capable men among them, appoint them overseers of my livestock.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Delegated office conditional on capability; not permanent Canaan inheritance.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.47.7",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01xeh",
+        "01ZjG",
+        "01nUa",
+        "01Lvw",
+        "01EtW",
+        "01mby",
+        "01dRJ",
+        "012Wh",
+        "01xPH",
+        "01tNs",
+        "01F4G",
+        "01Vy4"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "8076ed889169eb39ba7c3404a400c539042f35db4e3cc8f2968292ca7f274922",
+      "candidate": "Joseph brought Jacob his father and stood him before Pharaoh; Jacob blessed Pharaoh.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Barakh may greeting/blessing; no inference of political superiority.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.47.8",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01s1z",
+        "01ksc",
+        "01Grc",
+        "01fSt",
+        "01q3G",
+        "01XUt",
+        "01mkT",
+        "01MfB"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "5cfacf122c730dc441535054fbf5a1711d56634c879fd1a5a765a728f3f000fb",
+      "candidate": "Pharaoh said to Jacob, “How many are the days of the years of your life?”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Age question.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.47.9",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01Q2T",
+        "01cFK",
+        "01tya",
+        "0152s",
+        "01NoZ",
+        "01EfH",
+        "01tRp",
+        "01eio",
+        "01tHU",
+        "01719",
+        "0162i",
+        "01Ne3",
+        "01quW",
+        "01Gy8",
+        "01s7Z",
+        "012tr",
+        "01PtS",
+        "01Rwm",
+        "01Vrx",
+        "01fcB",
+        "01aR3",
+        "011zj",
+        "014uw",
+        "01ji4",
+        "01GeD"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "50e0f4135b8d5d77a969f30db46307e5cff76b85dff28e357645e27737a224ee",
+      "candidate": "Jacob said to Pharaoh, “The days of the years of my sojourning are one hundred and thirty years. Few and difficult have been the days of the years of my life, and they have not reached the days of the years of the lives of my fathers in the days of their sojournings.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Sojourning framing; compare Heb 11:13; raʿim adverse, not necessarily morally evil.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.47.10",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01htM",
+        "01zBi",
+        "01mNX",
+        "01UWb",
+        "01YZR",
+        "016it",
+        "01qSb"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "92f19edc81d59954174d96095e79c75135fa14a5e19861abaa006792a1fc65ab",
+      "candidate": "Jacob blessed Pharaoh and went out from before Pharaoh.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Second blessing/greeting.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.47.11",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01qT4",
+        "011wB",
+        "01uqi",
+        "01pUH",
+        "01zdC",
+        "01vqS",
+        "01sYt",
+        "01Hvk",
+        "01VEP",
+        "01qtT",
+        "01VUT",
+        "01GiA",
+        "01vQN",
+        "01CtL",
+        "01JZS",
+        "01C6J",
+        "01kqH",
+        "01i5N"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "cfe4d167dc23fac8c78ecb828862b8df9fc9dba1a1964f60519b161dfe849434",
+      "candidate": "Joseph settled his father and his brothers, giving them a holding in the land of Egypt, in the best of the land, in the land of Rameses, as Pharaoh had commanded.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Achuzzah holding in Egypt under royal grant; compare 48:4 different promised holding.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.47.12",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01NY1",
+        "01otN",
+        "01XhQ",
+        "01Ksn",
+        "01C4R",
+        "01Q44",
+        "019mY",
+        "01WbN",
+        "011f6",
+        "01dKS",
+        "01ckz",
+        "01VJj",
+        "01niW"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "ac5d5ca1e62ae720e1267b64a0c632ea19cbc87ba9a65698417ca81551a4085f",
+      "candidate": "Joseph sustained his father, his brothers and all his father's household with bread according to the little ones.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Lefi hataf according to mouths/needs of dependents; exact ration unspecified.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.47.13",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01jSP",
+        "01dng",
+        "01Bac",
+        "01umk",
+        "01LJ8",
+        "01MiL",
+        "01JVM",
+        "01JBH",
+        "01DND",
+        "01SZn",
+        "01wrr",
+        "01a6k",
+        "01h5m",
+        "01U5L",
+        "013Ry"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "8971ff45c9a2990cb7202e06baa393fd4dbe304531f90ce7a54b9f155d0a94f6",
+      "candidate": "There was no bread in all the land, for the famine was extremely severe; Egypt and Canaan languished because of the famine.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Narrative generalization in context.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.47.14",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01CW1",
+        "01mgq",
+        "01a4B",
+        "01dvf",
+        "01dsx",
+        "01jat",
+        "01WVK",
+        "01PzX",
+        "01SiM",
+        "014Ug",
+        "01R36",
+        "01QTQ",
+        "01xdM",
+        "016au",
+        "01GFS",
+        "01G3e",
+        "01c7W",
+        "01ofb",
+        "01zcp",
+        "01kNX"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "0261d41962bae134d59950a487f5479d8c21031ebc9958358a8b613d18b22260",
+      "candidate": "Joseph collected all the silver found in Egypt and Canaan for the grain they were buying, and Joseph brought the silver into Pharaoh's house.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Revenue to Pharaoh, not stated personal enrichment.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.47.15",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01GHX",
+        "01rKC",
+        "01apu",
+        "01a53",
+        "01Cne",
+        "011U7",
+        "01KsZ",
+        "01MaB",
+        "01tdZ",
+        "01CU1",
+        "01QsN",
+        "01vDC",
+        "01tZj",
+        "01iA6",
+        "01iUx",
+        "01jtC",
+        "01vXM",
+        "01TDB",
+        "012QJ",
+        "01UvL",
+        "01oHi"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "a4545504eb738995e5e365cb746214ce86d65631c5cb48704707f0dc5143d006",
+      "candidate": "When the silver was exhausted from Egypt and Canaan, all Egypt came to Joseph, saying, “Give us bread! Why should we die before you? For silver is gone.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Scarcity limits choices.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.47.16",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01674",
+        "01reJ",
+        "015X7",
+        "01mpo",
+        "01gSM",
+        "01Dqp",
+        "01ZJA",
+        "01Rqk",
+        "01PS6",
+        "01p8q"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "b87b932cbaf888a62bb75702531f4e7c040a7c9b87e19ea952a3a5f0c4e20e19",
+      "candidate": "Joseph said, “Give your livestock, and I will give you food in exchange for your livestock, if silver is gone.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Exchange after monetary exhaustion.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.47.17",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01uRZ",
+        "01bF5",
+        "01kpX",
+        "01qXM",
+        "012QW",
+        "01drF",
+        "01Yfh",
+        "016FP",
+        "01G4H",
+        "01Jj9",
+        "01Pcr",
+        "01wGs",
+        "01Con",
+        "018ME",
+        "017od",
+        "01L6D",
+        "01no9",
+        "01vos",
+        "01KA1",
+        "01DzF",
+        "01zso"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "cc4849f0f147ad9bc704476c4187b0322e9a0465421e75347873fd9fdbd9ef09",
+      "candidate": "They brought their livestock to Joseph, and Joseph gave them bread in exchange for horses, flocks, herds and donkeys; he sustained them with bread in exchange for all their livestock that year.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Narrated subsistence and asset transfer.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.47.18",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01x3Z",
+        "01UUP",
+        "01YAP",
+        "01L96",
+        "01Kuh",
+        "01KiR",
+        "01B82",
+        "01HHv",
+        "01iWL",
+        "01gZn",
+        "01aT8",
+        "01PhE",
+        "01JmQ",
+        "01f6h",
+        "01pZ2",
+        "01bgN",
+        "01kpK",
+        "017vc",
+        "01Poj",
+        "01C8R",
+        "01j64",
+        "01ES6",
+        "01FuV",
+        "01SEJ",
+        "01WUb",
+        "014TJ",
+        "01Wjj",
+        "014tw"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "338cc2a15d4bd181ad66c7860d24406fb46e4a2c72972f9c3b18c29397738558",
+      "candidate": "That year ended, and they came to him the second year and said, “We will not conceal from my lord that the silver is exhausted and the livestock has gone to my lord. Nothing remains before my lord except our bodies and our ground.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Second year in transaction sequence; not necessarily second year of whole famine.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.47.19",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01yrf",
+        "01Dda",
+        "01dLi",
+        "01rHy",
+        "01jPF",
+        "01rXi",
+        "01ygq",
+        "01eFJ",
+        "01S1b",
+        "01JL9",
+        "016Dg",
+        "01Z9T",
+        "01TZf",
+        "01ZD3",
+        "0197j",
+        "01jbD",
+        "01kcu",
+        "01QMH",
+        "01KYz",
+        "01D8D",
+        "016ax",
+        "01YLT",
+        "016BU",
+        "01DJa",
+        "01wXf"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "22d0a78e1c42a3c2ed1d6286a740754d99079cb37ec125662164f60e814ba8a1",
+      "candidate": "Why should we die before your eyes, both we and our ground? Buy us and our ground for bread, and we and our ground will be servants to Pharaoh. Give us seed, that we may live and not die, and that the ground may not lie desolate.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Request under severe necessity; purpose survival, not evidence of free unconstrained consent.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.47.20",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01DJH",
+        "01Dny",
+        "017M2",
+        "01E7L",
+        "01AmH",
+        "01mFj",
+        "01w4N",
+        "01LTy",
+        "01mbo",
+        "01buV",
+        "01X7W",
+        "01Ci3",
+        "01Nbk",
+        "01QHA",
+        "019gw",
+        "012Ts",
+        "014FY",
+        "015fa",
+        "01K4u"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "3b6a0f4eb772ea65bf82c6c0572a9bb39cb53e80aa5963378cae519ecaf1b769",
+      "candidate": "Joseph acquired all the ground of Egypt for Pharaoh, for the Egyptians each sold his field because the famine was severe upon them; the land became Pharaoh's.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "General statement qualified by priestly exception v22.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.47.21",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01qgA",
+        "0132T",
+        "01iCc",
+        "01jGC",
+        "01evN",
+        "013uv",
+        "01p1Q",
+        "01DuH",
+        "01vr6",
+        "01pb5"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "a8b547dc77079fa42fa23e923e8bee6d513b78f400f138838eb760ea316ae46b",
+      "candidate": "As for the people, he transferred them to the cities, from one end of Egypt's border to the other.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "MT transfer to cities; Swete enslaves the people; material variant not silently reconciled.",
+        "alternatives": [
+          "As for the people, he made them servants to him (Greek witness)."
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.47.22",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01aFr",
+        "01GJb",
+        "01dnN",
+        "01SrR",
+        "01y9i",
+        "01B2x",
+        "01eWQ",
+        "01ZUN",
+        "01iiA",
+        "01cJv",
+        "01K2t",
+        "01VFU",
+        "01LX8",
+        "01CKg",
+        "01YGo",
+        "013py",
+        "01B9F",
+        "01MxB",
+        "016Uz",
+        "01HVP",
+        "01AbK",
+        "01iJ3",
+        "01iEW"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "c80ec4dc4afdc237f1605ba1165703f8c20a3485b0dac6ccdc4bc36a6ac1069d",
+      "candidate": "Only the ground of the priests he did not acquire, for the priests had an allowance from Pharaoh and ate the allowance Pharaoh gave them; therefore they did not sell their ground.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Exception and independent provision.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.47.23",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01H6n",
+        "01E13",
+        "01o9x",
+        "01fyn",
+        "01EoJ",
+        "01Bdj",
+        "01thp",
+        "015Jt",
+        "01yb2",
+        "01sQ8",
+        "01HRA",
+        "01CkJ",
+        "01Ke7",
+        "01Dve",
+        "01iDM",
+        "01Pue",
+        "01gKk"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "f1d6f63c714f756a4075ce06bd2eff8a7e1ad10cb2b0677894703cec7027fee7",
+      "candidate": "Joseph said to the people, “Look, today I have acquired you and your ground for Pharaoh. Here is seed for you; sow the ground.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Narrated labor and land regime.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.47.24",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01ZLz",
+        "01sHP",
+        "01Gwv",
+        "01zwF",
+        "0176F",
+        "01V6i",
+        "01dQ3",
+        "01oKU",
+        "01UqA",
+        "01e2t",
+        "01EEt",
+        "011yf",
+        "01JqV",
+        "01uXb",
+        "01JpY",
+        "01DMw"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "970fa71bc0c9767ebf7fb78497f0116b62bacb819196c939072408d069e11f47",
+      "candidate": "At the harvest you shall give a fifth to Pharaoh, and four parts shall be yours for seed of the field, for your food, for those in your households, and to feed your little ones.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "One-fifth versus four-fifths; latter includes seed and subsistence, not four-fifths disposable income.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.47.25",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01osY",
+        "01mSd",
+        "01oSX",
+        "01Xas",
+        "01CiS",
+        "01zam",
+        "01uG6",
+        "016k2",
+        "01R8g"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "516fa21a34817f8ec223dc5b62bf93d2693acc68d936ce8780dacc95c23e3d78",
+      "candidate": "They said, “You have kept us alive. May we find favor in my lord's eyes, and we will be servants to Pharaoh.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Gratitude and servitude co-occur; no universal policy endorsement.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.47.26",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01rrx",
+        "01VQK",
+        "015Vj",
+        "01N75",
+        "01s3H",
+        "01EXK",
+        "01dn1",
+        "01TvL",
+        "01f8J",
+        "01zXp",
+        "01sSq",
+        "014y7",
+        "01nEp",
+        "01MW6",
+        "01ZCN",
+        "01XEr",
+        "01Mpj",
+        "01vaN",
+        "01Gpy"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "c88e0908fbceaec8d0559c3e9a6f842b2c15dd982f6a1edb8927a45dfc11e475",
+      "candidate": "Joseph made it a statute to this day concerning Egypt's ground: a fifth for Pharaoh. Only the ground of the priests alone did not become Pharaoh's.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Narrative statute, Egyptian domain; distinguish from Israelite covenant law.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.47.27",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01ohp",
+        "01Hac",
+        "013fL",
+        "01JeX",
+        "01CzR",
+        "01aMs",
+        "01j9C",
+        "01g7a",
+        "016dx",
+        "01M7W",
+        "01twJ"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "2e305e0c33e869ed978a2ae243f6777e30b153ad6035f96f8651392e5630b4be",
+      "candidate": "Israel dwelt in the land of Egypt, in the land of Goshen; they acquired holdings in it, were fruitful and multiplied greatly.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Fruitfulness and multiplication recall 1:28,46:3; not possession of Canaan.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.47.28",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01sHA",
+        "01yG9",
+        "01jj2",
+        "01JyH",
+        "015QV",
+        "01VW2",
+        "016CV",
+        "01s1c",
+        "01buu",
+        "018Z2",
+        "01cfE",
+        "01LAY",
+        "01uJR",
+        "01vob",
+        "019nc",
+        "01fZL",
+        "013iw"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "abb1d5a55cc0d3edd79ea7ec40709ca5a4ad33ecdde3d05cfef2a765f9982162",
+      "candidate": "Jacob lived in Egypt seventeen years; the days of Jacob, the years of his life, were one hundred and forty-seven years.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "130 + 17 = 147.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.47.29",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01Qbu",
+        "01fQX",
+        "01b9b",
+        "01eM5",
+        "01HJB",
+        "016H4",
+        "01AUy",
+        "01z9J",
+        "01Fq7",
+        "01B7b",
+        "01A7r",
+        "01brw",
+        "01ndN",
+        "01Ns4",
+        "011y8",
+        "01KWh",
+        "01p3H",
+        "01o4p",
+        "01tZ2",
+        "01rQt",
+        "017ww",
+        "01PU1",
+        "01ULg",
+        "01tDA",
+        "015QQ",
+        "012q2",
+        "01jEU"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "8270d162937f46d9de6f15aa67e46b2c725c86cc216d183ee6e1b7b261fd5164",
+      "candidate": "When the days of Israel's death drew near, he called his son Joseph and said to him, “If I have found favor in your eyes, please put your hand under my thigh and deal with me in loyal kindness and truth. Please do not bury me in Egypt.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Oath gesture parallels 24:2; chesed and emet.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.47.30",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01Be8",
+        "01cp5",
+        "01i4B",
+        "01aW6",
+        "01hW9",
+        "01BXs",
+        "01aTm",
+        "012qS",
+        "01qsP",
+        "01Znt",
+        "01tzB"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "d1bc35955d47173850f6106eaccf45dee18015075197d109e8d4b189b51ad326",
+      "candidate": "When I lie with my fathers, carry me out of Egypt and bury me in their burial place.” He said, “I myself will do according to your word.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Death and subsequent relocation of remains distinct; fulfilled 50:13.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.47.31",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "018z1",
+        "01rf7",
+        "01SVe",
+        "01RHn",
+        "01HF1",
+        "01ovK",
+        "01QNf",
+        "01mPi",
+        "01c8e",
+        "01Ugm"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "e6ccb3526811321c7213006b447972167f2e3173b914f1f089594f89a5357fd9",
+      "candidate": "He said, “Swear to me.” He swore to him, and Israel bowed at the head of the bed.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "MT vocalized mittah bed; Swete staff, Heb 11:21 staff. Consonantal similarity; no required single English reading across editions.",
+        "alternatives": [
+          "Israel bowed at the top of his staff (Greek witness)."
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    }
+  ]
+}

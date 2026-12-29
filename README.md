@@ -4,10 +4,10 @@ An independent Tiqen open-source project investigating the Hebrew and Aramaic Sc
 
 This is an inquiry, not a creed or a conclusion. No religious institution, denomination, established theology, commentator, or later doctrinal tradition governs translation. No endorsement is claimed.
 
-## Current state — v0.15 working branch
+## Current state — v0.16 working branch
 - Complete Genesis source: 50 chapters, 1,533 verses, Westminster Leningrad Codex via Open Scriptures Hebrew Bible (OSHB).
 - Original source bytes and morphology preserved; Git blob and SHA-256 checks verified.
-- Genesis 1–45 (1,387 verses): preliminary English candidates, verse-level source anchors, and selected ambiguity records. No verse is human approved.
+- Genesis 1–50 (all 1,533 verses): preliminary English candidates, verse-level source anchors, and selected ambiguity records. No verse is human approved. This is full-book draft coverage, not a finished translation.
 - A SILO-inspired evidence-governance adapter implements an inspectable model → probe → repair → verify loop. It is a project-specific implementation, not a release of the SILO core.
 - 13 reproducible Genesis-wide lexical probes establish exact occurrence locators, not semantic conclusions.
 - Genesis seedbed method and first contextual dossier: [nephesh chayyah](docs/NEPHESH_CHAYYAH.md), all 43 Genesis lexical tokens and ten adjacent phrase candidates, with selected Greek reception evidence.
@@ -21,6 +21,7 @@ This is an inquiry, not a creed or a conclusion. No religious institution, denom
 - [Abraham’s test, offering, faith and resurrection](docs/ABRAHAM_TEST_OFFERING.md): Genesis 20–22 (76 drafts), 77 paired full tag vectors, 31 scoped model obligations and 11 edition phrase checks.
 - [Inheritance, death and covenant succession](docs/INHERITANCE_SUCCESSION.md): Genesis 23–25 (121 drafts), 110 paired full tag vectors, 32 scoped model obligations and 15 edition phrase checks; standalone Lean and Isabelle PASS ([CI](https://github.com/tiqensum/judean-christian-scriptures/actions/runs/52538131811)); full cumulative Lean and Isabelle PASS (658 Lean jobs, 97 regression files, 29,303 audited declarations; 30 Isabelle theories); translation approval remains separate.
 - [Covenant renewal, blessing, deception and Bethel](docs/COVENANT_RENEWAL.md): Genesis 26–28 (103 drafts), 121 paired tag vectors, 31 scoped obligations and 13 edition phrase checks. Both cumulative kernels passed on the authorized proof runtime (Lean 660 jobs, 98 regression files and 30,097 audited declarations; Isabelle 31 theories, quick_and_dirty=false).
+- [Genesis closing dossier](docs/GENESIS_CLOSURE.md): Genesis 46–50 (146 drafts), 207 paired source-tag vectors, 28 scoped paired model controls, 35 exact Greek phrase checks. Lean cumulative and release audit PASS (674 jobs, 105 regression files, 37,922 audited declarations); Isabelle focused module PASS (235 lemmas, quick_and_dirty=false), full cumulative replay status recorded in the matching archive. All 1,533 release decisions remain blocked. A whole-book review queue now tracks 17 priority lexical families (310 matched source tokens) and 380 explicit alternatives across 309 verses.
 - [Repentance, surety and reconciliation](docs/REPENTANCE_RECONCILIATION.md): Genesis 43–45 (96 drafts), 231 paired tag vectors, 28 scoped model obligations and 29 edition phrase checks. Lean cumulative PASS (672 jobs, 104 regressions, 36,882 declarations); Isabelle cumulative PASS (37 theories, 3,408 named lemma declarations); focused semantic model session also PASS.
 - [Foreknowledge, governance and accountability](docs/FOREKNOWLEDGE_GOVERNANCE.md): Genesis 40–42 (118 drafts), 241 paired tag vectors, 31 scoped model obligations and 28 edition phrase checks. Lean cumulative build (670 jobs, 103 regression files, 35,794 declarations) PASS; corrected Isabelle cumulative session PASS (36 theories, 3,149 named lemma declarations).
 - [Joseph, Judah, providence, evidence and accountable agency](docs/JOSEPH_JUDAH.md): Genesis 37–39 (89 drafts), 211 paired tag vectors, 38 scoped model obligations and 25 edition phrase checks. Both full cumulative kernels PASS (668 Lean build jobs / 102 regressions / 34,671 audited declarations; 35 Isabelle theories, quick_and_dirty=false). All 56 JCS tests PASS.
@@ -49,11 +50,15 @@ This is an inquiry, not a creed or a conclusion. No religious institution, denom
     python3 tools/israel_reconciliation_bridge.py
     python3 tools/covenant_identity_bridge.py
     python3 tools/joseph_judah_bridge.py
+    python3 tools/foreknowledge_governance_bridge.py
+    python3 tools/repentance_reconciliation_bridge.py
+    python3 tools/genesis_closure_bridge.py
+    python3 tools/genesis_review_queue.py
     python3 -m unittest discover -s tests -v
     python3 tools/jcs.py render
     python3 tools/jcs.py release-check
 
-The last command intentionally fails until human review and independent source/variant verification have been recorded. Open `genesis-pilot.html` in a browser for the forty-five-chapter draft and Hebrew word analyses.
+The last command intentionally fails until human review and independent source/variant verification have been recorded. Open `genesis-pilot.html` in a browser for the fifty-chapter draft and Hebrew word analyses.
 
 ## Repository workflow
 - `main`: governance, pinned sources, validated infrastructure and explicitly unapproved pilot checkpoints.

@@ -23,4 +23,4 @@ class TestElectionJusticeBridge(unittest.TestCase):
         self.assertIn('YHWH’s compassion',d['Gen.19.16'])
         self.assertIn('keeping my life alive',d['Gen.19.19'])
         self.assertIn('God remembered Abraham',d['Gen.19.29'])
-        self.assertEqual(len(jcs.release_errors(jcs.validate())),1387)
+        self.assertEqual(len(jcs.release_errors(jcs.validate())),1533)

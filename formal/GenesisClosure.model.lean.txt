@@ -1,0 +1,210 @@
+/-! Scoped closing-Genesis narrative models. Model inputs are explicit readings, not theological axioms. -/
+
+inductive Edition where | mt | swete | acts deriving DecidableEq
+def householdCount : Edition → Nat
+ | .mt => 70 | .swete => 75 | .acts => 75
+def accompanyingDescendants : Edition → Option Nat
+ | .mt => some 66 | .swete => some 66 | .acts => none
+def egyptBornCount : Edition → Option Nat
+ | .mt => some 2 | .swete => some 9 | .acts => none
+
+theorem different_household_counts_same_accompanying_descendant_count : householdCount .mt ≠ householdCount .swete ∧ accompanyingDescendants .mt = accompanyingDescendants .swete := by decide
+
+theorem acts_count_agrees_with_swete_not_mt : householdCount .acts = householdCount .swete ∧ householdCount .acts ≠ householdCount .mt := by decide
+
+theorem egypt_born_count_varies_by_edition : egyptBornCount .mt = some 2 ∧ egyptBornCount .swete = some 9 := by decide
+
+theorem acts_household_report_does_not_supply_subcount : accompanyingDescendants .acts = none ∧ egyptBornCount .acts = none := by decide
+
+inductive Holding where | goshen | machpelah | promisedCanaan deriving DecidableEq
+inductive HoldingGround where | pharaohGrant | humanPurchase | divinePromise deriving DecidableEq
+def holdingGround : Holding → HoldingGround
+ | .goshen => .pharaohGrant | .machpelah => .humanPurchase | .promisedCanaan => .divinePromise
+
+theorem egyptian_grant_is_not_promised_canaan_title : holdingGround .goshen ≠ holdingGround .promisedCanaan := by decide
+
+theorem burial_purchase_is_distinct_from_promised_canaan_title : holdingGround .machpelah ≠ holdingGround .promisedCanaan := by decide
+
+structure FamineFrame where
+  famineSevere : Bool
+  silverExhausted : Bool
+  cattleTransferred : Bool
+  landSold : Bool
+  unconstrainedConsent : Bool
+  universalPolicyEndorsement : Bool
+  deriving DecidableEq
+
+def famineA : FamineFrame := ⟨true,true,true,true,false,false⟩
+
+def famineB : FamineFrame := ⟨true,true,true,true,true,false⟩
+
+def famineC : FamineFrame := ⟨true,true,true,true,false,true⟩
+
+theorem survival_exchange_does_not_establish_unconstrained_consent : famineA.famineSevere = famineB.famineSevere ∧ famineA.silverExhausted = famineB.silverExhausted ∧ famineA.cattleTransferred = famineB.cattleTransferred ∧ famineA.landSold = famineB.landSold ∧ famineA.unconstrainedConsent ≠ famineB.unconstrainedConsent := by decide
+
+theorem narrated_famine_regime_does_not_establish_universal_endorsement : famineA.famineSevere = famineC.famineSevere ∧ famineA.silverExhausted = famineC.silverExhausted ∧ famineA.cattleTransferred = famineC.cattleTransferred ∧ famineA.landSold = famineC.landSold ∧ famineA.universalPolicyEndorsement ≠ famineC.universalPolicyEndorsement := by decide
+
+def royalParts : Nat := 1
+def householdParts : Nat := 4
+def harvestParts : Nat := 5
+inductive Estate where | ordinary | priestly deriving DecidableEq
+def saleToPharaoh : Estate → Bool
+ | .ordinary => true | .priestly => false
+
+theorem harvest_partition_retains_four_parts_for_seed_and_households : royalParts + householdParts = harvestParts ∧ royalParts < householdParts := by decide
+
+theorem priestly_estate_is_explicit_exception : saleToPharaoh .ordinary = true ∧ saleToPharaoh .priestly = false := by decide
+
+inductive Descendant where | reuben | joseph | judah | ephraim | manasseh deriving DecidableEq
+inductive Role where | birthFirstborn | birthrightHolder | rulingLine | givenPriority deriving DecidableEq
+def bears : Descendant → Role → Bool
+ | .reuben, .birthFirstborn => true
+ | .joseph, .birthrightHolder => true
+ | .judah, .rulingLine => true
+ | .ephraim, .givenPriority => true
+ | _, _ => false
+def josephSon : Descendant → Bool
+ | .ephraim | .manasseh => true | _ => false
+def jacobDeclaredSon : Descendant → Bool
+ | .ephraim | .manasseh => true | _ => false
+
+theorem birth_order_birthright_and_ruler_roles_distinct : bears .reuben .birthFirstborn = true ∧ bears .joseph .birthrightHolder = true ∧ bears .judah .rulingLine = true ∧ bears .judah .birthrightHolder = false := by decide
+
+theorem declared_jacob_status_coexists_with_joseph_parentage : josephSon .ephraim = true ∧ jacobDeclaredSon .ephraim = true ∧ josephSon .manasseh = true ∧ jacobDeclaredSon .manasseh = true := by decide
+
+structure PriorityFrame where
+  manassehFirstborn : Bool
+  ephraimPreferred : Bool
+  manassehBlessed : Bool
+  ephraimBlessed : Bool
+  jacobAware : Bool
+  deriving DecidableEq
+
+def priorityA : PriorityFrame := ⟨true,true,true,true,true⟩
+
+theorem younger_priority_coexists_with_older_blessing : priorityA.manassehFirstborn = true ∧ priorityA.ephraimPreferred = true ∧ priorityA.manassehBlessed = true ∧ priorityA.jacobAware = true := by decide
+
+structure MessengerFrame where
+  godShepherdedJacob : Bool
+  messengerRedeemedJacob : Bool
+  blessingInvoked : Bool
+  numericalIdentityEntailed : Bool
+  deriving DecidableEq
+
+def messengerA : MessengerFrame := ⟨true,true,true,false⟩
+
+def messengerB : MessengerFrame := ⟨true,true,true,true⟩
+
+theorem messenger_blessing_language_does_not_alone_settle_ontology : messengerA.godShepherdedJacob = messengerB.godShepherdedJacob ∧ messengerA.messengerRedeemedJacob = messengerB.messengerRedeemedJacob ∧ messengerA.blessingInvoked = messengerB.blessingInvoked ∧ messengerA.numericalIdentityEntailed ≠ messengerB.numericalIdentityEntailed := by decide
+
+inductive ShilohReading where | name | rightfulRecipient | tribute | place deriving DecidableEq
+def commonJudahTrajectory (_ : ShilohReading) : Bool := true
+
+
+theorem judah_trajectory_compatible_with_alternative_shiloh_readings : commonJudahTrajectory .name = commonJudahTrajectory .rightfulRecipient ∧ commonJudahTrajectory .name = commonJudahTrajectory .tribute ∧ commonJudahTrajectory .name = commonJudahTrajectory .place := by decide
+
+theorem judah_trajectory_not_unique_shiloh_reading : ShilohReading.name ≠ ShilohReading.tribute ∧ commonJudahTrajectory .name = commonJudahTrajectory .tribute := by decide
+
+structure ReceptionFrame where
+  judahRuleImagery : Bool
+  davidicPromise : Bool
+  lionRootReception : Bool
+  uniqueHebrewRenderingEstablished : Bool
+  deriving DecidableEq
+
+def receptA : ReceptionFrame := ⟨true,true,true,false⟩
+
+def receptB : ReceptionFrame := ⟨true,true,true,true⟩
+
+theorem later_lion_root_reception_not_unique_hebrew_word_resolution : receptA.judahRuleImagery = receptB.judahRuleImagery ∧ receptA.davidicPromise = receptB.davidicPromise ∧ receptA.lionRootReception = receptB.lionRootReception ∧ receptA.uniqueHebrewRenderingEstablished ≠ receptB.uniqueHebrewRenderingEstablished := by decide
+
+inductive JacobEvent where | descent | deathGathering | embalming | burial | familyReturnsEgypt deriving DecidableEq
+def jacobOrder : JacobEvent → Nat
+ | .descent => 0 | .deathGathering => 1 | .embalming => 2 | .burial => 3 | .familyReturnsEgypt => 4
+inductive JosephEvent where | oath | deathCoffin | bonesCarried | bonesBuried deriving DecidableEq
+def josephOrder : JosephEvent → Nat
+ | .oath => 0 | .deathCoffin => 1 | .bonesCarried => 2 | .bonesBuried => 3
+
+theorem gathering_at_death_precedes_embalming_and_burial : jacobOrder .deathGathering < jacobOrder .embalming ∧ jacobOrder .embalming < jacobOrder .burial := by decide
+
+theorem burial_journey_precedes_return_to_egypt : jacobOrder .burial < jacobOrder .familyReturnsEgypt := by decide
+
+theorem joseph_oath_death_transport_burial_order : josephOrder .oath < josephOrder .deathCoffin ∧ josephOrder .deathCoffin < josephOrder .bonesCarried ∧ josephOrder .bonesCarried < josephOrder .bonesBuried := by decide
+
+structure MortalityFrame where
+  deathGatheringReported : Bool
+  bodyBuriedLater : Bool
+  postmortemConsciousnessEntailed : Bool
+  resurrectionAlreadyOccurred : Bool
+  deriving DecidableEq
+
+def mortA : MortalityFrame := ⟨true,true,false,false⟩
+
+def mortB : MortalityFrame := ⟨true,true,true,false⟩
+
+def mortC : MortalityFrame := ⟨true,true,false,true⟩
+
+theorem gathered_to_people_not_alone_proof_of_conscious_survival : mortA.deathGatheringReported = mortB.deathGatheringReported ∧ mortA.bodyBuriedLater = mortB.bodyBuriedLater ∧ mortA.postmortemConsciousnessEntailed ≠ mortB.postmortemConsciousnessEntailed := by decide
+
+theorem burial_sequence_not_alone_proof_of_resurrection : mortA.deathGatheringReported = mortC.deathGatheringReported ∧ mortA.bodyBuriedLater = mortC.bodyBuriedLater ∧ mortA.resurrectionAlreadyOccurred ≠ mortC.resurrectionAlreadyOccurred := by decide
+
+structure ReturnFrame where
+  jacobBuriedCanaan : Bool
+  familyReturnedEgypt : Bool
+  collectiveReturnPromised : Bool
+  collectiveReturnCompletedAtBurial : Bool
+  deriving DecidableEq
+
+def returnA : ReturnFrame := ⟨true,true,true,false⟩
+
+theorem jacob_burial_not_final_collective_return : returnA.jacobBuriedCanaan = true ∧ returnA.familyReturnedEgypt = true ∧ returnA.collectiveReturnPromised = true ∧ returnA.collectiveReturnCompletedAtBurial = false := by decide
+
+structure ForgivenessFrame where
+  earlierHarmAcknowledged : Bool
+  brothersFearRevenge : Bool
+  fatherCommandReported : Bool
+  fatherCommandIndependentlyNarrated : Bool
+  deriving DecidableEq
+
+def forgiveA : ForgivenessFrame := ⟨true,true,true,false⟩
+
+def forgiveB : ForgivenessFrame := ⟨true,true,true,true⟩
+
+theorem reported_father_command_not_independent_attestation : forgiveA.earlierHarmAcknowledged = forgiveB.earlierHarmAcknowledged ∧ forgiveA.brothersFearRevenge = forgiveB.brothersFearRevenge ∧ forgiveA.fatherCommandReported = forgiveB.fatherCommandReported ∧ forgiveA.fatherCommandIndependentlyNarrated ≠ forgiveB.fatherCommandIndependentlyNarrated := by decide
+
+inductive Agent where | brothers | god deriving DecidableEq
+inductive Intent where | harm | goodPreservation deriving DecidableEq
+def intent : Agent → Intent
+ | .brothers => .harm | .god => .goodPreservation
+
+theorem same_history_different_moral_intents : intent .brothers = .harm ∧ intent .god = .goodPreservation ∧ intent .brothers ≠ intent .god := by decide
+
+structure AgencyFrame where
+  humanHarm : Bool
+  divineGoodIntention : Bool
+  livesPreserved : Bool
+  humanHarmMorallyApproved : Bool
+  allEventsPredetermined : Bool
+  deriving DecidableEq
+
+def agencyA : AgencyFrame := ⟨true,true,true,false,false⟩
+
+def agencyB : AgencyFrame := ⟨true,true,true,true,false⟩
+
+def agencyC : AgencyFrame := ⟨true,true,true,false,true⟩
+
+theorem good_outcome_not_moral_approval_of_human_harm : agencyA.humanHarm = agencyB.humanHarm ∧ agencyA.divineGoodIntention = agencyB.divineGoodIntention ∧ agencyA.livesPreserved = agencyB.livesPreserved ∧ agencyA.humanHarmMorallyApproved ≠ agencyB.humanHarmMorallyApproved := by decide
+
+theorem co_attributed_intentions_not_universal_determinism : agencyA.humanHarm = agencyC.humanHarm ∧ agencyA.divineGoodIntention = agencyC.divineGoodIntention ∧ agencyA.livesPreserved = agencyC.livesPreserved ∧ agencyA.allEventsPredetermined ≠ agencyC.allEventsPredetermined := by decide
+
+structure EndFrame where
+  josephDead : Bool
+  coffinInEgypt : Bool
+  oathOfBones : Bool
+  landReturnPromised : Bool
+  completedReturnByGenesisEnd : Bool
+  deriving DecidableEq
+
+def endA : EndFrame := ⟨true,true,true,true,false⟩
+
+theorem genesis_ends_with_unfulfilled_future_return_commitment : endA.josephDead = true ∧ endA.coffinInEgypt = true ∧ endA.oathOfBones = true ∧ endA.landReturnPromised = true ∧ endA.completedReturnByGenesisEnd = false := by decide

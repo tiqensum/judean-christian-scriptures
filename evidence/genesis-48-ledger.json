@@ -1,0 +1,1135 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "verse": "Gen.48.1",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "018i8",
+        "01aFQ",
+        "015yx",
+        "01YFg",
+        "01WG3",
+        "016ez",
+        "01yFU",
+        "01J66",
+        "01PJe",
+        "013hM",
+        "014w7",
+        "01xpA",
+        "01TPB",
+        "01jfb",
+        "01YVK",
+        "01cmm",
+        "01UEN",
+        "01XWq"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "9d94e5217b79718c70da46f4d22988052370c58be4543b17afa7da071cf069cd",
+      "candidate": "After these things someone said to Joseph, “Look, your father is ill.” He took his two sons with him, Manasseh and Ephraim.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Narrator distinct from unnamed reporter.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.48.2",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01kLc",
+        "01Z9C",
+        "01e2f",
+        "017J4",
+        "01cgF",
+        "01Yzz",
+        "011R6",
+        "01mj2",
+        "01QaQ",
+        "01g7M",
+        "016Zm",
+        "01bDk",
+        "015Gn"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "7ac03fa95e0fda66964069de7c005766fc96cf59535023d32ca58ebad1b0c5c8",
+      "candidate": "Jacob was told, “Look, your son Joseph has come to you.” Israel strengthened himself and sat upon the bed.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Jacob/Israel same referent; explicit bed in context.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.48.3",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01m4g",
+        "01186",
+        "01otQ",
+        "01n3t",
+        "01t5g",
+        "01ZJ2",
+        "01Fpi",
+        "01j4u",
+        "01UyK",
+        "01q2K",
+        "01XpM",
+        "01Azo",
+        "01tGS"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "199deafe88923bbb1c21117fd4604a001a8041ce24cf693f8fc6ccf268fd8710",
+      "candidate": "Jacob said to Joseph, “El Shaddai appeared to me at Luz in the land of Canaan and blessed me.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Retelling of 35:9–12, compare 28:13–15.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.48.4",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01NhS",
+        "01Hrq",
+        "01wPm",
+        "01NVU",
+        "01Qh1",
+        "011hz",
+        "01gP7",
+        "01Ctn",
+        "01LmT",
+        "01nkv",
+        "01k7k",
+        "01rVd",
+        "018jJ",
+        "01kPH",
+        "019XL",
+        "01eaN"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "c8411d60fac35e2e03a2721c307847ceebad2675ab2086e91dec9155c1260576",
+      "candidate": "He said to me, ‘Look, I will make you fruitful and multiply you; I will make of you an assembly of peoples, and I will give this land to your offspring after you as an enduring holding.’",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Ahuzzat olam; Canaan explicitly identified; Swete adds to you and your seed. No duration theory imported.",
+        "alternatives": [
+          "an everlasting possession"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.48.5",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01bvi",
+        "01G42",
+        "013Y4",
+        "013CC",
+        "01hTG",
+        "01YBn",
+        "01yRH",
+        "01iKS",
+        "01jhv",
+        "01Vf8",
+        "01jbN",
+        "015W5",
+        "01Xca",
+        "01NLM",
+        "0173S",
+        "01xYr",
+        "018mz",
+        "01uM8",
+        "01pxk"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "29cad1af4f3f12727eee82f345701d91731ce9f4a9fca0933401e5dded006188",
+      "candidate": "Now your two sons, born to you in Egypt before I came to you in Egypt, are mine; Ephraim and Manasseh shall be mine like Reuben and Simeon.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Status by declaration, not biological fatherhood; two named inheritance units.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.48.6",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01uDd",
+        "01p4J",
+        "01Dp7",
+        "01Bou",
+        "01EFJ",
+        "01XFj",
+        "01BHT",
+        "01rTy",
+        "01awP",
+        "019Xm",
+        "01mzE"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "284eb5c530f07647b18a0b3e5ce474eab8c48dc022a4c64a82b999ac2b86130b",
+      "candidate": "Your offspring whom you beget after them shall be yours; they shall be called by the name of their brothers in their inheritance.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Inheritance classification, not claim that additional children were actually born.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.48.7",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01n8H",
+        "01eUs",
+        "014ja",
+        "01kAq",
+        "01gef",
+        "01YSs",
+        "01bxT",
+        "01Yq7",
+        "017MU",
+        "01KHJ",
+        "015Y4",
+        "01RQG",
+        "01Td1",
+        "01MaH",
+        "018XA",
+        "01Hew",
+        "0197Z",
+        "01Kot",
+        "01ei9",
+        "01a5z",
+        "01jzN"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "0bd81b62b0c7be15a0391f69e8d43ae78f85bf9d390a8f6a3670aa38504be461",
+      "candidate": "As for me, when I came from Paddan, Rachel died upon me in the land of Canaan on the way, while there was still some distance to go to Ephrath; I buried her there on the road to Ephrath, that is Bethlehem.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Death and burial recalled from 35:19.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.48.8",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "0183R",
+        "01DFo",
+        "01MnX",
+        "01wsV",
+        "01p3v",
+        "01tem",
+        "01i7u",
+        "01NXA"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "e2b5e5af89229b6901541d5810491b6bb44fda25fabf39b04961d90fc82bc2f9",
+      "candidate": "Israel saw Joseph's sons and said, “Who are these?”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Sight weak v10; recognition question distinct from previous declaration.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.48.9",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01AUm",
+        "01GJa",
+        "01NzA",
+        "01s2d",
+        "01T7s",
+        "01197",
+        "01i4k",
+        "01QS2",
+        "01rG4",
+        "012mT",
+        "01GQc",
+        "01Nkq",
+        "01pyE",
+        "01fNd",
+        "01e1F",
+        "01C1a"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "71deb2ebca0530d576b45f49f5cfca51335d2d086f471c7f39066a806699f364",
+      "candidate": "Joseph said to his father, “They are my sons whom God has given me here.” He said, “Please bring them to me, that I may bless them.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Biological kinship affirmed alongside declared lineage.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.48.10",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01C9H",
+        "01mLc",
+        "01o9W",
+        "017JE",
+        "01u1X",
+        "01aN5",
+        "01yC3",
+        "0139g",
+        "01nBf",
+        "01vuM",
+        "01ViA",
+        "017yP",
+        "01uBE",
+        "017QQ"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "3222bf7278b2cfc5ff1572e851c275f92f87a1f37e4786ee815847b0a34618b3",
+      "candidate": "Israel's eyes were heavy from old age; he could not see. He brought them near to him, and he kissed them and embraced them.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Visual impairment should not be equated with ignorance of birth order.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.48.11",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01pUY",
+        "01Nk8",
+        "01mtj",
+        "01UbS",
+        "01pmt",
+        "01Ays",
+        "017HZ",
+        "019Wr",
+        "01xX1",
+        "01R4w",
+        "018dV",
+        "01Ejt",
+        "01vTG",
+        "01AZV",
+        "0139H"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "abefe5b8ca6fe4b545bbcac7d2e0fe8e7203a45aeccb416cc1db4fda1f055d03",
+      "candidate": "Israel said to Joseph, “I did not expect to see your face, and look, God has let me see your offspring also.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Expectation overturned by events.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.48.12",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01msa",
+        "01QUn",
+        "017SW",
+        "01hKf",
+        "01Hwh",
+        "01fAq",
+        "01B5F",
+        "01NKJ"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "a14221514ace6c189b8ebb067666232bd85565e972b02867b23ac641533caa2d",
+      "candidate": "Joseph brought them out from between his knees and bowed with his face to the ground.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Deference; pronoun referent in knees may need review.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.48.13",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01Aub",
+        "01Etw",
+        "01tGG",
+        "01PSX",
+        "01ymi",
+        "018YR",
+        "01tms",
+        "01X5m",
+        "015PK",
+        "01qYc",
+        "019Vw",
+        "01vcU",
+        "01NSo",
+        "01uCQ",
+        "01Tpu",
+        "01n5m"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "43c9c494bc8b50630237fbe0c44cf7ea4cfd96ea39469169e3b9c58128e7546d",
+      "candidate": "Joseph took them both, Ephraim in his right hand toward Israel's left, Manasseh in his left toward Israel's right, and brought them near to him.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Joseph positions firstborn toward Jacob's right.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.48.14",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "014YC",
+        "0176N",
+        "01UjN",
+        "01wS2",
+        "01f8i",
+        "0126H",
+        "017Vw",
+        "01cs2",
+        "01byx",
+        "01tcb",
+        "01cmE",
+        "013yr",
+        "01KFg",
+        "01QV4",
+        "01BKj",
+        "01dCy",
+        "011cg",
+        "01wDy",
+        "01H8V",
+        "01LyP",
+        "01PES"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "7356c7e3e56b1c75fea663ca355b38d238df1a0cc3aa35d2c157c2dd1c8baae5",
+      "candidate": "Israel stretched out his right hand and put it on Ephraim's head, though he was younger, and his left hand on Manasseh's head, directing his hands deliberately, for Manasseh was the firstborn.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Sikkel hands wisely/crossed; deliberate priority confirmed v19. Swete crossed hands.",
+        "alternatives": [
+          "crossing his hands"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.48.15",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01BV9",
+        "01KCW",
+        "01sNk",
+        "01kfd",
+        "01agJ",
+        "01qbG",
+        "01Md2",
+        "016v5",
+        "01Bhc",
+        "01bL7",
+        "01EhQ",
+        "012NS",
+        "01aeM",
+        "01mnY",
+        "01ufc",
+        "015Hu",
+        "01STa",
+        "01VAU"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "cd7b0d277026cd461a752525d218eb4ea025d79e586423509337a6b2abbb0686",
+      "candidate": "He blessed Joseph and said, “The God before whom my fathers Abraham and Isaac walked, the God who has shepherded me from my beginning to this day,",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Shepherd metaphor; blessing Joseph through sons.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.48.16",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01owG",
+        "01HHi",
+        "01ppv",
+        "01k8V",
+        "01dWq",
+        "016gu",
+        "01kHP",
+        "01VJh",
+        "01YXQ",
+        "01Cdy",
+        "01LCq",
+        "01cda",
+        "01BL1",
+        "01onT",
+        "01MRN",
+        "01U8G",
+        "01NjA",
+        "01yWG",
+        "01TAB"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "78af989cbefdf2ea514b2dbac2e199a9e7097c6cd5d887b6e9faa2e8046006ed",
+      "candidate": "the messenger who has redeemed me from all harm, may he bless these young men; may my name and the name of my fathers Abraham and Isaac be called upon them, and may they increase abundantly in the midst of the land.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Malakh goel deliverer; relationship among preceding divine clauses and messenger remains open; singular blessing does not alone settle ontology. Dagah rare multiply.",
+        "alternatives": [
+          "the angel who has delivered me from all evil"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.48.17",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01TEv",
+        "01VbA",
+        "01XvA",
+        "016wV",
+        "01M3D",
+        "01pCv",
+        "01Wv7",
+        "01fnt",
+        "01MLs",
+        "01w2o",
+        "01sWU",
+        "01CWE",
+        "01UCk",
+        "01BAs",
+        "01QMj",
+        "01Q9Q",
+        "01Cgr",
+        "01z6B",
+        "016t1",
+        "01aVs",
+        "01grR",
+        "01GUr",
+        "017YJ"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "1c2a770b822f73af4ef1fe6287eaa35d941469a508af14c51c054db57c8d0a90",
+      "candidate": "Joseph saw that his father had set his right hand on Ephraim's head, and it displeased him; he grasped his father's hand to remove it from Ephraim's head to Manasseh's head.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Joseph attempts correction.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.48.18",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "019Jg",
+        "01i51",
+        "01ETP",
+        "011No",
+        "01W2L",
+        "01baA",
+        "01sPn",
+        "01UJA",
+        "01EXZ",
+        "01VjU",
+        "01ndz",
+        "01FTX",
+        "018HC",
+        "01FwH"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "9b2bc6ea7345237497e8e5f67ca299062caece87a53fdfba2ec97385e44f8bbf",
+      "candidate": "Joseph said to his father, “Not so, my father; for this is the firstborn. Put your right hand upon his head.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Firstborn status factual; precedence disputed.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.48.19",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01vtH",
+        "01cPy",
+        "01jCc",
+        "01L2a",
+        "01gtj",
+        "01b9u",
+        "01S75",
+        "01dBB",
+        "01Qhq",
+        "01BqL",
+        "01CjF",
+        "01a3Y",
+        "01gZh",
+        "01Rnd",
+        "01aTM",
+        "01Zep",
+        "01HsG",
+        "01pdr",
+        "01LrP",
+        "01CPm",
+        "01vRd",
+        "01Qur"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "75cd0cad42ee73542a3c414394e510e35ed26853002563b35ff16f39ad1ad863",
+      "candidate": "His father refused and said, “I know, my son, I know. He too shall become a people, and he too shall become great; nevertheless his younger brother shall become greater than he, and his offspring shall become a fullness of nations.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Melo haggoyim fullness/multitude of nations; both blessed; younger prominence not erasure of older.",
+        "alternatives": [
+          "a multitude of nations"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.48.20",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "014ta",
+        "01KT6",
+        "01iVL",
+        "01aPj",
+        "01iBu",
+        "01UXc",
+        "01M2h",
+        "01mik",
+        "01sX2",
+        "01oNx",
+        "012oB",
+        "01b2n",
+        "01AAr",
+        "012Sa",
+        "01na8",
+        "01PJQ",
+        "01Lhi"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "9dd2160bd2f466c47126b12bd57a3bea1a767a56214a7ee2e8754fee44f59fe8",
+      "candidate": "He blessed them that day, saying, “By you Israel shall bless, saying, ‘May God make you like Ephraim and Manasseh.’” He placed Ephraim before Manasseh.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Priority and shared blessing.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.48.21",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01hxa",
+        "01cTC",
+        "01fL8",
+        "01CBk",
+        "01fPj",
+        "01Fbx",
+        "01MiX",
+        "01292",
+        "019Zt",
+        "01byN",
+        "018Ar",
+        "0191T",
+        "01P7K",
+        "01mRf",
+        "01qEo"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "3ccfa49a7367328147e4f86ff7095e32514b7c11f558ccedba61e0f600af8566",
+      "candidate": "Israel said to Joseph, “Look, I am dying, but God will be with you and return you to the land of your fathers.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Collective plural you; mortal speaker's death not termination of promise.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.48.22",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01vyR",
+        "018SH",
+        "01MtY",
+        "01Eua",
+        "017H3",
+        "01XUp",
+        "01M2D",
+        "01Skt",
+        "01ZxA",
+        "01qPf",
+        "011Ha",
+        "01k6v",
+        "01pZ6"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "ea42690ded3653c728726c0d6a391f5d8bf785b42f559e2e83c39f506c2070d4",
+      "candidate": "I have given you one portion above your brothers, which I took from the hand of the Amorite with my sword and my bow.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Shekhem shoulder/portion or place Shechem, Swete proper place. Acquisition account unresolved alongside Gen 33:19; do not invent event.",
+        "alternatives": [
+          "I have given you Shechem, one more than your brothers"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    }
+  ]
+}

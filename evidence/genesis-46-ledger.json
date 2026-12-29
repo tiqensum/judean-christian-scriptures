@@ -1,0 +1,1611 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "verse": "Gen.46.1",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "017YG",
+        "01ftV",
+        "01RZH",
+        "018HT",
+        "01J2t",
+        "01GDk",
+        "012CG",
+        "01NxB",
+        "01pFm",
+        "01WGQ",
+        "01Mev",
+        "01yxY",
+        "014Pm"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "ee6eb2dcafaebd6c998252e81e44efccc796afafdc7275d62afe279fbb5e4c24",
+      "candidate": "Israel journeyed with all that he had, came to Beersheba, and offered sacrifices to the God of his father Isaac.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Beersheba links 26:23–25; worship before descent.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.46.2",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01kfc",
+        "01SeK",
+        "013wP",
+        "01vP4",
+        "01MqZ",
+        "01WNB",
+        "01jWw",
+        "01WYh",
+        "01oV9",
+        "01zd5"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "171932ac94e931ca04ef6916052fec62ce3af4f814e2b925457782e88e865991",
+      "candidate": "God spoke to Israel in visions of the night and said, “Jacob, Jacob!” He said, “Here I am.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Same person named Israel and Jacob; hinneni response.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.46.3",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01cRk",
+        "01Xm8",
+        "01Bbw",
+        "014YV",
+        "01GNf",
+        "011xG",
+        "01R6a",
+        "01peC",
+        "01VvD",
+        "01ddZ",
+        "01YRu",
+        "012M4",
+        "01Cm5",
+        "01nvC"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "860384a7fd08abe7ac6f406169ba455eadd044f01da3b99c69cbcb27f151e535",
+      "candidate": "He said, “I am El, the God of your father. Do not fear to go down to Egypt, for there I will make you into a great nation.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Nation formation in Egypt; not a replacement of the land promise.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.46.4",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "013nb",
+        "01qPh",
+        "015zr",
+        "01mhS",
+        "01rgb",
+        "01DP1",
+        "01fkq",
+        "01iLY",
+        "01i8j",
+        "014Tb",
+        "01kVL",
+        "01ns9",
+        "01vZF"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "1a4c76ac8adf513c3410cd176ac6b8407f640e7d718de987f1cb5b9148dbffa6",
+      "candidate": "I myself will go down with you to Egypt, and I myself will surely bring you up again; Joseph will put his hand upon your eyes.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Emphatic bring up; Swete bring up to the end. Jacob's burial 50:13 and collective return promised 48:21,50:24 are distinct trajectories; no automatic resurrection inference.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.46.5",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "014Nr",
+        "01tFs",
+        "01Buc",
+        "01WZH",
+        "01qxy",
+        "014Dk",
+        "01Tck",
+        "011os",
+        "01NyC",
+        "01B5W",
+        "01sme",
+        "01jzK",
+        "014C7",
+        "01pUt",
+        "0151s",
+        "01Q1L",
+        "01KiC",
+        "01qG7",
+        "01zaA",
+        "01yqc"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "6f5728ddacbd03d729a36447ec844ea6a34709856be81e86eb821d7c2bfc08f3",
+      "candidate": "Jacob arose from Beersheba. The sons of Israel carried Jacob their father, their little ones and their wives in the wagons Pharaoh had sent to carry him.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Practical provision 45:19–21.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.46.6",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01fsb",
+        "018sB",
+        "01Khg",
+        "01K9Z",
+        "01fX4",
+        "0169T",
+        "01rBw",
+        "01sMY",
+        "01miJ",
+        "01ozk",
+        "01quJ",
+        "01Z2N",
+        "01A3y",
+        "01siH",
+        "019fv"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "c6ab4411d423d2fb7341341a18f53f86ec017db2b21f7477b0d38c20b6c9ab90",
+      "candidate": "They took their livestock and the possessions they had acquired in Canaan, and came to Egypt, Jacob and all his offspring with him.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Zeraʿ collective offspring.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.46.7",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01CX8",
+        "01fai",
+        "01nCV",
+        "01zPX",
+        "01Sen",
+        "01R58",
+        "01Meg",
+        "01DiV",
+        "01uDZ",
+        "01BvZ",
+        "01mkw",
+        "01c2i"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "a9c9601f8297153af062a5b36c3c030979f7227ea0bb660b89481bec80baf4d6",
+      "candidate": "His sons and his sons' sons with him, his daughters and his sons' daughters, all his offspring he brought with him to Egypt.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Household scope includes women and descendants.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.46.8",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01Z5L",
+        "01bWA",
+        "01snw",
+        "01spL",
+        "01NDN",
+        "019gg",
+        "01M3t",
+        "01Ydf",
+        "01RUD",
+        "01pwu",
+        "01HQ6"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "054b46c830453c27e7f70debfd0dbfac26c10d624e6dbcf29508eaf1491a5668",
+      "candidate": "These are the names of the sons of Israel who came to Egypt, Jacob and his sons: Jacob's firstborn, Reuben.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Genealogical heading, not necessarily a list of everyone physically crossing.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.46.9",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01ahX",
+        "01Bvo",
+        "01Zu2",
+        "01fSH",
+        "01PLB",
+        "01K6w"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "24f71bf4cd52fe2ceb7efd2a8a67b02cb7bbe6ac7d368a970eb9cc9f563f93db",
+      "candidate": "The sons of Reuben: Hanoch, Pallu, Hezron and Carmi.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Name forms retained.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.46.10",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "0121j",
+        "01KYH",
+        "012N8",
+        "01dKc",
+        "01soZ",
+        "01sYS",
+        "01WPy",
+        "01yNj",
+        "01oj2",
+        "01iwj"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "e9aba5770a40214d903ee5b2bf525d81dd4299dcbe5ff1fc364262cccf780cfc",
+      "candidate": "The sons of Simeon: Jemuel, Jamin, Ohad, Jachin, Zohar and Shaul, son of the Canaanite woman.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Maternal identity explicit; no ethnic exclusion inferred.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.46.11",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "013y3",
+        "01AXg",
+        "018mo",
+        "01ptz",
+        "01rkP"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "e84cb3e4f7f640a2a8e6967d884380fe4bc78c7f418dafd2dbd990be4875d196",
+      "candidate": "The sons of Levi: Gershon, Kohath and Merari.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Compare Exod 6:16.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.46.12",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01Zf5",
+        "01bL6",
+        "01oTn",
+        "01cCc",
+        "01GzT",
+        "01SLe",
+        "018iw",
+        "01LT1",
+        "01wzo",
+        "01h5x",
+        "01L2y",
+        "01hEt",
+        "01oSq",
+        "01trM",
+        "01ixa",
+        "01aCu",
+        "01VRk"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "7d7ff690ef9867d6d2b497cba26ad19865b8cc239c7cd513e50c55583b27fe08",
+      "candidate": "The sons of Judah: Er, Onan, Shelah, Perez and Zerah; Er and Onan died in the land of Canaan. The sons of Perez were Hezron and Hamul.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Deceased named in genealogy, not counted as migrants; compare 38:7,10.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.46.13",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01JH3",
+        "01deh",
+        "016xk",
+        "01Vek",
+        "01c2w",
+        "01wyr"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "4127f7a4d566c0684b803d2ae137dfb1faecc9f5c28aaca92cd8df359a16bf97",
+      "candidate": "The sons of Issachar: Tola, Puvah, Yob and Shimron.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Retain Yob; compare other name forms.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.46.14",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01WBH",
+        "01ubB",
+        "01WtW",
+        "01ZHp",
+        "01zQz"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "a5b9fa773b727fc24ca0802bc22fcd839a07c6531a193b241d29633889ce8a64",
+      "candidate": "The sons of Zebulun: Sered, Elon and Jahleel.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Genealogical list.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.46.15",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01QZZ",
+        "01Tj6",
+        "01Fup",
+        "01eSj",
+        "01huN",
+        "01enL",
+        "01UtZ",
+        "01p6d",
+        "01yCw",
+        "01dxH",
+        "01Hgh",
+        "01nvD",
+        "017oH",
+        "01QwG",
+        "01rQ8",
+        "01oPQ",
+        "01sz4"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "988ca2c113f89e67d278bb7ecfabb6bfa6eee7bdea3f54a4e9a303478a95e4ef",
+      "candidate": "These are the sons of Leah, whom she bore to Jacob in Paddan-aram, and Dinah his daughter. All the persons, his sons and daughters, were thirty-three.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Nephesh counts persons; inclusion conventions need review, especially Jacob and deceased sons.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.46.16",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01gcf",
+        "01TgK",
+        "01Lge",
+        "01tPh",
+        "01iQQ",
+        "01ZgT",
+        "01zGq",
+        "01Ezv",
+        "0115J"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "d7c3b47a0a70ce8ae20ca6b96926f382cad962315ca9999f1d891dcffac5d646",
+      "candidate": "The sons of Gad: Ziphion, Haggi, Shuni, Ezbon, Eri, Arodi and Areli.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Name forms provisional.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.46.17",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01ehs",
+        "01YwU",
+        "01Gq1",
+        "01Jdj",
+        "01F54",
+        "01tLE",
+        "01Umv",
+        "01oAH",
+        "01dcU",
+        "01i43",
+        "01bVt",
+        "01ogv"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "48d104e0cdee39a501de248b3ede6e2b68863bc6fbea972cd6a7fce5270af935",
+      "candidate": "The sons of Asher: Imnah, Ishvah, Ishvi and Beriah, and Serah their sister. The sons of Beriah: Heber and Malchiel.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Serah explicitly included.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.46.18",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01LA5",
+        "01opE",
+        "015TY",
+        "01dKg",
+        "01efg",
+        "01EGw",
+        "01Hqh",
+        "01tGr",
+        "01jC1",
+        "01Knz",
+        "01xAo",
+        "01NcG",
+        "01q9U",
+        "01oBf",
+        "01M2U"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "964b5f4dd10ac7b48c2f3716c062ac1b73fac8847cb81cd76842ba3a1ad50846",
+      "candidate": "These are the sons of Zilpah, whom Laban gave to Leah his daughter; she bore these to Jacob, sixteen persons.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Nephesh enumeration.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.46.19",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01GC6",
+        "01xV3",
+        "01BJo",
+        "018Kb",
+        "01FNs",
+        "01zHJ"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "c568195b2e3dfa26c5f56f3adc88cc71ca252e58283ee52d86ee94fc97e463a5",
+      "candidate": "The sons of Rachel, Jacob's wife: Joseph and Benjamin.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Two maternal sons.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.46.20",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01TQ7",
+        "01ZJT",
+        "01twG",
+        "01W1S",
+        "01gaq",
+        "01Bcu",
+        "01K9t",
+        "01Fjr",
+        "01N6B",
+        "017cJ",
+        "016s7",
+        "01q9v",
+        "01Hkq",
+        "01JbD",
+        "01xco",
+        "016LG",
+        "01MLT"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "244dbaf9c990a71c07019104c43cec538a91e792e680f5be61fe9d279a67a172",
+      "candidate": "To Joseph in the land of Egypt were born Manasseh and Ephraim, whom Asenath daughter of Potiphera, priest of On, bore to him.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Swete adds descendants of Manasseh and Ephraim; preserve edition divergence.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.46.21",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01scV",
+        "01beD",
+        "01g8e",
+        "01ey1",
+        "01xPU",
+        "01N4D",
+        "01z7y",
+        "01CYb",
+        "01T9B",
+        "01uFo",
+        "01Jf8",
+        "014cV"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "a0c0a98a2447f987956c04748937bc1de5497436eb6bb760268fa08f56515e5e",
+      "candidate": "The sons of Benjamin: Bela, Becher, Ashbel, Gera, Naaman, Ehi, Rosh, Muppim, Huppim and Ard.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Swete distributes descendants across generations differently; do not flatten kinship.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.46.22",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01aiL",
+        "013Ek",
+        "01h7B",
+        "01Chf",
+        "01Mo8",
+        "01Ysw",
+        "01aoa",
+        "01fzF",
+        "0134T",
+        "014mc"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "22d892feebab090079176d81a159a858fc41a61a547d42909ea0c33a5a424618",
+      "candidate": "These are the sons of Rachel born to Jacob, fourteen persons in all.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Swete eighteen; numerical difference retained.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.46.23",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01FtL",
+        "01puV",
+        "01UFE"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "4bfeb2ea5c051c83022d20b9800afba6e2f6d02715b564c037919d90a4369389",
+      "candidate": "The sons of Dan: Hushim.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Plural heading, one named descendant.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.46.24",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01Shg",
+        "01SDW",
+        "016JY",
+        "017z2",
+        "01oLj",
+        "01cLh"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "990a3f2fa9f9ba189fd35b631c4069840ddaeda91be80c341d19d044f58a502e",
+      "candidate": "The sons of Naphtali: Jahzeel, Guni, Jezer and Shillem.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Name forms provisional.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.46.25",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01zKY",
+        "01LCU",
+        "01BMs",
+        "01eZZ",
+        "01hA9",
+        "016MP",
+        "01CKb",
+        "01xz9",
+        "011vc",
+        "01KYQ",
+        "01JPw",
+        "01rzF",
+        "01qck",
+        "01VSB",
+        "013BM"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "8fb3505c9e73841327f6f8dd07ed539bde1b008f7bc771fcef37c1c9f1969ac8",
+      "candidate": "These are the sons of Bilhah, whom Laban gave to Rachel his daughter; she bore these to Jacob, seven persons in all.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Nephesh as enumerable living persons.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.46.26",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "019oa",
+        "01Hdc",
+        "01Re7",
+        "01Lsy",
+        "01rh8",
+        "01G9Q",
+        "01WNM",
+        "01MLk",
+        "01rXS",
+        "01N4W",
+        "01LMr",
+        "01wXD",
+        "01KnM",
+        "01EPy",
+        "01vfk"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "d7af0c61845b4d2f5e768b9c1facfa2adedd0aa1d9a5c5122494bbf9aca78bf5",
+      "candidate": "All the persons coming with Jacob to Egypt, those who came from his loins, apart from the wives of Jacob's sons, were sixty-six persons in all.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Explicit descendant and wife-exclusion scope; Swete also sixty-six.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.46.27",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01aFn",
+        "01yzF",
+        "01UDj",
+        "01pWB",
+        "01FHX",
+        "01VSh",
+        "01cBJ",
+        "01rmn",
+        "01kmV",
+        "011NJ",
+        "01vpf",
+        "01TuH",
+        "01HR6",
+        "01bbD",
+        "01jL3"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "92b77edda29d4447a47c93349c4e60578290fd9748b94ec59ee89a46d5145d98",
+      "candidate": "The sons of Joseph born to him in Egypt were two persons. All the persons of Jacob's household who came to Egypt were seventy.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "MT two/seventy, Swete nine/seventy-five. Acts 7:14 seventy-five. Preserve distinct counts and scopes; not a harmonized number.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.46.28",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01G2g",
+        "01CCf",
+        "01y6Q",
+        "01a4z",
+        "01csB",
+        "01yCu",
+        "01Ykc",
+        "01V5w",
+        "01pAe",
+        "01aMG",
+        "01PYn",
+        "01A4m"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "52f8c10f5a3bdcf2257694631b8b40f8cf3a6013f6f96815d23552030f25da06",
+      "candidate": "He sent Judah ahead of him to Joseph to direct the way before him to Goshen; they came to the land of Goshen.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Lehorot instruct/show/direct; function uncertain.",
+        "alternatives": [
+          "to give directions before him to Goshen"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.46.29",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01Fpm",
+        "01BbQ",
+        "019DY",
+        "01tR4",
+        "016DB",
+        "018hu",
+        "01WzJ",
+        "01fHc",
+        "01YBq",
+        "01hJc",
+        "01n9f",
+        "01sh4",
+        "01e1X",
+        "01xX6",
+        "01teg",
+        "013ZK",
+        "01TLr"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "f7c8068d81630d785b227934d465eded079c9d4e238e6a6a8ce4fa1d5d821dbb",
+      "candidate": "Joseph harnessed his chariot and went up to meet Israel his father in Goshen. He appeared to him, fell upon his neck, and wept on his neck a long time.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Actual reunion follows earlier reported identity.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.46.30",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "012AU",
+        "01ckB",
+        "01cgp",
+        "01bx7",
+        "01Wxn",
+        "01RPF",
+        "015WJ",
+        "01Uvz",
+        "01zLN",
+        "01ssh",
+        "01mrD",
+        "018C7",
+        "01UJk"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "8de1e34a3aae80253b8376c4ad2edb7b2aaed2ef087befe6bc4934332adb4415",
+      "candidate": "Israel said to Joseph, “Now let me die, after I have seen your face, because you are still alive.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Readiness to die, not immediate death; 47:28 seventeen years.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.46.31",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01Rwu",
+        "01P8V",
+        "01c8i",
+        "01iNF",
+        "01F7x",
+        "01EaK",
+        "0125m",
+        "01r68",
+        "019Cd",
+        "01jBE",
+        "01Afi",
+        "01GBp",
+        "01Zy6",
+        "01L6K",
+        "01vBe",
+        "01X8u",
+        "01jPM",
+        "01Vfc",
+        "01hLT",
+        "01NDt"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "37534414f9e2a9dbcf608d22aa5b9677ec95a646e59d61fe0b51f558760819a2",
+      "candidate": "Joseph said to his brothers and his father's household, “I will go up and tell Pharaoh, and say to him, ‘My brothers and my father's household who were in Canaan have come to me.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Intended report.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.46.32",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "013Zq",
+        "01Fok",
+        "01fmJ",
+        "01fsM",
+        "01DLa",
+        "01gvn",
+        "01duu",
+        "01B28",
+        "01cbu",
+        "01uR6",
+        "01FCs",
+        "01kkT",
+        "01qyD"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "32ede25b5b6c4f061a9fa14a5d04537c920e268e20bb66421002240975c0d64f",
+      "candidate": "The men are shepherds of sheep, for they have been livestock men; they have brought their sheep, cattle and all that they have.’",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Occupation is declared, not concealed.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.46.33",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01YVs",
+        "01qmc",
+        "01rHY",
+        "01rM1",
+        "01qtH",
+        "01GWr",
+        "01dP5",
+        "01xae"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "847100ed94ecaa1c0d55a4b10bafd659c7224888edf36350937e04469a8d4bd2",
+      "candidate": "When Pharaoh calls you and says, ‘What is your occupation?’",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Conditional anticipated dialogue.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.46.34",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01bzm",
+        "01T6S",
+        "01pKz",
+        "014KE",
+        "01N7j",
+        "019qd",
+        "01pzF",
+        "01wHf",
+        "01vYm",
+        "01KeN",
+        "01ATP",
+        "01f4R",
+        "01mcW",
+        "01kso",
+        "01Rko",
+        "01obi",
+        "01WcN",
+        "01Vvf",
+        "01bXc",
+        "01LBc",
+        "01BUk",
+        "01rWi"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "2f4a5b9597eb32cbcd185cc8324a54e21898375e2dc3b87cf1b27e7db1251cca",
+      "candidate": "you shall say, ‘Your servants have been livestock men from our youth until now, both we and our fathers,’ so that you may dwell in the land of Goshen; for every shepherd of sheep is an abhorrence to Egypt.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Egyptian cultural evaluation, not divine universal prohibition.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    }
+  ]
+}

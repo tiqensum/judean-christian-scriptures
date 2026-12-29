@@ -1,0 +1,1548 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "verse": "Gen.49.1",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01YiL",
+        "01m1m",
+        "01gz8",
+        "018Xm",
+        "014M9",
+        "01M2e",
+        "01Cdc",
+        "01KBh",
+        "012qT",
+        "01bnd",
+        "01vXu",
+        "01Wn3",
+        "01K4p",
+        "01AgF"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "bc821d59aedb50b7c3ac8aeb0ec8d6c033426f1d4430bf18d2821d66dc7f7215",
+      "candidate": "Jacob called his sons and said, “Gather yourselves, that I may tell you what will happen to you in the latter days.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Acharit hayyamim later days; horizon not fixed by phrase alone.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.49.2",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01Zuu",
+        "01z1Y",
+        "01bcr",
+        "01eGE",
+        "01sjy",
+        "01jvv",
+        "016cj",
+        "01dRP"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "343237c85d7fa20f553bd5f403142ffeda41958ecbcb9f93aa83edeb194d7f10",
+      "candidate": "Assemble and hear, sons of Jacob; listen to Israel your father.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Parallel name identities.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.49.3",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01JY6",
+        "019jh",
+        "01BnS",
+        "01rBf",
+        "01kJ1",
+        "011M4",
+        "01dy7",
+        "016Lt",
+        "01c2L",
+        "01A7o"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "1e67bc0801fff20abf80344c676c3d4bda87ce312a4e705d1e6acdc0bc1caaa4",
+      "candidate": "Reuben, you are my firstborn, my strength and the beginning of my vigor, preeminent in dignity and preeminent in power.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Birthright distinction, compare Deut 21:17.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.49.4",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01Qxb",
+        "01Lco",
+        "01rvN",
+        "01VeQ",
+        "01eKi",
+        "01QP7",
+        "01pF7",
+        "012Hi",
+        "01e1r",
+        "01vbq",
+        "01QSe",
+        "01vns"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "69f227e9d422a93dbdfbe15f53e3b199ad3e564c72e5183e11125ed8014345b7",
+      "candidate": "Unstable as water, you shall not have preeminence, for you went up to your father's beds; then you defiled my couch—he went up!",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Pachaz recklessness/turbulence; 35:22 grounds rebuke.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.49.5",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01KXZ",
+        "01p6n",
+        "014nj",
+        "01BBy",
+        "01Qy9",
+        "01Cd1"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "649faf126791d7d7802f029e3d8e54d5bfa9e3bfa59dce20bd871f6fdcc953ee",
+      "candidate": "Simeon and Levi are brothers; instruments of violence are their weapons.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Mekherotehem uncertain noun; Swete distinct reading. Compare 34.",
+        "alternatives": [
+          "instruments of violence are their implements"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.49.6",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01qPQ",
+        "01DoX",
+        "01pNF",
+        "012Dh",
+        "01WBS",
+        "01tRx",
+        "01Uea",
+        "01VwZ",
+        "01Kpu",
+        "01Dz8",
+        "011XK",
+        "01YmM",
+        "01sS5",
+        "01ooH",
+        "01WoU"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "986a99d596f12d3014010ca63f33db198cd6f9e79a9c056feea61e314682920c",
+      "candidate": "Let my person not enter into their council; let my honor not be united with their assembly, for in their anger they killed a man, and in their self-will they hamstrung an ox.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Nephesh and kavod parallel personal dissociation; poetic singulars; Swete wall reading.",
+        "alternatives": [
+          "Let my soul not enter into their council"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.49.7",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01HX1",
+        "01hTq",
+        "01LDZ",
+        "01BnN",
+        "01imm",
+        "01Axy",
+        "01VsA",
+        "01yPh",
+        "01A8k",
+        "0146R",
+        "01Jcm"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "8b1e4d5fd8650c0e1d39bda39c06f316eb1f9459ea61165773fe0319b2c141a0",
+      "candidate": "Cursed be their anger, for it is fierce, and their wrath, for it is cruel! I will divide them in Jacob and scatter them in Israel.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Anger explicitly cursed, not necessarily perpetual curse of every descendant.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.49.8",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01gS5",
+        "01zcc",
+        "01fDY",
+        "01QzE",
+        "01425",
+        "01bLh",
+        "01wAb",
+        "01xuL",
+        "01Pdb",
+        "01wvA",
+        "019cJ"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "4baca01745efae1f4d8a645e03194728a8a168913780a7f29e4855f541935577",
+      "candidate": "Judah, you—your brothers shall praise you; your hand shall be on the neck of your enemies; your father's sons shall bow before you.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Yehudah/yodukha wordplay; royal/dominion trajectory, no identification of individual yet.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.49.9",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01Tum",
+        "01JUs",
+        "01VCf",
+        "015B5",
+        "017M5",
+        "01zT5",
+        "01nXF",
+        "01LH1",
+        "014tT",
+        "01EJj",
+        "01JQq",
+        "01fTp"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "a480740cab159984bc45883aedcba82f0c2b5e602a3dd782c55dcb68ebb07b87",
+      "candidate": "Judah is a lion's cub; from prey, my son, you have gone up. He crouched, lay down like a lion, like a lioness—who will raise him?",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Lion imagery; Gen 49 and Rev 5:5 reception distinct from literal animal identity.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.49.10",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01TNL",
+        "01Gzy",
+        "01ZcT",
+        "01drx",
+        "01b97",
+        "01pff",
+        "01em9",
+        "01imD",
+        "01c1e",
+        "01Vo9",
+        "01qXR",
+        "01N5Q",
+        "01ym1",
+        "01uEd"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "e2448a064e1ea846cba4ed5ba87fc7d85c330879199156875ca0191a217a9295",
+      "candidate": "The scepter shall not depart from Judah, nor the ruler's staff from between his feet, until Shiloh comes; to him shall be the obedience of peoples.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Shiloh ketiv/reading, syntax and referent unresolved. Swete 'until the things reserved for him come' and 'expectation of nations'; link Davidic/Messianic trajectory as hypothesis, not translation axiom.",
+        "alternatives": [
+          "until he comes to whom it belongs",
+          "until tribute comes to him",
+          "until he comes to Shiloh"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.49.11",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01T8f",
+        "01eo1",
+        "017zp",
+        "016wH",
+        "01RJX",
+        "01BGh",
+        "018qj",
+        "01Ep9",
+        "011xm",
+        "01hdA",
+        "01AMs",
+        "0186h"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "662af09940822cccc185efb6b3123f0ceea69cf18f79e8a2a0946fe1c493fb69",
+      "candidate": "Binding his donkey to the vine, and his she-donkey's colt to the choice vine, he washes his garment in wine, his robe in the blood of grapes.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Poetic abundance imagery; no automatic blood-sacrifice reading.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.49.12",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01cxW",
+        "011nc",
+        "01pqK",
+        "01Trg",
+        "01Edf",
+        "01y65"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "19adb01ec651e885d4d4e290b93717286ab84b96716487716345351a3c6f909c",
+      "candidate": "His eyes are dark from wine, and his teeth white from milk.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Chakhlili rare; comparison/from ambiguous.",
+        "alternatives": [
+          "His eyes are darker than wine, his teeth whiter than milk."
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.49.13",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01k61",
+        "01Rhv",
+        "01j83",
+        "01NVT",
+        "01cRp",
+        "011dc",
+        "01EQy",
+        "01BMU",
+        "01YAk",
+        "01YGi"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "74c9255092c8e54ebb80f303e02d67880ea0608b3286e6b6eb68a033aac6df4f",
+      "candidate": "Zebulun shall dwell by the shore of seas; he shall be a haven for ships, and his flank shall be toward Sidon.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Geographic poetic horizon; later territorial mapping needs separate analysis.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.49.14",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "018ob",
+        "016UT",
+        "01fbT",
+        "01Euc",
+        "01bRx",
+        "014if"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "33d54d5303d1c3d19bad1c85fd62d2d9e506235a053b1a6a9f8020415a4ecd65",
+      "candidate": "Issachar is a strong-boned donkey, lying between the folds.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Mishpetayim disputed folds/saddlebags/burdens.",
+        "alternatives": [
+          "lying between the saddlebags"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.49.15",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01J9w",
+        "01dZx",
+        "013dW",
+        "0146Q",
+        "01PZR",
+        "01xSA",
+        "01oqv",
+        "01cGn",
+        "01Aju",
+        "01j7P",
+        "01kUW",
+        "01yHP",
+        "01eg6",
+        "01fPa"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "db063e4d129ca7e001ac65034893f0ec569cc275e9ea6f7c1b2f1249bcce480f",
+      "candidate": "He saw that rest was good and the land pleasant; he bent his shoulder to bear a burden and became a laborer under tribute.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Mas oved forced labor/tribute; not approval.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.49.16",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01Hqj",
+        "01ZN5",
+        "01Cds",
+        "01nVe",
+        "01Vc3",
+        "01ZvB"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "a50ed508332a3cf05d488896920908be06edd82edda01e6c8c498ab69f106b23",
+      "candidate": "Dan shall judge his people as one of Israel's tribes.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Dan/yadin wordplay.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.49.17",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01JDV",
+        "01XrH",
+        "01PQW",
+        "01e3Y",
+        "01bCx",
+        "01tZY",
+        "01g7L",
+        "017NL",
+        "01cM3",
+        "01bky",
+        "01UT2",
+        "017ec",
+        "01yPy",
+        "01272"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "e2b483a356e68ee0c6292492f86d72558d8e78e64778d94ef1d02e33d4ebf940",
+      "candidate": "Let Dan be a serpent by the way, a viper by the path, biting the horse's heels so that its rider falls backward.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Serpent image local poetic function, not identification with Gen 3 serpent.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.49.18",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01Jpo",
+        "019o5",
+        "01gEg"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "1b49d2ce163b4e1f881b67abe9e0afaab3918989d95199fbb37627a5b7ee6ecc",
+      "candidate": "For your deliverance I wait, YHWH.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Yeshuah deliverance/salvation, address YHWH; preserve interruption in poem.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.49.19",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01PNv",
+        "01ZFV",
+        "01Yem",
+        "01nMP",
+        "01MQd",
+        "01ctb"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "f9935da285b86c5ef2487428329f963fb66a3e31bc63224d4d166c8671d7fca7",
+      "candidate": "Gad—a raiding band shall raid him, but he shall raid at their heel.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Wordplay gad/gedud/yegudennu; heel/rear uncertain.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.49.20",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01vN3",
+        "01NUd",
+        "01GJx",
+        "01Wbx",
+        "013hD",
+        "01QXu",
+        "01CAT"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "45abc92920ef74b08a41bb1b75979c8b4c8ff2ed3dd3cf143bcf51e1369c85a1",
+      "candidate": "From Asher his food shall be rich, and he shall provide royal delicacies.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Fat bread idiom; provision.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.49.21",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01NsY",
+        "01C1D",
+        "01K1P",
+        "01Vpq",
+        "01PtR",
+        "011tQ"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "c102f7eb244b8affdf6512cb64600594845da165d836a1f943b2e519e42347cc",
+      "candidate": "Naphtali is a doe let loose, giving beautiful words.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Hebrew image difficult; Swete branching stem/beauty of produce, retain separate.",
+        "alternatives": [
+          "a doe let loose, bearing lovely speech"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.49.22",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01KGJ",
+        "01eEX",
+        "015gR",
+        "01Agb",
+        "01Veh",
+        "01grE",
+        "01kGZ",
+        "0137J",
+        "01M1X",
+        "011u4",
+        "01411"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "8f28b7c6944d68929bb72e0eb538273d2cc69ba8d32e8550239ffc0caada04d3",
+      "candidate": "Joseph is a fruitful son, a fruitful son by a spring; daughters stride over a wall.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Ben porat and banot poetic ambiguity; vine/bough imagery possible; Swete very different.",
+        "alternatives": [
+          "Joseph is a fruitful branch by a spring; its branches climb over a wall."
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.49.23",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "0121W",
+        "013P9",
+        "012AJ",
+        "01hMr",
+        "01tMv"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "90f587b01dafcb9de7604a07bf5da3a0671a98c8b5a29b51a795ad73534fd208",
+      "candidate": "Archers embittered him, contended with him and hated him.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Baalei chitzim masters of arrows; figurative application open.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.49.24",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01sZb",
+        "01k68",
+        "01RNp",
+        "01weP",
+        "01Vtt",
+        "01J1d",
+        "01fcM",
+        "01bbz",
+        "01uVr",
+        "01Ejh",
+        "01wbA",
+        "011sF",
+        "01fTY"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "4f4d43fb9564d665be0b6c990fe3176398dc41bcaa357ab093204db85645b962",
+      "candidate": "But his bow remained firm, and the arms of his hands were agile, by the hands of the Mighty One of Jacob; from there, the shepherd, the stone of Israel.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Syntax and referent of shepherd/stone disputed; Swete breaks opponents' bows; do not import identity.",
+        "alternatives": [
+          "from the Mighty One of Jacob, from there is the shepherd, the stone of Israel"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.49.25",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01JhG",
+        "01HoS",
+        "01dgN",
+        "011SG",
+        "01sVT",
+        "01QKb",
+        "019Lm",
+        "013GG",
+        "01UHa",
+        "015Be",
+        "01baE",
+        "01FyA",
+        "01zpz",
+        "01Lko",
+        "01fbP",
+        "011ja"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "344bcc3fe6d515e237e7531186efbf2202a08dd33208291ad5a5490e3400c569",
+      "candidate": "From the El of your father, who will help you, and Shaddai, who will bless you with blessings of heaven above, blessings of the deep lying beneath, blessings of breasts and womb.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Cosmic and fertility blessing; textual construction eth Shaddai reviewed separately.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.49.26",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01HXg",
+        "01zht",
+        "01NPV",
+        "01yQu",
+        "01yzD",
+        "01pgr",
+        "01q9N",
+        "01ezC",
+        "01FBw",
+        "01NWL",
+        "01iFQ",
+        "01iJq",
+        "01fbS",
+        "01mh2",
+        "01zaz",
+        "012bV"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "5007443736768363ee6c334ec17a3545b66d2382a36fc44b86d43ba3735a66da",
+      "candidate": "The blessings of your father have prevailed over the blessings of my ancestors, as far as the desire of the ancient hills. May they be on Joseph's head, on the crown of the one set apart from his brothers.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Hori ancestors/parents; Swete mountains and everlasting hills; nazir distinguished/set apart, not necessarily Nazirite vow.",
+        "alternatives": [
+          "the one distinguished among his brothers"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.49.27",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01v2b",
+        "01iFC",
+        "01wXG",
+        "01ify",
+        "01iG8",
+        "01trx",
+        "01piz",
+        "01nmN",
+        "012Gx"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "e01e5ba672b0b5602c99f613bd8aec08501d92b41c707263a128dbda3ae6203a",
+      "candidate": "Benjamin is a wolf that tears prey; in the morning he devours prey, and at evening divides spoil.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Poetic imagery, not universal moral characterization.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.49.28",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01w3s",
+        "01p1j",
+        "01oEc",
+        "01Uuf",
+        "01XQX",
+        "01mEe",
+        "01rLE",
+        "01YtU",
+        "01haj",
+        "01Qdi",
+        "01qUK",
+        "01MRL",
+        "01NoC",
+        "01vEU",
+        "01DC7",
+        "016Vn",
+        "01QnK",
+        "015nr"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "d729f8ed608b49a407a80e8be4dccb5b7d0b6c931da3bf85a1e9775940cc6d7a",
+      "candidate": "All these are the twelve tribes of Israel, and this is what their father spoke to them when he blessed them; each according to his blessing he blessed them.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Twelve tribal sons, distinct from Ephraim/Manasseh allotment scheme.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.49.29",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "018gn",
+        "01ojv",
+        "01umK",
+        "0191a",
+        "01E8i",
+        "01ZyE",
+        "01pfR",
+        "01r55",
+        "011nQ",
+        "01x2A",
+        "01Zm3",
+        "01ZQ3",
+        "01hdH",
+        "01XKv",
+        "01BHu",
+        "01bDV",
+        "01au9",
+        "01swu"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "dd89461d4da1d238e725a609dad9259f52b5fb212e431b1ce3ce78eb620000d1",
+      "candidate": "He commanded them and said to them, “I am being gathered to my people. Bury me with my fathers, in the cave in the field of Ephron the Hittite,",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Gathered phrase and burial instruction distinct; no postmortem consciousness deduced.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.49.30",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01tYB",
+        "01vrR",
+        "01Hzc",
+        "01Z6U",
+        "01bJG",
+        "0147t",
+        "01ipz",
+        "01T46",
+        "01doT",
+        "0175u",
+        "01TTj",
+        "01GcF",
+        "017Un",
+        "01DBg",
+        "0124f",
+        "01uqs",
+        "01TLm",
+        "01Edp",
+        "01bxR",
+        "01x48"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "8f625e1217b7873a6b74f1da38c2d058f7933c75bc5d44836889421fa334cc95",
+      "candidate": "in the cave in the field of Machpelah facing Mamre in the land of Canaan, which Abraham acquired, the field from Ephron the Hittite, as a burial holding.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "23:17–20 purchase; burial holding rather than full territorial fulfillment.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.49.31",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01fRD",
+        "01MLm",
+        "015Kw",
+        "01jGh",
+        "011nv",
+        "01TKS",
+        "0118g",
+        "01DUA",
+        "01hrU",
+        "012kZ",
+        "01W2w",
+        "01BDq",
+        "01ukt",
+        "01wfP",
+        "01mjq",
+        "01Dq5",
+        "01zh3",
+        "01UNA"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "81fdc2809d20c4ec4cae509b844f92698d0462df802f867fd9c526b108027273",
+      "candidate": "There they buried Abraham and Sarah his wife; there they buried Isaac and Rebekah his wife; there I buried Leah.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Narrative burial anchors; Rachel buried elsewhere 48:7.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.49.32",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "017aZ",
+        "01JEX",
+        "01Bz7",
+        "01vN6",
+        "01eEu",
+        "01brv",
+        "01meN",
+        "01Uoc"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "50d4e7219db661d848045edc2110c8149c527394e68b34661a4e1215644c71a3",
+      "candidate": "the field and the cave in it acquired from the sons of Heth.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Continuation of purchase description.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.49.33",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01CRs",
+        "01gqU",
+        "01gSX",
+        "01iAX",
+        "01FKc",
+        "016vG",
+        "013Hh",
+        "01SWu",
+        "01rEZ",
+        "01Xvx",
+        "01EKA",
+        "01aM2",
+        "01VFp"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "0d535238c0108dfcd043fe17f668672693e35750954ae724765450d0a126bd74",
+      "candidate": "Jacob finished commanding his sons, drew his feet into the bed, expired and was gathered to his people.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Gava expire, asaph gathered; sequence precedes 50:2 embalming and 50:13 burial; not physical burial at this moment.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    }
+  ]
+}

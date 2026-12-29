@@ -16,4 +16,4 @@ class RepentanceReconciliationTests(unittest.TestCase):
   d={r[0]:r for c in (43,44,45) for r in jcs.drafts_for(c)}
   for ref,phrase in {'Gen.43.9':'surety','Gen.44.2':'silver cup','Gen.44.33':'instead of the young man','Gen.45.4':'whom you sold','Gen.45.5':'preserve life','Gen.45.27':'spirit of Jacob'}.items():self.assertIn(phrase,d[ref][1])
   self.assertIn('not actual completed transfer',d['Gen.44.33'][2])
-  self.assertEqual(len(jcs.release_errors(jcs.validate())),1387)
+  self.assertEqual(len(jcs.release_errors(jcs.validate())),1533)

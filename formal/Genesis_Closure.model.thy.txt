@@ -1,0 +1,200 @@
+text \<open>Scoped closing-Genesis narrative models. Model inputs are explicit readings, not theological axioms.\<close>
+
+datatype edition = MT | Swete | Acts
+fun householdCount :: "edition => nat" where
+ "householdCount MT = 70" | "householdCount Swete = 75" | "householdCount Acts = 75"
+fun accompanyingDescendants :: "edition => nat option" where
+ "accompanyingDescendants MT = Some 66" | "accompanyingDescendants Swete = Some 66" | "accompanyingDescendants Acts = None"
+fun egyptBornCount :: "edition => nat option" where
+ "egyptBornCount MT = Some 2" | "egyptBornCount Swete = Some 9" | "egyptBornCount Acts = None"
+
+lemma different_household_counts_same_accompanying_descendant_count: "householdCount MT ~= householdCount Swete & accompanyingDescendants MT = accompanyingDescendants Swete" by simp
+
+lemma acts_count_agrees_with_swete_not_mt: "householdCount Acts = householdCount Swete & householdCount Acts ~= householdCount MT" by simp
+
+lemma egypt_born_count_varies_by_edition: "egyptBornCount MT = Some 2 & egyptBornCount Swete = Some 9" by simp
+
+lemma acts_household_report_does_not_supply_subcount: "accompanyingDescendants Acts = None & egyptBornCount Acts = None" by simp
+
+datatype holding = Goshen | Machpelah | PromisedCanaan
+datatype holding_ground = PharaohGrant | HumanPurchase | DivinePromise
+fun holdingGround :: "holding => holding_ground" where
+ "holdingGround Goshen = PharaohGrant" | "holdingGround Machpelah = HumanPurchase" | "holdingGround PromisedCanaan = DivinePromise"
+
+lemma egyptian_grant_is_not_promised_canaan_title: "holdingGround Goshen ~= holdingGround PromisedCanaan" by simp
+
+lemma burial_purchase_is_distinct_from_promised_canaan_title: "holdingGround Machpelah ~= holdingGround PromisedCanaan" by simp
+
+record famine_frame =
+  famineSevere :: bool
+  silverExhausted :: bool
+  cattleTransferred :: bool
+  landSold :: bool
+  unconstrainedConsent :: bool
+  universalPolicyEndorsement :: bool
+
+definition famineA :: famine_frame where "famineA = (|famineSevere=True,silverExhausted=True,cattleTransferred=True,landSold=True,unconstrainedConsent=False,universalPolicyEndorsement=False|)"
+
+definition famineB :: famine_frame where "famineB = (|famineSevere=True,silverExhausted=True,cattleTransferred=True,landSold=True,unconstrainedConsent=True,universalPolicyEndorsement=False|)"
+
+definition famineC :: famine_frame where "famineC = (|famineSevere=True,silverExhausted=True,cattleTransferred=True,landSold=True,unconstrainedConsent=False,universalPolicyEndorsement=True|)"
+
+lemma survival_exchange_does_not_establish_unconstrained_consent: "famineSevere famineA = famineSevere famineB & silverExhausted famineA = silverExhausted famineB & cattleTransferred famineA = cattleTransferred famineB & landSold famineA = landSold famineB & unconstrainedConsent famineA ~= unconstrainedConsent famineB" by (simp add: famineA_def famineB_def)
+
+lemma narrated_famine_regime_does_not_establish_universal_endorsement: "famineSevere famineA = famineSevere famineC & silverExhausted famineA = silverExhausted famineC & cattleTransferred famineA = cattleTransferred famineC & landSold famineA = landSold famineC & universalPolicyEndorsement famineA ~= universalPolicyEndorsement famineC" by (simp add: famineA_def famineC_def)
+
+definition royalParts :: nat where "royalParts = 1"
+definition householdParts :: nat where "householdParts = 4"
+definition harvestParts :: nat where "harvestParts = 5"
+datatype estate = Ordinary | Priestly
+fun saleToPharaoh :: "estate => bool" where
+ "saleToPharaoh Ordinary = True" | "saleToPharaoh Priestly = False"
+
+lemma harvest_partition_retains_four_parts_for_seed_and_households: "royalParts + householdParts = harvestParts & royalParts < householdParts" by (simp add: royalParts_def householdParts_def harvestParts_def)
+
+lemma priestly_estate_is_explicit_exception: "saleToPharaoh Ordinary & ~ saleToPharaoh Priestly" by simp
+
+datatype descendant = Reuben | Joseph | Judah | Ephraim | Manasseh
+datatype role = BirthFirstborn | BirthrightHolder | RulingLine | GivenPriority
+fun bears :: "descendant => role => bool" where
+ "bears Reuben BirthFirstborn = True" | "bears Joseph BirthrightHolder = True" |
+ "bears Judah RulingLine = True" | "bears Ephraim GivenPriority = True" | "bears _ _ = False"
+fun josephSon :: "descendant => bool" where
+ "josephSon Ephraim = True" | "josephSon Manasseh = True" | "josephSon _ = False"
+fun jacobDeclaredSon :: "descendant => bool" where
+ "jacobDeclaredSon Ephraim = True" | "jacobDeclaredSon Manasseh = True" | "jacobDeclaredSon _ = False"
+
+lemma birth_order_birthright_and_ruler_roles_distinct: "bears Reuben BirthFirstborn & bears Joseph BirthrightHolder & bears Judah RulingLine & ~ bears Judah BirthrightHolder" by simp
+
+lemma declared_jacob_status_coexists_with_joseph_parentage: "josephSon Ephraim & jacobDeclaredSon Ephraim & josephSon Manasseh & jacobDeclaredSon Manasseh" by simp
+
+record priority_frame =
+  manassehFirstborn :: bool
+  ephraimPreferred :: bool
+  manassehBlessed :: bool
+  ephraimBlessed :: bool
+  jacobAware :: bool
+
+definition priorityA :: priority_frame where "priorityA = (|manassehFirstborn=True,ephraimPreferred=True,manassehBlessed=True,ephraimBlessed=True,jacobAware=True|)"
+
+lemma younger_priority_coexists_with_older_blessing: "manassehFirstborn priorityA & ephraimPreferred priorityA & manassehBlessed priorityA & jacobAware priorityA" by (simp add: priorityA_def)
+
+record messenger_frame =
+  godShepherdedJacob :: bool
+  messengerRedeemedJacob :: bool
+  blessingInvoked :: bool
+  numericalIdentityEntailed :: bool
+
+definition messengerA :: messenger_frame where "messengerA = (|godShepherdedJacob=True,messengerRedeemedJacob=True,blessingInvoked=True,numericalIdentityEntailed=False|)"
+
+definition messengerB :: messenger_frame where "messengerB = (|godShepherdedJacob=True,messengerRedeemedJacob=True,blessingInvoked=True,numericalIdentityEntailed=True|)"
+
+lemma messenger_blessing_language_does_not_alone_settle_ontology: "godShepherdedJacob messengerA = godShepherdedJacob messengerB & messengerRedeemedJacob messengerA = messengerRedeemedJacob messengerB & blessingInvoked messengerA = blessingInvoked messengerB & numericalIdentityEntailed messengerA ~= numericalIdentityEntailed messengerB" by (simp add: messengerA_def messengerB_def)
+
+datatype shiloh_reading = NameReading | RightfulRecipient | TributeReading | PlaceReading
+definition commonJudahTrajectory :: "shiloh_reading => bool" where "commonJudahTrajectory r = True"
+
+
+lemma judah_trajectory_compatible_with_alternative_shiloh_readings: "commonJudahTrajectory NameReading = commonJudahTrajectory RightfulRecipient & commonJudahTrajectory NameReading = commonJudahTrajectory TributeReading & commonJudahTrajectory NameReading = commonJudahTrajectory PlaceReading" by (simp add: commonJudahTrajectory_def)
+
+lemma judah_trajectory_not_unique_shiloh_reading: "NameReading ~= TributeReading & commonJudahTrajectory NameReading = commonJudahTrajectory TributeReading" by (simp add: commonJudahTrajectory_def)
+
+record reception_frame =
+  judahRuleImagery :: bool
+  davidicPromise :: bool
+  lionRootReception :: bool
+  uniqueHebrewRenderingEstablished :: bool
+
+definition receptA :: reception_frame where "receptA = (|judahRuleImagery=True,davidicPromise=True,lionRootReception=True,uniqueHebrewRenderingEstablished=False|)"
+
+definition receptB :: reception_frame where "receptB = (|judahRuleImagery=True,davidicPromise=True,lionRootReception=True,uniqueHebrewRenderingEstablished=True|)"
+
+lemma later_lion_root_reception_not_unique_hebrew_word_resolution: "judahRuleImagery receptA = judahRuleImagery receptB & davidicPromise receptA = davidicPromise receptB & lionRootReception receptA = lionRootReception receptB & uniqueHebrewRenderingEstablished receptA ~= uniqueHebrewRenderingEstablished receptB" by (simp add: receptA_def receptB_def)
+
+datatype jacob_event = Descent | DeathGathering | Embalming | Burial | FamilyReturnsEgypt
+fun jacobOrder :: "jacob_event => nat" where
+ "jacobOrder Descent = 0" | "jacobOrder DeathGathering = 1" | "jacobOrder Embalming = 2" |
+ "jacobOrder Burial = 3" | "jacobOrder FamilyReturnsEgypt = 4"
+datatype joseph_event = Oath | DeathCoffin | BonesCarried | BonesBuried
+fun josephOrder :: "joseph_event => nat" where
+ "josephOrder Oath = 0" | "josephOrder DeathCoffin = 1" |
+ "josephOrder BonesCarried = 2" | "josephOrder BonesBuried = 3"
+
+lemma gathering_at_death_precedes_embalming_and_burial: "jacobOrder DeathGathering < jacobOrder Embalming & jacobOrder Embalming < jacobOrder Burial" by simp
+
+lemma burial_journey_precedes_return_to_egypt: "jacobOrder Burial < jacobOrder FamilyReturnsEgypt" by simp
+
+lemma joseph_oath_death_transport_burial_order: "josephOrder Oath < josephOrder DeathCoffin & josephOrder DeathCoffin < josephOrder BonesCarried & josephOrder BonesCarried < josephOrder BonesBuried" by simp
+
+record mortality_frame =
+  deathGatheringReported :: bool
+  bodyBuriedLater :: bool
+  postmortemConsciousnessEntailed :: bool
+  resurrectionAlreadyOccurred :: bool
+
+definition mortA :: mortality_frame where "mortA = (|deathGatheringReported=True,bodyBuriedLater=True,postmortemConsciousnessEntailed=False,resurrectionAlreadyOccurred=False|)"
+
+definition mortB :: mortality_frame where "mortB = (|deathGatheringReported=True,bodyBuriedLater=True,postmortemConsciousnessEntailed=True,resurrectionAlreadyOccurred=False|)"
+
+definition mortC :: mortality_frame where "mortC = (|deathGatheringReported=True,bodyBuriedLater=True,postmortemConsciousnessEntailed=False,resurrectionAlreadyOccurred=True|)"
+
+lemma gathered_to_people_not_alone_proof_of_conscious_survival: "deathGatheringReported mortA = deathGatheringReported mortB & bodyBuriedLater mortA = bodyBuriedLater mortB & postmortemConsciousnessEntailed mortA ~= postmortemConsciousnessEntailed mortB" by (simp add: mortA_def mortB_def)
+
+lemma burial_sequence_not_alone_proof_of_resurrection: "deathGatheringReported mortA = deathGatheringReported mortC & bodyBuriedLater mortA = bodyBuriedLater mortC & resurrectionAlreadyOccurred mortA ~= resurrectionAlreadyOccurred mortC" by (simp add: mortA_def mortC_def)
+
+record return_frame =
+  jacobBuriedCanaan :: bool
+  familyReturnedEgypt :: bool
+  collectiveReturnPromised :: bool
+  collectiveReturnCompletedAtBurial :: bool
+
+definition returnA :: return_frame where "returnA = (|jacobBuriedCanaan=True,familyReturnedEgypt=True,collectiveReturnPromised=True,collectiveReturnCompletedAtBurial=False|)"
+
+lemma jacob_burial_not_final_collective_return: "jacobBuriedCanaan returnA & familyReturnedEgypt returnA & collectiveReturnPromised returnA & ~ collectiveReturnCompletedAtBurial returnA" by (simp add: returnA_def)
+
+record forgiveness_frame =
+  earlierHarmAcknowledged :: bool
+  brothersFearRevenge :: bool
+  fatherCommandReported :: bool
+  fatherCommandIndependentlyNarrated :: bool
+
+definition forgiveA :: forgiveness_frame where "forgiveA = (|earlierHarmAcknowledged=True,brothersFearRevenge=True,fatherCommandReported=True,fatherCommandIndependentlyNarrated=False|)"
+
+definition forgiveB :: forgiveness_frame where "forgiveB = (|earlierHarmAcknowledged=True,brothersFearRevenge=True,fatherCommandReported=True,fatherCommandIndependentlyNarrated=True|)"
+
+lemma reported_father_command_not_independent_attestation: "earlierHarmAcknowledged forgiveA = earlierHarmAcknowledged forgiveB & brothersFearRevenge forgiveA = brothersFearRevenge forgiveB & fatherCommandReported forgiveA = fatherCommandReported forgiveB & fatherCommandIndependentlyNarrated forgiveA ~= fatherCommandIndependentlyNarrated forgiveB" by (simp add: forgiveA_def forgiveB_def)
+
+datatype agent = Brothers | God
+datatype intent_kind = Harm | GoodPreservation
+fun intent :: "agent => intent_kind" where
+ "intent Brothers = Harm" | "intent God = GoodPreservation"
+
+lemma same_history_different_moral_intents: "intent Brothers = Harm & intent God = GoodPreservation & intent Brothers ~= intent God" by simp
+
+record agency_frame =
+  humanHarm :: bool
+  divineGoodIntention :: bool
+  livesPreserved :: bool
+  humanHarmMorallyApproved :: bool
+  allEventsPredetermined :: bool
+
+definition agencyA :: agency_frame where "agencyA = (|humanHarm=True,divineGoodIntention=True,livesPreserved=True,humanHarmMorallyApproved=False,allEventsPredetermined=False|)"
+
+definition agencyB :: agency_frame where "agencyB = (|humanHarm=True,divineGoodIntention=True,livesPreserved=True,humanHarmMorallyApproved=True,allEventsPredetermined=False|)"
+
+definition agencyC :: agency_frame where "agencyC = (|humanHarm=True,divineGoodIntention=True,livesPreserved=True,humanHarmMorallyApproved=False,allEventsPredetermined=True|)"
+
+lemma good_outcome_not_moral_approval_of_human_harm: "humanHarm agencyA = humanHarm agencyB & divineGoodIntention agencyA = divineGoodIntention agencyB & livesPreserved agencyA = livesPreserved agencyB & humanHarmMorallyApproved agencyA ~= humanHarmMorallyApproved agencyB" by (simp add: agencyA_def agencyB_def)
+
+lemma co_attributed_intentions_not_universal_determinism: "humanHarm agencyA = humanHarm agencyC & divineGoodIntention agencyA = divineGoodIntention agencyC & livesPreserved agencyA = livesPreserved agencyC & allEventsPredetermined agencyA ~= allEventsPredetermined agencyC" by (simp add: agencyA_def agencyC_def)
+
+record end_frame =
+  josephDead :: bool
+  coffinInEgypt :: bool
+  oathOfBones :: bool
+  landReturnPromised :: bool
+  completedReturnByGenesisEnd :: bool
+
+definition endA :: end_frame where "endA = (|josephDead=True,coffinInEgypt=True,oathOfBones=True,landReturnPromised=True,completedReturnByGenesisEnd=False|)"
+
+lemma genesis_ends_with_unfulfilled_future_return_commitment: "josephDead endA & coffinInEgypt endA & oathOfBones endA & landReturnPromised endA & ~ completedReturnByGenesisEnd endA" by (simp add: endA_def)

@@ -18,4 +18,4 @@ class CovenantIdentityTests(unittest.TestCase):
   d={r[0]:r for c in (35,36) for r in jcs.drafts_for(c)}
   for r in ('Gen.35.7','Gen.35.18','Gen.36.24','Gen.36.26'):self.assertTrue(d[r][3],r)
   for r,phrase in [('Gen.35.26','Collective formula retained'),('Gen.36.31','Relative ordering'),('Gen.36.39','MT Hadar')]:self.assertIn(phrase,d[r][2])
-  self.assertEqual(len(jcs.release_errors(jcs.validate())),1387)
+  self.assertEqual(len(jcs.release_errors(jcs.validate())),1533)
