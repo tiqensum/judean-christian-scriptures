@@ -1,0 +1,1621 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "verse": "Gen.18.1",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01ixD",
+        "01DL7",
+        "01Dmt",
+        "01EEj",
+        "01NKN",
+        "013zR",
+        "01Bet",
+        "01FJy",
+        "018Bw",
+        "01kHD",
+        "01AAn"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "c9461add6aa27bcc2239ec177e4364c472d79b5879e4c62eb66a0ffdbaccf230",
+      "candidate": "YHWH appeared to him by the terebinths of Mamre while he was sitting at the entrance of the tent in the heat of the day.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Elone Mamre can designate great trees/oaks/terebinths; Swete singular oak and God. Keep Hebrew divine name.",
+        "alternatives": [
+          "the oaks of Mamre"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.18.2",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01cJF",
+        "01mxn",
+        "01SYo",
+        "01caP",
+        "01PX1",
+        "01fnW",
+        "01nre",
+        "011gq",
+        "01DYk",
+        "01Xfy",
+        "01RES",
+        "01D4F",
+        "01mUK",
+        "01bdm",
+        "01qiM"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "e19d2f7ac2b170882f0a743d6478201bb355a9b0ca0019649f9750c49a87d03c",
+      "candidate": "He lifted his eyes and saw, and look, three men were standing near him. When he saw them, he ran from the entrance of the tent to meet them and bowed to the ground.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Narrator identifies three men; 19:1 explicitly calls two messengers. Bowing describes action, not a sufficient test of divine identity.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.18.3",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01gyj",
+        "01sDg",
+        "01cHs",
+        "01qfb",
+        "01mjr",
+        "016PC",
+        "01CsK",
+        "01Nr9",
+        "01Njp",
+        "01U8E",
+        "01ov7",
+        "01mps"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "9e4135cc5923d1d2d4dd87872c21e194485f80e4888c6929b3d7dfc15c438b9f",
+      "candidate": "He said, “My Lord, if I have found favor in your eyes, please do not pass by your servant.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "MT vocalizes Adonai, and the address is singular before plural instructions; preserve ambiguity of addressee without identifying all three as divine persons.",
+        "alternatives": [
+          "My lord"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.18.4",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01Wm8",
+        "01Xgr",
+        "01a9y",
+        "01am8",
+        "01CQM",
+        "01MHE",
+        "01c8L",
+        "01EeM",
+        "01hEP"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "9d300394cebbbbbaa51577b9e4a6f53044026d451e34ade8badc59834acae902",
+      "candidate": "Let a little water be brought, please; wash your feet and rest under the tree.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Plural verbal forms follow the singular address.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.18.5",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "012mG",
+        "01wzt",
+        "01ApD",
+        "01NDi",
+        "01UJ3",
+        "011ZR",
+        "01iDJ",
+        "01yW9",
+        "01Cwi",
+        "01SkB",
+        "01Y5x",
+        "01fJm",
+        "01W9C",
+        "01QFL",
+        "01nWY",
+        "01HDj",
+        "012um",
+        "01vdB"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "2cf6b5e3900c21d0540d8272d4ae1a702ad9cd9e862660f5892639929c888c56",
+      "candidate": "Let me bring a piece of bread, and strengthen your hearts; afterward you may pass on, since you have passed by your servant.” They said, “Do as you have spoken.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Strengthen hearts is an idiom of refreshment; speaker changes to plural in WLC, singular in Swete.",
+        "alternatives": [
+          "refresh yourselves"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.18.6",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "011vw",
+        "01khp",
+        "019T8",
+        "01Sk2",
+        "01RFY",
+        "013DM",
+        "01xjx",
+        "01XTG",
+        "01gmz",
+        "01bsU",
+        "01KEw",
+        "016nN",
+        "01rRm",
+        "01Hkb"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "679e865745397c5e5283e2277e3ce556744e798e7d527455645e066a4c014839",
+      "candidate": "Abraham hurried into the tent to Sarah and said, “Hurry! Three seahs of flour, fine flour! Knead it and make cakes.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Retain ancient measure; no exact modern conversion imposed.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.18.7",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01o2L",
+        "01eif",
+        "01cpk",
+        "01mqu",
+        "01vky",
+        "01b22",
+        "01y1q",
+        "01XBR",
+        "01RKz",
+        "015Qt",
+        "01HJA",
+        "01ixu",
+        "01mUN",
+        "01pZF",
+        "01q4S"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "68e861409d77d8287d5184c74738927b285096a6a96bce974a2be0b5cd1bf097",
+      "candidate": "Abraham ran to the herd, took a tender and good calf, and gave it to the young man, who hurried to prepare it.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Narrated hospitality; no universal rule about food implied.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.18.8",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01rMH",
+        "01GcS",
+        "01VEY",
+        "01neC",
+        "014J2",
+        "0158T",
+        "01jfT",
+        "01Dvx",
+        "01rfH",
+        "01VZS",
+        "01Dd4",
+        "01sUM",
+        "017mw",
+        "01kxi",
+        "01Zo4"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "60f6a68568c8409bb45727f226da51c197b89413e73070e4e21686c862ce47df",
+      "candidate": "He took curds, milk, and the calf that he had prepared, and set them before them. He stood near them under the tree, and they ate.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Hebrew order standing then eating; Swete reverses narrative order. Chem'ah can denote curds/butter.",
+        "alternatives": [
+          "butter"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.18.9",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01Ps1",
+        "01x3o",
+        "01GdL",
+        "01ikj",
+        "01Yxf",
+        "01Jji",
+        "01vF1",
+        "01baH"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "a0e1448d36fd8f33f07a9380471af1a2acebdf31bdc8d72dd365d9d8930cfca8",
+      "candidate": "They said to him, “Where is Sarah your wife?” He said, “Look, in the tent.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Plural WLC; Swete singular. Dotted Hebrew letters retained in source.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.18.10",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01DYG",
+        "01wMm",
+        "016Bv",
+        "01GsM",
+        "01asE",
+        "01ZC1",
+        "01QkY",
+        "01ViX",
+        "01uKa",
+        "013zX",
+        "01H8Z",
+        "01tg6",
+        "019wB",
+        "01i2Y",
+        "01JU3",
+        "01gmt"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "dc6ca9aabebf67aafc1179c5603b1d18ece974e9280d97f06191f3be91759bd7",
+      "candidate": "He said, “I will surely return to you at the time of life, and look, Sarah your wife will have a son.” Sarah was listening at the entrance of the tent, which was behind him.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Emphatic return; ka'et chayyah seasonal/time idiom, compare 18:14; antecedent of masculine pronoun not fully explicit.",
+        "alternatives": [
+          "at this time next year"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.18.11",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01jqR",
+        "01rFY",
+        "01zTW",
+        "0118W",
+        "018Ad",
+        "01RQy",
+        "01exE",
+        "01kDB",
+        "01c5h",
+        "01MWC"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "152a522b63a905d584d25cf49a2d6e9e1657f9d74697471587fc11cdc3cce17c",
+      "candidate": "Abraham and Sarah were old, advanced in days; the way of women had ceased for Sarah.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Idiomatic way of women, here menstrual cycles; physiological obstacle, not an assertion of metaphysical impossibility.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.18.12",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "014HD",
+        "01NTC",
+        "01SsZ",
+        "01gHx",
+        "019Gq",
+        "01z1r",
+        "01qiE",
+        "01Pbx",
+        "01iu9",
+        "01v6K",
+        "01Zfe"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "9e2cef628c89c0d1373a9bb5f061f935fc51fea38492c2f619496090aff0a87b",
+      "candidate": "Sarah laughed within herself, saying, “After I am worn out, shall I have pleasure, my lord being old?”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Edenah rare word; wording not identical to Swete. Preserve question without assigning comprehensive spiritual state.",
+        "alternatives": [
+          "shall I have delight?"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.18.13",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01XqJ",
+        "01zba",
+        "01bCg",
+        "01rcS",
+        "01kPb",
+        "01jmq",
+        "01L8L",
+        "01Qdn",
+        "01zXy",
+        "01BE6",
+        "014Hh",
+        "01wqg",
+        "01wyc",
+        "01wXU"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "828bdad5323d95aa40291117370bc0a5fd38ec9660d943a2dfbed3ae539ac3e6",
+      "candidate": "YHWH said to Abraham, “Why did Sarah laugh, saying, ‘Shall I really bear a child when I am old?’",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Narrated divine report of Sarah's laughter; compare Gen 17:17,21:6.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.18.14",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01Kzw",
+        "01RDi",
+        "01t9h",
+        "01VYa",
+        "01TZK",
+        "019yY",
+        "01yyS",
+        "01i6F",
+        "01gag",
+        "01ocU"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "c506c12aadf5fcd816414241a0d3a2f8b6e132d3e1a0b29f51cbe714a22a4d6d",
+      "candidate": "Is anything too extraordinary for YHWH? At the appointed time I will return to you, at the time of life, and Sarah will have a son.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Pala Niphal wonderful/difficult; no logical claim that every conceivable contradictory state is possible. Swete word/utterance wording.",
+        "alternatives": [
+          "Is anything too difficult for YHWH?"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.18.15",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01E6L",
+        "01nAX",
+        "018Kr",
+        "0198g",
+        "01QQU",
+        "01dJi",
+        "01G5x",
+        "015MG",
+        "01BCd",
+        "01WHx",
+        "01E2T"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "05b12265728d13d7266a402437522933cea6536d445a65775490eccb039cf6f4",
+      "candidate": "Sarah denied it, saying, “I did not laugh,” because she was afraid. He said, “No, you did laugh.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Narrative preserves denial and correction; do not equate recipient of promise with faultlessness.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.18.16",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01C8V",
+        "01Cn5",
+        "01wzb",
+        "01Mdh",
+        "01TmA",
+        "012ni",
+        "01yrG",
+        "01cnY",
+        "01B32",
+        "01mFz",
+        "01AU3"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "cc0201f2ebce84924e0c0dd2744e7d28f720b1c13daec7ed6e72c27657afc24c",
+      "candidate": "The men rose from there and looked down toward Sodom; Abraham was walking with them to send them on their way.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Swete explicitly adds Gomorrah; Hebrew Sodom.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.18.17",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01Ljo",
+        "01zHu",
+        "01EH3",
+        "01APw",
+        "014ud",
+        "01oke",
+        "01Wom",
+        "01K1g"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "e8dbbb283fbccfa58c26bf8066c60ad804c1982656b93c0d8592c88a2040fc1b",
+      "candidate": "YHWH said, “Am I concealing from Abraham what I am doing?",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Question of disclosure; Swete adds my servant. Do not infer a universal disclosure rule.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.18.18",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01q4F",
+        "01sh2",
+        "01A1q",
+        "017mG",
+        "015fE",
+        "01JNN",
+        "01TRZ",
+        "01c1k",
+        "01KKG",
+        "0131M",
+        "01PE3"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "75c5275fc52e8368110070e847d1bdf800ef409cb42b0f1b6b3e6ec635aa61a0",
+      "candidate": "Abraham will surely become a great and mighty nation, and all the nations of the earth will be blessed in him.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Niphal blessing; examine Gen 12:3,22:18, later reception Gal 3:8. Collective beneficiaries distinct from named line.",
+        "alternatives": [
+          "will bless themselves in him"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.18.19",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "016Da",
+        "01C4U",
+        "01VPw",
+        "01kTf",
+        "01tqR",
+        "01jzx",
+        "01qj6",
+        "01pus",
+        "01Z5a",
+        "01N2d",
+        "01fmp",
+        "01zva",
+        "01dUC",
+        "01NuL",
+        "01f26",
+        "013cG",
+        "01DF8",
+        "01Ao5",
+        "01kni",
+        "01yRm",
+        "018gB",
+        "01oEM",
+        "01p3B",
+        "01FcZ",
+        "01WG5"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "6417e682a21e7156d8aebce74593a3537dcdf667dbbd37f62b29673dcd8ae6a9",
+      "candidate": "For I have known him, in order that he may command his sons and his household after him, and they may keep the way of YHWH by doing righteousness and justice, in order that YHWH may bring upon Abraham what he has spoken concerning him.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Yedativ qatal with personal object, relational knowing/selection is contextually plausible; two lema'an purpose clauses. Swete 'I knew that he will command' differs. Preserve Hebrew 'known' and distinguish task, enactment and promise fulfillment; no earned-grant or irresistible-response axiom.",
+        "alternatives": [
+          "For I have chosen him, so that he may instruct his sons and household"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.18.20",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01FnR",
+        "01zxj",
+        "01jnw",
+        "01UjJ",
+        "01wmR",
+        "01Xsc",
+        "01qCb",
+        "01rDe",
+        "01LQN",
+        "01gWC",
+        "01c6U"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "9badb74e33448a748901c9d60a436a1cbbb1e3390171e1035f85c8a1fd979b2e",
+      "candidate": "YHWH said, “The outcry against Sodom and Gomorrah is great, and their sin is very heavy.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Za'aqah, compare Gen 4:10; Exod 3:7; Isa 5:7. Speech frames a grave allegation; Hebrew construct can mean outcry of/about cities.",
+        "alternatives": [
+          "The outcry of Sodom and Gomorrah is great"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.18.21",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01PAw",
+        "01hXi",
+        "01jjb",
+        "01gpQ",
+        "01EiV",
+        "01dY1",
+        "01iDg",
+        "01dB9",
+        "01CcA",
+        "01R2m",
+        "01ryM"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "1d20da42ed5a2e470d2f489a71423190931c23e21c944f3b9754c456cf51fe35",
+      "candidate": "Let me go down and see whether they have done altogether according to the outcry that has come to me; and if not, I will know.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Preserve difficult kalah and conditional inquiry; Swete has a completion verb. Narrated examination is not an axiom of divine ignorance.",
+        "alternatives": [
+          "whether their conduct is wholly as the outcry"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.18.22",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01evQ",
+        "01jkP",
+        "01NA8",
+        "01Zrf",
+        "01cEv",
+        "01KV2",
+        "01c59",
+        "01d4U",
+        "01nLr",
+        "01Qb5"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "4e4cebdd3c54f7a74892a2593128db975866adb62a37688862366a0a50ef4717",
+      "candidate": "The men turned from there and went toward Sodom, but Abraham was still standing before YHWH.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "WLC and Swete have Abraham standing before YHWH; do not silently substitute traditional proposed scribal reversal.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.18.23",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01tTy",
+        "01T78",
+        "01q8b",
+        "01ehU",
+        "016io",
+        "01WEE",
+        "01dDG",
+        "01iLp"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "f4b7610aef9b7e316198dc2288c4e8294ac27741ada99b084eaea78f66174a76",
+      "candidate": "Abraham drew near and said, “Will you indeed sweep away the righteous with the wicked?",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Abraham's question contrasts moral status, not one blanket city-level classification. Swete adds a parallel clause.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.18.24",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01HkZ",
+        "01RLR",
+        "01nDg",
+        "01A6M",
+        "01RP4",
+        "01D9w",
+        "01TJQ",
+        "016yq",
+        "01Kqr",
+        "01248",
+        "015vz",
+        "01cN2",
+        "012jd",
+        "01K5Z",
+        "01n6n",
+        "01T41"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "337fa7f36ef171661fdc542a26b680acaefe9fc20526754370fd8b74faabc0d8",
+      "candidate": "Perhaps there are fifty righteous people within the city. Will you indeed sweep it away and not spare the place for the sake of the fifty righteous within it?",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Nasa in this context spare/bear; explicit place-level benefit for the sake of righteous residents.",
+        "alternatives": [
+          "forgive the place"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.18.25",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01Bjn",
+        "0199z",
+        "01zYd",
+        "01scM",
+        "01cPY",
+        "01juj",
+        "01pkn",
+        "01dgR",
+        "01uxz",
+        "01Mge",
+        "01Ymi",
+        "01h2b",
+        "01E7Q",
+        "01g5W",
+        "016FM",
+        "015yw",
+        "01YRc",
+        "01zfB",
+        "01jg4",
+        "011yU"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "db9b0c627ddeb2517aa2c9fa9a7e1e340661d4382a84c2664a9b80ddd62720f2",
+      "candidate": "Far be it from you to do such a thing, to put the righteous to death with the wicked, so that the righteous would be like the wicked! Far be it from you. Shall the judge of all the earth not do justice?”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Mishpat same lexeme as 18:19; Abraham appeals to justice, not an independent limit on divine metaphysical power or immunity from all suffering.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.18.26",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "013fd",
+        "01CvK",
+        "01Vio",
+        "01pZB",
+        "01S2M",
+        "01eZE",
+        "01W4S",
+        "01Gbr",
+        "01v99",
+        "01djw",
+        "01cqT",
+        "01pWC",
+        "01RLz"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "89be702bbc9a8339b34a40648dd542b1cb954fb009bbc6a4c318dbd168c73be6",
+      "candidate": "YHWH said, “If I find in Sodom fifty righteous people within the city, I will spare the whole place on their account.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Conditional promise; no statement of exact population or converse.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.18.27",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01YXn",
+        "01XT1",
+        "013Mm",
+        "01zXt",
+        "0167g",
+        "01C2M",
+        "01Nec",
+        "0145R",
+        "01SEN",
+        "01JQg",
+        "01TGg",
+        "01HrY"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "212c1f5d2d8483d986411f6c133c53ea487bb75e5ba6845bdd8e515edb62a969",
+      "candidate": "Abraham answered, “Look, I have ventured to speak to my Lord, although I am dust and ashes.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Human creaturely mortality and humility in speech; no claim about postmortem state from metaphor alone.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.18.28",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "018tv",
+        "013zJ",
+        "01odd",
+        "01eJm",
+        "01t8y",
+        "017q4",
+        "01c2v",
+        "01gth",
+        "01qe3",
+        "01vvb",
+        "01HZL",
+        "01JP4",
+        "01Lke",
+        "01udG",
+        "01xji",
+        "01AfZ",
+        "01MKo",
+        "011BC"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "aaf07a374902304b2116f858fa07fc4c62f8423c3ca277f697ae1db1b4d01e69",
+      "candidate": "Perhaps the fifty righteous will lack five. Will you destroy the entire city for five?” He said, “I will not destroy it if I find forty-five there.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Specific conditional response; not a universal mathematical law for every city.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.18.29",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01wuh",
+        "01jPW",
+        "01aG2",
+        "01r8i",
+        "01QpT",
+        "01TzY",
+        "01XbD",
+        "01gh4",
+        "015ho",
+        "01FP9",
+        "017DJ",
+        "01Wku",
+        "015xN",
+        "01wtE"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "dc2518c1adb40e17ca2e566a4a93c57ce0a03cd573a6d0530f5d99d6e158fed9",
+      "candidate": "He spoke to him again and said, “Perhaps forty will be found there.” He said, “I will not do it on account of the forty.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Repeated city-level forbearance condition.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.18.30",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01g1M",
+        "01Ja2",
+        "01sUc",
+        "01SSP",
+        "01XF1",
+        "01Mig",
+        "01HwW",
+        "01YeZ",
+        "01fwr",
+        "01suC",
+        "01Px1",
+        "01AYP",
+        "01DRn",
+        "01eu8",
+        "01Gvf",
+        "01rUH",
+        "01Ndd"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "722d0c00f775875e880fcae5e361869b2a3bfd31fb602d6948d46199fe6c3e61",
+      "candidate": "He said, “Please let my Lord not be angry, and let me speak. Perhaps thirty will be found there.” He said, “I will not do it if I find thirty there.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Intercession remains dialogue, not a report of God being compelled.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.18.31",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01AS3",
+        "01NNB",
+        "01ooW",
+        "0144e",
+        "011ML",
+        "01Lr5",
+        "01V22",
+        "01aa5",
+        "01Pbw",
+        "015M6",
+        "01Fdk",
+        "01Pwi",
+        "01kSx",
+        "01488",
+        "01Mix",
+        "01Nt6"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "b093028290ce0c837873ee69bfdf2a33488c9f255485f14ed055ab77f62a1a6c",
+      "candidate": "He said, “Look, I have ventured to speak to my Lord. Perhaps twenty will be found there.” He said, “I will not destroy it on account of the twenty.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Preserve condition and forbearance distinction.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.18.32",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01JC3",
+        "01ieh",
+        "01ASQ",
+        "01NoG",
+        "01CEp",
+        "01ngB",
+        "01yLn",
+        "01akE",
+        "01QRH",
+        "01G4s",
+        "01mzP",
+        "01VHe",
+        "016MU",
+        "01DbG",
+        "01ecu",
+        "01jQu",
+        "01Bcc"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "383ae20a82b1745f44379213fe006be662a552a73d4a6a3b5216e4f4e22facb4",
+      "candidate": "He said, “Please let my Lord not be angry, and let me speak just this once. Perhaps ten will be found there.” He said, “I will not destroy it on account of the ten.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Last stated number ten; neither an exhaustive census nor statement that destruction is obligatory below ten.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.18.33",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01EVD",
+        "01yJE",
+        "01cfw",
+        "016j8",
+        "01EEK",
+        "012ZK",
+        "01T4o",
+        "01SGX",
+        "01ExA",
+        "01kGa"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "ab84c62113b861c34a3b7118636deea8596ff47b237131001af4862fef1a46a1",
+      "candidate": "YHWH went away when he had finished speaking to Abraham, and Abraham returned to his place.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Narrative departure as in 17:22, not a general theory of divine location.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    }
+  ]
+}

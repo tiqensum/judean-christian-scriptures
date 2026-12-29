@@ -1,0 +1,195 @@
+/-! Models of explicitly scoped relations in Gen 18–19 and reception.
+No theorem purports to prove lexical interpretation or final destiny from Boolean data. -/
+structure PurposeFrame where
+  known : Bool
+  teachCharge : Bool
+  keepWayCharge : Bool
+  righteousnessCharge : Bool
+  justiceCharge : Bool
+  actualTeaching : Bool
+  actualJustice : Bool
+  promiseReceived : Bool
+  deriving DecidableEq
+
+-- Gen 18:19 two purpose clauses; "known" retains Hebrew rather than making lexical election identity an axiom.
+def abrahamPurpose (p : PurposeFrame) : Prop :=
+  p.known = true ∧ p.teachCharge = true ∧ p.keepWayCharge = true ∧
+  p.righteousnessCharge = true ∧ p.justiceCharge = true
+def commissioned : PurposeFrame := ⟨true,true,true,true,true,false,false,false⟩
+def enacted : PurposeFrame := ⟨true,true,true,true,true,true,true,true⟩
+theorem purpose_includes_household_instruction (p : PurposeFrame) (h : abrahamPurpose p) :
+    p.teachCharge = true ∧ p.keepWayCharge = true := by
+  exact ⟨h.2.1,h.2.2.1⟩
+theorem purpose_includes_righteousness_and_justice (p : PurposeFrame) (h : abrahamPurpose p) :
+    p.righteousnessCharge = true ∧ p.justiceCharge = true := by
+  exact ⟨h.2.2.2.1,h.2.2.2.2⟩
+theorem privilege_without_justice_mandate_incompatible (p : PurposeFrame)
+    (h : abrahamPurpose p) : p.justiceCharge ≠ false := by
+  have j := h.2.2.2.2
+  simp [j]
+theorem purpose_not_identical_to_actual_enactment :
+    abrahamPurpose commissioned ∧ commissioned.actualJustice = false ∧
+    abrahamPurpose enacted ∧ enacted.actualJustice = true := by
+  simp [abrahamPurpose, commissioned, enacted]
+theorem purpose_not_identical_to_completed_receipt :
+    abrahamPurpose commissioned ∧ commissioned.promiseReceived = false ∧
+    abrahamPurpose enacted ∧ enacted.promiseReceived = true := by
+  simp [abrahamPurpose, commissioned, enacted]
+-- These countermodels concern only the purpose-clause content; no claim Abraham never taught or acted justly.
+
+-- Gen 18:26–32 six explicit forbearance conditions. "Found at least n" is an explicit model reading
+-- of finding n people, not an assertion that an exhaustive count was made.
+def forbearance (found : Nat) (destroyed : Bool) : Prop :=
+  (50 ≤ found → destroyed = false) ∧ (45 ≤ found → destroyed = false) ∧
+  (40 ≤ found → destroyed = false) ∧ (30 ≤ found → destroyed = false) ∧
+  (20 ≤ found → destroyed = false) ∧ (10 ≤ found → destroyed = false)
+theorem all_six_pledges_satisfied_by_spared (n : Nat) : forbearance n false := by
+  simp [forbearance]
+theorem finding_ten_suffices_for_forbearance (n : Nat) (d : Bool)
+    (h : forbearance n d) (ten : 10 ≤ n) : d = false := h.2.2.2.2.2 ten
+theorem destruction_excludes_found_ten_under_pledge (n : Nat) (h : forbearance n true) :
+    ¬ 10 ≤ n := by
+  intro ten
+  have clash := h.2.2.2.2.2 ten
+  cases clash
+theorem below_ten_does_not_require_destruction :
+    forbearance 9 false ∧ forbearance 9 true := by simp [forbearance]
+theorem found_count_not_identical_to_actual_count :
+    ∃ actual found : Nat, found ≤ actual ∧ forbearance found true ∧ 10 ≤ actual := by
+  exact ⟨10,9,by decide,by simp [forbearance],by decide⟩
+-- Outcry and confirmation are distinct information states, not a claim God lacked knowledge.
+structure Inquiry where
+  complaint : Bool
+  examination : Bool
+  confirmation : Bool
+  deriving DecidableEq
+def allegation : Inquiry := ⟨true,false,false⟩
+def adjudicated : Inquiry := ⟨true,true,true⟩
+theorem complaint_not_confirmation :
+    allegation.complaint = true ∧ allegation.confirmation = false ∧
+    adjudicated.complaint = true ∧ adjudicated.confirmation = true := by decide
+
+-- Gen 19:16–29 literal historical distinctions; no moral rank assigned to unlabelled persons.
+structure RescueFrame where
+  initiallyExtracted : Bool
+  laterEscaped : Bool
+  receivedWarning : Bool
+  deriving DecidableEq
+def lot : RescueFrame := ⟨true,true,true⟩
+def wife : RescueFrame := ⟨true,false,true⟩
+theorem initial_extraction_not_completed_escape :
+    wife.initiallyExtracted = true ∧ wife.laterEscaped = false := by decide
+theorem same_initial_rescue_distinct_outcome :
+    lot.initiallyExtracted = wife.initiallyExtracted ∧
+    lot.laterEscaped ≠ wife.laterEscaped := by decide
+theorem warning_not_sufficient_for_escape :
+    wife.receivedWarning = true ∧ wife.laterEscaped = false := by decide
+structure DestructionFrame where
+  cityOverturned : Bool
+  lotEscaped : Bool
+  zoarSpared : Bool
+  divineCompassion : Bool
+  abrahamRemembered : Bool
+  lotLingered : Bool
+  deriving DecidableEq
+def narrative : DestructionFrame := ⟨true,true,true,true,true,true⟩
+theorem judgment_and_mercy_coexist :
+    narrative.cityOverturned = true ∧ narrative.lotEscaped = true ∧ narrative.zoarSpared = true := by decide
+theorem compassion_and_remembrance_both_attested :
+    narrative.divineCompassion = true ∧ narrative.abrahamRemembered = true := by decide
+theorem compassionate_rescue_not_perfect_initial_response :
+    narrative.lotLingered = true ∧ narrative.divineCompassion = true ∧ narrative.lotEscaped = true := by decide
+-- Countermodel to equating the later righteous characterization with commendation of every action.
+structure LotWitness where
+  calledRighteous : Bool
+  harmfulProposalReported : Bool
+  rescued : Bool
+  deriving DecidableEq
+def lotWitness : LotWitness := ⟨true,true,true⟩
+theorem righteous_label_not_faultlessness :
+    lotWitness.calledRighteous = true ∧ lotWitness.harmfulProposalReported = true ∧ lotWitness.rescued = true := by decide
+-- Ezek 16:49–50 + Gen 19 and Jude 7: multiple attested grounds, not independently sufficient conditions.
+inductive Ground where
+  | pride | neglectPoor | violentThreat | sexualWrong | abomination
+  deriving DecidableEq
+def attested : Ground → Bool
+  | .pride | .neglectPoor | .violentThreat | .sexualWrong | .abomination => true
+theorem social_and_sexual_wrong_attested :
+    attested .neglectPoor = true ∧ attested .sexualWrong = true ∧ attested .violentThreat = true := by decide
+theorem no_single_ground_exhausts_attestations (g : Ground) :
+    ∃ other : Ground, other ≠ g ∧ attested other = true := by
+  cases g with
+  | pride => exact ⟨.neglectPoor, by decide,rfl⟩
+  | neglectPoor => exact ⟨.pride,by decide,rfl⟩
+  | violentThreat => exact ⟨.pride,by decide,rfl⟩
+  | sexualWrong => exact ⟨.pride,by decide,rfl⟩
+  | abomination => exact ⟨.pride,by decide,rfl⟩
+-- Amos 3:2: known Israel is called to account; selection is no exemption.
+structure AccountabilityFrame where
+  knownPeople : Bool
+  iniquity : Bool
+  calledToAccount : Bool
+  deriving DecidableEq
+def amosIsrael : AccountabilityFrame := ⟨true,true,true⟩
+theorem known_people_not_immune_to_accountability :
+    amosIsrael.knownPeople = true ∧ amosIsrael.calledToAccount = true := by decide
+-- Rom 2:6,11–16: model invariance under identity when relevant evidence is equal.
+-- Relevant knowledge/access is a parameter; no total soteriology or actual algorithm is asserted.
+structure JudgmentRecord where
+  privilegedOrigin : Bool
+  conductWrong : Bool
+  accessToInstruction : Bool
+  deriving DecidableEq
+def relevantRecord (r : JudgmentRecord) := (r.conductWrong,r.accessToInstruction)
+def impartial (f : JudgmentRecord → Bool) : Prop :=
+  ∀ p q, relevantRecord p = relevantRecord q → f p = f q
+def relevantDecision (r : JudgmentRecord) : Bool := r.conductWrong
+theorem relevant_decision_is_impartial : impartial relevantDecision := by
+  intro p q h
+  exact congrArg Prod.fst h
+theorem impartiality_excludes_ancestry_favoritism (f : JudgmentRecord → Bool)
+    (h : impartial f) (p q : JudgmentRecord) (same : relevantRecord p = relevantRecord q) :
+    f p = f q := h p q same
+
+-- Ezek 18:20–24: two explicit directions of turn and own responsibility.
+inductive Conduct where | righteous | wicked
+  deriving DecidableEq
+def lifeAfter : Conduct → Conduct → Bool
+  | .wicked, .righteous => true
+  | .righteous, .wicked => false
+  | .righteous, .righteous => true
+  | .wicked, .wicked => false
+theorem wicked_turn_promised_life : lifeAfter .wicked .righteous = true := by decide
+theorem righteous_turn_warning_of_death : lifeAfter .righteous .wicked = false := by decide
+theorem prior_status_not_irrevocable :
+    lifeAfter .righteous .righteous ≠ lifeAfter .righteous .wicked ∧
+    lifeAfter .wicked .wicked ≠ lifeAfter .wicked .righteous := by decide
+-- The model is a scoped life/death promise, not an identification of all temporal death with judgment.
+def child'sOwnOutcome (_parent : Conduct) (child : Conduct) := lifeAfter child child
+theorem parent_guilt_not_transferred_in_own_responsibility_model (p q c : Conduct) :
+    child'sOwnOutcome p c = child'sOwnOutcome q c := rfl
+-- Historical overthrow, example of judgment and later accountability remain distinct.
+structure ReceptionFrame where
+  historicOverthrow : Bool
+  exampleOfJudgment : Bool
+  laterJudgmentReference : Bool
+  ongoingConsciousPunishment : Bool
+  deriving DecidableEq
+def receptionEvidence (r : ReceptionFrame) : Prop :=
+  r.historicOverthrow = true ∧ r.exampleOfJudgment = true ∧ r.laterJudgmentReference = true
+theorem historical_destruction_not_a_complete_final_state_model :
+    (∃ r, receptionEvidence r ∧ r.ongoingConsciousPunishment = true) ∧
+    (∃ r, receptionEvidence r ∧ r.ongoingConsciousPunishment = false) := by
+  exact ⟨⟨⟨true,true,true,true⟩,⟨rfl,rfl,rfl⟩,rfl⟩,
+    ⟨⟨true,true,true,false⟩,⟨rfl,rfl,rfl⟩,rfl⟩⟩
+-- Rom 3–4: gift and reckoning; Jas 2: enacted/working faith. Keep status and conduct separate.
+structure GraceFrame where
+  gift : Bool
+  faith : Bool
+  livingWorks : Bool
+  earnedGrant : Bool
+  deriving DecidableEq
+def graceAndResponse : GraceFrame := ⟨true,true,true,false⟩
+theorem grace_and_enacted_faith_compatible :
+    graceAndResponse.gift = true ∧ graceAndResponse.faith = true ∧
+    graceAndResponse.livingWorks = true ∧ graceAndResponse.earnedGrant = false := by decide

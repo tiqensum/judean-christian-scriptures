@@ -18,6 +18,7 @@ jobs:
       - run: python3 tools/shared_seedbed.py
       - run: python3 tools/genesis_promise_bridge.py
       - run: python3 tools/isaac_ishmael_bridge.py
+      - run: python3 tools/election_justice_bridge.py
       - run: python3 -m unittest discover -s tests -v
       - run: python3 tools/jcs.py render
       - run: git diff --exit-code

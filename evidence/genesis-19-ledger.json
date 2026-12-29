@@ -1,0 +1,1916 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "verse": "Gen.19.1",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01wwe",
+        "01ej6",
+        "01iJP",
+        "01MEP",
+        "01BRP",
+        "01q73",
+        "01SDq",
+        "01kXh",
+        "01URX",
+        "01gMf",
+        "01E6M",
+        "011A6",
+        "01BJQ",
+        "01XqG",
+        "01nEn",
+        "01ket"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "b8c02edd4bd4b251a9fe5b9d26a510ae9cd0e5cfbef573588182eabbbeae731f",
+      "candidate": "The two messengers came to Sodom in the evening while Lot was sitting in the gate of Sodom. Lot saw them, rose to meet them, and bowed with his face to the ground.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Two malakhim identified here; connection to 18:2,22 does not determine an exhaustive ontology. Gate is narrative location.",
+        "alternatives": [
+          "two angels"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.19.2",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01V6E",
+        "01UwW",
+        "01RnX",
+        "017PA",
+        "01bf2",
+        "01mxX",
+        "01Fbc",
+        "01B6k",
+        "011Kb",
+        "01Ue8",
+        "01oJZ",
+        "01vaQ",
+        "0139o",
+        "01RyG",
+        "01y4Q",
+        "01xya",
+        "01gpN",
+        "01wiL",
+        "01Qu5",
+        "01L3T"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "6e99afb3786b4113646cce1cde011a967523671cd0959ed49d88a00ead9b9780",
+      "candidate": "He said, “Look, please, my lords, turn aside to your servant’s house, spend the night, wash your feet, and rise early and go on your way.” They said, “No, for we will spend the night in the square.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Plural address, contrasting 18:3. Hospitality offered.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.19.3",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01dpv",
+        "016Kf",
+        "015Nn",
+        "01R25",
+        "01d3e",
+        "01jsg",
+        "01H7t",
+        "01mvX",
+        "01RMf",
+        "01Lmi",
+        "01frn",
+        "01ukw",
+        "01VKd",
+        "01tjY"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "033c5f2a7d17a898ad130a56e6a87f69f8f8f001931dcb6cd2e1dae961e5ec05",
+      "candidate": "He urged them strongly, and they turned aside to him and entered his house. He made them a feast, baked unleavened bread, and they ate.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Mishteh feast/drinking occasion; no implication of a formal ritual.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.19.4",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01L7A",
+        "01CiC",
+        "015Lz",
+        "017uH",
+        "01pEG",
+        "01m4Z",
+        "01Cmt",
+        "01hg2",
+        "01MDe",
+        "01ezg",
+        "01pE4",
+        "01p3k",
+        "01d1y",
+        "01xV8",
+        "017xo"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "09d426dd71c1c007fe3fdc8b9afab808cd26d234d7138db203b9886c4143c7bd",
+      "candidate": "Before they lay down, the men of the city, the men of Sodom, surrounded the house, from young to old, all the people from every quarter.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Narrative collective description is not a separately enumerated census of every individual resident.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.19.5",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01PPv",
+        "01Eci",
+        "01PW7",
+        "01kag",
+        "01ne1",
+        "0174j",
+        "01Cip",
+        "0143X",
+        "013p9",
+        "01fiw",
+        "01vHw",
+        "01s8T",
+        "01ZaN",
+        "01nYc",
+        "01u3e"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "15e9afa6e1692c52962c2f9902b989edb2fd3b316724aafe70d1311ddce25c54",
+      "candidate": "They called to Lot and said to him, “Where are the men who came to you tonight? Bring them out to us, so that we may know them.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Yada in this context denotes a threatening sexual demand, clarified by 19:8–9 and Swete; retain know with contextual note. Not a neutral request for acquaintance.",
+        "alternatives": [
+          "so that we may have sexual relations with them"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.19.6",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "0139m",
+        "01dJf",
+        "01mri",
+        "01QxH",
+        "01U84",
+        "01Jy2",
+        "01HnU"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "80b90c1c53d887e3247984007b1a91de00f05905afd3f090f927376ced60cfab",
+      "candidate": "Lot went out to them at the entrance and shut the door behind him.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Narrated action, not endorsement of subsequent proposal.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.19.7",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01zRD",
+        "012v1",
+        "01zJL",
+        "01RMN",
+        "01eF6"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "167418652814f55af364d9568996fdc90155bab35aa71d81e7a91b5fb18fbc81",
+      "candidate": "He said, “Please, my brothers, do not act wickedly.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Explicit moral objection to crowd's conduct.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.19.8",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "013VC",
+        "014tQ",
+        "01mn8",
+        "01k1n",
+        "01LbT",
+        "0118q",
+        "01MDc",
+        "01Yeh",
+        "01khD",
+        "011Qt",
+        "01onH",
+        "012Kd",
+        "01LPE",
+        "01Anu",
+        "01YWY",
+        "01FkQ",
+        "01vf3",
+        "01y8F",
+        "01uwa",
+        "01quH",
+        "01FKK",
+        "01EY9",
+        "013bJ",
+        "01Euh",
+        "01cUS",
+        "01Kn2",
+        "01VLr",
+        "01esu",
+        "01FiZ"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "f51fa3769abee06bbd9678a17895817144478ee741bc88e8bf62e51cf9f474e7",
+      "candidate": "Look, I have two daughters who have not known a man. Let me bring them out to you, and do to them what is good in your eyes; only do nothing to these men, for they have come under the shelter of my roof.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Reported harmful proposal, not divine command or commendation. Knowledge here sexual; comparison constrains 19:5. The messengers intervene rather than enact his offer.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.19.9",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01RZJ",
+        "018Zb",
+        "01Lat",
+        "01dYo",
+        "01b1b",
+        "01HdC",
+        "01wTV",
+        "01dAy",
+        "01HvE",
+        "018ac",
+        "01fZx",
+        "01zSb",
+        "016FX",
+        "01yVJ",
+        "01Jp4",
+        "0147f",
+        "01sbC",
+        "018UN",
+        "01cbJ",
+        "01wTH"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "1bc7c88a83c471ddb5970576c15a7c0e2e60e2255d2fce862cf490fd6125054e",
+      "candidate": "They said, “Stand back!” And they said, “This one came to sojourn, and he would indeed act as judge! Now we will do worse to you than to them.” They pressed hard against the man Lot and drew near to break the door.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Emphatic shafat/infinitive, hostile accusation; rejection of sojourner and threat directly attested, not just inhospitality.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.19.10",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01sDn",
+        "011fa",
+        "014Hx",
+        "01J4p",
+        "01eKA",
+        "01kof",
+        "01oxJ",
+        "01Lkz",
+        "01a35",
+        "0185C",
+        "01duB",
+        "01Dd8"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "affee29a15c0c1c1fb400ecb5d54cda0ca8aa3c7108134b73b0d294ebeec9240",
+      "candidate": "The men reached out their hands, brought Lot in to themselves in the house, and shut the door.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Messengers protect Lot; alternative to his offer is enacted.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.19.11",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "012Ez",
+        "01zgP",
+        "01K1F",
+        "01F8k",
+        "01yie",
+        "01AGX",
+        "01QZQ",
+        "01iJj",
+        "019tK",
+        "01cdf",
+        "01ViQ",
+        "016Gq",
+        "01xzK"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "39b401fb682f103019f4e486f1b67672dbfb2d9982af0b45893455cea6749828",
+      "candidate": "They struck the men at the entrance of the house with blindness, from small to great, and they wearied themselves trying to find the entrance.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Sanverim rare, compare 2 Kgs 6:18; exact condition uncertain.",
+        "alternatives": [
+          "dazzling blindness"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.19.12",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01M3A",
+        "01ixU",
+        "01grk",
+        "01cot",
+        "01K5A",
+        "01EZv",
+        "01z5E",
+        "01V3V",
+        "01SE1",
+        "01thM",
+        "012ww",
+        "01GEX",
+        "01V1p",
+        "01bZG",
+        "01mCK",
+        "01t2E",
+        "01vxV",
+        "01Jbi"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "e0769ae05f74d2f4aba4c91cdc9a2020d95b4e20bdd6ca9b7874b652b17f016b",
+      "candidate": "The men said to Lot, “Who else do you have here? A son-in-law, your sons, your daughters, and whoever belongs to you in the city—bring them out of the place.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Warning reaches household; listed categories need not imply every category is present.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.19.13",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01Cwm",
+        "01ugN",
+        "013S6",
+        "01Zpg",
+        "01XbK",
+        "01Rfy",
+        "01nMK",
+        "01igt",
+        "01J8d",
+        "01Zuf",
+        "01Vtr",
+        "01qwE",
+        "01KNV",
+        "01wr4",
+        "01vZL"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "0e37aaac16dff46515acbe46141998fb4f3436a5165a23e86e3feef287c8b358",
+      "candidate": "For we are about to destroy this place, because their outcry has become great before YHWH, and YHWH has sent us to destroy it.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Messengers as sent agents; outcry and commissioned judgment, not a separate divine identity.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.19.14",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01SzL",
+        "01vye",
+        "01mzs",
+        "01RUB",
+        "01b16",
+        "011Se",
+        "01s9f",
+        "011Z5",
+        "01Wis",
+        "01yWu",
+        "01MU6",
+        "01xmE",
+        "01TLt",
+        "01Gim",
+        "01Jv1",
+        "01hKn",
+        "01poz",
+        "01h7D",
+        "01W2Y",
+        "01BHc",
+        "01zPq",
+        "018Mb"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "1395108c4b5ce0cc866c8af78be192196f6ddb946e83feff3a27271e7e83b4c8",
+      "candidate": "Lot went out and spoke to his sons-in-law, those taking his daughters, saying, “Rise, get out of this place, for YHWH is about to destroy the city.” But in the eyes of his sons-in-law he seemed to be joking.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Hebrew participle may indicate marrying or already married; Swete already taken. Warning and dismissal narrated, not explicit individualized final fate.",
+        "alternatives": [
+          "who were to marry his daughters"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.19.15",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01DU5",
+        "01GoH",
+        "01Rco",
+        "01qxv",
+        "01teJ",
+        "01Yjt",
+        "01RDD",
+        "01Y1A",
+        "019gc",
+        "01DDp",
+        "01w2a",
+        "0152N",
+        "013Jb",
+        "01AaT",
+        "01rmh",
+        "01M5h",
+        "01SLw",
+        "01mzL",
+        "01s1q"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "6f000423c48ea615753e35db9d27e54856a9874cee345eb6f955c6b0997f12df",
+      "candidate": "As the dawn rose, the messengers urged Lot, saying, “Rise, take your wife and your two daughters who are here, lest you be swept away in the iniquity of the city.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Avon may concern guilt or its consequences. Shared calamity possibility is distinguished from individual guilt.",
+        "alternatives": [
+          "in the punishment of the city"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.19.16",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01L75",
+        "01hfu",
+        "01JV9",
+        "01Luf",
+        "01dyW",
+        "01cfy",
+        "01bm3",
+        "01X1G",
+        "01DAz",
+        "01cG2",
+        "01SiW",
+        "013KU",
+        "01HCz",
+        "01uez",
+        "01t7Z",
+        "01KG3"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "cd0f86a582f712486aef2350decee863b62752666437f13ab7ee1c0ccdccc350",
+      "candidate": "But he lingered, and the men took hold of his hand, his wife’s hand, and the hands of his two daughters, because of YHWH’s compassion for him. They brought him out and set him outside the city.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Hebrew compassion explicit; Swete describes the Lord sparing him. Assistance despite delay; not a merit-only or coercion-universal rule.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.19.17",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01BNm",
+        "01S39",
+        "0166Y",
+        "011wE",
+        "01LNG",
+        "011VD",
+        "01Sti",
+        "019UL",
+        "01jTj",
+        "01yoM",
+        "01u9c",
+        "01npB",
+        "01nhG",
+        "01FcX",
+        "01fZ4",
+        "0156D",
+        "013Lr",
+        "01NnT",
+        "01TQz"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "acd9b390ea34fbb22c63e1a6a28c9cfae07b66eb8e5e5cb6672c10299bbd2d53",
+      "candidate": "When they had brought them outside, he said, “Escape for your life! Do not look behind you, and do not stop anywhere in the plain. Escape to the mountain, lest you be swept away.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Nephesh denotes one's life here; Hebrew singular speaker, Swete plural. Warning distinguishes initial extraction from continued escape.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.19.18",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01rfK",
+        "01fa5",
+        "01cLe",
+        "01b9p",
+        "01iWG",
+        "01v6C"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "15234dd33a60151280542815f0c3b2092677a35a7c48ce521cb712e7d3bb17b4",
+      "candidate": "Lot said to them, “Please, no, my Lord.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Plural recipients then singular vocalized Adonai; preserve address distinction without settling speaker identity.",
+        "alternatives": [
+          "my lord"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.19.19",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01nag",
+        "01gmi",
+        "01ERU",
+        "01t7c",
+        "01Y1F",
+        "01JXq",
+        "01W2g",
+        "01M8k",
+        "01KnE",
+        "01hDB",
+        "01LFh",
+        "01EWr",
+        "01rHN",
+        "01LDD",
+        "01dAG",
+        "01B9T",
+        "01m7U",
+        "01coZ",
+        "01pkN",
+        "012TP",
+        "01p9B",
+        "01Wz8",
+        "01CFE"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "edf01a1edb70ae81d30625bb0a90a17503acb88acd769255e3b8ef104dd0f885",
+      "candidate": "Look, your servant has found favor in your eyes, and you have made great the kindness you have shown me by keeping my life alive. But I cannot escape to the mountain, lest the calamity overtake me and I die.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Chesed kindness; Swete righteousness, eleos for favor. Nephesh life preserved, opposite death; no ontological claim about an immaterial soul.",
+        "alternatives": [
+          "by preserving my life"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.19.20",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01wi9",
+        "01T67",
+        "01biA",
+        "01u4V",
+        "01wS9",
+        "01rAC",
+        "01jq8",
+        "01R4y",
+        "01EfW",
+        "01U9o",
+        "01VJW",
+        "01c6w",
+        "01RJ6",
+        "01mKe",
+        "01Z2i",
+        "01e3B",
+        "017Pd"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "eb0f4500a77b69f63adbda690ba45a2b3ea6f8604000ad311aaa6a136891ed8d",
+      "candidate": "Look, this city is near enough to flee to, and it is small. Please let me escape there—is it not small?—and let my life be preserved.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Mits'ar wordplay with name Zoar; Swete adds because of you. Preserve request as request.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.19.21",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01Lgc",
+        "01RLL",
+        "01XTN",
+        "019j9",
+        "01xRk",
+        "01agE",
+        "0199n",
+        "01SnR",
+        "01aw2",
+        "01x3j",
+        "018ZD",
+        "01hyj",
+        "01ADU",
+        "01shc"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "b86b20cc93c9ac9abe5ab629d2b2cad6a41cd77366c4478d21a56d7d878bb226",
+      "candidate": "He said to him, “Look, I have granted you this request also, not to overthrow the city of which you have spoken.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Nasa panim idiom of granting favor; Zoar reprieve cannot establish universal exception formula.",
+        "alternatives": [
+          "I have lifted your face in this matter also"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.19.22",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01uS9",
+        "01bxp",
+        "01TxD",
+        "01Txd",
+        "01Zqo",
+        "01eXv",
+        "0174M",
+        "01KQd",
+        "01QLn",
+        "01Rz1",
+        "01AR3",
+        "016J4",
+        "017AJ",
+        "01rrT",
+        "01zc1",
+        "01t1p",
+        "01Nsw"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "593de881aa4c6f9177ca00adad61845081359bf8e0e89c7bb63e42e534ba6316",
+      "candidate": "Hurry, escape there, for I cannot do anything until you arrive there.” Therefore the name of the city was called Zoar.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Narrated restraint until escape; do not infer a universal physical inability; name linked to smallness.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.19.23",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01H4B",
+        "01yhE",
+        "01TCJ",
+        "01HLL",
+        "01VMR",
+        "01nHt",
+        "01uVh"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "c3ec251c5e88b21c7dfd100d9e5efb0bcda4d4c3ade7b6010dd476d678fa1e81",
+      "candidate": "The sun had risen over the earth, and Lot had entered Zoar.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Arrival before overthrow; chronology internal to account.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.19.24",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01j46",
+        "01tWx",
+        "013VF",
+        "01a9R",
+        "01BUv",
+        "016Ay",
+        "01buH",
+        "01s74",
+        "01Qem",
+        "01okp",
+        "015Q5",
+        "01qJK"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "6c0be3374034301db86917d7270c78de21110bdc1bffd2732f0dd5e32a2077cd",
+      "candidate": "YHWH rained sulfur and fire on Sodom and Gomorrah, from YHWH, from the heavens.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Retain repeated divine name and source relation; grammatical repetition alone does not decide numerical divine ontology.",
+        "alternatives": [
+          "brimstone and fire"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.19.25",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01QZB",
+        "01Br9",
+        "01CaP",
+        "012Jq",
+        "01UQf",
+        "01koC",
+        "01xyV",
+        "01Leq",
+        "01RrD",
+        "01Kv1",
+        "01S8w",
+        "01hEe",
+        "01PTn"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "e1bb00c48bff70962bdaf48211019f897c44b6f755dd980c048f1927249003a7",
+      "candidate": "He overthrew those cities and all the plain, all the inhabitants of the cities, and the vegetation of the ground.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Earlier Zoar exception and extraction preserved in narrative scope; do not convert into all inhabitants without exception or final spiritual destiny. Swete adds where Lot dwelt.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.19.26",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01T7k",
+        "01vKW",
+        "01quk",
+        "01Qsp",
+        "01q5z",
+        "01rTe"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "8987f3c43cb937bb8151cc401b88fdfc296579aa83b003f96ddc412301932525",
+      "candidate": "His wife looked back from behind him, and she became a pillar of salt.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Initial removal in 19:16 is not completed escape; compare Luke 17:32. Narrative does not establish her internal motive.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.19.27",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01CMT",
+        "01npi",
+        "01f16",
+        "017Yx",
+        "014CA",
+        "01bwy",
+        "01gtP",
+        "01QYM",
+        "01NXX",
+        "01JFS",
+        "01vz1"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "9b88efa839235b9b84d20ccf10a535f1d76207f4aa4ef25b0fc2af6d0179d0a1",
+      "candidate": "Abraham rose early in the morning and went to the place where he had stood before YHWH.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Resumes 18:22, intercession setting.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.19.28",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "013P6",
+        "018so",
+        "01YUp",
+        "01N5y",
+        "01G2c",
+        "01MUh",
+        "01rRV",
+        "01y81",
+        "01oA4",
+        "01f9w",
+        "01PwW",
+        "01Fkn",
+        "01bpn",
+        "01ywD",
+        "01hBi",
+        "019jd",
+        "01NGN"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "5330d2fbc29d8ed865b49f52c4dc9e01f49a45c08880a721d892b02f38719a02",
+      "candidate": "He looked down toward Sodom and Gomorrah and over all the land of the plain, and he saw, and look, smoke from the land was rising like smoke from a kiln.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Qitor smoke/vapor; Swete flame and vapor. No assumption of ongoing flame forever.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.19.29",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "0131w",
+        "01nHz",
+        "01yym",
+        "01yHv",
+        "01D9G",
+        "01ZkS",
+        "017eY",
+        "015KS",
+        "01QMc",
+        "01vNk",
+        "01Rs6",
+        "01aq4",
+        "01yyt",
+        "01J2d",
+        "01CqT",
+        "01MTY",
+        "01VoC",
+        "01Vpi",
+        "01PBT",
+        "01HGR",
+        "016sk",
+        "01k8E"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "a664acc3e7c3666d254da683ea7f8c0a8c609010104ccc68581b610bd1fc945d",
+      "candidate": "When God destroyed the cities of the plain, God remembered Abraham and sent Lot out of the midst of the overthrow, when he overthrew the cities in which Lot had lived.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Narrative expressly ties remembrance of Abraham to Lot's extraction; distinguish compassion in 19:16, intercession in 18, and later characterization in 2 Pet 2:7–8. No exhaustive cause equation.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.19.30",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "012HU",
+        "01ULv",
+        "01eXZ",
+        "01pUs",
+        "0192R",
+        "01M7V",
+        "01N33",
+        "01wN2",
+        "0168n",
+        "01GAD",
+        "011ee",
+        "01dZh",
+        "01cKU",
+        "01bSE",
+        "01EWA",
+        "01zWo",
+        "01djv"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "81077dbc1f631f44a15d3e6a5652a71c17920c2628db18f2a7a6d1b956346f8d",
+      "candidate": "Lot went up from Zoar and lived in the mountain with his two daughters, because he was afraid to live in Zoar. He lived in a cave, he and his two daughters.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Offer of temporary refuge and later fear are distinct; not a divine command to leave Zoar here.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.19.31",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01Ukr",
+        "01UM1",
+        "01Ubd",
+        "01oqY",
+        "01HYy",
+        "01dH2",
+        "01SSn",
+        "019WF",
+        "01Ddt",
+        "01xK2",
+        "01DPi",
+        "01D8e",
+        "01Sx9",
+        "01im8"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "8b511b97cbafe5b8a4109e7802ea887b399c5cdfaba76bad83704632cd344233",
+      "candidate": "The firstborn said to the younger, “Our father is old, and there is no man in the land to come in to us according to the way of all the earth.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Speaker's assertion, not narrator's worldwide census; context follows a localized disaster.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.19.32",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01Enx",
+        "013mF",
+        "01Lmj",
+        "01Wuy",
+        "01SLZ",
+        "01ooD",
+        "01wcw",
+        "01c32",
+        "01Xsg",
+        "01sZv"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "3fbcb5cfe92ca3112aeb037c7e668aadf1a90843582a19f65ae67e204b30842b",
+      "candidate": "Come, let us give our father wine to drink and lie with him, so that we may preserve offspring from our father.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Reported plan for incest and impairment, not endorsement. Collective zera offspring.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.19.33",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01S9x",
+        "01CfQ",
+        "01ZGT",
+        "01zLW",
+        "01tDQ",
+        "01oNh",
+        "01S1Y",
+        "01DG9",
+        "01BDe",
+        "01D2q",
+        "01qAx",
+        "01axC",
+        "01o6W",
+        "01x5r",
+        "018x6"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "ff6661a607de1895b36d132df90731070834765c6cc1dfdcb685145de58eedea",
+      "candidate": "They gave their father wine to drink that night, and the firstborn went in and lay with her father; he did not know when she lay down or when she rose.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Non-awareness explicitly narrated; dotted Hebrew letters in last clause. No consent implied.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.19.34",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01LnD",
+        "01iU5",
+        "01HeA",
+        "01FnB",
+        "01fF5",
+        "01hRX",
+        "01Rdj",
+        "01FNm",
+        "01HZS",
+        "01UKW",
+        "014RJ",
+        "01EPF",
+        "01BNN",
+        "01osb",
+        "01xWk",
+        "01Kkd",
+        "01M8D",
+        "013w9",
+        "01TQy",
+        "01cG9",
+        "01nVF"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "8f327c6643d6d5118dc0006c1c646ff0bcddec6ddf19e844e2e7002abbf21c5e",
+      "candidate": "The following day the firstborn said to the younger, “Look, I lay with my father last night. Let us give him wine to drink tonight also; go in and lie with him so that we may preserve offspring from our father.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Reported speech; narrative retains harmful conduct after temporal rescue.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.19.35",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "016xK",
+        "01MQy",
+        "01Cnn",
+        "01rZz",
+        "01LLu",
+        "01frk",
+        "01e6d",
+        "01qrz",
+        "01yUB",
+        "01Qko",
+        "01Kxd",
+        "016Gp",
+        "01pHy",
+        "019px",
+        "01YdZ"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "86f477eb42d299622d13758b533b6710a889b6d1a052d0d475fea47400fe140f",
+      "candidate": "They gave their father wine to drink that night also, and the younger rose and lay with him; he did not know when she lay down or when she rose.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Non-awareness repeated, not a narrator's approval.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.19.36",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01GfP",
+        "018ms",
+        "014aE",
+        "01c85",
+        "016SP"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "209417a4fcb6c87720a76009532cba2abd1dc5639bfb64e76e8cac1783d519eb",
+      "candidate": "Both daughters of Lot became pregnant by their father.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Narrative result, not a normative genealogy.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.19.37",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01njU",
+        "01zbT",
+        "01PX2",
+        "01UJ6",
+        "014rn",
+        "01mdG",
+        "01tVz",
+        "01GRj",
+        "01J6b",
+        "01K5C",
+        "01xen"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "c1005564e95cf026f989c436194dc92105801910a3631f743b0611b07ab209c6",
+      "candidate": "The firstborn bore a son and called his name Moab. He is the father of Moab to this day.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Swete adds a name explanation 'from my father'; WLC does not explicitly gloss. No inherited guilt inferred for Moabites; compare Deut 24:16, Ezek 18 and Ruth.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.19.38",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01t7j",
+        "01nDA",
+        "01KhP",
+        "01cj2",
+        "01wEK",
+        "01h2t",
+        "018ES",
+        "01Qv8",
+        "019rU",
+        "01bak",
+        "019uw",
+        "01M4p",
+        "018MU",
+        "01PGb",
+        "01VUp"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "ecb88d5b7ec1de74de1fc3e751566306b868d1edfeed1452a92e4f038afabb6d",
+      "candidate": "The younger also bore a son and called his name Ben-ammi. He is the father of the sons of Ammon to this day.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Name form as Hebrew; Swete Amman and gloss son of my kin. No collective moral fate assigned to descendants.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    }
+  ]
+}

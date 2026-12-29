@@ -1,0 +1,149 @@
+text \<open>Scoped explicit models; not a derivation of language, a total metaphysics or an ultimate fate.\<close>
+record purpose_frame =
+  known :: bool
+  teach_charge :: bool
+  keep_way_charge :: bool
+  righteousness_charge :: bool
+  justice_charge :: bool
+  actual_teaching :: bool
+  actual_justice :: bool
+  promise_received :: bool
+definition abraham_purpose where
+ "abraham_purpose p \<longleftrightarrow> known p \<and> teach_charge p \<and> keep_way_charge p \<and> righteousness_charge p \<and> justice_charge p"
+definition commissioned :: purpose_frame where
+ "commissioned = \<lparr>known=True, teach_charge=True, keep_way_charge=True, righteousness_charge=True, justice_charge=True, actual_teaching=False, actual_justice=False, promise_received=False\<rparr>"
+definition enacted :: purpose_frame where
+ "enacted = \<lparr>known=True, teach_charge=True, keep_way_charge=True, righteousness_charge=True, justice_charge=True, actual_teaching=True, actual_justice=True, promise_received=True\<rparr>"
+lemma purpose_includes_household_instruction: "abraham_purpose p \<Longrightarrow> teach_charge p \<and> keep_way_charge p" by (auto simp: abraham_purpose_def)
+lemma purpose_includes_righteousness_and_justice: "abraham_purpose p \<Longrightarrow> righteousness_charge p \<and> justice_charge p" by (auto simp: abraham_purpose_def)
+lemma privilege_without_justice_mandate_incompatible: "abraham_purpose p \<Longrightarrow> justice_charge p \<noteq> False" by (simp add: abraham_purpose_def)
+lemma purpose_not_identical_to_actual_enactment:
+ "abraham_purpose commissioned \<and> \<not> actual_justice commissioned \<and> abraham_purpose enacted \<and> actual_justice enacted"
+ by (simp add: abraham_purpose_def commissioned_def enacted_def)
+lemma purpose_not_identical_to_completed_receipt:
+ "abraham_purpose commissioned \<and> \<not> promise_received commissioned \<and> abraham_purpose enacted \<and> promise_received enacted"
+ by (simp add: abraham_purpose_def commissioned_def enacted_def)
+definition forbearance :: "nat \<Rightarrow> bool \<Rightarrow> bool" where
+ "forbearance found destroyed \<longleftrightarrow> (50 \<le> found \<longrightarrow> \<not> destroyed) \<and> (45 \<le> found \<longrightarrow> \<not> destroyed) \<and> (40 \<le> found \<longrightarrow> \<not> destroyed) \<and> (30 \<le> found \<longrightarrow> \<not> destroyed) \<and> (20 \<le> found \<longrightarrow> \<not> destroyed) \<and> (10 \<le> found \<longrightarrow> \<not> destroyed)"
+lemma all_six_pledges_satisfied_by_spared: "forbearance n False" by (simp add: forbearance_def)
+lemma finding_ten_suffices_for_forbearance: "forbearance n d \<Longrightarrow> 10 \<le> n \<Longrightarrow> d = False" by (auto simp: forbearance_def)
+lemma destruction_excludes_found_ten_under_pledge: "forbearance n True \<Longrightarrow> \<not> 10 \<le> n" by (simp add: forbearance_def)
+lemma below_ten_does_not_require_destruction: "forbearance 9 False \<and> forbearance 9 True" by (simp add: forbearance_def)
+lemma found_count_not_identical_to_actual_count:
+ "\<exists>actual found :: nat. found \<le> actual \<and> forbearance found True \<and> 10 \<le> actual"
+ by (rule exI[where x=10], rule exI[where x=9], simp add: forbearance_def)
+record inquiry =
+  complaint :: bool
+  examination :: bool
+  confirmation :: bool
+definition allegation :: inquiry where "allegation = \<lparr>complaint=True, examination=False, confirmation=False\<rparr>"
+definition adjudicated :: inquiry where "adjudicated = \<lparr>complaint=True, examination=True, confirmation=True\<rparr>"
+lemma complaint_not_confirmation:
+ "complaint allegation \<and> \<not> confirmation allegation \<and> complaint adjudicated \<and> confirmation adjudicated"
+ by (simp add: allegation_def adjudicated_def)
+record rescue_frame =
+  initially_extracted :: bool
+  later_escaped :: bool
+  received_warning :: bool
+definition lot :: rescue_frame where "lot = \<lparr>initially_extracted=True, later_escaped=True, received_warning=True\<rparr>"
+definition wife :: rescue_frame where "wife = \<lparr>initially_extracted=True, later_escaped=False, received_warning=True\<rparr>"
+lemma initial_extraction_not_completed_escape: "initially_extracted wife \<and> \<not> later_escaped wife" by (simp add: wife_def)
+lemma same_initial_rescue_distinct_outcome: "initially_extracted lot = initially_extracted wife \<and> later_escaped lot \<noteq> later_escaped wife" by (simp add: lot_def wife_def)
+lemma warning_not_sufficient_for_escape: "received_warning wife \<and> \<not> later_escaped wife" by (simp add: wife_def)
+record destruction_frame =
+  city_overturned :: bool
+  lot_escaped :: bool
+  zoar_spared :: bool
+  divine_compassion :: bool
+  abraham_remembered :: bool
+  lot_lingered :: bool
+definition narrative :: destruction_frame where
+ "narrative = \<lparr>city_overturned=True, lot_escaped=True, zoar_spared=True, divine_compassion=True, abraham_remembered=True, lot_lingered=True\<rparr>"
+lemma judgment_and_mercy_coexist: "city_overturned narrative \<and> lot_escaped narrative \<and> zoar_spared narrative" by (simp add: narrative_def)
+lemma compassion_and_remembrance_both_attested: "divine_compassion narrative \<and> abraham_remembered narrative" by (simp add: narrative_def)
+lemma compassionate_rescue_not_perfect_initial_response: "lot_lingered narrative \<and> divine_compassion narrative \<and> lot_escaped narrative" by (simp add: narrative_def)
+record lot_witness =
+  called_righteous :: bool
+  harmful_proposal_reported :: bool
+  rescued :: bool
+definition lot_witness :: lot_witness where "lot_witness = \<lparr>called_righteous=True, harmful_proposal_reported=True, rescued=True\<rparr>"
+lemma righteous_label_not_faultlessness: "called_righteous lot_witness \<and> harmful_proposal_reported lot_witness \<and> rescued lot_witness" by (simp add: lot_witness_def)
+datatype ground = Pride | NeglectPoor | ViolentThreat | SexualWrong | Abomination
+fun attested :: "ground \<Rightarrow> bool" where
+ "attested Pride = True" | "attested NeglectPoor = True" | "attested ViolentThreat = True" | "attested SexualWrong = True" | "attested Abomination = True"
+lemma social_and_sexual_wrong_attested: "attested NeglectPoor \<and> attested SexualWrong \<and> attested ViolentThreat" by simp
+lemma no_single_ground_exhausts_attestations: "\<exists>other. other \<noteq> g \<and> attested other"
+proof (cases g)
+  case Pride
+  show ?thesis by (rule exI[where x=NeglectPoor], simp add: Pride)
+next
+  case NeglectPoor
+  show ?thesis by (rule exI[where x=Pride], simp add: NeglectPoor)
+next
+  case ViolentThreat
+  show ?thesis by (rule exI[where x=Pride], simp add: ViolentThreat)
+next
+  case SexualWrong
+  show ?thesis by (rule exI[where x=Pride], simp add: SexualWrong)
+next
+  case Abomination
+  show ?thesis by (rule exI[where x=Pride], simp add: Abomination)
+qed
+record accountability_frame =
+ known_people :: bool
+ iniquity :: bool
+ called_to_account :: bool
+definition amos_israel :: accountability_frame where "amos_israel = \<lparr>known_people=True, iniquity=True, called_to_account=True\<rparr>"
+lemma known_people_not_immune_to_accountability: "known_people amos_israel \<and> called_to_account amos_israel" by (simp add: amos_israel_def)
+record judgment_record =
+ privileged_origin :: bool
+ conduct_wrong :: bool
+ access_to_instruction :: bool
+definition relevant_record where "relevant_record r = (conduct_wrong r, access_to_instruction r)"
+definition impartial :: "(judgment_record \<Rightarrow> bool) \<Rightarrow> bool" where "impartial f \<longleftrightarrow> (\<forall>p q. relevant_record p = relevant_record q \<longrightarrow> f p = f q)"
+definition relevant_decision where "relevant_decision r = conduct_wrong r"
+lemma relevant_decision_is_impartial: "impartial relevant_decision" by (auto simp: impartial_def relevant_decision_def relevant_record_def)
+lemma impartiality_excludes_ancestry_favoritism:
+  assumes h: "impartial f" and same: "relevant_record p = relevant_record q"
+  shows "f p = f q"
+proof -
+  have h0: "\<forall>x y. relevant_record x = relevant_record y \<longrightarrow> f x = f y"
+    using h unfolding impartial_def by assumption
+  have h1: "\<forall>y. relevant_record p = relevant_record y \<longrightarrow> f p = f y"
+    by (rule spec[OF h0])
+  have h2: "relevant_record p = relevant_record q \<longrightarrow> f p = f q"
+    by (rule spec[OF h1])
+  from h2 same show ?thesis by (rule mp)
+qed
+datatype conduct = Righteous | Wicked
+fun life_after :: "conduct \<Rightarrow> conduct \<Rightarrow> bool" where
+ "life_after Wicked Righteous = True" | "life_after Righteous Wicked = False" | "life_after Righteous Righteous = True" | "life_after Wicked Wicked = False"
+lemma wicked_turn_promised_life: "life_after Wicked Righteous" by simp
+lemma righteous_turn_warning_of_death: "\<not> life_after Righteous Wicked" by simp
+lemma prior_status_not_irrevocable:
+ "life_after Righteous Righteous \<noteq> life_after Righteous Wicked \<and> life_after Wicked Wicked \<noteq> life_after Wicked Righteous" by simp
+definition child's_own_outcome :: "conduct \<Rightarrow> conduct \<Rightarrow> bool" where "child's_own_outcome p c = life_after c c"
+lemma parent_guilt_not_transferred_in_own_responsibility_model: "child's_own_outcome p c = child's_own_outcome q c" by (simp add: child's_own_outcome_def)
+record reception_frame =
+  historic_overthrow :: bool
+  example_of_judgment :: bool
+  later_judgment_reference :: bool
+  ongoing_conscious_punishment :: bool
+definition reception_evidence :: "reception_frame \<Rightarrow> bool" where
+ "reception_evidence r \<longleftrightarrow> historic_overthrow r \<and> example_of_judgment r \<and> later_judgment_reference r"
+lemma historical_destruction_not_a_complete_final_state_model:
+ "(\<exists>r. reception_evidence r \<and> ongoing_conscious_punishment r) \<and> (\<exists>r. reception_evidence r \<and> \<not> ongoing_conscious_punishment r)"
+proof
+ show "\<exists>r. reception_evidence r \<and> ongoing_conscious_punishment r"
+  by (rule exI[where x="\<lparr>historic_overthrow=True, example_of_judgment=True, later_judgment_reference=True, ongoing_conscious_punishment=True\<rparr>"], simp add: reception_evidence_def)
+ show "\<exists>r. reception_evidence r \<and> \<not> ongoing_conscious_punishment r"
+  by (rule exI[where x="\<lparr>historic_overthrow=True, example_of_judgment=True, later_judgment_reference=True, ongoing_conscious_punishment=False\<rparr>"], simp add: reception_evidence_def)
+qed
+record grace_frame =
+ gift :: bool
+ faith :: bool
+ living_works :: bool
+ earned_grant :: bool
+definition grace_and_response :: grace_frame where "grace_and_response = \<lparr>gift=True, faith=True, living_works=True, earned_grant=False\<rparr>"
+lemma grace_and_enacted_faith_compatible:
+ "gift grace_and_response \<and> faith grace_and_response \<and> living_works grace_and_response \<and> \<not> earned_grant grace_and_response" by (simp add: grace_and_response_def)
