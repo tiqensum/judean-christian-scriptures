@@ -1,0 +1,144 @@
+{
+  "id": "SCRIPTURE-COVENANT-SPINE-008",
+  "parent": "SCRIPTURE-SANCTUARY-SPINE-007",
+  "parent_sha256": "5a239d7bab583f66425b45a23acd850419cf3d05268b201a8615bd93c2147cc3",
+  "nodes": [
+    {
+      "id": "Q01",
+      "name": "Genesis ordered see-good-take and divine evaluation",
+      "lane": "text",
+      "dependencies": [
+        "F02",
+        "F03"
+      ],
+      "anchors": [
+        "Gen 1:4\u201331",
+        "Gen 3:6",
+        "Gen 6:2,5"
+      ]
+    },
+    {
+      "id": "Q02",
+      "name": "Lot choice, garden likeness, Noah-Lot reception",
+      "lane": "reception",
+      "dependencies": [
+        "Q01",
+        "F04"
+      ],
+      "anchors": [
+        "Gen 13:10\u201317",
+        "Luke 17:26\u201330",
+        "2 Pet 2:5\u20139"
+      ]
+    },
+    {
+      "id": "Q03",
+      "name": "Seth genealogy daughters and human moral sonship",
+      "lane": "text/candidate",
+      "dependencies": [
+        "Q01",
+        "F03",
+        "L01"
+      ],
+      "anchors": [
+        "Gen 4:1\u201326",
+        "Gen 5:4\u201330",
+        "1 John 3:10\u201312",
+        "Rom 9:6\u20138"
+      ]
+    },
+    {
+      "id": "Q04",
+      "name": "Promise, wife-taking and covenant choice",
+      "lane": "reception",
+      "dependencies": [
+        "Q03",
+        "P01",
+        "P02"
+      ],
+      "anchors": [
+        "Gen 24:3\u20137",
+        "Gen 28:1\u20139",
+        "Deut 7:3\u20136"
+      ]
+    },
+    {
+      "id": "Q05",
+      "name": "Covenant membership versus ancestry",
+      "lane": "reception",
+      "dependencies": [
+        "Q03",
+        "Q04"
+      ],
+      "anchors": [
+        "Gen 41:45; 48:5,9",
+        "Ruth 1:16",
+        "1 Cor 7:12\u201314,39"
+      ]
+    },
+    {
+      "id": "Q06",
+      "name": "Malachi messenger and covenant-marriage junction",
+      "lane": "reception",
+      "dependencies": [
+        "S04",
+        "Q04",
+        "Q05"
+      ],
+      "anchors": [
+        "Mal 2:4\u201315",
+        "Ezra 9:1\u20132"
+      ]
+    },
+    {
+      "id": "Q07",
+      "name": "Balaam counsel and concrete covenant sexual failure",
+      "lane": "reception",
+      "dependencies": [
+        "Q04",
+        "Q06",
+        "S03"
+      ],
+      "anchors": [
+        "Num 25:1\u20133",
+        "Num 31:16",
+        "Rev 2:14",
+        "Jude 11",
+        "2 Pet 2:14\u201315"
+      ]
+    },
+    {
+      "id": "Q08",
+      "name": "Comparative judgment and non-species keeping predicate",
+      "lane": "bridge",
+      "dependencies": [
+        "S09",
+        "Q02",
+        "Q07"
+      ],
+      "anchors": [
+        "Jude 6\u20138",
+        "2 Pet 2:4\u20139"
+      ]
+    },
+    {
+      "id": "Q09",
+      "name": "Qualified human covenant-family closure boundary",
+      "lane": "candidate",
+      "dependencies": [
+        "Q03",
+        "Q04",
+        "Q06",
+        "Q08",
+        "H07",
+        "S09"
+      ],
+      "anchors": [
+        "Gen 6:1\u201313",
+        "Jude 6\u20137",
+        "2 Pet 2:4"
+      ]
+    }
+  ],
+  "note": "Research relationships, not unconditional entailments; retained referent and historical scope bridges."
+}
