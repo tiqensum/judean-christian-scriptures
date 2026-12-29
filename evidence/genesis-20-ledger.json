@@ -1,0 +1,921 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "verse": "Gen.20.1",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01E1n",
+        "01Y2Y",
+        "015sD",
+        "01mZV",
+        "01XL9",
+        "01dgp",
+        "01P1D",
+        "01Voq",
+        "01cuR",
+        "01nKb",
+        "01zRe",
+        "01cp8"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "fe12f876c12928ef8b5c7b5a309b7dfd9fddb58aef259d4743d02762525d842f",
+      "candidate": "Abraham journeyed from there toward the land of the Negev and dwelt between Kadesh and Shur; he sojourned in Gerar.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Geographic sequence preserved.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.20.2",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01ubs",
+        "01TwC",
+        "01Eio",
+        "01tLC",
+        "017Pm",
+        "01CaG",
+        "011Ux",
+        "01uTK",
+        "01RC9",
+        "01chV",
+        "01p9U",
+        "01hWs",
+        "01SiP",
+        "01kzz"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "839473d23f88ee2d98c169cb4a7e1b77d240bd98d7c53030be2ff3246181f662",
+      "candidate": "Abraham said concerning Sarah his wife, “She is my sister.” Abimelech king of Gerar sent and took Sarah.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "The narrator calls her his wife; Abraham's statement is incomplete disclosure, not sufficient evidence that the whole relationship was conveyed.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.20.3",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01G6H",
+        "01e1Q",
+        "01wM8",
+        "01xaJ",
+        "01M8s",
+        "01TuB",
+        "01h4J",
+        "01MMi",
+        "01g3H",
+        "01fBm",
+        "01uR2",
+        "01Z42",
+        "01feu",
+        "01SCB",
+        "012V8",
+        "01QjH",
+        "016H5"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "1d9e04c435cb32795899794465b141bdf18a863dc9d602779d428d3b0645eea4",
+      "candidate": "God came to Abimelech in a dream at night and said to him, “Look, you are a dead man on account of the woman you have taken, for she is married to a husband.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Warning clarified by conditional restoration in 20:7.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.20.4",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01pdZ",
+        "01UsU",
+        "01AAw",
+        "01rhN",
+        "01mL7",
+        "01Lfy",
+        "014Um",
+        "01Eu9",
+        "01VP9",
+        "01iXa"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "8bdc07ad1a51b950016f63cebbe000852a259277c775d4240972c949b28abca9",
+      "candidate": "But Abimelech had not approached her, and he said, “My Lord, will you kill even a righteous nation?”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Speaker's question; compare 18:23–25. Swete adds ignorant.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.20.5",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01tSV",
+        "014Lt",
+        "01pjx",
+        "01Kdb",
+        "017GA",
+        "01UrQ",
+        "01oMw",
+        "017Ey",
+        "01sR9",
+        "01Upo",
+        "01tV7",
+        "01X4N",
+        "01BMP",
+        "01XQZ",
+        "01AgV",
+        "0142a",
+        "011bX",
+        "01DmX"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "3955b9dd87357d2a28538f4ceedab2cc2fe1527aee517bc6628c6644a0f37cf0",
+      "candidate": "Did he not himself say to me, ‘She is my sister,’ and she herself also said, ‘He is my brother’? In the integrity of my heart and the innocence of my hands I did this.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Abimelech's claim, partially confirmed by divine speech in the next verse; not universal innocence.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.20.6",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01uSY",
+        "01J6k",
+        "01J8W",
+        "01q9y",
+        "01VHs",
+        "01vXK",
+        "01Fyg",
+        "01BF8",
+        "016WH",
+        "01pnb",
+        "018Sp",
+        "01e6W",
+        "01X9H",
+        "01TGD",
+        "01FoJ",
+        "015Ay",
+        "01BSJ",
+        "01j9y",
+        "01FZn",
+        "01HhN",
+        "01gtJ",
+        "01ZC2",
+        "01h7b",
+        "01sWn"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "287c0cfe81ef284d8a1e61aeefad074b95530ccfbde23caa738d37701a83e274",
+      "candidate": "God said to him in the dream, “I too know that in the integrity of your heart you did this, and I too held you back from sinning against me. Therefore I did not allow you to touch her.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Explicit divine restraint alongside attested integrity; no universal deterministic account follows.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.20.7",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01diL",
+        "01MzP",
+        "01soR",
+        "01oJs",
+        "01P7Z",
+        "01UMk",
+        "01yqU",
+        "01zhi",
+        "01HwR",
+        "01vo1",
+        "01jQT",
+        "01hL8",
+        "01PSr",
+        "01A7A",
+        "01Yn7",
+        "01LGS",
+        "017gX",
+        "01uwj",
+        "01jLM",
+        "01kdj",
+        "01adQ"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "5ae51e0f8bb0d5c103b47c03e6e97f5a1d8b63106d5ab42749c60a45411acdc0",
+      "candidate": "Now restore the man's wife, for he is a prophet, and he will pray for you, and you will live. But if you do not restore her, know that you will surely die, you and all who belong to you.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "New knowledge entails a new responsibility; prophetic office and the prophet's conduct remain distinct.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.20.8",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "014iK",
+        "01bj1",
+        "01MWz",
+        "01TaW",
+        "01KZY",
+        "01moJ",
+        "01TJS",
+        "01A6D",
+        "01hwz",
+        "01ZqD",
+        "01p4s",
+        "01a92",
+        "01hmo",
+        "01wap",
+        "01vyW"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "dbf4804a58a0391ef51aa8e8f5f83fcfd901d6d69341e7baf0ec62f7b23d2b33",
+      "candidate": "Abimelech rose early in the morning, called all his servants, and spoke all these words in their hearing; the men were very afraid.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Narrated response contrasts Abraham's assessment in 20:11.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.20.9",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01qms",
+        "01RqS",
+        "01gaG",
+        "019eX",
+        "01yVb",
+        "013o4",
+        "017ZM",
+        "01xJt",
+        "01UR1",
+        "012ps",
+        "01DM4",
+        "01XS5",
+        "0146A",
+        "01SS8",
+        "01Ynk",
+        "012XA",
+        "01K7p",
+        "01uM1",
+        "019Xs",
+        "019Qh",
+        "01XmE",
+        "01uzM",
+        "01XRp",
+        "01yp2"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "59a401058b91067d7e6c288bde089d38873efcbe3d2a00a2e917ed5e5a4e585a",
+      "candidate": "Abimelech called Abraham and said to him, “What have you done to us? In what have I sinned against you, that you have brought upon me and my kingdom a great sin? You have done to me deeds that ought not to be done.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Reported rebuke, not an assertion that the prophet is morally immune.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.20.10",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01DJM",
+        "01vQR",
+        "01cab",
+        "01A5y",
+        "01BKA",
+        "01B6D",
+        "01bx9",
+        "01kw8",
+        "01ugJ",
+        "01oT3",
+        "017n5"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "392c5f40ed58eb70c6419909b80ebab8d1d4081b356ebf135a20b1fa0fb0ac13",
+      "candidate": "Abimelech said to Abraham, “What did you see that you did this thing?”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Question requesting grounds for Abraham's action.",
+        "alternatives": [
+          "What did you have in view?"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.20.11",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01zjF",
+        "012wq",
+        "01TKy",
+        "01Zvg",
+        "01Xdn",
+        "01ewY",
+        "01wyg",
+        "01V4B",
+        "01Noa",
+        "01gYC",
+        "01QQa",
+        "01q6Z",
+        "01ZLy",
+        "01BzT"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "b46bfd824898e6e6a071c38a1a148e7fffba40bf0c659e6061bf93d0ec30b532",
+      "candidate": "Abraham said, “Because I thought, ‘Surely there is no fear of God in this place, and they will kill me on account of my wife.’",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Abraham's reported assessment, not narrator's endorsement; compare 20:6,8,14.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.20.12",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01TJK",
+        "019kM",
+        "01ZPK",
+        "01Gh3",
+        "01SCi",
+        "018NS",
+        "01MPG",
+        "01SXf",
+        "01cJc",
+        "013Fn",
+        "01eQR",
+        "01RFU",
+        "01bpA"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "87743d0a54b33481a0b66610bc2edf3379528edee0bac3fc7e8357465076154f",
+      "candidate": "Moreover, she truly is my sister, the daughter of my father but not the daughter of my mother, and she became my wife.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Abraham's reported explanation retains both relationships; truth of a partial disclosure does not make it complete.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.20.13",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01PmA",
+        "01nc7",
+        "018xD",
+        "01QjA",
+        "01Wov",
+        "01p1C",
+        "014eP",
+        "01dDU",
+        "01kxg",
+        "01H7a",
+        "01fjj",
+        "01KgW",
+        "01kLe",
+        "01uDV",
+        "01pK1",
+        "0164b",
+        "01QEA",
+        "01Wni",
+        "01GKY",
+        "016E7",
+        "01TuK",
+        "01i6E",
+        "01awb",
+        "01h2S"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "7f6f097464bebb2859e52e84d9823b2851775b580d129b6c1a9e7dbc943e47ec",
+      "candidate": "When God caused me to wander from my father's house, I said to her, ‘This is the kindness you shall do for me: at every place to which we come, say of me, “He is my brother.”’”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Unusual plural verb with Elohim; Swete singular. Grammatical number alone does not decide ontology.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.20.14",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "0127e",
+        "01sak",
+        "01wGN",
+        "01RFf",
+        "01RrN",
+        "01FyN",
+        "01Sg8",
+        "01c8R",
+        "01vBx",
+        "01JJb",
+        "01bNi",
+        "01CxL",
+        "0128i"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "0409b3f2e5b16c60f5a4c1f11647c0c43f4a7e04bd20f83eb383573519e0c258",
+      "candidate": "Abimelech took sheep and cattle, male and female servants, and gave them to Abraham; he restored Sarah his wife to him.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Restitution is enacted.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.20.15",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01nDC",
+        "015Fi",
+        "01hhf",
+        "01ZDv",
+        "01txZ",
+        "01XQ4",
+        "01kdH",
+        "011eg"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "f8eef1ad62ea95f8af48a7e72db3dde4d1e658d9b2b4885caa89f9a4a80625c0",
+      "candidate": "Abimelech said, “Look, my land is before you; dwell where it is good in your eyes.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Offer of residence.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.20.16",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01rkQ",
+        "01mc9",
+        "01AEf",
+        "01xhg",
+        "01PdT",
+        "01VCX",
+        "01UQS",
+        "01o3z",
+        "01nTn",
+        "01qNT",
+        "01K7g",
+        "013up",
+        "01BXk",
+        "01Aab",
+        "01KR4",
+        "01LRP",
+        "01Cx2",
+        "018nk"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "b80a9a5a86ba9e65e0f472172688958a9d2557ff505b0c8ad200293825413b1d",
+      "candidate": "To Sarah he said, “Look, I have given a thousand of silver to your brother. Look, it is for you a covering of the eyes to all who are with you, and before all you are vindicated.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Silver unit implicit; Swete didrachmas. Covering of eyes and final difficult form preserve idiom; Swete differs, including an instruction to speak truth.",
+        "alternatives": [
+          "a vindication before all who are with you"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.20.17",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01qNH",
+        "01oFf",
+        "01wN9",
+        "01Thc",
+        "019iL",
+        "012si",
+        "01e2d",
+        "01N3B",
+        "01k8w",
+        "01Jo5",
+        "01vsG",
+        "01cQX"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "70e7d2750b601f9c684e3e4b4b769cbee7e92fc6b793d391e070dcdd313f21a7",
+      "candidate": "Abraham prayed to God, and God healed Abimelech, his wife, and his female servants, and they bore children.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Intercession follows correction and restoration.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.20.18",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01dSa",
+        "01mJB",
+        "012J5",
+        "01jmo",
+        "01wTD",
+        "01opn",
+        "01PWA",
+        "01wQ5",
+        "01tNN",
+        "015Eg",
+        "01z7h",
+        "01YUB",
+        "01iFz",
+        "01ZxT"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "6589c850134267d4d0aeb0d4ffb7c688161d5c824158f8b3e758d4de94cd112f",
+      "candidate": "For YHWH had completely closed every womb of Abimelech's household on account of Sarah, Abraham's wife.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Narrated specific judgment and reversal, not an explanation of all infertility.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    }
+  ]
+}

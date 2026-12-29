@@ -1,0 +1,141 @@
+/-! Explicit scoped models. Narrated relations and reception premises are stated, not proved from translation tokens. -/
+inductive Heir where
+  | isaac | ishmael
+  deriving DecidableEq
+def namedLine : Heir → Bool
+  | .isaac => true
+  | .ishmael => false
+def abrahamSeed (_ : Heir) : Bool := true
+def nationPromise (_ : Heir) : Bool := true
+def signReceived (_ : Heir) : Bool := true
+def heardInWilderness : Heir → Bool
+  | .isaac => false
+  | .ishmael => true
+-- false here means not attested in this scene, not absence of divine care.
+def uniqueNamedHeir (h : Heir) : Prop := namedLine h = true
+
+theorem named_heir_unique_not_only_biological_son (h : Heir) : uniqueNamedHeir h ↔ h = .isaac := by cases h <;> simp [uniqueNamedHeir, namedLine]
+theorem both_sons_are_abrahams_seed : abrahamSeed .isaac = true ∧ abrahamSeed .ishmael = true := by decide
+theorem sign_is_not_unique_named_inheritance : signReceived .isaac = signReceived .ishmael ∧ namedLine .isaac ≠ namedLine .ishmael := by decide
+theorem ishmael_nation_promise_without_named_line : nationPromise .ishmael = true ∧ namedLine .ishmael = false := by decide
+theorem divine_hearing_outside_named_line : heardInWilderness .ishmael = true ∧ namedLine .ishmael = false := by decide
+structure Disclosure where
+  siblingClaimTrue : Bool
+  marriageDisclosed : Bool
+  deriving DecidableEq
+def partialDisclosure : Disclosure := ⟨true,false⟩
+def completeDisclosure : Disclosure := ⟨true,true⟩
+structure IntegrityFrame where
+  heartIntegrity : Bool
+  touchingPrevented : Bool
+  warned : Bool
+  restored : Bool
+  prayed : Bool
+  healed : Bool
+  deriving DecidableEq
+def gerar : IntegrityFrame := ⟨true,true,true,true,true,true⟩
+def afterWarning (restored lives : Bool) : Prop :=
+  (restored = true → lives = true) ∧ (restored = false → lives = false)
+structure PropheticFrame where
+  prophet : Bool
+  rebuked : Bool
+  interceded : Bool
+  deriving DecidableEq
+def abraham : PropheticFrame := ⟨true,true,true⟩
+
+theorem true_partial_information_not_full_disclosure : partialDisclosure.siblingClaimTrue = true ∧ partialDisclosure.marriageDisclosed = false ∧ completeDisclosure.marriageDisclosed = true := by decide
+theorem integrity_and_divine_restraint_coexist : gerar.heartIntegrity = true ∧ gerar.touchingPrevented = true := by decide
+theorem warning_followed_by_restoration_and_healing : gerar.warned = true ∧ gerar.restored = true ∧ gerar.prayed = true ∧ gerar.healed = true := by decide
+theorem restoration_condition_life (r l : Bool) (h : afterWarning r l) (hr : r = true) : l = true := h.1 hr
+theorem refusal_condition_death (r l : Bool) (h : afterWarning r l) (hr : r = false) : l = false := h.2 hr
+theorem prior_integrity_does_not_determine_response : (∃ l : Bool, afterWarning true l ∧ l = true) ∧ (∃ l : Bool, afterWarning false l ∧ l = false) := by exact ⟨⟨true,by simp [afterWarning],rfl⟩,⟨false,by simp [afterWarning],rfl⟩⟩
+theorem prophetic_role_not_immunity_from_rebuke : abraham.prophet = true ∧ abraham.rebuked = true ∧ abraham.interceded = true := by decide
+inductive CovenantKind where
+  | divinePromise | wellTreaty
+  deriving DecidableEq
+def bilateralWitness : CovenantKind → Bool
+  | .divinePromise => false
+  | .wellTreaty => true
+def swornByGod : CovenantKind → Bool
+  | .divinePromise => true
+  | .wellTreaty => false
+
+theorem well_treaty_distinct_from_divine_oath : bilateralWitness .wellTreaty = true ∧ swornByGod .wellTreaty = false ∧ swornByGod .divinePromise = true := by decide
+structure TrialFrame where
+  tested : Bool
+  enticedToEvil : Bool
+  intendedOffering : Bool
+  harmForbidden : Bool
+  ramInstead : Bool
+  sonDied : Bool
+  deriving DecidableEq
+def trialAccount : TrialFrame := ⟨true,false,true,true,true,false⟩
+def compatibleWithTrial (t : TrialFrame) : Prop :=
+  t.tested = true ∧ t.harmForbidden = true ∧ t.ramInstead = true ∧ t.sonDied = false
+def permitsChildOffering (t : TrialFrame) : Prop := t.harmForbidden = false
+
+theorem test_distinct_from_enticing_evil : trialAccount.tested = true ∧ trialAccount.enticedToEvil = false := by decide
+theorem intended_offering_not_actual_death : trialAccount.intendedOffering = true ∧ trialAccount.sonDied = false := by decide
+theorem actual_ram_substitution_no_son_death (t : TrialFrame) (h : compatibleWithTrial t) : t.ramInstead = true ∧ t.sonDied = false := h.2.2
+theorem trial_excludes_permission_to_harm_child (t : TrialFrame) (h : compatibleWithTrial t) : ¬ permitsChildOffering t := by simp [permitsChildOffering, h.2.1]
+theorem narrative_satisfies_trial_constraints : compatibleWithTrial trialAccount := by simp [compatibleWithTrial,trialAccount]
+structure ResurrectionFrame where
+  pluralReturn : Bool
+  reckonedAbleToRaise : Bool
+  actuallyDied : Bool
+  actuallyRaised : Bool
+  figurativelyReceived : Bool
+  deriving DecidableEq
+def genesisOnly : ResurrectionFrame := ⟨true,false,false,false,false⟩
+def hebrewsReception : ResurrectionFrame := ⟨true,true,false,false,true⟩
+def christReception : ResurrectionFrame := ⟨false,true,true,true,false⟩
+
+theorem plural_return_alone_underdetermines_reasoning : genesisOnly.pluralReturn = hebrewsReception.pluralReturn ∧ genesisOnly.reckonedAbleToRaise ≠ hebrewsReception.reckonedAbleToRaise := by decide
+theorem hebrews_attests_resurrection_reasoning : hebrewsReception.reckonedAbleToRaise = true ∧ hebrewsReception.figurativelyReceived = true := by decide
+theorem figurative_reception_not_actual_resurrection : hebrewsReception.figurativelyReceived = true ∧ hebrewsReception.actuallyDied = false ∧ hebrewsReception.actuallyRaised = false := by decide
+theorem christ_actual_death_and_resurrection_distinct : christReception.actuallyDied = true ∧ christReception.actuallyRaised = true ∧ hebrewsReception.actuallyDied = false := by decide
+structure PromiseSequence where
+  grantTime : Nat
+  reckoningTime : Nat
+  trialTime : Nat
+  oathTime : Nat
+  listens : Bool
+  oathBecause : Bool
+  grantAsWage : Bool
+  deriving DecidableEq
+def sequenceValid (p : PromiseSequence) : Prop :=
+  p.grantTime < p.reckoningTime ∧ p.reckoningTime < p.trialTime ∧
+  p.trialTime < p.oathTime ∧ p.listens = true ∧ p.oathBecause = true
+def abrahamSequence : PromiseSequence := ⟨12,15,22,23,true,true,false⟩
+def alternativeWage : PromiseSequence := ⟨12,15,22,23,true,true,true⟩
+-- Event indices, not elapsed years or chapter numbers: oath after trial.
+def subsequentOathWithoutMerit (p : PromiseSequence) : Prop :=
+  sequenceValid p ∧ p.grantAsWage = false
+
+theorem grant_precedes_trial (p : PromiseSequence) (h : sequenceValid p) : p.grantTime < p.trialTime := Nat.lt_trans h.1 h.2.1
+theorem reckoning_precedes_oath (p : PromiseSequence) (h : sequenceValid p) : p.reckoningTime < p.oathTime := Nat.lt_trans h.2.1 h.2.2.1
+theorem oath_is_explicitly_consequent_on_obedience (p : PromiseSequence) (h : sequenceValid p) : p.trialTime < p.oathTime ∧ p.listens = true ∧ p.oathBecause = true := h.2.2
+theorem chronology_alone_does_not_decide_merit : sequenceValid abrahamSequence ∧ sequenceValid alternativeWage ∧ abrahamSequence.grantAsWage ≠ alternativeWage.grantAsWage := by simp [sequenceValid,abrahamSequence,alternativeWage]
+theorem prior_gift_and_responsive_oath_compatible : subsequentOathWithoutMerit abrahamSequence := by simp [subsequentOathWithoutMerit,sequenceValid,abrahamSequence]
+theorem responsive_oath_not_obedience_free (p : PromiseSequence) (h : subsequentOathWithoutMerit p) : p.listens = true ∧ p.oathBecause = true := h.1.2.2.2
+structure FaithFrame where
+  believed : Bool
+  enacted : Bool
+  completion : Bool
+  wage : Bool
+  deriving DecidableEq
+def enactedFaith : FaithFrame := ⟨true,true,true,false⟩
+def assertionOnly : FaithFrame := ⟨true,false,false,false⟩
+def jamesCompletion (f : FaithFrame) : Prop :=
+  f.believed = true ∧ f.enacted = true ∧ f.completion = true
+
+theorem faith_working_together_not_wages : jamesCompletion enactedFaith ∧ enactedFaith.wage = false := by simp [jamesCompletion,enactedFaith]
+theorem asserted_belief_not_enacted_completion : assertionOnly.believed = true ∧ ¬ jamesCompletion assertionOnly := by simp [jamesCompletion,assertionOnly]
+structure SubstitutionFrame where
+  ramInsteadOfIsaac : Bool
+  exhaustiveMechanism : Bool
+  deriving DecidableEq
+def substitutionA : SubstitutionFrame := ⟨true,false⟩
+def substitutionB : SubstitutionFrame := ⟨true,true⟩
+
+theorem ram_substitution_does_not_determine_exhaustive_atonement : substitutionA.ramInsteadOfIsaac = substitutionB.ramInsteadOfIsaac ∧ substitutionA.exhaustiveMechanism ≠ substitutionB.exhaustiveMechanism := by decide

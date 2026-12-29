@@ -1,0 +1,1222 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "verse": "Gen.22.1",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01W4q",
+        "01N6D",
+        "01r3j",
+        "01RbR",
+        "01mrh",
+        "01KDc",
+        "01dmB",
+        "01Fg5",
+        "01D4Y",
+        "011yC",
+        "01rrj",
+        "01Rn4",
+        "01nrC"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "4fc886ef1c02daf133fa60ded5a8bd86dce0676dc28323c55d671eaa0237affd",
+      "candidate": "After these things God tested Abraham and said to him, “Abraham!” He said, “Here I am.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Nissah explicitly test; compare Exod 16:4;20:20;Deut 8:2; Jas 1:13. Not lexical identity with enticement to evil.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.22.2",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01USe",
+        "01jJP",
+        "01Ds4",
+        "01YfC",
+        "01jFh",
+        "01h2q",
+        "01VfW",
+        "01ESV",
+        "018Fj",
+        "01zrr",
+        "01qEt",
+        "015gq",
+        "01hDV",
+        "01HYt",
+        "01FAv",
+        "01TWN",
+        "01BfY",
+        "01Rad",
+        "01Gcy",
+        "01BLC",
+        "01uvq",
+        "01fwV",
+        "01vpD",
+        "012F5",
+        "01dHB"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "3a4058307d179009945d3d8e30ac1bcbd88f99ffe94bf37088701de272c5f291",
+      "candidate": "He said, “Take, please, your son, your unique one whom you love, Isaac, and go to the land of Moriah, and offer him there as a burnt offering on one of the mountains of which I will tell you.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Yachid contextually unique beloved son of promise; 21:13 affirms Ishmael is offspring. Swete beloved; Heb 11:17 monogenes. Narrative trial, not standing authority to harm children.",
+        "alternatives": [
+          "your only son"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.22.3",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01A8D",
+        "01hrv",
+        "01vzq",
+        "01RTB",
+        "01rDJ",
+        "01ZbD",
+        "01pe5",
+        "01Gfh",
+        "01sZ7",
+        "01xT5",
+        "01PfR",
+        "01oeK",
+        "01poP",
+        "01ZRV",
+        "0185A",
+        "01NbA",
+        "01XRR",
+        "01cYP",
+        "01gVU",
+        "01r2X",
+        "01Zzp",
+        "01qoq",
+        "01w9K",
+        "01dir",
+        "01E6H"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "660b630d0a7efb1870178cd234b6a344914b48705ba731439a691623d9824ef8",
+      "candidate": "Abraham rose early in the morning, saddled his donkey, and took two of his young men with him and Isaac his son. He split wood for the burnt offering, rose, and went to the place of which God had told him.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Narrated response within the trial, not a reusable ritual instruction.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.22.4",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "019ov",
+        "01BYz",
+        "01HXB",
+        "01TmX",
+        "01LiC",
+        "018kj",
+        "01mCW",
+        "01gqX",
+        "01Df6",
+        "01oMA"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "21e033a58e76239feda53f51d582725a12c3b9d3c7071b54234fb849dec15184",
+      "candidate": "On the third day Abraham lifted his eyes and saw the place from afar.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Narrative time.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.22.5",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01Mcf",
+        "01uXp",
+        "018qn",
+        "01DX6",
+        "01A18",
+        "01iSv",
+        "01qx9",
+        "01qBT",
+        "01jYZ",
+        "01Az7",
+        "01d3f",
+        "01byp",
+        "01pWc",
+        "01GcR",
+        "01NKo",
+        "01qzH",
+        "01ADc"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "0db75cf5988475017366016284ae394e4d490db083dca72e09fdf4c7af36105c",
+      "candidate": "Abraham said to his young men, “Stay here with the donkey. I and the boy will go over there, and we will worship and return to you.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Both verbs first-person plural. Heb 11:17–19 supplies explicit resurrection reasoning; plural wording alone does not recover internal thought.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.22.6",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01p3z",
+        "018BY",
+        "01g6B",
+        "014LX",
+        "01kze",
+        "01CJA",
+        "01FmZ",
+        "01nZ5",
+        "01q5L",
+        "01htW",
+        "01YCR",
+        "01Tng",
+        "01AG9",
+        "01veU",
+        "01CoA",
+        "01rKD",
+        "017RJ",
+        "0157Q"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "25f8578d2a0698d598af4c620e295ee18ea78e2d4248beae554008d68cbefd27",
+      "candidate": "Abraham took the wood of the burnt offering and placed it on Isaac his son; he took the fire and the knife in his hand, and the two of them went together.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Narrated preparation, not an enacted death.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.22.7",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01SqN",
+        "01AMy",
+        "01U3z",
+        "01SGK",
+        "01Qtc",
+        "01MiW",
+        "01LQC",
+        "013df",
+        "0161t",
+        "01g9U",
+        "01J78",
+        "01Mf9",
+        "01ARq",
+        "01W24",
+        "01Sau",
+        "01sbY",
+        "01oxz"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "f6e0ef1db340ecfb049d5a302f010552a6e5e24ca20ce58bb80e9688a76daa62",
+      "candidate": "Isaac spoke to Abraham his father and said, “My father!” He said, “Here I am, my son.” He said, “Look, the fire and the wood, but where is the sheep for the burnt offering?”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Seh can denote sheep or goat; question does not establish his inner attitude.",
+        "alternatives": [
+          "lamb"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.22.8",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01ZpB",
+        "011bx",
+        "01xRA",
+        "01CvE",
+        "01Naj",
+        "01mc7",
+        "01HDd",
+        "016Lu",
+        "01Bre",
+        "01wyD",
+        "019v5"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "f349907473d08640d568febc740e761b6accccab156f2ebe0b41c7536d9c5302",
+      "candidate": "Abraham said, “God will provide for himself the sheep for the burnt offering, my son.” And the two of them went together.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Yir'eh see/provide; address 'my son' is vocative in Swete. No certain prediction of a specific later sacrificial mechanism.",
+        "alternatives": [
+          "God will see to the sheep for himself"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.22.9",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01uBa",
+        "016e3",
+        "01Gmz",
+        "014Zj",
+        "015jS",
+        "012oN",
+        "01xTt",
+        "019sn",
+        "01Hwe",
+        "01pQs",
+        "016DP",
+        "01t2h",
+        "012HK",
+        "01Ews",
+        "01PUW",
+        "01zuK",
+        "01JQu",
+        "01ErE",
+        "01Lcm",
+        "011X7",
+        "0189D",
+        "01GQ6",
+        "01qbK",
+        "01iS8",
+        "01dHp"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "4b36559db1e16379b9db8ade4f2152aa297edefff25bbe843594dae6873f5244",
+      "candidate": "They came to the place of which God had told him. Abraham built the altar there, arranged the wood, bound Isaac his son, and laid him on the altar above the wood.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Binding narrated; no age or consent expressly established.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.22.10",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01p5f",
+        "01DJ7",
+        "01cbQ",
+        "01xRe",
+        "01ZFs",
+        "01H6b",
+        "01JGX",
+        "01rb5",
+        "01saF",
+        "01URH"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "8a723ea9db3f64a454db78eb9045e6c73d7dfb62d34bc4ded28263a83b1a4e95",
+      "candidate": "Abraham reached out his hand and took the knife to slaughter his son.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Intended action explicitly interrupted; distinguish intention from occurrence.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.22.11",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "014Bm",
+        "01AEb",
+        "01aam",
+        "01LQ5",
+        "01sB6",
+        "01AD1",
+        "01VV7",
+        "01trR",
+        "01xPR",
+        "01oKK",
+        "01yyH"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "de196c3bc3a048ce3dccc94fb8ee0954feb6b01404801006dc0d9b757b014cd4",
+      "candidate": "A messenger of YHWH called to him from the heavens and said, “Abraham, Abraham!” He said, “Here I am.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Immediate divine intervention.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.22.12",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01LPs",
+        "01XWM",
+        "01jwr",
+        "01qua",
+        "01ky1",
+        "01Ag3",
+        "01PK4",
+        "01Dyz",
+        "01zxQ",
+        "01TqK",
+        "01bn2",
+        "01ySt",
+        "01hyc",
+        "01vka",
+        "01NTY",
+        "01nfk",
+        "01pd3",
+        "01Ash",
+        "019UV",
+        "01n7q",
+        "018XN",
+        "01bGY",
+        "01Sqa",
+        "01QV1"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "25471f9656b5e24745e0bcab8fe3ae5513f3aee5d5557430df500e6966c57594",
+      "candidate": "He said, “Do not stretch out your hand against the boy, and do not do anything to him, for now I know that you fear God, and you have not withheld your son, your unique one, from me.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Unambiguous prohibition of harm within this event; 'now I know' attestation, not an independent resolution of omniscience. Compare Deut 12:31;18:10;Jer 7:31.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.22.13",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01CDj",
+        "01XFL",
+        "0197C",
+        "01SXF",
+        "01gSv",
+        "01GF5",
+        "01XX2",
+        "01rFn",
+        "019SJ",
+        "012Ps",
+        "015gH",
+        "01uuJ",
+        "01FMm",
+        "01kNs",
+        "01Rxh",
+        "01atm",
+        "01XKf",
+        "01vNz",
+        "01oQN",
+        "016xQ"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "eb51b0499a93aef5f76831e235de0a0ed620c02395aa77f0320504b8e8b662b0",
+      "candidate": "Abraham lifted his eyes and saw, and look, a ram behind him, caught in a thicket by its horns. Abraham went and took the ram and offered it as a burnt offering instead of his son.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Tachat expressly instead of; MT achar behind, Swete one. Actual ram offering, no actual death of Isaac; the exact full mechanism of later atonement is not specified.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.22.14",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01zcE",
+        "01rj8",
+        "01Ap9",
+        "01s51",
+        "01Xxq",
+        "01Hio",
+        "01mRW",
+        "01BBb",
+        "0151b",
+        "01rJW",
+        "014Xf",
+        "01c89",
+        "01AVx"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "c72c19ac0ad63dd683f03879f3a6dec574db39acb4f71efb7ae1284abb2b05db",
+      "candidate": "Abraham called the name of that place YHWH Will Provide, as it is said to this day, “On the mountain of YHWH it will be seen.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Wordplay see/provide and Niphal seen/appear; Swete Lord saw and appeared. Preserve both senses.",
+        "alternatives": [
+          "On the mountain of YHWH provision will be seen"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.22.15",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01cVH",
+        "01xda",
+        "01bZh",
+        "01j6W",
+        "01wgp",
+        "01cfF",
+        "01UXY",
+        "01iwQ"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "4cdc94d408b477673fcf906a9c863ec6b5aef7773e7ba868d536fa3140857f2c",
+      "candidate": "The messenger of YHWH called to Abraham a second time from the heavens",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Continued speech.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.22.16",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01A33",
+        "01BF1",
+        "01xsk",
+        "01CmJ",
+        "01Q6h",
+        "01RXX",
+        "013ku",
+        "01VvV",
+        "0152W",
+        "01FHV",
+        "01vLx",
+        "01E9J",
+        "01Ywv",
+        "01XxP",
+        "01NpM",
+        "016bK",
+        "01Xp8",
+        "01Ec1"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "d201a8b47ac587166f5f05e9a02d272a56fe2521663f1653ea998aa1ed093f57",
+      "candidate": "and said, “By myself I have sworn—utterance of YHWH—because you have done this thing and have not withheld your son, your unique one,",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Explicit reason for subsequent oath, not retroactive purchase of earlier promise; Heb 6:13–18.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.22.17",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01WDd",
+        "01H54",
+        "01UQb",
+        "011hg",
+        "01Fdw",
+        "012kE",
+        "01Spd",
+        "01dd7",
+        "01153",
+        "01hYW",
+        "01QQR",
+        "01j1m",
+        "01iCq",
+        "017jm",
+        "01aBh",
+        "01PWQ",
+        "0111E",
+        "01Qi4",
+        "01J3C"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "a38df3bf0365d2b7645b73957df78ed51d551bbb1a5bb0ae6550c8b6526676d0",
+      "candidate": "I will surely bless you and surely multiply your offspring like the stars of the heavens and like the sand on the shore of the sea; your offspring shall possess the gate of their enemies.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Emphatic blessing and multiplication; collective seed and enemy gate. Compare earlier grant in Gen 12;15;17.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.22.18",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01JvL",
+        "01kuj",
+        "01Eg2",
+        "01MeU",
+        "01Ap7",
+        "01SX8",
+        "01VEh",
+        "017PM",
+        "01S3p"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "b2193ed55ce74030ff015070fa17b99ab7a6e6acf563f6c53eb5ebbb6ac42b6b",
+      "candidate": "And in your offspring all the nations of the earth shall bless themselves, because you have listened to my voice.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Hitpael may be reflexive or passive here; compare 12:3;18:18; Gal 3:8,16. Because-clause explicitly connects obedience and oath.",
+        "alternatives": [
+          "shall be blessed"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.22.19",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01Cjf",
+        "019Hn",
+        "01ATZ",
+        "01sm7",
+        "01KBq",
+        "01444",
+        "01af4",
+        "01aur",
+        "01miR",
+        "01SkN",
+        "01REw",
+        "01Jvd",
+        "01or5",
+        "012gE"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "44848de623cc54cda02609cd71f74abc90794f7007a303f9de4db439f0e094e8",
+      "candidate": "Abraham returned to his young men, and they rose and went together to Beersheba; Abraham dwelt in Beersheba.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Isaac not separately named in this verse; 24:62–67;25:21–26 establish continued life. Heb 11:19 figurative reception.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.22.20",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01TCm",
+        "013Fz",
+        "01vxS",
+        "01QBy",
+        "01HPx",
+        "01K2T",
+        "01JVT",
+        "01HN7",
+        "01VhQ",
+        "01uUs",
+        "01YLv",
+        "01yjM",
+        "01CzW",
+        "01ewW",
+        "019mZ"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "895fa4005a412109eae7464eaa7f4b1c939bf9c04088037ff5a551c0b3d6d5af",
+      "candidate": "After these things it was told to Abraham, “Look, Milcah also has borne sons to Nahor your brother:",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Genealogical transition.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.22.21",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01rYQ",
+        "019hw",
+        "01bTH",
+        "01gBC",
+        "01kqr",
+        "01Lp8",
+        "01d64",
+        "01iFq",
+        "01vxK",
+        "01yof"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "fe088dec267e09ee09fa947cc32d9e374bfdcb8e8768ae4698eb96ddf5965ebc",
+      "candidate": "Uz his firstborn, Buz his brother, and Kemuel the father of Aram,",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Names retained.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.22.22",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01oDp",
+        "01QAJ",
+        "01bhk",
+        "01CGK",
+        "01XkE",
+        "01LaG",
+        "013RD",
+        "01rid",
+        "01Evb",
+        "01fAh"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "2750c9c6669d38debec91e66b90b0fd565120be0c0a1d1c1f446cb0c360c2a5d",
+      "candidate": "Chesed, Hazo, Pildash, Jidlaph, and Bethuel.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Names retained.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.22.23",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01VTn",
+        "011Ff",
+        "01TqE",
+        "0158v",
+        "01f5S",
+        "01R8R",
+        "013G3",
+        "01ShE",
+        "01xk4",
+        "01SvA",
+        "01cZL"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "4808e62ad3614c7be339aea7549f6ad625e18804a19af2d1d07eb88d1c175391",
+      "candidate": "Bethuel fathered Rebekah. These eight Milcah bore to Nahor, Abraham's brother.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Rebekah prepares the next inheritance narrative.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.22.24",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01wcc",
+        "015Bn",
+        "01mD7",
+        "01jiL",
+        "01id5",
+        "01UWS",
+        "01oQp",
+        "01yDf",
+        "01zJN",
+        "01Wfy",
+        "01f69",
+        "01hnq",
+        "019UP",
+        "01WgV"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "dafa609961987d558f16595f6fd6831d29b655c8a6f5aa71dc1d629ddc5532bd",
+      "candidate": "His concubine, whose name was Reumah, also bore Tebah, Gaham, Tahash, and Maacah.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Genealogy distinguished from moral assessments.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    }
+  ]
+}

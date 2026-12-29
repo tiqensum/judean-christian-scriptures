@@ -4,10 +4,10 @@ An independent Tiqen open-source project investigating the Hebrew and Aramaic Sc
 
 This is an inquiry, not a creed or a conclusion. No religious institution, denomination, established theology, commentator, or later doctrinal tradition governs translation. No endorsement is claimed.
 
-## Current state — v0.11 working branch
+## Current state — v0.12 working branch
 - Complete Genesis source: 50 chapters, 1,533 verses, Westminster Leningrad Codex via Open Scriptures Hebrew Bible (OSHB).
 - Original source bytes and morphology preserved; Git blob and SHA-256 checks verified.
-- Genesis 1–19 (496 verses): preliminary English candidates, verse-level source anchors, and selected ambiguity records. No verse is human approved.
+- Genesis 1–22 (572 verses): preliminary English candidates, verse-level source anchors, and selected ambiguity records. No verse is human approved.
 - A SILO-inspired evidence-governance adapter implements an inspectable model → probe → repair → verify loop. It is a project-specific implementation, not a release of the SILO core.
 - 13 reproducible Genesis-wide lexical probes establish exact occurrence locators, not semantic conclusions.
 - Genesis seedbed method and first contextual dossier: [nephesh chayyah](docs/NEPHESH_CHAYYAH.md), all 43 Genesis lexical tokens and ten adjacent phrase candidates, with selected Greek reception evidence.
@@ -18,6 +18,7 @@ This is an inquiry, not a creed or a conclusion. No religious institution, denom
 - [Abram’s inheritance, priesthood and reckoning](docs/ABRAM_PROMISE_BRIDGE.md): 63 additional preliminary verses, full verse token ledgers, 63 Swete comparison rows, 70 selected Nestle reception rows, 15 paired source tag obligations and five matched finite-model controls. The source-binding verifier is reproducible; kernel results are recorded separately.
 - [Election and inheritance: Ishmael/Isaac](docs/ISAAC_ISHMAEL_ELECTION.md): 43 new drafts, 192 context Swete rows, 258 Nestle verses, 30 paired source tag controls and 22 paired scoped model obligations.
 - [Purpose of election, righteousness, justice and judgment](docs/ELECTION_JUSTICE_JUDGMENT.md): Genesis 18–19 (71 drafts), holistic prophetic and NT context, 52 paired tag vectors and 29 scoped formal model checks.
+- [Abraham’s test, offering, faith and resurrection](docs/ABRAHAM_TEST_OFFERING.md): Genesis 20–22 (76 drafts), 77 paired full tag vectors, 31 scoped model obligations and 11 edition phrase checks.
 - No full manuscript collation, word-to-English alignment, external linguistic review, or doctrinal conclusions have been completed.
 
 ## Run (Python 3.10+, standard library only)
@@ -33,11 +34,12 @@ This is an inquiry, not a creed or a conclusion. No religious institution, denom
     python3 tools/genesis_promise_bridge.py
     python3 tools/isaac_ishmael_bridge.py
     python3 tools/election_justice_bridge.py
+    python3 tools/abraham_offering_bridge.py
     python3 -m unittest discover -s tests -v
     python3 tools/jcs.py render
     python3 tools/jcs.py release-check
 
-The last command intentionally fails until human review and independent source/variant verification have been recorded. Open `genesis-pilot.html` in a browser for the nineteen-chapter draft and Hebrew word analyses.
+The last command intentionally fails until human review and independent source/variant verification have been recorded. Open `genesis-pilot.html` in a browser for the twenty-two-chapter draft and Hebrew word analyses.
 
 ## Repository workflow
 - `main`: governance, pinned sources, validated infrastructure and explicitly unapproved pilot checkpoints.

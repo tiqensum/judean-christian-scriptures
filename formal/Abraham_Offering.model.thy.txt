@@ -1,0 +1,104 @@
+datatype heir = Isaac | Ishmael
+fun namedLine :: "heir => bool" where "namedLine Isaac = True" | "namedLine Ishmael = False"
+definition abrahamSeed :: "heir => bool" where "abrahamSeed h = True"
+definition nationPromise :: "heir => bool" where "nationPromise h = True"
+definition signReceived :: "heir => bool" where "signReceived h = True"
+fun heardInWilderness :: "heir => bool" where "heardInWilderness Isaac = False" | "heardInWilderness Ishmael = True"
+definition uniqueNamedHeir :: "heir => bool" where "uniqueNamedHeir h = namedLine h"
+lemma named_heir_unique_not_only_biological_son: "uniqueNamedHeir h = (h = Isaac)" by (cases h; simp add: uniqueNamedHeir_def)
+lemma both_sons_are_abrahams_seed: "abrahamSeed Isaac & abrahamSeed Ishmael" by (simp add: abrahamSeed_def)
+lemma sign_is_not_unique_named_inheritance: "signReceived Isaac = signReceived Ishmael & namedLine Isaac ~= namedLine Ishmael" by (simp add: signReceived_def)
+lemma ishmael_nation_promise_without_named_line: "nationPromise Ishmael & ~ namedLine Ishmael" by (simp add: nationPromise_def)
+lemma divine_hearing_outside_named_line: "heardInWilderness Ishmael & ~ namedLine Ishmael" by simp
+record disclosure =
+  siblingClaimTrue :: bool
+  marriageDisclosed :: bool
+definition partialDisclosure :: disclosure where "partialDisclosure = (|siblingClaimTrue=True, marriageDisclosed=False|)"
+definition completeDisclosure :: disclosure where "completeDisclosure = partialDisclosure(|marriageDisclosed := True|)"
+record integrity_frame =
+  heartIntegrity :: bool
+  touchingPrevented :: bool
+  warned :: bool
+  restored :: bool
+  prayed :: bool
+  healed :: bool
+definition gerar :: integrity_frame where "gerar = (|heartIntegrity=True,touchingPrevented=True,warned=True,restored=True,prayed=True,healed=True|)"
+definition afterWarning :: "bool => bool => bool" where "afterWarning r l = ((r --> l) & (~ r --> ~ l))"
+record prophetic_frame =
+  prophet :: bool
+  rebuked :: bool
+  interceded :: bool
+definition abraham :: prophetic_frame where "abraham = (|prophet=True,rebuked=True,interceded=True|)"
+lemma true_partial_information_not_full_disclosure: "siblingClaimTrue partialDisclosure & ~ marriageDisclosed partialDisclosure & marriageDisclosed completeDisclosure" by (simp add: partialDisclosure_def completeDisclosure_def)
+lemma integrity_and_divine_restraint_coexist: "heartIntegrity gerar & touchingPrevented gerar" by (simp add: gerar_def)
+lemma warning_followed_by_restoration_and_healing: "warned gerar & restored gerar & prayed gerar & healed gerar" by (simp add: gerar_def)
+lemma restoration_condition_life: "afterWarning r l ==> r ==> l" by (simp add: afterWarning_def)
+lemma refusal_condition_death: "afterWarning r l ==> ~ r ==> ~ l" by (simp add: afterWarning_def)
+lemma prior_integrity_does_not_determine_response: "(EX l. afterWarning True l & l) & (EX l. afterWarning False l & ~ l)" by (auto simp add: afterWarning_def)
+lemma prophetic_role_not_immunity_from_rebuke: "prophet abraham & rebuked abraham & interceded abraham" by (simp add: abraham_def)
+datatype covenant_kind = DivinePromise | WellTreaty
+fun bilateralWitness :: "covenant_kind => bool" where "bilateralWitness DivinePromise = False" | "bilateralWitness WellTreaty = True"
+fun swornByGod :: "covenant_kind => bool" where "swornByGod DivinePromise = True" | "swornByGod WellTreaty = False"
+lemma well_treaty_distinct_from_divine_oath: "bilateralWitness WellTreaty & ~ swornByGod WellTreaty & swornByGod DivinePromise" by simp
+record trial_frame =
+  tested :: bool
+  enticedToEvil :: bool
+  intendedOffering :: bool
+  harmForbidden :: bool
+  ramInstead :: bool
+  sonDied :: bool
+definition trialAccount :: trial_frame where "trialAccount = (|tested=True,enticedToEvil=False,intendedOffering=True,harmForbidden=True,ramInstead=True,sonDied=False|)"
+definition compatibleWithTrial :: "trial_frame => bool" where "compatibleWithTrial t = (tested t & harmForbidden t & ramInstead t & ~ sonDied t)"
+definition permitsChildOffering :: "trial_frame => bool" where "permitsChildOffering t = (~ harmForbidden t)"
+lemma test_distinct_from_enticing_evil: "tested trialAccount & ~ enticedToEvil trialAccount" by (simp add: trialAccount_def)
+lemma intended_offering_not_actual_death: "intendedOffering trialAccount & ~ sonDied trialAccount" by (simp add: trialAccount_def)
+lemma actual_ram_substitution_no_son_death: "compatibleWithTrial t ==> ramInstead t & ~ sonDied t" by (simp add: compatibleWithTrial_def)
+lemma trial_excludes_permission_to_harm_child: "compatibleWithTrial t ==> ~ permitsChildOffering t" by (simp add: compatibleWithTrial_def permitsChildOffering_def)
+lemma narrative_satisfies_trial_constraints: "compatibleWithTrial trialAccount" by (simp add: compatibleWithTrial_def trialAccount_def)
+record resurrection_frame =
+  pluralReturn :: bool
+  reckonedAbleToRaise :: bool
+  actuallyDied :: bool
+  actuallyRaised :: bool
+  figurativelyReceived :: bool
+definition genesisOnly :: resurrection_frame where "genesisOnly = (|pluralReturn=True,reckonedAbleToRaise=False,actuallyDied=False,actuallyRaised=False,figurativelyReceived=False|)"
+definition hebrewsReception :: resurrection_frame where "hebrewsReception = genesisOnly(|reckonedAbleToRaise := True, figurativelyReceived := True|)"
+definition christReception :: resurrection_frame where "christReception = (|pluralReturn=False,reckonedAbleToRaise=True,actuallyDied=True,actuallyRaised=True,figurativelyReceived=False|)"
+lemma plural_return_alone_underdetermines_reasoning: "pluralReturn genesisOnly = pluralReturn hebrewsReception & reckonedAbleToRaise genesisOnly ~= reckonedAbleToRaise hebrewsReception" by (simp add: genesisOnly_def hebrewsReception_def)
+lemma hebrews_attests_resurrection_reasoning: "reckonedAbleToRaise hebrewsReception & figurativelyReceived hebrewsReception" by (simp add: genesisOnly_def hebrewsReception_def)
+lemma figurative_reception_not_actual_resurrection: "figurativelyReceived hebrewsReception & ~ actuallyDied hebrewsReception & ~ actuallyRaised hebrewsReception" by (simp add: genesisOnly_def hebrewsReception_def)
+lemma christ_actual_death_and_resurrection_distinct: "actuallyDied christReception & actuallyRaised christReception & ~ actuallyDied hebrewsReception" by (simp add: christReception_def genesisOnly_def hebrewsReception_def)
+record promise_sequence =
+  grantTime :: nat
+  reckoningTime :: nat
+  trialTime :: nat
+  oathTime :: nat
+  listens :: bool
+  oathBecause :: bool
+  grantAsWage :: bool
+definition sequenceValid :: "promise_sequence => bool" where "sequenceValid p = (grantTime p < reckoningTime p & reckoningTime p < trialTime p & trialTime p < oathTime p & listens p & oathBecause p)"
+definition abrahamSequence :: promise_sequence where "abrahamSequence = (|grantTime=12,reckoningTime=15,trialTime=22,oathTime=23,listens=True,oathBecause=True,grantAsWage=False|)"
+definition alternativeWage :: promise_sequence where "alternativeWage = abrahamSequence(|grantAsWage := True|)"
+definition subsequentOathWithoutMerit :: "promise_sequence => bool" where "subsequentOathWithoutMerit p = (sequenceValid p & ~ grantAsWage p)"
+lemma grant_precedes_trial: "sequenceValid p ==> grantTime p < trialTime p" by (auto simp add: sequenceValid_def intro: less_trans)
+lemma reckoning_precedes_oath: "sequenceValid p ==> reckoningTime p < oathTime p" by (auto simp add: sequenceValid_def intro: less_trans)
+lemma oath_is_explicitly_consequent_on_obedience: "sequenceValid p ==> trialTime p < oathTime p & listens p & oathBecause p" by (simp add: sequenceValid_def)
+lemma chronology_alone_does_not_decide_merit: "sequenceValid abrahamSequence & sequenceValid alternativeWage & grantAsWage abrahamSequence ~= grantAsWage alternativeWage" by (simp add: sequenceValid_def abrahamSequence_def alternativeWage_def)
+lemma prior_gift_and_responsive_oath_compatible: "subsequentOathWithoutMerit abrahamSequence" by (simp add: subsequentOathWithoutMerit_def sequenceValid_def abrahamSequence_def)
+lemma responsive_oath_not_obedience_free: "subsequentOathWithoutMerit p ==> listens p & oathBecause p" by (simp add: subsequentOathWithoutMerit_def sequenceValid_def)
+record faith_frame =
+  believed :: bool
+  enacted :: bool
+  completion :: bool
+  wage :: bool
+definition enactedFaith :: faith_frame where "enactedFaith = (|believed=True,enacted=True,completion=True,wage=False|)"
+definition assertionOnly :: faith_frame where "assertionOnly = (|believed=True,enacted=False,completion=False,wage=False|)"
+definition jamesCompletion :: "faith_frame => bool" where "jamesCompletion f = (believed f & enacted f & completion f)"
+lemma faith_working_together_not_wages: "jamesCompletion enactedFaith & ~ wage enactedFaith" by (simp add: jamesCompletion_def enactedFaith_def)
+lemma asserted_belief_not_enacted_completion: "believed assertionOnly & ~ jamesCompletion assertionOnly" by (simp add: jamesCompletion_def assertionOnly_def)
+record substitution_frame =
+  ramInsteadOfIsaac :: bool
+  exhaustiveMechanism :: bool
+definition substitutionA :: substitution_frame where "substitutionA = (|ramInsteadOfIsaac=True,exhaustiveMechanism=False|)"
+definition substitutionB :: substitution_frame where "substitutionB = (|ramInsteadOfIsaac=True,exhaustiveMechanism=True|)"
+lemma ram_substitution_does_not_determine_exhaustive_atonement: "ramInsteadOfIsaac substitutionA = ramInsteadOfIsaac substitutionB & exhaustiveMechanism substitutionA ~= exhaustiveMechanism substitutionB" by (simp add: substitutionA_def substitutionB_def)

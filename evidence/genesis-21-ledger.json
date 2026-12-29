@@ -1,0 +1,1640 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "verse": "Gen.21.1",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01vGq",
+        "01n94",
+        "01Jbo",
+        "01Jem",
+        "01wE2",
+        "01S6s",
+        "01Cn1",
+        "01KtS",
+        "01E8Y",
+        "01ugs",
+        "01GYh"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "02dd62782756734504c709c3f2fe2c7b3ec78b36a0572b546c21ce87e5cf46ba",
+      "candidate": "YHWH attended to Sarah as he had said, and YHWH did for Sarah as he had spoken.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Paqad here divine visitation/attention; promise precedes fulfillment.",
+        "alternatives": [
+          "visited Sarah"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.21.2",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01ftp",
+        "0191N",
+        "01tsr",
+        "011N3",
+        "01LSS",
+        "01Vya",
+        "01h6D",
+        "01na2",
+        "01YS9",
+        "01X37",
+        "01eaF"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "48fe3e64bf2deba017defcec11873f2b0883994f6efa42dce033275ba102263c",
+      "candidate": "Sarah conceived and bore Abraham a son in his old age, at the appointed time of which God had spoken to him.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Explicit fulfillment of prior speech.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.21.3",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "0113E",
+        "01jXA",
+        "014KF",
+        "01MSd",
+        "01J4L",
+        "01Qq5",
+        "01sC8",
+        "01nHM",
+        "01Cyg",
+        "01tYe",
+        "01uk3",
+        "01DWE"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "e41390dbda1552ecd31d9f9e9a75cd09059c4cfbeb5615938aa25894e1a702a9",
+      "candidate": "Abraham called the name of his son who was born to him, whom Sarah bore to him, Isaac.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Specific named heir, not denial of other offspring.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.21.4",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01xSK",
+        "012gY",
+        "01c69",
+        "01yGC",
+        "01qSK",
+        "01afN",
+        "01URv",
+        "017xX",
+        "01oAZ",
+        "01Fof",
+        "01sYs",
+        "01kHd"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "58945c895d7e2052f0a6c76312aa1e7f1e9aae276e1000d5f52fdd98030ef5d7",
+      "candidate": "Abraham circumcised Isaac his son when he was eight days old, as God had commanded him.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Sign enacted; Ishmael also received sign in 17:23–26.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.21.5",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01uF9",
+        "01omp",
+        "01N5F",
+        "01Zmp",
+        "01FFZ",
+        "01zfi",
+        "01eh8",
+        "01Ded",
+        "01nTB"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "ff620233f060b5c051fec2290f5ff06c341f2d60f71f2c347f84fe23d7d22903",
+      "candidate": "Abraham was one hundred years old when Isaac his son was born to him.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Chronological control.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.21.6",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01Njh",
+        "01F1o",
+        "01SBw",
+        "01imY",
+        "01EFd",
+        "01anA",
+        "01rk4",
+        "01iG5",
+        "016id",
+        "01Nbz"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "707cf6ea2e66455981e1d12c7888053d516d5860785a9feba51919fc77244467",
+      "candidate": "Sarah said, “God has made laughter for me; everyone who hears will laugh with me.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Yitschaq-li may mean laugh with, for, or at me; context favors shared joy, not certain emotional attitude.",
+        "alternatives": [
+          "will laugh on my account"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.21.7",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01Dh7",
+        "01M6f",
+        "01rpM",
+        "01GYX",
+        "01mHQ",
+        "01Q6S",
+        "012UC",
+        "01jkK",
+        "01Xn7",
+        "012xh",
+        "01CSf"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "c49e3db9fa2ebbe57dbbb3f521f9911412ab6fbf00de74f27d846f61a4b6ac7a",
+      "candidate": "She said, “Who would have said to Abraham, ‘Sarah will nurse children’? For I have borne a son in his old age.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Plural children is generic here; no assertion of additional births.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.21.8",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01vz3",
+        "01uJ5",
+        "01DkJ",
+        "01tHJ",
+        "01bUa",
+        "01L1P",
+        "01fz2",
+        "01cSL",
+        "01NCu",
+        "01Jty",
+        "01VA7"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "9e375cbf656ee480ea3a3b5ec617980b9dbcca1b9c65068ed2eedc4e9c9e26b0",
+      "candidate": "The child grew and was weaned, and Abraham made a great feast on the day Isaac was weaned.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "No precise age specified.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.21.9",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01zaC",
+        "01cd3",
+        "01L4J",
+        "012q5",
+        "01UVp",
+        "01SeE",
+        "0153z",
+        "01uUZ",
+        "015WT",
+        "016vQ"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "072e4994e52dfe906b4668de1d4a5087b61e6323fcbceb1abba2c53abad2c747",
+      "candidate": "Sarah saw the son of Hagar the Egyptian, whom she had borne to Abraham, laughing.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Metsacheq has range laughing/playing/mocking. MT does not name an object; Swete specifies playing with Isaac. Gal 4:29 is later reception, not an inserted Hebrew verb.",
+        "alternatives": [
+          "playing",
+          "mocking"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.21.10",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01GZQ",
+        "01T81",
+        "016mf",
+        "01mfQ",
+        "01DE4",
+        "01GHd",
+        "01CbA",
+        "01KAe",
+        "01Qvc",
+        "01sjF",
+        "01rmr",
+        "01Psc",
+        "01Ab6",
+        "011TR",
+        "01u5H",
+        "01MQc",
+        "01Wfn"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "dddd62fbc7402aef11234d705b56b60440551bf45bb3e4552a7c3db136f3a666",
+      "candidate": "She said to Abraham, “Drive out this slave woman and her son, for the son of this slave woman shall not inherit with my son, with Isaac.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Speaker's inheritance distinction; not an assertion of final destiny.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.21.11",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01d4o",
+        "01ATh",
+        "01iSY",
+        "01DkE",
+        "01nMZ",
+        "014iz",
+        "01qd4",
+        "01nru"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "667092f0df3d28a3a68efcca2bc7acc2ed9f8b279ffec4eff070fd0210633ca2",
+      "candidate": "The matter was very bad in Abraham's eyes on account of his son.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Ishmael explicitly remains Abraham's son.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.21.12",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01Pxa",
+        "01bkq",
+        "01HHt",
+        "01q1a",
+        "01o7T",
+        "018B7",
+        "01e4G",
+        "01UMb",
+        "01sBg",
+        "01mtF",
+        "01saW",
+        "01s5y",
+        "01Ccr",
+        "01Q6y",
+        "01F3m",
+        "01Qnx",
+        "014CQ",
+        "01BgX",
+        "01i2o",
+        "01oyG",
+        "012nn",
+        "01nqZ",
+        "01xBh"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "f1c4c929a483b0242645415bf4b47925b6dd1bb8da65b07eb9886fc255c910ab",
+      "candidate": "God said to Abraham, “Do not let it be bad in your eyes concerning the boy and your slave woman. In all that Sarah says to you, listen to her voice, for in Isaac offspring shall be called for you.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Named covenant line; compare 17:19–21, Rom 9:6–9 and Heb 11:18.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.21.13",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "016MB",
+        "01fQv",
+        "01Dvr",
+        "01tYy",
+        "01Zje",
+        "014VK",
+        "01M3S",
+        "01nqN",
+        "01dMv"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "a4dcafbde649b0f7c078736bd6d44693f356101ce8fd4876c8b1911e201e7c9e",
+      "candidate": "And the son of the slave woman I will also make into a nation, because he is your offspring.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "The ground for this promise expressly affirms Ishmael's biological relation.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.21.14",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "012HZ",
+        "013Fv",
+        "017bG",
+        "01yr8",
+        "01Q4E",
+        "01EKG",
+        "015cJ",
+        "01yrN",
+        "01SNL",
+        "01xBx",
+        "014M4",
+        "01rdY",
+        "01ktS",
+        "01T7P",
+        "01Snb",
+        "015Ln",
+        "01uoT",
+        "01x2u",
+        "01hib",
+        "01RnE",
+        "01oQP"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "6e75e191ae25ba435dce249b40ce2ca2579e6468f4de76a377470df5923f431e",
+      "candidate": "Abraham rose early in the morning, took bread and a skin of water, and gave them to Hagar, putting them on her shoulder; he gave her the child and sent her away. She went and wandered in the wilderness of Beersheba.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Syntax of 'and the child' disputed; avoid asserting physically carrying Ishmael as an infant. Compare 16:16;17:25;21:5.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.21.15",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01MWb",
+        "01G4R",
+        "01b15",
+        "01Xye",
+        "01meh",
+        "01Uxw",
+        "01jYS",
+        "01S6n",
+        "01CZt",
+        "01ZFR"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "28bf8a74bf87ca29c4daa331949c8a0d21ea411e6b9e3a7061f8de744b8be412",
+      "candidate": "The water in the skin was spent, and she put the child under one of the shrubs.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Verb can denote casting/placing; age not inferred from English child.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.21.16",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01te8",
+        "01V7Q",
+        "01LQP",
+        "01aiP",
+        "01QFp",
+        "01TJ7",
+        "015YU",
+        "01W6q",
+        "012XS",
+        "01dMu",
+        "016Rv",
+        "01Suh",
+        "01GJe",
+        "01XKM",
+        "01KTE",
+        "01JAR",
+        "01Fuj",
+        "016ni",
+        "01Txv"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "4c3af48d1f6b2d997254aa6a441df6d114f28d0a684e22ea222915be12e0071b",
+      "candidate": "She went and sat opposite him a good distance away, about a bowshot, for she said, “Let me not see the death of the child.” She sat opposite him and lifted her voice and wept.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Her expressed fear, not an actual death.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.21.17",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01fYi",
+        "01rqP",
+        "01r7x",
+        "01K4Y",
+        "01mRC",
+        "01ekW",
+        "01TdN",
+        "01b8z",
+        "01C3m",
+        "01dM6",
+        "01YiE",
+        "01ysi",
+        "019hE",
+        "01BLQ",
+        "01cxB",
+        "01vpM",
+        "0177U",
+        "01soC",
+        "01KuJ",
+        "01Bms",
+        "01Yx3",
+        "01M8R",
+        "01sKN",
+        "01rif",
+        "01N8y",
+        "016Mt",
+        "01GDp",
+        "01vom"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "adfab39b48078fc1ba6a8b4c7b1d21c108594035da3e65669b49ef26a39e1e16",
+      "candidate": "God heard the voice of the boy, and a messenger of God called to Hagar from the heavens and said to her, “What is the matter with you, Hagar? Do not fear, for God has heard the voice of the boy where he is.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Hebrew explicitly identifies the boy's voice twice; divine relationship outside named inheritance is attested.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.21.18",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01oMx",
+        "01Gmc",
+        "01Foo",
+        "01yqJ",
+        "01mjf",
+        "011pQ",
+        "01wkA",
+        "01HpE",
+        "01QRf",
+        "01Ywy",
+        "01oei",
+        "01AmM"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "39a1baf22b122b3c73190f2e5bd09de1275c7b298499cbb2e12cc74c04c268d2",
+      "candidate": "Rise, lift up the boy and hold him firmly by your hand, for I will make him into a great nation.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Promise to Ishmael reiterated.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.21.19",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01LQY",
+        "016XT",
+        "01cNh",
+        "01tUA",
+        "01EwY",
+        "01yE6",
+        "01bJR",
+        "016kx",
+        "01jXc",
+        "01YZS",
+        "01v51",
+        "012Q9",
+        "015Zv",
+        "012n8",
+        "01XMf"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "fc7690abdf046cf051ea7487557210c47f5d97cd3a3ab8b782ab1688d02b45a2",
+      "candidate": "God opened her eyes, and she saw a well of water. She went and filled the skin with water and gave the boy a drink.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Narrated provision; no assertion that the well was newly created.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.21.20",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01vjy",
+        "0176d",
+        "015wy",
+        "01Sfp",
+        "01w2M",
+        "01N4i",
+        "0119Y",
+        "019mG",
+        "01a7q",
+        "01cvq"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "90ed54411275158672020d2932f3471c8f23ffd0b4286535f1c58f7959418307",
+      "candidate": "God was with the boy, and he grew; he dwelt in the wilderness and became an archer.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Explicit divine presence with Ishmael; inheritance and divine care are distinct.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.21.21",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01rxp",
+        "01wPK",
+        "01fvj",
+        "01w3p",
+        "01Wk4",
+        "01Axf",
+        "01puY",
+        "013Fa",
+        "01PGg"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "aa91754f7332c5cb85b77c9b0332cc3e43bc525c6d09ecb37567d90227a3b46f",
+      "candidate": "He dwelt in the wilderness of Paran, and his mother took a wife for him from the land of Egypt.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Narrated genealogy; no inference about modern populations.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.21.22",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01fPg",
+        "01PNH",
+        "01u5F",
+        "01czP",
+        "01ktp",
+        "01zBm",
+        "01DPD",
+        "01KfD",
+        "014D8",
+        "01h9p",
+        "01ofC",
+        "01qYG",
+        "01k3C",
+        "0144D",
+        "01JuG",
+        "01Std",
+        "01V7p"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "12724395be6791fb0586c046fb94a7552a75b047f929e7ecfc1b61af19d2ba89",
+      "candidate": "At that time Abimelech and Phicol the commander of his army said to Abraham, “God is with you in all that you do.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Human speakers' assessment, not blanket commendation of every act.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.21.23",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01sEg",
+        "01qYw",
+        "01gBf",
+        "01Uoj",
+        "01LLg",
+        "01pyP",
+        "01Eyr",
+        "01g2a",
+        "013Lw",
+        "01YMk",
+        "01wTg",
+        "01csp",
+        "01573",
+        "01xK6",
+        "01YnE",
+        "01HbH",
+        "01eZp",
+        "01ZC6",
+        "01bR3",
+        "01sVc",
+        "013cA"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "b7a95f2abf7b3980ca819fc120e9c1f6357c3ae8ff6c0a911f3eca15fd64b03b",
+      "candidate": "Now swear to me here by God that you will not deal falsely with me, my offspring, or my descendants; according to the kindness I have done to you, you shall do to me and to the land where you have sojourned.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Reciprocal human obligation; compare earlier partial disclosure.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.21.24",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01SNK",
+        "01cHp",
+        "01uat",
+        "01oHU"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "af29c3d436c3501a1e1e1087eceefd8cb78e9a6595bd8df4de3c26b300384619",
+      "candidate": "Abraham said, “I will swear.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Human oath.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.21.25",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "018Rs",
+        "01H3i",
+        "016TM",
+        "01hob",
+        "01BWa",
+        "01kxc",
+        "015bN",
+        "01Djm",
+        "01Qy5",
+        "019mQ",
+        "01Lyh",
+        "01jPZ"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "a141e5e5d023045ed8f6a414f0230f1a02b0b085f5fd8b5a9c9e4f7215810431",
+      "candidate": "Abraham reproved Abimelech concerning the well of water that Abimelech's servants had seized.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "A specific grievance, distinct from the earlier dispute.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.21.26",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01gKU",
+        "01ErM",
+        "01p8S",
+        "01sub",
+        "01nQZ",
+        "01iuA",
+        "018or",
+        "01w6p",
+        "01zvK",
+        "01WN3",
+        "01pAG",
+        "01EQq",
+        "01sau",
+        "011Ky",
+        "01biF",
+        "01ZBP",
+        "01eMk",
+        "01PGV",
+        "01g5K",
+        "014mW"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "d22084587fa0f2c2d1f4da434b7b01c7b1f203d7d4d8ad337d47fbbeba293055",
+      "candidate": "Abimelech said, “I do not know who did this thing; neither did you tell me, nor had I heard of it until today.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Reported claim of prior ignorance.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.21.27",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01ubw",
+        "019CS",
+        "01ozE",
+        "01UZ9",
+        "01mVu",
+        "01yA5",
+        "01ReA",
+        "01uFV",
+        "015Ba"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "0c4775914710235778560b1839c93a107f292c5eacc1ce4d8c84244031d1bb70",
+      "candidate": "Abraham took sheep and cattle and gave them to Abimelech, and the two made a covenant.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Bilateral human berit; distinguish divine promise and later divine oath.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.21.28",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01c29",
+        "01wMd",
+        "01YwG",
+        "01eQh",
+        "01k7y",
+        "014Sa",
+        "01p3t"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "ac2da2b4bbfec5b29652b81201346b8d173214615daf1eb426a3bbce23396d8a",
+      "candidate": "Abraham set seven ewe lambs from the flock apart by themselves.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Treaty witness follows.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.21.29",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01rzT",
+        "01y5y",
+        "01BAD",
+        "01MMc",
+        "01MJT",
+        "01w2K",
+        "01NL7",
+        "01d52",
+        "01JUY",
+        "01Be7",
+        "01shA",
+        "01Hye"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "d1e917f4da9447e43538aa873c91eddf35b1b3cea4f05eb7b20a8b06946b2faf",
+      "candidate": "Abimelech said to Abraham, “What are these seven ewe lambs that you have set apart by themselves?”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Speaker asks the significance.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.21.30",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01r3P",
+        "01va1",
+        "01oPC",
+        "01Psb",
+        "01wFt",
+        "01PpB",
+        "01qNE",
+        "01Y2L",
+        "01yLU",
+        "018gt",
+        "01JUV",
+        "01ygy",
+        "019Tr",
+        "01HZA",
+        "01N8P",
+        "01XGD"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "cf10b78f7d8225f95a29d056c334ea43604d8ca3395a74594b629c3fa5876a59",
+      "candidate": "He said, “You shall take these seven ewe lambs from my hand so that they may be a witness for me that I dug this well.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Express evidentiary purpose; not the covenant sign of 17.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.21.31",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01mBS",
+        "01LeT",
+        "01TvU",
+        "01xHn",
+        "01B3s",
+        "01CNE",
+        "01gKa",
+        "01whP",
+        "01xd8",
+        "01TR3",
+        "01mba"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "8d2c92bba1f2b7d39def8d56720bcbc8e18b720ca3f9e54a2198280c8d277dff",
+      "candidate": "Therefore that place was called Beersheba, because there the two of them swore an oath.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Wordplay oath/seven; no single derivation imposed beyond stated explanation.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.21.32",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01X9z",
+        "01fix",
+        "01zu5",
+        "01jSS",
+        "01B98",
+        "01tji",
+        "01Jsw",
+        "011GA",
+        "01p7f",
+        "01E93",
+        "01kqX",
+        "011je",
+        "01zEj"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "3203e25df7e3f2c72c75f42259e1c950f6d7d4c4b906440eeecdc1f76ff836be",
+      "candidate": "They made a covenant at Beersheba; Abimelech and Phicol the commander of his army rose and returned to the land of the Philistines.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Ancient narrative ethnonym; not an inference about modern political identity.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.21.33",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01w3L",
+        "01FBV",
+        "01tZu",
+        "01ANB",
+        "01m5d",
+        "01wc3",
+        "01dLM",
+        "01Sk6",
+        "01H1q",
+        "01RMp"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "f55c9197c04e84b61bdf33be4939448d3482f06b815407cb72ca2b34dad9d2d2",
+      "candidate": "Abraham planted a tamarisk at Beersheba and called there on the name of YHWH, the everlasting God.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Eshel likely tamarisk; El Olam divine title.",
+        "alternatives": [
+          "a tree"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.21.34",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01DE1",
+        "01JXW",
+        "01PJn",
+        "01dXu",
+        "018oD",
+        "01YAs"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "ad1c17bdda802edac65b895ba0627edf76f835543fe1704f4966daa07e8028f9",
+      "candidate": "Abraham sojourned in the land of the Philistines many days.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Narrative sojourn distinct from completed possession.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    }
+  ]
+}
