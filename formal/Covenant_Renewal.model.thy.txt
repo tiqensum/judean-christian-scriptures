@@ -1,0 +1,175 @@
+record renewal_frame =
+  namedLine :: bool
+  divineRenewal :: bool
+  humanFalsehood :: bool
+  correction :: bool
+  materialBlessing :: bool
+  conflict :: bool
+definition isaacGerar :: renewal_frame where
+ "isaacGerar = (|namedLine=True,divineRenewal=True,humanFalsehood=True,correction=True,materialBlessing=True,conflict=True|)"
+definition renewalEthics :: "renewal_frame => bool" where
+ "renewalEthics x = (humanFalsehood x --> correction x)"
+definition noImmunity :: "renewal_frame => bool" where
+ "noImmunity x = (namedLine x & humanFalsehood x & correction x)"
+
+lemma renewal_coexists_with_falsehood_and_correction: "divineRenewal isaacGerar & noImmunity isaacGerar" by (simp add: isaacGerar_def noImmunity_def)
+
+lemma named_line_does_not_cancel_ethical_constraint: "renewalEthics x ==> humanFalsehood x ==> correction x" by (simp add: renewalEthics_def)
+
+lemma blessing_not_absence_of_conflict: "materialBlessing isaacGerar & conflict isaacGerar" by (simp add: isaacGerar_def)
+
+record promise_order =
+  reckoning :: nat
+  oath :: nat
+  renewal :: nat
+definition recordedOrder :: promise_order where "recordedOrder = (|reckoning=0,oath=1,renewal=2|)"
+definition promiseOrder :: "promise_order => bool" where "promiseOrder x = (reckoning x < oath x & oath x < renewal x)"
+record ground_frame =
+  priorFaithReckoning :: bool
+  obedienceCitedAtRenewal :: bool
+  priorReckoningAsWage :: bool
+definition abrahamRenewal :: ground_frame where
+ "abrahamRenewal = (|priorFaithReckoning=True,obedienceCitedAtRenewal=True,priorReckoningAsWage=False|)"
+
+lemma reckoning_precedes_cited_oath_and_renewal: "promiseOrder x ==> reckoning x < renewal x" by (auto simp add: promiseOrder_def intro: less_trans)
+
+lemma narrative_promise_order_is_consistent: "promiseOrder recordedOrder" by (simp add: promiseOrder_def recordedOrder_def)
+
+lemma prior_faith_reckoning_compatible_with_later_obedience_ground: "priorFaithReckoning abrahamRenewal & obedienceCitedAtRenewal abrahamRenewal & ~ priorReckoningAsWage abrahamRenewal" by (simp add: abrahamRenewal_def)
+
+datatype pact = DivineOath | HumanTreaty
+fun swearingParty :: "pact => string" where "swearingParty DivineOath = ''YHWH''" | "swearingParty HumanTreaty = ''Isaac and Abimelech''"
+fun landGrantContent :: "pact => bool" where "landGrantContent DivineOath = True" | "landGrantContent HumanTreaty = False"
+fun reciprocalNoHarm :: "pact => bool" where "reciprocalNoHarm DivineOath = False" | "reciprocalNoHarm HumanTreaty = True"
+datatype well = Esek | Sitnah | Rehoboth
+fun disputed :: "well => bool" where "disputed Esek = True" | "disputed Sitnah = True" | "disputed Rehoboth = False"
+
+lemma human_treaty_and_divine_oath_differ_in_parties_and_content: "swearingParty DivineOath ~= swearingParty HumanTreaty & landGrantContent DivineOath & ~ landGrantContent HumanTreaty & reciprocalNoHarm HumanTreaty" by simp
+
+lemma well_contention_not_universal: "disputed Esek & disputed Sitnah & ~ disputed Rehoboth" by simp
+
+datatype person = Jacob | Esau
+record identity_evidence =
+  actual :: person
+  stated :: person
+  voice :: person
+  touch :: person
+  smell :: person
+definition disguised :: identity_evidence where "disguised = (|actual=Jacob,stated=Esau,voice=Jacob,touch=Esau,smell=Esau|)"
+definition ordinary :: identity_evidence where "ordinary = (|actual=Esau,stated=Esau,voice=Esau,touch=Esau,smell=Esau|)"
+definition truthful :: "identity_evidence => bool" where "truthful x = (actual x = stated x)"
+definition conflicting :: "identity_evidence => bool" where "conflicting x = (voice x ~= touch x)"
+fun firstborn :: "person => bool" where "firstborn Jacob = False" | "firstborn Esau = True"
+fun afterSaleRight :: "person => bool" where "afterSaleRight Jacob = True" | "afterSaleRight Esau = False"
+
+lemma sale_does_not_change_biological_birth_order: "afterSaleRight Jacob & ~ firstborn Jacob & firstborn Esau" by simp
+
+lemma manufactured_evidence_can_match_wrong_identity: "touch disguised = smell disguised & stated disguised = touch disguised & actual disguised ~= stated disguised" by (simp add: disguised_def)
+
+lemma voice_and_touch_conflict: "conflicting disguised" by (simp add: conflicting_def disguised_def)
+
+lemma matching_touch_and_smell_not_sufficient_for_true_identity: "touch disguised = touch ordinary & smell disguised = smell ordinary & actual disguised ~= actual ordinary" by (simp add: disguised_def ordinary_def)
+
+lemma claimed_birthright_not_truthful_identity: "afterSaleRight Jacob & ~ truthful disguised" by (simp add: truthful_def disguised_def)
+
+record ethics =
+  intendedGood :: bool
+  deception :: bool
+  permissible :: bool
+definition endsConstraint :: "ethics => bool" where "endsConstraint x = (deception x --> ~ permissible x)"
+definition wrongMeansGoodEnd :: ethics where "wrongMeansGoodEnd = (|intendedGood=True,deception=True,permissible=False|)"
+definition truthfulMeans :: ethics where "truthfulMeans = (|intendedGood=True,deception=False,permissible=True|)"
+
+lemma good_end_does_not_override_explicit_deception_boundary: "endsConstraint x ==> deception x ==> ~ permissible x" by (simp add: endsConstraint_def)
+
+lemma intended_good_does_not_determine_permissibility: "intendedGood wrongMeansGoodEnd = intendedGood truthfulMeans & permissible wrongMeansGoodEnd ~= permissible truthfulMeans & endsConstraint wrongMeansGoodEnd & endsConstraint truthfulMeans" by (simp add: wrongMeansGoodEnd_def truthfulMeans_def endsConstraint_def)
+
+datatype blessing_event = Disguise | AfterExposure | Bethel
+datatype speaker_kind = Isaac | YHWH
+fun speaker :: "blessing_event => speaker_kind" where "speaker Bethel = YHWH" | "speaker Disguise = Isaac" | "speaker AfterExposure = Isaac"
+fun knownJacob :: "blessing_event => bool" where "knownJacob Disguise = False" | "knownJacob AfterExposure = True" | "knownJacob Bethel = True"
+fun landInheritance :: "blessing_event => bool" where "landInheritance Disguise = False" | "landInheritance AfterExposure = True" | "landInheritance Bethel = True"
+fun materialAbundance :: "blessing_event => bool" where "materialAbundance Disguise = True" | "materialAbundance AfterExposure = False" | "materialAbundance Bethel = False"
+fun explicitlyAbrahamic :: "blessing_event => bool" where "explicitlyAbrahamic Disguise = False" | "explicitlyAbrahamic AfterExposure = True" | "explicitlyAbrahamic Bethel = True"
+fun eventTime :: "blessing_event => nat" where "eventTime Disguise = 1" | "eventTime AfterExposure = 2" | "eventTime Bethel = 3"
+definition oracleTime :: nat where "oracleTime = 0"
+
+lemma prenatal_oracle_not_created_by_later_deception: "oracleTime < eventTime Disguise" by (simp add: oracleTime_def)
+
+lemma knowing_paternal_blessing_after_exposure: "eventTime Disguise < eventTime AfterExposure & knownJacob AfterExposure & ~ knownJacob Disguise" by simp
+
+lemma paternal_blessing_content_distinct: "materialAbundance Disguise & ~ landInheritance Disguise & landInheritance AfterExposure & explicitlyAbrahamic AfterExposure" by simp
+
+lemma bethel_renewal_has_distinct_speaker: "speaker Bethel ~= speaker AfterExposure & knownJacob Bethel & landInheritance Bethel" by simp
+
+lemma three_narrated_blessing_events_not_identical: "eventTime Disguise < eventTime AfterExposure & eventTime AfterExposure < eventTime Bethel" by simp
+
+record election_scope =
+  namedCovenant :: bool
+  nationBlessingAvailable :: bool
+  personallyReceives :: bool
+definition otherReceives :: election_scope where "otherReceives = (|namedCovenant=False,nationBlessingAvailable=True,personallyReceives=True|)"
+definition otherNotReceives :: election_scope where "otherNotReceives = otherReceives(|personallyReceives := False|)"
+definition lineNotReceives :: election_scope where "lineNotReceives = (|namedCovenant=True,nationBlessingAvailable=True,personallyReceives=False|)"
+definition lineReceives :: election_scope where "lineReceives = lineNotReceives(|personallyReceives := True|)"
+record service_scope =
+  servicePeriod :: bool
+  yokeBrokenLater :: bool
+definition esauOracle :: service_scope where "esauOracle = (|servicePeriod=True,yokeBrokenLater=True|)"
+
+lemma non_named_line_not_excluded_by_nations_blessing: "~ namedCovenant otherReceives & nationBlessingAvailable otherReceives & personallyReceives otherReceives" by (simp add: otherReceives_def)
+
+lemma universal_beneficiary_scope_not_automatic_individual_receipt: "nationBlessingAvailable otherReceives = nationBlessingAvailable otherNotReceives & personallyReceives otherReceives ~= personallyReceives otherNotReceives" by (simp add: otherReceives_def otherNotReceives_def)
+
+lemma named_line_not_automatic_final_receipt: "namedCovenant lineNotReceives = namedCovenant lineReceives & personallyReceives lineNotReceives ~= personallyReceives lineReceives" by (simp add: lineNotReceives_def lineReceives_def)
+
+lemma service_and_later_yoke_break_compatible: "servicePeriod esauOracle & yokeBrokenLater esauOracle" by (simp add: esauOracle_def)
+
+record bethel_order =
+  divineSpeech :: nat
+  awakening :: nat
+  vow :: nat
+definition bethelOrder :: bethel_order where "bethelOrder = (|divineSpeech=0,awakening=1,vow=2|)"
+definition ordered :: "bethel_order => bool" where "ordered x = (divineSpeech x < awakening x & awakening x < vow x)"
+record presence_frame =
+  presentAtPlace :: bool
+  knownBeforeDream :: bool
+  exclusivelyAtPlace :: bool
+definition openPresence :: presence_frame where "openPresence = (|presentAtPlace=True,knownBeforeDream=False,exclusivelyAtPlace=False|)"
+definition restrictedPresence :: presence_frame where "restrictedPresence = openPresence(|exclusivelyAtPlace := True|)"
+record vow_frame =
+  promisedBefore :: bool
+  returned :: bool
+  vowGiven :: bool
+  vowFulfilled :: bool
+definition vowPending :: vow_frame where "vowPending = (|promisedBefore=True,returned=False,vowGiven=True,vowFulfilled=False|)"
+definition vowResponse :: vow_frame where "vowResponse = (|promisedBefore=True,returned=True,vowGiven=True,vowFulfilled=True|)"
+
+lemma divine_promise_precedes_human_vow: "ordered x ==> divineSpeech x < vow x" by (auto simp add: ordered_def intro: less_trans)
+
+lemma bethel_reported_sequence_consistent: "ordered bethelOrder" by (simp add: ordered_def bethelOrder_def)
+
+lemma vow_not_cause_of_prior_promise: "promisedBefore vowPending & ~ vowFulfilled vowPending & vowFulfilled vowResponse" by (simp add: vowPending_def vowResponse_def)
+
+lemma presence_distinct_from_awareness: "presentAtPlace openPresence & ~ knownBeforeDream openPresence" by (simp add: openPresence_def)
+
+lemma local_presence_alone_not_exclusive_localization: "presentAtPlace openPresence = presentAtPlace restrictedPresence & exclusivelyAtPlace openPresence ~= exclusivelyAtPlace restrictedPresence" by (simp add: openPresence_def restrictedPresence_def)
+
+datatype image_target = Stairway | SonOfMan
+record ascent_image =
+  angels :: bool
+  ascending :: bool
+  descending :: bool
+  target :: image_target
+definition genesisDream :: ascent_image where "genesisDream = (|angels=True,ascending=True,descending=True,target=Stairway|)"
+definition johnReception :: ascent_image where "johnReception = (|angels=True,ascending=True,descending=True,target=SonOfMan|)"
+definition sameMovement :: "ascent_image => ascent_image => bool" where "sameMovement x y = (angels x = angels y & ascending x = ascending y & descending x = descending y)"
+record horizon =
+  guardedUntilFulfilled :: bool
+  abandonedAfterFulfilled :: bool
+definition horizonA :: horizon where "horizonA = (|guardedUntilFulfilled=True,abandonedAfterFulfilled=True|)"
+definition horizonB :: horizon where "horizonB = horizonA(|abandonedAfterFulfilled := False|)"
+
+lemma john_reuses_movement_with_distinct_referent: "sameMovement genesisDream johnReception & target genesisDream ~= target johnReception" by (simp add: sameMovement_def genesisDream_def johnReception_def)
+
+lemma until_guarantee_not_assertion_of_later_abandonment: "guardedUntilFulfilled horizonA = guardedUntilFulfilled horizonB & abandonedAfterFulfilled horizonA ~= abandonedAfterFulfilled horizonB" by (simp add: horizonA_def horizonB_def)

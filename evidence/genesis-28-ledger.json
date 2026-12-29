@@ -1,0 +1,1106 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "verse": "Gen.28.1",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01zKZ",
+        "01Vbm",
+        "01kZ4",
+        "01CAy",
+        "01Lb3",
+        "018jU",
+        "01vqf",
+        "01JsK",
+        "01637",
+        "01x6p",
+        "01RxD",
+        "01cJM",
+        "01DDk",
+        "014ht"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "ffa9e973e0785eae7c69b898b5f294bf50b1e23d5d452d22c36f8ebbf7259444",
+      "candidate": "Isaac called Jacob, blessed him and commanded him, saying, “You shall not take a wife from the daughters of Canaan.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Knowing, express address after deception exposed.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.28.2",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01D8o",
+        "01rUt",
+        "01BgS",
+        "01Q13",
+        "01ZT5",
+        "01NYK",
+        "01poM",
+        "01GrK",
+        "01BFS",
+        "01VSb",
+        "01win",
+        "01vTu",
+        "01bFF",
+        "01RPu",
+        "01i4Q",
+        "01eeb"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "eb799de96ef126779102b77a808ead46706498db6a472cf957066bc3da409a3c",
+      "candidate": "Rise, go to Paddan-Aram, to the house of Bethuel your mother's father, and take a wife for yourself from there, from the daughters of Laban your mother's brother.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Household-specific mission, distinguish Isaac's no-return instruction in Gen 24.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.28.3",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01DzJ",
+        "01otG",
+        "01uVF",
+        "01JuV",
+        "01WJN",
+        "01BZ4",
+        "01TCU",
+        "01qjr",
+        "01wRN"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "564c85d99152c48ae65d5cefcfaae15713288e9c4711d2b619a5df6a1275f6d6",
+      "candidate": "May El Shaddai bless you, make you fruitful and multiply you, so that you become an assembly of peoples.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "El Shaddai divine title retained; qahal ammim assembly of peoples.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.28.4",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "0184p",
+        "01Mw5",
+        "018Qr",
+        "01mR9",
+        "01ZAQ",
+        "01PsY",
+        "01W8e",
+        "01D63",
+        "01m1b",
+        "01b1k",
+        "014Jh",
+        "01D47",
+        "01koV",
+        "01FRD",
+        "01BuR",
+        "01k5H"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "cf3e6f2a82f25379678d1d858207ade01ee2d0070ab3e3400a3a7a5e195afaf2",
+      "candidate": "May he give you the blessing of Abraham, to you and to your offspring with you, so that you inherit the land of your sojournings, which God gave to Abraham.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Explicit Abrahamic blessing, inheritance and recipient scopes distinct from 27:28–29.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.28.5",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01tGq",
+        "01NLd",
+        "01J1k",
+        "01uUr",
+        "01ri9",
+        "01niN",
+        "01Wxt",
+        "01J7S",
+        "01BM3",
+        "013MM",
+        "01oxD",
+        "01xrp",
+        "019HN",
+        "016Y7",
+        "01RHW",
+        "01r5s",
+        "0197A"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "787b7eea44821b27dc59545610b0e6580952f3983dc63eae0340ab697b49ecae",
+      "candidate": "Isaac sent Jacob away, and he went to Paddan-Aram, to Laban son of Bethuel the Aramean, brother of Rebekah, mother of Jacob and Esau.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Kinship both sons.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.28.6",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01Vqm",
+        "01u4c",
+        "01ztB",
+        "01Azr",
+        "013eC",
+        "01KxK",
+        "014q4",
+        "01fh6",
+        "01esn",
+        "01ZQR",
+        "01XLc",
+        "01Cq3",
+        "01Csz",
+        "01GeH",
+        "01Hch",
+        "01AEo",
+        "01BVz",
+        "01AKh",
+        "01u24",
+        "0151o",
+        "01Uib",
+        "01FwK",
+        "016PS",
+        "01rWd",
+        "01DYp"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "190a9a713fe0b1674a1358e8b312fd94e3a3a380253fb6c06ea06a5b0f728154",
+      "candidate": "Esau saw that Isaac had blessed Jacob and sent him to Paddan-Aram to take a wife from there, and that when blessing him he commanded him, saying, “You shall not take a wife from the daughters of Canaan”;",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Esau observes stated blessing and marriage instruction.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.28.7",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01u96",
+        "01Jp3",
+        "01ev7",
+        "01vDp",
+        "01Rgs",
+        "01i2V",
+        "01pD9",
+        "01Sww",
+        "01PTy"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "071ea318cbcc392e4e1502eeac572b825df2b67cd5eaf683b916102d0dc7c72a",
+      "candidate": "and that Jacob listened to his father and mother and went to Paddan-Aram.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Narrated compliance; earlier conduct remains distinct.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.28.8",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01hMo",
+        "01WpC",
+        "01AFj",
+        "01aSt",
+        "01Sqe",
+        "01oYo",
+        "01scu",
+        "01JMM",
+        "011sJ"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "241191db287061b0f1e290fffaa477aa0cd3209b02b605cc192bb18949e42036",
+      "candidate": "Esau saw that the daughters of Canaan were displeasing in the eyes of Isaac his father.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Esau's recognition of parental disapproval.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.28.9",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01Uxz",
+        "01NGU",
+        "01bvJ",
+        "01G8n",
+        "01WY7",
+        "01BC3",
+        "01sBo",
+        "01RKW",
+        "01tAq",
+        "01Uw1",
+        "012wg",
+        "01AiD",
+        "01saZ",
+        "016Zs",
+        "01AfV",
+        "01Lcd",
+        "01rpk"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "79a452fee153eda763da137b65d12a295dc1199e3f81922648f1ea4ea1dbd7b4",
+      "candidate": "Esau went to Ishmael and took Mahalath daughter of Ishmael son of Abraham, sister of Nebaioth, in addition to his wives, as his wife.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Lineage crossover not automatic covenant transfer; compare Gen 36:3 naming; no chronology resolution by assertion.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.28.10",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01nkG",
+        "01DzG",
+        "01pEh",
+        "014k4",
+        "01fR6",
+        "01Hpv"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "4473275d4f802e2293a90906f6897c3a9b6f3fa83e0abfc3cfe897f358f5558b",
+      "candidate": "Jacob went out from Beer-sheba and went toward Haran.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Departure.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.28.11",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01PZ2",
+        "01Fw3",
+        "01gyJ",
+        "01g5y",
+        "01Dfx",
+        "01NAF",
+        "01EeP",
+        "01BqM",
+        "01UCM",
+        "01ftT",
+        "01FKy",
+        "01cV9",
+        "01X4w",
+        "01J5D",
+        "01yY2"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "f391f206df8b6bfa2ae6e147966b7a145f2c59dabd680dd30640969c74dc4adf",
+      "candidate": "He came upon a place and spent the night there because the sun had set. He took one of the stones of the place and put it at his head, and lay down in that place.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Plural stones followed by singular stone in 28:18; at head, not necessarily pillow.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.28.12",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01Tg5",
+        "01hV5",
+        "013vf",
+        "01cC7",
+        "01cM2",
+        "01AeC",
+        "01hiZ",
+        "01NFM",
+        "01Q9d",
+        "01Z4d",
+        "01bij",
+        "014dx",
+        "013PX",
+        "01iyq"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "44b6be3b843459bbecb28619da441d9a2c4c081c11a48837d737b00f43458285",
+      "candidate": "He dreamed, and look, a stairway was set on the earth, and its top reached the heavens, and look, messengers of God were ascending and descending on it.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Sullam hapax; Swete klimax; ladder/stairway; dream explicitly framed, John 1:51 reuses movement imagery.",
+        "alternatives": [
+          "a ladder was set on the earth"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.28.13",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01zn9",
+        "01Mha",
+        "01N7b",
+        "01d2k",
+        "014SL",
+        "01mgz",
+        "01EqE",
+        "01hRU",
+        "01fkK",
+        "01G6m",
+        "01KKj",
+        "01wRc",
+        "017oV",
+        "01w65",
+        "01WrZ",
+        "01by8",
+        "01W3R",
+        "01nzB",
+        "01g2B",
+        "01And"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "7dfdad2f74b3742ee45caaee00847abb48f8d460cf2753353fc2e9b25a2425e4",
+      "candidate": "And look, YHWH stood above it and said, “I am YHWH, God of Abraham your father and God of Isaac. The land on which you are lying I will give to you and to your offspring.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Alav masculine suffix may refer to stairway or Jacob; Swete feminine refers to stairway. Abraham ancestor; direct divine speech.",
+        "alternatives": [
+          "YHWH stood beside him"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.28.14",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01VNa",
+        "01J2H",
+        "01Y4B",
+        "01DWM",
+        "01Rxp",
+        "01Awt",
+        "01bTZ",
+        "01dzx",
+        "01fU1",
+        "01qg2",
+        "01Uja",
+        "01z9S",
+        "019ST",
+        "01pbz",
+        "01FE3"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "187bca312af022ddbc8e4f7302e4c6db8b78c43e69acfd169edc50d09e78b083",
+      "candidate": "Your offspring shall be like the dust of the earth, and you shall spread out westward, eastward, northward and southward; all the families of the ground shall be blessed in you and in your offspring.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "MT dust vs Swete sand; directional divergence; Niphal barak; compare Gen 12:3 and Gal 3.",
+        "alternatives": [
+          "shall bless themselves in you and in your offspring"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.28.15",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "0135f",
+        "01aPC",
+        "01ReZ",
+        "01MTm",
+        "01YQH",
+        "01M6y",
+        "011bL",
+        "01aPi",
+        "01Qxz",
+        "016ku",
+        "019BK",
+        "0146z",
+        "01g6h",
+        "01R4n",
+        "01X5Q",
+        "01EQ1",
+        "01LRR",
+        "01npT",
+        "01AXe",
+        "01Tvz",
+        "01GqM",
+        "01ANY"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "1ba41de36fdefeb17c518c3dd83869702df496cecc8e0e6a8d27cf1225169497",
+      "candidate": "Look, I am with you, and I will guard you wherever you go and bring you back to this ground, for I will not leave you until I have done what I have spoken to you.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Promise precedes Jacob's vow; until sets guaranteed horizon, not proof of abandonment afterward.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.28.16",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01Kwy",
+        "01crs",
+        "01bQJ",
+        "01HL8",
+        "01Cho",
+        "01Jv8",
+        "01E6o",
+        "01UqT",
+        "01EiW",
+        "01kmx",
+        "01gLK",
+        "01JMe"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "f8ca7769c649cf38c4b8a3537df7d2bad2c66da5c6c73050489e152b17ed6816",
+      "candidate": "Jacob awoke from his sleep and said, “Surely YHWH is in this place, and I did not know it.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Knowledge changes after dream; presence not previously recognized.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.28.17",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "016MW",
+        "01i6u",
+        "01KNk",
+        "01uu2",
+        "01acM",
+        "013PG",
+        "01KfS",
+        "01xJZ",
+        "01y5e",
+        "01cRM",
+        "01Fr3",
+        "01gzM",
+        "01qJp",
+        "01P5o",
+        "01Kek"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "7f57e2c732542a496c26dcb0aaa63278d207658f43ecac570a4e4fa5c4a6b446",
+      "candidate": "He was afraid and said, “How awe-inspiring is this place! This is none other than the house of God, and this is the gate of the heavens.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Jacob's interpretation, not proof of divine spatial confinement; compare 1 Kgs 8:27.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.28.18",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01c3K",
+        "01yPs",
+        "01zyS",
+        "01KqH",
+        "01MMn",
+        "013eY",
+        "01HEf",
+        "01y91",
+        "01TVM",
+        "01kD4",
+        "01Nmt",
+        "01Akg",
+        "01B7Q",
+        "01ycr",
+        "0197o",
+        "01wny"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "d9534a9908094ba291e188c6c90b2c5c5f472323f976c7a2193daba108c43130",
+      "candidate": "Jacob rose early in the morning, took the stone he had put at his head, set it up as a pillar and poured oil on its top.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Memorial response; not claim that stone itself is a deity.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.28.19",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01iRd",
+        "01Hqm",
+        "014yB",
+        "01eBM",
+        "01sGZ",
+        "01maq",
+        "01PDc",
+        "017ta",
+        "01PrJ",
+        "01SiG",
+        "01D8c",
+        "01z2c"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "2e944b192fbf94810c59f3d7ef8dcd82a9e3111b72bfca256e0e5dfa69b3db0e",
+      "candidate": "He called the name of that place Bethel, though the name of the city formerly was Luz.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "House of God name; Swete separate rendering of former name.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.28.20",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01VvA",
+        "01oTD",
+        "01hhK",
+        "015UZ",
+        "01VkY",
+        "012u2",
+        "01uxY",
+        "01GJC",
+        "018WP",
+        "019Vh",
+        "01Ntu",
+        "01ikR",
+        "01vkY",
+        "01F8A",
+        "01yB5",
+        "01RhF",
+        "01weY",
+        "01jmK",
+        "014m9",
+        "01HZJ"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "cf3cf8ccc9b51ecc721f58a9e789b42b8dfd457142e90abf90fd6d6f9aa015b4",
+      "candidate": "Jacob made a vow, saying, “If God is with me and guards me on this way I am going, and gives me bread to eat and clothing to wear,",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Im introduces conditional vow response; promise already given; exact clause boundary debated.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.28.21",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01M1s",
+        "01BYD",
+        "01ynr",
+        "01VJd",
+        "01nCA",
+        "012ke",
+        "014YR",
+        "01784",
+        "01dpR"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "3e11b1cce32df8ac622b4833ae3be749425eb66ccc270a4d41430e766e71f2ac",
+      "candidate": "and I return in peace to my father's house, then YHWH shall be my God,",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Then supplied as candidate; clause may remain within protasis leading into v22.",
+        "alternatives": [
+          "and YHWH is my God"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.28.22",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01aBk",
+        "01Ewf",
+        "012i9",
+        "01f2b",
+        "01AkM",
+        "01KYx",
+        "01JEq",
+        "01hMV",
+        "01A8N",
+        "017ro",
+        "01qJz",
+        "01mN4",
+        "01c1S",
+        "01E8w",
+        "01QNv"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "dc60c32f61c108aac911aaf3f8ef61cf761384a0a0603f783d3d2e9aead5aa93",
+      "candidate": "and this stone which I have set up as a pillar shall be a house of God, and of all that you give me I will surely give you a tenth.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Vow and tithe response; compare Gen 35:1–7; not stipulated price of divine promise.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    }
+  ]
+}

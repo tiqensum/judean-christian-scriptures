@@ -1,0 +1,217 @@
+/-! Scoped models: observations and conditional hypotheses are distinguished.
+Countermodels witness non-entailment under stated premises, not actual final destinies. -/
+structure CovenantFrame where
+  namedLine : Bool
+  divineRenewal : Bool
+  humanFalsehood : Bool
+  correction : Bool
+  materialBlessing : Bool
+  conflict : Bool
+  deriving DecidableEq
+def isaacGerar : CovenantFrame := ⟨true,true,true,true,true,true⟩
+def renewalEthics (x : CovenantFrame) : Prop :=
+  x.humanFalsehood = true → x.correction = true
+def noImmunity (x : CovenantFrame) : Prop :=
+  x.namedLine = true ∧ x.humanFalsehood = true ∧ x.correction = true
+
+
+theorem renewal_coexists_with_falsehood_and_correction : isaacGerar.divineRenewal = true ∧ noImmunity isaacGerar := by simp [isaacGerar,noImmunity]
+
+theorem named_line_does_not_cancel_ethical_constraint (x : CovenantFrame) (h : renewalEthics x) (f : x.humanFalsehood = true) : x.correction = true := h f
+
+theorem blessing_not_absence_of_conflict : isaacGerar.materialBlessing = true ∧ isaacGerar.conflict = true := by decide
+
+structure PromiseOrder where
+  reckoning : Nat
+  oath : Nat
+  renewal : Nat
+  deriving DecidableEq
+def recordedOrder : PromiseOrder := ⟨0,1,2⟩
+def promiseOrder (x : PromiseOrder) : Prop :=
+  x.reckoning < x.oath ∧ x.oath < x.renewal
+-- The cited ground of the later oath is not a wage condition for earlier reckoning.
+structure GroundFrame where
+  priorFaithReckoning : Bool
+  obedienceCitedAtRenewal : Bool
+  priorReckoningAsWage : Bool
+  deriving DecidableEq
+def abrahamRenewal : GroundFrame := ⟨true,true,false⟩
+
+
+theorem reckoning_precedes_cited_oath_and_renewal (x : PromiseOrder) (h : promiseOrder x) : x.reckoning < x.renewal := Nat.lt_trans h.1 h.2
+
+theorem narrative_promise_order_is_consistent : promiseOrder recordedOrder := by simp [promiseOrder,recordedOrder]
+
+theorem prior_faith_reckoning_compatible_with_later_obedience_ground : abrahamRenewal.priorFaithReckoning = true ∧ abrahamRenewal.obedienceCitedAtRenewal = true ∧ abrahamRenewal.priorReckoningAsWage = false := by decide
+
+inductive Pact where | divineOath | humanTreaty deriving DecidableEq
+def swearingParty : Pact → String
+ | .divineOath => "YHWH"
+ | .humanTreaty => "Isaac and Abimelech"
+def landGrantContent : Pact → Bool
+ | .divineOath => true
+ | .humanTreaty => false
+def reciprocalNoHarm : Pact → Bool
+ | .divineOath => false
+ | .humanTreaty => true
+inductive Well where | esek | sitnah | rehoboth deriving DecidableEq
+def disputed : Well → Bool
+ | .esek => true | .sitnah => true | .rehoboth => false
+
+
+theorem human_treaty_and_divine_oath_differ_in_parties_and_content : swearingParty .divineOath ≠ swearingParty .humanTreaty ∧ landGrantContent .divineOath = true ∧ landGrantContent .humanTreaty = false ∧ reciprocalNoHarm .humanTreaty = true := by decide
+
+theorem well_contention_not_universal : disputed .esek = true ∧ disputed .sitnah = true ∧ disputed .rehoboth = false := by decide
+
+inductive Person where | jacob | esau deriving DecidableEq
+structure IdentityEvidence where
+  actual : Person
+  stated : Person
+  voice : Person
+  touch : Person
+  smell : Person
+  deriving DecidableEq
+def disguised : IdentityEvidence := ⟨.jacob,.esau,.jacob,.esau,.esau⟩
+def ordinary : IdentityEvidence := ⟨.esau,.esau,.esau,.esau,.esau⟩
+def truthful (x : IdentityEvidence) : Prop := x.actual = x.stated
+def conflicting (x : IdentityEvidence) : Prop := x.voice ≠ x.touch
+def firstborn : Person → Bool
+ | .jacob => false | .esau => true
+def afterSaleRight : Person → Bool
+ | .jacob => true | .esau => false
+
+
+theorem sale_does_not_change_biological_birth_order : afterSaleRight .jacob = true ∧ firstborn .jacob = false ∧ firstborn .esau = true := by decide
+
+theorem manufactured_evidence_can_match_wrong_identity : disguised.touch = disguised.smell ∧ disguised.stated = disguised.touch ∧ disguised.actual ≠ disguised.stated := by decide
+
+theorem voice_and_touch_conflict : conflicting disguised := by simp [conflicting,disguised]
+
+theorem matching_touch_and_smell_not_sufficient_for_true_identity : disguised.touch = ordinary.touch ∧ disguised.smell = ordinary.smell ∧ disguised.actual ≠ ordinary.actual := by decide
+
+theorem claimed_birthright_not_truthful_identity : afterSaleRight .jacob = true ∧ ¬ truthful disguised := by simp [afterSaleRight,truthful,disguised]
+
+structure Ethics where
+  intendedGood : Bool
+  deception : Bool
+  permissible : Bool
+  deriving DecidableEq
+def endsConstraint (x : Ethics) : Prop := x.deception = true → x.permissible = false
+def wrongMeansGoodEnd : Ethics := ⟨true,true,false⟩
+def truthfulMeans : Ethics := ⟨true,false,true⟩
+-- Scope: if deceit is prohibited, appeal to a good end cannot override the prohibition.
+
+
+theorem good_end_does_not_override_explicit_deception_boundary (x : Ethics) (h : endsConstraint x) (d : x.deception = true) : x.permissible = false := h d
+
+theorem intended_good_does_not_determine_permissibility : wrongMeansGoodEnd.intendedGood = truthfulMeans.intendedGood ∧ wrongMeansGoodEnd.permissible ≠ truthfulMeans.permissible ∧ endsConstraint wrongMeansGoodEnd ∧ endsConstraint truthfulMeans := by simp [wrongMeansGoodEnd,truthfulMeans,endsConstraint]
+
+inductive BlessingEvent where | disguise | afterExposure | bethel deriving DecidableEq
+inductive Speaker where | isaac | yhwh deriving DecidableEq
+def speaker : BlessingEvent → Speaker
+ | .bethel => .yhwh | _ => .isaac
+def knownJacob : BlessingEvent → Bool
+ | .disguise => false | _ => true
+def landInheritance : BlessingEvent → Bool
+ | .disguise => false | _ => true
+def materialAbundance : BlessingEvent → Bool
+ | .disguise => true | _ => false
+def explicitlyAbrahamic : BlessingEvent → Bool
+ | .disguise => false | _ => true
+def eventTime : BlessingEvent → Nat
+ | .disguise => 1 | .afterExposure => 2 | .bethel => 3
+def oracleTime : Nat := 0
+
+
+theorem prenatal_oracle_not_created_by_later_deception : oracleTime < eventTime .disguise := by decide
+
+theorem knowing_paternal_blessing_after_exposure : eventTime .disguise < eventTime .afterExposure ∧ knownJacob .afterExposure = true ∧ knownJacob .disguise = false := by decide
+
+theorem paternal_blessing_content_distinct : materialAbundance .disguise = true ∧ landInheritance .disguise = false ∧ landInheritance .afterExposure = true ∧ explicitlyAbrahamic .afterExposure = true := by decide
+
+theorem bethel_renewal_has_distinct_speaker : speaker .bethel ≠ speaker .afterExposure ∧ knownJacob .bethel = true ∧ landInheritance .bethel = true := by decide
+
+theorem three_narrated_blessing_events_not_identical : eventTime .disguise < eventTime .afterExposure ∧ eventTime .afterExposure < eventTime .bethel := by decide
+
+structure ElectionScope where
+  namedCovenant : Bool
+  nationBlessingAvailable : Bool
+  personallyReceives : Bool
+  deriving DecidableEq
+def otherReceives : ElectionScope := ⟨false,true,true⟩
+def otherNotReceives : ElectionScope := ⟨false,true,false⟩
+def lineNotReceives : ElectionScope := ⟨true,true,false⟩
+def lineReceives : ElectionScope := ⟨true,true,true⟩
+-- Abstract scope valuations, not verdicts about Jacob or Esau.
+structure ServiceScope where
+  servicePeriod : Bool
+  yokeBrokenLater : Bool
+  deriving DecidableEq
+def esauOracle : ServiceScope := ⟨true,true⟩
+
+
+theorem non_named_line_not_excluded_by_nations_blessing : otherReceives.namedCovenant = false ∧ otherReceives.nationBlessingAvailable = true ∧ otherReceives.personallyReceives = true := by decide
+
+theorem universal_beneficiary_scope_not_automatic_individual_receipt : otherReceives.nationBlessingAvailable = otherNotReceives.nationBlessingAvailable ∧ otherReceives.personallyReceives ≠ otherNotReceives.personallyReceives := by decide
+
+theorem named_line_not_automatic_final_receipt : lineNotReceives.namedCovenant = lineReceives.namedCovenant ∧ lineNotReceives.personallyReceives ≠ lineReceives.personallyReceives := by decide
+
+theorem service_and_later_yoke_break_compatible : esauOracle.servicePeriod = true ∧ esauOracle.yokeBrokenLater = true := by decide
+
+structure BethelOrder where
+  divineSpeech : Nat
+  awakening : Nat
+  vow : Nat
+  deriving DecidableEq
+def bethelOrder : BethelOrder := ⟨0,1,2⟩
+def ordered (x : BethelOrder) : Prop := x.divineSpeech < x.awakening ∧ x.awakening < x.vow
+structure PresenceFrame where
+  presentAtPlace : Bool
+  knownBeforeDream : Bool
+  exclusivelyAtPlace : Bool
+  deriving DecidableEq
+def openPresence : PresenceFrame := ⟨true,false,false⟩
+def restrictedPresence : PresenceFrame := ⟨true,false,true⟩
+structure VowFrame where
+  promisedBefore : Bool
+  returned : Bool
+  vowGiven : Bool
+  vowFulfilled : Bool
+  deriving DecidableEq
+def vowPending : VowFrame := ⟨true,false,true,false⟩
+def vowResponse : VowFrame := ⟨true,true,true,true⟩
+
+
+theorem divine_promise_precedes_human_vow (x : BethelOrder) (h : ordered x) : x.divineSpeech < x.vow := Nat.lt_trans h.1 h.2
+
+theorem bethel_reported_sequence_consistent : ordered bethelOrder := by simp [ordered,bethelOrder]
+
+theorem vow_not_cause_of_prior_promise : vowPending.promisedBefore = true ∧ vowPending.vowFulfilled = false ∧ vowResponse.vowFulfilled = true := by decide
+
+theorem presence_distinct_from_awareness : openPresence.presentAtPlace = true ∧ openPresence.knownBeforeDream = false := by decide
+
+theorem local_presence_alone_not_exclusive_localization : openPresence.presentAtPlace = restrictedPresence.presentAtPlace ∧ openPresence.exclusivelyAtPlace ≠ restrictedPresence.exclusivelyAtPlace := by decide
+
+inductive ImageTarget where | stairway | sonOfMan deriving DecidableEq
+structure AscentImage where
+  angels : Bool
+  ascending : Bool
+  descending : Bool
+  target : ImageTarget
+  deriving DecidableEq
+def genesisDream : AscentImage := ⟨true,true,true,.stairway⟩
+def johnReception : AscentImage := ⟨true,true,true,.sonOfMan⟩
+def sameMovement (x y : AscentImage) : Prop :=
+  x.angels = y.angels ∧ x.ascending = y.ascending ∧ x.descending = y.descending
+structure Horizon where
+  guardedUntilFulfilled : Bool
+  abandonedAfterFulfilled : Bool
+  deriving DecidableEq
+def horizonA : Horizon := ⟨true,true⟩
+def horizonB : Horizon := ⟨true,false⟩
+-- Valuations of the limited temporal statement; neither is a claim that God abandons Jacob.
+
+
+theorem john_reuses_movement_with_distinct_referent : sameMovement genesisDream johnReception ∧ genesisDream.target ≠ johnReception.target := by simp [sameMovement,genesisDream,johnReception]
+
+theorem until_guarantee_not_assertion_of_later_abandonment : horizonA.guardedUntilFulfilled = horizonB.guardedUntilFulfilled ∧ horizonA.abandonedAfterFulfilled ≠ horizonB.abandonedAfterFulfilled := by decide

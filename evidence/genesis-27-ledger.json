@@ -1,0 +1,2259 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "verse": "Gen.27.1",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01jf2",
+        "01cuN",
+        "019eN",
+        "01rVU",
+        "013wq",
+        "01aNE",
+        "015nE",
+        "014P3",
+        "012PP",
+        "01nn6",
+        "01srQ",
+        "01gnL",
+        "01u2Q",
+        "01Dcb",
+        "01iUb",
+        "01oaE",
+        "01obW",
+        "014zD"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "742f4d8249152a19073cef0034b6aec15d58dafccf252c7fbd0f3bfc8496c0df",
+      "candidate": "When Isaac was old and his eyes had grown dim from seeing, he called Esau his older son and said to him, “My son.” He said to him, “Here I am.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Impaired vision and actual addressee recorded.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.27.2",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01KUn",
+        "01FxF",
+        "012Q3",
+        "01wuo",
+        "01yM6",
+        "01tm1",
+        "01NiH",
+        "01KAR"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "d6f0f6bd5d055835a3f6c432b9c2cafb04d1dd412082bc8bf14d815f1843907b",
+      "candidate": "He said, “Look, I am old; I do not know the day of my death.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Uncertain death timing, not imminent death asserted.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.27.3",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01nHu",
+        "01BP8",
+        "01cVb",
+        "0163a",
+        "01jqf",
+        "01b3r",
+        "01GuX",
+        "01gg9",
+        "01oR8",
+        "01j2Y",
+        "01dHk"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "4e89b62599d98f2958323641bfccb9747f90fa1461113dfe4cec66343c79ec95",
+      "candidate": "Now take your equipment, your quiver and your bow, go out to the field and hunt game for me.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Request to Esau.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.27.4",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01kL7",
+        "01mHz",
+        "01Eb6",
+        "01EtY",
+        "01Q7b",
+        "01Cpc",
+        "01PyF",
+        "01h7X",
+        "019bc",
+        "01fXq",
+        "01eqC",
+        "01ya6",
+        "01vRc"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "3c2013a8e649fa58a8a54512e79889376835d5b1ba84fcb5ca7ec200b859dfd4",
+      "candidate": "Make me savory food such as I love and bring it to me to eat, so that I may bless you before I die.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Literally my nephesh may bless you; first-person agency idiom, compare 27:19,25.",
+        "alternatives": [
+          "so that my very self may bless you"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.27.5",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01kYz",
+        "017v5",
+        "01iKp",
+        "012WG",
+        "017mg",
+        "013Sf",
+        "01CwR",
+        "01S6e",
+        "01dmo",
+        "015zx",
+        "01PLr",
+        "01Ykn",
+        "01fNQ"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "8b83abaa076774197384b7be5dc909d155c711851009a7eebdb0b8e25a26fb16",
+      "candidate": "Rebekah was listening when Isaac spoke to Esau his son. Esau went to the field to hunt game to bring back.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Narrative split.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.27.6",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01yf8",
+        "01127",
+        "01wA6",
+        "011Xd",
+        "01t1J",
+        "01vAz",
+        "0179S",
+        "01qij",
+        "01nzF",
+        "01bme",
+        "018Bh",
+        "01vZf",
+        "01B7r",
+        "01AD6",
+        "0195X"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "de20de323dd6dcaef31b1c3c415e55ee443e6474cc4d136c6bc61554450ecbe5",
+      "candidate": "Rebekah said to Jacob her son, “Look, I heard your father speaking to Esau your brother, saying,",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Report distinguished from original speech.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.27.7",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01HLu",
+        "01cmp",
+        "01zaG",
+        "01zG6",
+        "01xpy",
+        "01QQj",
+        "01fPe",
+        "01Rk4",
+        "01m8F",
+        "01XSc",
+        "015qi",
+        "019bH"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "375dd72aa1d1b7a94b700ff2a48bf416f99a540e944e142c08dee5f27b40d6f8",
+      "candidate": "‘Bring me game and make me savory food to eat, and I will bless you before YHWH before my death.’",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Rebekah's retelling adds before YHWH; attribution preserved.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.27.8",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01BJ3",
+        "01ivp",
+        "01KFK",
+        "01Ssv",
+        "018SP",
+        "01mJF",
+        "01LUU",
+        "01AxS"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "a384c424689720394713f802361395dfc150f7f344b82b9b52d68ba96e34623b",
+      "candidate": "Now, my son, listen to my voice in what I command you.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Human instruction; contrast 26:5 listening to YHWH.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.27.9",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01GNx",
+        "01Aue",
+        "01BXp",
+        "01Jzb",
+        "0143V",
+        "01oXA",
+        "012vn",
+        "01uUg",
+        "01Rdv",
+        "01gWa",
+        "01FNo",
+        "015HU",
+        "01Lsb",
+        "01giK",
+        "01XTv",
+        "01tEP",
+        "0162a"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "77740ca6a37288cc45f2b8ee7a6a1177d28bf267f96e5b355535754a397cde1d",
+      "candidate": "Go now to the flock and take for me two good young goats, and I will make them savory food for your father such as he loves.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Plan to present substitute food.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.27.10",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "0111V",
+        "01JY8",
+        "01mpW",
+        "01Dzw",
+        "01VdU",
+        "01vhf",
+        "01Ywb",
+        "013qC"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "9a147362d217d8f15fa04afaa98f6883cf06a75499baa7dce1b3824bfcc52df2",
+      "candidate": "You shall bring it to your father, and he shall eat, so that he may bless you before his death.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Stated purpose of plan.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.27.11",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01Dxs",
+        "01G7M",
+        "011Mo",
+        "01DKw",
+        "01JzG",
+        "017iD",
+        "01vN5",
+        "01r2K",
+        "01dfs",
+        "01EtH",
+        "015KR",
+        "01rum",
+        "01R73"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "06f6039cdc7b95c968247e8d4aafa936798b8dd50c1839ecae8f1d800377b3a8",
+      "candidate": "Jacob said to Rebekah his mother, “Look, Esau my brother is a hairy man, and I am a smooth man.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Difference exploited later.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.27.12",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01r8Z",
+        "01Fzq",
+        "01gPK",
+        "01K8b",
+        "01bBS",
+        "01rPV",
+        "01tM6",
+        "01HQy",
+        "01N4G",
+        "01BMM",
+        "01rhp"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "47a91628aa3a41e94836e9dc3a6243846e362689783abce21ed0e55f7bf857ac",
+      "candidate": "Perhaps my father will feel me, and I will be in his eyes like one who deceives, and bring upon myself a curse and not a blessing.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Ta'ta' mocking/deceiving; concern voiced, not presumed moral refusal.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.27.13",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01vtD",
+        "01JWe",
+        "01CZN",
+        "01Yh5",
+        "01CBW",
+        "01Xsp",
+        "013JX",
+        "01EbA",
+        "01obf",
+        "01YzW",
+        "01FaA",
+        "01E6Y"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "3e318138b27602122aa00bb8b026f3df4fad0045e034f6016ceed62fe5c6e8cf",
+      "candidate": "His mother said to him, “Your curse be upon me, my son; only listen to my voice, go and get them for me.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Human declaration, not evidence of divine transfer of accountability.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.27.14",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01twK",
+        "01xXA",
+        "01BZb",
+        "01gs8",
+        "015eB",
+        "014Zt",
+        "01kPr",
+        "01Z6v",
+        "01M9m",
+        "019fx"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "532b8ac890408cb927b581be456ef2623b571a927e732f9d992d7e6a2c706793",
+      "candidate": "He went, took them and brought them to his mother, and his mother made savory food such as his father loved.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Narrated participation.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.27.15",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "014gn",
+        "01Uvg",
+        "01boM",
+        "01Dza",
+        "01X3B",
+        "01St2",
+        "01VKr",
+        "01Pjg",
+        "01wJx",
+        "013y6",
+        "01xas",
+        "01K2P",
+        "01jRn",
+        "01QrB",
+        "01rc3",
+        "01ZuC"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "35a99070524e6ad2d8fbc19ca853a376bbd7076f3b90db6b2e035c0d00721542",
+      "candidate": "Rebekah took the choice clothes of Esau her older son that were with her in the house and clothed Jacob her younger son.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "False identity cues.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.27.16",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01ftE",
+        "01gXP",
+        "018oS",
+        "015jD",
+        "01nts",
+        "01LBK",
+        "01QAB",
+        "01Bjt",
+        "014H2",
+        "01MmJ"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "bd3d1d0969d0f5ec42d9694857e8ae058233002547adcbc7b391835ec7c07ed1",
+      "candidate": "She clothed his hands and the smooth part of his neck with the skins of the young goats.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Manufactured tactile cue.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.27.17",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01rWR",
+        "01EVJ",
+        "017Kc",
+        "01Wij",
+        "01DSB",
+        "01oAR",
+        "01Pib",
+        "011aY",
+        "012Mj",
+        "01YVq"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "c4f9dea89834e3f50360967b926c9f4d148ae1317c088b6a86aa3a16fe1112ba",
+      "candidate": "She put the savory food and the bread she had made in the hand of Jacob her son.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Narrative handoff.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.27.18",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01r5m",
+        "012oJ",
+        "01Ev1",
+        "0198F",
+        "0174y",
+        "0152H",
+        "01xAC",
+        "018JG",
+        "01nzC",
+        "01nLz"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "14a221758b11df079148a14fc44ce4b67a72d7c7606bcb40d4041f36635a84ee",
+      "candidate": "He came to his father and said, “My father.” He said, “Here I am. Who are you, my son?”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Identity explicitly uncertain.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.27.19",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01yHH",
+        "017my",
+        "01t1k",
+        "01YQA",
+        "01b5H",
+        "01G7D",
+        "01wAJ",
+        "01oje",
+        "01fWJ",
+        "01fpQ",
+        "01Ygv",
+        "01Nge",
+        "01Yp9",
+        "01wLi",
+        "0188S",
+        "01KAU",
+        "01Xxi",
+        "01xb7",
+        "01DtU"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "9b7eb0d5650c29a82626f24f02d9aa196c8b4e5e5abd7b22b6f1eef30fd1391b",
+      "candidate": "Jacob said to his father, “I am Esau your firstborn. I have done as you told me. Please rise, sit and eat my game, so that you may bless me.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Explicit false identity and provenance claim; birthright sale does not alter biological birth order.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.27.20",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01poL",
+        "01KEx",
+        "01YMD",
+        "01TF6",
+        "01YB7",
+        "01hR3",
+        "01kGQ",
+        "01jYh",
+        "01jtu",
+        "01EBN",
+        "01PYi",
+        "01KSQ",
+        "01yN8",
+        "01AVR",
+        "01fjn"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "68991bae3661c94076ec736a8f84835086a5ba6bd9eaa030c0767add991399bc",
+      "candidate": "Isaac said to his son, “How is it that you have found it so quickly, my son?” He said, “Because YHWH your God brought it before me.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Jacob's attributed claim, not narrator's divine endorsement.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.27.21",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01CTb",
+        "01k9N",
+        "011M5",
+        "01Mcv",
+        "01Jkx",
+        "01bzS",
+        "01VrM",
+        "01TCd",
+        "01acR",
+        "0188f",
+        "01zKH",
+        "01EkC",
+        "01XXd",
+        "01v2Y"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "f685db242775aa95e641d26b5226eae952eaf9e45243e2c5679862eb00c42ea5",
+      "candidate": "Isaac said to Jacob, “Come near, please, that I may feel you, my son, whether you are indeed my son Esau or not.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Identity query after conflicting circumstances.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.27.22",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01w1p",
+        "01MPM",
+        "01TLb",
+        "01hPU",
+        "01Qrn",
+        "01ttx",
+        "01izd",
+        "01GNT",
+        "01BW1",
+        "01XHh",
+        "01d51",
+        "01M9Z",
+        "01EZY"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "a09a407c4a81ac9cfc4a525e936ec26ee8272b55dab697c891efd601e3472409",
+      "candidate": "Jacob came near to Isaac his father, who felt him and said, “The voice is Jacob's voice, but the hands are Esau's hands.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Conflicting auditory and manufactured tactile observations; report not identity proof.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.27.23",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01zaH",
+        "01tqU",
+        "01sL7",
+        "0162z",
+        "01p4B",
+        "01QVp",
+        "01ERj",
+        "01zLy",
+        "011Qm",
+        "01PWq"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "a668a89eb194170e76b9ec293a2dfa197eb786ba718d30dc810da809768bf048",
+      "candidate": "He did not recognize him, because his hands were hairy like the hands of Esau his brother, and he blessed him.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Narrator explicitly identifies failure to recognize.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.27.24",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01tdk",
+        "01jqe",
+        "01heh",
+        "01mnk",
+        "01GDi",
+        "014kY",
+        "01SP6"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "af82cd0ee220ee449f3cb54ebedc36725370c9002c2124db7dce2b2f3d59d56d",
+      "candidate": "He said, “Are you indeed my son Esau?” He said, “I am.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Repeated false identity.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.27.25",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01Uf2",
+        "012yh",
+        "01b44",
+        "01T19",
+        "01h46",
+        "01SrF",
+        "01qdx",
+        "01Wbq",
+        "011Ku",
+        "01g1S",
+        "017SA",
+        "012Q5",
+        "01rRg",
+        "01rGq",
+        "01JHg",
+        "01Qew"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "db5269aba851e374d131a6dae3f5cc85a45196b66340d59e42aaba3d75611997",
+      "candidate": "He said, “Bring it to me, that I may eat my son's game, so that I may bless you.” He brought it to him and he ate; he brought him wine and he drank.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Nephesh first-person agency again; false claim distinct from actual food.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.27.26",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01anf",
+        "01J27",
+        "01NmU",
+        "01h9C",
+        "01GDr",
+        "01vF8",
+        "01DVe",
+        "01E3T",
+        "017v8"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "cab3051ad085965efb464283a0a5579af71b84fa8a644fda5e431b054d65f4a4",
+      "candidate": "Isaac his father said to him, “Come near and kiss me, please, my son.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Additional cue.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.27.27",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01HxH",
+        "01F8P",
+        "013Ed",
+        "01km3",
+        "01xjC",
+        "01qun",
+        "015kJ",
+        "01ezp",
+        "01sfU",
+        "01RQw",
+        "01FDq",
+        "01vbV",
+        "01dtZ",
+        "01oGC",
+        "01zVE",
+        "0163D",
+        "01aVU"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "2dd37b74ff32bfb170043dc5e2956cdf1848869e2b90fd80c5da81b4d4e79bff",
+      "candidate": "He came near and kissed him; he smelled the scent of his clothes and blessed him, saying, “See, the scent of my son is like the scent of a field that YHWH has blessed.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Clothing odor is not independent biological identification.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.27.28",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01RiQ",
+        "01A4d",
+        "019G4",
+        "01vJQ",
+        "01Svx",
+        "01fdR",
+        "01QnD",
+        "01Np6",
+        "019D7",
+        "01Zzo"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "36219e9e772ce1f80c85ecb11f0111d9df3172b38d3ea315f79ace15bf942741",
+      "candidate": "May God give you of the dew of the heavens and of the richness of the earth, and abundance of grain and new wine.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Paternal blessing petition; specific agricultural abundance.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.27.29",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01kr3",
+        "01wiP",
+        "01MA8",
+        "01pcc",
+        "01HG2",
+        "01A13",
+        "01vHy",
+        "01717",
+        "01k6g",
+        "01eGQ",
+        "01Pk7",
+        "01R3Z",
+        "01Ky7",
+        "017pW",
+        "01ubK",
+        "01weN"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "ae685475cacc392269d8ab3811460f2c5c97a83b329435c84f5d8451a41f33a9",
+      "candidate": "May peoples serve you and nations bow down to you. Be lord over your brothers, and may your mother's sons bow down to you. Cursed be those who curse you, and blessed be those who bless you.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Echo 12:3, 25:23; not complete land/covenant grant spoken here; Swete father's sons.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.27.30",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01oFq",
+        "01pDi",
+        "01NHC",
+        "016Cr",
+        "01NUj",
+        "01PJg",
+        "01E7S",
+        "01KKi",
+        "01uCx",
+        "01K9C",
+        "01nZx",
+        "01KVG",
+        "01gtm",
+        "01KY7",
+        "01uJV",
+        "01EYJ",
+        "01fzq",
+        "01Zpp",
+        "01GvP",
+        "01xb5"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "752f2458c780b35dec907e8b7dd1ea9fadd13588b01fa126ec0f7f69fc4aae27",
+      "candidate": "When Isaac had finished blessing Jacob, and Jacob had scarcely gone out from the presence of Isaac his father, Esau his brother came from his hunting.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Sequence.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.27.31",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01xSy",
+        "01z29",
+        "016ip",
+        "01Dv2",
+        "01GCo",
+        "01tFN",
+        "01pf3",
+        "019LD",
+        "01MnJ",
+        "01a4D",
+        "01yxF",
+        "01Rb8",
+        "01CN5",
+        "01u25",
+        "01qSq",
+        "01AMc"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "703e0ffdf8c1d354a9fd83352148491777a78179c831641358de94a20c51406f",
+      "candidate": "He also made savory food and brought it to his father and said to his father, “Let my father rise and eat his son's game, so that you may bless me.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Actual Esau returns.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.27.32",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01Adu",
+        "01sh6",
+        "01Az8",
+        "01z7z",
+        "01Gyr",
+        "019AQ",
+        "01FMj",
+        "01VET",
+        "01pwL",
+        "01Ap2",
+        "01ZZu"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "ba62b324b910434f5fdf552f5ffb86ef4cb25e88208fe9b6d4dd6eb9b0b4a7ca",
+      "candidate": "Isaac his father said to him, “Who are you?” He said, “I am your son, your firstborn, Esau.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Actual birth order unchanged.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.27.33",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01Gw5",
+        "014uN",
+        "01Tau",
+        "01tv5",
+        "01zV6",
+        "01DF1",
+        "01UwN",
+        "01wi6",
+        "01p3S",
+        "01eBV",
+        "01xzL",
+        "01khJ",
+        "01ftY",
+        "01opc",
+        "01oMo",
+        "01dqs",
+        "014Bp",
+        "01G2P",
+        "0116d",
+        "014RU",
+        "01uUK",
+        "01Tyx"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "e54041833e22cc70b224f1a0a8982a64f1801e0112640287b3b26e40e50957da",
+      "candidate": "Isaac trembled exceedingly, and said, “Who then was the one who hunted game and brought it to me? I ate of it all before you came, and I blessed him; indeed, he shall be blessed.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Blessing affirmed after discovery; no universal rule about irrevocability of all utterances.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.27.34",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01eU2",
+        "01CCe",
+        "01fFD",
+        "01dpH",
+        "01wBW",
+        "01JYr",
+        "01hNG",
+        "01tbb",
+        "01Ve8",
+        "01qLd",
+        "017Jc",
+        "01p5E",
+        "018nB",
+        "01EvJ",
+        "0147G",
+        "01QcW",
+        "01TMj"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "8232d881aacf687fd4957b379c046de185ed3e15fefbec2cdcdeb183533f52b2",
+      "candidate": "When Esau heard his father's words, he cried out with an exceedingly great and bitter cry, and said to his father, “Bless me, me also, my father!”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Loss and distress; Heb 12:17 reception.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.27.35",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01g4h",
+        "01NYF",
+        "019MF",
+        "01WTP",
+        "01Fx8",
+        "01LH8"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "7ba5aa21eca8750ef6fc69543c95054bfbf8bb185d3115ee9db3e8d5165afd14",
+      "candidate": "He said, “Your brother came with deceit and took your blessing.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Mir mah explicit deception; scope Isaac's assessment consonant with narrated false identity.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.27.36",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01ZZJ",
+        "014Mw",
+        "01VZW",
+        "019Qr",
+        "01x8X",
+        "01wtH",
+        "01FP1",
+        "01esS",
+        "01mJE",
+        "01YmQ",
+        "0164j",
+        "01ofm",
+        "01Pb4",
+        "01mKf",
+        "01Q4h",
+        "01en1",
+        "01YBb",
+        "018ej",
+        "01DXD",
+        "01fbp"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "c725cc717e65e313a68ea42d466370d15c7624a76fddf41a871a90e798a3cbc8",
+      "candidate": "He said, “Is he not rightly named Jacob? He has supplanted me these two times: he took my birthright, and look, now he has taken my blessing.” He said, “Have you not reserved a blessing for me?”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Esau's characterization of both events; Gen 25 records actual sale, distinguish birthright and blessing.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.27.37",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01EFU",
+        "01xhY",
+        "01t7t",
+        "01JFH",
+        "011sQ",
+        "01x92",
+        "01qhm",
+        "01b3m",
+        "01t8x",
+        "01nzh",
+        "011Tt",
+        "01kGT",
+        "01jpS",
+        "01osK",
+        "01MPv",
+        "0145N",
+        "01SxS",
+        "01oRe",
+        "01z8R",
+        "01RSo",
+        "01Bvw",
+        "01yx4"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "946aad5ab7ab24dc239935c1ec1e6085460b472c4076124fba64bd59cf7deadd",
+      "candidate": "Isaac answered Esau, “Look, I have made him lord over you, and all his brothers I have given him as servants; with grain and new wine I have sustained him. What then shall I do for you, my son?”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Specific prior blessing effects claimed.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.27.38",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "012ju",
+        "01h8h",
+        "01BoQ",
+        "01gZL",
+        "01Vdn",
+        "01H9q",
+        "01ZUX",
+        "01wmf",
+        "01Ai6",
+        "01f3s",
+        "01kgg",
+        "01JkP",
+        "01Quh",
+        "01F3o",
+        "01QpL",
+        "01k19",
+        "01smZ"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "b4349007f876ddce6872b8c5ec85a7aef115d1f38f953942e06df97c19136ca1",
+      "candidate": "Esau said to his father, “Do you have only one blessing, my father? Bless me, me also, my father!” Esau lifted his voice and wept.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "MT weeping; Swete 27:38 lacks final clause; Heb 12:17 tears.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.27.39",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01Ahp",
+        "01oZP",
+        "01vJZ",
+        "01N4g",
+        "01vAC",
+        "01HhV",
+        "01Prb",
+        "01rAT",
+        "01BC4",
+        "01DKf",
+        "01uYL",
+        "01m2P",
+        "01wGB"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "4c19caf22d74877c5a46db7e6fa423f1b500ef928f9b227334be60937c282f80",
+      "candidate": "Isaac his father answered him, “Look, away from the richness of the earth shall your dwelling be, and away from the dew of the heavens above.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Min may be separative or partitive; Swete apo likewise; context of contrasted blessing weighs but does not settle.",
+        "alternatives": [
+          "Of the richness of the earth shall your dwelling be, and of the dew of the heavens above."
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.27.40",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "011AN",
+        "014iw",
+        "018TL",
+        "01iQ3",
+        "01qvq",
+        "01R1y",
+        "01xR5",
+        "01AR8",
+        "01rgE",
+        "01SDe",
+        "01byL",
+        "01jnA",
+        "0113g"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "5374d18cee951d46ec5e52c129e62e2f794cd86e90f8d017cfaf056efb3d5c26",
+      "candidate": "By your sword you shall live, and your brother you shall serve; but when you grow restless, you shall break his yoke from your neck.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Tarid difficult (roam/be restless/break loose); service not endless; compare 2 Kgs 8:20–22.",
+        "alternatives": [
+          "when you break loose"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.27.41",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01Pkt",
+        "01FsX",
+        "01VnZ",
+        "01mHA",
+        "01vfE",
+        "01mgu",
+        "01pjw",
+        "01VhF",
+        "01XDK",
+        "017GS",
+        "01Zgu",
+        "01R1C",
+        "01Rfs",
+        "01ws8",
+        "01qM7",
+        "01jBM",
+        "01rTz",
+        "01mMu",
+        "01HBg",
+        "01SXD"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "810009f1e7ee01ca927802e8cb7dc0609fed5ad7703f94b173434fe674b37c0a",
+      "candidate": "Esau bore a grudge against Jacob because of the blessing with which his father had blessed him. Esau said in his heart, “The days of mourning for my father are near; then I will kill Jacob my brother.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Expressed threat within narrative; not actual killing.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.27.42",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01bLz",
+        "01hLM",
+        "01xrN",
+        "01yrm",
+        "01UCQ",
+        "01KjR",
+        "01CLi",
+        "01Qav",
+        "01M8b",
+        "01Dzp",
+        "01HLK",
+        "01BX2",
+        "01hgh",
+        "01S2v",
+        "012Ys",
+        "01s9h",
+        "01fMZ",
+        "01H3v",
+        "01U8c",
+        "01zAY"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "b9ea1baabf7dc4085740a3cd642dececa39d028451241de06dc0d55e16d7299b",
+      "candidate": "The words of Esau her older son were told to Rebekah, and she sent and called Jacob her younger son and said to him, “Look, Esau your brother is consoling himself about you with the thought of killing you.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Reported threat; meaning of mitnachem reflexive comfort.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.27.43",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01gMV",
+        "01ZDb",
+        "01Jo8",
+        "01Q6C",
+        "01gzJ",
+        "01C4c",
+        "014oi",
+        "01eTd",
+        "01aZd",
+        "01fbe",
+        "01ihX"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "c9c069af0e7d9bb2c5fde508cc02298c29972c5348a25be32b1b496e0cbe0fe9",
+      "candidate": "Now, my son, listen to my voice; rise, flee to Laban my brother in Haran.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Protection by flight.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.27.44",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01UxC",
+        "01BkJ",
+        "01dAv",
+        "01C2a",
+        "01FGj",
+        "01qYv",
+        "01rLz",
+        "01dGK",
+        "0111C"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "e4fef5d842711c6c3e4527ba213ac99c5f958466e596c8a6330449fc552437e0",
+      "candidate": "Stay with him a few days, until your brother's fury turns away,",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Proposed interval not prediction of actual duration.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.27.45",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01W6u",
+        "01tTE",
+        "01PEr",
+        "01XWu",
+        "013zr",
+        "01PN6",
+        "01q7s",
+        "01HjF",
+        "01D3W",
+        "01vNC",
+        "01e2W",
+        "01Rj3",
+        "01Yn8",
+        "01EY5",
+        "01xfB",
+        "01m3t",
+        "01thv",
+        "01yvt",
+        "01wJq"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "5647010a58f0d520a0eadf9f647d6f939da91c8007c766739e033d1ff1988142",
+      "candidate": "until your brother's anger turns away from you and he forgets what you have done to him. Then I will send and bring you from there. Why should I be bereaved of both of you in one day?”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Rebekah acknowledges Jacob's action; loss of both is concern not narrated event.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.27.46",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01Wsa",
+        "011Gp",
+        "01XsR",
+        "01tsw",
+        "01LKV",
+        "01ZJj",
+        "011uH",
+        "01mQr",
+        "01Mry",
+        "01Df2",
+        "01ZKi",
+        "01A59",
+        "01R8x",
+        "01AwL",
+        "01bmt",
+        "012jp",
+        "01dFU",
+        "01q2b",
+        "01Gra",
+        "01nq3",
+        "01Jrh"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "a94d8dad69b94cb4ddc1d998fb32a2572172d15ac398fd28c7aa4b2ace3301a8",
+      "candidate": "Rebekah said to Isaac, “I loathe my life because of the daughters of Heth. If Jacob takes a wife from the daughters of Heth like these, from the daughters of the land, what is life to me?”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Household reason stated; alongside threat in preceding narrative.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    }
+  ]
+}

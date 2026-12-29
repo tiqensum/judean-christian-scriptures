@@ -4,10 +4,10 @@ An independent Tiqen open-source project investigating the Hebrew and Aramaic Sc
 
 This is an inquiry, not a creed or a conclusion. No religious institution, denomination, established theology, commentator, or later doctrinal tradition governs translation. No endorsement is claimed.
 
-## Current state — v0.13 working branch
+## Current state — v0.14 working branch
 - Complete Genesis source: 50 chapters, 1,533 verses, Westminster Leningrad Codex via Open Scriptures Hebrew Bible (OSHB).
 - Original source bytes and morphology preserved; Git blob and SHA-256 checks verified.
-- Genesis 1–25 (693 verses): preliminary English candidates, verse-level source anchors, and selected ambiguity records. No verse is human approved.
+- Genesis 1–28 (796 verses): preliminary English candidates, verse-level source anchors, and selected ambiguity records. No verse is human approved.
 - A SILO-inspired evidence-governance adapter implements an inspectable model → probe → repair → verify loop. It is a project-specific implementation, not a release of the SILO core.
 - 13 reproducible Genesis-wide lexical probes establish exact occurrence locators, not semantic conclusions.
 - Genesis seedbed method and first contextual dossier: [nephesh chayyah](docs/NEPHESH_CHAYYAH.md), all 43 Genesis lexical tokens and ten adjacent phrase candidates, with selected Greek reception evidence.
@@ -20,6 +20,7 @@ This is an inquiry, not a creed or a conclusion. No religious institution, denom
 - [Purpose of election, righteousness, justice and judgment](docs/ELECTION_JUSTICE_JUDGMENT.md): Genesis 18–19 (71 drafts), holistic prophetic and NT context, 52 paired tag vectors and 29 scoped formal model checks.
 - [Abraham’s test, offering, faith and resurrection](docs/ABRAHAM_TEST_OFFERING.md): Genesis 20–22 (76 drafts), 77 paired full tag vectors, 31 scoped model obligations and 11 edition phrase checks.
 - [Inheritance, death and covenant succession](docs/INHERITANCE_SUCCESSION.md): Genesis 23–25 (121 drafts), 110 paired full tag vectors, 32 scoped model obligations and 15 edition phrase checks; standalone Lean and Isabelle PASS ([CI](https://github.com/tiqensum/judean-christian-scriptures/actions/runs/52538131811)); full cumulative Lean and Isabelle PASS (658 Lean jobs, 97 regression files, 29,303 audited declarations; 30 Isabelle theories); translation approval remains separate.
+- [Covenant renewal, blessing, deception and Bethel](docs/COVENANT_RENEWAL.md): Genesis 26–28 (103 drafts), 121 paired tag vectors, 31 scoped obligations and 13 edition phrase checks. Both cumulative kernels passed on the authorized proof runtime (Lean 660 jobs, 98 regression files and 30,097 audited declarations; Isabelle 31 theories, quick_and_dirty=false).
 - No full manuscript collation, word-to-English alignment, external linguistic review, or doctrinal conclusions have been completed.
 
 ## Run (Python 3.10+, standard library only)
@@ -37,6 +38,7 @@ This is an inquiry, not a creed or a conclusion. No religious institution, denom
     python3 tools/election_justice_bridge.py
     python3 tools/abraham_offering_bridge.py
     python3 tools/inheritance_succession_bridge.py
+    python3 tools/covenant_renewal_bridge.py
     python3 -m unittest discover -s tests -v
     python3 tools/jcs.py render
     python3 tools/jcs.py release-check

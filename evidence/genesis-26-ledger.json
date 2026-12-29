@@ -1,0 +1,1704 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "verse": "Gen.26.1",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01Zs6",
+        "01yap",
+        "01ioT",
+        "01bLg",
+        "01WPW",
+        "01p3p",
+        "01ehS",
+        "01Rwe",
+        "01RFg",
+        "01x37",
+        "01Sni",
+        "01KYM",
+        "01138",
+        "01t9r",
+        "01A87",
+        "01Qfw",
+        "01Ny9"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "25f6695b6ca002f20a5ab34006d1a9cd3eed0d6b7219c8bf499dd8e25bdadb30",
+      "candidate": "There was a famine in the land, besides the earlier famine in the days of Abraham. Isaac went to Abimelech king of the Philistines, to Gerar.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Separate famine and narrative from Gen 12; identity of kings not assumed.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.26.2",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01kpB",
+        "01Gka",
+        "015s2",
+        "01oD3",
+        "01FpP",
+        "01T11",
+        "01Kt2",
+        "01pVF",
+        "0146N",
+        "01g7R",
+        "01hVa",
+        "01gaf"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "aed7116da6404dfd7c10c4f9ab9f33e4c3e594aecbd0ce1b2dc0d82804d74c34",
+      "candidate": "YHWH appeared to him and said, “Do not go down to Egypt; dwell in the land of which I tell you.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Explicit command to remain, distinct from Abraham's earlier journey.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.26.3",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01MGb",
+        "01BsP",
+        "01x9n",
+        "01e4W",
+        "01ukG",
+        "01P19",
+        "01YBg",
+        "01tJt",
+        "01T3b",
+        "01zpd",
+        "01fo4",
+        "01JcQ",
+        "01nsG",
+        "01gsU",
+        "017qg",
+        "01e5s",
+        "01W55",
+        "01M2X",
+        "01n34",
+        "01mvp",
+        "01sxM"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "5f4b35e91a111ab8cc57bb4b5669b0118b5bd9b31a6bc5b9febfafd545a49d1f",
+      "candidate": "Sojourn in this land, and I will be with you and bless you, for to you and to your offspring I will give all these lands, and I will establish the oath that I swore to Abraham your father.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Ger residency, personal and collective recipients, divine oath renewed (22:16–18).",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.26.4",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01DwN",
+        "01geR",
+        "01XSs",
+        "01gF9",
+        "01jPg",
+        "01fmE",
+        "018Jb",
+        "01ow7",
+        "01FpJ",
+        "01oHD",
+        "01Gyh",
+        "01uZa",
+        "01Y9V",
+        "01n71",
+        "01qj9",
+        "01Yip"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "a6672dce1c5fd55efd067a3faa3b1679353c0507a5bbc0582190be2896530acc",
+      "candidate": "I will multiply your offspring like the stars of the heavens, and I will give your offspring all these lands, and all the nations of the earth will bless themselves in your offspring,",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Hitpael of barak; passive rendering remains possible; Swete passive and Gal 3 reception. Distinguish nations as beneficiaries from the named line.",
+        "alternatives": [
+          "all the nations of the earth will be blessed in your offspring"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.26.5",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01Bjm",
+        "01LJT",
+        "017Tg",
+        "01owQ",
+        "01G3J",
+        "01WoZ",
+        "01W2r",
+        "01KPR",
+        "01cee",
+        "01tND"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "34d2ab9dd6c239e890401c777753f75f88db83f52f2ada2530a355795b200e15",
+      "candidate": "because Abraham listened to my voice and kept my charge, my commandments, my statutes and my instructions.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Explicit causal clause; torot plural, not automatically the complete later Sinai code. Compare Gen 15:6; 22:18; Rom 4.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.26.6",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01eZx",
+        "01nbw",
+        "01Ucv"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "685d0adeb997bd7e1c77c668bee4dd749e7a19709639eb952608c3993c6827e9",
+      "candidate": "Isaac dwelt in Gerar.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Narrated response.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.26.7",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "011j8",
+        "01Vh8",
+        "01eFt",
+        "01Mgt",
+        "01tCS",
+        "01PrL",
+        "01q8X",
+        "01VGa",
+        "01bMM",
+        "01GSx",
+        "019dP",
+        "01dvk",
+        "01uUS",
+        "01EjV",
+        "01Sps",
+        "01keq",
+        "01BSE",
+        "01JVW",
+        "01u6J",
+        "013Hq",
+        "01Unp"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "a294acc5203ffbd834d015ba51ca5aca4222368dffeba9f23462e39aafb5fcc7",
+      "candidate": "The men of the place asked about his wife, and he said, “She is my sister,” for he was afraid to say, “My wife,” lest the men of the place kill me because of Rebekah, for she was beautiful in appearance.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Narrated fear motivates false representation; unlike Abraham's reported kinship in 20:12.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.26.8",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01oNu",
+        "012ZC",
+        "012Pn",
+        "01Jw6",
+        "01qYt",
+        "01BnB",
+        "01Vap",
+        "01tB6",
+        "01oC1",
+        "01bst",
+        "015iT",
+        "01Jmq",
+        "01z9m",
+        "01XNh",
+        "01Xxb",
+        "01j3N",
+        "01KhX",
+        "01WPh",
+        "01K6n"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "d9dd9f85b18cf413253e2389dc84fab7ff586744ceba7c60c1940a0b4c97dbd0",
+      "candidate": "When he had been there a long time, Abimelech king of the Philistines looked through the window and saw Isaac caressing Rebekah his wife.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Tsachaq wordplay with Isaac; marital behavior, exact gesture unstated.",
+        "alternatives": [
+          "playing affectionately with Rebekah"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.26.9",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "0178e",
+        "01Xdw",
+        "01EPY",
+        "01FRd",
+        "01k4p",
+        "01ZJp",
+        "01TTa",
+        "01sCD",
+        "01hCJ",
+        "01siM",
+        "0112P",
+        "01yb4",
+        "01Qer",
+        "01LfY",
+        "01ENP",
+        "01ZoA",
+        "01Suu",
+        "01oPW",
+        "01iAu",
+        "01oPN"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "b325de1667c0288653225925c2c821730d039b240a67d09542908105f74b08b0",
+      "candidate": "Abimelech called Isaac and said, “Look, she is indeed your wife. How did you say, ‘She is my sister’?” Isaac said to him, “Because I said to myself, ‘Lest I die because of her.’”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Corrective inquiry grounded in observation; reported motive.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.26.10",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01pDT",
+        "01HJm",
+        "01fTU",
+        "01t8B",
+        "01eaq",
+        "01azR",
+        "01jQQ",
+        "01sDb",
+        "01s1w",
+        "01DPf",
+        "01rWo",
+        "01sKc",
+        "016fn",
+        "01Cf5",
+        "01WAB"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "eade72acb5b9fdaef58ab01d4c73999c73511abd6dd5403ff11c9e995dd0752d",
+      "candidate": "Abimelech said, “What is this you have done to us? One of the people might easily have lain with your wife, and you would have brought guilt upon us.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Asham guilt/liability; near-miss not actual adultery.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.26.11",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01jth",
+        "01Rbd",
+        "01XCe",
+        "0197G",
+        "015qf",
+        "01UBZ",
+        "019h4",
+        "01axx",
+        "01jdG",
+        "01J4J",
+        "01PWn",
+        "01HsD"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "b2b04b838246058efe00cfa7c8e4c907d8d2a40b491774dace90e90b1b8b8911",
+      "candidate": "Abimelech commanded all the people, saying, “Whoever touches this man or his wife shall surely be put to death.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Local ruler's protective command; no claim of execution.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.26.12",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01ph7",
+        "01XFJ",
+        "013iH",
+        "01uY4",
+        "01H5C",
+        "01gut",
+        "016rs",
+        "01iU2",
+        "01KDJ",
+        "01Yko",
+        "01TbR"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "7f93d72af3461c7bfb817243ae94ecb29c5dafbd31f9653d2146bdfe8a608537",
+      "candidate": "Isaac sowed in that land and obtained a hundredfold that year; YHWH blessed him.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Hundred measures/yield; divine blessing narrated after correction; crop is partial material blessing.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.26.13",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01ytT",
+        "01ATb",
+        "01ETp",
+        "01VmE",
+        "01UNE",
+        "01uJA",
+        "0128S",
+        "01cLf",
+        "019FC"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "0dc6eb6742afca8a7a1cd906e60d53ff2071efa0dc0d729b7fb109e4795e4bc3",
+      "candidate": "The man became great, and kept growing greater until he was very great.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Repeated gadal.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.26.14",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01vyf",
+        "01joM",
+        "0116u",
+        "01Sac",
+        "01UsZ",
+        "015AU",
+        "011ZY",
+        "01e8V",
+        "01XGf",
+        "013kn",
+        "017pC"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "4db68dc52ffbd4339602f17c7921f6c814e07b19f169cbe2c5dc7e3cfcc38594",
+      "candidate": "He had flocks, herds and a large household of servants, and the Philistines envied him.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Avuddah labor/servants; wealth does not eliminate conflict.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.26.15",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01CY7",
+        "01opR",
+        "01VdB",
+        "01Qwa",
+        "01FaZ",
+        "01XSd",
+        "01SgK",
+        "01VX4",
+        "01KjA",
+        "01N2F",
+        "01bfN",
+        "01Bkn",
+        "01KyM"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "722e17599cd06e8db5a6a50fae76facc49a7f09a63333b016ecfd0caa074c93c",
+      "candidate": "All the wells that his father's servants had dug in the days of Abraham his father, the Philistines stopped up and filled with earth.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Prior material inheritance obstructed.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.26.16",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "016D5",
+        "01mrF",
+        "01fKs",
+        "01vsB",
+        "011TK",
+        "01JSH",
+        "01hTk",
+        "01buz",
+        "01Le9",
+        "01RkQ"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "fedb4c43458a842b34da143da74c32b56846dbbcf45dc3b84060be56e616211e",
+      "candidate": "Abimelech said to Isaac, “Go away from us, for you have become much mightier than we.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Expulsion alongside material blessing.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.26.17",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01Z5v",
+        "01ajx",
+        "01vVb",
+        "01SPW",
+        "01Y3a",
+        "01T6R",
+        "01h5B",
+        "01ABc"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "d89b9078c954ee6185f63a9bbacbcfee32a737e45e4de119a8d2893c328f917b",
+      "candidate": "Isaac went away from there, camped in the valley of Gerar and dwelt there.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Withdrawal is narrated, not a universal policy.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.26.18",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01hAZ",
+        "01VjZ",
+        "01XCY",
+        "01Q6t",
+        "01CNu",
+        "01bNQ",
+        "01YTX",
+        "01yK8",
+        "01F7i",
+        "01x1o",
+        "01Ju6",
+        "01iac",
+        "01KGC",
+        "019p6",
+        "01cBd",
+        "01mi6",
+        "01xQQ",
+        "01piH",
+        "01wZ1",
+        "01Gog",
+        "01wpw",
+        "01dQ2",
+        "01rq5",
+        "01TKr"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "1e6b6bf5237a509a2b30d5507dc6b71806a5e15b5dc40a69239bea1bc2bb5a1e",
+      "candidate": "Isaac dug again the wells of water that had been dug in the days of Abraham his father, which the Philistines had stopped up after Abraham's death, and he called them by the names his father had called them.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Inheritance continuity by restored wells and names, not general territorial sovereignty.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.26.19",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01KZ6",
+        "01gGN",
+        "01LF1",
+        "01os3",
+        "01bZo",
+        "0137i",
+        "01WkH",
+        "01oxo",
+        "01xrs"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "6a826dcedd451b5b75aaf0950873cc3d8578de22d8904d708c3e48d0cfbd6911",
+      "candidate": "Isaac's servants dug in the valley and found there a well of living water.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Mayim chayyim flowing/fresh water in literal well context; not an ontological assertion.",
+        "alternatives": [
+          "a well of fresh water"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.26.20",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "012Yq",
+        "0126h",
+        "01v8s",
+        "019V6",
+        "01hN7",
+        "01p9V",
+        "01cdq",
+        "01VtC",
+        "01epZ",
+        "011xJ",
+        "01XbU",
+        "01ou6",
+        "01kMS",
+        "01NAE",
+        "01xRx",
+        "01252"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "6fd7be5b689a5772a0e6b151a1d8da060eb577ebddf706ba8a961f1b61b894a8",
+      "candidate": "The shepherds of Gerar disputed with Isaac's shepherds, saying, “The water is ours.” He called the well Esek, because they contended with him.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Name linked to contention; claim not adjudicated as title.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.26.21",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01Unw",
+        "01u7Y",
+        "012Eo",
+        "01mbv",
+        "01vVi",
+        "01iaN",
+        "012EZ",
+        "01yTw",
+        "012hV"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "1eac5d255e0228644e20c61441bc44196a398f67046937aaab3ac4e0a8d9771e",
+      "candidate": "They dug another well, and they disputed over it also; he called its name Sitnah.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Sitnah means hostility/accusation, related root to satan; place name not an independent personal adversary.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.26.22",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01BrS",
+        "01RC3",
+        "016NZ",
+        "01WEx",
+        "01ew1",
+        "01Bo9",
+        "01HfX",
+        "01RCH",
+        "01YUj",
+        "01ykU",
+        "01qFt",
+        "01njs",
+        "01zi5",
+        "01ce6",
+        "0155V",
+        "01SQT",
+        "01bba",
+        "01WaL",
+        "01huJ"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "612fdd6c0e089c19f2050d0b04d656b84b0e57e68ed62e30a0cc4a7d6d37f9a0",
+      "candidate": "He moved away from there and dug another well, and they did not dispute over it. He called its name Rehoboth, saying, “Now YHWH has made room for us, and we shall be fruitful in the land.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Name linked to widen/make room; peaceful space distinct from complete promise receipt.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.26.23",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01nnW",
+        "011Sg",
+        "01Pka",
+        "01tvr"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "619851db2acfc58a800cb2087206cdc3e2b9b33da0bcee96f3a75bb40e26f372",
+      "candidate": "He went up from there to Beer-sheba.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Place retained.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.26.24",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "0169q",
+        "01qn3",
+        "01Am6",
+        "0163o",
+        "01u1x",
+        "01jKB",
+        "01GPt",
+        "01bCn",
+        "01a55",
+        "01AqG",
+        "01Syq",
+        "01pqU",
+        "01c7F",
+        "01jKd",
+        "019Bt",
+        "01uvE",
+        "01WNh",
+        "01jWN",
+        "011QH",
+        "01sKq",
+        "01xYX",
+        "01YGC"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "8ee6fc19e88da115eda1842a024710719c147d7ee654ef3a60a2b58ddeb598fb",
+      "candidate": "YHWH appeared to him that night and said, “I am the God of Abraham your father. Do not fear, for I am with you, and I will bless you and multiply your offspring for the sake of Abraham my servant.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Renewal explicitly for Abraham's sake; presence and promise amid fear/conflict.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.26.25",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01YiZ",
+        "01v4S",
+        "01ixP",
+        "0172Q",
+        "01yNu",
+        "01ywz",
+        "01eEP",
+        "01KTK",
+        "01cFs",
+        "01Aox",
+        "01cAM",
+        "01bHj",
+        "01aPQ",
+        "014WN"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "0a115ea1ced4357dfeab8a37ee0810fefb69dd5f610c08259b2082e8561f4adb",
+      "candidate": "He built an altar there, called on the name of YHWH and pitched his tent there. Isaac's servants dug a well there.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Human worship response and ongoing sojourning.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.26.26",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01RRf",
+        "01nVC",
+        "01Bcy",
+        "01P5c",
+        "01W37",
+        "018F5",
+        "01enF",
+        "01npz",
+        "01jFk"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "022e60a5c5fb1926086fce4ebeb1f9d7617dfefe14c930281964796e3f4ecf29",
+      "candidate": "Abimelech came to him from Gerar, with Ahuzzath his associate and Phicol the commander of his army.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Ahuzzath proper name/associate designation; exact office uncertain.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.26.27",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01aad",
+        "01kTe",
+        "015Vw",
+        "01GqA",
+        "01Nhq",
+        "01LLK",
+        "01VUz",
+        "01xTu",
+        "01hya",
+        "01yiC",
+        "01DCf"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "991663ff08a38fe9c575e09d5d04f5cee64b990513ab31d4cc3f3284c2e423e9",
+      "candidate": "Isaac said to them, “Why have you come to me, seeing that you hated me and sent me away from you?”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Isaac's assessment; contrast their subsequent account.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.26.28",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01SHs",
+        "01FE8",
+        "01NwY",
+        "01YtK",
+        "018yx",
+        "01CJy",
+        "01shv",
+        "01xJC",
+        "01XH9",
+        "01kx4",
+        "01Qv7",
+        "015SQ",
+        "014Wf",
+        "014P8",
+        "01VEq",
+        "01Lpu",
+        "01nMq"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "6c227120fb976b56607ebf59feaab99ed7460163710c092b1cb3bad72a05b516",
+      "candidate": "They said, “We have plainly seen that YHWH is with you; so we said, ‘Let there be an oath between us, between us and you, and let us make a covenant with you,",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Human recognition and bilateral pact distinct from divine oath of 26:3.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.26.29",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01tPt",
+        "01nAY",
+        "012iL",
+        "01t4y",
+        "01UF7",
+        "01jvH",
+        "01EZh",
+        "01GNQ",
+        "01csG",
+        "01SCo",
+        "01okV",
+        "01Paf",
+        "01VDs",
+        "01HKK",
+        "017Gj",
+        "01SGr",
+        "01uo7",
+        "01CVH"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "0637e9a5140cb7b80e4e019fcda8990a1b036e8874882f92bb5f1255ce247f44",
+      "candidate": "that you do us no harm, just as we did not touch you, and just as we did only good to you and sent you away in peace.’ You are now blessed by YHWH.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Party's report, not independent verification of all earlier conduct. Oath idiom.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.26.30",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01syj",
+        "01o59",
+        "01g86",
+        "01fvv",
+        "01ZbA"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "18a5bfb47827a359e3d1bd56621b1b983fa144d91dab6f7f9146dca365d47344",
+      "candidate": "He made them a feast, and they ate and drank.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Hospitality after past contention.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.26.31",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01SU6",
+        "01A7F",
+        "01qvD",
+        "0175H",
+        "01wax",
+        "01zBH",
+        "019wJ",
+        "01gj3",
+        "01dJx",
+        "01WBR"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "a6574cd36c0d73fc783138cb976cb2b2748c20aced465bac270d1b935347fbc1",
+      "candidate": "They rose early in the morning and swore to one another. Isaac sent them away, and they went away from him in peace.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Reciprocal human oath and peaceful departure.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.26.32",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01uB9",
+        "01UW8",
+        "01rzJ",
+        "016Sa",
+        "016Dm",
+        "01z6r",
+        "01R8k",
+        "01YYk",
+        "01C3M",
+        "01Yqe",
+        "018UA",
+        "011Yr",
+        "0122K",
+        "01nkg",
+        "01bfa",
+        "01kcM",
+        "01xy3"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "cabc48d63bdc2e70b1d33c12af6929f4b0878f77f991b77623317c800b6ad7eb",
+      "candidate": "That day Isaac's servants came and told him about the well they had dug, saying, “We have found water.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Narrated discovery.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.26.33",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01xFB",
+        "01Xob",
+        "01q44",
+        "01fiU",
+        "01U1v",
+        "01uR9",
+        "01fSv",
+        "01RW8",
+        "01B4r",
+        "01qJg",
+        "01u3u",
+        "01Sbb"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "2d5f96c2cf1af1af42a63c5e4b933dee2b5010ea4ba2516bf948b76ebf112123",
+      "candidate": "He called it Shibah; therefore the name of the city is Beer-sheba to this day.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Wordplay seven/oath; compare Gen 21:31; preserve both accounts.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.26.34",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01DTC",
+        "01Z4W",
+        "01ULz",
+        "01423",
+        "01x3A",
+        "01uR1",
+        "01RBt",
+        "01sPD",
+        "01ngQ",
+        "016FS",
+        "016U7",
+        "0175S",
+        "01Fo2",
+        "01Cb1",
+        "01z1M",
+        "01e7f",
+        "01pst"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "a119264591670519e4fa29fc9bc4987287b8213bbdc7c32abdfbba14ecaef5f9",
+      "candidate": "Esau was forty years old, and he took as wife Judith daughter of Beeri the Hittite and Basemath daughter of Elon the Hittite.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Names and kinship; compare Gen 36 and retain naming differences.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.26.35",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01THR",
+        "01aXS",
+        "01JeL",
+        "01Kff",
+        "01YxZ"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "f79354e1564d0a86d11ce0d7e36586197180b0520a8920f1beb834c50b94a1a7",
+      "candidate": "They were a bitterness of spirit to Isaac and Rebekah.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Morat ruach here idiomatic distress/disposition, not a separate being.",
+        "alternatives": [
+          "They caused Isaac and Rebekah bitter distress."
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    }
+  ]
+}
