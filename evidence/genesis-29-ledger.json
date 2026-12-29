@@ -1,0 +1,1707 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "verse": "Gen.29.1",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01GG4",
+        "01tsA",
+        "01WvW",
+        "01Cyq",
+        "019nW",
+        "01goR",
+        "01C48"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "08251f606e3afae3f0083d9a67660f8efb4afd7a04a23f738c8e1279a70ca6f3",
+      "candidate": "Jacob lifted his feet and went to the land of the people of the east.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Idiomatic departure after Bethel.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.29.2",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01naT",
+        "01rJY",
+        "01X3v",
+        "01c1w",
+        "011qK",
+        "01oBj",
+        "011LX",
+        "01Xd2",
+        "01VuX",
+        "01ieM",
+        "01YQK",
+        "015kM",
+        "01XLS",
+        "019qt",
+        "01MkQ",
+        "01Nkt",
+        "01ezn",
+        "01nRq",
+        "014Gt",
+        "01GnH",
+        "015Da",
+        "01G2S"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "00a889f5ce84a9cdf51c2e51b5b769e9c0fb516eaa1465afa137ad1f4cc4739a",
+      "candidate": "He looked, and there was a well in the field, and three flocks of sheep lying beside it, for from that well they watered the flocks. The stone over the mouth of the well was large.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Observable scene, no claim of a new revelation.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.29.3",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "015V3",
+        "01HKm",
+        "01v6o",
+        "01BkX",
+        "01mYk",
+        "01atE",
+        "01Unu",
+        "01G7H",
+        "01MJC",
+        "012cN",
+        "01NZs",
+        "01zEq",
+        "01ijB",
+        "017Ls",
+        "01xCM",
+        "016Eo",
+        "01Rhi",
+        "01W8h",
+        "014RF",
+        "01Ufi"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "90040b3a4fa7b276b593ab92351618992207a0ba937ad103d92ee907031cd894",
+      "candidate": "All the flocks would gather there, and they would roll the stone from the mouth of the well, water the sheep and return the stone to its place over the mouth of the well.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Habitual procedure.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.29.4",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01WE7",
+        "01ZnA",
+        "01pWY",
+        "01Kny",
+        "01vJY",
+        "01qdD",
+        "01gdS",
+        "01shu",
+        "01Zyd"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "38a0d9e862d4375c050193aa8321aac9c55fb7da60fa63c45085e930f9eb59a3",
+      "candidate": "Jacob said to them, “My brothers, where are you from?” They said, “We are from Haran.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Address not proof of literal brotherhood.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.29.5",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01quq",
+        "01r3e",
+        "01Ucz",
+        "01v7h",
+        "01hgJ",
+        "01ziM",
+        "01bt2",
+        "01euf",
+        "01fGn"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "ab9705e848e5c13b3638657853e4c6a2ca7861b890835a4e1f3c35a5c8d121c9",
+      "candidate": "He said to them, “Do you know Laban son of Nahor?” They said, “We know him.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Son of Nahor is ancestor relation; Gen 24:29, 28:5 identifies Laban via Bethuel.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.29.6",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "013CJ",
+        "01GHc",
+        "01eq3",
+        "01wmT",
+        "01uRX",
+        "0121k",
+        "01da6",
+        "015rU",
+        "0134U",
+        "01KTR",
+        "01axk",
+        "01pvS"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "d4290b3a6b455d6e108f78964291c4d92a3520bfd65b81a0d21d96ca752f95a3",
+      "candidate": "He said to them, “Is he well?” They said, “He is well; look, Rachel his daughter is coming with the sheep.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Shalom well-being in question and answer.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.29.7",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01rWX",
+        "01wo4",
+        "01pet",
+        "01yqx",
+        "019r4",
+        "01S2Q",
+        "0189S",
+        "01fVm",
+        "014Q2",
+        "01bpv",
+        "01YHJ",
+        "01XXo",
+        "016qR"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "eb4ac77a045b5adc54f2ff6c4b06fb8af80d4f873520cd4145c13bb9d3297cfd",
+      "candidate": "He said, “Look, it is still broad daylight, not the time for gathering the livestock. Water the sheep and go pasture them.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Jacob's suggestion, not necessarily authoritative rule.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.29.8",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01F4e",
+        "01Smn",
+        "011wx",
+        "01yQG",
+        "01Eoh",
+        "0176k",
+        "01Yke",
+        "01aaE",
+        "012GC",
+        "015SW",
+        "014Vz",
+        "011at",
+        "01kw4",
+        "01fq2",
+        "01d4b",
+        "01nKX"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "1f71b1c55c1b17f60ef3a362e1b3e7e070bf6ed894691ddb88ea3d3960412c6f",
+      "candidate": "They said, “We cannot until all the flocks are gathered and they roll the stone from the mouth of the well; then we water the sheep.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Reported procedural limitation, not necessarily physical incapacity.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.29.9",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01dbk",
+        "017P4",
+        "01qFQ",
+        "019xW",
+        "01LUW",
+        "011Dv",
+        "01EXG",
+        "01XEv",
+        "01Foc",
+        "01DyD",
+        "01gvY",
+        "01pUw"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "9da8b9f4b2eb4c9400aabb55f0a23df4c7b182ac3a448dee520a63bfaa8933d3",
+      "candidate": "While he was still speaking with them, Rachel came with the sheep that belonged to her father, for she was a shepherd.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Hebrew feminine participle; retained Rachel's labor.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.29.10",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01h4r",
+        "012Wz",
+        "011ca",
+        "01Pq6",
+        "01ghD",
+        "01ekQ",
+        "01iL8",
+        "01BkD",
+        "01swo",
+        "01jPv",
+        "015kF",
+        "01sVL",
+        "01rz1",
+        "01tLP",
+        "013aA",
+        "01WcW",
+        "01SyK",
+        "01QHi",
+        "01S3y",
+        "01sv5",
+        "01jUF",
+        "01Ntk",
+        "01Jdw",
+        "01xwE",
+        "01izn",
+        "01YRB",
+        "01bSb",
+        "017gs",
+        "01gwm"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "68d9eb511ebdcce651996213e411ab7d8add80223989d91f52a0c80939f7686c",
+      "candidate": "When Jacob saw Rachel daughter of Laban his mother's brother, and the sheep of Laban his mother's brother, Jacob approached and rolled the stone from the mouth of the well and watered the sheep of Laban his mother's brother.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Narrated action recalls Gen 24's well but roles differ.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.29.11",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01mpL",
+        "01r1J",
+        "012J1",
+        "014w6",
+        "01VPz",
+        "01BcV",
+        "01mhn"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "de5c66b1337d18274e5c3c54eba7b8fafc70b3e4c6b787f395c9664a6969d9cf",
+      "candidate": "Jacob kissed Rachel, lifted his voice and wept.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Reason not supplied in text.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.29.12",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01Rec",
+        "01DcM",
+        "01z9F",
+        "013eG",
+        "01ZD6",
+        "01eAx",
+        "01MpT",
+        "01Nnr",
+        "01k38",
+        "01C29",
+        "01BGq",
+        "01Xgy",
+        "01Esn",
+        "01Mqr"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "520272baa43ffe0d99c4e0e98c3b260adeee6192076896d888804d21a3ec1631",
+      "candidate": "Jacob told Rachel that he was her father's kinsman and that he was Rebekah's son. She ran and told her father.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Ach kinship, not literal sibling.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.29.13",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "011Vs",
+        "01eZF",
+        "016dt",
+        "01VgD",
+        "01Jos",
+        "01PCA",
+        "01xxS",
+        "01KHG",
+        "01iBr",
+        "01qiL",
+        "01YQt",
+        "01zj2",
+        "01SvN",
+        "01HNH",
+        "01bC8",
+        "018fP",
+        "01Xps",
+        "01RTb",
+        "01eWx",
+        "01ByR",
+        "01je3",
+        "01ZMS",
+        "0191p"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "09468b21e0e02a2b030c3a8f35093d4d619859ae815a4006e1cdc9b88049af83",
+      "candidate": "When Laban heard the report of Jacob his sister's son, he ran to meet him, embraced him, kissed him and brought him into his house. Jacob told Laban all these things.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Narrative welcome; compare Gen 24:29–31.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.29.14",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01B6v",
+        "01cs8",
+        "01nAb",
+        "01mte",
+        "01mTx",
+        "01Lo3",
+        "01WUq",
+        "01u3y",
+        "01qyS",
+        "016h1",
+        "01xNu"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "d0e25250aab3f3158343ff3757850118bae5652461bb5aa552db5c97c9a23cb6",
+      "candidate": "Laban said to him, “Surely you are my bone and my flesh.” He stayed with him a month of days.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Kinship formula not a covenant grant.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.29.15",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01g2u",
+        "01cTt",
+        "018tB",
+        "01sBn",
+        "01mS3",
+        "01WeA",
+        "011MQ",
+        "014cW",
+        "01mbQ",
+        "01cKv",
+        "01vtQ",
+        "013SD"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "eb6d1dce93e0fb215e4a5f2c649735b1d5b223428800655ea8e58ff93393f66a",
+      "candidate": "Laban said to Jacob, “Because you are my kinsman, should you serve me for nothing? Tell me what your wages shall be.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Kinship and wages explicitly distinguished.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.29.16",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01vCA",
+        "01ZNs",
+        "01kkz",
+        "01UDD",
+        "01LRU",
+        "01kC1",
+        "01Vgt",
+        "01eAg",
+        "018eY"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "06d622d2a0eecddff7d8b19208e05909fbe47700115ce766978e4d99c9da918d",
+      "candidate": "Laban had two daughters; the name of the older was Leah, and the name of the younger Rachel.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Order presupposes later local-custom claim.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.29.17",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01Ngr",
+        "01Re9",
+        "01EhP",
+        "01enZ",
+        "0183T",
+        "017Wn",
+        "01FwM",
+        "01tU5",
+        "01wpC"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "2d444a6bd2f0538d7b5e8c47d302a235fa4ce537744a3059c7dcfef3327b23f4",
+      "candidate": "Leah's eyes were tender, but Rachel was beautiful in form and beautiful in appearance.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Rak softness/tenderness; weak or delicate possible, no diagnosis.",
+        "alternatives": [
+          "Leah's eyes were delicate"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.29.18",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "013Gj",
+        "01YPi",
+        "01PMM",
+        "01a6j",
+        "01riQ",
+        "01yQ4",
+        "01J61",
+        "01cLP",
+        "01UTh",
+        "01JWG",
+        "01wWW"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "6fe254c8a0475785efba6de3e60243d4ae9482ba68614840ed6b83479feffc79",
+      "candidate": "Jacob loved Rachel, and he said, “I will serve you seven years for Rachel your younger daughter.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Explicit person and duration.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.29.19",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01n44",
+        "01bzf",
+        "01KxH",
+        "01DSc",
+        "01Qqp",
+        "01JkH",
+        "015cW",
+        "01vFM",
+        "0186m",
+        "016sH",
+        "01yAv",
+        "01N79"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "b8dd5fa8b10833495173d8e0e3b976b4b1aef3baa88b6a117eed3a550273e703",
+      "candidate": "Laban said, “It is better for me to give her to you than to give her to another man. Stay with me.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Reported agreement; no modern approval of marital transaction inferred.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.29.20",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01YHd",
+        "01yvx",
+        "01rkx",
+        "01E7h",
+        "013TM",
+        "016E1",
+        "01V4j",
+        "01VUM",
+        "01JDt",
+        "01Ve9",
+        "01YbF"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "a84e7a8feddc41531a68313708696c9efbbe4f9f5a860f18355c256ffc1b167c",
+      "candidate": "Jacob served seven years for Rachel, and they were in his eyes like a few days because he loved her.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Subjective comparison, not elapsed duration.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.29.21",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01ro5",
+        "01oBt",
+        "01TXs",
+        "01w4o",
+        "01Dk3",
+        "01xTm",
+        "01KAk",
+        "01kR1",
+        "01e7R",
+        "01gmT",
+        "01rjP",
+        "011TU"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "2a382ae63344b59df4f23ce0caf6251e6d4fa9899c990382f3a330ec63cc06c8",
+      "candidate": "Jacob said to Laban, “Give me my wife, for my days are completed, that I may go in to her.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Stipulated service completed.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.29.22",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01meA",
+        "01HXd",
+        "01mqX",
+        "0171a",
+        "013Ep",
+        "01Lox",
+        "01Shk",
+        "016qj"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "3b079da7542918fa9ea8ff3f40de6d52ba0930aa91d1731d72a694e50529ff46",
+      "candidate": "Laban gathered all the men of the place and made a feast.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Public celebration does not certify the actual bride's identity.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.29.23",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "0143Q",
+        "01s7c",
+        "018H3",
+        "01H8Q",
+        "01eBo",
+        "01yuH",
+        "01WKs",
+        "01jTE",
+        "01WZT",
+        "01M8j",
+        "01rEs"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "b64b78bfa3a850f3a45a14aecb508b1db4d73caefd430e7a9d9b3d538c105c0b",
+      "candidate": "In the evening he took Leah his daughter and brought her to Jacob, and he went in to her.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Actual bride substituted; Leah's knowledge or willingness unstated.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.29.24",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01vPm",
+        "01aQ8",
+        "01oUN",
+        "01FuQ",
+        "01ZTj",
+        "01MLh",
+        "01KtN",
+        "01393",
+        "01NhG"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "99f2a9c6465cd40e5f1e046608ba9442e0abda3719ff1f6bd2036902e0f947d4",
+      "candidate": "Laban gave her Zilpah his female servant as a female servant to Leah his daughter.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Shifchah status, no assumption of free consent.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.29.25",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01i4G",
+        "01S4t",
+        "01dVC",
+        "01Cpo",
+        "01SyT",
+        "01W9M",
+        "01s5V",
+        "01EUr",
+        "014DD",
+        "01fka",
+        "014KL",
+        "014NK",
+        "01Akt",
+        "01U9k",
+        "0156X",
+        "01unZ",
+        "015Dq",
+        "0185t"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "8b264df1af230227c4f48623dadce1d2f4353911050a7ed92d820f622b32604c",
+      "candidate": "In the morning, look, it was Leah! He said to Laban, “What is this you have done to me? Did I not serve with you for Rachel? Why have you deceived me?”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Ramah deceit; the formerly deceiving Jacob now deceived. Narrated parallel not explicit divine punishment.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.29.26",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01Nb7",
+        "011so",
+        "01HhT",
+        "01V5v",
+        "01eFH",
+        "01vaj",
+        "01MWL",
+        "01ZzQ",
+        "01ywq",
+        "01Gj1"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "e462168b9b39af2f3f271722b5cbffb77385055d63136642daa43ec022ade4ea",
+      "candidate": "Laban said, “It is not done this way in our place, to give the younger before the firstborn.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Laban's appeal to practice; not prior disclosure or divine command.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.29.27",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01nZ9",
+        "01AFQ",
+        "01HB6",
+        "01Uaj",
+        "01WgL",
+        "013Aj",
+        "01TcW",
+        "01yhZ",
+        "01nYd",
+        "01yCA",
+        "01JC4",
+        "01fap",
+        "01dQh",
+        "01B24",
+        "01aw8",
+        "01TMX"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "d19ee5ddca044e4b303a5746c289e1e73ad58f936bbd534f6dbdaaf288c28a91",
+      "candidate": "Complete the week of this one, and we will give you this one also for the service you will serve with me another seven years.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Shevua week, distinct from seven years of subsequent service.",
+        "alternatives": [
+          "Complete her bridal week"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.29.28",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01xGT",
+        "01ipC",
+        "01pPf",
+        "01nAZ",
+        "01g6L",
+        "01iVr",
+        "01EPm",
+        "01QTX",
+        "01Rf7",
+        "01AzS",
+        "01p1w",
+        "014Ca",
+        "01Kuy"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "3759f5b056ddb673080b8b7dca18a30ab0ac8c2c4a46cea730dc47cf9f7f3df0",
+      "candidate": "Jacob did so and completed her week, and he gave him Rachel his daughter as his wife.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Rachel given after week, before completion of second seven years.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.29.29",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01fS1",
+        "01jFs",
+        "013Qg",
+        "01QdS",
+        "017uD",
+        "01qYT",
+        "01EqV",
+        "01eWg",
+        "01X2W"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "926102b22ba2e470688d189a5151620a384a45a0efe12ab6720d863ac5dbfac1",
+      "candidate": "Laban gave his female servant Bilhah to Rachel his daughter as her female servant.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Household servitude recorded, not prescribed.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.29.30",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01w3U",
+        "01Fyk",
+        "011hJ",
+        "01Ecu",
+        "01dix",
+        "0173K",
+        "01Z6E",
+        "018D4",
+        "01AMd",
+        "01LLS",
+        "01VTY",
+        "01Drm",
+        "01oic",
+        "01rix",
+        "01UMe"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "6865b840491d9d9da21e271d168b7a815aca86441d373508364db7201e8a5018",
+      "candidate": "He went in also to Rachel, and he loved Rachel more than Leah. He served with him another seven years.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Comparative love informs 29:31's hated/unloved.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.29.31",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01NjT",
+        "01V8J",
+        "01WDX",
+        "01cnp",
+        "01YPb",
+        "01GoU",
+        "0144h",
+        "01ngp",
+        "016re",
+        "01y1p"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "cf6cac54a6fe20199112b8f2206df94faeceeb5c2fa251c84708986c9af0e944",
+      "candidate": "YHWH saw that Leah was unloved, and he opened her womb, but Rachel was barren.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Sane literally hated; comparative context 29:30; divine regard for disadvantaged Leah.",
+        "alternatives": [
+          "YHWH saw that Leah was hated"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.29.32",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01NZg",
+        "01y8C",
+        "01phb",
+        "019XQ",
+        "01hGH",
+        "01U9B",
+        "01Q8W",
+        "01h9z",
+        "01XJt",
+        "013x6",
+        "01QaV",
+        "01REv",
+        "01LFa",
+        "01mgb",
+        "012po",
+        "012qF",
+        "01SRD"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "91c5201d0383c3439d2d67447fd26ca386f689abca3cd9b6a1e4f6aea91b570b",
+      "candidate": "Leah conceived and bore a son, and called his name Reuben, for she said, “Because YHWH has seen my affliction; surely now my husband will love me.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Name associated with seeing; her hope distinct from narrator's proof of marital repair.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.29.33",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01akG",
+        "01eJV",
+        "01x76",
+        "01TEw",
+        "01qdE",
+        "01ZwS",
+        "01Nkv",
+        "014pA",
+        "01PBw",
+        "01JNR",
+        "016Wp",
+        "01Cr7",
+        "01sdW",
+        "01mV5",
+        "01MjN",
+        "01u4q",
+        "01J16",
+        "01upz",
+        "01Wnn"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "f3860a435a3408e4e24d74ceac9916877a976e1000d3619c2e28baf4eb2caff1",
+      "candidate": "She conceived again and bore a son, and said, “Because YHWH heard that I am unloved, he gave me this one also.” She called his name Simeon.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Hearing wordplay; her reported attribution.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.29.34",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01X1p",
+        "01xds",
+        "01yxa",
+        "01E1r",
+        "01DYV",
+        "018h8",
+        "01uZb",
+        "01X8e",
+        "0152a",
+        "01TZ2",
+        "016KN",
+        "01FnH",
+        "01YHB",
+        "01PjK",
+        "01fcZ",
+        "0179F",
+        "01Rrw",
+        "01f5v",
+        "016yp",
+        "01yef"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "5ba15798421c8c52cb33cb3e30df9e0a2af61ec3ed3960e0c0071213e59b3e96",
+      "candidate": "She conceived again and bore a son, and said, “Now this time my husband will be joined to me, for I have borne him three sons.” Therefore his name was called Levi.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Joining wordplay; masculine singular called in MT; passive leaves subject open.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.29.35",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01sqv",
+        "014wn",
+        "01b77",
+        "01djh",
+        "01iM5",
+        "01nGF",
+        "01hti",
+        "01dfE",
+        "01KTs",
+        "011Fx",
+        "01j6R",
+        "01bjF",
+        "01QsQ",
+        "01uoQ",
+        "01AWm",
+        "01Aqs"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "2a04165d108573d85fa79dd10c36d528f91f54c2c37f306104dcb43e3f4501a5",
+      "candidate": "She conceived again and bore a son, and said, “This time I will praise YHWH.” Therefore she called his name Judah, and she ceased bearing.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Thanksgiving foregrounded; not proof that complaint or longing forever ceased.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    }
+  ]
+}

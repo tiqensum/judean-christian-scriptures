@@ -1,0 +1,249 @@
+/-! Scoped contrasts and countermodels. Finite narratives model explicit observations;
+unobserved variables are countervaluations, not alternative historical claims. -/
+inductive Bride where | leah | rachel deriving DecidableEq
+structure WorkAgreement where
+  promised : Bride
+  delivered : Bride
+  disclosedBefore : Bool
+  customClaimedAfter : Bool
+  deriving DecidableEq
+def firstAgreement : WorkAgreement := ⟨.rachel,.leah,false,true⟩
+def faithfulDelivery (x : WorkAgreement) : Prop := x.promised = x.delivered
+def marriageYears : Nat := 7 + 7
+def flockYears : Nat := 6
+def totalYears : Nat := marriageYears + flockYears
+-- A bridal week is a distinct unit, not seven years.
+structure ServiceOrder where
+  firstServiceEnd : Nat
+  leahWeekEnd : Nat
+  rachelGiven : Nat
+  secondServiceEnd : Nat
+  deriving DecidableEq
+def recordedService : ServiceOrder := ⟨0,1,1,2⟩
+def serviceOrdered (s : ServiceOrder) : Prop :=
+  s.firstServiceEnd < s.leahWeekEnd ∧ s.leahWeekEnd = s.rachelGiven ∧ s.rachelGiven < s.secondServiceEnd
+
+
+theorem later_custom_claim_not_faithful_delivery : firstAgreement.customClaimedAfter = true ∧ ¬ faithfulDelivery firstAgreement := by simp [firstAgreement,faithfulDelivery]
+
+theorem seven_plus_seven_plus_six_equals_twenty : marriageYears = 14 ∧ flockYears = 6 ∧ totalYears = 20 := by decide
+
+theorem recorded_service_order_consistent : serviceOrdered recordedService := by simp [serviceOrdered,recordedService]
+
+theorem rachel_given_before_second_service_completed (s : ServiceOrder) (h : serviceOrdered s) : s.firstServiceEnd < s.rachelGiven ∧ s.rachelGiven < s.secondServiceEnd := ⟨h.2.1 ▸ h.1, h.2.2⟩
+
+structure FormationFrame where
+  earlierDeceiver : Bool
+  laterDeceived : Bool
+  divinePunishmentHere : Bool
+  moralCompletion : Bool
+  covenantKept : Bool
+  deriving DecidableEq
+def formationA : FormationFrame := ⟨true,true,false,false,true⟩
+def formationB : FormationFrame := ⟨true,true,true,false,true⟩
+def formationC : FormationFrame := ⟨true,true,false,true,true⟩
+-- Observationally identical in earlier/later reversal, not a verdict on divine cause.
+def reversal (f : FormationFrame) : Prop := f.earlierDeceiver = true ∧ f.laterDeceived = true
+
+
+theorem reversal_does_not_determine_divine_punitive_cause : reversal formationA ∧ reversal formationB ∧ formationA.divinePunishmentHere ≠ formationB.divinePunishmentHere := by simp [reversal,formationA,formationB]
+
+theorem covenant_preservation_does_not_determine_moral_completion : formationA.covenantKept = formationC.covenantKept ∧ formationA.moralCompletion ≠ formationC.moralCompletion := by decide
+
+structure HouseholdFrame where
+  rachelPreferred : Bool
+  leahRegarded : Bool
+  rachelRegardedLater : Bool
+  husbandLovesLeahAtAll : Bool
+  deriving DecidableEq
+def householdA : HouseholdFrame := ⟨true,true,true,true⟩
+def householdB : HouseholdFrame := ⟨true,true,true,false⟩
+inductive Mother where | leah | rachel | bilhah | zilpah deriving DecidableEq
+inductive Child where | reuben | simeon | levi | judah | dan | naphtali | gad | asher | issachar | zebulun | dinah | joseph | benjamin deriving DecidableEq
+def actualMother : Child → Mother
+ | .reuben | .simeon | .levi | .judah | .issachar | .zebulun | .dinah => .leah
+ | .dan | .naphtali => .bilhah
+ | .gad | .asher => .zilpah
+ | .joseph | .benjamin => .rachel
+def householdAttribution : Child → Mother
+ | .dan | .naphtali => .rachel
+ | .gad | .asher => .leah
+ | c => actualMother c
+def bornBy31 : Child → Bool
+ | .benjamin => false
+ | _ => true
+def sonsBy31 : Nat := 6 + 2 + 2 + 1
+
+
+theorem comparative_preference_does_not_determine_absolute_hatred : householdA.rachelPreferred = householdB.rachelPreferred ∧ householdA.husbandLovesLeahAtAll ≠ householdB.husbandLovesLeahAtAll := by decide
+
+theorem divine_regard_not_identical_to_husbands_preference : householdA.rachelPreferred = true ∧ householdA.leahRegarded = true ∧ householdA.rachelRegardedLater = true := by decide
+
+theorem bilhah_biological_mother_not_rachels_household_attribution : actualMother .dan = .bilhah ∧ householdAttribution .dan = .rachel ∧ actualMother .naphtali = .bilhah := by decide
+
+theorem zilpah_biological_mother_not_leahs_household_attribution : actualMother .gad = .zilpah ∧ householdAttribution .gad = .leah ∧ actualMother .asher = .zilpah := by decide
+
+theorem judah_is_child_of_less_preferred_leah : actualMother .judah = .leah ∧ householdA.rachelPreferred = true := by decide
+
+theorem eleven_sons_by_departure_benjamin_later : sonsBy31 = 11 ∧ bornBy31 .benjamin = false ∧ bornBy31 .dinah = true := by decide
+
+structure FertilityFrame where
+  exchangeOccurred : Bool
+  birthObserved : Bool
+  godHeard : Bool
+  plantCause : Bool
+  maternalExplanation : Bool
+  normativeApproval : Bool
+  deriving DecidableEq
+def fertilityA : FertilityFrame := ⟨true,true,true,false,true,false⟩
+def fertilityB : FertilityFrame := ⟨true,true,true,true,true,false⟩
+def fertilityC : FertilityFrame := ⟨true,true,true,false,true,true⟩
+structure BreedingFrame where
+  rodsUsed : Bool
+  selectiveManagement : Bool
+  patternedBirths : Bool
+  divineAttribution : Bool
+  rodsPhysicallyCausePattern : Bool
+  deriving DecidableEq
+def breedingA : BreedingFrame := ⟨true,true,true,true,false⟩
+def breedingB : BreedingFrame := ⟨true,true,true,true,true⟩
+
+
+theorem mandrake_exchange_and_birth_do_not_identify_plant_cause : fertilityA.exchangeOccurred = fertilityB.exchangeOccurred ∧ fertilityA.birthObserved = fertilityB.birthObserved ∧ fertilityA.godHeard = fertilityB.godHeard ∧ fertilityA.plantCause ≠ fertilityB.plantCause := by decide
+
+theorem reported_maternal_explanation_not_normative_approval : fertilityA.maternalExplanation = fertilityC.maternalExplanation ∧ fertilityA.normativeApproval ≠ fertilityC.normativeApproval := by decide
+
+theorem rods_outcome_and_providence_not_physical_mechanism : breedingA.rodsUsed = breedingB.rodsUsed ∧ breedingA.selectiveManagement = breedingB.selectiveManagement ∧ breedingA.patternedBirths = breedingB.patternedBirths ∧ breedingA.divineAttribution = breedingB.divineAttribution ∧ breedingA.rodsPhysicallyCausePattern ≠ breedingB.rodsPhysicallyCausePattern := by decide
+
+inductive Species where | sheep | goat deriving DecidableEq
+inductive Pattern where | dark | speckled | spotted | striped | plain deriving DecidableEq
+def wageEligible : Species → Pattern → Bool
+ | .sheep, .dark => true
+ | .goat, .speckled => true
+ | .goat, .spotted => true
+ | _, _ => false
+-- Simplified disjoint pattern classes for 30:32–33, not a genetic taxonomy.
+def auditFailure (s : Species) (p : Pattern) (presentWithJacob : Bool) : Prop :=
+  presentWithJacob = true ∧ wageEligible s p = false
+structure IntegrityFrame where
+  wageAuditPassed : Bool
+  globallyBlameless : Bool
+  deriving DecidableEq
+def integrityA : IntegrityFrame := ⟨true,false⟩
+def integrityB : IntegrityFrame := ⟨true,true⟩
+structure ProtectionFrame where
+  divinePresence : Bool
+  laborAffliction : Bool
+  wageChanges : Bool
+  harmRestrained : Bool
+  completeAbsenceOfAdversity : Bool
+  deriving DecidableEq
+def jacobProtection : ProtectionFrame := ⟨true,true,true,true,false⟩
+
+
+theorem wage_category_is_species_specific : wageEligible .sheep .dark = true ∧ wageEligible .goat .speckled = true ∧ wageEligible .goat .spotted = true ∧ wageEligible .sheep .plain = false := by decide
+
+theorem wage_audit_failure_requires_presence_and_ineligible_category (s : Species) (p : Pattern) (h : auditFailure s p true) : wageEligible s p = false := h.2
+
+theorem missing_animal_is_not_failed_possession_audit (s : Species) (p : Pattern) : ¬ auditFailure s p false := by simp [auditFailure]
+
+theorem local_wage_integrity_not_global_blamelessness : integrityA.wageAuditPassed = integrityB.wageAuditPassed ∧ integrityA.globallyBlameless ≠ integrityB.globallyBlameless := by decide
+
+theorem protection_coexists_with_labor_affliction_and_changes : jacobProtection.divinePresence = true ∧ jacobProtection.laborAffliction = true ∧ jacobProtection.wageChanges = true ∧ jacobProtection.harmRestrained = true ∧ jacobProtection.completeAbsenceOfAdversity = false := by decide
+
+structure AuthorityFrame where
+  messengerSpeaks : Bool
+  firstPersonDivineMessage : Bool
+  commissioned : Bool
+  numericallyIdentical : Bool
+  deriving DecidableEq
+def authorityA : AuthorityFrame := ⟨true,true,true,false⟩
+def authorityB : AuthorityFrame := ⟨true,true,true,true⟩
+structure FlightFrame where
+  returnCommand : Bool
+  wivesAgree : Bool
+  flightConcealed : Bool
+  idolsStolen : Bool
+  jacobKnowsIdolTheft : Bool
+  deriving DecidableEq
+def flightRecord : FlightFrame := ⟨true,true,true,true,false⟩
+def idolTheftAuthorized (_ : FlightFrame) : Bool := false
+-- The return command contains no authorization to steal idols.
+
+
+theorem messenger_first_person_speech_not_identity_proof : authorityA.messengerSpeaks = authorityB.messengerSpeaks ∧ authorityA.firstPersonDivineMessage = authorityB.firstPersonDivineMessage ∧ authorityA.commissioned = authorityB.commissioned ∧ authorityA.numericallyIdentical ≠ authorityB.numericallyIdentical := by decide
+
+theorem return_command_not_authorization_of_idol_theft : flightRecord.returnCommand = true ∧ flightRecord.idolsStolen = true ∧ idolTheftAuthorized flightRecord = false := by simp [flightRecord,idolTheftAuthorized]
+
+theorem wives_assent_compatible_with_concealed_departure : flightRecord.wivesAgree = true ∧ flightRecord.flightConcealed = true := by decide
+
+theorem actual_theft_distinct_from_jacobs_knowledge : flightRecord.idolsStolen = true ∧ flightRecord.jacobKnowsIdolTheft = false := by decide
+
+structure SearchFrame where
+  idolsPresent : Bool
+  found : Bool
+  hidden : Bool
+  threatConditional : Bool
+  deathCausedByThreat : Bool
+  deriving DecidableEq
+def searchA : SearchFrame := ⟨true,false,true,true,false⟩
+def searchB : SearchFrame := ⟨false,false,false,true,false⟩
+def searchC : SearchFrame := ⟨true,false,true,true,true⟩
+def conditionTriggered (f : SearchFrame) : Prop := f.threatConditional = true ∧ f.found = true
+-- Non-detection does not establish absence; causal countervaluation not a claim about Rachel's death.
+structure RestraintFrame where
+  harmfulIntention : Bool
+  divineWarning : Bool
+  subsequentDialogue : Bool
+  peacePact : Bool
+  deriving DecidableEq
+def restraint : RestraintFrame := ⟨true,true,true,true⟩
+
+
+theorem negative_search_observation_does_not_establish_absence : searchA.found = searchB.found ∧ searchA.idolsPresent ≠ searchB.idolsPresent := by decide
+
+theorem finding_condition_not_triggered_in_reported_search : ¬ conditionTriggered searchA := by simp [conditionTriggered,searchA]
+
+theorem conditional_utterance_not_causal_proof_of_later_death : searchA.threatConditional = searchC.threatConditional ∧ searchA.found = searchC.found ∧ searchA.deathCausedByThreat ≠ searchC.deathCausedByThreat := by decide
+
+theorem divine_warning_compatible_with_subsequent_dialogue : restraint.divineWarning = true ∧ restraint.subsequentDialogue = true ∧ restraint.peacePact = true := by decide
+
+inductive CovenantKind where | abrahamic | gilead deriving DecidableEq
+def landGrant : CovenantKind → Bool
+ | .abrahamic => true | .gilead => false
+def reciprocalNonHarm : CovenantKind → Bool
+ | .abrahamic => false | .gilead => true
+structure BoundaryFrame where
+  crossed : Bool
+  intendedHarm : Bool
+  deriving DecidableEq
+def violatesBoundary (b : BoundaryFrame) : Prop := b.crossed = true ∧ b.intendedHarm = true
+structure WitnessFrame where
+  menPresent : Bool
+  godWitnessInvoked : Bool
+  deriving DecidableEq
+def mizpah : WitnessFrame := ⟨false,true⟩
+structure FormationResponse where
+  adversity : Bool
+  perseverance : Bool
+  matureCharacter : Bool
+  deriving DecidableEq
+def growthConstraint (f : FormationResponse) : Prop :=
+  (f.adversity = true → f.perseverance = true) ∧
+  (f.perseverance = true → f.matureCharacter = true)
+def unresolvedAdversity : FormationResponse := ⟨true,false,false⟩
+-- Conditional schematic reception of Rom 5:3–4 and Jas 1:2–4;
+-- not every actual hardship supplies these premises.
+
+
+theorem gilead_nonharm_pact_distinct_from_abrahamic_grant : landGrant .abrahamic = true ∧ landGrant .gilead = false ∧ reciprocalNonHarm .gilead = true := by decide
+
+theorem nonharm_boundary_not_unqualified_travel_ban (b : BoundaryFrame) (h : b.intendedHarm = false) : ¬ violatesBoundary b := by simp [violatesBoundary,h]
+
+theorem harmful_crossing_violates_explicit_boundary (b : BoundaryFrame) (c : b.crossed = true) (h : b.intendedHarm = true) : violatesBoundary b := ⟨c,h⟩
+
+theorem witness_invoked_when_human_observers_absent : mizpah.menPresent = false ∧ mizpah.godWitnessInvoked = true := by decide
+
+theorem formation_path_requires_stated_intermediate_relations (f : FormationResponse) (h : growthConstraint f) (a : f.adversity = true) : f.matureCharacter = true := h.2 (h.1 a)
+
+theorem adversity_alone_not_mature_character : unresolvedAdversity.adversity = true ∧ unresolvedAdversity.matureCharacter = false ∧ ¬ growthConstraint unresolvedAdversity := by simp [unresolvedAdversity,growthConstraint]

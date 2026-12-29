@@ -1,0 +1,202 @@
+datatype bride = Leah | Rachel
+record work_agreement =
+  promisedBride :: bride
+  deliveredBride :: bride
+  disclosedBefore :: bool
+  customClaimedAfter :: bool
+definition firstAgreement :: work_agreement where
+ "firstAgreement = (|promisedBride=Rachel,deliveredBride=Leah,disclosedBefore=False,customClaimedAfter=True|)"
+definition faithfulDelivery :: "work_agreement => bool" where "faithfulDelivery x = (promisedBride x = deliveredBride x)"
+definition marriageYears :: nat where "marriageYears = 7 + 7"
+definition flockYears :: nat where "flockYears = 6"
+definition totalYears :: nat where "totalYears = marriageYears + flockYears"
+record service_order =
+  firstServiceEnd :: nat
+  leahWeekEnd :: nat
+  rachelGiven :: nat
+  secondServiceEnd :: nat
+definition recordedService :: service_order where "recordedService = (|firstServiceEnd=0,leahWeekEnd=1,rachelGiven=1,secondServiceEnd=2|)"
+definition serviceOrdered :: "service_order => bool" where "serviceOrdered x = (firstServiceEnd x < leahWeekEnd x & leahWeekEnd x = rachelGiven x & rachelGiven x < secondServiceEnd x)"
+
+lemma later_custom_claim_not_faithful_delivery: "customClaimedAfter firstAgreement & ~ faithfulDelivery firstAgreement" by (simp add: firstAgreement_def faithfulDelivery_def)
+
+lemma seven_plus_seven_plus_six_equals_twenty: "marriageYears = 14 & flockYears = 6 & totalYears = 20" by (simp add: marriageYears_def flockYears_def totalYears_def)
+
+lemma recorded_service_order_consistent: "serviceOrdered recordedService" by (simp add: serviceOrdered_def recordedService_def)
+
+lemma rachel_given_before_second_service_completed: "serviceOrdered s ==> firstServiceEnd s < rachelGiven s & rachelGiven s < secondServiceEnd s" by (auto simp add: serviceOrdered_def)
+
+record formation_frame =
+  earlierDeceiver :: bool
+  laterDeceived :: bool
+  divinePunishmentHere :: bool
+  moralCompletion :: bool
+  covenantKept :: bool
+definition formationA :: formation_frame where "formationA = (|earlierDeceiver=True,laterDeceived=True,divinePunishmentHere=False,moralCompletion=False,covenantKept=True|)"
+definition formationB :: formation_frame where "formationB = formationA(|divinePunishmentHere := True|)"
+definition formationC :: formation_frame where "formationC = formationA(|moralCompletion := True|)"
+definition reversal :: "formation_frame => bool" where "reversal f = (earlierDeceiver f & laterDeceived f)"
+
+lemma reversal_does_not_determine_divine_punitive_cause: "reversal formationA & reversal formationB & divinePunishmentHere formationA ~= divinePunishmentHere formationB" by (simp add: reversal_def formationA_def formationB_def)
+
+lemma covenant_preservation_does_not_determine_moral_completion: "covenantKept formationA = covenantKept formationC & moralCompletion formationA ~= moralCompletion formationC" by (simp add: formationA_def formationC_def)
+
+record household_frame =
+  rachelPreferred :: bool
+  leahRegarded :: bool
+  rachelRegardedLater :: bool
+  husbandLovesLeahAtAll :: bool
+definition householdA :: household_frame where "householdA = (|rachelPreferred=True,leahRegarded=True,rachelRegardedLater=True,husbandLovesLeahAtAll=True|)"
+definition householdB :: household_frame where "householdB = householdA(|husbandLovesLeahAtAll := False|)"
+datatype mother = LeahMother | RachelMother | Bilhah | Zilpah
+datatype child = Reuben | Simeon | Levi | Judah | Dan | Naphtali | Gad | Asher | Issachar | Zebulun | Dinah | Joseph | Benjamin
+fun actualMother :: "child => mother" where
+ "actualMother Reuben = LeahMother" | "actualMother Simeon = LeahMother" | "actualMother Levi = LeahMother" | "actualMother Judah = LeahMother" | "actualMother Issachar = LeahMother" | "actualMother Zebulun = LeahMother" | "actualMother Dinah = LeahMother" | "actualMother Dan = Bilhah" | "actualMother Naphtali = Bilhah" | "actualMother Gad = Zilpah" | "actualMother Asher = Zilpah" | "actualMother Joseph = RachelMother" | "actualMother Benjamin = RachelMother"
+fun householdAttribution :: "child => mother" where
+ "householdAttribution Dan = RachelMother" | "householdAttribution Naphtali = RachelMother" | "householdAttribution Gad = LeahMother" | "householdAttribution Asher = LeahMother" | "householdAttribution c = actualMother c"
+fun bornBy31 :: "child => bool" where "bornBy31 Benjamin = False" | "bornBy31 c = True"
+definition sonsBy31 :: nat where "sonsBy31 = 6 + 2 + 2 + 1"
+
+lemma comparative_preference_does_not_determine_absolute_hatred: "rachelPreferred householdA = rachelPreferred householdB & husbandLovesLeahAtAll householdA ~= husbandLovesLeahAtAll householdB" by (simp add: householdA_def householdB_def)
+
+lemma divine_regard_not_identical_to_husbands_preference: "rachelPreferred householdA & leahRegarded householdA & rachelRegardedLater householdA" by (simp add: householdA_def)
+
+lemma bilhah_biological_mother_not_rachels_household_attribution: "actualMother Dan = Bilhah & householdAttribution Dan = RachelMother & actualMother Naphtali = Bilhah" by simp
+
+lemma zilpah_biological_mother_not_leahs_household_attribution: "actualMother Gad = Zilpah & householdAttribution Gad = LeahMother & actualMother Asher = Zilpah" by simp
+
+lemma judah_is_child_of_less_preferred_leah: "actualMother Judah = LeahMother & rachelPreferred householdA" by (simp add: householdA_def)
+
+lemma eleven_sons_by_departure_benjamin_later: "sonsBy31 = 11 & ~ bornBy31 Benjamin & bornBy31 Dinah" by (simp add: sonsBy31_def)
+
+record fertility_frame =
+  exchangeOccurred :: bool
+  birthObserved :: bool
+  godHeard :: bool
+  plantCause :: bool
+  maternalExplanation :: bool
+  normativeApproval :: bool
+definition fertilityA :: fertility_frame where "fertilityA = (|exchangeOccurred=True,birthObserved=True,godHeard=True,plantCause=False,maternalExplanation=True,normativeApproval=False|)"
+definition fertilityB :: fertility_frame where "fertilityB = fertilityA(|plantCause := True|)"
+definition fertilityC :: fertility_frame where "fertilityC = fertilityA(|normativeApproval := True|)"
+record breeding_frame =
+  rodsUsed :: bool
+  selectiveManagement :: bool
+  patternedBirths :: bool
+  divineAttribution :: bool
+  rodsPhysicallyCausePattern :: bool
+definition breedingA :: breeding_frame where "breedingA = (|rodsUsed=True,selectiveManagement=True,patternedBirths=True,divineAttribution=True,rodsPhysicallyCausePattern=False|)"
+definition breedingB :: breeding_frame where "breedingB = breedingA(|rodsPhysicallyCausePattern := True|)"
+
+lemma mandrake_exchange_and_birth_do_not_identify_plant_cause: "exchangeOccurred fertilityA = exchangeOccurred fertilityB & birthObserved fertilityA = birthObserved fertilityB & godHeard fertilityA = godHeard fertilityB & plantCause fertilityA ~= plantCause fertilityB" by (simp add: fertilityA_def fertilityB_def)
+
+lemma reported_maternal_explanation_not_normative_approval: "maternalExplanation fertilityA = maternalExplanation fertilityC & normativeApproval fertilityA ~= normativeApproval fertilityC" by (simp add: fertilityA_def fertilityC_def)
+
+lemma rods_outcome_and_providence_not_physical_mechanism: "rodsUsed breedingA = rodsUsed breedingB & selectiveManagement breedingA = selectiveManagement breedingB & patternedBirths breedingA = patternedBirths breedingB & divineAttribution breedingA = divineAttribution breedingB & rodsPhysicallyCausePattern breedingA ~= rodsPhysicallyCausePattern breedingB" by (simp add: breedingA_def breedingB_def)
+
+datatype species = Sheep | Goat
+datatype pattern = Dark | Speckled | Spotted | Striped | Plain
+fun wageEligible :: "species => pattern => bool" where
+ "wageEligible Sheep Dark = True" | "wageEligible Goat Speckled = True" | "wageEligible Goat Spotted = True" | "wageEligible s p = False"
+definition auditFailure :: "species => pattern => bool => bool" where "auditFailure s p presentWithJacob = (presentWithJacob & ~ wageEligible s p)"
+record integrity_frame =
+  wageAuditPassed :: bool
+  globallyBlameless :: bool
+definition integrityA :: integrity_frame where "integrityA = (|wageAuditPassed=True,globallyBlameless=False|)"
+definition integrityB :: integrity_frame where "integrityB = integrityA(|globallyBlameless := True|)"
+record protection_frame =
+  divinePresence :: bool
+  laborAffliction :: bool
+  wageChanges :: bool
+  harmRestrained :: bool
+  completeAbsenceOfAdversity :: bool
+definition jacobProtection :: protection_frame where "jacobProtection = (|divinePresence=True,laborAffliction=True,wageChanges=True,harmRestrained=True,completeAbsenceOfAdversity=False|)"
+
+lemma wage_category_is_species_specific: "wageEligible Sheep Dark & wageEligible Goat Speckled & wageEligible Goat Spotted & ~ wageEligible Sheep Plain" by simp
+
+lemma wage_audit_failure_requires_presence_and_ineligible_category: "auditFailure s p True ==> ~ wageEligible s p" by (simp add: auditFailure_def)
+
+lemma missing_animal_is_not_failed_possession_audit: "~ auditFailure s p False" by (simp add: auditFailure_def)
+
+lemma local_wage_integrity_not_global_blamelessness: "wageAuditPassed integrityA = wageAuditPassed integrityB & globallyBlameless integrityA ~= globallyBlameless integrityB" by (simp add: integrityA_def integrityB_def)
+
+lemma protection_coexists_with_labor_affliction_and_changes: "divinePresence jacobProtection & laborAffliction jacobProtection & wageChanges jacobProtection & harmRestrained jacobProtection & ~ completeAbsenceOfAdversity jacobProtection" by (simp add: jacobProtection_def)
+
+record authority_frame =
+  messengerSpeaks :: bool
+  firstPersonDivineMessage :: bool
+  commissioned :: bool
+  numericallyIdentical :: bool
+definition authorityA :: authority_frame where "authorityA = (|messengerSpeaks=True,firstPersonDivineMessage=True,commissioned=True,numericallyIdentical=False|)"
+definition authorityB :: authority_frame where "authorityB = authorityA(|numericallyIdentical := True|)"
+record flight_frame =
+  returnCommand :: bool
+  wivesAgree :: bool
+  flightConcealed :: bool
+  idolsStolen :: bool
+  jacobKnowsIdolTheft :: bool
+definition flightRecord :: flight_frame where "flightRecord = (|returnCommand=True,wivesAgree=True,flightConcealed=True,idolsStolen=True,jacobKnowsIdolTheft=False|)"
+definition idolTheftAuthorized :: "flight_frame => bool" where "idolTheftAuthorized _ = False"
+
+lemma messenger_first_person_speech_not_identity_proof: "messengerSpeaks authorityA = messengerSpeaks authorityB & firstPersonDivineMessage authorityA = firstPersonDivineMessage authorityB & commissioned authorityA = commissioned authorityB & numericallyIdentical authorityA ~= numericallyIdentical authorityB" by (simp add: authorityA_def authorityB_def)
+
+lemma return_command_not_authorization_of_idol_theft: "returnCommand flightRecord & idolsStolen flightRecord & ~ idolTheftAuthorized flightRecord" by (simp add: flightRecord_def idolTheftAuthorized_def)
+
+lemma wives_assent_compatible_with_concealed_departure: "wivesAgree flightRecord & flightConcealed flightRecord" by (simp add: flightRecord_def)
+
+lemma actual_theft_distinct_from_jacobs_knowledge: "idolsStolen flightRecord & ~ jacobKnowsIdolTheft flightRecord" by (simp add: flightRecord_def)
+
+record search_frame =
+  idolsPresent :: bool
+  found :: bool
+  hidden :: bool
+  threatConditional :: bool
+  deathCausedByThreat :: bool
+definition searchA :: search_frame where "searchA = (|idolsPresent=True,found=False,hidden=True,threatConditional=True,deathCausedByThreat=False|)"
+definition searchB :: search_frame where "searchB = (|idolsPresent=False,found=False,hidden=False,threatConditional=True,deathCausedByThreat=False|)"
+definition searchC :: search_frame where "searchC = searchA(|deathCausedByThreat := True|)"
+definition conditionTriggered :: "search_frame => bool" where "conditionTriggered x = (threatConditional x & found x)"
+record restraint_frame =
+  harmfulIntention :: bool
+  divineWarning :: bool
+  subsequentDialogue :: bool
+  peacePact :: bool
+definition restraint :: restraint_frame where "restraint = (|harmfulIntention=True,divineWarning=True,subsequentDialogue=True,peacePact=True|)"
+
+lemma negative_search_observation_does_not_establish_absence: "found searchA = found searchB & idolsPresent searchA ~= idolsPresent searchB" by (simp add: searchA_def searchB_def)
+
+lemma finding_condition_not_triggered_in_reported_search: "~ conditionTriggered searchA" by (simp add: conditionTriggered_def searchA_def)
+
+lemma conditional_utterance_not_causal_proof_of_later_death: "threatConditional searchA = threatConditional searchC & found searchA = found searchC & deathCausedByThreat searchA ~= deathCausedByThreat searchC" by (simp add: searchA_def searchC_def)
+
+lemma divine_warning_compatible_with_subsequent_dialogue: "divineWarning restraint & subsequentDialogue restraint & peacePact restraint" by (simp add: restraint_def)
+
+datatype covenant_kind = Abrahamic | Gilead
+fun landGrant :: "covenant_kind => bool" where "landGrant Abrahamic = True" | "landGrant Gilead = False"
+fun reciprocalNonHarm :: "covenant_kind => bool" where "reciprocalNonHarm Abrahamic = False" | "reciprocalNonHarm Gilead = True"
+record boundary_frame =
+  crossed :: bool
+  intendedHarm :: bool
+definition violatesBoundary :: "boundary_frame => bool" where "violatesBoundary b = (crossed b & intendedHarm b)"
+record witness_frame =
+  menPresent :: bool
+  godWitnessInvoked :: bool
+definition mizpah :: witness_frame where "mizpah = (|menPresent=False,godWitnessInvoked=True|)"
+record formation_response =
+  adversity :: bool
+  perseverance :: bool
+  matureCharacter :: bool
+definition growthConstraint :: "formation_response => bool" where "growthConstraint f = ((adversity f --> perseverance f) & (perseverance f --> matureCharacter f))"
+definition unresolvedAdversity :: formation_response where "unresolvedAdversity = (|adversity=True,perseverance=False,matureCharacter=False|)"
+
+lemma gilead_nonharm_pact_distinct_from_abrahamic_grant: "landGrant Abrahamic & ~ landGrant Gilead & reciprocalNonHarm Gilead" by simp
+
+lemma nonharm_boundary_not_unqualified_travel_ban: "~ intendedHarm b ==> ~ violatesBoundary b" by (simp add: violatesBoundary_def)
+
+lemma harmful_crossing_violates_explicit_boundary: "crossed b ==> intendedHarm b ==> violatesBoundary b" by (simp add: violatesBoundary_def)
+
+lemma witness_invoked_when_human_observers_absent: "~ menPresent mizpah & godWitnessInvoked mizpah" by (simp add: mizpah_def)
+
+lemma formation_path_requires_stated_intermediate_relations: "growthConstraint f ==> adversity f ==> matureCharacter f" by (simp add: growthConstraint_def)
+
+lemma adversity_alone_not_mature_character: "adversity unresolvedAdversity & ~ matureCharacter unresolvedAdversity & ~ growthConstraint unresolvedAdversity" by (simp add: unresolvedAdversity_def growthConstraint_def)
