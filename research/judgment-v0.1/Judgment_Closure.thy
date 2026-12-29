@@ -113,9 +113,9 @@ lemma integrated_original_heavenly_route:
  shows "(historic \<longrightarrow> human a) \<and> (original a \<longrightarrow> \<not> historic) \<and> (original a \<longrightarrow> \<not> marries a t)"
 proof -
  have hist: "\<And>x n. original x \<Longrightarrow> complete x n"
-   by (rule Heavenly_Continuity.from_creation_and_permanence[OF created forward])
+   by (rule Heavenly_Continuity.from_creation_and_permanence[where original=original and complete=complete]) (auto intro: created forward)
  have excluded: "\<And>x n. original x \<Longrightarrow> \<not> sin x n \<and> \<not> marries x n"
-   by (rule Heavenly_Continuity.historical_completion_excludes_both_actions[OF hist noSin noMarriage])
+   by (rule Heavenly_Continuity.historical_completion_excludes_both_actions[where original=original and complete=complete and sin=sin and marries=marries]) (blast intro: hist dest: noSin noMarriage)+
  show ?thesis using excluded report partition by blast
 qed
 lemma integrated_priest_control:
@@ -127,9 +127,9 @@ lemma integrated_priest_control:
  shows "(\<exists>a. messenger a \<and> sin a) \<and> \<not> (\<forall>a. messenger a \<longrightarrow> complete a)"
 proof -
  have witness: "\<exists>a. messenger a \<and> sin a"
-   by (rule Sanctuary_Order.culpable_priest_messenger[OF office failure culpable])
+   by (rule Sanctuary_Order.culpable_priest_messenger[where priest=priest and messenger=messenger and depart=depart and sin=sin]) (auto intro: office culpable simp: failure)
  have exclusion: "\<not> (\<forall>a. messenger a \<longrightarrow> complete a)"
-   by (rule Sanctuary_Order.messenger_title_not_universal_completion[OF witness noSin])
+   by (rule Sanctuary_Order.messenger_title_not_universal_completion[where messenger=messenger and complete=complete and sin=sin]) (blast intro: witness dest: noSin)+
  show ?thesis using witness exclusion by blast
 qed
 end
