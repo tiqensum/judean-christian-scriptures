@@ -1,0 +1,166 @@
+{
+  "id": "SCRIPTURE-REGENCY-SPINE-009",
+  "parent": "SCRIPTURE-COVENANT-SPINE-008",
+  "parent_sha256": "2bafe8c16d340aced0c20c890a8fb58b7129ef581b0b8f6fbc658316eae04cc5",
+  "nodes": [
+    {
+      "id": "V01",
+      "name": "Image and delegated dominion within mortality",
+      "lane": "text",
+      "dependencies": [
+        "F02",
+        "F03",
+        "L01"
+      ],
+      "anchors": [
+        "Gen 1:26\u201328",
+        "Gen 5:1\u20133",
+        "Gen 9:6"
+      ]
+    },
+    {
+      "id": "V02",
+      "name": "Joseph regency and retained throne exception",
+      "lane": "text",
+      "dependencies": [
+        "V01",
+        "Q04"
+      ],
+      "anchors": [
+        "Gen 41:38\u201344",
+        "Gen 45:5\u20138",
+        "Gen 50:19\u201320"
+      ]
+    },
+    {
+      "id": "V03",
+      "name": "Covenant elohim formula and named human Moses",
+      "lane": "text",
+      "dependencies": [
+        "V01",
+        "P01",
+        "S04"
+      ],
+      "anchors": [
+        "Gen 17:7\u20138",
+        "Exod 4:16",
+        "Exod 6:7",
+        "Exod 7:1",
+        "Exod 29:45"
+      ]
+    },
+    {
+      "id": "V04",
+      "name": "Human appointed elohim, fault and death",
+      "lane": "reception",
+      "dependencies": [
+        "V03",
+        "S03",
+        "L05"
+      ],
+      "anchors": [
+        "Num 20:12\u201316,24",
+        "Deut 32:51",
+        "Deut 34:5,10",
+        "Hos 12:13"
+      ]
+    },
+    {
+      "id": "V05",
+      "name": "Judicial delegation and accountability",
+      "lane": "reception",
+      "dependencies": [
+        "V03",
+        "S03",
+        "V04"
+      ],
+      "anchors": [
+        "Exod 18:16\u201322",
+        "Deut 1:17",
+        "2 Chr 19:5\u201311"
+      ]
+    },
+    {
+      "id": "V06",
+      "name": "Davidic son, named Solomon, throne and later sin",
+      "lane": "reception",
+      "dependencies": [
+        "V02",
+        "P03",
+        "Q04"
+      ],
+      "anchors": [
+        "2 Sam 7:12\u201316",
+        "1 Chr 28:6\u20137",
+        "1 Chr 29:23",
+        "1 Kgs 11:4\u201311,43"
+      ]
+    },
+    {
+      "id": "V07",
+      "name": "Psalm 82 title, death judgment and Jesus quotation",
+      "lane": "text/candidate",
+      "dependencies": [
+        "V04",
+        "V05",
+        "V06"
+      ],
+      "anchors": [
+        "Ps 82:1\u20138",
+        "John 10:34\u201336"
+      ]
+    },
+    {
+      "id": "V08",
+      "name": "Adam dominion restored in Christ, source exception",
+      "lane": "reception",
+      "dependencies": [
+        "V01",
+        "V02",
+        "L04",
+        "V06"
+      ],
+      "anchors": [
+        "Ps 8:4\u20138",
+        "Heb 2:5\u201310",
+        "1 Cor 15:24\u201328"
+      ]
+    },
+    {
+      "id": "V09",
+      "name": "Shared royal authority is bounded delegation",
+      "lane": "bridge",
+      "dependencies": [
+        "V06",
+        "V08",
+        "P07"
+      ],
+      "anchors": [
+        "Rev 2:26\u201327",
+        "Rev 3:21",
+        "Rev 20:4\u20136"
+      ]
+    },
+    {
+      "id": "V10",
+      "name": "Divine title and commissioned status distinct from completed life",
+      "lane": "candidate",
+      "dependencies": [
+        "V04",
+        "V06",
+        "V07",
+        "V09",
+        "S09",
+        "Q09",
+        "H07"
+      ],
+      "anchors": [
+        "Gen 6:2\u20135",
+        "Jude 6\u20137",
+        "2 Pet 2:4",
+        "Ps 82:6\u20137"
+      ]
+    }
+  ],
+  "note": "Research dependency edges, not unconditional entailments; retains exact historical referents and historical completion scope."
+}
