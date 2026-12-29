@@ -1,0 +1,97 @@
+{
+  "id": "SCRIPTURE-SANCTUARY-CORRESPONDENCE-007",
+  "lean_sha256": "13314b2281a7fac586e63e2707f9cbe3bd36180851965eb4cbff3892c55182ad",
+  "hol_sha256": "c62c39fed95e6556a12a978ce3e12f67c26481bab167a21ba8fd9c2e16eeadfe",
+  "matched": [
+    {
+      "lean": "ScriptureLean.SanctuaryOrder.hebrew_tyre_nine",
+      "hol": "Sanctuary_Order.hebrew_tyre_nine"
+    },
+    {
+      "lean": "ScriptureLean.SanctuaryOrder.hebrew_tyre_all_in_breastpiece",
+      "hol": "Sanctuary_Order.hebrew_tyre_all_in_breastpiece"
+    },
+    {
+      "lean": "ScriptureLean.SanctuaryOrder.hebrew_missing_third_row",
+      "hol": "Sanctuary_Order.hebrew_missing_third_row"
+    },
+    {
+      "lean": "ScriptureLean.SanctuaryOrder.hebrew_order_not_same",
+      "hol": "Sanctuary_Order.hebrew_order_not_same"
+    },
+    {
+      "lean": "ScriptureLean.SanctuaryOrder.greek_twelve_same_order",
+      "hol": "Sanctuary_Order.greek_twelve_same_order"
+    },
+    {
+      "lean": "ScriptureLean.SanctuaryOrder.greek_metals_distinct",
+      "hol": "Sanctuary_Order.greek_metals_distinct"
+    },
+    {
+      "lean": "ScriptureLean.SanctuaryOrder.city_exact_lexeme_overlap",
+      "hol": "Sanctuary_Order.city_exact_lexeme_overlap"
+    },
+    {
+      "lean": "ScriptureLean.SanctuaryOrder.city_family_overlap",
+      "hol": "Sanctuary_Order.city_family_overlap"
+    },
+    {
+      "lean": "ScriptureLean.SanctuaryOrder.city_not_same_order",
+      "hol": "Sanctuary_Order.city_not_same_order"
+    },
+    {
+      "lean": "ScriptureLean.SanctuaryOrder.guard_duty_shared",
+      "hol": "Sanctuary_Order.guard_duty_shared"
+    },
+    {
+      "lean": "ScriptureLean.SanctuaryOrder.eden_levite_both_roots",
+      "hol": "Sanctuary_Order.eden_levite_both_roots"
+    },
+    {
+      "lean": "ScriptureLean.SanctuaryOrder.culpable_priest_messenger",
+      "hol": "Sanctuary_Order.culpable_priest_messenger"
+    },
+    {
+      "lean": "ScriptureLean.SanctuaryOrder.messenger_title_not_universal_completion",
+      "hol": "Sanctuary_Order.messenger_title_not_universal_completion"
+    },
+    {
+      "lean": "ScriptureLean.SanctuaryOrder.consecrated_office_can_lack_completion",
+      "hol": "Sanctuary_Order.consecrated_office_can_lack_completion"
+    },
+    {
+      "lean": "ScriptureLean.SanctuaryOrder.human_office_witness",
+      "hol": "Sanctuary_Order.human_office_witness"
+    },
+    {
+      "lean": "ScriptureLean.SanctuaryOrder.same_failed_office_pattern_not_identity",
+      "hol": "Sanctuary_Order.same_failed_office_pattern_not_identity"
+    },
+    {
+      "lean": "ScriptureLean.SanctuaryOrder.faithful_guardian_distinct_from_failed_messenger",
+      "hol": "Sanctuary_Order.faithful_guardian_distinct_from_failed_messenger"
+    },
+    {
+      "lean": "ScriptureLean.SanctuaryOrder.human_king_reading_in_both",
+      "hol": "Sanctuary_Order.human_king_reading_in_both"
+    },
+    {
+      "lean": "ScriptureLean.SanctuaryOrder.editions_not_identical_actor_relation",
+      "hol": "Sanctuary_Order.editions_not_identical_actor_relation"
+    },
+    {
+      "lean": "ScriptureLean.SanctuaryOrder.prior_blameless_not_immutable_completion",
+      "hol": "Sanctuary_Order.prior_blameless_not_immutable_completion"
+    },
+    {
+      "lean": "ScriptureLean.SanctuaryOrder.historical_angel_sin_excluded_if_completed",
+      "hol": "Sanctuary_Order.historical_angel_sin_excluded_if_completed"
+    },
+    {
+      "lean": "ScriptureLean.SanctuaryOrder.historical_angel_marriage_excluded_if_completed",
+      "hol": "Sanctuary_Order.historical_angel_marriage_excluded_if_completed"
+    }
+  ],
+  "certificate_sha256": "72278936fd5de24a5ccdeb70dad642d29f4b342aedc70d79970c2c88f3883fb2",
+  "scope": "Mapped source-list comparisons, guarded-role propositions, scene witnesses and general conditional theorems. No global equivalent semantics."
+}
