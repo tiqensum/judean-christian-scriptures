@@ -1,0 +1,182 @@
+/-! Scoped narrative and reception models, with explicit premises and countermodels.
+Tags anchor sources, not the truth of every semantic hypothesis. -/
+inductive Parcel where
+  | grave | canaan
+  deriving DecidableEq
+inductive TitleKind where
+  | purchase | promisedGrant
+  deriving DecidableEq
+def acquiredInLife : Parcel → TitleKind → Bool
+  | .grave, .purchase => true
+  | _, _ => false
+def promisedToAbraham : Parcel → Bool
+  | .grave => false
+  | .canaan => true
+-- grave false is not a claim that it falls outside Canaan: the parcel represents the specific burial purchase.
+structure InheritanceFrame where
+  grantPromised : Bool
+  purchaseCompleted : Bool
+  nationalPossession : Bool
+  personalReceipt : Bool
+  died : Bool
+  deriving DecidableEq
+def patriarch : InheritanceFrame := ⟨true,true,false,false,true⟩
+def laterNational : InheritanceFrame := ⟨true,true,true,false,true⟩
+def fullReceipt : InheritanceFrame := ⟨true,true,true,true,true⟩
+
+theorem burial_purchase_not_divine_land_grant : acquiredInLife .grave .purchase = true ∧ acquiredInLife .canaan .promisedGrant = false ∧ promisedToAbraham .canaan = true := by decide
+theorem actual_purchase_coexists_with_unreceived_promise : patriarch.purchaseCompleted = true ∧ patriarch.grantPromised = true ∧ patriarch.personalReceipt = false := by decide
+theorem death_before_full_personal_receipt : patriarch.died = true ∧ patriarch.personalReceipt = false ∧ patriarch.grantPromised = true := by decide
+theorem national_possession_not_identical_personal_receipt : laterNational.nationalPossession = true ∧ laterNational.personalReceipt = false ∧ fullReceipt.personalReceipt = true := by decide
+-- Conditional bridge: if future personal possession requires life and the recipient has died,
+-- restored life is required. The life requirement is an explicit model premise, not derived from Gen 23 alone.
+def futureParticipation (dead living receipt restored : Bool) : Prop :=
+  (receipt = true → living = true) ∧ (dead = true → living = true → restored = true)
+
+theorem future_personal_participation_requires_restored_life (d l r s : Bool) (h : futureParticipation d l r s) (hd : d = true) (hr : r = true) : s = true := h.2 hd (h.1 hr)
+inductive Buyer where | abraham | jacob deriving DecidableEq
+inductive Seller where | ephron | hamorSons deriving DecidableEq
+inductive Site where | machpelah | shechem deriving DecidableEq
+structure Transaction where
+  buyer : Buyer
+  seller : Seller
+  site : Site
+  deriving DecidableEq
+def genesis23 : Transaction := ⟨.abraham,.ephron,.machpelah⟩
+def genesis33 : Transaction := ⟨.jacob,.hamorSons,.shechem⟩
+def acts716 : Transaction := ⟨.abraham,.hamorSons,.shechem⟩
+
+theorem genesis_two_purchases_distinct : genesis23 ≠ genesis33 := by decide
+theorem acts716_not_identical_to_machpelah_transaction : acts716.site ≠ genesis23.site ∧ acts716.seller ≠ genesis23.seller := by decide
+theorem acts716_shechem_buyer_differs_from_genesis33 : acts716.site = genesis33.site ∧ acts716.seller = genesis33.seller ∧ acts716.buyer ≠ genesis33.buyer := by decide
+structure Mission where
+  willing : Bool
+  familyAssent : Bool
+  released : Bool
+  sonReturns : Bool
+  deriving DecidableEq
+def oathBoundary (m : Mission) : Prop :=
+  (m.willing = false → m.released = true) ∧ m.sonReturns = false
+def reportedFamilyBoundary (m : Mission) : Prop := m.familyAssent = false → m.released = true
+def consented : Mission := ⟨true,true,false,false⟩
+def refused : Mission := ⟨false,true,true,false⟩
+def familyRefused : Mission := ⟨true,false,true,false⟩
+def forbiddenReturn : Mission := ⟨false,true,true,true⟩
+
+theorem unwilling_woman_releases_servant (m : Mission) (h : oathBoundary m) (w : m.willing = false) : m.released = true := h.1 w
+theorem no_return_boundary_independent_of_release (m : Mission) (h : oathBoundary m) : m.sonReturns = false := h.2
+theorem released_does_not_make_return_permitted : ¬ oathBoundary forbiddenReturn := by simp [oathBoundary,forbiddenReturn]
+theorem oath_allows_distinct_response_outcomes : oathBoundary consented ∧ oathBoundary refused ∧ consented.willing ≠ refused.willing := by simp [oathBoundary,consented,refused]
+theorem family_refusal_reported_distinct_from_woman_refusal : reportedFamilyBoundary familyRefused ∧ familyRefused.willing = true ∧ familyRefused.released = true := by simp [reportedFamilyBoundary,familyRefused]
+theorem family_assent_not_logically_womans_assent : consented.familyAssent = refused.familyAssent ∧ consented.willing ≠ refused.willing := by decide
+structure Observation where
+  offeredDrink : Bool
+  wateredCamels : Bool
+  kinshipConfirmed : Bool
+  ownAnswer : Bool
+  deriving DecidableEq
+def requestedSign (o : Observation) : Prop := o.offeredDrink = true ∧ o.wateredCamels = true
+def observedService : Observation := ⟨true,true,false,false⟩
+def confirmedDeparture : Observation := ⟨true,true,true,true⟩
+
+theorem sign_and_further_verification_not_identical : requestedSign observedService ∧ requestedSign confirmedDeparture ∧ observedService.kinshipConfirmed ≠ confirmedDeparture.kinshipConfirmed := by simp [requestedSign,observedService,confirmedDeparture]
+theorem observed_hospitality_not_same_as_departure_answer : requestedSign observedService ∧ observedService.ownAnswer = false ∧ confirmedDeparture.ownAnswer = true := by simp [requestedSign,observedService,confirmedDeparture]
+inductive Descendant where | isaac | ishmael | keturahLine deriving DecidableEq
+def mainEstate : Descendant → Bool
+  | .isaac => true
+  | _ => false
+def biological (_ : Descendant) : Bool := true
+def giftsAttested : Descendant → Bool
+  | .keturahLine => true
+  | _ => false
+def burialParticipant : Descendant → Bool
+  | .isaac => true
+  | .ishmael => true
+  | .keturahLine => false
+def ishmaelPrinces : Nat := 12
+def promisedPrinces : Nat := 12
+structure DeathFormula where
+  expired : Bool
+  death : Bool
+  gathered : Bool
+  buriedLater : Bool
+  deriving DecidableEq
+def abrahamDeath : DeathFormula := ⟨true,true,true,true⟩
+def ishmaelDeath : DeathFormula := ⟨true,true,true,false⟩
+def jacobDeath : DeathFormula := ⟨true,true,true,true⟩
+-- buriedLater false = not attested here; no inference of no burial.
+
+theorem primary_estate_and_other_descendants_gifts_compatible : mainEstate .isaac = true ∧ giftsAttested .keturahLine = true ∧ mainEstate .keturahLine = false ∧ biological .keturahLine = true := by decide
+theorem both_sons_bury_abraham_despite_distinct_estate : burialParticipant .isaac = burialParticipant .ishmael ∧ mainEstate .isaac ≠ mainEstate .ishmael ∧ biological .ishmael = true := by decide
+theorem ishmael_twelve_princes_specific_fulfillment : ishmaelPrinces = promisedPrinces ∧ ishmaelPrinces = 12 := by decide
+theorem same_death_formula_for_abraham_and_ishmael : abrahamDeath.expired = ishmaelDeath.expired ∧ abrahamDeath.death = ishmaelDeath.death ∧ abrahamDeath.gathered = ishmaelDeath.gathered := by decide
+theorem gathering_not_equivalent_to_attested_burial : ishmaelDeath.gathered = true ∧ ishmaelDeath.buriedLater = false ∧ jacobDeath.gathered = true ∧ jacobDeath.buriedLater = true := by decide
+structure ElectionSequence where
+  oracleTime : Nat
+  birthTime : Nat
+  saleTime : Nat
+  blessingTime : Nat
+  covenantTime : Nat
+  deriving DecidableEq
+def ordered (s : ElectionSequence) : Prop :=
+  s.oracleTime < s.birthTime ∧ s.birthTime < s.saleTime ∧ s.saleTime < s.blessingTime ∧ s.blessingTime < s.covenantTime
+def sequence : ElectionSequence := ⟨0,1,2,3,4⟩
+inductive Twin where | jacob | esau deriving DecidableEq
+def firstborn : Twin → Bool
+  | .esau => true
+  | .jacob => false
+def rightAfterSale : Twin → Bool
+  | .jacob => true
+  | .esau => false
+def namedCovenant : Twin → Bool
+  | .jacob => true
+  | .esau => false
+def seirGrant : Twin → Bool
+  | .esau => true
+  | .jacob => false
+def kinship (_ : Twin) : Bool := true
+def corporateServiceOracle : Prop := True
+
+theorem prenatal_oracle_precedes_sale (s : ElectionSequence) (h : ordered s) : s.oracleTime < s.saleTime := Nat.lt_trans h.1 h.2.1
+theorem sale_precedes_blessing_and_covenant_renewal (s : ElectionSequence) (h : ordered s) : s.saleTime < s.blessingTime ∧ s.saleTime < s.covenantTime := ⟨h.2.2.1,Nat.lt_trans h.2.2.1 h.2.2.2⟩
+theorem narrative_order_consistent : ordered sequence := by decide
+theorem firstborn_not_same_as_right_after_sale : firstborn .esau = true ∧ rightAfterSale .esau = false ∧ firstborn .jacob = false ∧ rightAfterSale .jacob = true := by decide
+theorem esau_receives_seir_not_named_covenant : seirGrant .esau = true ∧ namedCovenant .esau = false ∧ kinship .esau = true := by decide
+structure ScopeFrame where
+  namedLine : Bool
+  corporateOracle : Bool
+  personalFinalReceipt : Bool
+  deriving DecidableEq
+def scopeA : ScopeFrame := ⟨false,true,true⟩
+def scopeB : ScopeFrame := ⟨false,true,false⟩
+-- Logical underdetermination only: neither valuation asserts Esau's personal destiny.
+structure EthicsFrame where
+  chosenLine : Bool
+  correctionCalledFor : Bool
+  absoluteImmunity : Bool
+  deriving DecidableEq
+def hoseaJacob : EthicsFrame := ⟨true,true,false⟩
+structure GraftingFrame where
+  naturalBranch : Bool
+  believes : Bool
+  stands : Bool
+  deriving DecidableEq
+def standingConstraint (b : GraftingFrame) : Prop := (b.stands = true → b.believes = true)
+def unbelievingNatural : GraftingFrame := ⟨true,false,false⟩
+def believingNatural : GraftingFrame := ⟨true,true,true⟩
+def believingOther : GraftingFrame := ⟨false,true,true⟩
+
+theorem corporate_oracle_not_complete_individual_destiny : scopeA.namedLine = scopeB.namedLine ∧ scopeA.corporateOracle = scopeB.corporateOracle ∧ scopeA.personalFinalReceipt ≠ scopeB.personalFinalReceipt := by decide
+theorem chosen_line_remains_accountable_in_hosea : hoseaJacob.chosenLine = true ∧ hoseaJacob.correctionCalledFor = true ∧ hoseaJacob.absoluteImmunity = false := by decide
+theorem natural_branch_not_sufficient_for_standing : standingConstraint unbelievingNatural ∧ unbelievingNatural.naturalBranch = true ∧ unbelievingNatural.stands = false := by simp [standingConstraint,unbelievingNatural]
+theorem natural_branch_not_required_for_standing : standingConstraint believingOther ∧ believingOther.naturalBranch = false ∧ believingOther.stands = true := by simp [standingConstraint,believingOther]
+theorem same_ancestry_distinct_faith_standing : unbelievingNatural.naturalBranch = believingNatural.naturalBranch ∧ unbelievingNatural.stands ≠ believingNatural.stands := by decide
+structure BirthrightLoss where
+  soughtBlessing : Bool
+  receivedBlessing : Bool
+  repentanceForAnotherMatter : Bool
+  deriving DecidableEq
+def lossA : BirthrightLoss := ⟨true,false,true⟩
+def lossB : BirthrightLoss := ⟨true,false,false⟩
+
+theorem lost_blessing_not_global_impossibility_of_repentance : lossA.soughtBlessing = lossB.soughtBlessing ∧ lossA.receivedBlessing = lossB.receivedBlessing ∧ lossA.repentanceForAnotherMatter ≠ lossB.repentanceForAnotherMatter := by decide

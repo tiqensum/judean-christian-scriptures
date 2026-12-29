@@ -1,0 +1,984 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "verse": "Gen.23.1",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01cVd",
+        "012xb",
+        "01yF8",
+        "01aHR",
+        "018sC",
+        "01ure",
+        "01RJK",
+        "01uCp",
+        "01iNC",
+        "019jD",
+        "01DTS",
+        "01LQV"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "5d2bd6ffc542bb9967754d89ccba203afba9f43eeca6bb812dc8b7b4d5aec083",
+      "candidate": "The life of Sarah was one hundred and twenty-seven years; these were the years of Sarah's life.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Hebrew repeats years; preserve the total.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.23.2",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01fA6",
+        "017Rw",
+        "01XN3",
+        "01PHo",
+        "01RKm",
+        "01PbU",
+        "01rD6",
+        "01dL6",
+        "01ZyC",
+        "01pxD",
+        "01NTM",
+        "01BVM",
+        "011Fv"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "28c2489dbfacf968d48b3bb6dd4073190bf9c0d33a6afdd60656c93bb79a0c97",
+      "candidate": "Sarah died in Kiriath-arba, that is Hebron, in the land of Canaan. Abraham came to mourn for Sarah and to weep for her.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Death and mourning narrated; no inference of her postmortem condition from silence.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.23.3",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01G37",
+        "01GtA",
+        "016Lg",
+        "01m6w",
+        "01ioA",
+        "01BVU",
+        "011vd",
+        "01FE1",
+        "01FQw",
+        "017J8"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "786b1117ea1c3300d18ad2a6879d816058e1394ab298420f826e7198d1d467d1",
+      "candidate": "Abraham rose from before his dead and spoke to the sons of Heth, saying,",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Dead refers to Sarah's remains; narrative transition.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.23.4",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01qCk",
+        "01Y7B",
+        "01pJg",
+        "01ePU",
+        "01QRm",
+        "01sjY",
+        "01LFe",
+        "01HZs",
+        "01MMZ",
+        "01iuh",
+        "011TP",
+        "01Muu"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "74c8d7328466ac2f38be9693d74205f67b735e85967c0bbad70f6ee7e2bd24e4",
+      "candidate": "I am a resident alien and a sojourner among you. Give me a burial possession among you, so that I may bury my dead out of my sight.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Ger and toshav distinguish status from land promise; achuzzah limited to a grave. Compare Lev 25:23; Heb 11:9,13; Acts 7:5.",
+        "alternatives": [
+          "I am a stranger and a resident among you"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.23.5",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01JXG",
+        "01V7e",
+        "01zEv",
+        "01Az9",
+        "01KsP",
+        "0157u",
+        "01XUn"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "6df8100f6f28ed1cd4d4df9dfa8ca308080290f440a736b144124e03c56ef061",
+      "candidate": "The sons of Heth answered Abraham, saying to him,",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Speaker identified.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.23.6",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01mnU",
+        "013uB",
+        "01bE2",
+        "01kyK",
+        "01AcS",
+        "01Ui1",
+        "01qzt",
+        "011Yv",
+        "01unw",
+        "01xed",
+        "01Ld9",
+        "01mVS",
+        "01LHh",
+        "01vvz",
+        "01h7f",
+        "01ai6",
+        "01PHM",
+        "01Loh",
+        "01jbt",
+        "01whp"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "978b66947ee845926c1692f05c3545749cdcff665d94167bb861c200069dcc62",
+      "candidate": "Hear us, my lord. You are a prince of God among us. Bury your dead in the choicest of our graves; none of us will withhold his grave from you for burying your dead.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Nesi Elohim may idiomatically be mighty prince; Swete king from God. Human address, not divine ontology.",
+        "alternatives": [
+          "a mighty prince"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.23.7",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01DeS",
+        "01TDX",
+        "01kew",
+        "014a7",
+        "01Vw1",
+        "01AbP",
+        "01XC7"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "8f76fb8c4ebcedf62411cf269095d76bdebb6a5d3582b430dd14e927f105b1a9",
+      "candidate": "Abraham rose and bowed to the people of the land, the sons of Heth.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Civil courtesy, not worship of a deity merely from the verb.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.23.8",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01kSM",
+        "017Wp",
+        "01i1E",
+        "01Aby",
+        "01dEB",
+        "01fQk",
+        "01bgn",
+        "01TM2",
+        "01k7d",
+        "01WXj",
+        "01Dkb",
+        "01JBA",
+        "01ZFp",
+        "01jzs",
+        "01SJc",
+        "01drC",
+        "01UiC"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "ce7d0f0521cb715c13d3f6cd135cb9b342d1716b1dc45a7dfdf15b6b0b71421f",
+      "candidate": "He spoke with them, saying, “If it is your wish that I bury my dead out of my sight, hear me and intercede for me with Ephron son of Zohar.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Nephesh here wish/disposition; compare life/person usage elsewhere.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.23.9",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01qKv",
+        "01CuC",
+        "01CZ7",
+        "01vXD",
+        "01Ph4",
+        "01YV4",
+        "01XUH",
+        "011ZZ",
+        "01QGw",
+        "01phZ",
+        "01ytA",
+        "01dor",
+        "01kRt",
+        "01p5S",
+        "016AX",
+        "01rCA",
+        "01st4"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "f5dfdff676c3f807a75228794c87323b4632bff2b38da6c9fcd464a03c498303",
+      "candidate": "Let him give me the cave of Machpelah that belongs to him, which is at the end of his field. For the full price in silver let him give it to me among you as a burial possession.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Requested acquisition is specific and compensated.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.23.10",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01xDN",
+        "01uhF",
+        "01Feh",
+        "01Uiv",
+        "01qY1",
+        "01Eh1",
+        "01TcL",
+        "0157W",
+        "018WE",
+        "01sZh",
+        "01hW6",
+        "01Fjn",
+        "01NMJ",
+        "01KgD",
+        "01o41",
+        "01Q19",
+        "01M82",
+        "01FQt"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "bb7fd497cecbaef3c9933d281ee2e5d7e798e7f993e049081544af04edf8417c",
+      "candidate": "Ephron was sitting among the sons of Heth. Ephron the Hittite answered Abraham in the hearing of the sons of Heth, of all who entered the gate of his city, saying,",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Public transaction witnesses.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.23.11",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "016U3",
+        "0177g",
+        "01Njc",
+        "01vvs",
+        "01kh1",
+        "01HfB",
+        "011Hv",
+        "01y4b",
+        "01ULW",
+        "01GUN",
+        "01yfp",
+        "01szn",
+        "01334",
+        "01Qde",
+        "01K62",
+        "01dBK",
+        "01J89",
+        "01iLi"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "823bc71a01acc386587a87743dc44bde13a42b96f0cb3fc44faa59783d07aaa5",
+      "candidate": "No, my lord, hear me. I give you the field, and the cave that is in it I give you; before the eyes of the sons of my people I give it to you. Bury your dead.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Offer in speech, distinct from eventual paid transfer.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.23.12",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01tFm",
+        "01kxU",
+        "01Wsw",
+        "01BjS",
+        "01Xcv"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "0db7fcf33c88cac8858076064fd8548445dcbed54a85d2f93b9df0e22d7f9a21",
+      "candidate": "Abraham bowed before the people of the land.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Civil action repeated.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.23.13",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01PRu",
+        "01mZG",
+        "01BVn",
+        "01FZr",
+        "01upQ",
+        "01VzQ",
+        "01Ym9",
+        "01xhV",
+        "01rLw",
+        "01tc3",
+        "01Asj",
+        "01ZFJ",
+        "01G2v",
+        "01pGd",
+        "01S8b",
+        "01QfR",
+        "01a9L",
+        "0187i",
+        "01HbV",
+        "018Ef",
+        "01Jx8"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "81835a22bc583517baa54fabbc1ad8f0f3b3d256127f575b570c6f2c31d56da4",
+      "candidate": "He spoke to Ephron in the hearing of the people of the land, saying, “But if only you would hear me! I give the silver for the field; take it from me, and I will bury my dead there.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Difficult initial conditional; preserve insistence on payment.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.23.14",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01BdY",
+        "01Wgk",
+        "017KL",
+        "01uD3",
+        "01Chs",
+        "01yyk"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "b88a610b063cf0c0f93393e7f61138fe1d09a771050f273e4ce0151699fa797e",
+      "candidate": "Ephron answered Abraham, saying to him,",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Speaker identified.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.23.15",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01hcZ",
+        "01dNA",
+        "01RpE",
+        "01q3b",
+        "01PeM",
+        "01RXz",
+        "01aju",
+        "019mk",
+        "01dWz",
+        "01hpc",
+        "0165B",
+        "0159k",
+        "01G4x",
+        "01D9r"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "5eaacd7cc42fa96489d8ad9b86cf8b5f0f9be9cdeda1e94230ddc2e572960450",
+      "candidate": "My lord, hear me. Land worth four hundred shekels of silver—what is that between me and you? Bury your dead.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Shekel is a weight, not modern currency; rhetorical question.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.23.16",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01Fn5",
+        "01u2c",
+        "01aLU",
+        "01zxD",
+        "01qCS",
+        "01Rt6",
+        "01fKp",
+        "01Zcg",
+        "01ySA",
+        "01qsK",
+        "01dUR",
+        "01Xge",
+        "01cxE",
+        "01NhT",
+        "018rt",
+        "01FSn",
+        "01ABP",
+        "0175p",
+        "01Zaf",
+        "01PSe"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "7b0578b9dff30bfde0c093b452a18996a7c53f6ca6638ff3e995b36231fce8fe",
+      "candidate": "Abraham listened to Ephron, and Abraham weighed out to Ephron the silver of which he had spoken in the hearing of the sons of Heth, four hundred shekels of silver current with the merchant.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Payment attested, not interpreted as a divine grant of all Canaan.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.23.17",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01xN1",
+        "01Xkg",
+        "01vQX",
+        "01Vn9",
+        "01GiN",
+        "01c4u",
+        "01ukD",
+        "01Cqq",
+        "01GM2",
+        "01Nac",
+        "017qo",
+        "01htN",
+        "019N7",
+        "01vNp",
+        "01vJK",
+        "01ZQ4",
+        "01Aoa",
+        "01g1p",
+        "01xBa",
+        "01av2"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "bed69b2e3415461efcb0437415709afd0485b34cac63bfb86fed4417616a8f58",
+      "candidate": "So Ephron's field in Machpelah, which was facing Mamre—the field, the cave that was in it, and all the trees in the field within its entire boundary around it—was established",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Qum legal confirmation continues into verse 18.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.23.18",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01cwV",
+        "01TAc",
+        "01WW6",
+        "01hnS",
+        "01w1B",
+        "01gSp",
+        "01HpS",
+        "011h7",
+        "01yT7"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "9c0b621ae1510f582203c02bc931c1988d05dbd9af310ddf416cf7a716d5005a",
+      "candidate": "as Abraham's purchase before the eyes of the sons of Heth, among all who entered the gate of his city.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Miqnah explicit purchased possession and public confirmation.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.23.19",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01YRx",
+        "01FHT",
+        "01dPE",
+        "01XrC",
+        "01uiX",
+        "0125p",
+        "01HVF",
+        "01m2K",
+        "0167o",
+        "01njm",
+        "01b7Q",
+        "01SVW",
+        "01ZYw",
+        "019yq",
+        "01dWR",
+        "01hto",
+        "01d9Z",
+        "01G9m"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "54c1f6bdf36f4ea62e45afc81f10af8a9e6e081830403b25a5bcd1ef5238ba21",
+      "candidate": "After this Abraham buried Sarah his wife in the cave of the field of Machpelah facing Mamre, that is Hebron, in the land of Canaan.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Machpelah not Shechem; distinguish Gen 33:19 and Acts 7:16.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.23.20",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01io6",
+        "01xWm",
+        "01dsU",
+        "01bYp",
+        "015Qo",
+        "01Ayf",
+        "01XSV",
+        "01tA7",
+        "018UE",
+        "01vD9",
+        "01c2q"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "0481517e0afd5b2448813d1855d3ec8e50ab5d01681cb9f95f6495d7f286d140",
+      "candidate": "The field and the cave that was in it were established for Abraham as a burial possession from the sons of Heth.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Actual limited title vs promised inheritance; no assertion that Abraham owned all the land.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    }
+  ]
+}

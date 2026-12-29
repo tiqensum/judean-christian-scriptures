@@ -23,5 +23,5 @@ class TestSharedSeedbed(unittest.TestCase):
         self.assertIn('my life',d['Gen.12.13'])
     def test_release_stays_blocked(self):
         records=jcs.validate()
-        self.assertEqual(len(records),572)
-        self.assertEqual(len(jcs.release_errors(records)),572)
+        self.assertEqual(len(records),693)
+        self.assertEqual(len(jcs.release_errors(records)),693)

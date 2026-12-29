@@ -1,0 +1,133 @@
+datatype parcel = Grave | Canaan
+datatype title_kind = Purchase | PromisedGrant
+fun acquiredInLife :: "parcel => title_kind => bool" where
+ "acquiredInLife Grave Purchase = True" | "acquiredInLife Grave PromisedGrant = False" |
+ "acquiredInLife Canaan Purchase = False" | "acquiredInLife Canaan PromisedGrant = False"
+fun promisedToAbraham :: "parcel => bool" where "promisedToAbraham Grave = False" | "promisedToAbraham Canaan = True"
+record inheritance_frame =
+  grantPromised :: bool
+  purchaseCompleted :: bool
+  nationalPossession :: bool
+  personalReceipt :: bool
+  died :: bool
+definition patriarch :: inheritance_frame where "patriarch = (|grantPromised=True,purchaseCompleted=True,nationalPossession=False,personalReceipt=False,died=True|)"
+definition laterNational :: inheritance_frame where "laterNational = patriarch(|nationalPossession := True|)"
+definition fullReceipt :: inheritance_frame where "fullReceipt = laterNational(|personalReceipt := True|)"
+lemma burial_purchase_not_divine_land_grant: "acquiredInLife Grave Purchase & ~ acquiredInLife Canaan PromisedGrant & promisedToAbraham Canaan" by simp
+lemma actual_purchase_coexists_with_unreceived_promise: "purchaseCompleted patriarch & grantPromised patriarch & ~ personalReceipt patriarch" by (simp add: patriarch_def)
+lemma death_before_full_personal_receipt: "died patriarch & ~ personalReceipt patriarch & grantPromised patriarch" by (simp add: patriarch_def)
+lemma national_possession_not_identical_personal_receipt: "nationalPossession laterNational & ~ personalReceipt laterNational & personalReceipt fullReceipt" by (simp add: patriarch_def laterNational_def fullReceipt_def)
+definition futureParticipation :: "bool => bool => bool => bool => bool" where
+ "futureParticipation dead living receipt restored = ((receipt --> living) & (dead --> living --> restored))"
+lemma future_personal_participation_requires_restored_life: "futureParticipation d l r s ==> d ==> r ==> s" by (simp add: futureParticipation_def)
+datatype buyer = Abraham | Jacob
+datatype seller = Ephron | HamorSons
+datatype site = Machpelah | Shechem
+record transaction =
+  txBuyer :: buyer
+  txSeller :: seller
+  txSite :: site
+definition genesis23 :: transaction where "genesis23 = (|txBuyer=Abraham,txSeller=Ephron,txSite=Machpelah|)"
+definition genesis33 :: transaction where "genesis33 = (|txBuyer=Jacob,txSeller=HamorSons,txSite=Shechem|)"
+definition acts716 :: transaction where "acts716 = (|txBuyer=Abraham,txSeller=HamorSons,txSite=Shechem|)"
+lemma genesis_two_purchases_distinct: "genesis23 ~= genesis33" by (simp add: genesis23_def genesis33_def)
+lemma acts716_not_identical_to_machpelah_transaction: "txSite acts716 ~= txSite genesis23 & txSeller acts716 ~= txSeller genesis23" by (simp add: acts716_def genesis23_def)
+lemma acts716_shechem_buyer_differs_from_genesis33: "txSite acts716 = txSite genesis33 & txSeller acts716 = txSeller genesis33 & txBuyer acts716 ~= txBuyer genesis33" by (simp add: acts716_def genesis33_def)
+record mission =
+  willing :: bool
+  familyAssent :: bool
+  released :: bool
+  sonReturns :: bool
+definition oathBoundary :: "mission => bool" where "oathBoundary m = ((~ willing m --> released m) & ~ sonReturns m)"
+definition reportedFamilyBoundary :: "mission => bool" where "reportedFamilyBoundary m = (~ familyAssent m --> released m)"
+definition consented :: mission where "consented = (|willing=True,familyAssent=True,released=False,sonReturns=False|)"
+definition refused :: mission where "refused = (|willing=False,familyAssent=True,released=True,sonReturns=False|)"
+definition familyRefused :: mission where "familyRefused = (|willing=True,familyAssent=False,released=True,sonReturns=False|)"
+definition forbiddenReturn :: mission where "forbiddenReturn = refused(|sonReturns := True|)"
+lemma unwilling_woman_releases_servant: "oathBoundary m ==> ~ willing m ==> released m" by (simp add: oathBoundary_def)
+lemma no_return_boundary_independent_of_release: "oathBoundary m ==> ~ sonReturns m" by (simp add: oathBoundary_def)
+lemma released_does_not_make_return_permitted: "~ oathBoundary forbiddenReturn" by (simp add: oathBoundary_def forbiddenReturn_def refused_def)
+lemma oath_allows_distinct_response_outcomes: "oathBoundary consented & oathBoundary refused & willing consented ~= willing refused" by (simp add: oathBoundary_def consented_def refused_def)
+lemma family_refusal_reported_distinct_from_woman_refusal: "reportedFamilyBoundary familyRefused & willing familyRefused & released familyRefused" by (simp add: reportedFamilyBoundary_def familyRefused_def)
+lemma family_assent_not_logically_womans_assent: "familyAssent consented = familyAssent refused & willing consented ~= willing refused" by (simp add: consented_def refused_def)
+record observation =
+  offeredDrink :: bool
+  wateredCamels :: bool
+  kinshipConfirmed :: bool
+  ownAnswer :: bool
+definition requestedSign :: "observation => bool" where "requestedSign o = (offeredDrink o & wateredCamels o)"
+definition observedService :: observation where "observedService = (|offeredDrink=True,wateredCamels=True,kinshipConfirmed=False,ownAnswer=False|)"
+definition confirmedDeparture :: observation where "confirmedDeparture = (|offeredDrink=True,wateredCamels=True,kinshipConfirmed=True,ownAnswer=True|)"
+lemma sign_and_further_verification_not_identical: "requestedSign observedService & requestedSign confirmedDeparture & kinshipConfirmed observedService ~= kinshipConfirmed confirmedDeparture" by (simp add: requestedSign_def observedService_def confirmedDeparture_def)
+lemma observed_hospitality_not_same_as_departure_answer: "requestedSign observedService & ~ ownAnswer observedService & ownAnswer confirmedDeparture" by (simp add: requestedSign_def observedService_def confirmedDeparture_def)
+datatype descendant = Isaac | Ishmael | KeturahLine
+fun mainEstate :: "descendant => bool" where "mainEstate Isaac = True" | "mainEstate Ishmael = False" | "mainEstate KeturahLine = False"
+definition biological :: "descendant => bool" where "biological x = True"
+fun giftsAttested :: "descendant => bool" where "giftsAttested KeturahLine = True" | "giftsAttested Isaac = False" | "giftsAttested Ishmael = False"
+fun burialParticipant :: "descendant => bool" where "burialParticipant Isaac = True" | "burialParticipant Ishmael = True" | "burialParticipant KeturahLine = False"
+definition ishmaelPrinces :: nat where "ishmaelPrinces = 12"
+definition promisedPrinces :: nat where "promisedPrinces = 12"
+record death_formula =
+  expired :: bool
+  death :: bool
+  gathered :: bool
+  buriedLater :: bool
+definition abrahamDeath :: death_formula where "abrahamDeath = (|expired=True,death=True,gathered=True,buriedLater=True|)"
+definition ishmaelDeath :: death_formula where "ishmaelDeath = abrahamDeath(|buriedLater := False|)"
+definition jacobDeath :: death_formula where "jacobDeath = abrahamDeath"
+lemma primary_estate_and_other_descendants_gifts_compatible: "mainEstate Isaac & giftsAttested KeturahLine & ~ mainEstate KeturahLine & biological KeturahLine" by (simp add: biological_def)
+lemma both_sons_bury_abraham_despite_distinct_estate: "burialParticipant Isaac = burialParticipant Ishmael & mainEstate Isaac ~= mainEstate Ishmael & biological Ishmael" by (simp add: biological_def)
+lemma ishmael_twelve_princes_specific_fulfillment: "ishmaelPrinces = promisedPrinces & ishmaelPrinces = 12" by (simp add: ishmaelPrinces_def promisedPrinces_def)
+lemma same_death_formula_for_abraham_and_ishmael: "expired abrahamDeath = expired ishmaelDeath & death abrahamDeath = death ishmaelDeath & gathered abrahamDeath = gathered ishmaelDeath" by (simp add: abrahamDeath_def ishmaelDeath_def)
+lemma gathering_not_equivalent_to_attested_burial: "gathered ishmaelDeath & ~ buriedLater ishmaelDeath & gathered jacobDeath & buriedLater jacobDeath" by (simp add: abrahamDeath_def ishmaelDeath_def jacobDeath_def)
+record election_sequence =
+  oracleTime :: nat
+  birthTime :: nat
+  saleTime :: nat
+  blessingTime :: nat
+  covenantTime :: nat
+definition ordered :: "election_sequence => bool" where "ordered s = (oracleTime s < birthTime s & birthTime s < saleTime s & saleTime s < blessingTime s & blessingTime s < covenantTime s)"
+definition successionSequence :: election_sequence where "successionSequence = (|oracleTime=0,birthTime=1,saleTime=2,blessingTime=3,covenantTime=4|)"
+datatype twin = JacobTwin | EsauTwin
+fun firstborn :: "twin => bool" where "firstborn EsauTwin = True" | "firstborn JacobTwin = False"
+fun rightAfterSale :: "twin => bool" where "rightAfterSale JacobTwin = True" | "rightAfterSale EsauTwin = False"
+fun namedCovenant :: "twin => bool" where "namedCovenant JacobTwin = True" | "namedCovenant EsauTwin = False"
+fun seirGrant :: "twin => bool" where "seirGrant JacobTwin = False" | "seirGrant EsauTwin = True"
+definition kinship :: "twin => bool" where "kinship t = True"
+definition corporateServiceOracle :: bool where "corporateServiceOracle = True"
+lemma prenatal_oracle_precedes_sale: "ordered s ==> oracleTime s < saleTime s" by (auto simp add: ordered_def intro: less_trans)
+lemma sale_precedes_blessing_and_covenant_renewal: "ordered s ==> saleTime s < blessingTime s & saleTime s < covenantTime s" by (auto simp add: ordered_def intro: less_trans)
+lemma narrative_order_consistent: "ordered successionSequence" by (simp add: ordered_def successionSequence_def)
+lemma firstborn_not_same_as_right_after_sale: "firstborn EsauTwin & ~ rightAfterSale EsauTwin & ~ firstborn JacobTwin & rightAfterSale JacobTwin" by simp
+lemma esau_receives_seir_not_named_covenant: "seirGrant EsauTwin & ~ namedCovenant EsauTwin & kinship EsauTwin" by (simp add: kinship_def)
+record scope_frame =
+  namedLine :: bool
+  corporateOracle :: bool
+  personalFinalReceipt :: bool
+definition scopeA :: scope_frame where "scopeA = (|namedLine=False,corporateOracle=True,personalFinalReceipt=True|)"
+definition scopeB :: scope_frame where "scopeB = scopeA(|personalFinalReceipt := False|)"
+record ethics_frame =
+  chosenLine :: bool
+  correctionCalledFor :: bool
+  absoluteImmunity :: bool
+definition hoseaJacob :: ethics_frame where "hoseaJacob = (|chosenLine=True,correctionCalledFor=True,absoluteImmunity=False|)"
+record grafting_frame =
+  naturalBranch :: bool
+  believes :: bool
+  stands :: bool
+definition standingConstraint :: "grafting_frame => bool" where "standingConstraint b = (stands b --> believes b)"
+definition unbelievingNatural :: grafting_frame where "unbelievingNatural = (|naturalBranch=True,believes=False,stands=False|)"
+definition believingNatural :: grafting_frame where "believingNatural = (|naturalBranch=True,believes=True,stands=True|)"
+definition believingOther :: grafting_frame where "believingOther = (|naturalBranch=False,believes=True,stands=True|)"
+lemma corporate_oracle_not_complete_individual_destiny: "namedLine scopeA = namedLine scopeB & corporateOracle scopeA = corporateOracle scopeB & personalFinalReceipt scopeA ~= personalFinalReceipt scopeB" by (simp add: scopeA_def scopeB_def)
+lemma chosen_line_remains_accountable_in_hosea: "chosenLine hoseaJacob & correctionCalledFor hoseaJacob & ~ absoluteImmunity hoseaJacob" by (simp add: hoseaJacob_def)
+lemma natural_branch_not_sufficient_for_standing: "standingConstraint unbelievingNatural & naturalBranch unbelievingNatural & ~ stands unbelievingNatural" by (simp add: standingConstraint_def unbelievingNatural_def)
+lemma natural_branch_not_required_for_standing: "standingConstraint believingOther & ~ naturalBranch believingOther & stands believingOther" by (simp add: standingConstraint_def believingOther_def)
+lemma same_ancestry_distinct_faith_standing: "naturalBranch unbelievingNatural = naturalBranch believingNatural & stands unbelievingNatural ~= stands believingNatural" by (simp add: unbelievingNatural_def believingNatural_def)
+record birthright_loss =
+  soughtBlessing :: bool
+  receivedBlessing :: bool
+  repentanceForAnotherMatter :: bool
+definition lossA :: birthright_loss where "lossA = (|soughtBlessing=True,receivedBlessing=False,repentanceForAnotherMatter=True|)"
+definition lossB :: birthright_loss where "lossB = lossA(|repentanceForAnotherMatter := False|)"
+lemma lost_blessing_not_global_impossibility_of_repentance: "soughtBlessing lossA = soughtBlessing lossB & receivedBlessing lossA = receivedBlessing lossB & repentanceForAnotherMatter lossA ~= repentanceForAnotherMatter lossB" by (simp add: lossA_def lossB_def)

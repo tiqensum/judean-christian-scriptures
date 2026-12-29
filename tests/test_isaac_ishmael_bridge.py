@@ -21,4 +21,4 @@ class TestIsaacIshmaelBridge(unittest.TestCase):
         self.assertIn('I have blessed him',d['Gen.17.20'])
         self.assertIn('with Isaac',d['Gen.17.21'])
         self.assertIn('Ishmael his son were circumcised',d['Gen.17.26'])
-        self.assertEqual(len(jcs.release_errors(jcs.validate())),572)
+        self.assertEqual(len(jcs.release_errors(jcs.validate())),693)

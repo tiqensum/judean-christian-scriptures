@@ -1,0 +1,3282 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "verse": "Gen.24.1",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01ArC",
+        "01L4t",
+        "01tBV",
+        "01sP7",
+        "01HaF",
+        "01r1k",
+        "01S4c",
+        "01nw6",
+        "01sz1"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "c81aa24f1697694f2a79a6975491846a1199aeee8966a001aa2f423a9c63f5fb",
+      "candidate": "Abraham was old, advanced in days, and YHWH had blessed Abraham in everything.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "General blessing does not equate to completed possession.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.24.2",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01dYv",
+        "01geX",
+        "01CP6",
+        "01zkp",
+        "01w5g",
+        "01xko",
+        "01Xb8",
+        "01vEK",
+        "01BUo",
+        "01Tkw",
+        "01mH6",
+        "012dU",
+        "01Xtc",
+        "01GjZ",
+        "01zYY"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "383a0956f53a5dc8258d56c1182ee8e5f8d169a008120230372efa68cefb5b9e",
+      "candidate": "Abraham said to his servant, the elder of his household who governed all that he had, “Please put your hand under my thigh.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Oath gesture; servant not named here. Do not insert Eliezer.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.24.3",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01D36",
+        "012Ri",
+        "01HWE",
+        "01TXG",
+        "01z6T",
+        "01CnF",
+        "01yqC",
+        "01RVq",
+        "01SUy",
+        "01Z4u",
+        "01zem",
+        "01ULr",
+        "01RgZ",
+        "01JuZ",
+        "01Cxh",
+        "01sBP",
+        "01CNj"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "21cf7b4109d75cb8a11da3a26cb455ed8cce13c588374f29f23ba67e62354cec",
+      "candidate": "I will make you swear by YHWH, God of the heavens and God of the earth, that you will not take a wife for my son from the daughters of the Canaanites among whom I dwell.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Specific Abrahamic household instruction; not a universal racial rule.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.24.4",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01X8a",
+        "01N8o",
+        "01x8G",
+        "01PWT",
+        "01RGg",
+        "01PN9",
+        "01QQH",
+        "01Nk6",
+        "01bqe",
+        "01Lo7"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "f1ac16b6b4267156e4236c20f4a0890f1787bcef1b454613cb22f8342ad1745e",
+      "candidate": "Rather, you shall go to my land and my kindred and take a wife for my son Isaac.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Moladeth can mean birthplace/kindred; compare 24:38.",
+        "alternatives": [
+          "the land of my birth"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.24.5",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01XkF",
+        "01fzP",
+        "01Se7",
+        "01xP3",
+        "01Hqs",
+        "01WCC",
+        "01MNb",
+        "01BW3",
+        "01fHF",
+        "01RME",
+        "019JG",
+        "01Gt3",
+        "01H48",
+        "011jx",
+        "01AkN",
+        "0144o",
+        "01FRQ",
+        "01vJw",
+        "01HX9",
+        "01SHe",
+        "01HRn"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "84c51bc7c188d48a3c979dafd62d21c3eefdac83644066eb33bbb8fb01371f31",
+      "candidate": "The servant said to him, “Perhaps the woman will not be willing to follow me to this land. Must I take your son back to the land from which you went out?”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Willingness explicitly queried; no automatic compliance assumed.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.24.6",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01pmD",
+        "013Kj",
+        "01YyV",
+        "012m6",
+        "01AHo",
+        "01PYm",
+        "01CnX",
+        "01zv9",
+        "01UjU",
+        "01XMJ"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "96d5aeeb17a502936d163db0200b8e8f01de1abaf8dacf18f562bef5ff8cf140",
+      "candidate": "Abraham said to him, “Guard yourself against taking my son back there.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Prohibition distinct from proposed marriage's contingency.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.24.7",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "014cS",
+        "01Pez",
+        "01Tmw",
+        "01B17",
+        "01m7v",
+        "01mbr",
+        "01d8A",
+        "01LDp",
+        "01EbD",
+        "01vmr",
+        "01gPA",
+        "01yrj",
+        "01rW3",
+        "017nu",
+        "01GmY",
+        "01V5Z",
+        "01Rks",
+        "01PFv",
+        "01YrJ",
+        "01a9C",
+        "01y3g",
+        "01N47",
+        "01jS9",
+        "018nc",
+        "01kG8",
+        "01tqG",
+        "019Yc",
+        "01DCA",
+        "01znP"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "2b537bae0a77ce242bd011420058ee0a52a8a9c297930facd9100ac8844a8089",
+      "candidate": "YHWH, God of the heavens, who took me from my father's house and from the land of my kindred, who spoke to me and swore to me, saying, ‘To your offspring I will give this land’—he will send his messenger before you, and you shall take a wife for my son from there.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Promise grounds mission; Swete adds God of earth. Reported Abrahamic confidence.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.24.8",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01tys",
+        "01w77",
+        "019HF",
+        "01b78",
+        "01eSY",
+        "01Q54",
+        "01eVt",
+        "017yH",
+        "01th9",
+        "016p7",
+        "01DuL",
+        "0169b",
+        "01P68",
+        "01bdj",
+        "01GT8"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "99afe626e7e55cbc96960704f4901c60091febd737dfeea4959ee28d68981898",
+      "candidate": "If the woman is not willing to follow you, you will be cleared of this oath of mine. Only do not take my son back there.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Explicit refusal condition; distinct independent land boundary.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.24.9",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01f7H",
+        "01o5p",
+        "01Cxf",
+        "012gP",
+        "011iN",
+        "01vsF",
+        "01KFH",
+        "018ey",
+        "01m3Q",
+        "018Fp",
+        "01QVD",
+        "013Yr",
+        "014rB"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "6d11972e286de64dca5ff0f7368b1f223bb8e6018ddf7f30cc6aef5f751eec7d",
+      "candidate": "The servant put his hand under the thigh of Abraham his lord and swore to him concerning this matter.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Narrated oath.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.24.10",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "017j5",
+        "01vMk",
+        "01yXY",
+        "01TFT",
+        "019n8",
+        "015kG",
+        "01XLv",
+        "01SPD",
+        "011jw",
+        "01j1A",
+        "01k9b",
+        "01xFg",
+        "01TPh",
+        "01PzZ",
+        "01wVu",
+        "01Y2m",
+        "01vpr",
+        "01SwR",
+        "01DQF"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "dfb4ac6589560bbd0d2ae6e48e28e7ebbd382068f8dbcf5bd091aa8eaaa43c7f",
+      "candidate": "The servant took ten camels from his lord's camels and went, with all kinds of his lord's goods in his hand. He rose and went to Aram-Naharaim, to the city of Nahor.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Place name retained; no precise modern identification imposed.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.24.11",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01m8G",
+        "01iFH",
+        "01UVR",
+        "01hK6",
+        "01P5i",
+        "01Zuk",
+        "01Xpa",
+        "01F6v",
+        "01jek",
+        "01NjL",
+        "01QhZ",
+        "018Y2"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "610056cf0d8bba1531a622e4a79530f4b7330a3cedee8f149f1c766e5b649fe9",
+      "candidate": "He made the camels kneel outside the city by the well of water at evening time, the time when women who draw water go out.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Narrative detail.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.24.12",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01wSY",
+        "01sGn",
+        "01EVR",
+        "01xHF",
+        "01E6X",
+        "01CmY",
+        "01zBD",
+        "01H4G",
+        "01gFy",
+        "01111",
+        "01Tu3",
+        "01otC",
+        "01YDM",
+        "01ru7"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "d8dc7b44e272383b2d5c73438a4d4d363db17275e43b0c486c73114383330fba",
+      "candidate": "He said, “YHWH, God of my lord Abraham, please bring it about before me today, and show kindness to my lord Abraham.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Haqreh causative of happen/meet; chesed kindness.",
+        "alternatives": [
+          "grant me success today"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.24.13",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01rHU",
+        "01t3d",
+        "01k6B",
+        "0172o",
+        "01eAa",
+        "01RTe",
+        "013Ca",
+        "01zDb",
+        "01qQV",
+        "01V8A",
+        "018Z7",
+        "01UPz"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "6602b0c25c91348ae396999952062a1ac969a8b4a96ef0a7d8a35170fca6796f",
+      "candidate": "Look, I am standing by the spring of water, and the daughters of the men of the city are coming out to draw water.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Spring and well terminology retained.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.24.14",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01x31",
+        "015NB",
+        "01pyv",
+        "01tbn",
+        "01eu1",
+        "018af",
+        "01Bpw",
+        "013Hw",
+        "01mhm",
+        "01W2d",
+        "013Mv",
+        "01aJE",
+        "01HVc",
+        "01zeo",
+        "01Enp",
+        "01kf1",
+        "01ZPC",
+        "01qxU",
+        "01Pgi",
+        "01MkP",
+        "015hP",
+        "01zD4",
+        "01KEB",
+        "01cZY",
+        "0122d"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "7483313fe9ec57a93b2cd27087c7efa98cbc136f728f67dd182feb082b5a1d17",
+      "candidate": "Let it be that the young woman to whom I say, ‘Please tip your jar so I may drink,’ and who says, ‘Drink, and I will also water your camels’—her you have appointed for your servant Isaac. By her I shall know that you have shown kindness to my lord.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Specific requested sign with observable generous conduct, not a universal decision rule or proof of coercion.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.24.15",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01CRW",
+        "01wv6",
+        "01GZn",
+        "01Jwq",
+        "01wkd",
+        "01eKd",
+        "01goP",
+        "012Lj",
+        "01H2i",
+        "01iMH",
+        "01SHu",
+        "01xJc",
+        "01zu3",
+        "01srN",
+        "01cPD",
+        "01rfv",
+        "01HSf",
+        "01dMJ",
+        "01Q3W",
+        "019nC"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "35664e92ff47e9d37c6765410799deca6528e4d7741ca4deb76682e17041dcdf",
+      "candidate": "Before he had finished speaking, look, Rebekah came out, who had been born to Bethuel son of Milcah, the wife of Nahor, Abraham's brother, with her jar on her shoulder.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Sequence and kinship.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.24.16",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01Es7",
+        "01WgU",
+        "01y3p",
+        "01Um9",
+        "01r8S",
+        "01XS1",
+        "01HHu",
+        "0134B",
+        "01tQL",
+        "01qz3",
+        "01PBZ",
+        "01JhC",
+        "0157q"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "58600e431eb53f746d8dbd55a070990e81ba87c8044ecaccf8b876bc4cf75484",
+      "candidate": "The young woman was very beautiful in appearance, a virgin whom no man had known. She went down to the spring, filled her jar, and came up.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Bethulah and explanatory clause; 24:43 uses almah, which does not independently imply the same explanatory clause everywhere.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.24.17",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01tgx",
+        "01b5Z",
+        "01gH8",
+        "01ktM",
+        "01tnx",
+        "01Eje",
+        "014XJ",
+        "01Zod",
+        "01HWG"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "d78c15bf69669020373218142cc320a8fa8d74b943d0c7e530c43b3f319a2121",
+      "candidate": "The servant ran to meet her and said, “Please let me sip a little water from your jar.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Request as in prayer.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.24.18",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01Kq8",
+        "01HEQ",
+        "01Zrg",
+        "01Jb7",
+        "01gGi",
+        "01ETT",
+        "01uax",
+        "01gN6",
+        "01Jyu"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "b53b77ce64e2ab49d3e36325cd228e3d2a58c391a2bccc7840abe8096cc05683",
+      "candidate": "She said, “Drink, my lord.” She hurried and lowered her jar onto her hand and gave him a drink.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Observed response.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.24.19",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01RyA",
+        "01UFq",
+        "01LyZ",
+        "01E3h",
+        "0163g",
+        "01ST5",
+        "01tJf",
+        "018fM",
+        "01QTt",
+        "012C1"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "b65f1f40c1bfbf0441862569fa2b9856e1e763316078378efd9035baba95f267",
+      "candidate": "When she finished giving him a drink, she said, “I will draw water for your camels also, until they finish drinking.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Voluntary additional service.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.24.20",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01o84",
+        "01f8Y",
+        "01Nun",
+        "019u1",
+        "01xHm",
+        "01otK",
+        "01syA",
+        "01dfy",
+        "01Wm4",
+        "01g9f",
+        "01f8Q",
+        "01fFA",
+        "012XW"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "9a8c35bd97a4e0dd410100aaa27c705576390a4f52e9bd751c9bab9783da0565",
+      "candidate": "She hurried and emptied her jar into the trough, ran again to the well to draw water, and drew for all his camels.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Actual conduct follows speech.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.24.21",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01QWt",
+        "01Qzv",
+        "01buk",
+        "01qeo",
+        "01ZHC",
+        "01fDd",
+        "01318",
+        "01jLb",
+        "01nNQ",
+        "01BXH"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "013ae8939f8a8a558eeac73d8938b4ca79a8ed3a1fc3788790e4b67de65fb6f7",
+      "candidate": "The man watched her in silence, to know whether YHWH had made his journey successful or not.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Rare participle mishta'eh may be wondering/gazing; inquiry after observed sign, not automatic inference.",
+        "alternatives": [
+          "stood astonished at her"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.24.22",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01ZqU",
+        "01nj3",
+        "01FvS",
+        "01xim",
+        "01akA",
+        "01gKu",
+        "01TzQ",
+        "011UE",
+        "01kxv",
+        "01UMS",
+        "017xb",
+        "01sKH",
+        "01tFA",
+        "01Mpf",
+        "01Ceq",
+        "014dQ",
+        "01GWt",
+        "01NBj"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "ad1acc5eebf2aea42b25eae9fb44d7100a70e675cde97862699234bb70e713a7",
+      "candidate": "When the camels had finished drinking, the man took a gold ring weighing a half-shekel and two bracelets for her hands weighing ten shekels of gold.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Beka weight, ten collective; 24:47 reports placement after inquiry. Preserve sequence without harmonizing.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.24.23",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01rsf",
+        "01z6Y",
+        "01ySf",
+        "01j6t",
+        "01LMf",
+        "01siY",
+        "01c4n",
+        "01emA",
+        "01WwD",
+        "01Tfb",
+        "0158Y",
+        "011kr",
+        "01yuD"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "a25698de6cca00f2a064309a5c490c70a3e9726f5c9c2e346fd28d0f012cbf2f",
+      "candidate": "He said, “Whose daughter are you? Please tell me. Is there room in your father's house for us to spend the night?”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Further verification of identity and hospitality.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.24.24",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01yRp",
+        "01qob",
+        "01DQR",
+        "01gtv",
+        "01nHJ",
+        "018D6",
+        "01LCy",
+        "01KvZ",
+        "0136n",
+        "015Yk"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "86485a647a00c94d111a7bcfd9df2d5efb7790140c7dbd57fdcebbdd5d539995",
+      "candidate": "She said to him, “I am the daughter of Bethuel, the son of Milcah whom she bore to Nahor.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Identification reported.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.24.25",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "016As",
+        "01egP",
+        "01NbF",
+        "01krR",
+        "01Mee",
+        "01VBQ",
+        "01yb7",
+        "01qX2",
+        "01ePf",
+        "01yfj",
+        "01YM9"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "2f57e8f97c7b7b284c6dfe9df3ae7b22f455e33bbad9074f095da4a1c1ec9ce6",
+      "candidate": "She said to him, “We have both straw and much fodder, and room to spend the night.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Hospitality offered.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.24.26",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01R56",
+        "01wHB",
+        "01qAN",
+        "01KVq"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "df2dfed34c39872207955a65014021c4d291b3361c5c630170922639b74a6d73",
+      "candidate": "The man bowed his head and bowed down to YHWH.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Worship addressee explicit.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.24.27",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01S4L",
+        "01rwC",
+        "01MHW",
+        "016Qv",
+        "01pjb",
+        "01Jy1",
+        "01eQ5",
+        "01jEY",
+        "01ew3",
+        "01y2D",
+        "01T4z",
+        "01Q7m",
+        "01E1U",
+        "01kbD",
+        "018qD",
+        "01Zxt",
+        "01uHA",
+        "012kF",
+        "01mSY",
+        "012Fo"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "e00c8a67cdaeda12c8cf48c3abdd23b3b12bab74ee01435abf34ce4b1bdf14e9",
+      "candidate": "He said, “Blessed be YHWH, God of my lord Abraham, who has not abandoned his kindness and faithfulness toward my lord. As for me, YHWH led me on the way to the house of my lord's brothers.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Chesed and emeth; thanksgiving attributed to servant.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.24.28",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01ac8",
+        "0152Z",
+        "01UX4",
+        "01EnX",
+        "01NXR",
+        "0125M",
+        "01YtX"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "85321e462ab59af0135472c706834f0a1e108c99bcbffd8debafc8f93c006b16",
+      "candidate": "The young woman ran and told her mother's household about these things.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Mother's household specified.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.24.29",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01DG3",
+        "01cWY",
+        "01yj6",
+        "01hqz",
+        "01x8M",
+        "01Vk7",
+        "01JRg",
+        "01CgK",
+        "01G3o",
+        "015n7",
+        "01fm1"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "7f7022d4634177bdaf3b0b86d9aefc2afd4a3a4766e264ad737565e234828146",
+      "candidate": "Rebekah had a brother whose name was Laban. Laban ran outside to the man at the spring.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Narrative sequence.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.24.30",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01Vwa",
+        "01FK5",
+        "01ZFM",
+        "018dM",
+        "01rPP",
+        "01d5t",
+        "01eig",
+        "01yZT",
+        "01jXo",
+        "01e9S",
+        "01Gak",
+        "01BhZ",
+        "01D7r",
+        "01QUi",
+        "01Zjd",
+        "016hx",
+        "013oP",
+        "01ZFG",
+        "01AVy",
+        "01isj",
+        "01fLM",
+        "01Pwu",
+        "01oJA",
+        "01RZU",
+        "01APK",
+        "016iD",
+        "013AW",
+        "01WiP"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "cb414b6a6cf8be9ceda2115af5895eb190c2e9ed230ea50ba559d38283cd9a6f",
+      "candidate": "When he saw the ring and the bracelets on his sister's hands, and heard the words of Rebekah his sister, saying, ‘Thus the man spoke to me,’ he came to the man; look, he was standing by the camels at the spring.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Reported observations; no unexpressed motive assigned.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.24.31",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01RPe",
+        "011Rt",
+        "017PY",
+        "01gp2",
+        "01kRK",
+        "01z8t",
+        "01DXo",
+        "01kTz",
+        "01zyZ",
+        "018Ge",
+        "01uzy",
+        "017TQ"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "004c2984482a7df9bc943c580c78cea2d028d12366db42ca0bc69f645ef7979a",
+      "candidate": "He said, “Come in, blessed of YHWH. Why do you stand outside, when I have prepared the house and a place for the camels?”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Hospitality speech.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.24.32",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01gzf",
+        "01xP8",
+        "01d3M",
+        "01wz6",
+        "01BnH",
+        "01Sc6",
+        "01Qvj",
+        "01e1v",
+        "01yKb",
+        "01wjA",
+        "01CZm",
+        "01RaU",
+        "01wXH",
+        "01ixz",
+        "019hY",
+        "01Lhc"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "b310ec789fdc3dfbfe07d40443d24dd080f0e7b47392d41979f7ccca77727124",
+      "candidate": "The man entered the house; the camels were unloaded, and straw and fodder were given to the camels, and water to wash his feet and the feet of the men with him.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Subject of unloading/giving not explicit; passive English avoids overassigning.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.24.33",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01vCf",
+        "01bU3",
+        "01JaA",
+        "011ae",
+        "01ubD",
+        "01kzF",
+        "01aBg",
+        "01R3u",
+        "01KmF",
+        "01gPB",
+        "01GJ8",
+        "01gum"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "c0d0c572df1518a6e2330afe0daa072eeb265980ca1288f76fafb490f492c38a",
+      "candidate": "Food was set before him to eat, but he said, “I will not eat until I have spoken my words.” He said, “Speak.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Kethiv/qere of set before; task priority.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.24.34",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "019V4",
+        "01WkP",
+        "016SH",
+        "01iNA"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "7712c6678b1d9fb4955e36ae604489654c773862a1f5198d005281e8de2c4fab",
+      "candidate": "He said, “I am Abraham's servant.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "No proper name supplied.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.24.35",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01zke",
+        "01KMi",
+        "011aB",
+        "01xtz",
+        "01ZPR",
+        "01eLB",
+        "018iz",
+        "01hdN",
+        "01YSj",
+        "01x1r",
+        "01uoq",
+        "01Fee",
+        "01WAp",
+        "01YL7",
+        "01fvw",
+        "01tJb"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "7a3034394d3783e4a7826c3466d0b4ad8334767530ea56ba91fcbc14a8e0f893",
+      "candidate": "YHWH has blessed my lord greatly, and he has become great. He has given him sheep and cattle, silver and gold, male and female servants, camels and donkeys.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Reported wealth distinct from national inheritance.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.24.36",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01qHY",
+        "01kgH",
+        "01fN2",
+        "01Tmv",
+        "014gc",
+        "01ay9",
+        "01RHm",
+        "01EWb",
+        "01R77",
+        "01rin",
+        "01kCJ",
+        "01b5f",
+        "011nK",
+        "01UFD"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "f760a06c9d62386795cd3bc402aea14f6eb5fe0b558ef25f80daedd2c3caabc5",
+      "candidate": "Sarah my lord's wife bore my lord a son after her old age, and he has given him all that he has.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Servant's reported succession; compare 25:5–6 qualifications.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.24.37",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01atM",
+        "01uGu",
+        "01dRu",
+        "01QWF",
+        "012qL",
+        "01MLC",
+        "01pwa",
+        "01VCM",
+        "01wd2",
+        "01w5p",
+        "01ggE",
+        "01iH4",
+        "016kT"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "3b5fc335544c64c7f8b2031ef34e4f167333d020bccc93626019d38e6785601d",
+      "candidate": "My lord made me swear, saying, ‘You shall not take a wife for my son from the daughters of the Canaanites in whose land I dwell.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Retelling of oath.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.24.38",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01qxT",
+        "015Zi",
+        "01j2Z",
+        "01si1",
+        "015mE",
+        "01NUe",
+        "01YnH",
+        "01mvF",
+        "01gWv",
+        "01Pco",
+        "01bxG"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "3dc5ef33873eef153694cd7b0a822bc92a90fa2abed060129a040b403e8d8ea5",
+      "candidate": "Rather, you shall go to my father's house and my family and take a wife for my son.’",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Kinship explicit in retelling.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.24.39",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "019Ks",
+        "01jNp",
+        "01Cs2",
+        "01QCd",
+        "01ipi",
+        "01p7W",
+        "01Rpq",
+        "01NFY"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "7b94fb97b593a2da7363aeebcf4514272c6e43baf9aa3049778e6c5134e5bec7",
+      "candidate": "I said to my lord, ‘Perhaps the woman will not follow me.’",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Retains contingency.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.24.40",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01hGE",
+        "013dF",
+        "01ACo",
+        "01zvW",
+        "01UPx",
+        "0124M",
+        "01bRo",
+        "01V6f",
+        "01RjS",
+        "019dt",
+        "01V52",
+        "013Tm",
+        "01JSL",
+        "01qWL",
+        "01DWU",
+        "01d1L",
+        "01e96"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "98291e158c5e874d97f489463aaf4e17901bd9d8391860b3ebab7a8a3620833a",
+      "candidate": "He said to me, ‘YHWH, before whom I have walked, will send his messenger with you and make your way successful, and you shall take a wife for my son from my family and from my father's house.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Retelling differs from 24:7 in wording; preserve.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.24.41",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01Ci6",
+        "01ixh",
+        "0122x",
+        "01ogz",
+        "01z7X",
+        "01MjR",
+        "01Tk7",
+        "01ZGJ",
+        "01apP",
+        "01dPF",
+        "01nAe",
+        "016WC",
+        "01Q3p",
+        "01dRx"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "284d78520639d7c582b55b265c11979e3285b8854ad69ac7d963bf3eb5f7122d",
+      "candidate": "Then you will be cleared of my oath when you come to my family; if they do not give her to you, you will be cleared of my oath.’",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Alah oath/curse; family refusal in retelling alongside woman's refusal in 24:8.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.24.42",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "016GF",
+        "01ZWf",
+        "01dZw",
+        "01Xd5",
+        "01Whs",
+        "01CUw",
+        "01vVC",
+        "01L9j",
+        "012gb",
+        "01GFh",
+        "01X7A",
+        "01YA6",
+        "01rtE",
+        "01T58",
+        "01XAY",
+        "01TZ6",
+        "01ohW",
+        "01UQ9"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "864e752bb0b63fe8506f151757e20f2ab739dcf93a4c25116f7428dc49186c00",
+      "candidate": "Today I came to the spring and said, ‘YHWH, God of my lord Abraham, if you are indeed making successful the journey on which I am going,",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Conditional retelling.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.24.43",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01ywh",
+        "01By2",
+        "012R1",
+        "01sSY",
+        "01eEK",
+        "01Yuc",
+        "01nhh",
+        "01Z5T",
+        "01qvz",
+        "01uU8",
+        "01L9Z",
+        "01Dv8",
+        "01FjK",
+        "01WrB",
+        "01Q3V",
+        "01zt3",
+        "01Tmz"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "5db9b3695d5daeb044c3b535e8112dc2b6e7fd59843aa61c30848c73bda469f3",
+      "candidate": "look, I am standing by the spring of water. Let the young woman who comes out to draw water, to whom I say, “Please give me a little water from your jar to drink,”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Almah here refers to Rebekah; no universal lexical equivalence with bethulah.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.24.44",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01fYG",
+        "01UXL",
+        "01orU",
+        "01X89",
+        "01KD4",
+        "01yLC",
+        "018jE",
+        "015Lc",
+        "01ppu",
+        "01S27",
+        "01ADR",
+        "01zFe",
+        "01WSq",
+        "01wBi",
+        "01FVU"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "ee83264e08cfd77f20c63c59a2a6b709659929f10f9340aca50bca99b051c83a",
+      "candidate": "and who says to me, “Drink, and I will draw for your camels also”—let her be the woman YHWH has appointed for my lord's son.’",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Retelling of request.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.24.45",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01WCj",
+        "01Rdm",
+        "01dVT",
+        "01zkS",
+        "01G57",
+        "01gHw",
+        "01gCw",
+        "01gTK",
+        "0135b",
+        "01HND",
+        "01TcE",
+        "01LkG",
+        "01xf6",
+        "016cM",
+        "01CWb",
+        "01DAv",
+        "01CSF",
+        "01PJu",
+        "016EF"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "4c7f99af6bde1847e40cdfd913fcce5a490d7b5229c5dead29b9dd9b42e22501",
+      "candidate": "Before I finished speaking in my heart, look, Rebekah came out with her jar on her shoulder. She went down to the spring and drew water, and I said to her, ‘Please give me a drink.’",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Speaking in heart explicitly stated in retelling.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.24.46",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01ght",
+        "01oxR",
+        "01aNV",
+        "01uoi",
+        "01ZxN",
+        "01bFj",
+        "01DVM",
+        "018FT",
+        "017kB",
+        "01S3j",
+        "01GQs",
+        "017QS",
+        "016GA"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "64bda4fcc48a0d644179fd1b8e63a9a53c19f62aabdb7fd07904a8a528790ece",
+      "candidate": "She hurried and lowered her jar from her shoulder and said, ‘Drink, and I will give your camels a drink also.’ I drank, and she gave the camels a drink also.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Observed actions retold.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.24.47",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01xy2",
+        "01Tpm",
+        "01mRw",
+        "019gE",
+        "01ZcM",
+        "01snj",
+        "015m9",
+        "01wK9",
+        "01iQj",
+        "0114x",
+        "01v37",
+        "014jJ",
+        "01fGp",
+        "01zrt",
+        "01Epq",
+        "017Ry",
+        "01wFC",
+        "01HBS",
+        "01sf2",
+        "019dX",
+        "01N7N",
+        "01gKc"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "2a427b7575372355e33c022f2f2f65ef713c5670142e0a7f9092d40482285cc3",
+      "candidate": "I asked her, ‘Whose daughter are you?’ She said, ‘The daughter of Bethuel, the son of Nahor whom Milcah bore to him.’ I put the ring on her nose and the bracelets on her hands.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Nose here explicit. 24:22 took ring earlier; no forced contradiction about placement.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.24.48",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01vJ4",
+        "01LTG",
+        "01iWP",
+        "01L1p",
+        "01b2b",
+        "017zY",
+        "01wcC",
+        "01U2K",
+        "01oxn",
+        "01gDj",
+        "01AUo",
+        "019Ye",
+        "01kJo",
+        "01rtp",
+        "01xVb",
+        "01qqs",
+        "01Kcb",
+        "01VGc",
+        "01aTW"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "a4a0024e61182ffd8f85e9258772828341baaf10cc4c992375408920c73c90f3",
+      "candidate": "I bowed my head and bowed down to YHWH, and blessed YHWH, God of my lord Abraham, who had led me on a faithful way to take the daughter of my lord's brother for his son.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Emeth true/faithful; daughter in extended kinship relation.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.24.49",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01is8",
+        "013ZA",
+        "01aWZ",
+        "018CG",
+        "013aP",
+        "01j7r",
+        "01MkY",
+        "01hnM",
+        "01zWi",
+        "01FDw",
+        "01vPq",
+        "01v7k",
+        "01tyX",
+        "01J26",
+        "01o8v",
+        "01Lae",
+        "01ZKD",
+        "01JMK",
+        "01tNx",
+        "01BWE"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "dcef07308e2468d2fdaa013ae5a2370996e30e95c1deafae9491a493b70e2f4a",
+      "candidate": "Now, if you will show kindness and faithfulness to my lord, tell me; and if not, tell me, so that I may turn to the right or to the left.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Explicit alternative response; not an assertion that refusal occurred.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.24.50",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01ZXU",
+        "01ap1",
+        "01pu2",
+        "01uYm",
+        "01LPR",
+        "01B9g",
+        "01ELn",
+        "019mo",
+        "01xiQ",
+        "01AzY",
+        "01pRM",
+        "01gvr",
+        "01es7",
+        "01k9R"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "24268df0b8e223de2cf05a9580ac29715c45b800be36ee20c7790c409106b4a4",
+      "candidate": "Laban and Bethuel answered, saying, “The matter has come from YHWH; we cannot speak to you bad or good.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Reported family recognition and idiom; not an independent command superseding 24:8.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.24.51",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01HmZ",
+        "01dQE",
+        "01EzE",
+        "01Qxp",
+        "01xRK",
+        "016mk",
+        "01kf6",
+        "01CLp",
+        "017ZV",
+        "01skE",
+        "01DHK",
+        "01LmD"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "1b4b036e0cee035ac0b6857182a6d0ce0d576a8f92c65cbacd77c5bf0d32f9ca",
+      "candidate": "Look, Rebekah is before you. Take her and go, and let her become the wife of your lord's son, as YHWH has spoken.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Family assent; her direct answer follows 24:58.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.24.52",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01T9L",
+        "01QVr",
+        "01ZMf",
+        "01a5C",
+        "01cK2",
+        "01FHD",
+        "01BcP",
+        "01cFA",
+        "019Bv",
+        "01ktn"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "7a436cc8ce0cb7b62c3995403e0ba75140c4324bd98f4b2e92611a14310fc4d6",
+      "candidate": "When Abraham's servant heard their words, he bowed to the ground before YHWH.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Thanksgiving.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.24.53",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01AWZ",
+        "01wYq",
+        "01F4E",
+        "01wMa",
+        "01M16",
+        "01uKB",
+        "014cr",
+        "011Ro",
+        "01a1a",
+        "017rf",
+        "0111j",
+        "01evk",
+        "01bGa"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "fe79ad95f922f5f2cae1a8c7b673e514286e516447cfb17c7b0c8e146ba14d67",
+      "candidate": "The servant brought out articles of silver, articles of gold, and garments, and gave them to Rebekah; he also gave precious things to her brother and to her mother.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Gifts as narrated; not equated with purchase of a person.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.24.54",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "0138u",
+        "01XYz",
+        "01aaD",
+        "01zLt",
+        "01yNH",
+        "01MrT",
+        "01gkr",
+        "013BK",
+        "01Rzg",
+        "01Tho",
+        "01aV8",
+        "016XG"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "32ad18642119cbd892b4202375f3e3db399640c9d65039146492893da4f411c6",
+      "candidate": "He and the men with him ate, drank, and spent the night. They rose in the morning, and he said, “Send me away to my lord.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Departure requested.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.24.55",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01gQc",
+        "01YoM",
+        "01jQn",
+        "015jv",
+        "01Xs5",
+        "01GPZ",
+        "01PVy",
+        "01HwJ",
+        "01nRk",
+        "01UmV",
+        "01PHe"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "e0390a17fd575c4acda6131f6b22e6c6623a2262e5baaafa7eb977151e62df86",
+      "candidate": "Her brother and mother said, “Let the young woman remain with us some days, or ten; afterward she may go.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Yamim o asor difficult; compare Swete about ten days.",
+        "alternatives": [
+          "a few days, at least ten"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.24.56",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01nv5",
+        "014NA",
+        "01iaF",
+        "01tCw",
+        "01miU",
+        "01NyE",
+        "01KyB",
+        "01vG4",
+        "01Ns5",
+        "01nEy",
+        "011j4"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "f99942f666770316a8c11ba76e5feb288ac8c5499dafcb66d47b58ca861d3c7b",
+      "candidate": "He said to them, “Do not delay me, since YHWH has made my journey successful. Send me away, so I may go to my lord.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Dispute over departure timing.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.24.57",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01xWY",
+        "01d6q",
+        "01DwY",
+        "01k8D",
+        "01uXu",
+        "013vW"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "6a5acbaef681d3cc0e5ab09ac38e51929d6ba5cf690dba05c32a3ade647a03a3",
+      "candidate": "They said, “Let us call the young woman and ask her own mouth.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Direct inquiry after family assent.",
+        "alternatives": [
+          "ask her herself"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.24.58",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "016UE",
+        "01KoW",
+        "01Upi",
+        "01SLS",
+        "015nj",
+        "01UuS",
+        "01aYa",
+        "01yCU",
+        "01HwX",
+        "01Lda"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "e17e1ba38733a21f4fb61cad6222a9c856bd8f63d5dad24311c5ea302a4aafdf",
+      "candidate": "They called Rebekah and said to her, “Will you go with this man?” She said, “I will go.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Direct affirmative response to departure; do not generalize into a comprehensive modern account of consent or metaphysical free will.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.24.59",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "015iw",
+        "01A1N",
+        "01Upk",
+        "011QC",
+        "01uTF",
+        "01sj2",
+        "01Cya",
+        "01Lsr",
+        "01xMt",
+        "01xzT",
+        "01G9z"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "10207f6bc6dea22c7ca81781627cb3a1dc0c4b86ebae99efd902c07120dfeac1",
+      "candidate": "They sent away Rebekah their sister and her nurse, and Abraham's servant and his men.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Narrated party.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.24.60",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01M9j",
+        "01mDn",
+        "01GEL",
+        "01MW7",
+        "01T65",
+        "01EzH",
+        "01u8d",
+        "01jiv",
+        "01jP8",
+        "01QQx",
+        "01MZC",
+        "01TjS",
+        "01aLy",
+        "01av1",
+        "01GHs"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "bbad03ce689dc74b2d4b56dd15fc700870ff41eac2ce7f9802499b984cc547bd",
+      "candidate": "They blessed Rebekah and said to her, “Our sister, become thousands of ten thousands, and may your offspring possess the gate of those who hate them.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Echo of 22:17, spoken blessing not separate divine oath.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.24.61",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01Y8d",
+        "01bn6",
+        "01En5",
+        "01AfW",
+        "01UL8",
+        "01qni",
+        "01pdR",
+        "011MW",
+        "01C96",
+        "01zcK",
+        "01Zir",
+        "01L6T",
+        "01m8E",
+        "012bM"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "5ed4ea5b1ab70e61a8c6c5e0c4c529a22a1dea53eb85b9ed14943304b8fc9ef0",
+      "candidate": "Rebekah and her young women rose, rode on the camels, and followed the man. The servant took Rebekah and went.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Actual departure follows her answer.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.24.62",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01H2r",
+        "01fya",
+        "01zuE",
+        "01cYr",
+        "01vyC",
+        "011Qy",
+        "01mev",
+        "01veC",
+        "01eid",
+        "01gkQ"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "ce9cd12a669b01cb4be403528d6c2bd4bfdc903bd99805f24ea53fc1ab4481e6",
+      "candidate": "Isaac had come from the direction of Beer-lahai-roi, and he was dwelling in the land of the Negev.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Difficult doubled bo form; place associated with Hagar (16:14); 25:11 Isaac dwells there.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.24.63",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01rMj",
+        "01Qme",
+        "01KFR",
+        "01bf6",
+        "01kBj",
+        "01zZ2",
+        "01oKC",
+        "016uo",
+        "01PCg",
+        "01Gd9",
+        "0125K",
+        "012bQ"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "25679bd73d5960db7a7836fc0c0978008f4780a4f847358ca4c30fec13c5dc17",
+      "candidate": "Isaac went out to meditate in the field toward evening; he lifted his eyes and saw, and look, camels were coming.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Lasuach rare and uncertain; Swete converse/meditate.",
+        "alternatives": [
+          "to walk in the field"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.24.64",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01jVz",
+        "019Rn",
+        "01KbM",
+        "01i8D",
+        "01EYu",
+        "01CvC",
+        "01tb1",
+        "015ZR",
+        "01Rir",
+        "01gdi"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "2336ee02c17a7e754ba71753bc8dcb29fdfdd78318424aa5eff05518b37dfcf0",
+      "candidate": "Rebekah lifted her eyes and saw Isaac, and she alighted from the camel.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Literally fell from; context suggests dismounting.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.24.65",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01DFa",
+        "01MxK",
+        "01fex",
+        "0113D",
+        "01Zvs",
+        "01hfY",
+        "013sw",
+        "018Ew",
+        "01Mwj",
+        "018g1",
+        "01Lk1",
+        "01Uwg",
+        "015dD",
+        "01eHM",
+        "01w49",
+        "01acX"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "a21183897658e3ab17aaf957e29f7b81b6f2b69d4ac1689e89d4533c841a9849",
+      "candidate": "She said to the servant, “Who is that man walking in the field to meet us?” The servant said, “He is my lord.” She took the veil and covered herself.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Rebekah's question and response.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.24.66",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01Xwc",
+        "01D7S",
+        "01BLU",
+        "01o6z",
+        "013aw",
+        "013YR",
+        "01Swj",
+        "012zp"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "a0f8df645617f918741852b1f0b920f3656d8deb84aa2e5af3e11e88164c8f0f",
+      "candidate": "The servant recounted to Isaac all the things he had done.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Report distinct from divine speech.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.24.67",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01x4M",
+        "01f2j",
+        "01ESw",
+        "01uNE",
+        "01czx",
+        "01gNf",
+        "015gm",
+        "01sA2",
+        "01nQw",
+        "01KS7",
+        "01vk1",
+        "01azB",
+        "01wZA",
+        "01WhD",
+        "01AwF",
+        "018k8"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "ea3c553436c1588bc51586d31ebf01110d2743e8b27c9a5993ef0c8edab6e795",
+      "candidate": "Isaac brought her into the tent of Sarah his mother; he took Rebekah, she became his wife, and he loved her. Isaac was comforted after his mother.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "MT construction of tent/Sarah difficult; Swete describes entry into mother's house. Comfort after loss.",
+        "alternatives": [
+          "after his mother's death"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    }
+  ]
+}

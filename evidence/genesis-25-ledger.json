@@ -1,0 +1,1612 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "verse": "Gen.25.1",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01SpG",
+        "01S8F",
+        "01msz",
+        "01bTw",
+        "01QiX",
+        "01Xuu"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "cac915d7e2cd4c3097136819e8fa73e5ca19e04fd11055cdec5d9670b7750b16",
+      "candidate": "Abraham again took a wife, and her name was Keturah.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Narrative order not sufficient to date every event; 1 Chr 1:32 calls Keturah concubine.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.25.2",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01KTQ",
+        "01r46",
+        "013dV",
+        "01Rjs",
+        "01A9E",
+        "01AnP",
+        "01Qsw",
+        "01CF2",
+        "018VA",
+        "01Yfd",
+        "01Ngi",
+        "01Ksy",
+        "01cKK",
+        "01Dnr"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "e9df4d3fe234a866bf962807de7bc69068699fea0c9204bba2eb61a63b18407f",
+      "candidate": "She bore him Zimran, Jokshan, Medan, Midian, Ishbak, and Shuah.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Additional biological offspring; no named covenant line inferred.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.25.3",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01CPM",
+        "01uYg",
+        "016yA",
+        "014tC",
+        "01LkV",
+        "01cmM",
+        "01AKe",
+        "015V1",
+        "01rXz",
+        "015XE",
+        "01VhT",
+        "01aN4"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "ba804b4a453dea164841dfe575faa1932cebe80f0e72a56091cfe0ed52b00dd5",
+      "candidate": "Jokshan fathered Sheba and Dedan; the sons of Dedan were Asshurim, Letushim, and Leummim.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Names/peoples retained.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.25.4",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01Sax",
+        "01yVm",
+        "01bhd",
+        "01jJJ",
+        "01tDj",
+        "01eVj",
+        "01yuP",
+        "01yVg",
+        "018uc",
+        "01Tx7",
+        "01Nf9"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "dcdb8f084232f523f3fd3ddc937e00bb9eed1a79d8d9529cb837028011d9e339",
+      "candidate": "The sons of Midian were Ephah, Epher, Hanoch, Abida, and Eldaah. All these were the sons of Keturah.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Genealogical descendants, not all immediate children.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.25.5",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01ErY",
+        "01SDV",
+        "01S5U",
+        "01rBc",
+        "01n6K",
+        "01KR8",
+        "01bXf"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "b118fa66073dd68834692a8705a756cd82e5a2485c0adb07bacec3970277c1f6",
+      "candidate": "Abraham gave all that he had to Isaac.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Primary estate succession; next verse expressly records gifts.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.25.6",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "017He",
+        "01NPm",
+        "01KYN",
+        "018Bi",
+        "011Mj",
+        "01d5X",
+        "01Yp1",
+        "01iSP",
+        "01ZfK",
+        "01u5B",
+        "01p96",
+        "01KKx",
+        "01YfM",
+        "015ro",
+        "015AM",
+        "01Rp4",
+        "01wKU"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "e28cf1d10ed73243b686572a87218df7c9aa5906c5e5b17f512ca6788fda5cd6",
+      "candidate": "To the sons of the concubines who belonged to Abraham, Abraham gave gifts, and he sent them away from Isaac his son while he was still alive, eastward to the land of the east.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Gifts and principal inheritance not contradictory; scope of named sons not expanded beyond text.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.25.7",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01dbh",
+        "01YA5",
+        "01xjv",
+        "011dS",
+        "01E92",
+        "01Fys",
+        "01Xse",
+        "01aEj",
+        "01mGS",
+        "013Lv",
+        "01vrK",
+        "01k1r",
+        "01CZZ"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "a7b208e62bd703b3d1d04da96c41c1fb413264c4e2d593384110731b76643c36",
+      "candidate": "These are the days of the years of Abraham's life that he lived: one hundred and seventy-five years.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Chronology.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.25.8",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01bCc",
+        "01Bmn",
+        "01XMv",
+        "01cFV",
+        "01RQq",
+        "01Ppj",
+        "01PXw",
+        "01ZSs",
+        "01kid",
+        "01ECC"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "f47dcac946a23d2e023656d9713a40109b6cf2f3c836017db717cc204dfc216a",
+      "candidate": "Abraham expired and died in a good old age, old and satisfied, and he was gathered to his people.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Gava, mut, asaph distinct clauses; same phrasing for Ishmael 25:17. Idiom not itself proof of conscious postmortem existence or identical final destiny.",
+        "alternatives": [
+          "old and full"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.25.9",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "018aX",
+        "01dCA",
+        "01iYJ",
+        "014MR",
+        "01ZFU",
+        "01JTf",
+        "01NEZ",
+        "01VWk",
+        "01MRM",
+        "013Az",
+        "01Xvk",
+        "01hrr",
+        "01Zna",
+        "0147T",
+        "01uEs",
+        "01UhF",
+        "01AsV",
+        "01cPo"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "5042207b3c69a297fbea86bc2c5eebc9cbaaed4d338565b1c447d2eb61063ea2",
+      "candidate": "Isaac and Ishmael his sons buried him in the cave of Machpelah, in the field of Ephron son of Zohar the Hittite, which faces Mamre.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Both sons cooperate in burial; differing inheritance does not erase kinship.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.25.10",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01HCo",
+        "01Ncd",
+        "01fkM",
+        "01Y5W",
+        "01cWe",
+        "0178Q",
+        "01QMC",
+        "019FS",
+        "01UgZ",
+        "01dCx",
+        "01t8E",
+        "01bHQ"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "3a8e924f68d840457666f310a157851648f03b480a48e7a42ce6cba8ac04cbe7",
+      "candidate": "The field that Abraham purchased from the sons of Heth—there Abraham and Sarah his wife were buried.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Explicit burial title; compare 23:16–20.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.25.11",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01Vqr",
+        "01zDY",
+        "01veq",
+        "012Ug",
+        "01LXA",
+        "01Kqi",
+        "0114n",
+        "01yHy",
+        "01Umo",
+        "017NW",
+        "01KG2",
+        "01fYJ",
+        "019d8",
+        "01Sfn",
+        "01uWk"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "d549210acb576a31a23863ffaee1eb5f1933457ef552b2f885b04322ca228ead",
+      "candidate": "After Abraham's death, God blessed Isaac his son, and Isaac dwelt by Beer-lahai-roi.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Narrated blessing after death, covenant continuity; place linked to Hagar.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.25.12",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01Tgm",
+        "01YMi",
+        "01iJh",
+        "01LXs",
+        "01rYT",
+        "01RR8",
+        "016Re",
+        "015kQ",
+        "01F1e",
+        "01sxD",
+        "015qt",
+        "01xfJ"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "a6c3fde075a675de495b4cfb47b3b5197122b3bbb147195542fac6a07910da3d",
+      "candidate": "These are the generations of Ishmael son of Abraham, whom Hagar the Egyptian, Sarah's slave woman, bore to Abraham.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Descent affirmed again.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.25.13",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "017fv",
+        "01GTF",
+        "01xxY",
+        "018D3",
+        "01H6s",
+        "01Q3u",
+        "01g4E",
+        "01nHP",
+        "01Npf",
+        "01TSC",
+        "016Gr",
+        "01HFG"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "7e4b70c93f1e865ffe9165ddc7438185c9d60d959843b52960dd695cf6c35754",
+      "candidate": "These are the names of Ishmael's sons by their names according to their generations: the firstborn of Ishmael, Nebaioth, then Kedar, Adbeel, and Mibsam,",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Firstborn within Ishmael's line, not designation as Abrahamic covenant heir.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.25.14",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01UML",
+        "01KFu",
+        "01oBq"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "ec2f8d1efff2b061e7734caa0bb38ba9904cf754622117a72063e8bc33a46a40",
+      "candidate": "Mishma, Dumah, and Massa,",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Genealogy.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.25.15",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01zF2",
+        "01gEd",
+        "01oyj",
+        "01zVA",
+        "01JNz"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "7b9abaedab80d9a1160e127703dcbf9156c8c0f8e837d4676c9ef4b55d45babf",
+      "candidate": "Hadad, Tema, Jetur, Naphish, and Kedemah.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Genealogy.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.25.16",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01BYL",
+        "01kq6",
+        "01MnH",
+        "01bQw",
+        "01y6n",
+        "01xa7",
+        "01cGb",
+        "01YGx",
+        "01pa3",
+        "01ibA",
+        "01dvZ",
+        "01hFJ"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "c29a8db4d1103080ecbf2bc97d83699af3f86e8003ad082844a4de28fc3196de",
+      "candidate": "These are Ishmael's sons and these are their names by their settlements and their encampments, twelve princes according to their peoples.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Actual twelve princes correspond to 17:20; not claim every promise fully realized.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.25.17",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "0166z",
+        "01AeZ",
+        "01Dsp",
+        "01ELA",
+        "017dA",
+        "01PXX",
+        "01yyV",
+        "01fQB",
+        "01Nkg",
+        "01WHz",
+        "01xTn",
+        "01XYy",
+        "01nbe",
+        "01kUz",
+        "01Amk"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "92d011f72aee7ac7c2fb38e88c628f357f3d5e0ecd1d34966d6de12e157e398e",
+      "candidate": "These are the years of the life of Ishmael: one hundred and thirty-seven years. He expired and died, and was gathered to his people.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Same death/gathering formula as Abraham; not a salvation classification.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.25.18",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01edi",
+        "01U5m",
+        "018hf",
+        "01yYd",
+        "01WnW",
+        "01K8G",
+        "01gEG",
+        "0184A",
+        "01Sgy",
+        "014Ny",
+        "01Kvd",
+        "01ZUS",
+        "01XoQ",
+        "01Ujv",
+        "01i5h"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "a2bd6789527bc05705bbb58b5b1725850eaa51e76caa92553efe783c97a62a08",
+      "candidate": "They dwelt from Havilah to Shur, which faces Egypt as you go toward Assyria. In the presence of all his brothers he settled.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Naphal literally fell, difficult idiom; Swete dwelt; compare 16:12. No ungrounded modern territorial boundary.",
+        "alternatives": [
+          "he fell before all his brothers"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.25.19",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01oNy",
+        "016c6",
+        "01mRY",
+        "01Qjx",
+        "01UQH",
+        "01TXE",
+        "01h72",
+        "01f14",
+        "01XZo"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "8126660d06fc3b53a1f1c70da9da5847bd05227a08182cc727c86c83f70672c6",
+      "candidate": "These are the generations of Isaac son of Abraham: Abraham fathered Isaac.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "New genealogy heading.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.25.20",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01Fsc",
+        "01rP9",
+        "01L9q",
+        "01hD9",
+        "01R7s",
+        "01U9m",
+        "01X96",
+        "01ZEe",
+        "01svc",
+        "01Ffh",
+        "01wmm",
+        "01Sw7",
+        "01eV6",
+        "013Hv",
+        "01Q4W",
+        "01UFn",
+        "01YNC",
+        "01aR8"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "e1ddc4a8c5a9d9c93f2cc77b3edd81da3896615c718977dcf15fdce29ac86bc5",
+      "candidate": "Isaac was forty years old when he took Rebekah daughter of Bethuel the Aramean from Paddan-Aram, sister of Laban the Aramean, as his wife.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Age at marriage.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.25.21",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01LkN",
+        "01sNT",
+        "01tBw",
+        "018Ka",
+        "0135Y",
+        "019MC",
+        "01L8B",
+        "01S9i",
+        "01Mv3",
+        "01wVV",
+        "01g4n",
+        "01kQp",
+        "01Kb6",
+        "01b2m"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "f4f987facefb68d850ac100e8d0481873f95bd3e2960e3d90ea5a881fb1129a9",
+      "candidate": "Isaac pleaded with YHWH on behalf of his wife, because she was barren. YHWH responded to his plea, and Rebekah his wife conceived.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Atar repeated with distinct verbal forms; lenokhach opposite/on behalf. Promise does not eliminate dependence and prayer.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.25.22",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01ydG",
+        "015Fz",
+        "01fdx",
+        "01nbJ",
+        "01kFR",
+        "01bdT",
+        "01198",
+        "01zXN",
+        "01GsJ",
+        "01Ygk",
+        "01pvb",
+        "01ikT",
+        "01hkL"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "8defb4047ad9524618b6db2f7a9773bb8f29343d9c777be67b0040028ec316a3",
+      "candidate": "The sons struggled within her, and she said, “If so, why am I thus?” She went to inquire of YHWH.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Difficult elliptical question; preserve rather than assign a precise motive.",
+        "alternatives": [
+          "If it is like this, why am I here?"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.25.23",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01Zkg",
+        "01rjG",
+        "01Zr3",
+        "01wyh",
+        "01ptA",
+        "01CPj",
+        "0175q",
+        "01ZEp",
+        "01ujr",
+        "01YAj",
+        "01vTy",
+        "01uRq",
+        "01ZEw",
+        "01WYA",
+        "01qhb",
+        "01GDP"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "79faafccdafdcb47ccd45cb323650326d0711af441720bfe085926f0668fae49",
+      "candidate": "YHWH said to her, “Two nations are in your womb, and two peoples from your inward parts will be separated. One people will be stronger than the other, and the greater will serve the lesser.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Rav and tsa'ir can mean elder/younger or greater/lesser; Swete greater serves lesser, Rom 9:12. Corporate nations and prenatal oracle are explicit, not individualized final destinies.",
+        "alternatives": [
+          "the older will serve the younger"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.25.24",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01APs",
+        "01qXw",
+        "01Gh9",
+        "01n4y",
+        "016i6",
+        "01squ"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "c95ab0824b3dd9e8df3ffaf08a9502295382b842aa71f321fed79b3fae97d022",
+      "candidate": "Her days to give birth were fulfilled, and look, twins were in her womb.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Birth after oracle.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.25.25",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01Kgq",
+        "01v4i",
+        "01RbN",
+        "019LN",
+        "01dof",
+        "01jCu",
+        "01RA2",
+        "0122L",
+        "01eJb"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "36d1b2f0caf072e67ffef56f03cabaf8c5bd74490972cf20ff09334e146cfa25",
+      "candidate": "The first came out reddish, all over like a hairy garment, and they called his name Esau.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Appearance; no total moral judgment from physical description.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.25.26",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01TCo",
+        "011DL",
+        "01U11",
+        "01wAB",
+        "01Jdr",
+        "01kds",
+        "01VhE",
+        "01XYi",
+        "01ejz",
+        "01etA",
+        "01DcB",
+        "01pEu",
+        "01Xoa",
+        "01EWC",
+        "01yDn",
+        "01bJ2",
+        "01YKT"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "682c09e692fc42538754271e6c72b65152b3b3320ce2fe6e073aeb7cf285d58d",
+      "candidate": "Afterward his brother came out, with his hand holding Esau's heel, and his name was called Jacob. Isaac was sixty years old when she bore them.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Heel/name wordplay, compare Hos 12:4; not proof of guilt before birth. Twenty years after marriage.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.25.27",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01URj",
+        "016mo",
+        "01yxJ",
+        "01NM4",
+        "01fhU",
+        "01xuo",
+        "01UEp",
+        "01MDn",
+        "01ju9",
+        "01YEm",
+        "013xG",
+        "01ZgR",
+        "013qk",
+        "01pGx"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "e48464b59b479256a47118b00dba352ffe5867c9ca999b5a9b4b105e9606aa82",
+      "candidate": "The boys grew. Esau became a man skilled in hunting, a man of the field; Jacob was a quiet man, dwelling in tents.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Tam whole/complete/blameless/quiet, context contrast; Swete without guile. Not a universal moral verdict.",
+        "alternatives": [
+          "a man of integrity"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.25.28",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01hv5",
+        "01QGv",
+        "01L7y",
+        "01nu8",
+        "01n1y",
+        "01Zkm",
+        "01qVK",
+        "01jBr",
+        "01cgK",
+        "01Nqr",
+        "01LxX"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "e8b20ca62289d96152aa1ad54e69bb4fec6e9daa60acaefa6a653bb1df081e8d",
+      "candidate": "Isaac loved Esau because game was in his mouth, but Rebekah loved Jacob.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Parental preference distinguished from prenatal oracle; idiom game to eat.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.25.29",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01Ljx",
+        "01bus",
+        "01NNv",
+        "01M37",
+        "01f1x",
+        "013r7",
+        "01Zw5",
+        "01nu3",
+        "01VNP"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "0fd388b66d322d4f44531fc4b7e53948141a30e08388b939e0bbd0bc5e34d9f6",
+      "candidate": "Jacob cooked a stew, and Esau came in from the field, exhausted.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Narrated physical condition.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.25.30",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01jsx",
+        "01JD3",
+        "014eU",
+        "01ypB",
+        "01svx",
+        "01mrL",
+        "01d8S",
+        "01tSP",
+        "01bjP",
+        "01aKU",
+        "01iBY",
+        "01gw3",
+        "01Wee",
+        "01Zc7",
+        "01Ee2",
+        "01ZHm",
+        "01ofL",
+        "01GhY"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "e079b28a5daf98b453680ae0795a9345c849c50bfe7411f2422a5cd091bc2957",
+      "candidate": "Esau said to Jacob, “Please let me gulp down some of this red, red stuff, for I am exhausted.” Therefore his name was called Edom.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Red/Edom wordplay.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.25.31",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "019n6",
+        "01TPj",
+        "01rvH",
+        "01nVc",
+        "01Yqo",
+        "01uKG",
+        "01KoS"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "30ae0f6baa1b06f3da750bb8a19d24addf431981ff212e9e2a4d53ff4c3b04c4",
+      "candidate": "Jacob said, “Sell me your birthright today.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Bekhorah firstborn right; distinguish blessing Gen 27, divine promise Gen 28. Narrative not endorsement of every action.",
+        "alternatives": [
+          "first sell me your birthright"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.25.32",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01y1v",
+        "01nD3",
+        "01aDh",
+        "01XXA",
+        "01BRn",
+        "01BCo",
+        "01jY8",
+        "01ANE",
+        "01ss1",
+        "01kyF"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "648f1fdc461b8169da42e9233417c42f27254c7a7a47e672a0a380e7669130dd",
+      "candidate": "Esau said, “Look, I am about to die; what is a birthright to me?”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Speaker's assessment; no independent medical verification of imminent death.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.25.33",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01AkE",
+        "01cyn",
+        "01TX5",
+        "01awA",
+        "015Ga",
+        "01jvj",
+        "01bfj",
+        "01ZMA",
+        "01mWA",
+        "01rm7",
+        "01yug"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "b27bf9c6fa89665659f812114c66fc50a7eb3c40f264f52abebd01341daf3424",
+      "candidate": "Jacob said, “Swear to me today.” He swore to him and sold his birthright to Jacob.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Actual sale and oath after prenatal oracle; does not cause earlier oracle.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.25.34",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01Bpi",
+        "01HGn",
+        "011u6",
+        "01jE7",
+        "017Ws",
+        "01WPv",
+        "01and",
+        "01q86",
+        "01JYX",
+        "01dzt",
+        "01Wat",
+        "01cpA",
+        "01RUY",
+        "01h1u"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "55f1766ea3b59151389fbb9eabdcdf8a1796a78ca2ec86af857254d1c6733724",
+      "candidate": "Jacob gave Esau bread and lentil stew. He ate and drank, rose and went away. Thus Esau despised the birthright.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Narrator's specific evaluation; Heb 12:16–17 reception. No final destiny inferred or blanket praise of Jacob.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    }
+  ]
+}
