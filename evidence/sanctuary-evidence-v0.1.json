@@ -1,0 +1,292 @@
+{
+  "id": "SCRIPTURE-SANCTUARY-EVIDENCE-007",
+  "pinned_projection": {
+    "file": "sanctuary_pinned_rows.json",
+    "sha256": "e597fe80ab23f99c85d2bcb21a9fcd46f8b8c0c47b1af409d250e2267d5ed2e9",
+    "source_count": 4,
+    "row_count": 41
+  },
+  "retained_anchor": {
+    "file": "Correspondence/pinned_anchor_rows.tsv",
+    "sha256": "050d7c382e2ac9fd24cae0b3c0a99ed4415c689b1a5b1ed09346d408f907e9da",
+    "rows": [
+      {
+        "reference": "2 Pet 2:4",
+        "edition": "Nestle1904",
+        "source": "Corpus/GenesisFoundation/Nestle1904-NoahFlood.tsv",
+        "text": "εἰ γὰρ ὁ Θεὸς ἀγγέλων ἁμαρτησάντων οὐκ ἐφείσατο, ἀλλὰ σειροῖς ζόφου ταρταρώσας παρέδωκεν εἰς κρίσιν τηρουμένους,"
+      },
+      {
+        "reference": "Gen 6:2",
+        "edition": "OSHB/WLC",
+        "source": "Corpus/GenesisFoundation/Genesis.oshb.tsv",
+        "text": "וַיִּרְא֤וּ בְנֵי־הָֽאֱלֹהִים֙ אֶת־בְּנ֣וֹת הָֽאָדָ֔ם כִּ֥י טֹבֹ֖ת הֵ֑נָּה וַיִּקְח֤וּ לָהֶם֙ נָשִׁ֔ים מִכֹּ֖ל אֲשֶׁ֥ר בָּחָֽרוּ׃"
+      },
+      {
+        "reference": "Gen 6:3",
+        "edition": "OSHB/WLC",
+        "source": "Corpus/GenesisFoundation/Genesis.oshb.tsv",
+        "text": "וַיֹּ֣אמֶר יְהוָ֗ה לֹֽא־יָד֨וֹן רוּחִ֤י בָֽאָדָם֙ לְעֹלָ֔ם בְּשַׁגַּ֖ם ה֣וּא בָשָׂ֑ר וְהָי֣וּ יָמָ֔יו מֵאָ֥ה וְעֶשְׂרִ֖ים שָׁנָֽה׃"
+      },
+      {
+        "reference": "Gen 6:4",
+        "edition": "OSHB/WLC",
+        "source": "Corpus/GenesisFoundation/Genesis.oshb.tsv",
+        "text": "הַנְּפִלִ֞ים הָי֣וּ בָאָרֶץ֮ בַּיָּמִ֣ים הָהֵם֒ וְגַ֣ם אַֽחֲרֵי־כֵ֗ן אֲשֶׁ֨ר יָבֹ֜אוּ בְּנֵ֤י הָֽאֱלֹהִים֙ אֶל־בְּנ֣וֹת הָֽאָדָ֔ם וְיָלְד֖וּ לָהֶ֑ם הֵ֧מָּה הַגִּבֹּרִ֛ים אֲשֶׁ֥ר מֵעוֹלָ֖ם אַנְשֵׁ֥י הַשֵּֽׁם׃ פ"
+      },
+      {
+        "reference": "Gen 6:5",
+        "edition": "OSHB/WLC",
+        "source": "Corpus/GenesisFoundation/Genesis.oshb.tsv",
+        "text": "וַיַּ֣רְא יְהוָ֔ה כִּ֥י רַבָּ֛ה רָעַ֥ת הָאָדָ֖ם בָּאָ֑רֶץ וְכָל־יֵ֨צֶר֙ מַחְשְׁבֹ֣ת לִבּ֔וֹ רַ֥ק רַ֖ע כָּל־הַיּֽוֹם׃"
+      },
+      {
+        "reference": "Gen 6:9",
+        "edition": "OSHB/WLC",
+        "source": "Corpus/GenesisFoundation/Genesis.oshb.tsv",
+        "text": "אֵ֚לֶּה תּוֹלְדֹ֣ת נֹ֔חַ נֹ֗חַ אִ֥ישׁ צַדִּ֛יק תָּמִ֥ים הָיָ֖ה בְּדֹֽרֹתָ֑יו אֶת־הָֽאֱלֹהִ֖ים הִֽתְהַלֶּךְ־נֹֽחַ׃"
+      },
+      {
+        "reference": "Gen 17:1",
+        "edition": "OSHB/WLC",
+        "source": "Corpus/GenesisFoundation/Genesis.oshb.tsv",
+        "text": "וַיְהִ֣י אַבְרָ֔ם בֶּן־תִּשְׁעִ֥ים שָׁנָ֖ה וְתֵ֣שַׁע שָׁנִ֑ים וַיֵּרָ֨א יְהוָ֜ה אֶל־אַבְרָ֗ם וַיֹּ֤אמֶר אֵלָיו֙ אֲנִי־אֵ֣ל שַׁדַּ֔י הִתְהַלֵּ֥ךְ לְפָנַ֖י וֶהְיֵ֥ה תָמִֽים׃"
+      },
+      {
+        "reference": "Gen 17:1",
+        "edition": "Swete Old Greek",
+        "source": "JCS agnostic:sources/promises/old-greek-selected.tsv",
+        "text": "Ἐγένετο δὲ Ἀβρὰμ ἐτῶν ἐνενήκοντα ἐννέα, καὶ ὤφθη Κύριος τῷ Ἀβρὰμ καὶ εἶπεν αὐτῷ Ἐγώ εἰμι ὁ θεός σου· εὐαρέστει ἐναντίον ἐμοῦ, καὶ γίνου ἄμεμπτος·"
+      },
+      {
+        "reference": "Rev 21:2",
+        "edition": "Nestle1904",
+        "source": "Corpus/Revelation21Context/Rev_21_2.nestle1904.tsv",
+        "text": "καὶ τὴν πόλιν τὴν ἁγίαν Ἱερουσαλὴμ καινὴν εἶδον καταβαίνουσαν ἐκ τοῦ οὐρανοῦ ἀπὸ τοῦ Θεοῦ, ἡτοιμασμένην ὡς νύμφην κεκοσμημένην τῷ ἀνδρὶ αὐτῆς."
+      },
+      {
+        "reference": "Rev 21:3",
+        "edition": "Nestle1904",
+        "source": "Corpus/Revelation21Context/Rev_21_3.nestle1904.tsv",
+        "text": "καὶ ἤκουσα φωνῆς μεγάλης ἐκ τοῦ θρόνου λεγούσης Ἰδοὺ ἡ σκηνὴ τοῦ Θεοῦ μετὰ τῶν ἀνθρώπων, καὶ σκηνώσει μετ’ αὐτῶν, καὶ αὐτοὶ λαοὶ αὐτοῦ ἔσονται, καὶ αὐτὸς ὁ Θεὸς μετ’ αὐτῶν ἔσται,"
+      },
+      {
+        "reference": "Rev 21:4",
+        "edition": "Nestle1904",
+        "source": "Corpus/RestorationRevelation/Rev_21_4.nestle1904.tsv",
+        "text": "καὶ ἐξαλείψει πᾶν δάκρυον ἐκ τῶν ὀφθαλμῶν αὐτῶν, καὶ ὁ θάνατος οὐκ ἔσται ἔτι, οὔτε πένθος οὔτε κραυγὴ οὔτε πόνος οὐκ ἔσται ἔτι· ὅτι τὰ πρῶτα ἀπῆλθαν."
+      },
+      {
+        "reference": "Rev 22:3",
+        "edition": "Nestle1904",
+        "source": "JCS agnostic:sources/promises/greek-selected.txt",
+        "text": "καὶ πᾶν κατάθεμα οὐκ ἔσται ἔτι. καὶ ὁ θρόνος τοῦ Θεοῦ καὶ τοῦ Ἀρνίου ἐν αὐτῇ ἔσται, καὶ οἱ δοῦλοι αὐτοῦ λατρεύσουσιν αὐτῷ,"
+      },
+      {
+        "reference": "Rev 22:4",
+        "edition": "Nestle1904",
+        "source": "JCS agnostic:sources/promises/greek-selected.txt",
+        "text": "καὶ ὄψονται τὸ πρόσωπον αὐτοῦ, καὶ τὸ ὄνομα αὐτοῦ ἐπὶ τῶν μετώπων αὐτῶν."
+      },
+      {
+        "reference": "Rev 22:5",
+        "edition": "Nestle1904",
+        "source": "JCS agnostic:sources/promises/greek-selected.txt",
+        "text": "καὶ νὺξ οὐκ ἔσται ἔτι, καὶ οὐκ ἔχουσιν χρείαν φωτὸς λύχνου καὶ φωτὸς ἡλίου, ὅτι Κύριος ὁ Θεὸς φωτίσει ἐπ’ αὐτούς, καὶ βασιλεύσουσιν εἰς τοὺς αἰῶνας τῶν αἰώνων."
+      }
+    ]
+  },
+  "supplemental_clauses": [
+    {
+      "reference": "Num 3:7",
+      "language": "Hebrew",
+      "clause": "ושמרו את משמרתו",
+      "source": "https://biblehub.com/text/numbers/3-7.htm",
+      "lane": "supplemental",
+      "note": "Short normalized clause; witness-specific, not full corpus import."
+    },
+    {
+      "reference": "Num 3:7",
+      "language": "Hebrew",
+      "clause": "לעבד את עבדת המשכן",
+      "source": "https://biblehub.com/text/numbers/3-7.htm",
+      "lane": "supplemental",
+      "note": "Short normalized clause; witness-specific, not full corpus import."
+    },
+    {
+      "reference": "Lev 10:3",
+      "language": "Hebrew",
+      "clause": "בקרבי אקדש",
+      "source": "https://biblehub.com/text/leviticus/10-3.htm",
+      "lane": "supplemental",
+      "note": "Short normalized clause; witness-specific, not full corpus import."
+    },
+    {
+      "reference": "Mal 2:7",
+      "language": "Hebrew",
+      "clause": "ישמרו דעת",
+      "source": "https://biblehub.com/text/malachi/2-7.htm",
+      "lane": "supplemental",
+      "note": "Short normalized clause; witness-specific, not full corpus import."
+    },
+    {
+      "reference": "Mal 2:7",
+      "language": "Hebrew",
+      "clause": "מלאך יהוה צבאות",
+      "source": "https://biblehub.com/text/malachi/2-7.htm",
+      "lane": "supplemental",
+      "note": "Short normalized clause; witness-specific, not full corpus import."
+    },
+    {
+      "reference": "Mal 2:7",
+      "language": "Old Greek",
+      "clause": "ἄγγελος Κυρίου παντοκράτορός ἐστιν",
+      "source": "https://www.septuagint.bible/-/malachias-kephalaio-2",
+      "lane": "supplemental",
+      "note": "Short normalized clause; witness-specific, not full corpus import."
+    },
+    {
+      "reference": "Mal 2:7",
+      "language": "Old Greek",
+      "clause": "φυλάξεται γνῶσιν",
+      "source": "https://www.septuagint.bible/-/malachias-kephalaio-2",
+      "lane": "supplemental",
+      "note": "Short normalized clause; witness-specific, not full corpus import."
+    },
+    {
+      "reference": "Mal 2:8",
+      "language": "Hebrew",
+      "clause": "סרתם מן הדרך",
+      "source": "https://biblehub.com/text/malachi/2-8.htm",
+      "lane": "supplemental",
+      "note": "Short normalized clause; witness-specific, not full corpus import."
+    },
+    {
+      "reference": "Mal 2:8",
+      "language": "Old Greek",
+      "clause": "ἐξεκλίνατε ἐκ τῆς ὁδοῦ",
+      "source": "https://www.septuagint.bible/-/malachias-kephalaio-2",
+      "lane": "supplemental",
+      "note": "Short normalized clause; witness-specific, not full corpus import."
+    },
+    {
+      "reference": "Ezek 44:15",
+      "language": "Hebrew",
+      "clause": "שמרו את משמרת מקדשי",
+      "source": "https://biblehub.com/text/ezekiel/44-15.htm",
+      "lane": "supplemental",
+      "note": "Short normalized clause; witness-specific, not full corpus import."
+    },
+    {
+      "reference": "Ezek 44:15",
+      "language": "Hebrew",
+      "clause": "יקרבו אלי לשרתני",
+      "source": "https://biblehub.com/text/ezekiel/44-15.htm",
+      "lane": "supplemental",
+      "note": "Short normalized clause; witness-specific, not full corpus import."
+    },
+    {
+      "reference": "Ezek 28:14",
+      "language": "Hebrew",
+      "clause": "את כרוב ממשח הסוכך",
+      "source": "https://biblehub.com/text/ezekiel/28-14.htm",
+      "lane": "supplemental",
+      "note": "Short normalized clause; witness-specific, not full corpus import."
+    },
+    {
+      "reference": "Ezek 28:15",
+      "language": "Hebrew",
+      "clause": "תמים אתה בדרכיך",
+      "source": "https://biblehub.com/text/ezekiel/28-15.htm",
+      "lane": "supplemental",
+      "note": "Short normalized clause; witness-specific, not full corpus import."
+    },
+    {
+      "reference": "Ezek 28:16",
+      "language": "Hebrew",
+      "clause": "ותחטא",
+      "source": "https://biblehub.com/text/ezekiel/28-16.htm",
+      "lane": "supplemental",
+      "note": "Short normalized clause; witness-specific, not full corpus import."
+    },
+    {
+      "reference": "Ezek 28:14",
+      "language": "Old Greek",
+      "clause": "μετὰ τοῦ χερουβ ἔθηκά σε",
+      "source": "https://www.die-bibel.de/en/bible/LXX/EZK.28",
+      "lane": "supplemental",
+      "note": "Short normalized clause; witness-specific, not full corpus import."
+    },
+    {
+      "reference": "Ezek 28:16",
+      "language": "Old Greek",
+      "clause": "ἤγαγέν σε τὸ χερουβ",
+      "source": "https://www.die-bibel.de/en/bible/LXX/EZK.28",
+      "lane": "supplemental",
+      "note": "Short normalized clause; witness-specific, not full corpus import."
+    },
+    {
+      "reference": "Ezek 28:15",
+      "language": "Old Greek",
+      "clause": "ἄμωμος",
+      "source": "https://www.die-bibel.de/en/bible/LXX/EZK.28",
+      "lane": "supplemental",
+      "note": "Short normalized clause; witness-specific, not full corpus import."
+    },
+    {
+      "reference": "Heb 9:5",
+      "language": "Greek",
+      "clause": "Χερουβὶν δόξης",
+      "source": "https://biblehub.com/text/hebrews/9-5.htm",
+      "lane": "supplemental",
+      "note": "Short normalized clause; witness-specific, not full corpus import."
+    },
+    {
+      "reference": "Heb 9:8",
+      "language": "Greek",
+      "clause": "τὴν τῶν ἁγίων ὁδὸν",
+      "source": "https://biblehub.com/text/hebrews/9-8.htm",
+      "lane": "supplemental",
+      "note": "Short normalized clause; witness-specific, not full corpus import."
+    },
+    {
+      "reference": "Heb 10:20",
+      "language": "Greek",
+      "clause": "ὁδὸν πρόσφατον καὶ ζῶσαν",
+      "source": "https://biblehub.com/text/hebrews/10-20.htm",
+      "lane": "supplemental",
+      "note": "Short normalized clause; witness-specific, not full corpus import."
+    },
+    {
+      "reference": "Ezek 37:26",
+      "language": "Hebrew",
+      "clause": "ברית שלום",
+      "source": "https://biblehub.com/text/ezekiel/37-26.htm",
+      "lane": "supplemental",
+      "note": "Short normalized clause; witness-specific, not full corpus import."
+    },
+    {
+      "reference": "Rev 21:12",
+      "language": "Greek",
+      "clause": "ἀγγέλους δώδεκα",
+      "source": "https://biblehub.com/text/revelation/21-12.htm",
+      "lane": "supplemental",
+      "note": "Short normalized clause; witness-specific, not full corpus import."
+    }
+  ],
+  "concordance_scope": [
+    {
+      "lemma": "H3742 כרוב",
+      "tokens": 91,
+      "verses": 66,
+      "source": "https://www.blueletterbible.org/lexicon/h3742/niv/wlc/0-1",
+      "note": "WLC index; places H3743 distinct."
+    },
+    {
+      "lemma": "H4473 ממשח",
+      "tokens": 1,
+      "source": "https://www.blueletterbible.org/lexicon/h4473/kjv/wlc/ss1/0-3",
+      "note": "Rare term, construal uncertain."
+    }
+  ]
+}
