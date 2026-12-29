@@ -1,0 +1,105 @@
+{
+  "id": "SCRIPTURE-REGENCY-CORRESPONDENCE-009",
+  "lean_sha256": "c967ec5999b679faaee1875413c7d7ddc6f5fd7daea2bc7341aadf687fedc99d",
+  "hol_sha256": "cfbf2f8bc5ae987512b36a244bcc2ca7c4c387bd244a10a5f16dd5cd82f27ddd",
+  "matched": [
+    {
+      "lean": "ScriptureLean.DivineRegency.genesis_elohim_tokens",
+      "hol": "Divine_Regency.genesis_elohim_tokens"
+    },
+    {
+      "lean": "ScriptureLean.DivineRegency.genesis_elohim_verses",
+      "hol": "Divine_Regency.genesis_elohim_verses"
+    },
+    {
+      "lean": "ScriptureLean.DivineRegency.exodus_elohim_tokens",
+      "hol": "Divine_Regency.exodus_elohim_tokens"
+    },
+    {
+      "lean": "ScriptureLean.DivineRegency.exodus_elohim_verses",
+      "hol": "Divine_Regency.exodus_elohim_verses"
+    },
+    {
+      "lean": "ScriptureLean.DivineRegency.genesis_image_exact",
+      "hol": "Divine_Regency.genesis_image_exact"
+    },
+    {
+      "lean": "ScriptureLean.DivineRegency.image_after_flood",
+      "hol": "Divine_Regency.image_after_flood"
+    },
+    {
+      "lean": "ScriptureLean.DivineRegency.likeness_exact",
+      "hol": "Divine_Regency.likeness_exact"
+    },
+    {
+      "lean": "ScriptureLean.DivineRegency.radah_exact",
+      "hol": "Divine_Regency.radah_exact"
+    },
+    {
+      "lean": "ScriptureLean.DivineRegency.mashal_exact",
+      "hol": "Divine_Regency.mashal_exact"
+    },
+    {
+      "lean": "ScriptureLean.DivineRegency.kabash_exact",
+      "hol": "Divine_Regency.kabash_exact"
+    },
+    {
+      "lean": "ScriptureLean.DivineRegency.covenant_relation_five",
+      "hol": "Divine_Regency.covenant_relation_five"
+    },
+    {
+      "lean": "ScriptureLean.DivineRegency.divine_title_give_four",
+      "hol": "Divine_Regency.divine_title_give_four"
+    },
+    {
+      "lean": "ScriptureLean.DivineRegency.direct_grant_second_person_unique",
+      "hol": "Divine_Regency.direct_grant_second_person_unique"
+    },
+    {
+      "lean": "ScriptureLean.DivineRegency.psalm_john_exact_quote",
+      "hol": "Divine_Regency.psalm_john_exact_quote"
+    },
+    {
+      "lean": "ScriptureLean.DivineRegency.given_title_does_not_identify_source",
+      "hol": "Divine_Regency.given_title_does_not_identify_source"
+    },
+    {
+      "lean": "ScriptureLean.DivineRegency.appointed_elohim_can_die_and_fail",
+      "hol": "Divine_Regency.appointed_elohim_can_die_and_fail"
+    },
+    {
+      "lean": "ScriptureLean.DivineRegency.royal_sonship_not_impeccability",
+      "hol": "Divine_Regency.royal_sonship_not_impeccability"
+    },
+    {
+      "lean": "ScriptureLean.DivineRegency.royal_sonship_before_completion",
+      "hol": "Divine_Regency.royal_sonship_before_completion"
+    },
+    {
+      "lean": "ScriptureLean.DivineRegency.death_sentence_excludes_prior_perfection",
+      "hol": "Divine_Regency.death_sentence_excludes_prior_perfection"
+    },
+    {
+      "lean": "ScriptureLean.DivineRegency.image_need_not_entail_deathlessness",
+      "hol": "Divine_Regency.image_need_not_entail_deathlessness"
+    },
+    {
+      "lean": "ScriptureLean.DivineRegency.delegated_judges_remain_accountable",
+      "hol": "Divine_Regency.delegated_judges_remain_accountable"
+    },
+    {
+      "lean": "ScriptureLean.DivineRegency.subdelegation_preserves_source_exception",
+      "hol": "Divine_Regency.subdelegation_preserves_source_exception"
+    },
+    {
+      "lean": "ScriptureLean.DivineRegency.repeated_subdelegation_preserves_source_exception",
+      "hol": "Divine_Regency.repeated_subdelegation_preserves_source_exception"
+    },
+    {
+      "lean": "ScriptureLean.DivineRegency.common_divine_work_allows_distinct_agents",
+      "hol": "Divine_Regency.common_divine_work_allows_distinct_agents"
+    }
+  ],
+  "certificate_sha256": "d5a584cc60a9b62fd7606ecd8ad51f21a50ccf6a845d07c6c86a35f7b7a62aa0",
+  "scope": "Fourteen exact facts over source-derived vectors, ten general conditional relations. No total semantic equivalence assertion."
+}
