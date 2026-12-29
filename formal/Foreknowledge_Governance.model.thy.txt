@@ -65,7 +65,8 @@ proof -
     by (induction n) simp_all
   have zeros: "sum_list (replicate n (0::nat)) = 0" for n
     by (induction n) simp_all
-  show ?thesis by (simp add: reserves_def ones zeros)
+  show ?thesis unfolding reserves_def
+    by (rule conjI; (rule ones | rule zeros))
 qed
 
 record policy_frame =
