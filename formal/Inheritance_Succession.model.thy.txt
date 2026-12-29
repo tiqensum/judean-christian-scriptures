@@ -55,7 +55,7 @@ record observation =
   wateredCamels :: bool
   kinshipConfirmed :: bool
   ownAnswer :: bool
-definition requestedSign :: "observation => bool" where "requestedSign o = (offeredDrink o & wateredCamels o)"
+definition requestedSign :: "observation => bool" where "requestedSign obs = (offeredDrink obs & wateredCamels obs)"
 definition observedService :: observation where "observedService = (|offeredDrink=True,wateredCamels=True,kinshipConfirmed=False,ownAnswer=False|)"
 definition confirmedDeparture :: observation where "confirmedDeparture = (|offeredDrink=True,wateredCamels=True,kinshipConfirmed=True,ownAnswer=True|)"
 lemma sign_and_further_verification_not_identical: "requestedSign observedService & requestedSign confirmedDeparture & kinshipConfirmed observedService ~= kinshipConfirmed confirmedDeparture" by (simp add: requestedSign_def observedService_def confirmedDeparture_def)

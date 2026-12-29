@@ -361,7 +361,7 @@ def corporateServiceOracle : Prop := True
 
 theorem prenatal_oracle_precedes_sale (s : ElectionSequence) (h : ordered s) : s.oracleTime < s.saleTime := Nat.lt_trans h.1 h.2.1
 theorem sale_precedes_blessing_and_covenant_renewal (s : ElectionSequence) (h : ordered s) : s.saleTime < s.blessingTime ∧ s.saleTime < s.covenantTime := ⟨h.2.2.1,Nat.lt_trans h.2.2.1 h.2.2.2⟩
-theorem narrative_order_consistent : ordered sequence := by decide
+theorem narrative_order_consistent : ordered sequence := by simp [ordered, sequence]
 theorem firstborn_not_same_as_right_after_sale : firstborn .esau = true ∧ rightAfterSale .esau = false ∧ firstborn .jacob = false ∧ rightAfterSale .jacob = true := by decide
 theorem esau_receives_seir_not_named_covenant : seirGrant .esau = true ∧ namedCovenant .esau = false ∧ kinship .esau = true := by decide
 structure ScopeFrame where
