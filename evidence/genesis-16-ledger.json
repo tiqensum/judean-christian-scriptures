@@ -1,0 +1,807 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "verse": "Gen.16.1",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01qVV",
+        "01Pg2",
+        "01Zue",
+        "01ncc",
+        "012Dc",
+        "01gKj",
+        "01fDt",
+        "01Zsb",
+        "017ZE",
+        "01zWF",
+        "01XPk"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "b6b48627e40f96dee6489159900d6babcc5362422ee32c24f1ca6ae069323f8b",
+      "candidate": "Sarai, Abram’s wife, had borne him no children. She had an Egyptian female slave whose name was Hagar.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Shifchah describes servile status; distinguish Hagar's status from her subsequent role as wife.",
+        "alternatives": [
+          "female servant"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.16.2",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01G2M",
+        "01hHK",
+        "01a8K",
+        "01uiR",
+        "01sWP",
+        "01GBG",
+        "01acQ",
+        "01t1b",
+        "01aWG",
+        "01G7R",
+        "01AZv",
+        "01ZFu",
+        "01qRc",
+        "01882",
+        "01JzX",
+        "01EPM",
+        "018LY",
+        "01TcQ",
+        "01CiQ",
+        "01PJ7"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "89f88b308af408eed681d4b974a94ba961bcad8018e95c3570c1dcef97d9d591",
+      "candidate": "Sarai said to Abram, “Look, YHWH has restrained me from bearing. Go in, please, to my female slave; perhaps I will be built up through her.” Abram listened to Sarai’s voice.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "The claim about YHWH is Sarai's speech, not an independent narrator's assertion. Built up: household through offspring.",
+        "alternatives": [
+          "perhaps I may obtain children through her"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.16.3",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01kht",
+        "01JpD",
+        "01mnM",
+        "01wHF",
+        "01yhp",
+        "01U6B",
+        "016Li",
+        "01hin",
+        "01JVU",
+        "01YsH",
+        "01Y6g",
+        "01mjQ",
+        "01gFP",
+        "01oHn",
+        "013wd",
+        "01HXV",
+        "01fTJ",
+        "01gq4",
+        "0196j",
+        "01apg",
+        "01m2R"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "28b635ddbec1bc3f2e26a9c9ce24b0c68ae69eebf4c994b1402d2836f1a5bc51",
+      "candidate": "Sarai, Abram’s wife, took Hagar the Egyptian, her female slave, after Abram had lived ten years in the land of Canaan, and gave her to Abram her husband as a wife.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Hebrew expressly says le'ishshah; wife does not erase the servile relationship or imply consent.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.16.4",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01xro",
+        "01GFp",
+        "01rbG",
+        "019Fz",
+        "017pF",
+        "012K9",
+        "01Xqr",
+        "01WuJ",
+        "01ZHe",
+        "01K24"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "5a4152a00850bc1f5488434524b6cac238e0126feb90cef8b80bec71f333d66f",
+      "candidate": "He went in to Hagar, and she conceived. When she saw that she had conceived, her mistress became of little account in her eyes.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Qll: become light, here an evaluation in Hagar's eyes.",
+        "alternatives": [
+          "her mistress became despised in her eyes"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.16.5",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01t3M",
+        "01nLn",
+        "01byF",
+        "01NQV",
+        "01RhE",
+        "01JDU",
+        "01JCR",
+        "01D4D",
+        "01XqW",
+        "01FeL",
+        "01urP",
+        "016hR",
+        "01sJT",
+        "01eix",
+        "014SZ",
+        "01ujg",
+        "01n8U",
+        "01KFN",
+        "01ee6"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "a8ac3f4629604b3fe0cc874bb406f562d0d093c05b45fc7e9d8abd20fe244fe0",
+      "candidate": "Sarai said to Abram, “My wrong be upon you! I myself put my female slave in your embrace, but when she saw that she had conceived, I became of little account in her eyes. May YHWH judge between me and you.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Chamas: wrong/violence; preserve speaker attribution and appeal for judgment.",
+        "alternatives": [
+          "May the wrong done to me be upon you"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.16.6",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01L7f",
+        "01Nkz",
+        "01e66",
+        "01Xic",
+        "019VK",
+        "01MHN",
+        "01zWe",
+        "01Toi",
+        "018VV",
+        "01K1b",
+        "01Lgi",
+        "016Yk",
+        "01yaX",
+        "01LmW",
+        "01YUT"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "496f1e316b6576ac5917e6dc65cf916f3713b58a3dc9251859a9f86c4c4b6969",
+      "candidate": "Abram said to Sarai, “Look, your female slave is in your hand. Do to her what is good in your eyes.” Sarai afflicted her, and she fled from her presence.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "The Piel of anah describes affliction; compare the related reflexive form in 16:9. Report is not endorsement.",
+        "alternatives": [
+          "Sarai dealt harshly with her"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.16.7",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01Cts",
+        "01yqG",
+        "016ev",
+        "01MDh",
+        "01gZp",
+        "01dmq",
+        "01RFy",
+        "01U5A",
+        "01YEo",
+        "01WW5",
+        "01xB1"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "dd74dc5db293a76e25899eb0f05d57992060398aacbf4f8b981387c67e1cea13",
+      "candidate": "The messenger of YHWH found her by a spring of water in the wilderness, at the spring on the way to Shur.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Malakh is a messenger; no ontology beyond the narrative designation is inserted.",
+        "alternatives": [
+          "angel of YHWH"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.16.8",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01Dut",
+        "01aAs",
+        "01iR4",
+        "01WD5",
+        "01QVS",
+        "01Byp",
+        "01WT7",
+        "01mgg",
+        "01FtA",
+        "01Wy2",
+        "01LWF",
+        "0143f",
+        "01DKG",
+        "01Zqk",
+        "01JHu"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "7fa4b2337c725397988aa847d25f6d22556a85a3fdb74da52b117a1e9cb2bbb6",
+      "candidate": "He said, “Hagar, female slave of Sarai, where have you come from and where are you going?” She said, “I am fleeing from the presence of Sarai my mistress.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Swete names the messenger in this speech rather than the Hebrew pronoun.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.16.9",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01TX2",
+        "01BVw",
+        "01As7",
+        "015kf",
+        "01nnm",
+        "01Skh",
+        "01hML",
+        "01brS",
+        "01wJM",
+        "01H8d"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "b35398cf79b10d7c33b0267ed4526730eedd2306f6331082779095d5087255ca",
+      "candidate": "The messenger of YHWH said to her, “Return to your mistress and humble yourself under her hands.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Hithpael of anah; relational direction is explicit. No general authorization of mistreatment is inferred.",
+        "alternatives": [
+          "submit yourself under her hands"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.16.10",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "0148z",
+        "01M8d",
+        "01WKe",
+        "012KH",
+        "01HGY",
+        "01NxF",
+        "0162X",
+        "01hQZ",
+        "011B3",
+        "01imA",
+        "01eZb"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "5b6faed4f7f41a3c38bd120f5a7135fe9d2e7768d655c621a0eb9c05a4059966",
+      "candidate": "The messenger of YHWH said to her, “I will greatly multiply your offspring, so that they cannot be counted for abundance.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Emphatic doubled verb; Hagar herself is recipient of this promise; collective zera.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.16.11",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01Kg3",
+        "01L37",
+        "01Dbh",
+        "01GXn",
+        "01mmj",
+        "01vT5",
+        "01ia1",
+        "01Lgd",
+        "01GhB",
+        "015PW",
+        "013FW",
+        "01jwC",
+        "01GmR",
+        "01xun",
+        "01zAv",
+        "011c2"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "6fb3883526bf70c7e12b156a603ef2ec71806f012441031d79046e127d0f2488",
+      "candidate": "The messenger of YHWH said to her, “Look, you are pregnant and will bear a son; you shall call his name Ishmael, because YHWH has heard your affliction.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Name linked by the text to shama, hear; divine hearing of affliction rather than rejection.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.16.12",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01q28",
+        "018oG",
+        "012L1",
+        "01e3V",
+        "01Ae1",
+        "01PFr",
+        "01YKm",
+        "01WHq",
+        "01KxQ",
+        "01NKr",
+        "01LsJ",
+        "01bhZ",
+        "018nK",
+        "01tSz"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "b0ccdc5f1ff7180da67048ff8e9a4b8e51404a99bcebca014006fb5b395f4056",
+      "candidate": "He will be a wild donkey of a man, his hand against everyone and everyone’s hand against him; he will dwell in the presence of all his kin.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Pere metaphor; al-pene can indicate proximity or orientation. Do not extend the description to all descendants or a modern ethnicity.",
+        "alternatives": [
+          "he will dwell facing all his brothers"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.16.13",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01FE5",
+        "01Hxz",
+        "01B3z",
+        "01XLq",
+        "01nB1",
+        "01h14",
+        "01vMU",
+        "01112",
+        "013fE",
+        "01zMp",
+        "01mxd",
+        "014ir",
+        "016mr",
+        "01bXr",
+        "01CCa"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "a4a3193a018cc0afc99ed866bc990b63a8683958a5d046876aced4acbb72523a",
+      "candidate": "She called the name of YHWH who spoke to her, “You are El Roi,” for she said, “Have I indeed here seen after the one who sees me?”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "El Roi and last clause are difficult. Preserve provisional Hebrew word order; Swete reads seeing the one who appeared to her. Messenger and divine speech are not collapsed into an ontological axiom.",
+        "alternatives": [
+          "You are God who sees me",
+          "Have I indeed seen here the one who sees me?"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.16.14",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01XzH",
+        "01DHa",
+        "01B8t",
+        "01SYU",
+        "01YnQ",
+        "01Z2g",
+        "016oJ",
+        "01mxb",
+        "01cxS",
+        "01YtD",
+        "01uia",
+        "01B8N"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "6a1ea0db56573f8318ee749c9c0a8f51cc929fa40e772bf9ed0709d8634b1b1c",
+      "candidate": "Therefore the well was called Beer Lahai Roi. Look, it is between Kadesh and Bered.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Name evokes the Living One who sees me; impersonal naming construction.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.16.15",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "018DB",
+        "01tUc",
+        "01w3D",
+        "01gJP",
+        "01j3e",
+        "01Cfv",
+        "01q1p",
+        "01g8J",
+        "019QM",
+        "01Sgb",
+        "01t8Y",
+        "01KTA"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "7998e1af5d36f7d222424a22d40cab93eaeb9b37de0175f85922321aa4047467",
+      "candidate": "Hagar bore Abram a son, and Abram called the name of his son whom Hagar bore Ishmael.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Naming fulfills the instruction to Hagar; Abram explicitly names his own son.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.16.16",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01nVn",
+        "01rN2",
+        "01tXE",
+        "01Amo",
+        "01tLv",
+        "01z69",
+        "01ync",
+        "018fH",
+        "01t7b",
+        "018o8",
+        "016Wa"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "f34c5d871a8512c6fd24eb972d1760adfa64828bb9c50d3dd3a6f825c7e4aaba",
+      "candidate": "Abram was eighty-six years old when Hagar bore Ishmael to Abram.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Chronology distinguishes Ishmael's birth from Isaac's promised birth.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    }
+  ]
+}

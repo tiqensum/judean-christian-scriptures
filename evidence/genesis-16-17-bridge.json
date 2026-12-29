@@ -1,0 +1,5398 @@
+{
+  "id": "SCRIPTURE-ISAAC-ISHMAEL-ELECTION-018",
+  "scope": "Hebrew-first draft, edition-bound source controls and scoped model counterexamples, not doctrinal approval",
+  "source_sha256": "0526e5c9a5fb4d907847645f954ed3d1268fa69decbd872056cedd2668d86449",
+  "draft_sha256": {
+    "Gen.16.1": "b6b48627e40f96dee6489159900d6babcc5362422ee32c24f1ca6ae069323f8b",
+    "Gen.16.2": "89f88b308af408eed681d4b974a94ba961bcad8018e95c3570c1dcef97d9d591",
+    "Gen.16.3": "28b635ddbec1bc3f2e26a9c9ce24b0c68ae69eebf4c994b1402d2836f1a5bc51",
+    "Gen.16.4": "5a4152a00850bc1f5488434524b6cac238e0126feb90cef8b80bec71f333d66f",
+    "Gen.16.5": "a8ac3f4629604b3fe0cc874bb406f562d0d093c05b45fc7e9d8abd20fe244fe0",
+    "Gen.16.6": "496f1e316b6576ac5917e6dc65cf916f3713b58a3dc9251859a9f86c4c4b6969",
+    "Gen.16.7": "dd74dc5db293a76e25899eb0f05d57992060398aacbf4f8b981387c67e1cea13",
+    "Gen.16.8": "7fa4b2337c725397988aa847d25f6d22556a85a3fdb74da52b117a1e9cb2bbb6",
+    "Gen.16.9": "b35398cf79b10d7c33b0267ed4526730eedd2306f6331082779095d5087255ca",
+    "Gen.16.10": "5b6faed4f7f41a3c38bd120f5a7135fe9d2e7768d655c621a0eb9c05a4059966",
+    "Gen.16.11": "6fb3883526bf70c7e12b156a603ef2ec71806f012441031d79046e127d0f2488",
+    "Gen.16.12": "b0ccdc5f1ff7180da67048ff8e9a4b8e51404a99bcebca014006fb5b395f4056",
+    "Gen.16.13": "a4a3193a018cc0afc99ed866bc990b63a8683958a5d046876aced4acbb72523a",
+    "Gen.16.14": "6a1ea0db56573f8318ee749c9c0a8f51cc929fa40e772bf9ed0709d8634b1b1c",
+    "Gen.16.15": "7998e1af5d36f7d222424a22d40cab93eaeb9b37de0175f85922321aa4047467",
+    "Gen.16.16": "f34c5d871a8512c6fd24eb972d1760adfa64828bb9c50d3dd3a6f825c7e4aaba",
+    "Gen.17.1": "e39c132552aceb21c07c62df2a1745b971771e84efa1a0793a0c69b3be84c36b",
+    "Gen.17.2": "854d40cd3c3688a41847f45cac14296b242ea1079aa5f121097604eb9f1fae4d",
+    "Gen.17.3": "088125bbb27673cfa58bfc4e025d8290faef186354618ef9f830ed62596a8218",
+    "Gen.17.4": "c6367518b76c3480581d32256f0fce6a3804671b9d4c9c62affffbd5abba323c",
+    "Gen.17.5": "6529c52bbdb09a428a31fdcce6431f6b0930faea8548f2405d703e9407fc7c22",
+    "Gen.17.6": "37402dcb8f3ecc07db7a11b00434c4fa6ea6628ed7bd3e136acc32379c45a1ce",
+    "Gen.17.7": "1ad34d4708b2ac43f7534ddc1ba72d4158931b2180631a103cfc428a461cf45e",
+    "Gen.17.8": "fd7097a67512a19f7d9d581114eec9b74f581c09db4644731e0fa5ce34b9b7a9",
+    "Gen.17.9": "519e0c68b591dfeb01d04942af90946ea95d75cde6e1c2e60369e30996579233",
+    "Gen.17.10": "2d9c97dfdc78fdbc17c90c16c561df84c8e34bcfc6d1f8a21cf085130782ad76",
+    "Gen.17.11": "ddbed4b9cc460075df034a6e3e6f835800695e6b692c6d5e19e53dc22f3334e0",
+    "Gen.17.12": "7950b7f1bb617894fb89b78c605dfdd315a88880a33d7e1c573734a85ea70e87",
+    "Gen.17.13": "f414f38fdf47c1fd8dbde4e85936862fe3e15ad558883d28d2203fd0b190b722",
+    "Gen.17.14": "b7fd6bc94f33e4d65bc6b079a9cd1e6e86e26302f77c724389bbd5448ef304db",
+    "Gen.17.15": "96a2d9c1c23916debdee0c29d1523459be4954afceb375b7459cbacd8f55c59b",
+    "Gen.17.16": "95a24fdd543eb484ae1347002de142bac7023ef66c0afc20fa814e9d7c54ad45",
+    "Gen.17.17": "8bba4f34db3cac684efcda56c12625dcf3ff8c0af9ddadc721d3da92d80f4c79",
+    "Gen.17.18": "d338a8edb0b253c15539ec77d9b01b94e39461dd04ed3c260bca4bffd1bdf41e",
+    "Gen.17.19": "6ebcdbfdda6c50f7bec96e71cdee7506bdf71ae7707d61e02b6d5fb8e39b2381",
+    "Gen.17.20": "958cd79e64f2a272ed0267d37e0929df66f4727714199e1450e1c6ff89555992",
+    "Gen.17.21": "afbdc78f771566f304739cf382c3d90ba75b8bc5a957f2334e98079e5eef66e5",
+    "Gen.17.22": "0e9bd385d7e051e280cefa8f015b2bc957513fd5e5a8f34a94b6f2579d20a45c",
+    "Gen.17.23": "dad53ddcc310be419cc1492156f68f7eaf447b67cd53952f0c29840df0746ec5",
+    "Gen.17.24": "f8f614da762997cb4f05b2ac8306a1fd78ab4a96abbdf07beda51bcae0f733a8",
+    "Gen.17.25": "1255f85548505b9a281466b57ae50f38fba4f0d58c021ab5359008a8ca630ae0",
+    "Gen.17.26": "a08c83fb12f06f209cf0319c5597e4d0c4271f14110f26da5c08120e9840d568",
+    "Gen.17.27": "0edd3731b6513e4420fb32cf9c7cbda127a459f05b3a517043d73b88d02542c0"
+  },
+  "swete_current_chapter_rows": 43,
+  "swete_context_rows": 192,
+  "nestle_context_verses": 258,
+  "nestle_context_words": 4057,
+  "source_manifest": {
+    "nestle_parent_files": {
+      "AtonementStructure/Atonement-Nestle1904.tsv": "906972ed900cc8f345f2431cc62492530d9cac34cde176d1a32ef679b67a139b",
+      "ElectionStructure/Election-Nestle1904.tsv": "b6c16142705049c166d8ab370a4c399e968fd94c02ff17675d84ab8247529dbf",
+      "FaithStructure/Faith-Nestle1904.tsv": "dfe7ad7dddb8620bf80200fd2e2454c3ae4626516cf6d4f69413acd4d1e2398d"
+    },
+    "nestle_verse_origin": {
+      "Eph 2:1": "ElectionStructure/Election-Nestle1904.tsv",
+      "Eph 2:10": "ElectionStructure/Election-Nestle1904.tsv",
+      "Eph 2:11": "ElectionStructure/Election-Nestle1904.tsv",
+      "Eph 2:12": "ElectionStructure/Election-Nestle1904.tsv",
+      "Eph 2:13": "ElectionStructure/Election-Nestle1904.tsv",
+      "Eph 2:14": "ElectionStructure/Election-Nestle1904.tsv",
+      "Eph 2:15": "ElectionStructure/Election-Nestle1904.tsv",
+      "Eph 2:16": "ElectionStructure/Election-Nestle1904.tsv",
+      "Eph 2:17": "ElectionStructure/Election-Nestle1904.tsv",
+      "Eph 2:18": "ElectionStructure/Election-Nestle1904.tsv",
+      "Eph 2:19": "ElectionStructure/Election-Nestle1904.tsv",
+      "Eph 2:2": "ElectionStructure/Election-Nestle1904.tsv",
+      "Eph 2:20": "ElectionStructure/Election-Nestle1904.tsv",
+      "Eph 2:21": "ElectionStructure/Election-Nestle1904.tsv",
+      "Eph 2:22": "ElectionStructure/Election-Nestle1904.tsv",
+      "Eph 2:3": "ElectionStructure/Election-Nestle1904.tsv",
+      "Eph 2:4": "ElectionStructure/Election-Nestle1904.tsv",
+      "Eph 2:5": "ElectionStructure/Election-Nestle1904.tsv",
+      "Eph 2:6": "ElectionStructure/Election-Nestle1904.tsv",
+      "Eph 2:7": "ElectionStructure/Election-Nestle1904.tsv",
+      "Eph 2:8": "ElectionStructure/Election-Nestle1904.tsv",
+      "Eph 2:9": "ElectionStructure/Election-Nestle1904.tsv",
+      "Eph 3:1": "ElectionStructure/Election-Nestle1904.tsv",
+      "Eph 3:10": "ElectionStructure/Election-Nestle1904.tsv",
+      "Eph 3:11": "ElectionStructure/Election-Nestle1904.tsv",
+      "Eph 3:12": "ElectionStructure/Election-Nestle1904.tsv",
+      "Eph 3:13": "ElectionStructure/Election-Nestle1904.tsv",
+      "Eph 3:14": "ElectionStructure/Election-Nestle1904.tsv",
+      "Eph 3:15": "ElectionStructure/Election-Nestle1904.tsv",
+      "Eph 3:16": "ElectionStructure/Election-Nestle1904.tsv",
+      "Eph 3:17": "ElectionStructure/Election-Nestle1904.tsv",
+      "Eph 3:18": "ElectionStructure/Election-Nestle1904.tsv",
+      "Eph 3:19": "ElectionStructure/Election-Nestle1904.tsv",
+      "Eph 3:2": "ElectionStructure/Election-Nestle1904.tsv",
+      "Eph 3:20": "ElectionStructure/Election-Nestle1904.tsv",
+      "Eph 3:21": "ElectionStructure/Election-Nestle1904.tsv",
+      "Eph 3:3": "ElectionStructure/Election-Nestle1904.tsv",
+      "Eph 3:4": "ElectionStructure/Election-Nestle1904.tsv",
+      "Eph 3:5": "ElectionStructure/Election-Nestle1904.tsv",
+      "Eph 3:6": "ElectionStructure/Election-Nestle1904.tsv",
+      "Eph 3:7": "ElectionStructure/Election-Nestle1904.tsv",
+      "Eph 3:8": "ElectionStructure/Election-Nestle1904.tsv",
+      "Eph 3:9": "ElectionStructure/Election-Nestle1904.tsv",
+      "Gal 3:1": "FaithStructure/Faith-Nestle1904.tsv",
+      "Gal 3:10": "FaithStructure/Faith-Nestle1904.tsv",
+      "Gal 3:11": "FaithStructure/Faith-Nestle1904.tsv",
+      "Gal 3:12": "FaithStructure/Faith-Nestle1904.tsv",
+      "Gal 3:13": "FaithStructure/Faith-Nestle1904.tsv",
+      "Gal 3:14": "FaithStructure/Faith-Nestle1904.tsv",
+      "Gal 3:15": "FaithStructure/Faith-Nestle1904.tsv",
+      "Gal 3:16": "FaithStructure/Faith-Nestle1904.tsv",
+      "Gal 3:17": "FaithStructure/Faith-Nestle1904.tsv",
+      "Gal 3:18": "FaithStructure/Faith-Nestle1904.tsv",
+      "Gal 3:19": "FaithStructure/Faith-Nestle1904.tsv",
+      "Gal 3:2": "FaithStructure/Faith-Nestle1904.tsv",
+      "Gal 3:20": "FaithStructure/Faith-Nestle1904.tsv",
+      "Gal 3:21": "FaithStructure/Faith-Nestle1904.tsv",
+      "Gal 3:22": "FaithStructure/Faith-Nestle1904.tsv",
+      "Gal 3:23": "FaithStructure/Faith-Nestle1904.tsv",
+      "Gal 3:24": "FaithStructure/Faith-Nestle1904.tsv",
+      "Gal 3:25": "FaithStructure/Faith-Nestle1904.tsv",
+      "Gal 3:26": "FaithStructure/Faith-Nestle1904.tsv",
+      "Gal 3:27": "FaithStructure/Faith-Nestle1904.tsv",
+      "Gal 3:28": "FaithStructure/Faith-Nestle1904.tsv",
+      "Gal 3:29": "FaithStructure/Faith-Nestle1904.tsv",
+      "Gal 3:3": "FaithStructure/Faith-Nestle1904.tsv",
+      "Gal 3:4": "FaithStructure/Faith-Nestle1904.tsv",
+      "Gal 3:5": "FaithStructure/Faith-Nestle1904.tsv",
+      "Gal 3:6": "FaithStructure/Faith-Nestle1904.tsv",
+      "Gal 3:7": "FaithStructure/Faith-Nestle1904.tsv",
+      "Gal 3:8": "FaithStructure/Faith-Nestle1904.tsv",
+      "Gal 3:9": "FaithStructure/Faith-Nestle1904.tsv",
+      "Gal 4:1": "FaithStructure/Faith-Nestle1904.tsv",
+      "Gal 4:10": "FaithStructure/Faith-Nestle1904.tsv",
+      "Gal 4:11": "FaithStructure/Faith-Nestle1904.tsv",
+      "Gal 4:12": "FaithStructure/Faith-Nestle1904.tsv",
+      "Gal 4:13": "FaithStructure/Faith-Nestle1904.tsv",
+      "Gal 4:14": "FaithStructure/Faith-Nestle1904.tsv",
+      "Gal 4:15": "FaithStructure/Faith-Nestle1904.tsv",
+      "Gal 4:16": "FaithStructure/Faith-Nestle1904.tsv",
+      "Gal 4:17": "FaithStructure/Faith-Nestle1904.tsv",
+      "Gal 4:18": "FaithStructure/Faith-Nestle1904.tsv",
+      "Gal 4:19": "FaithStructure/Faith-Nestle1904.tsv",
+      "Gal 4:2": "FaithStructure/Faith-Nestle1904.tsv",
+      "Gal 4:20": "FaithStructure/Faith-Nestle1904.tsv",
+      "Gal 4:21": "FaithStructure/Faith-Nestle1904.tsv",
+      "Gal 4:22": "FaithStructure/Faith-Nestle1904.tsv",
+      "Gal 4:23": "FaithStructure/Faith-Nestle1904.tsv",
+      "Gal 4:24": "FaithStructure/Faith-Nestle1904.tsv",
+      "Gal 4:25": "FaithStructure/Faith-Nestle1904.tsv",
+      "Gal 4:26": "FaithStructure/Faith-Nestle1904.tsv",
+      "Gal 4:27": "FaithStructure/Faith-Nestle1904.tsv",
+      "Gal 4:28": "FaithStructure/Faith-Nestle1904.tsv",
+      "Gal 4:29": "FaithStructure/Faith-Nestle1904.tsv",
+      "Gal 4:3": "FaithStructure/Faith-Nestle1904.tsv",
+      "Gal 4:30": "FaithStructure/Faith-Nestle1904.tsv",
+      "Gal 4:31": "FaithStructure/Faith-Nestle1904.tsv",
+      "Gal 4:4": "FaithStructure/Faith-Nestle1904.tsv",
+      "Gal 4:5": "FaithStructure/Faith-Nestle1904.tsv",
+      "Gal 4:6": "FaithStructure/Faith-Nestle1904.tsv",
+      "Gal 4:7": "FaithStructure/Faith-Nestle1904.tsv",
+      "Gal 4:8": "FaithStructure/Faith-Nestle1904.tsv",
+      "Gal 4:9": "FaithStructure/Faith-Nestle1904.tsv",
+      "Heb 11:1": "AtonementStructure/Atonement-Nestle1904.tsv",
+      "Heb 11:10": "AtonementStructure/Atonement-Nestle1904.tsv",
+      "Heb 11:11": "AtonementStructure/Atonement-Nestle1904.tsv",
+      "Heb 11:12": "AtonementStructure/Atonement-Nestle1904.tsv",
+      "Heb 11:13": "AtonementStructure/Atonement-Nestle1904.tsv",
+      "Heb 11:14": "AtonementStructure/Atonement-Nestle1904.tsv",
+      "Heb 11:15": "AtonementStructure/Atonement-Nestle1904.tsv",
+      "Heb 11:16": "AtonementStructure/Atonement-Nestle1904.tsv",
+      "Heb 11:17": "AtonementStructure/Atonement-Nestle1904.tsv",
+      "Heb 11:18": "AtonementStructure/Atonement-Nestle1904.tsv",
+      "Heb 11:19": "AtonementStructure/Atonement-Nestle1904.tsv",
+      "Heb 11:2": "AtonementStructure/Atonement-Nestle1904.tsv",
+      "Heb 11:20": "AtonementStructure/Atonement-Nestle1904.tsv",
+      "Heb 11:21": "AtonementStructure/Atonement-Nestle1904.tsv",
+      "Heb 11:22": "AtonementStructure/Atonement-Nestle1904.tsv",
+      "Heb 11:23": "AtonementStructure/Atonement-Nestle1904.tsv",
+      "Heb 11:24": "AtonementStructure/Atonement-Nestle1904.tsv",
+      "Heb 11:25": "AtonementStructure/Atonement-Nestle1904.tsv",
+      "Heb 11:26": "AtonementStructure/Atonement-Nestle1904.tsv",
+      "Heb 11:27": "AtonementStructure/Atonement-Nestle1904.tsv",
+      "Heb 11:28": "AtonementStructure/Atonement-Nestle1904.tsv",
+      "Heb 11:29": "AtonementStructure/Atonement-Nestle1904.tsv",
+      "Heb 11:3": "AtonementStructure/Atonement-Nestle1904.tsv",
+      "Heb 11:30": "AtonementStructure/Atonement-Nestle1904.tsv",
+      "Heb 11:31": "AtonementStructure/Atonement-Nestle1904.tsv",
+      "Heb 11:32": "AtonementStructure/Atonement-Nestle1904.tsv",
+      "Heb 11:33": "AtonementStructure/Atonement-Nestle1904.tsv",
+      "Heb 11:34": "AtonementStructure/Atonement-Nestle1904.tsv",
+      "Heb 11:35": "AtonementStructure/Atonement-Nestle1904.tsv",
+      "Heb 11:36": "AtonementStructure/Atonement-Nestle1904.tsv",
+      "Heb 11:37": "AtonementStructure/Atonement-Nestle1904.tsv",
+      "Heb 11:38": "AtonementStructure/Atonement-Nestle1904.tsv",
+      "Heb 11:39": "AtonementStructure/Atonement-Nestle1904.tsv",
+      "Heb 11:4": "AtonementStructure/Atonement-Nestle1904.tsv",
+      "Heb 11:40": "AtonementStructure/Atonement-Nestle1904.tsv",
+      "Heb 11:5": "AtonementStructure/Atonement-Nestle1904.tsv",
+      "Heb 11:6": "AtonementStructure/Atonement-Nestle1904.tsv",
+      "Heb 11:7": "AtonementStructure/Atonement-Nestle1904.tsv",
+      "Heb 11:8": "AtonementStructure/Atonement-Nestle1904.tsv",
+      "Heb 11:9": "AtonementStructure/Atonement-Nestle1904.tsv",
+      "Rom 10:1": "FaithStructure/Faith-Nestle1904.tsv",
+      "Rom 10:10": "FaithStructure/Faith-Nestle1904.tsv",
+      "Rom 10:11": "FaithStructure/Faith-Nestle1904.tsv",
+      "Rom 10:12": "FaithStructure/Faith-Nestle1904.tsv",
+      "Rom 10:13": "FaithStructure/Faith-Nestle1904.tsv",
+      "Rom 10:14": "FaithStructure/Faith-Nestle1904.tsv",
+      "Rom 10:15": "FaithStructure/Faith-Nestle1904.tsv",
+      "Rom 10:16": "FaithStructure/Faith-Nestle1904.tsv",
+      "Rom 10:17": "FaithStructure/Faith-Nestle1904.tsv",
+      "Rom 10:18": "FaithStructure/Faith-Nestle1904.tsv",
+      "Rom 10:19": "FaithStructure/Faith-Nestle1904.tsv",
+      "Rom 10:2": "FaithStructure/Faith-Nestle1904.tsv",
+      "Rom 10:20": "FaithStructure/Faith-Nestle1904.tsv",
+      "Rom 10:21": "FaithStructure/Faith-Nestle1904.tsv",
+      "Rom 10:3": "FaithStructure/Faith-Nestle1904.tsv",
+      "Rom 10:4": "FaithStructure/Faith-Nestle1904.tsv",
+      "Rom 10:5": "FaithStructure/Faith-Nestle1904.tsv",
+      "Rom 10:6": "FaithStructure/Faith-Nestle1904.tsv",
+      "Rom 10:7": "FaithStructure/Faith-Nestle1904.tsv",
+      "Rom 10:8": "FaithStructure/Faith-Nestle1904.tsv",
+      "Rom 10:9": "FaithStructure/Faith-Nestle1904.tsv",
+      "Rom 11:1": "FaithStructure/Faith-Nestle1904.tsv",
+      "Rom 11:10": "FaithStructure/Faith-Nestle1904.tsv",
+      "Rom 11:11": "FaithStructure/Faith-Nestle1904.tsv",
+      "Rom 11:12": "FaithStructure/Faith-Nestle1904.tsv",
+      "Rom 11:13": "FaithStructure/Faith-Nestle1904.tsv",
+      "Rom 11:14": "FaithStructure/Faith-Nestle1904.tsv",
+      "Rom 11:15": "FaithStructure/Faith-Nestle1904.tsv",
+      "Rom 11:16": "FaithStructure/Faith-Nestle1904.tsv",
+      "Rom 11:17": "FaithStructure/Faith-Nestle1904.tsv",
+      "Rom 11:18": "FaithStructure/Faith-Nestle1904.tsv",
+      "Rom 11:19": "FaithStructure/Faith-Nestle1904.tsv",
+      "Rom 11:2": "FaithStructure/Faith-Nestle1904.tsv",
+      "Rom 11:20": "FaithStructure/Faith-Nestle1904.tsv",
+      "Rom 11:21": "FaithStructure/Faith-Nestle1904.tsv",
+      "Rom 11:22": "FaithStructure/Faith-Nestle1904.tsv",
+      "Rom 11:23": "FaithStructure/Faith-Nestle1904.tsv",
+      "Rom 11:24": "FaithStructure/Faith-Nestle1904.tsv",
+      "Rom 11:25": "FaithStructure/Faith-Nestle1904.tsv",
+      "Rom 11:26": "FaithStructure/Faith-Nestle1904.tsv",
+      "Rom 11:27": "FaithStructure/Faith-Nestle1904.tsv",
+      "Rom 11:28": "FaithStructure/Faith-Nestle1904.tsv",
+      "Rom 11:29": "FaithStructure/Faith-Nestle1904.tsv",
+      "Rom 11:3": "FaithStructure/Faith-Nestle1904.tsv",
+      "Rom 11:30": "FaithStructure/Faith-Nestle1904.tsv",
+      "Rom 11:31": "FaithStructure/Faith-Nestle1904.tsv",
+      "Rom 11:32": "FaithStructure/Faith-Nestle1904.tsv",
+      "Rom 11:33": "FaithStructure/Faith-Nestle1904.tsv",
+      "Rom 11:34": "FaithStructure/Faith-Nestle1904.tsv",
+      "Rom 11:35": "FaithStructure/Faith-Nestle1904.tsv",
+      "Rom 11:36": "FaithStructure/Faith-Nestle1904.tsv",
+      "Rom 11:4": "FaithStructure/Faith-Nestle1904.tsv",
+      "Rom 11:5": "FaithStructure/Faith-Nestle1904.tsv",
+      "Rom 11:6": "FaithStructure/Faith-Nestle1904.tsv",
+      "Rom 11:7": "FaithStructure/Faith-Nestle1904.tsv",
+      "Rom 11:8": "FaithStructure/Faith-Nestle1904.tsv",
+      "Rom 11:9": "FaithStructure/Faith-Nestle1904.tsv",
+      "Rom 4:1": "FaithStructure/Faith-Nestle1904.tsv",
+      "Rom 4:10": "FaithStructure/Faith-Nestle1904.tsv",
+      "Rom 4:11": "FaithStructure/Faith-Nestle1904.tsv",
+      "Rom 4:12": "FaithStructure/Faith-Nestle1904.tsv",
+      "Rom 4:13": "FaithStructure/Faith-Nestle1904.tsv",
+      "Rom 4:14": "FaithStructure/Faith-Nestle1904.tsv",
+      "Rom 4:15": "FaithStructure/Faith-Nestle1904.tsv",
+      "Rom 4:16": "FaithStructure/Faith-Nestle1904.tsv",
+      "Rom 4:17": "FaithStructure/Faith-Nestle1904.tsv",
+      "Rom 4:18": "FaithStructure/Faith-Nestle1904.tsv",
+      "Rom 4:19": "FaithStructure/Faith-Nestle1904.tsv",
+      "Rom 4:2": "FaithStructure/Faith-Nestle1904.tsv",
+      "Rom 4:20": "FaithStructure/Faith-Nestle1904.tsv",
+      "Rom 4:21": "FaithStructure/Faith-Nestle1904.tsv",
+      "Rom 4:22": "FaithStructure/Faith-Nestle1904.tsv",
+      "Rom 4:23": "FaithStructure/Faith-Nestle1904.tsv",
+      "Rom 4:24": "FaithStructure/Faith-Nestle1904.tsv",
+      "Rom 4:25": "FaithStructure/Faith-Nestle1904.tsv",
+      "Rom 4:3": "FaithStructure/Faith-Nestle1904.tsv",
+      "Rom 4:4": "FaithStructure/Faith-Nestle1904.tsv",
+      "Rom 4:5": "FaithStructure/Faith-Nestle1904.tsv",
+      "Rom 4:6": "FaithStructure/Faith-Nestle1904.tsv",
+      "Rom 4:7": "FaithStructure/Faith-Nestle1904.tsv",
+      "Rom 4:8": "FaithStructure/Faith-Nestle1904.tsv",
+      "Rom 4:9": "FaithStructure/Faith-Nestle1904.tsv",
+      "Rom 9:1": "FaithStructure/Faith-Nestle1904.tsv",
+      "Rom 9:10": "FaithStructure/Faith-Nestle1904.tsv",
+      "Rom 9:11": "FaithStructure/Faith-Nestle1904.tsv",
+      "Rom 9:12": "FaithStructure/Faith-Nestle1904.tsv",
+      "Rom 9:13": "FaithStructure/Faith-Nestle1904.tsv",
+      "Rom 9:14": "FaithStructure/Faith-Nestle1904.tsv",
+      "Rom 9:15": "FaithStructure/Faith-Nestle1904.tsv",
+      "Rom 9:16": "FaithStructure/Faith-Nestle1904.tsv",
+      "Rom 9:17": "FaithStructure/Faith-Nestle1904.tsv",
+      "Rom 9:18": "FaithStructure/Faith-Nestle1904.tsv",
+      "Rom 9:19": "FaithStructure/Faith-Nestle1904.tsv",
+      "Rom 9:2": "FaithStructure/Faith-Nestle1904.tsv",
+      "Rom 9:20": "FaithStructure/Faith-Nestle1904.tsv",
+      "Rom 9:21": "FaithStructure/Faith-Nestle1904.tsv",
+      "Rom 9:22": "FaithStructure/Faith-Nestle1904.tsv",
+      "Rom 9:23": "FaithStructure/Faith-Nestle1904.tsv",
+      "Rom 9:24": "FaithStructure/Faith-Nestle1904.tsv",
+      "Rom 9:25": "FaithStructure/Faith-Nestle1904.tsv",
+      "Rom 9:26": "FaithStructure/Faith-Nestle1904.tsv",
+      "Rom 9:27": "FaithStructure/Faith-Nestle1904.tsv",
+      "Rom 9:28": "FaithStructure/Faith-Nestle1904.tsv",
+      "Rom 9:29": "FaithStructure/Faith-Nestle1904.tsv",
+      "Rom 9:3": "FaithStructure/Faith-Nestle1904.tsv",
+      "Rom 9:30": "FaithStructure/Faith-Nestle1904.tsv",
+      "Rom 9:31": "FaithStructure/Faith-Nestle1904.tsv",
+      "Rom 9:32": "FaithStructure/Faith-Nestle1904.tsv",
+      "Rom 9:33": "FaithStructure/Faith-Nestle1904.tsv",
+      "Rom 9:4": "FaithStructure/Faith-Nestle1904.tsv",
+      "Rom 9:5": "FaithStructure/Faith-Nestle1904.tsv",
+      "Rom 9:6": "FaithStructure/Faith-Nestle1904.tsv",
+      "Rom 9:7": "FaithStructure/Faith-Nestle1904.tsv",
+      "Rom 9:8": "FaithStructure/Faith-Nestle1904.tsv",
+      "Rom 9:9": "FaithStructure/Faith-Nestle1904.tsv"
+    },
+    "sha256": {
+      "nestle1904-election.tsv": "cddffaea4067bf9dc1d4340dd8c2c061cd6f2042ef8aac4ff0f14195a5fa7cd6",
+      "swete-genesis.tsv": "51a165bdcb89ec9e045e10b22144b4c68f15e4a946de73ec546f8fb63054563c"
+    },
+    "source_scope": "Exact retained edition rows; shared source, not independent witness. OSHB WLC in canonical JCS source.",
+    "swete_parent_sha256": "2005aab9dd61a6056486a6d36081db849a4eff94104b795fd3c1336f06f082c8"
+  },
+  "anchors": [
+    {
+      "reference": "Gen.16.3",
+      "ordered_tokens": [
+        {
+          "id": "01kht",
+          "raw": "וַ/תִּקַּ֞ח",
+          "display": "וַתִּקַּ֞ח",
+          "lemma": "c/3947",
+          "morph": "HC/Vqw3fs"
+        },
+        {
+          "id": "01JpD",
+          "raw": "שָׂרַ֣י",
+          "display": "שָׂרַ֣י",
+          "lemma": "8297",
+          "morph": "HNp"
+        },
+        {
+          "id": "01mnM",
+          "raw": "אֵֽשֶׁת",
+          "display": "אֵֽשֶׁת",
+          "lemma": "802",
+          "morph": "HNcfsc"
+        },
+        {
+          "id": "01wHF",
+          "raw": "אַבְרָ֗ם",
+          "display": "אַבְרָ֗ם",
+          "lemma": "87",
+          "morph": "HNp"
+        },
+        {
+          "id": "01yhp",
+          "raw": "אֶת",
+          "display": "אֶת",
+          "lemma": "853",
+          "morph": "HTo"
+        },
+        {
+          "id": "01U6B",
+          "raw": "הָגָ֤ר",
+          "display": "הָגָ֤ר",
+          "lemma": "1904",
+          "morph": "HNp"
+        },
+        {
+          "id": "016Li",
+          "raw": "הַ/מִּצְרִית֙",
+          "display": "הַמִּצְרִית֙",
+          "lemma": "d/4713",
+          "morph": "HTd/Ngfsa"
+        },
+        {
+          "id": "01hin",
+          "raw": "שִׁפְחָתָ֔/הּ",
+          "display": "שִׁפְחָתָ֔הּ",
+          "lemma": "8198",
+          "morph": "HNcfsc/Sp3fs"
+        },
+        {
+          "id": "01JVU",
+          "raw": "מִ/קֵּץ֙",
+          "display": "מִקֵּץ֙",
+          "lemma": "m/7093",
+          "morph": "HR/Ncmsc"
+        },
+        {
+          "id": "01YsH",
+          "raw": "עֶ֣שֶׂר",
+          "display": "עֶ֣שֶׂר",
+          "lemma": "6235",
+          "morph": "HAcfsa"
+        },
+        {
+          "id": "01Y6g",
+          "raw": "שָׁנִ֔ים",
+          "display": "שָׁנִ֔ים",
+          "lemma": "8141",
+          "morph": "HNcfpa"
+        },
+        {
+          "id": "01mjQ",
+          "raw": "לְ/שֶׁ֥בֶת",
+          "display": "לְשֶׁ֥בֶת",
+          "lemma": "l/3427",
+          "morph": "HR/Vqc"
+        },
+        {
+          "id": "01gFP",
+          "raw": "אַבְרָ֖ם",
+          "display": "אַבְרָ֖ם",
+          "lemma": "87",
+          "morph": "HNp"
+        },
+        {
+          "id": "01oHn",
+          "raw": "בְּ/אֶ֣רֶץ",
+          "display": "בְּאֶ֣רֶץ",
+          "lemma": "b/776",
+          "morph": "HR/Ncbsc"
+        },
+        {
+          "id": "013wd",
+          "raw": "כְּנָ֑עַן",
+          "display": "כְּנָ֑עַן",
+          "lemma": "3667 a",
+          "morph": "HNp"
+        },
+        {
+          "id": "01HXV",
+          "raw": "וַ/תִּתֵּ֥ן",
+          "display": "וַתִּתֵּ֥ן",
+          "lemma": "c/5414",
+          "morph": "HC/Vqw3fs"
+        },
+        {
+          "id": "01fTJ",
+          "raw": "אֹתָ֛/הּ",
+          "display": "אֹתָ֛הּ",
+          "lemma": "853",
+          "morph": "HTo/Sp3fs"
+        },
+        {
+          "id": "01gq4",
+          "raw": "לְ/אַבְרָ֥ם",
+          "display": "לְאַבְרָ֥ם",
+          "lemma": "l/87",
+          "morph": "HR/Np"
+        },
+        {
+          "id": "0196j",
+          "raw": "אִישָׁ֖/הּ",
+          "display": "אִישָׁ֖הּ",
+          "lemma": "376",
+          "morph": "HNcmsc/Sp3fs"
+        },
+        {
+          "id": "01apg",
+          "raw": "ל֥/וֹ",
+          "display": "ל֥וֹ",
+          "lemma": "l",
+          "morph": "HR/Sp3ms"
+        },
+        {
+          "id": "01m2R",
+          "raw": "לְ/אִשָּֽׁה",
+          "display": "לְאִשָּֽׁה",
+          "lemma": "l/802",
+          "morph": "HR/Ncfsa"
+        }
+      ],
+      "positions": [
+        7,
+        20
+      ]
+    },
+    {
+      "reference": "Gen.16.6",
+      "ordered_tokens": [
+        {
+          "id": "01L7f",
+          "raw": "וַ/יֹּ֨אמֶר",
+          "display": "וַיֹּ֨אמֶר",
+          "lemma": "c/559",
+          "morph": "HC/Vqw3ms"
+        },
+        {
+          "id": "01Nkz",
+          "raw": "אַבְרָ֜ם",
+          "display": "אַבְרָ֜ם",
+          "lemma": "87",
+          "morph": "HNp"
+        },
+        {
+          "id": "01e66",
+          "raw": "אֶל",
+          "display": "אֶל",
+          "lemma": "413",
+          "morph": "HR"
+        },
+        {
+          "id": "01Xic",
+          "raw": "שָׂרַ֗י",
+          "display": "שָׂרַ֗י",
+          "lemma": "8297",
+          "morph": "HNp"
+        },
+        {
+          "id": "019VK",
+          "raw": "הִנֵּ֤ה",
+          "display": "הִנֵּ֤ה",
+          "lemma": "2009",
+          "morph": "HTm"
+        },
+        {
+          "id": "01MHN",
+          "raw": "שִׁפְחָתֵ/ךְ֙",
+          "display": "שִׁפְחָתֵךְ֙",
+          "lemma": "8198",
+          "morph": "HNcfsc/Sp2fs"
+        },
+        {
+          "id": "01zWe",
+          "raw": "בְּ/יָדֵ֔/ךְ",
+          "display": "בְּיָדֵ֔ךְ",
+          "lemma": "b/3027",
+          "morph": "HR/Ncbsc/Sp2fs"
+        },
+        {
+          "id": "01Toi",
+          "raw": "עֲשִׂי",
+          "display": "עֲשִׂי",
+          "lemma": "6213 a",
+          "morph": "HVqv2fs"
+        },
+        {
+          "id": "018VV",
+          "raw": "לָ֖/הּ",
+          "display": "לָ֖הּ",
+          "lemma": "l",
+          "morph": "HR/Sp3fs"
+        },
+        {
+          "id": "01K1b",
+          "raw": "הַ/טּ֣וֹב",
+          "display": "הַטּ֣וֹב",
+          "lemma": "d/2896 a",
+          "morph": "HTd/Aamsa"
+        },
+        {
+          "id": "01Lgi",
+          "raw": "בְּ/עֵינָ֑יִ/ךְ",
+          "display": "בְּעֵינָ֑יִךְ",
+          "lemma": "b/5869 a",
+          "morph": "HR/Ncbdc/Sp2fs"
+        },
+        {
+          "id": "016Yk",
+          "raw": "וַ/תְּעַנֶּ֣/הָ",
+          "display": "וַתְּעַנֶּ֣הָ",
+          "lemma": "c/6031 b",
+          "morph": "HC/Vpw3fs/Sp3fs"
+        },
+        {
+          "id": "01yaX",
+          "raw": "שָׂרַ֔י",
+          "display": "שָׂרַ֔י",
+          "lemma": "8297",
+          "morph": "HNp"
+        },
+        {
+          "id": "01LmW",
+          "raw": "וַ/תִּבְרַ֖ח",
+          "display": "וַתִּבְרַ֖ח",
+          "lemma": "c/1272",
+          "morph": "HC/Vqw3fs"
+        },
+        {
+          "id": "01YUT",
+          "raw": "מִ/פָּנֶֽי/הָ",
+          "display": "מִפָּנֶֽיהָ",
+          "lemma": "m/6440",
+          "morph": "HR/Ncbpc/Sp3fs"
+        }
+      ],
+      "positions": [
+        11,
+        13
+      ]
+    },
+    {
+      "reference": "Gen.16.9",
+      "ordered_tokens": [
+        {
+          "id": "01TX2",
+          "raw": "וַ/יֹּ֤אמֶר",
+          "display": "וַיֹּ֤אמֶר",
+          "lemma": "c/559",
+          "morph": "HC/Vqw3ms"
+        },
+        {
+          "id": "01BVw",
+          "raw": "לָ/הּ֙",
+          "display": "לָהּ֙",
+          "lemma": "l",
+          "morph": "HR/Sp3fs"
+        },
+        {
+          "id": "01As7",
+          "raw": "מַלְאַ֣ךְ",
+          "display": "מַלְאַ֣ךְ",
+          "lemma": "4397",
+          "morph": "HNcmsc"
+        },
+        {
+          "id": "015kf",
+          "raw": "יְהוָ֔ה",
+          "display": "יְהוָ֔ה",
+          "lemma": "3068",
+          "morph": "HNp"
+        },
+        {
+          "id": "01nnm",
+          "raw": "שׁ֖וּבִי",
+          "display": "שׁ֖וּבִי",
+          "lemma": "7725",
+          "morph": "HVqv2fs"
+        },
+        {
+          "id": "01Skh",
+          "raw": "אֶל",
+          "display": "אֶל",
+          "lemma": "413",
+          "morph": "HR"
+        },
+        {
+          "id": "01hML",
+          "raw": "גְּבִרְתֵּ֑/ךְ",
+          "display": "גְּבִרְתֵּ֑ךְ",
+          "lemma": "1404",
+          "morph": "HNcfsc/Sp2fs"
+        },
+        {
+          "id": "01brS",
+          "raw": "וְ/הִתְעַנִּ֖י",
+          "display": "וְהִתְעַנִּ֖י",
+          "lemma": "c/6031 b",
+          "morph": "HC/Vtv2fs"
+        },
+        {
+          "id": "01wJM",
+          "raw": "תַּ֥חַת",
+          "display": "תַּ֥חַת",
+          "lemma": "8478",
+          "morph": "HR"
+        },
+        {
+          "id": "01H8d",
+          "raw": "יָדֶֽי/הָ",
+          "display": "יָדֶֽיהָ",
+          "lemma": "3027",
+          "morph": "HNcbdc/Sp3fs"
+        }
+      ],
+      "positions": [
+        4,
+        7
+      ]
+    },
+    {
+      "reference": "Gen.16.10",
+      "ordered_tokens": [
+        {
+          "id": "0148z",
+          "raw": "וַ/יֹּ֤אמֶר",
+          "display": "וַיֹּ֤אמֶר",
+          "lemma": "c/559",
+          "morph": "HC/Vqw3ms"
+        },
+        {
+          "id": "01M8d",
+          "raw": "לָ/הּ֙",
+          "display": "לָהּ֙",
+          "lemma": "l",
+          "morph": "HR/Sp3fs"
+        },
+        {
+          "id": "01WKe",
+          "raw": "מַלְאַ֣ךְ",
+          "display": "מַלְאַ֣ךְ",
+          "lemma": "4397",
+          "morph": "HNcmsc"
+        },
+        {
+          "id": "012KH",
+          "raw": "יְהוָ֔ה",
+          "display": "יְהוָ֔ה",
+          "lemma": "3068",
+          "morph": "HNp"
+        },
+        {
+          "id": "01HGY",
+          "raw": "הַרְבָּ֥ה",
+          "display": "הַרְבָּ֥ה",
+          "lemma": "7235 a",
+          "morph": "HVha"
+        },
+        {
+          "id": "01NxF",
+          "raw": "אַרְבֶּ֖ה",
+          "display": "אַרְבֶּ֖ה",
+          "lemma": "7235 a",
+          "morph": "HVhi1cs"
+        },
+        {
+          "id": "0162X",
+          "raw": "אֶת",
+          "display": "אֶת",
+          "lemma": "853",
+          "morph": "HTo"
+        },
+        {
+          "id": "01hQZ",
+          "raw": "זַרְעֵ֑/ךְ",
+          "display": "זַרְעֵ֑ךְ",
+          "lemma": "2233",
+          "morph": "HNcmsc/Sp2fs"
+        },
+        {
+          "id": "011B3",
+          "raw": "וְ/לֹ֥א",
+          "display": "וְלֹ֥א",
+          "lemma": "c/3808",
+          "morph": "HC/Tn"
+        },
+        {
+          "id": "01imA",
+          "raw": "יִסָּפֵ֖ר",
+          "display": "יִסָּפֵ֖ר",
+          "lemma": "5608 a",
+          "morph": "HVNi3ms"
+        },
+        {
+          "id": "01eZb",
+          "raw": "מֵ/רֹֽב",
+          "display": "מֵרֹֽב",
+          "lemma": "m/7230",
+          "morph": "HR/Ncbsa"
+        }
+      ],
+      "positions": [
+        4,
+        5,
+        7
+      ]
+    },
+    {
+      "reference": "Gen.16.11",
+      "ordered_tokens": [
+        {
+          "id": "01Kg3",
+          "raw": "וַ/יֹּ֤אמֶר",
+          "display": "וַיֹּ֤אמֶר",
+          "lemma": "c/559",
+          "morph": "HC/Vqw3ms"
+        },
+        {
+          "id": "01L37",
+          "raw": "לָ/הּ֙",
+          "display": "לָהּ֙",
+          "lemma": "l",
+          "morph": "HR/Sp3fs"
+        },
+        {
+          "id": "01Dbh",
+          "raw": "מַלְאַ֣ךְ",
+          "display": "מַלְאַ֣ךְ",
+          "lemma": "4397",
+          "morph": "HNcmsc"
+        },
+        {
+          "id": "01GXn",
+          "raw": "יְהוָ֔ה",
+          "display": "יְהוָ֔ה",
+          "lemma": "3068",
+          "morph": "HNp"
+        },
+        {
+          "id": "01mmj",
+          "raw": "הִנָּ֥/ךְ",
+          "display": "הִנָּ֥ךְ",
+          "lemma": "2009",
+          "morph": "HTm/Sp2fs"
+        },
+        {
+          "id": "01vT5",
+          "raw": "הָרָ֖ה",
+          "display": "הָרָ֖ה",
+          "lemma": "2030 a",
+          "morph": "HAafsa"
+        },
+        {
+          "id": "01ia1",
+          "raw": "וְ/יֹלַ֣דְתְּ",
+          "display": "וְיֹלַ֣דְתְּ",
+          "lemma": "c/3205",
+          "morph": "HC/Vqrfsa"
+        },
+        {
+          "id": "01Lgd",
+          "raw": "בֵּ֑ן",
+          "display": "בֵּ֑ן",
+          "lemma": "1121 a",
+          "morph": "HNcmsa"
+        },
+        {
+          "id": "01GhB",
+          "raw": "וְ/קָרָ֤את",
+          "display": "וְקָרָ֤את",
+          "lemma": "c/7121",
+          "morph": "HC/Vqq2fs"
+        },
+        {
+          "id": "015PW",
+          "raw": "שְׁמ/וֹ֙",
+          "display": "שְׁמוֹ֙",
+          "lemma": "8034",
+          "morph": "HNcmsc/Sp3ms"
+        },
+        {
+          "id": "013FW",
+          "raw": "יִשְׁמָעֵ֔אל",
+          "display": "יִשְׁמָעֵ֔אל",
+          "lemma": "3458",
+          "morph": "HNp"
+        },
+        {
+          "id": "01jwC",
+          "raw": "כִּֽי",
+          "display": "כִּֽי",
+          "lemma": "3588 a",
+          "morph": "HC"
+        },
+        {
+          "id": "01GmR",
+          "raw": "שָׁמַ֥ע",
+          "display": "שָׁמַ֥ע",
+          "lemma": "8085",
+          "morph": "HVqp3ms"
+        },
+        {
+          "id": "01xun",
+          "raw": "יְהוָ֖ה",
+          "display": "יְהוָ֖ה",
+          "lemma": "3068",
+          "morph": "HNp"
+        },
+        {
+          "id": "01zAv",
+          "raw": "אֶל",
+          "display": "אֶל",
+          "lemma": "413",
+          "morph": "HR"
+        },
+        {
+          "id": "011c2",
+          "raw": "עָנְיֵֽ/ךְ",
+          "display": "עָנְיֵֽךְ",
+          "lemma": "6040",
+          "morph": "HNcmsc/Sp2fs"
+        }
+      ],
+      "positions": [
+        10,
+        12,
+        15
+      ]
+    },
+    {
+      "reference": "Gen.17.7",
+      "ordered_tokens": [
+        {
+          "id": "01F8v",
+          "raw": "וַ/הֲקִמֹתִ֨י",
+          "display": "וַהֲקִמֹתִ֨י",
+          "lemma": "c/6965 b",
+          "morph": "HC/Vhq1cs"
+        },
+        {
+          "id": "016CL",
+          "raw": "אֶת",
+          "display": "אֶת",
+          "lemma": "853",
+          "morph": "HTo"
+        },
+        {
+          "id": "01mjS",
+          "raw": "בְּרִיתִ֜/י",
+          "display": "בְּרִיתִ֜י",
+          "lemma": "1285",
+          "morph": "HNcfsc/Sp1cs"
+        },
+        {
+          "id": "01dzV",
+          "raw": "בֵּינִ֣/י",
+          "display": "בֵּינִ֣י",
+          "lemma": "996",
+          "morph": "HR/Sp1cs"
+        },
+        {
+          "id": "01G8J",
+          "raw": "וּ/בֵינֶ֗/ךָ",
+          "display": "וּבֵינֶ֗ךָ",
+          "lemma": "c/996",
+          "morph": "HC/R/Sp2ms"
+        },
+        {
+          "id": "01pBn",
+          "raw": "וּ/בֵ֨ין",
+          "display": "וּבֵ֨ין",
+          "lemma": "c/996",
+          "morph": "HC/R"
+        },
+        {
+          "id": "01Ecc",
+          "raw": "זַרְעֲ/ךָ֧",
+          "display": "זַרְעֲךָ֧",
+          "lemma": "2233",
+          "morph": "HNcmsc/Sp2ms"
+        },
+        {
+          "id": "01WaP",
+          "raw": "אַחֲרֶ֛י/ךָ",
+          "display": "אַחֲרֶ֛יךָ",
+          "lemma": "310 a",
+          "morph": "HR/Sp2ms"
+        },
+        {
+          "id": "01x2T",
+          "raw": "לְ/דֹרֹתָ֖/ם",
+          "display": "לְדֹרֹתָ֖ם",
+          "lemma": "l/1755",
+          "morph": "HR/Ncmpc/Sp3mp"
+        },
+        {
+          "id": "01HSC",
+          "raw": "לִ/בְרִ֣ית",
+          "display": "לִבְרִ֣ית",
+          "lemma": "l/1285",
+          "morph": "HR/Ncfsc"
+        },
+        {
+          "id": "01sU3",
+          "raw": "עוֹלָ֑ם",
+          "display": "עוֹלָ֑ם",
+          "lemma": "5769",
+          "morph": "HNcmsa"
+        },
+        {
+          "id": "01mBa",
+          "raw": "לִ/הְי֤וֹת",
+          "display": "לִהְי֤וֹת",
+          "lemma": "l/1961",
+          "morph": "HR/Vqc"
+        },
+        {
+          "id": "01XXV",
+          "raw": "לְ/ךָ֙",
+          "display": "לְךָ֙",
+          "lemma": "l",
+          "morph": "HR/Sp2ms"
+        },
+        {
+          "id": "01vSJ",
+          "raw": "לֵֽ/אלֹהִ֔ים",
+          "display": "לֵֽאלֹהִ֔ים",
+          "lemma": "l/430",
+          "morph": "HR/Ncmpa"
+        },
+        {
+          "id": "01VpS",
+          "raw": "וּֽ/לְ/זַרְעֲ/ךָ֖",
+          "display": "וּֽלְזַרְעֲךָ֖",
+          "lemma": "c/l/2233",
+          "morph": "HC/R/Ncmsc/Sp2ms"
+        },
+        {
+          "id": "01hub",
+          "raw": "אַחֲרֶֽי/ךָ",
+          "display": "אַחֲרֶֽיךָ",
+          "lemma": "310 a",
+          "morph": "HR/Sp2ms"
+        }
+      ],
+      "positions": [
+        2,
+        6,
+        9,
+        10,
+        14
+      ]
+    },
+    {
+      "reference": "Gen.17.11",
+      "ordered_tokens": [
+        {
+          "id": "01Do2",
+          "raw": "וּ/נְמַלְתֶּ֕ם",
+          "display": "וּנְמַלְתֶּ֕ם",
+          "lemma": "c/5243 b",
+          "morph": "HC/VNq2mp"
+        },
+        {
+          "id": "01CBX",
+          "raw": "אֵ֖ת",
+          "display": "אֵ֖ת",
+          "lemma": "853",
+          "morph": "HTo"
+        },
+        {
+          "id": "011D5",
+          "raw": "בְּשַׂ֣ר",
+          "display": "בְּשַׂ֣ר",
+          "lemma": "1320",
+          "morph": "HNcmsc"
+        },
+        {
+          "id": "01xwi",
+          "raw": "עָרְלַתְ/כֶ֑ם",
+          "display": "עָרְלַתְכֶ֑ם",
+          "lemma": "6190",
+          "morph": "HNcfsc/Sp2mp"
+        },
+        {
+          "id": "01SM8",
+          "raw": "וְ/הָיָה֙",
+          "display": "וְהָיָה֙",
+          "lemma": "c/1961",
+          "morph": "HC/Vqq3ms"
+        },
+        {
+          "id": "01vUR",
+          "raw": "לְ/א֣וֹת",
+          "display": "לְא֣וֹת",
+          "lemma": "l/226",
+          "morph": "HR/Ncbsc"
+        },
+        {
+          "id": "01PNk",
+          "raw": "בְּרִ֔ית",
+          "display": "בְּרִ֔ית",
+          "lemma": "1285",
+          "morph": "HNcfsa"
+        },
+        {
+          "id": "01tL1",
+          "raw": "בֵּינִ֖/י",
+          "display": "בֵּינִ֖י",
+          "lemma": "996",
+          "morph": "HR/Sp1cs"
+        },
+        {
+          "id": "01jNR",
+          "raw": "וּ/בֵינֵי/כֶֽם",
+          "display": "וּבֵינֵיכֶֽם",
+          "lemma": "c/996",
+          "morph": "HC/R/Sp2mp"
+        }
+      ],
+      "positions": [
+        5,
+        6
+      ]
+    },
+    {
+      "reference": "Gen.17.12",
+      "ordered_tokens": [
+        {
+          "id": "01zpg",
+          "raw": "וּ/בֶן",
+          "display": "וּבֶן",
+          "lemma": "c/1121 a",
+          "morph": "HC/Ncmsc"
+        },
+        {
+          "id": "01HB7",
+          "raw": "שְׁמֹנַ֣ת",
+          "display": "שְׁמֹנַ֣ת",
+          "lemma": "8083",
+          "morph": "HAcmsc"
+        },
+        {
+          "id": "01BkQ",
+          "raw": "יָמִ֗ים",
+          "display": "יָמִ֗ים",
+          "lemma": "3117",
+          "morph": "HNcmpa"
+        },
+        {
+          "id": "01PD3",
+          "raw": "יִמּ֥וֹל",
+          "display": "יִמּ֥וֹל",
+          "lemma": "4135 a",
+          "morph": "HVNi3ms"
+        },
+        {
+          "id": "01FWp",
+          "raw": "לָ/כֶ֛ם",
+          "display": "לָכֶ֛ם",
+          "lemma": "l",
+          "morph": "HR/Sp2mp"
+        },
+        {
+          "id": "012oV",
+          "raw": "כָּל",
+          "display": "כָּל",
+          "lemma": "3605",
+          "morph": "HNcmsc"
+        },
+        {
+          "id": "01ghg",
+          "raw": "זָכָ֖ר",
+          "display": "זָכָ֖ר",
+          "lemma": "2145",
+          "morph": "HAamsa"
+        },
+        {
+          "id": "01x5M",
+          "raw": "לְ/דֹרֹתֵי/כֶ֑ם",
+          "display": "לְדֹרֹתֵיכֶ֑ם",
+          "lemma": "l/1755",
+          "morph": "HR/Ncmpc/Sp2mp"
+        },
+        {
+          "id": "01ViT",
+          "raw": "יְלִ֣יד",
+          "display": "יְלִ֣יד",
+          "lemma": "3211",
+          "morph": "HNcmsc"
+        },
+        {
+          "id": "01jka",
+          "raw": "בָּ֔יִת",
+          "display": "בָּ֔יִת",
+          "lemma": "1004 b",
+          "morph": "HNcmsa"
+        },
+        {
+          "id": "01Hyg",
+          "raw": "וּ/מִקְנַת",
+          "display": "וּמִקְנַת",
+          "lemma": "c/4736",
+          "morph": "HC/Ncfsc"
+        },
+        {
+          "id": "013BN",
+          "raw": "כֶּ֨סֶף֙",
+          "display": "כֶּ֨סֶף֙",
+          "lemma": "3701",
+          "morph": "HNcmsa"
+        },
+        {
+          "id": "01Gqg",
+          "raw": "מִ/כֹּ֣ל",
+          "display": "מִכֹּ֣ל",
+          "lemma": "m/3605",
+          "morph": "HR/Ncmsc"
+        },
+        {
+          "id": "016Rj",
+          "raw": "בֶּן",
+          "display": "בֶּן",
+          "lemma": "1121 a",
+          "morph": "HNcmsc"
+        },
+        {
+          "id": "01bzr",
+          "raw": "נֵכָ֔ר",
+          "display": "נֵכָ֔ר",
+          "lemma": "5236",
+          "morph": "HNcmsa"
+        },
+        {
+          "id": "01nXP",
+          "raw": "אֲשֶׁ֛ר",
+          "display": "אֲשֶׁ֛ר",
+          "lemma": "834 a",
+          "morph": "HTr"
+        },
+        {
+          "id": "01ceA",
+          "raw": "לֹ֥א",
+          "display": "לֹ֥א",
+          "lemma": "3808",
+          "morph": "HTn"
+        },
+        {
+          "id": "01Baa",
+          "raw": "מִֽ/זַּרְעֲ/ךָ֖",
+          "display": "מִֽזַּרְעֲךָ֖",
+          "lemma": "m/2233",
+          "morph": "HR/Ncmsc/Sp2ms"
+        },
+        {
+          "id": "01rR7",
+          "raw": "הֽוּא",
+          "display": "הֽוּא",
+          "lemma": "1931",
+          "morph": "HPp3ms"
+        }
+      ],
+      "positions": [
+        8,
+        10,
+        14,
+        16,
+        17
+      ]
+    },
+    {
+      "reference": "Gen.17.14",
+      "ordered_tokens": [
+        {
+          "id": "01KA6",
+          "raw": "וְ/עָרֵ֣ל",
+          "display": "וְעָרֵ֣ל",
+          "lemma": "c/6189",
+          "morph": "HC/Aamsa"
+        },
+        {
+          "id": "01c6h",
+          "raw": "זָכָ֗ר",
+          "display": "זָכָ֗ר",
+          "lemma": "2145",
+          "morph": "HAamsa"
+        },
+        {
+          "id": "01oqA",
+          "raw": "אֲשֶׁ֤ר",
+          "display": "אֲשֶׁ֤ר",
+          "lemma": "834 a",
+          "morph": "HTr"
+        },
+        {
+          "id": "01FwU",
+          "raw": "לֹֽא",
+          "display": "לֹֽא",
+          "lemma": "3808",
+          "morph": "HTn"
+        },
+        {
+          "id": "019Yo",
+          "raw": "יִמּוֹל֙",
+          "display": "יִמּוֹל֙",
+          "lemma": "4135 a",
+          "morph": "HVNi3ms"
+        },
+        {
+          "id": "01jBe",
+          "raw": "אֶת",
+          "display": "אֶת",
+          "lemma": "853",
+          "morph": "HTo"
+        },
+        {
+          "id": "01t1Z",
+          "raw": "בְּשַׂ֣ר",
+          "display": "בְּשַׂ֣ר",
+          "lemma": "1320",
+          "morph": "HNcmsc"
+        },
+        {
+          "id": "01hvs",
+          "raw": "עָרְלָת֔/וֹ",
+          "display": "עָרְלָת֔וֹ",
+          "lemma": "6190",
+          "morph": "HNcfsc/Sp3ms"
+        },
+        {
+          "id": "01J2L",
+          "raw": "וְ/נִכְרְתָ֛ה",
+          "display": "וְנִכְרְתָ֛ה",
+          "lemma": "c/3772",
+          "morph": "HC/VNq3fs"
+        },
+        {
+          "id": "01c7R",
+          "raw": "הַ/נֶּ֥פֶשׁ",
+          "display": "הַנֶּ֥פֶשׁ",
+          "lemma": "d/5315",
+          "morph": "HTd/Ncbsa"
+        },
+        {
+          "id": "01Yoy",
+          "raw": "הַ/הִ֖וא",
+          "display": "הַהִ֖וא",
+          "lemma": "d/1931",
+          "morph": "HTd/Pp3fs"
+        },
+        {
+          "id": "01HqH",
+          "raw": "מֵ/עַמֶּ֑י/הָ",
+          "display": "מֵעַמֶּ֑יהָ",
+          "lemma": "m/5971 b",
+          "morph": "HR/Ncmpc/Sp3fs"
+        },
+        {
+          "id": "01fWw",
+          "raw": "אֶת",
+          "display": "אֶת",
+          "lemma": "853",
+          "morph": "HTo"
+        },
+        {
+          "id": "01HSo",
+          "raw": "בְּרִיתִ֖/י",
+          "display": "בְּרִיתִ֖י",
+          "lemma": "1285",
+          "morph": "HNcfsc/Sp1cs"
+        },
+        {
+          "id": "015Sv",
+          "raw": "הֵפַֽר",
+          "display": "הֵפַֽר",
+          "lemma": "6565 a",
+          "morph": "HVhp3ms"
+        }
+      ],
+      "positions": [
+        8,
+        9,
+        13,
+        14
+      ]
+    },
+    {
+      "reference": "Gen.17.19",
+      "ordered_tokens": [
+        {
+          "id": "01zYs",
+          "raw": "וַ/יֹּ֣אמֶר",
+          "display": "וַיֹּ֣אמֶר",
+          "lemma": "c/559",
+          "morph": "HC/Vqw3ms"
+        },
+        {
+          "id": "01t82",
+          "raw": "אֱלֹהִ֗ים",
+          "display": "אֱלֹהִ֗ים",
+          "lemma": "430",
+          "morph": "HNcmpa"
+        },
+        {
+          "id": "01Lnu",
+          "raw": "אֲבָל֙",
+          "display": "אֲבָל֙",
+          "lemma": "61",
+          "morph": "HD"
+        },
+        {
+          "id": "01ko3",
+          "raw": "שָׂרָ֣ה",
+          "display": "שָׂרָ֣ה",
+          "lemma": "8283",
+          "morph": "HNp"
+        },
+        {
+          "id": "01LAQ",
+          "raw": "אִשְׁתְּ/ךָ֗",
+          "display": "אִשְׁתְּךָ֗",
+          "lemma": "802",
+          "morph": "HNcfsc/Sp2ms"
+        },
+        {
+          "id": "01kre",
+          "raw": "יֹלֶ֤דֶת",
+          "display": "יֹלֶ֤דֶת",
+          "lemma": "3205",
+          "morph": "HVqrfsa"
+        },
+        {
+          "id": "014VQ",
+          "raw": "לְ/ךָ֙",
+          "display": "לְךָ֙",
+          "lemma": "l",
+          "morph": "HR/Sp2ms"
+        },
+        {
+          "id": "01vXv",
+          "raw": "בֵּ֔ן",
+          "display": "בֵּ֔ן",
+          "lemma": "1121 a",
+          "morph": "HNcmsa"
+        },
+        {
+          "id": "01aca",
+          "raw": "וְ/קָרָ֥אתָ",
+          "display": "וְקָרָ֥אתָ",
+          "lemma": "c/7121",
+          "morph": "HC/Vqq2ms"
+        },
+        {
+          "id": "01B8J",
+          "raw": "אֶת",
+          "display": "אֶת",
+          "lemma": "853",
+          "morph": "HTo"
+        },
+        {
+          "id": "016iZ",
+          "raw": "שְׁמ֖/וֹ",
+          "display": "שְׁמ֖וֹ",
+          "lemma": "8034",
+          "morph": "HNcmsc/Sp3ms"
+        },
+        {
+          "id": "01qCy",
+          "raw": "יִצְחָ֑ק",
+          "display": "יִצְחָ֑ק",
+          "lemma": "3327",
+          "morph": "HNp"
+        },
+        {
+          "id": "01jG7",
+          "raw": "וַ/הֲקִמֹתִ֨י",
+          "display": "וַהֲקִמֹתִ֨י",
+          "lemma": "c/6965 b",
+          "morph": "HC/Vhq1cs"
+        },
+        {
+          "id": "01C4J",
+          "raw": "אֶת",
+          "display": "אֶת",
+          "lemma": "853",
+          "morph": "HTo"
+        },
+        {
+          "id": "01Xc8",
+          "raw": "בְּרִיתִ֥/י",
+          "display": "בְּרִיתִ֥י",
+          "lemma": "1285",
+          "morph": "HNcfsc/Sp1cs"
+        },
+        {
+          "id": "01q7V",
+          "raw": "אִתּ֛/וֹ",
+          "display": "אִתּ֛וֹ",
+          "lemma": "854",
+          "morph": "HR/Sp3ms"
+        },
+        {
+          "id": "013hw",
+          "raw": "לִ/בְרִ֥ית",
+          "display": "לִבְרִ֥ית",
+          "lemma": "l/1285",
+          "morph": "HR/Ncfsc"
+        },
+        {
+          "id": "01qQm",
+          "raw": "עוֹלָ֖ם",
+          "display": "עוֹלָ֖ם",
+          "lemma": "5769",
+          "morph": "HNcmsa"
+        },
+        {
+          "id": "01tA2",
+          "raw": "לְ/זַרְע֥/וֹ",
+          "display": "לְזַרְע֥וֹ",
+          "lemma": "l/2233",
+          "morph": "HR/Ncmsc/Sp3ms"
+        },
+        {
+          "id": "019ZJ",
+          "raw": "אַחֲרָֽי/ו",
+          "display": "אַחֲרָֽיו",
+          "lemma": "310 a",
+          "morph": "HR/Sp3ms"
+        }
+      ],
+      "positions": [
+        2,
+        3,
+        11,
+        12,
+        14,
+        18
+      ]
+    },
+    {
+      "reference": "Gen.17.20",
+      "ordered_tokens": [
+        {
+          "id": "018mZ",
+          "raw": "וּֽ/לְ/יִשְׁמָעֵ֘אל",
+          "display": "וּֽלְיִשְׁמָעֵ֘אל",
+          "lemma": "c/l/3458",
+          "morph": "HC/R/Np"
+        },
+        {
+          "id": "013dL",
+          "raw": "שְׁמַעְתִּי/ךָ֒",
+          "display": "שְׁמַעְתִּיךָ֒",
+          "lemma": "8085",
+          "morph": "HVqp1cs/Sp2ms"
+        },
+        {
+          "id": "01nqx",
+          "raw": "הִנֵּ֣ה",
+          "display": "הִנֵּ֣ה",
+          "lemma": "2009",
+          "morph": "HTm"
+        },
+        {
+          "id": "01kZH",
+          "raw": "בֵּרַ֣כְתִּי",
+          "display": "בֵּרַ֣כְתִּי",
+          "lemma": "1288",
+          "morph": "HVpp1cs"
+        },
+        {
+          "id": "016Ly",
+          "raw": "אֹת֗/וֹ",
+          "display": "אֹת֗וֹ",
+          "lemma": "853",
+          "morph": "HTo/Sp3ms"
+        },
+        {
+          "id": "01Azm",
+          "raw": "וְ/הִפְרֵיתִ֥י",
+          "display": "וְהִפְרֵיתִ֥י",
+          "lemma": "c/6509",
+          "morph": "HC/Vhq1cs"
+        },
+        {
+          "id": "01AuX",
+          "raw": "אֹת֛/וֹ",
+          "display": "אֹת֛וֹ",
+          "lemma": "853",
+          "morph": "HTo/Sp3ms"
+        },
+        {
+          "id": "01gS3",
+          "raw": "וְ/הִרְבֵּיתִ֥י",
+          "display": "וְהִרְבֵּיתִ֥י",
+          "lemma": "c/7235 a",
+          "morph": "HC/Vhq1cs"
+        },
+        {
+          "id": "01WLs",
+          "raw": "אֹת֖/וֹ",
+          "display": "אֹת֖וֹ",
+          "lemma": "853",
+          "morph": "HTo/Sp3ms"
+        },
+        {
+          "id": "0172j",
+          "raw": "בִּ/מְאֹ֣ד",
+          "display": "בִּמְאֹ֣ד",
+          "lemma": "b/3966",
+          "morph": "HR/D"
+        },
+        {
+          "id": "01JA8",
+          "raw": "מְאֹ֑ד",
+          "display": "מְאֹ֑ד",
+          "lemma": "3966",
+          "morph": "HD"
+        },
+        {
+          "id": "0133v",
+          "raw": "שְׁנֵים",
+          "display": "שְׁנֵים",
+          "lemma": "8147",
+          "morph": "HAcmda"
+        },
+        {
+          "id": "01cuG",
+          "raw": "עָשָׂ֤ר",
+          "display": "עָשָׂ֤ר",
+          "lemma": "6240",
+          "morph": "HAcmsa"
+        },
+        {
+          "id": "01F8H",
+          "raw": "נְשִׂיאִם֙",
+          "display": "נְשִׂיאִם֙",
+          "lemma": "5387 a",
+          "morph": "HNcmpa"
+        },
+        {
+          "id": "012fZ",
+          "raw": "יוֹלִ֔יד",
+          "display": "יוֹלִ֔יד",
+          "lemma": "3205",
+          "morph": "HVhi3ms"
+        },
+        {
+          "id": "019FM",
+          "raw": "וּ/נְתַתִּ֖י/ו",
+          "display": "וּנְתַתִּ֖יו",
+          "lemma": "c/5414",
+          "morph": "HC/Vqq1cs/Sp3ms"
+        },
+        {
+          "id": "019zz",
+          "raw": "לְ/ג֥וֹי",
+          "display": "לְג֥וֹי",
+          "lemma": "l/1471 a",
+          "morph": "HR/Ncmsa"
+        },
+        {
+          "id": "018WW",
+          "raw": "גָּדֽוֹל",
+          "display": "גָּדֽוֹל",
+          "lemma": "1419 a",
+          "morph": "HAamsa"
+        }
+      ],
+      "positions": [
+        0,
+        1,
+        3,
+        13,
+        16
+      ]
+    },
+    {
+      "reference": "Gen.17.21",
+      "ordered_tokens": [
+        {
+          "id": "01Ztw",
+          "raw": "וְ/אֶת",
+          "display": "וְאֶת",
+          "lemma": "c/853",
+          "morph": "HC/To"
+        },
+        {
+          "id": "01Rro",
+          "raw": "בְּרִיתִ֖/י",
+          "display": "בְּרִיתִ֖י",
+          "lemma": "1285",
+          "morph": "HNcfsc/Sp1cs"
+        },
+        {
+          "id": "01ymu",
+          "raw": "אָקִ֣ים",
+          "display": "אָקִ֣ים",
+          "lemma": "6965 b",
+          "morph": "HVhi1cs"
+        },
+        {
+          "id": "01RrX",
+          "raw": "אֶת",
+          "display": "אֶת",
+          "lemma": "854",
+          "morph": "HR"
+        },
+        {
+          "id": "01omm",
+          "raw": "יִצְחָ֑ק",
+          "display": "יִצְחָ֑ק",
+          "lemma": "3327",
+          "morph": "HNp"
+        },
+        {
+          "id": "01LfE",
+          "raw": "אֲשֶׁר֩",
+          "display": "אֲשֶׁר֩",
+          "lemma": "834 a",
+          "morph": "HTr"
+        },
+        {
+          "id": "01KT7",
+          "raw": "תֵּלֵ֨ד",
+          "display": "תֵּלֵ֨ד",
+          "lemma": "3205",
+          "morph": "HVqi3fs"
+        },
+        {
+          "id": "01fGo",
+          "raw": "לְ/ךָ֤",
+          "display": "לְךָ֤",
+          "lemma": "l",
+          "morph": "HR/Sp2ms"
+        },
+        {
+          "id": "01EoR",
+          "raw": "שָׂרָה֙",
+          "display": "שָׂרָה֙",
+          "lemma": "8283",
+          "morph": "HNp"
+        },
+        {
+          "id": "01LQH",
+          "raw": "לַ/מּוֹעֵ֣ד",
+          "display": "לַמּוֹעֵ֣ד",
+          "lemma": "l/4150",
+          "morph": "HRd/Ncmsa"
+        },
+        {
+          "id": "01bmm",
+          "raw": "הַ/זֶּ֔ה",
+          "display": "הַזֶּ֔ה",
+          "lemma": "d/2088",
+          "morph": "HTd/Pdxms"
+        },
+        {
+          "id": "01oHh",
+          "raw": "בַּ/שָּׁנָ֖ה",
+          "display": "בַּשָּׁנָ֖ה",
+          "lemma": "b/8141",
+          "morph": "HRd/Ncfsa"
+        },
+        {
+          "id": "01Wc4",
+          "raw": "הָ/אַחֶֽרֶת",
+          "display": "הָאַחֶֽרֶת",
+          "lemma": "d/312",
+          "morph": "HTd/Aafsa"
+        }
+      ],
+      "positions": [
+        1,
+        2,
+        4,
+        8,
+        9
+      ]
+    },
+    {
+      "reference": "Gen.17.23",
+      "ordered_tokens": [
+        {
+          "id": "01Yp6",
+          "raw": "וַ/יִּקַּ֨ח",
+          "display": "וַיִּקַּ֨ח",
+          "lemma": "c/3947",
+          "morph": "HC/Vqw3ms"
+        },
+        {
+          "id": "01VcG",
+          "raw": "אַבְרָהָ֜ם",
+          "display": "אַבְרָהָ֜ם",
+          "lemma": "85",
+          "morph": "HNp"
+        },
+        {
+          "id": "01ehE",
+          "raw": "אֶת",
+          "display": "אֶת",
+          "lemma": "853",
+          "morph": "HTo"
+        },
+        {
+          "id": "01hvg",
+          "raw": "יִשְׁמָעֵ֣אל",
+          "display": "יִשְׁמָעֵ֣אל",
+          "lemma": "3458",
+          "morph": "HNp"
+        },
+        {
+          "id": "015Zp",
+          "raw": "בְּנ֗/וֹ",
+          "display": "בְּנ֗וֹ",
+          "lemma": "1121 a",
+          "morph": "HNcmsc/Sp3ms"
+        },
+        {
+          "id": "01Nw9",
+          "raw": "וְ/אֵ֨ת",
+          "display": "וְאֵ֨ת",
+          "lemma": "c/853",
+          "morph": "HC/To"
+        },
+        {
+          "id": "01MNP",
+          "raw": "כָּל",
+          "display": "כָּל",
+          "lemma": "3605",
+          "morph": "HNcmsc"
+        },
+        {
+          "id": "01kig",
+          "raw": "יְלִידֵ֤י",
+          "display": "יְלִידֵ֤י",
+          "lemma": "3211",
+          "morph": "HNcmpc"
+        },
+        {
+          "id": "01rHR",
+          "raw": "בֵית/וֹ֙",
+          "display": "בֵיתוֹ֙",
+          "lemma": "1004 b",
+          "morph": "HNcmsc/Sp3ms"
+        },
+        {
+          "id": "01vq2",
+          "raw": "וְ/אֵת֙",
+          "display": "וְאֵת֙",
+          "lemma": "c/853",
+          "morph": "HC/To"
+        },
+        {
+          "id": "01Exx",
+          "raw": "כָּל",
+          "display": "כָּל",
+          "lemma": "3605",
+          "morph": "HNcmsc"
+        },
+        {
+          "id": "01vaE",
+          "raw": "מִקְנַ֣ת",
+          "display": "מִקְנַ֣ת",
+          "lemma": "4736",
+          "morph": "HNcfsc"
+        },
+        {
+          "id": "01H2u",
+          "raw": "כַּסְפּ֔/וֹ",
+          "display": "כַּסְפּ֔וֹ",
+          "lemma": "3701",
+          "morph": "HNcmsc/Sp3ms"
+        },
+        {
+          "id": "01iog",
+          "raw": "כָּל",
+          "display": "כָּל",
+          "lemma": "3605",
+          "morph": "HNcmsc"
+        },
+        {
+          "id": "01ZR9",
+          "raw": "זָכָ֕ר",
+          "display": "זָכָ֕ר",
+          "lemma": "2145",
+          "morph": "HAamsa"
+        },
+        {
+          "id": "01z2U",
+          "raw": "בְּ/אַנְשֵׁ֖י",
+          "display": "בְּאַנְשֵׁ֖י",
+          "lemma": "b/376",
+          "morph": "HR/Ncmpc"
+        },
+        {
+          "id": "01rrY",
+          "raw": "בֵּ֣ית",
+          "display": "בֵּ֣ית",
+          "lemma": "1004 b",
+          "morph": "HNcmsc"
+        },
+        {
+          "id": "01bPn",
+          "raw": "אַבְרָהָ֑ם",
+          "display": "אַבְרָהָ֑ם",
+          "lemma": "85",
+          "morph": "HNp"
+        },
+        {
+          "id": "01cD3",
+          "raw": "וַ/יָּ֜מָל",
+          "display": "וַיָּ֜מָל",
+          "lemma": "c/4135 a",
+          "morph": "HC/Vqw3ms"
+        },
+        {
+          "id": "01cLr",
+          "raw": "אֶת",
+          "display": "אֶת",
+          "lemma": "853",
+          "morph": "HTo"
+        },
+        {
+          "id": "01Qpi",
+          "raw": "בְּשַׂ֣ר",
+          "display": "בְּשַׂ֣ר",
+          "lemma": "1320",
+          "morph": "HNcmsc"
+        },
+        {
+          "id": "01p6Q",
+          "raw": "עָרְלָתָ֗/ם",
+          "display": "עָרְלָתָ֗ם",
+          "lemma": "6190",
+          "morph": "HNcfsc/Sp3mp"
+        },
+        {
+          "id": "01dvn",
+          "raw": "בְּ/עֶ֨צֶם֙",
+          "display": "בְּעֶ֨צֶם֙",
+          "lemma": "b/6106",
+          "morph": "HR/Ncfsc"
+        },
+        {
+          "id": "01eV2",
+          "raw": "הַ/יּ֣וֹם",
+          "display": "הַיּ֣וֹם",
+          "lemma": "d/3117",
+          "morph": "HTd/Ncmsa"
+        },
+        {
+          "id": "01Juw",
+          "raw": "הַ/זֶּ֔ה",
+          "display": "הַזֶּ֔ה",
+          "lemma": "d/2088",
+          "morph": "HTd/Pdxms"
+        },
+        {
+          "id": "01f7A",
+          "raw": "כַּ/אֲשֶׁ֛ר",
+          "display": "כַּאֲשֶׁ֛ר",
+          "lemma": "k/834 d",
+          "morph": "HR/Tr"
+        },
+        {
+          "id": "01nU3",
+          "raw": "דִּבֶּ֥ר",
+          "display": "דִּבֶּ֥ר",
+          "lemma": "1696",
+          "morph": "HVpp3ms"
+        },
+        {
+          "id": "01i3X",
+          "raw": "אִתּ֖/וֹ",
+          "display": "אִתּ֖וֹ",
+          "lemma": "854",
+          "morph": "HR/Sp3ms"
+        },
+        {
+          "id": "01cws",
+          "raw": "אֱלֹהִֽים",
+          "display": "אֱלֹהִֽים",
+          "lemma": "430",
+          "morph": "HNcmpa"
+        }
+      ],
+      "positions": [
+        3,
+        4,
+        8,
+        11,
+        18
+      ]
+    },
+    {
+      "reference": "Gen.21.10",
+      "ordered_tokens": [
+        {
+          "id": "01GZQ",
+          "raw": "וַ/תֹּ֨אמֶר֙",
+          "display": "וַתֹּ֨אמֶר֙",
+          "lemma": "c/559",
+          "morph": "HC/Vqw3fs"
+        },
+        {
+          "id": "01T81",
+          "raw": "לְ/אַבְרָהָ֔ם",
+          "display": "לְאַבְרָהָ֔ם",
+          "lemma": "l/85",
+          "morph": "HR/Np"
+        },
+        {
+          "id": "016mf",
+          "raw": "גָּרֵ֛שׁ",
+          "display": "גָּרֵ֛שׁ",
+          "lemma": "1644",
+          "morph": "HVpv2ms"
+        },
+        {
+          "id": "01mfQ",
+          "raw": "הָ/אָמָ֥ה",
+          "display": "הָאָמָ֥ה",
+          "lemma": "d/519",
+          "morph": "HTd/Ncfsa"
+        },
+        {
+          "id": "01DE4",
+          "raw": "הַ/זֹּ֖את",
+          "display": "הַזֹּ֖את",
+          "lemma": "d/2063",
+          "morph": "HTd/Pdxfs"
+        },
+        {
+          "id": "01GHd",
+          "raw": "וְ/אֶת",
+          "display": "וְאֶת",
+          "lemma": "c/853",
+          "morph": "HC/To"
+        },
+        {
+          "id": "01CbA",
+          "raw": "בְּנָ֑/הּ",
+          "display": "בְּנָ֑הּ",
+          "lemma": "1121 a",
+          "morph": "HNcmsc/Sp3fs"
+        },
+        {
+          "id": "01KAe",
+          "raw": "כִּ֣י",
+          "display": "כִּ֣י",
+          "lemma": "3588 a",
+          "morph": "HC"
+        },
+        {
+          "id": "01Qvc",
+          "raw": "לֹ֤א",
+          "display": "לֹ֤א",
+          "lemma": "3808",
+          "morph": "HTn"
+        },
+        {
+          "id": "01sjF",
+          "raw": "יִירַשׁ֙",
+          "display": "יִירַשׁ֙",
+          "lemma": "3423",
+          "morph": "HVqi3ms"
+        },
+        {
+          "id": "01rmr",
+          "raw": "בֶּן",
+          "display": "בֶּן",
+          "lemma": "1121 a",
+          "morph": "HNcmsc"
+        },
+        {
+          "id": "01Psc",
+          "raw": "הָ/אָמָ֣ה",
+          "display": "הָאָמָ֣ה",
+          "lemma": "d/519",
+          "morph": "HTd/Ncfsa"
+        },
+        {
+          "id": "01Ab6",
+          "raw": "הַ/זֹּ֔את",
+          "display": "הַזֹּ֔את",
+          "lemma": "d/2063",
+          "morph": "HTd/Pdxfs"
+        },
+        {
+          "id": "011TR",
+          "raw": "עִם",
+          "display": "עִם",
+          "lemma": "5973 a",
+          "morph": "HR"
+        },
+        {
+          "id": "01u5H",
+          "raw": "בְּנִ֖/י",
+          "display": "בְּנִ֖י",
+          "lemma": "1121 a",
+          "morph": "HNcmsc/Sp1cs"
+        },
+        {
+          "id": "01MQc",
+          "raw": "עִם",
+          "display": "עִם",
+          "lemma": "5973 a",
+          "morph": "HR"
+        },
+        {
+          "id": "01Wfn",
+          "raw": "יִצְחָֽק",
+          "display": "יִצְחָֽק",
+          "lemma": "3327",
+          "morph": "HNp"
+        }
+      ],
+      "positions": [
+        8,
+        9,
+        14,
+        16
+      ]
+    },
+    {
+      "reference": "Gen.21.13",
+      "ordered_tokens": [
+        {
+          "id": "016MB",
+          "raw": "וְ/גַ֥ם",
+          "display": "וְגַ֥ם",
+          "lemma": "c/1571",
+          "morph": "HC/Ta"
+        },
+        {
+          "id": "01fQv",
+          "raw": "אֶת",
+          "display": "אֶת",
+          "lemma": "853",
+          "morph": "HTo"
+        },
+        {
+          "id": "01Dvr",
+          "raw": "בֶּן",
+          "display": "בֶּן",
+          "lemma": "1121 a",
+          "morph": "HNcmsc"
+        },
+        {
+          "id": "01tYy",
+          "raw": "הָ/אָמָ֖ה",
+          "display": "הָאָמָ֖ה",
+          "lemma": "d/519",
+          "morph": "HTd/Ncfsa"
+        },
+        {
+          "id": "01Zje",
+          "raw": "לְ/ג֣וֹי",
+          "display": "לְג֣וֹי",
+          "lemma": "l/1471 a",
+          "morph": "HR/Ncmsa"
+        },
+        {
+          "id": "014VK",
+          "raw": "אֲשִׂימֶ֑/נּוּ",
+          "display": "אֲשִׂימֶ֑נּוּ",
+          "lemma": "7760 a",
+          "morph": "HVqi1cs/Sp3ms"
+        },
+        {
+          "id": "01M3S",
+          "raw": "כִּ֥י",
+          "display": "כִּ֥י",
+          "lemma": "3588 a",
+          "morph": "HC"
+        },
+        {
+          "id": "01nqN",
+          "raw": "זַרְעֲ/ךָ֖",
+          "display": "זַרְעֲךָ֖",
+          "lemma": "2233",
+          "morph": "HNcmsc/Sp2ms"
+        },
+        {
+          "id": "01dMv",
+          "raw": "הֽוּא",
+          "display": "הֽוּא",
+          "lemma": "1931",
+          "morph": "HPp3ms"
+        }
+      ],
+      "positions": [
+        4,
+        7
+      ]
+    },
+    {
+      "reference": "Gen.25.5",
+      "ordered_tokens": [
+        {
+          "id": "01ErY",
+          "raw": "וַ/יִּתֵּ֧ן",
+          "display": "וַיִּתֵּ֧ן",
+          "lemma": "c/5414",
+          "morph": "HC/Vqw3ms"
+        },
+        {
+          "id": "01SDV",
+          "raw": "אַבְרָהָ֛ם",
+          "display": "אַבְרָהָ֛ם",
+          "lemma": "85",
+          "morph": "HNp"
+        },
+        {
+          "id": "01S5U",
+          "raw": "אֶת",
+          "display": "אֶת",
+          "lemma": "853",
+          "morph": "HTo"
+        },
+        {
+          "id": "01rBc",
+          "raw": "כָּל",
+          "display": "כָּל",
+          "lemma": "3605",
+          "morph": "HNcmsc"
+        },
+        {
+          "id": "01n6K",
+          "raw": "אֲשֶׁר",
+          "display": "אֲשֶׁר",
+          "lemma": "834 a",
+          "morph": "HTr"
+        },
+        {
+          "id": "01KR8",
+          "raw": "ל֖/וֹ",
+          "display": "ל֖וֹ",
+          "lemma": "l",
+          "morph": "HR/Sp3ms"
+        },
+        {
+          "id": "01bXf",
+          "raw": "לְ/יִצְחָֽק",
+          "display": "לְיִצְחָֽק",
+          "lemma": "l/3327",
+          "morph": "HR/Np"
+        }
+      ],
+      "positions": [
+        3,
+        6
+      ]
+    },
+    {
+      "reference": "Gen.26.3",
+      "ordered_tokens": [
+        {
+          "id": "01MGb",
+          "raw": "גּ֚וּר",
+          "display": "גּ֚וּר",
+          "lemma": "1481 a",
+          "morph": "HVqv2ms"
+        },
+        {
+          "id": "01BsP",
+          "raw": "בָּ/אָ֣רֶץ",
+          "display": "בָּאָ֣רֶץ",
+          "lemma": "b/776",
+          "morph": "HRd/Ncbsa"
+        },
+        {
+          "id": "01x9n",
+          "raw": "הַ/זֹּ֔את",
+          "display": "הַזֹּ֔את",
+          "lemma": "d/2063",
+          "morph": "HTd/Pdxfs"
+        },
+        {
+          "id": "01e4W",
+          "raw": "וְ/אֶֽהְיֶ֥ה",
+          "display": "וְאֶֽהְיֶ֥ה",
+          "lemma": "c/1961",
+          "morph": "HC/Vqi1cs"
+        },
+        {
+          "id": "01ukG",
+          "raw": "עִמְּ/ךָ֖",
+          "display": "עִמְּךָ֖",
+          "lemma": "5973 a",
+          "morph": "HR/Sp2ms"
+        },
+        {
+          "id": "01P19",
+          "raw": "וַ/אֲבָרְכֶ֑/ךָּ",
+          "display": "וַאֲבָרְכֶ֑ךָּ",
+          "lemma": "c/1288",
+          "morph": "HC/Vpi1cs/Sp2ms"
+        },
+        {
+          "id": "01YBg",
+          "raw": "כִּֽי",
+          "display": "כִּֽי",
+          "lemma": "3588 a",
+          "morph": "HC"
+        },
+        {
+          "id": "01tJt",
+          "raw": "לְ/ךָ֣",
+          "display": "לְךָ֣",
+          "lemma": "l",
+          "morph": "HR/Sp2ms"
+        },
+        {
+          "id": "01T3b",
+          "raw": "וּֽ/לְ/זַרְעֲ/ךָ֗",
+          "display": "וּֽלְזַרְעֲךָ֗",
+          "lemma": "c/l/2233",
+          "morph": "HC/R/Ncmsc/Sp2ms"
+        },
+        {
+          "id": "01zpd",
+          "raw": "אֶתֵּן֙",
+          "display": "אֶתֵּן֙",
+          "lemma": "5414",
+          "morph": "HVqi1cs"
+        },
+        {
+          "id": "01fo4",
+          "raw": "אֶת",
+          "display": "אֶת",
+          "lemma": "853",
+          "morph": "HTo"
+        },
+        {
+          "id": "01JcQ",
+          "raw": "כָּל",
+          "display": "כָּל",
+          "lemma": "3605",
+          "morph": "HNcmsc"
+        },
+        {
+          "id": "01nsG",
+          "raw": "הָֽ/אֲרָצֹ֣ת",
+          "display": "הָֽאֲרָצֹ֣ת",
+          "lemma": "d/776",
+          "morph": "HTd/Ncbpa"
+        },
+        {
+          "id": "01gsU",
+          "raw": "הָ/אֵ֔ל",
+          "display": "הָאֵ֔ל",
+          "lemma": "d/411",
+          "morph": "HTd/Pdxcp"
+        },
+        {
+          "id": "017qg",
+          "raw": "וַ/הֲקִֽמֹתִי֙",
+          "display": "וַהֲקִֽמֹתִי֙",
+          "lemma": "c/6965 b",
+          "morph": "HC/Vhq1cs"
+        },
+        {
+          "id": "01e5s",
+          "raw": "אֶת",
+          "display": "אֶת",
+          "lemma": "853",
+          "morph": "HTo"
+        },
+        {
+          "id": "01W55",
+          "raw": "הַ/שְּׁבֻעָ֔ה",
+          "display": "הַשְּׁבֻעָ֔ה",
+          "lemma": "d/7621",
+          "morph": "HTd/Ncfsa"
+        },
+        {
+          "id": "01M2X",
+          "raw": "אֲשֶׁ֥ר",
+          "display": "אֲשֶׁ֥ר",
+          "lemma": "834 a",
+          "morph": "HTr"
+        },
+        {
+          "id": "01n34",
+          "raw": "נִשְׁבַּ֖עְתִּי",
+          "display": "נִשְׁבַּ֖עְתִּי",
+          "lemma": "7650",
+          "morph": "HVNp1cs"
+        },
+        {
+          "id": "01mvp",
+          "raw": "לְ/אַבְרָהָ֥ם",
+          "display": "לְאַבְרָהָ֥ם",
+          "lemma": "l/85",
+          "morph": "HR/Np"
+        },
+        {
+          "id": "01sxM",
+          "raw": "אָבִֽי/ךָ",
+          "display": "אָבִֽיךָ",
+          "lemma": "1",
+          "morph": "HNcmsc/Sp2ms"
+        }
+      ],
+      "positions": [
+        5,
+        8,
+        14,
+        16
+      ]
+    },
+    {
+      "reference": "Gen.28.13",
+      "ordered_tokens": [
+        {
+          "id": "01zn9",
+          "raw": "וְ/הִנֵּ֨ה",
+          "display": "וְהִנֵּ֨ה",
+          "lemma": "c/2009",
+          "morph": "HC/Tm"
+        },
+        {
+          "id": "01Mha",
+          "raw": "יְהוָ֜ה",
+          "display": "יְהוָ֜ה",
+          "lemma": "3068",
+          "morph": "HNp"
+        },
+        {
+          "id": "01N7b",
+          "raw": "נִצָּ֣ב",
+          "display": "נִצָּ֣ב",
+          "lemma": "5324",
+          "morph": "HVNrmsa"
+        },
+        {
+          "id": "01d2k",
+          "raw": "עָלָי/ו֮",
+          "display": "עָלָיו֮",
+          "lemma": "5921 a",
+          "morph": "HR/Sp3ms"
+        },
+        {
+          "id": "014SL",
+          "raw": "וַ/יֹּאמַר֒",
+          "display": "וַיֹּאמַר֒",
+          "lemma": "c/559",
+          "morph": "HC/Vqw3ms"
+        },
+        {
+          "id": "01mgz",
+          "raw": "אֲנִ֣י",
+          "display": "אֲנִ֣י",
+          "lemma": "589",
+          "morph": "HPp1cs"
+        },
+        {
+          "id": "01EqE",
+          "raw": "יְהוָ֗ה",
+          "display": "יְהוָ֗ה",
+          "lemma": "3068",
+          "morph": "HNp"
+        },
+        {
+          "id": "01hRU",
+          "raw": "אֱלֹהֵי֙",
+          "display": "אֱלֹהֵי֙",
+          "lemma": "430",
+          "morph": "HNcmpc"
+        },
+        {
+          "id": "01fkK",
+          "raw": "אַבְרָהָ֣ם",
+          "display": "אַבְרָהָ֣ם",
+          "lemma": "85",
+          "morph": "HNp"
+        },
+        {
+          "id": "01G6m",
+          "raw": "אָבִ֔י/ךָ",
+          "display": "אָבִ֔יךָ",
+          "lemma": "1",
+          "morph": "HNcmsc/Sp2ms"
+        },
+        {
+          "id": "01KKj",
+          "raw": "וֵ/אלֹהֵ֖י",
+          "display": "וֵאלֹהֵ֖י",
+          "lemma": "c/430",
+          "morph": "HC/Ncmpc"
+        },
+        {
+          "id": "01wRc",
+          "raw": "יִצְחָ֑ק",
+          "display": "יִצְחָ֑ק",
+          "lemma": "3327",
+          "morph": "HNp"
+        },
+        {
+          "id": "017oV",
+          "raw": "הָ/אָ֗רֶץ",
+          "display": "הָאָ֗רֶץ",
+          "lemma": "d/776",
+          "morph": "HTd/Ncbsa"
+        },
+        {
+          "id": "01w65",
+          "raw": "אֲשֶׁ֤ר",
+          "display": "אֲשֶׁ֤ר",
+          "lemma": "834 a",
+          "morph": "HTr"
+        },
+        {
+          "id": "01WrZ",
+          "raw": "אַתָּה֙",
+          "display": "אַתָּה֙",
+          "lemma": "859 a",
+          "morph": "HPp2ms"
+        },
+        {
+          "id": "01by8",
+          "raw": "שֹׁכֵ֣ב",
+          "display": "שֹׁכֵ֣ב",
+          "lemma": "7901",
+          "morph": "HVqrmsa"
+        },
+        {
+          "id": "01W3R",
+          "raw": "עָלֶ֔י/הָ",
+          "display": "עָלֶ֔יהָ",
+          "lemma": "5921 a",
+          "morph": "HR/Sp3fs"
+        },
+        {
+          "id": "01nzB",
+          "raw": "לְ/ךָ֥",
+          "display": "לְךָ֥",
+          "lemma": "l",
+          "morph": "HR/Sp2ms"
+        },
+        {
+          "id": "01g2B",
+          "raw": "אֶתְּנֶ֖/נָּה",
+          "display": "אֶתְּנֶ֖נָּה",
+          "lemma": "5414",
+          "morph": "HVqi1cs/Sp3fs"
+        },
+        {
+          "id": "01And",
+          "raw": "וּ/לְ/זַרְעֶֽ/ךָ",
+          "display": "וּלְזַרְעֶֽךָ",
+          "lemma": "c/l/2233",
+          "morph": "HC/R/Ncmsc/Sp2ms"
+        }
+      ],
+      "positions": [
+        6,
+        11,
+        18,
+        19
+      ]
+    },
+    {
+      "reference": "Rom 4:11",
+      "ordered_tokens": [
+        {
+          "reference": "Rom 4:11",
+          "ordinal": "1",
+          "text": "καὶ",
+          "func_morph": "CONJ",
+          "form_morph": "CONJ",
+          "strongs": "2532",
+          "lemma": "καί",
+          "normalized": "καί"
+        },
+        {
+          "reference": "Rom 4:11",
+          "ordinal": "2",
+          "text": "σημεῖον",
+          "func_morph": "N-ASN",
+          "form_morph": "N-ASN",
+          "strongs": "4592",
+          "lemma": "σημεῖον",
+          "normalized": "σημεῖον"
+        },
+        {
+          "reference": "Rom 4:11",
+          "ordinal": "3",
+          "text": "ἔλαβεν",
+          "func_morph": "V-2AAI-3S",
+          "form_morph": "V-2AAI-3S",
+          "strongs": "2983&5627",
+          "lemma": "λαμβάνω",
+          "normalized": "ἔλαβεν"
+        },
+        {
+          "reference": "Rom 4:11",
+          "ordinal": "4",
+          "text": "περιτομῆς",
+          "func_morph": "N-GSF",
+          "form_morph": "N-GSF",
+          "strongs": "4061",
+          "lemma": "περιτομή",
+          "normalized": "περιτομῆς"
+        },
+        {
+          "reference": "Rom 4:11",
+          "ordinal": "5",
+          "text": "σφραγῖδα",
+          "func_morph": "N-ASF",
+          "form_morph": "N-ASF",
+          "strongs": "4973",
+          "lemma": "σφραγίς",
+          "normalized": "σφραγῖδα"
+        },
+        {
+          "reference": "Rom 4:11",
+          "ordinal": "6",
+          "text": "τῆς",
+          "func_morph": "T-GSF",
+          "form_morph": "T-GSF",
+          "strongs": "3588",
+          "lemma": "ὁ",
+          "normalized": "τῆς"
+        },
+        {
+          "reference": "Rom 4:11",
+          "ordinal": "7",
+          "text": "δικαιοσύνης",
+          "func_morph": "N-GSF",
+          "form_morph": "N-GSF",
+          "strongs": "1343",
+          "lemma": "δικαιοσύνη",
+          "normalized": "δικαιοσύνης"
+        },
+        {
+          "reference": "Rom 4:11",
+          "ordinal": "8",
+          "text": "τῆς",
+          "func_morph": "T-GSF",
+          "form_morph": "T-GSF",
+          "strongs": "3588",
+          "lemma": "ὁ",
+          "normalized": "τῆς"
+        },
+        {
+          "reference": "Rom 4:11",
+          "ordinal": "9",
+          "text": "πίστεως",
+          "func_morph": "N-GSF",
+          "form_morph": "N-GSF",
+          "strongs": "4102",
+          "lemma": "πίστις",
+          "normalized": "πίστεως"
+        },
+        {
+          "reference": "Rom 4:11",
+          "ordinal": "10",
+          "text": "τῆς",
+          "func_morph": "T-GSF",
+          "form_morph": "T-GSF",
+          "strongs": "3588",
+          "lemma": "ὁ",
+          "normalized": "τῆς"
+        },
+        {
+          "reference": "Rom 4:11",
+          "ordinal": "11",
+          "text": "ἐν",
+          "func_morph": "PREP",
+          "form_morph": "PREP",
+          "strongs": "1722",
+          "lemma": "ἐν",
+          "normalized": "ἐν"
+        },
+        {
+          "reference": "Rom 4:11",
+          "ordinal": "12",
+          "text": "τῇ",
+          "func_morph": "T-DSF",
+          "form_morph": "T-DSF",
+          "strongs": "3588",
+          "lemma": "ὁ",
+          "normalized": "τῇ"
+        },
+        {
+          "reference": "Rom 4:11",
+          "ordinal": "13",
+          "text": "ἀκροβυστίᾳ,",
+          "func_morph": "N-DSF",
+          "form_morph": "N-DSF",
+          "strongs": "203",
+          "lemma": "ἀκροβυστία",
+          "normalized": "ἀκροβυστίᾳ"
+        },
+        {
+          "reference": "Rom 4:11",
+          "ordinal": "14",
+          "text": "εἰς",
+          "func_morph": "PREP",
+          "form_morph": "PREP",
+          "strongs": "1519",
+          "lemma": "εἰς",
+          "normalized": "εἰς"
+        },
+        {
+          "reference": "Rom 4:11",
+          "ordinal": "15",
+          "text": "τὸ",
+          "func_morph": "T-ASN",
+          "form_morph": "T-ASN",
+          "strongs": "3588",
+          "lemma": "ὁ",
+          "normalized": "τό"
+        },
+        {
+          "reference": "Rom 4:11",
+          "ordinal": "16",
+          "text": "εἶναι",
+          "func_morph": "V-PAN",
+          "form_morph": "V-PAN",
+          "strongs": "1510&5721",
+          "lemma": "εἰμί",
+          "normalized": "εἶναι"
+        },
+        {
+          "reference": "Rom 4:11",
+          "ordinal": "17",
+          "text": "αὐτὸν",
+          "func_morph": "P-ASM",
+          "form_morph": "P-ASM",
+          "strongs": "846",
+          "lemma": "αὐτός",
+          "normalized": "αὐτόν"
+        },
+        {
+          "reference": "Rom 4:11",
+          "ordinal": "18",
+          "text": "πατέρα",
+          "func_morph": "N-ASM",
+          "form_morph": "N-ASM",
+          "strongs": "3962",
+          "lemma": "πατήρ",
+          "normalized": "πατέρα"
+        },
+        {
+          "reference": "Rom 4:11",
+          "ordinal": "19",
+          "text": "πάντων",
+          "func_morph": "A-GPM",
+          "form_morph": "A-GPM",
+          "strongs": "3956",
+          "lemma": "πᾶς",
+          "normalized": "πάντων"
+        },
+        {
+          "reference": "Rom 4:11",
+          "ordinal": "20",
+          "text": "τῶν",
+          "func_morph": "T-GPM",
+          "form_morph": "T-GPM",
+          "strongs": "3588",
+          "lemma": "ὁ",
+          "normalized": "τῶν"
+        },
+        {
+          "reference": "Rom 4:11",
+          "ordinal": "21",
+          "text": "πιστευόντων",
+          "func_morph": "V-PAP-GPM",
+          "form_morph": "V-PAP-GPM",
+          "strongs": "4100&5723",
+          "lemma": "πιστεύω",
+          "normalized": "πιστευόντων"
+        },
+        {
+          "reference": "Rom 4:11",
+          "ordinal": "22",
+          "text": "δι’",
+          "func_morph": "PREP",
+          "form_morph": "PREP",
+          "strongs": "1223",
+          "lemma": "διά",
+          "normalized": "δι’"
+        },
+        {
+          "reference": "Rom 4:11",
+          "ordinal": "23",
+          "text": "ἀκροβυστίας,",
+          "func_morph": "N-GSF",
+          "form_morph": "N-GSF",
+          "strongs": "203",
+          "lemma": "ἀκροβυστία",
+          "normalized": "ἀκροβυστίας"
+        },
+        {
+          "reference": "Rom 4:11",
+          "ordinal": "24",
+          "text": "εἰς",
+          "func_morph": "PREP",
+          "form_morph": "PREP",
+          "strongs": "1519",
+          "lemma": "εἰς",
+          "normalized": "εἰς"
+        },
+        {
+          "reference": "Rom 4:11",
+          "ordinal": "25",
+          "text": "τὸ",
+          "func_morph": "T-ASN",
+          "form_morph": "T-ASN",
+          "strongs": "3588",
+          "lemma": "ὁ",
+          "normalized": "τό"
+        },
+        {
+          "reference": "Rom 4:11",
+          "ordinal": "26",
+          "text": "λογισθῆναι",
+          "func_morph": "V-APN",
+          "form_morph": "V-APN",
+          "strongs": "3049&5683",
+          "lemma": "λογίζομαι",
+          "normalized": "λογισθῆναι"
+        },
+        {
+          "reference": "Rom 4:11",
+          "ordinal": "27",
+          "text": "αὐτοῖς",
+          "func_morph": "P-DPM",
+          "form_morph": "P-DPM",
+          "strongs": "846",
+          "lemma": "αὐτός",
+          "normalized": "αὐτοῖς"
+        },
+        {
+          "reference": "Rom 4:11",
+          "ordinal": "28",
+          "text": "τὴν",
+          "func_morph": "T-ASF",
+          "form_morph": "T-ASF",
+          "strongs": "3588",
+          "lemma": "ὁ",
+          "normalized": "τήν"
+        },
+        {
+          "reference": "Rom 4:11",
+          "ordinal": "29",
+          "text": "δικαιοσύνην,",
+          "func_morph": "N-ASF",
+          "form_morph": "N-ASF",
+          "strongs": "1343",
+          "lemma": "δικαιοσύνη",
+          "normalized": "δικαιοσύνην"
+        }
+      ],
+      "positions": [
+        1,
+        3,
+        6,
+        8,
+        12,
+        20
+      ]
+    },
+    {
+      "reference": "Rom 9:8",
+      "ordered_tokens": [
+        {
+          "reference": "Rom 9:8",
+          "ordinal": "1",
+          "text": "τοῦτ’",
+          "func_morph": "D-NSN",
+          "form_morph": "D-NSN",
+          "strongs": "3778",
+          "lemma": "οὗτος",
+          "normalized": "τοῦτ’"
+        },
+        {
+          "reference": "Rom 9:8",
+          "ordinal": "2",
+          "text": "ἔστιν,",
+          "func_morph": "V-PAI-3S",
+          "form_morph": "V-PAI-3S",
+          "strongs": "1510&5719",
+          "lemma": "εἰμί",
+          "normalized": "ἔστιν"
+        },
+        {
+          "reference": "Rom 9:8",
+          "ordinal": "3",
+          "text": "οὐ",
+          "func_morph": "PRT-N",
+          "form_morph": "PRT-N",
+          "strongs": "3756",
+          "lemma": "οὐ",
+          "normalized": "οὐ"
+        },
+        {
+          "reference": "Rom 9:8",
+          "ordinal": "4",
+          "text": "τὰ",
+          "func_morph": "T-NPN",
+          "form_morph": "T-NPN",
+          "strongs": "3588",
+          "lemma": "ὁ",
+          "normalized": "τά"
+        },
+        {
+          "reference": "Rom 9:8",
+          "ordinal": "5",
+          "text": "τέκνα",
+          "func_morph": "N-NPN",
+          "form_morph": "N-NPN",
+          "strongs": "5043",
+          "lemma": "τέκνον",
+          "normalized": "τέκνα"
+        },
+        {
+          "reference": "Rom 9:8",
+          "ordinal": "6",
+          "text": "τῆς",
+          "func_morph": "T-GSF",
+          "form_morph": "T-GSF",
+          "strongs": "3588",
+          "lemma": "ὁ",
+          "normalized": "τῆς"
+        },
+        {
+          "reference": "Rom 9:8",
+          "ordinal": "7",
+          "text": "σαρκὸς",
+          "func_morph": "N-GSF",
+          "form_morph": "N-GSF",
+          "strongs": "4561",
+          "lemma": "σάρξ",
+          "normalized": "σαρκός"
+        },
+        {
+          "reference": "Rom 9:8",
+          "ordinal": "8",
+          "text": "ταῦτα",
+          "func_morph": "D-NPN",
+          "form_morph": "D-NPN",
+          "strongs": "3778",
+          "lemma": "οὗτος",
+          "normalized": "ταῦτα"
+        },
+        {
+          "reference": "Rom 9:8",
+          "ordinal": "9",
+          "text": "τέκνα",
+          "func_morph": "N-NPN",
+          "form_morph": "N-NPN",
+          "strongs": "5043",
+          "lemma": "τέκνον",
+          "normalized": "τέκνα"
+        },
+        {
+          "reference": "Rom 9:8",
+          "ordinal": "10",
+          "text": "τοῦ",
+          "func_morph": "T-GSM",
+          "form_morph": "T-GSM",
+          "strongs": "3588",
+          "lemma": "ὁ",
+          "normalized": "τοῦ"
+        },
+        {
+          "reference": "Rom 9:8",
+          "ordinal": "11",
+          "text": "Θεοῦ,",
+          "func_morph": "N-GSM",
+          "form_morph": "N-GSM",
+          "strongs": "2316",
+          "lemma": "θεός",
+          "normalized": "Θεοῦ"
+        },
+        {
+          "reference": "Rom 9:8",
+          "ordinal": "12",
+          "text": "ἀλλὰ",
+          "func_morph": "CONJ",
+          "form_morph": "CONJ",
+          "strongs": "235",
+          "lemma": "ἀλλά",
+          "normalized": "ἀλλά"
+        },
+        {
+          "reference": "Rom 9:8",
+          "ordinal": "13",
+          "text": "τὰ",
+          "func_morph": "T-NPN",
+          "form_morph": "T-NPN",
+          "strongs": "3588",
+          "lemma": "ὁ",
+          "normalized": "τά"
+        },
+        {
+          "reference": "Rom 9:8",
+          "ordinal": "14",
+          "text": "τέκνα",
+          "func_morph": "N-NPN",
+          "form_morph": "N-NPN",
+          "strongs": "5043",
+          "lemma": "τέκνον",
+          "normalized": "τέκνα"
+        },
+        {
+          "reference": "Rom 9:8",
+          "ordinal": "15",
+          "text": "τῆς",
+          "func_morph": "T-GSF",
+          "form_morph": "T-GSF",
+          "strongs": "3588",
+          "lemma": "ὁ",
+          "normalized": "τῆς"
+        },
+        {
+          "reference": "Rom 9:8",
+          "ordinal": "16",
+          "text": "ἐπαγγελίας",
+          "func_morph": "N-GSF",
+          "form_morph": "N-GSF",
+          "strongs": "1860",
+          "lemma": "ἐπαγγελία",
+          "normalized": "ἐπαγγελίας"
+        },
+        {
+          "reference": "Rom 9:8",
+          "ordinal": "17",
+          "text": "λογίζεται",
+          "func_morph": "V-PNI-3S",
+          "form_morph": "V-PNI-3S",
+          "strongs": "3049&5736",
+          "lemma": "λογίζομαι",
+          "normalized": "λογίζεται"
+        },
+        {
+          "reference": "Rom 9:8",
+          "ordinal": "18",
+          "text": "εἰς",
+          "func_morph": "PREP",
+          "form_morph": "PREP",
+          "strongs": "1519",
+          "lemma": "εἰς",
+          "normalized": "εἰς"
+        },
+        {
+          "reference": "Rom 9:8",
+          "ordinal": "19",
+          "text": "σπέρμα.",
+          "func_morph": "N-ASN",
+          "form_morph": "N-ASN",
+          "strongs": "4690",
+          "lemma": "σπέρμα",
+          "normalized": "σπέρμα"
+        }
+      ],
+      "positions": [
+        4,
+        6,
+        13,
+        15,
+        16,
+        18
+      ]
+    },
+    {
+      "reference": "Rom 9:11",
+      "ordered_tokens": [
+        {
+          "reference": "Rom 9:11",
+          "ordinal": "1",
+          "text": "μήπω",
+          "func_morph": "ADV-N",
+          "form_morph": "ADV-N",
+          "strongs": "3380",
+          "lemma": "μήπω",
+          "normalized": "μήπω"
+        },
+        {
+          "reference": "Rom 9:11",
+          "ordinal": "2",
+          "text": "γὰρ",
+          "func_morph": "CONJ",
+          "form_morph": "CONJ",
+          "strongs": "1063",
+          "lemma": "γάρ",
+          "normalized": "γάρ"
+        },
+        {
+          "reference": "Rom 9:11",
+          "ordinal": "3",
+          "text": "γεννηθέντων",
+          "func_morph": "V-APP-GPM",
+          "form_morph": "V-APP-GPM",
+          "strongs": "1080&5685",
+          "lemma": "γεννάω",
+          "normalized": "γεννηθέντων"
+        },
+        {
+          "reference": "Rom 9:11",
+          "ordinal": "4",
+          "text": "μηδὲ",
+          "func_morph": "CONJ-N",
+          "form_morph": "CONJ-N",
+          "strongs": "3366",
+          "lemma": "μηδέ",
+          "normalized": "μηδέ"
+        },
+        {
+          "reference": "Rom 9:11",
+          "ordinal": "5",
+          "text": "πραξάντων",
+          "func_morph": "V-AAP-GPM",
+          "form_morph": "V-AAP-GPM",
+          "strongs": "4238&5660",
+          "lemma": "πράσσω",
+          "normalized": "πραξάντων"
+        },
+        {
+          "reference": "Rom 9:11",
+          "ordinal": "6",
+          "text": "τι",
+          "func_morph": "X-ASN",
+          "form_morph": "X-ASN",
+          "strongs": "5100",
+          "lemma": "τὶς",
+          "normalized": "τι"
+        },
+        {
+          "reference": "Rom 9:11",
+          "ordinal": "7",
+          "text": "ἀγαθὸν",
+          "func_morph": "A-ASN",
+          "form_morph": "A-ASN",
+          "strongs": "18",
+          "lemma": "ἀγαθός",
+          "normalized": "ἀγαθόν"
+        },
+        {
+          "reference": "Rom 9:11",
+          "ordinal": "8",
+          "text": "ἢ",
+          "func_morph": "PRT",
+          "form_morph": "PRT",
+          "strongs": "2228",
+          "lemma": "ἤ",
+          "normalized": "ἤ"
+        },
+        {
+          "reference": "Rom 9:11",
+          "ordinal": "9",
+          "text": "φαῦλον,",
+          "func_morph": "A-ASN",
+          "form_morph": "A-ASN",
+          "strongs": "5337",
+          "lemma": "φαῦλος",
+          "normalized": "φαῦλον"
+        },
+        {
+          "reference": "Rom 9:11",
+          "ordinal": "10",
+          "text": "ἵνα",
+          "func_morph": "CONJ",
+          "form_morph": "CONJ",
+          "strongs": "2443",
+          "lemma": "ἵνα",
+          "normalized": "ἵνα"
+        },
+        {
+          "reference": "Rom 9:11",
+          "ordinal": "11",
+          "text": "ἡ",
+          "func_morph": "T-NSF",
+          "form_morph": "T-NSF",
+          "strongs": "3588",
+          "lemma": "ὁ",
+          "normalized": "ἡ"
+        },
+        {
+          "reference": "Rom 9:11",
+          "ordinal": "12",
+          "text": "κατ’",
+          "func_morph": "PREP",
+          "form_morph": "PREP",
+          "strongs": "2596",
+          "lemma": "κατά",
+          "normalized": "κατ’"
+        },
+        {
+          "reference": "Rom 9:11",
+          "ordinal": "13",
+          "text": "ἐκλογὴν",
+          "func_morph": "N-ASF",
+          "form_morph": "N-ASF",
+          "strongs": "1589",
+          "lemma": "ἐκλογή",
+          "normalized": "ἐκλογήν"
+        },
+        {
+          "reference": "Rom 9:11",
+          "ordinal": "14",
+          "text": "πρόθεσις",
+          "func_morph": "N-NSF",
+          "form_morph": "N-NSF",
+          "strongs": "4286",
+          "lemma": "πρόθεσις",
+          "normalized": "πρόθεσις"
+        },
+        {
+          "reference": "Rom 9:11",
+          "ordinal": "15",
+          "text": "τοῦ",
+          "func_morph": "T-GSM",
+          "form_morph": "T-GSM",
+          "strongs": "3588",
+          "lemma": "ὁ",
+          "normalized": "τοῦ"
+        },
+        {
+          "reference": "Rom 9:11",
+          "ordinal": "16",
+          "text": "Θεοῦ",
+          "func_morph": "N-GSM",
+          "form_morph": "N-GSM",
+          "strongs": "2316",
+          "lemma": "θεός",
+          "normalized": "Θεοῦ"
+        },
+        {
+          "reference": "Rom 9:11",
+          "ordinal": "17",
+          "text": "μένῃ,",
+          "func_morph": "V-PAS-3S",
+          "form_morph": "V-PAS-3S",
+          "strongs": "3306&5725",
+          "lemma": "μένω",
+          "normalized": "μένῃ"
+        }
+      ],
+      "positions": [
+        2,
+        4,
+        12,
+        13
+      ]
+    },
+    {
+      "reference": "Rom 11:20",
+      "ordered_tokens": [
+        {
+          "reference": "Rom 11:20",
+          "ordinal": "1",
+          "text": "καλῶς·",
+          "func_morph": "ADV",
+          "form_morph": "ADV",
+          "strongs": "2573",
+          "lemma": "καλῶς",
+          "normalized": "καλῶς"
+        },
+        {
+          "reference": "Rom 11:20",
+          "ordinal": "2",
+          "text": "τῇ",
+          "func_morph": "T-DSF",
+          "form_morph": "T-DSF",
+          "strongs": "3588",
+          "lemma": "ὁ",
+          "normalized": "τῇ"
+        },
+        {
+          "reference": "Rom 11:20",
+          "ordinal": "3",
+          "text": "ἀπιστίᾳ",
+          "func_morph": "N-DSF",
+          "form_morph": "N-DSF",
+          "strongs": "570",
+          "lemma": "ἀπιστία",
+          "normalized": "ἀπιστίᾳ"
+        },
+        {
+          "reference": "Rom 11:20",
+          "ordinal": "4",
+          "text": "ἐξεκλάσθησαν,",
+          "func_morph": "V-API-3P",
+          "form_morph": "V-API-3P",
+          "strongs": "1575&5681",
+          "lemma": "ἐκκλάω",
+          "normalized": "ἐξεκλάσθησαν"
+        },
+        {
+          "reference": "Rom 11:20",
+          "ordinal": "5",
+          "text": "σὺ",
+          "func_morph": "P-2NS",
+          "form_morph": "P-2NS",
+          "strongs": "4771",
+          "lemma": "σύ",
+          "normalized": "σύ"
+        },
+        {
+          "reference": "Rom 11:20",
+          "ordinal": "6",
+          "text": "δὲ",
+          "func_morph": "CONJ",
+          "form_morph": "CONJ",
+          "strongs": "1161",
+          "lemma": "δέ",
+          "normalized": "δέ"
+        },
+        {
+          "reference": "Rom 11:20",
+          "ordinal": "7",
+          "text": "τῇ",
+          "func_morph": "T-DSF",
+          "form_morph": "T-DSF",
+          "strongs": "3588",
+          "lemma": "ὁ",
+          "normalized": "τῇ"
+        },
+        {
+          "reference": "Rom 11:20",
+          "ordinal": "8",
+          "text": "πίστει",
+          "func_morph": "N-DSF",
+          "form_morph": "N-DSF",
+          "strongs": "4102",
+          "lemma": "πίστις",
+          "normalized": "πίστει"
+        },
+        {
+          "reference": "Rom 11:20",
+          "ordinal": "9",
+          "text": "ἕστηκας.",
+          "func_morph": "V-RAI-2S",
+          "form_morph": "V-RAI-2S",
+          "strongs": "2476&5758",
+          "lemma": "ἵστημι",
+          "normalized": "ἕστηκας"
+        },
+        {
+          "reference": "Rom 11:20",
+          "ordinal": "10",
+          "text": "μὴ",
+          "func_morph": "PRT-N",
+          "form_morph": "PRT-N",
+          "strongs": "3361",
+          "lemma": "μή",
+          "normalized": "μή"
+        },
+        {
+          "reference": "Rom 11:20",
+          "ordinal": "11",
+          "text": "ὑψηλὰ",
+          "func_morph": "A-APN",
+          "form_morph": "A-APN",
+          "strongs": "5308",
+          "lemma": "ὑψηλός",
+          "normalized": "ὑψηλά"
+        },
+        {
+          "reference": "Rom 11:20",
+          "ordinal": "12",
+          "text": "φρόνει,",
+          "func_morph": "V-PAM-2S",
+          "form_morph": "V-PAM-2S",
+          "strongs": "5426&5720",
+          "lemma": "φρονέω",
+          "normalized": "φρόνει"
+        },
+        {
+          "reference": "Rom 11:20",
+          "ordinal": "13",
+          "text": "ἀλλὰ",
+          "func_morph": "CONJ",
+          "form_morph": "CONJ",
+          "strongs": "235",
+          "lemma": "ἀλλά",
+          "normalized": "ἀλλά"
+        },
+        {
+          "reference": "Rom 11:20",
+          "ordinal": "14",
+          "text": "φοβοῦ·",
+          "func_morph": "V-PNM-2S",
+          "form_morph": "V-PNM-2S",
+          "strongs": "5399&5737",
+          "lemma": "φοβέω",
+          "normalized": "φοβοῦ"
+        }
+      ],
+      "positions": [
+        2,
+        3,
+        7,
+        8
+      ]
+    },
+    {
+      "reference": "Rom 11:23",
+      "ordered_tokens": [
+        {
+          "reference": "Rom 11:23",
+          "ordinal": "1",
+          "text": "κἀκεῖνοι",
+          "func_morph": "D-NPM-K",
+          "form_morph": "D-NPM-K",
+          "strongs": "2548",
+          "lemma": "κἀκεῖνος",
+          "normalized": "κἀκεῖνοι"
+        },
+        {
+          "reference": "Rom 11:23",
+          "ordinal": "2",
+          "text": "δέ,",
+          "func_morph": "CONJ",
+          "form_morph": "CONJ",
+          "strongs": "1161",
+          "lemma": "δέ",
+          "normalized": "δέ"
+        },
+        {
+          "reference": "Rom 11:23",
+          "ordinal": "3",
+          "text": "ἐὰν",
+          "func_morph": "COND",
+          "form_morph": "COND",
+          "strongs": "1437",
+          "lemma": "ἐάν",
+          "normalized": "ἐάν"
+        },
+        {
+          "reference": "Rom 11:23",
+          "ordinal": "4",
+          "text": "μὴ",
+          "func_morph": "PRT-N",
+          "form_morph": "PRT-N",
+          "strongs": "3361",
+          "lemma": "μή",
+          "normalized": "μή"
+        },
+        {
+          "reference": "Rom 11:23",
+          "ordinal": "5",
+          "text": "ἐπιμένωσιν",
+          "func_morph": "V-PAS-3P",
+          "form_morph": "V-PAS-3P",
+          "strongs": "1961&5725",
+          "lemma": "ἐπιμένω",
+          "normalized": "ἐπιμένωσιν"
+        },
+        {
+          "reference": "Rom 11:23",
+          "ordinal": "6",
+          "text": "τῇ",
+          "func_morph": "T-DSF",
+          "form_morph": "T-DSF",
+          "strongs": "3588",
+          "lemma": "ὁ",
+          "normalized": "τῇ"
+        },
+        {
+          "reference": "Rom 11:23",
+          "ordinal": "7",
+          "text": "ἀπιστίᾳ,",
+          "func_morph": "N-DSF",
+          "form_morph": "N-DSF",
+          "strongs": "570",
+          "lemma": "ἀπιστία",
+          "normalized": "ἀπιστίᾳ"
+        },
+        {
+          "reference": "Rom 11:23",
+          "ordinal": "8",
+          "text": "ἐνκεντρισθήσονται·",
+          "func_morph": "V-FPI-3P",
+          "form_morph": "V-FPI-3P",
+          "strongs": "1461&5701",
+          "lemma": "ἐγκεντρίζω",
+          "normalized": "ἐνκεντρισθήσονται"
+        },
+        {
+          "reference": "Rom 11:23",
+          "ordinal": "9",
+          "text": "δυνατὸς",
+          "func_morph": "A-NSM",
+          "form_morph": "A-NSM",
+          "strongs": "1415",
+          "lemma": "δυνατός",
+          "normalized": "δυνατός"
+        },
+        {
+          "reference": "Rom 11:23",
+          "ordinal": "10",
+          "text": "γάρ",
+          "func_morph": "CONJ",
+          "form_morph": "CONJ",
+          "strongs": "1063",
+          "lemma": "γάρ",
+          "normalized": "γάρ"
+        },
+        {
+          "reference": "Rom 11:23",
+          "ordinal": "11",
+          "text": "ἐστιν",
+          "func_morph": "V-PAI-3S",
+          "form_morph": "V-PAI-3S",
+          "strongs": "1510&5719",
+          "lemma": "εἰμί",
+          "normalized": "ἐστιν"
+        },
+        {
+          "reference": "Rom 11:23",
+          "ordinal": "12",
+          "text": "ὁ",
+          "func_morph": "T-NSM",
+          "form_morph": "T-NSM",
+          "strongs": "3588",
+          "lemma": "ὁ",
+          "normalized": "ὁ"
+        },
+        {
+          "reference": "Rom 11:23",
+          "ordinal": "13",
+          "text": "Θεὸς",
+          "func_morph": "N-NSM",
+          "form_morph": "N-NSM",
+          "strongs": "2316",
+          "lemma": "θεός",
+          "normalized": "Θεός"
+        },
+        {
+          "reference": "Rom 11:23",
+          "ordinal": "14",
+          "text": "πάλιν",
+          "func_morph": "ADV",
+          "form_morph": "ADV",
+          "strongs": "3825",
+          "lemma": "πάλιν",
+          "normalized": "πάλιν"
+        },
+        {
+          "reference": "Rom 11:23",
+          "ordinal": "15",
+          "text": "ἐνκεντρίσαι",
+          "func_morph": "V-AAN",
+          "form_morph": "V-AAN",
+          "strongs": "1461&5658",
+          "lemma": "ἐγκεντρίζω",
+          "normalized": "ἐνκεντρίσαι"
+        },
+        {
+          "reference": "Rom 11:23",
+          "ordinal": "16",
+          "text": "αὐτούς.",
+          "func_morph": "P-APM",
+          "form_morph": "P-APM",
+          "strongs": "846",
+          "lemma": "αὐτός",
+          "normalized": "αὐτούς"
+        }
+      ],
+      "positions": [
+        2,
+        4,
+        6,
+        7,
+        12,
+        14
+      ]
+    },
+    {
+      "reference": "Gal 3:16",
+      "ordered_tokens": [
+        {
+          "reference": "Gal 3:16",
+          "ordinal": "1",
+          "text": "τῷ",
+          "func_morph": "T-DSM",
+          "form_morph": "T-DSM",
+          "strongs": "3588",
+          "lemma": "ὁ",
+          "normalized": "τῷ"
+        },
+        {
+          "reference": "Gal 3:16",
+          "ordinal": "2",
+          "text": "δὲ",
+          "func_morph": "CONJ",
+          "form_morph": "CONJ",
+          "strongs": "1161",
+          "lemma": "δέ",
+          "normalized": "δέ"
+        },
+        {
+          "reference": "Gal 3:16",
+          "ordinal": "3",
+          "text": "Ἀβραὰμ",
+          "func_morph": "N-PRI",
+          "form_morph": "N-PRI",
+          "strongs": "11",
+          "lemma": "Ἀβραάμ",
+          "normalized": "Ἀβραάμ"
+        },
+        {
+          "reference": "Gal 3:16",
+          "ordinal": "4",
+          "text": "ἐρρέθησαν",
+          "func_morph": "V-API-3P",
+          "form_morph": "V-API-3P",
+          "strongs": "2046&5681",
+          "lemma": "εἶπον",
+          "normalized": "ἐρρέθησαν"
+        },
+        {
+          "reference": "Gal 3:16",
+          "ordinal": "5",
+          "text": "αἱ",
+          "func_morph": "T-NPF",
+          "form_morph": "T-NPF",
+          "strongs": "3588",
+          "lemma": "ὁ",
+          "normalized": "αἱ"
+        },
+        {
+          "reference": "Gal 3:16",
+          "ordinal": "6",
+          "text": "ἐπαγγελίαι",
+          "func_morph": "N-NPF",
+          "form_morph": "N-NPF",
+          "strongs": "1860",
+          "lemma": "ἐπαγγελία",
+          "normalized": "ἐπαγγελίαι"
+        },
+        {
+          "reference": "Gal 3:16",
+          "ordinal": "7",
+          "text": "καὶ",
+          "func_morph": "CONJ",
+          "form_morph": "CONJ",
+          "strongs": "2532",
+          "lemma": "καί",
+          "normalized": "καί"
+        },
+        {
+          "reference": "Gal 3:16",
+          "ordinal": "8",
+          "text": "τῷ",
+          "func_morph": "T-DSN",
+          "form_morph": "T-DSN",
+          "strongs": "3588",
+          "lemma": "ὁ",
+          "normalized": "τῷ"
+        },
+        {
+          "reference": "Gal 3:16",
+          "ordinal": "9",
+          "text": "σπέρματι",
+          "func_morph": "N-DSN",
+          "form_morph": "N-DSN",
+          "strongs": "4690",
+          "lemma": "σπέρμα",
+          "normalized": "σπέρματι"
+        },
+        {
+          "reference": "Gal 3:16",
+          "ordinal": "10",
+          "text": "αὐτοῦ.",
+          "func_morph": "P-GSM",
+          "form_morph": "P-GSM",
+          "strongs": "846",
+          "lemma": "αὐτός",
+          "normalized": "αὐτοῦ"
+        },
+        {
+          "reference": "Gal 3:16",
+          "ordinal": "11",
+          "text": "οὐ",
+          "func_morph": "PRT-N",
+          "form_morph": "PRT-N",
+          "strongs": "3756",
+          "lemma": "οὐ",
+          "normalized": "οὐ"
+        },
+        {
+          "reference": "Gal 3:16",
+          "ordinal": "12",
+          "text": "λέγει",
+          "func_morph": "V-PAI-3S",
+          "form_morph": "V-PAI-3S",
+          "strongs": "3004&5719",
+          "lemma": "λέγω",
+          "normalized": "λέγει"
+        },
+        {
+          "reference": "Gal 3:16",
+          "ordinal": "13",
+          "text": "Καὶ",
+          "func_morph": "CONJ",
+          "form_morph": "CONJ",
+          "strongs": "2532",
+          "lemma": "καί",
+          "normalized": "Καί"
+        },
+        {
+          "reference": "Gal 3:16",
+          "ordinal": "14",
+          "text": "τοῖς",
+          "func_morph": "T-DPN",
+          "form_morph": "T-DPN",
+          "strongs": "3588",
+          "lemma": "ὁ",
+          "normalized": "τοῖς"
+        },
+        {
+          "reference": "Gal 3:16",
+          "ordinal": "15",
+          "text": "σπέρμασιν,",
+          "func_morph": "N-DPN",
+          "form_morph": "N-DPN",
+          "strongs": "4690",
+          "lemma": "σπέρμα",
+          "normalized": "σπέρμασιν"
+        },
+        {
+          "reference": "Gal 3:16",
+          "ordinal": "16",
+          "text": "ὡς",
+          "func_morph": "ADV",
+          "form_morph": "ADV",
+          "strongs": "5613",
+          "lemma": "ὡς",
+          "normalized": "ὡς"
+        },
+        {
+          "reference": "Gal 3:16",
+          "ordinal": "17",
+          "text": "ἐπὶ",
+          "func_morph": "PREP",
+          "form_morph": "PREP",
+          "strongs": "1909",
+          "lemma": "ἐπί",
+          "normalized": "ἐπί"
+        },
+        {
+          "reference": "Gal 3:16",
+          "ordinal": "18",
+          "text": "πολλῶν,",
+          "func_morph": "A-GPN",
+          "form_morph": "A-GPN",
+          "strongs": "4183",
+          "lemma": "πολύς",
+          "normalized": "πολλῶν"
+        },
+        {
+          "reference": "Gal 3:16",
+          "ordinal": "19",
+          "text": "ἀλλ’",
+          "func_morph": "CONJ",
+          "form_morph": "CONJ",
+          "strongs": "235",
+          "lemma": "ἀλλά",
+          "normalized": "ἀλλ’"
+        },
+        {
+          "reference": "Gal 3:16",
+          "ordinal": "20",
+          "text": "ὡς",
+          "func_morph": "ADV",
+          "form_morph": "ADV",
+          "strongs": "5613",
+          "lemma": "ὡς",
+          "normalized": "ὡς"
+        },
+        {
+          "reference": "Gal 3:16",
+          "ordinal": "21",
+          "text": "ἐφ’",
+          "func_morph": "PREP",
+          "form_morph": "PREP",
+          "strongs": "1909",
+          "lemma": "ἐπί",
+          "normalized": "ἐφ’"
+        },
+        {
+          "reference": "Gal 3:16",
+          "ordinal": "22",
+          "text": "ἑνός",
+          "func_morph": "A-GSN",
+          "form_morph": "A-GSN",
+          "strongs": "1520",
+          "lemma": "εἷς",
+          "normalized": "ἑνός"
+        },
+        {
+          "reference": "Gal 3:16",
+          "ordinal": "23",
+          "text": "Καὶ",
+          "func_morph": "CONJ",
+          "form_morph": "CONJ",
+          "strongs": "2532",
+          "lemma": "καί",
+          "normalized": "Καί"
+        },
+        {
+          "reference": "Gal 3:16",
+          "ordinal": "24",
+          "text": "τῷ",
+          "func_morph": "T-DSN",
+          "form_morph": "T-DSN",
+          "strongs": "3588",
+          "lemma": "ὁ",
+          "normalized": "τῷ"
+        },
+        {
+          "reference": "Gal 3:16",
+          "ordinal": "25",
+          "text": "σπέρματί",
+          "func_morph": "N-DSN",
+          "form_morph": "N-DSN",
+          "strongs": "4690",
+          "lemma": "σπέρμα",
+          "normalized": "σπέρματι"
+        },
+        {
+          "reference": "Gal 3:16",
+          "ordinal": "26",
+          "text": "σου,",
+          "func_morph": "P-2GS",
+          "form_morph": "P-2GS",
+          "strongs": "4771",
+          "lemma": "σύ",
+          "normalized": "σου"
+        },
+        {
+          "reference": "Gal 3:16",
+          "ordinal": "27",
+          "text": "ὅς",
+          "func_morph": "R-NSM",
+          "form_morph": "R-NSM",
+          "strongs": "3739",
+          "lemma": "ὅς",
+          "normalized": "ὅς"
+        },
+        {
+          "reference": "Gal 3:16",
+          "ordinal": "28",
+          "text": "ἐστιν",
+          "func_morph": "V-PAI-3S",
+          "form_morph": "V-PAI-3S",
+          "strongs": "1510&5719",
+          "lemma": "εἰμί",
+          "normalized": "ἐστιν"
+        },
+        {
+          "reference": "Gal 3:16",
+          "ordinal": "29",
+          "text": "Χριστός.",
+          "func_morph": "N-NSM",
+          "form_morph": "N-NSM",
+          "strongs": "5547",
+          "lemma": "Χριστός",
+          "normalized": "Χριστός"
+        }
+      ],
+      "positions": [
+        8,
+        14,
+        24,
+        28
+      ]
+    },
+    {
+      "reference": "Gal 3:29",
+      "ordered_tokens": [
+        {
+          "reference": "Gal 3:29",
+          "ordinal": "1",
+          "text": "εἰ",
+          "func_morph": "COND",
+          "form_morph": "COND",
+          "strongs": "1487",
+          "lemma": "εἰ",
+          "normalized": "εἰ"
+        },
+        {
+          "reference": "Gal 3:29",
+          "ordinal": "2",
+          "text": "δὲ",
+          "func_morph": "CONJ",
+          "form_morph": "CONJ",
+          "strongs": "1161",
+          "lemma": "δέ",
+          "normalized": "δέ"
+        },
+        {
+          "reference": "Gal 3:29",
+          "ordinal": "3",
+          "text": "ὑμεῖς",
+          "func_morph": "P-2NP",
+          "form_morph": "P-2NP",
+          "strongs": "4771",
+          "lemma": "σύ",
+          "normalized": "ὑμεῖς"
+        },
+        {
+          "reference": "Gal 3:29",
+          "ordinal": "4",
+          "text": "Χριστοῦ,",
+          "func_morph": "N-GSM",
+          "form_morph": "N-GSM",
+          "strongs": "5547",
+          "lemma": "Χριστός",
+          "normalized": "Χριστοῦ"
+        },
+        {
+          "reference": "Gal 3:29",
+          "ordinal": "5",
+          "text": "ἄρα",
+          "func_morph": "PRT",
+          "form_morph": "PRT",
+          "strongs": "686",
+          "lemma": "ἄρα",
+          "normalized": "ἄρα"
+        },
+        {
+          "reference": "Gal 3:29",
+          "ordinal": "6",
+          "text": "τοῦ",
+          "func_morph": "T-GSM",
+          "form_morph": "T-GSM",
+          "strongs": "3588",
+          "lemma": "ὁ",
+          "normalized": "τοῦ"
+        },
+        {
+          "reference": "Gal 3:29",
+          "ordinal": "7",
+          "text": "Ἀβραὰμ",
+          "func_morph": "N-PRI",
+          "form_morph": "N-PRI",
+          "strongs": "11",
+          "lemma": "Ἀβραάμ",
+          "normalized": "Ἀβραάμ"
+        },
+        {
+          "reference": "Gal 3:29",
+          "ordinal": "8",
+          "text": "σπέρμα",
+          "func_morph": "N-NSN",
+          "form_morph": "N-NSN",
+          "strongs": "4690",
+          "lemma": "σπέρμα",
+          "normalized": "σπέρμα"
+        },
+        {
+          "reference": "Gal 3:29",
+          "ordinal": "9",
+          "text": "ἐστέ,",
+          "func_morph": "V-PAI-2P",
+          "form_morph": "V-PAI-2P",
+          "strongs": "1510&5719",
+          "lemma": "εἰμί",
+          "normalized": "ἐστέ"
+        },
+        {
+          "reference": "Gal 3:29",
+          "ordinal": "10",
+          "text": "κατ’",
+          "func_morph": "PREP",
+          "form_morph": "PREP",
+          "strongs": "2596",
+          "lemma": "κατά",
+          "normalized": "κατ’"
+        },
+        {
+          "reference": "Gal 3:29",
+          "ordinal": "11",
+          "text": "ἐπαγγελίαν",
+          "func_morph": "N-ASF",
+          "form_morph": "N-ASF",
+          "strongs": "1860",
+          "lemma": "ἐπαγγελία",
+          "normalized": "ἐπαγγελίαν"
+        },
+        {
+          "reference": "Gal 3:29",
+          "ordinal": "12",
+          "text": "κληρονόμοι.",
+          "func_morph": "N-NPM",
+          "form_morph": "N-NPM",
+          "strongs": "2818",
+          "lemma": "κληρονόμος",
+          "normalized": "κληρονόμοι"
+        }
+      ],
+      "positions": [
+        0,
+        3,
+        7,
+        10,
+        11
+      ]
+    },
+    {
+      "reference": "Gal 4:24",
+      "ordered_tokens": [
+        {
+          "reference": "Gal 4:24",
+          "ordinal": "1",
+          "text": "ἅτινά",
+          "func_morph": "R-NPN",
+          "form_morph": "R-NPN",
+          "strongs": "3748",
+          "lemma": "ὅστις",
+          "normalized": "ἅτινα"
+        },
+        {
+          "reference": "Gal 4:24",
+          "ordinal": "2",
+          "text": "ἐστιν",
+          "func_morph": "V-PAI-3S",
+          "form_morph": "V-PAI-3S",
+          "strongs": "1510&5719",
+          "lemma": "εἰμί",
+          "normalized": "ἐστιν"
+        },
+        {
+          "reference": "Gal 4:24",
+          "ordinal": "3",
+          "text": "ἀλληγορούμενα·",
+          "func_morph": "V-PPP-NPN",
+          "form_morph": "V-PEP-NPN",
+          "strongs": "238&5746",
+          "lemma": "ἀλληγορέω",
+          "normalized": "ἀλληγορούμενα"
+        },
+        {
+          "reference": "Gal 4:24",
+          "ordinal": "4",
+          "text": "αὗται",
+          "func_morph": "D-NPF",
+          "form_morph": "D-NPF",
+          "strongs": "3778",
+          "lemma": "οὗτος",
+          "normalized": "αὗται"
+        },
+        {
+          "reference": "Gal 4:24",
+          "ordinal": "5",
+          "text": "γάρ",
+          "func_morph": "CONJ",
+          "form_morph": "CONJ",
+          "strongs": "1063",
+          "lemma": "γάρ",
+          "normalized": "γάρ"
+        },
+        {
+          "reference": "Gal 4:24",
+          "ordinal": "6",
+          "text": "εἰσιν",
+          "func_morph": "V-PAI-3P",
+          "form_morph": "V-PAI-3P",
+          "strongs": "1510&5719",
+          "lemma": "εἰμί",
+          "normalized": "εἰσιν"
+        },
+        {
+          "reference": "Gal 4:24",
+          "ordinal": "7",
+          "text": "δύο",
+          "func_morph": "A-NUI",
+          "form_morph": "A-NUI",
+          "strongs": "1417",
+          "lemma": "δύο",
+          "normalized": "δύο"
+        },
+        {
+          "reference": "Gal 4:24",
+          "ordinal": "8",
+          "text": "διαθῆκαι,",
+          "func_morph": "N-NPF",
+          "form_morph": "N-NPF",
+          "strongs": "1242",
+          "lemma": "διαθήκη",
+          "normalized": "διαθῆκαι"
+        },
+        {
+          "reference": "Gal 4:24",
+          "ordinal": "9",
+          "text": "μία",
+          "func_morph": "A-NSF",
+          "form_morph": "A-NSF",
+          "strongs": "1520",
+          "lemma": "εἷς",
+          "normalized": "μία"
+        },
+        {
+          "reference": "Gal 4:24",
+          "ordinal": "10",
+          "text": "μὲν",
+          "func_morph": "PRT",
+          "form_morph": "PRT",
+          "strongs": "3303",
+          "lemma": "μέν",
+          "normalized": "μέν"
+        },
+        {
+          "reference": "Gal 4:24",
+          "ordinal": "11",
+          "text": "ἀπὸ",
+          "func_morph": "PREP",
+          "form_morph": "PREP",
+          "strongs": "575",
+          "lemma": "ἀπό",
+          "normalized": "ἀπό"
+        },
+        {
+          "reference": "Gal 4:24",
+          "ordinal": "12",
+          "text": "ὄρους",
+          "func_morph": "N-GSN",
+          "form_morph": "N-GSN",
+          "strongs": "3735",
+          "lemma": "ὄρος",
+          "normalized": "ὄρους"
+        },
+        {
+          "reference": "Gal 4:24",
+          "ordinal": "13",
+          "text": "Σινᾶ,",
+          "func_morph": "N-PRI",
+          "form_morph": "N-PRI",
+          "strongs": "4614",
+          "lemma": "Σινᾶ",
+          "normalized": "Σινᾶ"
+        },
+        {
+          "reference": "Gal 4:24",
+          "ordinal": "14",
+          "text": "εἰς",
+          "func_morph": "PREP",
+          "form_morph": "PREP",
+          "strongs": "1519",
+          "lemma": "εἰς",
+          "normalized": "εἰς"
+        },
+        {
+          "reference": "Gal 4:24",
+          "ordinal": "15",
+          "text": "δουλείαν",
+          "func_morph": "N-ASF",
+          "form_morph": "N-ASF",
+          "strongs": "1397",
+          "lemma": "δουλεία",
+          "normalized": "δουλείαν"
+        },
+        {
+          "reference": "Gal 4:24",
+          "ordinal": "16",
+          "text": "γεννῶσα,",
+          "func_morph": "V-PAP-NSF",
+          "form_morph": "V-PAP-NSF",
+          "strongs": "1080&5723",
+          "lemma": "γεννάω",
+          "normalized": "γεννῶσα"
+        },
+        {
+          "reference": "Gal 4:24",
+          "ordinal": "17",
+          "text": "ἥτις",
+          "func_morph": "R-NSF",
+          "form_morph": "R-NSF",
+          "strongs": "3748",
+          "lemma": "ὅστις",
+          "normalized": "ἥτις"
+        },
+        {
+          "reference": "Gal 4:24",
+          "ordinal": "18",
+          "text": "ἐστὶν",
+          "func_morph": "V-PAI-3S",
+          "form_morph": "V-PAI-3S",
+          "strongs": "1510&5719",
+          "lemma": "εἰμί",
+          "normalized": "ἐστίν"
+        },
+        {
+          "reference": "Gal 4:24",
+          "ordinal": "19",
+          "text": "Ἄγαρ,",
+          "func_morph": "N-PRI",
+          "form_morph": "N-PRI",
+          "strongs": "28",
+          "lemma": "Ἁγάρ",
+          "normalized": "Ἄγαρ"
+        }
+      ],
+      "positions": [
+        2,
+        7,
+        14,
+        18
+      ]
+    },
+    {
+      "reference": "Gal 4:30",
+      "ordered_tokens": [
+        {
+          "reference": "Gal 4:30",
+          "ordinal": "1",
+          "text": "ἀλλὰ",
+          "func_morph": "CONJ",
+          "form_morph": "CONJ",
+          "strongs": "235",
+          "lemma": "ἀλλά",
+          "normalized": "ἀλλά"
+        },
+        {
+          "reference": "Gal 4:30",
+          "ordinal": "2",
+          "text": "τί",
+          "func_morph": "I-ASN",
+          "form_morph": "I-ASN",
+          "strongs": "5101",
+          "lemma": "τίς",
+          "normalized": "τί"
+        },
+        {
+          "reference": "Gal 4:30",
+          "ordinal": "3",
+          "text": "λέγει",
+          "func_morph": "V-PAI-3S",
+          "form_morph": "V-PAI-3S",
+          "strongs": "3004&5719",
+          "lemma": "λέγω",
+          "normalized": "λέγει"
+        },
+        {
+          "reference": "Gal 4:30",
+          "ordinal": "4",
+          "text": "ἡ",
+          "func_morph": "T-NSF",
+          "form_morph": "T-NSF",
+          "strongs": "3588",
+          "lemma": "ὁ",
+          "normalized": "ἡ"
+        },
+        {
+          "reference": "Gal 4:30",
+          "ordinal": "5",
+          "text": "γραφή;",
+          "func_morph": "N-NSF",
+          "form_morph": "N-NSF",
+          "strongs": "1124",
+          "lemma": "γραφή",
+          "normalized": "γραφή"
+        },
+        {
+          "reference": "Gal 4:30",
+          "ordinal": "6",
+          "text": "Ἔκβαλε",
+          "func_morph": "V-2AAM-2S",
+          "form_morph": "V-2AAM-2S",
+          "strongs": "1544&5628",
+          "lemma": "ἐκβάλλω",
+          "normalized": "Ἔκβαλε"
+        },
+        {
+          "reference": "Gal 4:30",
+          "ordinal": "7",
+          "text": "τὴν",
+          "func_morph": "T-ASF",
+          "form_morph": "T-ASF",
+          "strongs": "3588",
+          "lemma": "ὁ",
+          "normalized": "τήν"
+        },
+        {
+          "reference": "Gal 4:30",
+          "ordinal": "8",
+          "text": "παιδίσκην",
+          "func_morph": "N-ASF",
+          "form_morph": "N-ASF",
+          "strongs": "3814",
+          "lemma": "παιδίσκη",
+          "normalized": "παιδίσκην"
+        },
+        {
+          "reference": "Gal 4:30",
+          "ordinal": "9",
+          "text": "καὶ",
+          "func_morph": "CONJ",
+          "form_morph": "CONJ",
+          "strongs": "2532",
+          "lemma": "καί",
+          "normalized": "καί"
+        },
+        {
+          "reference": "Gal 4:30",
+          "ordinal": "10",
+          "text": "τὸν",
+          "func_morph": "T-ASM",
+          "form_morph": "T-ASM",
+          "strongs": "3588",
+          "lemma": "ὁ",
+          "normalized": "τόν"
+        },
+        {
+          "reference": "Gal 4:30",
+          "ordinal": "11",
+          "text": "υἱὸν",
+          "func_morph": "N-ASM",
+          "form_morph": "N-ASM",
+          "strongs": "5207",
+          "lemma": "υἱός",
+          "normalized": "υἱόν"
+        },
+        {
+          "reference": "Gal 4:30",
+          "ordinal": "12",
+          "text": "αὐτῆς·",
+          "func_morph": "P-GSF",
+          "form_morph": "P-GSF",
+          "strongs": "846",
+          "lemma": "αὐτός",
+          "normalized": "αὐτῆς"
+        },
+        {
+          "reference": "Gal 4:30",
+          "ordinal": "13",
+          "text": "οὐ",
+          "func_morph": "PRT-N",
+          "form_morph": "PRT-N",
+          "strongs": "3756",
+          "lemma": "οὐ",
+          "normalized": "οὐ"
+        },
+        {
+          "reference": "Gal 4:30",
+          "ordinal": "14",
+          "text": "γὰρ",
+          "func_morph": "CONJ",
+          "form_morph": "CONJ",
+          "strongs": "1063",
+          "lemma": "γάρ",
+          "normalized": "γάρ"
+        },
+        {
+          "reference": "Gal 4:30",
+          "ordinal": "15",
+          "text": "μὴ",
+          "func_morph": "PRT-N",
+          "form_morph": "PRT-N",
+          "strongs": "3361",
+          "lemma": "μή",
+          "normalized": "μή"
+        },
+        {
+          "reference": "Gal 4:30",
+          "ordinal": "16",
+          "text": "κληρονομήσει",
+          "func_morph": "V-FAI-3S",
+          "form_morph": "V-FAI-3S",
+          "strongs": "2816&5692",
+          "lemma": "κληρονομέω",
+          "normalized": "κληρονομήσει"
+        },
+        {
+          "reference": "Gal 4:30",
+          "ordinal": "17",
+          "text": "ὁ",
+          "func_morph": "T-NSM",
+          "form_morph": "T-NSM",
+          "strongs": "3588",
+          "lemma": "ὁ",
+          "normalized": "ὁ"
+        },
+        {
+          "reference": "Gal 4:30",
+          "ordinal": "18",
+          "text": "υἱὸς",
+          "func_morph": "N-NSM",
+          "form_morph": "N-NSM",
+          "strongs": "5207",
+          "lemma": "υἱός",
+          "normalized": "υἱός"
+        },
+        {
+          "reference": "Gal 4:30",
+          "ordinal": "19",
+          "text": "τῆς",
+          "func_morph": "T-GSF",
+          "form_morph": "T-GSF",
+          "strongs": "3588",
+          "lemma": "ὁ",
+          "normalized": "τῆς"
+        },
+        {
+          "reference": "Gal 4:30",
+          "ordinal": "20",
+          "text": "παιδίσκης",
+          "func_morph": "N-GSF",
+          "form_morph": "N-GSF",
+          "strongs": "3814",
+          "lemma": "παιδίσκη",
+          "normalized": "παιδίσκης"
+        },
+        {
+          "reference": "Gal 4:30",
+          "ordinal": "21",
+          "text": "μετὰ",
+          "func_morph": "PREP",
+          "form_morph": "PREP",
+          "strongs": "3326",
+          "lemma": "μετά",
+          "normalized": "μετά"
+        },
+        {
+          "reference": "Gal 4:30",
+          "ordinal": "22",
+          "text": "τοῦ",
+          "func_morph": "T-GSM",
+          "form_morph": "T-GSM",
+          "strongs": "3588",
+          "lemma": "ὁ",
+          "normalized": "τοῦ"
+        },
+        {
+          "reference": "Gal 4:30",
+          "ordinal": "23",
+          "text": "υἱοῦ",
+          "func_morph": "N-GSM",
+          "form_morph": "N-GSM",
+          "strongs": "5207",
+          "lemma": "υἱός",
+          "normalized": "υἱοῦ"
+        },
+        {
+          "reference": "Gal 4:30",
+          "ordinal": "24",
+          "text": "τῆς",
+          "func_morph": "T-GSF",
+          "form_morph": "T-GSF",
+          "strongs": "3588",
+          "lemma": "ὁ",
+          "normalized": "τῆς"
+        },
+        {
+          "reference": "Gal 4:30",
+          "ordinal": "25",
+          "text": "ἐλευθέρας.",
+          "func_morph": "A-GSF",
+          "form_morph": "A-GSF",
+          "strongs": "1658",
+          "lemma": "ἐλεύθερος",
+          "normalized": "ἐλευθέρας"
+        }
+      ],
+      "positions": [
+        12,
+        14,
+        15,
+        24
+      ]
+    },
+    {
+      "reference": "Eph 3:6",
+      "ordered_tokens": [
+        {
+          "reference": "Eph 3:6",
+          "ordinal": "1",
+          "text": "εἶναι",
+          "func_morph": "V-PAN",
+          "form_morph": "V-PAN",
+          "strongs": "1510&5721",
+          "lemma": "εἰμί",
+          "normalized": "εἶναι"
+        },
+        {
+          "reference": "Eph 3:6",
+          "ordinal": "2",
+          "text": "τὰ",
+          "func_morph": "T-APN",
+          "form_morph": "T-APN",
+          "strongs": "3588",
+          "lemma": "ὁ",
+          "normalized": "τά"
+        },
+        {
+          "reference": "Eph 3:6",
+          "ordinal": "3",
+          "text": "ἔθνη",
+          "func_morph": "N-APN",
+          "form_morph": "N-APN",
+          "strongs": "1484",
+          "lemma": "ἔθνος",
+          "normalized": "ἔθνη"
+        },
+        {
+          "reference": "Eph 3:6",
+          "ordinal": "4",
+          "text": "συνκληρονόμα",
+          "func_morph": "A-APN",
+          "form_morph": "A-APN",
+          "strongs": "4789",
+          "lemma": "συγκληρονόμος",
+          "normalized": "συνκληρονόμα"
+        },
+        {
+          "reference": "Eph 3:6",
+          "ordinal": "5",
+          "text": "καὶ",
+          "func_morph": "CONJ",
+          "form_morph": "CONJ",
+          "strongs": "2532",
+          "lemma": "καί",
+          "normalized": "καί"
+        },
+        {
+          "reference": "Eph 3:6",
+          "ordinal": "6",
+          "text": "σύνσωμα",
+          "func_morph": "A-APN",
+          "form_morph": "A-APN",
+          "strongs": "4954",
+          "lemma": "σύσσωμος",
+          "normalized": "σύνσωμα"
+        },
+        {
+          "reference": "Eph 3:6",
+          "ordinal": "7",
+          "text": "καὶ",
+          "func_morph": "CONJ",
+          "form_morph": "CONJ",
+          "strongs": "2532",
+          "lemma": "καί",
+          "normalized": "καί"
+        },
+        {
+          "reference": "Eph 3:6",
+          "ordinal": "8",
+          "text": "συνμέτοχα",
+          "func_morph": "A-APN",
+          "form_morph": "A-APN",
+          "strongs": "4830",
+          "lemma": "συμμέτοχος",
+          "normalized": "συνμέτοχα"
+        },
+        {
+          "reference": "Eph 3:6",
+          "ordinal": "9",
+          "text": "τῆς",
+          "func_morph": "T-GSF",
+          "form_morph": "T-GSF",
+          "strongs": "3588",
+          "lemma": "ὁ",
+          "normalized": "τῆς"
+        },
+        {
+          "reference": "Eph 3:6",
+          "ordinal": "10",
+          "text": "ἐπαγγελίας",
+          "func_morph": "N-GSF",
+          "form_morph": "N-GSF",
+          "strongs": "1860",
+          "lemma": "ἐπαγγελία",
+          "normalized": "ἐπαγγελίας"
+        },
+        {
+          "reference": "Eph 3:6",
+          "ordinal": "11",
+          "text": "ἐν",
+          "func_morph": "PREP",
+          "form_morph": "PREP",
+          "strongs": "1722",
+          "lemma": "ἐν",
+          "normalized": "ἐν"
+        },
+        {
+          "reference": "Eph 3:6",
+          "ordinal": "12",
+          "text": "Χριστῷ",
+          "func_morph": "N-DSM",
+          "form_morph": "N-DSM",
+          "strongs": "5547",
+          "lemma": "Χριστός",
+          "normalized": "Χριστῷ"
+        },
+        {
+          "reference": "Eph 3:6",
+          "ordinal": "13",
+          "text": "Ἰησοῦ",
+          "func_morph": "N-DSM",
+          "form_morph": "N-DSM",
+          "strongs": "2424",
+          "lemma": "Ἰησοῦς",
+          "normalized": "Ἰησοῦ"
+        },
+        {
+          "reference": "Eph 3:6",
+          "ordinal": "14",
+          "text": "διὰ",
+          "func_morph": "PREP",
+          "form_morph": "PREP",
+          "strongs": "1223",
+          "lemma": "διά",
+          "normalized": "διά"
+        },
+        {
+          "reference": "Eph 3:6",
+          "ordinal": "15",
+          "text": "τοῦ",
+          "func_morph": "T-GSN",
+          "form_morph": "T-GSN",
+          "strongs": "3588",
+          "lemma": "ὁ",
+          "normalized": "τοῦ"
+        },
+        {
+          "reference": "Eph 3:6",
+          "ordinal": "16",
+          "text": "εὐαγγελίου,",
+          "func_morph": "N-GSN",
+          "form_morph": "N-GSN",
+          "strongs": "2098",
+          "lemma": "εὐαγγέλιον",
+          "normalized": "εὐαγγελίου"
+        }
+      ],
+      "positions": [
+        2,
+        3,
+        5,
+        7,
+        9,
+        11
+      ]
+    },
+    {
+      "reference": "Heb 11:9",
+      "ordered_tokens": [
+        {
+          "reference": "Heb 11:9",
+          "ordinal": "1",
+          "text": "Πίστει",
+          "func_morph": "N-DSF",
+          "form_morph": "N-DSF",
+          "strongs": "4102",
+          "lemma": "πίστις",
+          "normalized": "Πίστει"
+        },
+        {
+          "reference": "Heb 11:9",
+          "ordinal": "2",
+          "text": "παρῴκησεν",
+          "func_morph": "V-AAI-3S",
+          "form_morph": "V-AAI-3S",
+          "strongs": "3939&5656",
+          "lemma": "παροικέω",
+          "normalized": "παρῴκησεν"
+        },
+        {
+          "reference": "Heb 11:9",
+          "ordinal": "3",
+          "text": "εἰς",
+          "func_morph": "PREP",
+          "form_morph": "PREP",
+          "strongs": "1519",
+          "lemma": "εἰς",
+          "normalized": "εἰς"
+        },
+        {
+          "reference": "Heb 11:9",
+          "ordinal": "4",
+          "text": "γῆν",
+          "func_morph": "N-ASF",
+          "form_morph": "N-ASF",
+          "strongs": "1093",
+          "lemma": "γῆ",
+          "normalized": "γῆν"
+        },
+        {
+          "reference": "Heb 11:9",
+          "ordinal": "5",
+          "text": "τῆς",
+          "func_morph": "T-GSF",
+          "form_morph": "T-GSF",
+          "strongs": "3588",
+          "lemma": "ὁ",
+          "normalized": "τῆς"
+        },
+        {
+          "reference": "Heb 11:9",
+          "ordinal": "6",
+          "text": "ἐπαγγελίας",
+          "func_morph": "N-GSF",
+          "form_morph": "N-GSF",
+          "strongs": "1860",
+          "lemma": "ἐπαγγελία",
+          "normalized": "ἐπαγγελίας"
+        },
+        {
+          "reference": "Heb 11:9",
+          "ordinal": "7",
+          "text": "ὡς",
+          "func_morph": "ADV",
+          "form_morph": "ADV",
+          "strongs": "5613",
+          "lemma": "ὡς",
+          "normalized": "ὡς"
+        },
+        {
+          "reference": "Heb 11:9",
+          "ordinal": "8",
+          "text": "ἀλλοτρίαν,",
+          "func_morph": "A-ASF",
+          "form_morph": "A-ASF",
+          "strongs": "245",
+          "lemma": "ἀλλότριος",
+          "normalized": "ἀλλοτρίαν"
+        },
+        {
+          "reference": "Heb 11:9",
+          "ordinal": "9",
+          "text": "ἐν",
+          "func_morph": "PREP",
+          "form_morph": "PREP",
+          "strongs": "1722",
+          "lemma": "ἐν",
+          "normalized": "ἐν"
+        },
+        {
+          "reference": "Heb 11:9",
+          "ordinal": "10",
+          "text": "σκηναῖς",
+          "func_morph": "N-DPF",
+          "form_morph": "N-DPF",
+          "strongs": "4633",
+          "lemma": "σκηνή",
+          "normalized": "σκηναῖς"
+        },
+        {
+          "reference": "Heb 11:9",
+          "ordinal": "11",
+          "text": "κατοικήσας,",
+          "func_morph": "V-AAP-NSM",
+          "form_morph": "V-AAP-NSM",
+          "strongs": "2730&5660",
+          "lemma": "κατοικέω",
+          "normalized": "κατοικήσας"
+        },
+        {
+          "reference": "Heb 11:9",
+          "ordinal": "12",
+          "text": "μετὰ",
+          "func_morph": "PREP",
+          "form_morph": "PREP",
+          "strongs": "3326",
+          "lemma": "μετά",
+          "normalized": "μετά"
+        },
+        {
+          "reference": "Heb 11:9",
+          "ordinal": "13",
+          "text": "Ἰσαὰκ",
+          "func_morph": "N-PRI",
+          "form_morph": "N-PRI",
+          "strongs": "2464",
+          "lemma": "Ἰσαάκ",
+          "normalized": "Ἰσαάκ"
+        },
+        {
+          "reference": "Heb 11:9",
+          "ordinal": "14",
+          "text": "καὶ",
+          "func_morph": "CONJ",
+          "form_morph": "CONJ",
+          "strongs": "2532",
+          "lemma": "καί",
+          "normalized": "καί"
+        },
+        {
+          "reference": "Heb 11:9",
+          "ordinal": "15",
+          "text": "Ἰακὼβ",
+          "func_morph": "N-PRI",
+          "form_morph": "N-PRI",
+          "strongs": "2384",
+          "lemma": "Ἰακώβ",
+          "normalized": "Ἰακώβ"
+        },
+        {
+          "reference": "Heb 11:9",
+          "ordinal": "16",
+          "text": "τῶν",
+          "func_morph": "T-GPM",
+          "form_morph": "T-GPM",
+          "strongs": "3588",
+          "lemma": "ὁ",
+          "normalized": "τῶν"
+        },
+        {
+          "reference": "Heb 11:9",
+          "ordinal": "17",
+          "text": "συνκληρονόμων",
+          "func_morph": "A-GPM",
+          "form_morph": "A-GPM",
+          "strongs": "4789",
+          "lemma": "συγκληρονόμος",
+          "normalized": "συνκληρονόμων"
+        },
+        {
+          "reference": "Heb 11:9",
+          "ordinal": "18",
+          "text": "τῆς",
+          "func_morph": "T-GSF",
+          "form_morph": "T-GSF",
+          "strongs": "3588",
+          "lemma": "ὁ",
+          "normalized": "τῆς"
+        },
+        {
+          "reference": "Heb 11:9",
+          "ordinal": "19",
+          "text": "ἐπαγγελίας",
+          "func_morph": "N-GSF",
+          "form_morph": "N-GSF",
+          "strongs": "1860",
+          "lemma": "ἐπαγγελία",
+          "normalized": "ἐπαγγελίας"
+        },
+        {
+          "reference": "Heb 11:9",
+          "ordinal": "20",
+          "text": "τῆς",
+          "func_morph": "T-GSF",
+          "form_morph": "T-GSF",
+          "strongs": "3588",
+          "lemma": "ὁ",
+          "normalized": "τῆς"
+        },
+        {
+          "reference": "Heb 11:9",
+          "ordinal": "21",
+          "text": "αὐτῆς·",
+          "func_morph": "P-GSF",
+          "form_morph": "P-GSF",
+          "strongs": "846",
+          "lemma": "αὐτός",
+          "normalized": "αὐτῆς"
+        }
+      ],
+      "positions": [
+        0,
+        12,
+        14,
+        16,
+        18
+      ]
+    },
+    {
+      "reference": "Heb 11:13",
+      "ordered_tokens": [
+        {
+          "reference": "Heb 11:13",
+          "ordinal": "1",
+          "text": "Κατὰ",
+          "func_morph": "PREP",
+          "form_morph": "PREP",
+          "strongs": "2596",
+          "lemma": "κατά",
+          "normalized": "Κατά"
+        },
+        {
+          "reference": "Heb 11:13",
+          "ordinal": "2",
+          "text": "πίστιν",
+          "func_morph": "N-ASF",
+          "form_morph": "N-ASF",
+          "strongs": "4102",
+          "lemma": "πίστις",
+          "normalized": "πίστιν"
+        },
+        {
+          "reference": "Heb 11:13",
+          "ordinal": "3",
+          "text": "ἀπέθανον",
+          "func_morph": "V-2AAI-3P",
+          "form_morph": "V-2AAI-3P",
+          "strongs": "599&5627",
+          "lemma": "ἀποθνῄσκω",
+          "normalized": "ἀπέθανον"
+        },
+        {
+          "reference": "Heb 11:13",
+          "ordinal": "4",
+          "text": "οὗτοι",
+          "func_morph": "D-NPM",
+          "form_morph": "D-NPM",
+          "strongs": "3778",
+          "lemma": "οὗτος",
+          "normalized": "οὗτοι"
+        },
+        {
+          "reference": "Heb 11:13",
+          "ordinal": "5",
+          "text": "πάντες,",
+          "func_morph": "A-NPM",
+          "form_morph": "A-NPM",
+          "strongs": "3956",
+          "lemma": "πᾶς",
+          "normalized": "πάντες"
+        },
+        {
+          "reference": "Heb 11:13",
+          "ordinal": "6",
+          "text": "μὴ",
+          "func_morph": "PRT-N",
+          "form_morph": "PRT-N",
+          "strongs": "3361",
+          "lemma": "μή",
+          "normalized": "μή"
+        },
+        {
+          "reference": "Heb 11:13",
+          "ordinal": "7",
+          "text": "κομισάμενοι",
+          "func_morph": "V-AMP-NPM",
+          "form_morph": "V-AMP-NPM",
+          "strongs": "2865&5671",
+          "lemma": "κομίζω",
+          "normalized": "κομισάμενοι"
+        },
+        {
+          "reference": "Heb 11:13",
+          "ordinal": "8",
+          "text": "τὰς",
+          "func_morph": "T-APF",
+          "form_morph": "T-APF",
+          "strongs": "3588",
+          "lemma": "ὁ",
+          "normalized": "τάς"
+        },
+        {
+          "reference": "Heb 11:13",
+          "ordinal": "9",
+          "text": "ἐπαγγελίας,",
+          "func_morph": "N-APF",
+          "form_morph": "N-APF",
+          "strongs": "1860",
+          "lemma": "ἐπαγγελία",
+          "normalized": "ἐπαγγελίας"
+        },
+        {
+          "reference": "Heb 11:13",
+          "ordinal": "10",
+          "text": "ἀλλὰ",
+          "func_morph": "CONJ",
+          "form_morph": "CONJ",
+          "strongs": "235",
+          "lemma": "ἀλλά",
+          "normalized": "ἀλλά"
+        },
+        {
+          "reference": "Heb 11:13",
+          "ordinal": "11",
+          "text": "πόρρωθεν",
+          "func_morph": "ADV",
+          "form_morph": "ADV",
+          "strongs": "4207",
+          "lemma": "πόρρωθεν",
+          "normalized": "πόρρωθεν"
+        },
+        {
+          "reference": "Heb 11:13",
+          "ordinal": "12",
+          "text": "αὐτὰς",
+          "func_morph": "P-APF",
+          "form_morph": "P-APF",
+          "strongs": "846",
+          "lemma": "αὐτός",
+          "normalized": "αὐτάς"
+        },
+        {
+          "reference": "Heb 11:13",
+          "ordinal": "13",
+          "text": "ἰδόντες",
+          "func_morph": "V-2AAP-NPM",
+          "form_morph": "V-2AAP-NPM",
+          "strongs": "3708&5631",
+          "lemma": "ὁράω",
+          "normalized": "ἰδόντες"
+        },
+        {
+          "reference": "Heb 11:13",
+          "ordinal": "14",
+          "text": "καὶ",
+          "func_morph": "CONJ",
+          "form_morph": "CONJ",
+          "strongs": "2532",
+          "lemma": "καί",
+          "normalized": "καί"
+        },
+        {
+          "reference": "Heb 11:13",
+          "ordinal": "15",
+          "text": "ἀσπασάμενοι,",
+          "func_morph": "V-ADP-NPM",
+          "form_morph": "V-ADP-NPM",
+          "strongs": "782&5666",
+          "lemma": "ἀσπάζομαι",
+          "normalized": "ἀσπασάμενοι"
+        },
+        {
+          "reference": "Heb 11:13",
+          "ordinal": "16",
+          "text": "καὶ",
+          "func_morph": "CONJ",
+          "form_morph": "CONJ",
+          "strongs": "2532",
+          "lemma": "καί",
+          "normalized": "καί"
+        },
+        {
+          "reference": "Heb 11:13",
+          "ordinal": "17",
+          "text": "ὁμολογήσαντες",
+          "func_morph": "V-AAP-NPM",
+          "form_morph": "V-AAP-NPM",
+          "strongs": "3670&5660",
+          "lemma": "ὁμολογέω",
+          "normalized": "ὁμολογήσαντες"
+        },
+        {
+          "reference": "Heb 11:13",
+          "ordinal": "18",
+          "text": "ὅτι",
+          "func_morph": "CONJ",
+          "form_morph": "CONJ",
+          "strongs": "3754",
+          "lemma": "ὅτι",
+          "normalized": "ὅτι"
+        },
+        {
+          "reference": "Heb 11:13",
+          "ordinal": "19",
+          "text": "ξένοι",
+          "func_morph": "A-NPM",
+          "form_morph": "A-NPM",
+          "strongs": "3581",
+          "lemma": "ξένος",
+          "normalized": "ξένοι"
+        },
+        {
+          "reference": "Heb 11:13",
+          "ordinal": "20",
+          "text": "καὶ",
+          "func_morph": "CONJ",
+          "form_morph": "CONJ",
+          "strongs": "2532",
+          "lemma": "καί",
+          "normalized": "καί"
+        },
+        {
+          "reference": "Heb 11:13",
+          "ordinal": "21",
+          "text": "παρεπίδημοί",
+          "func_morph": "A-NPM",
+          "form_morph": "A-NPM",
+          "strongs": "3927",
+          "lemma": "παρεπίδημος",
+          "normalized": "παρεπίδημοι"
+        },
+        {
+          "reference": "Heb 11:13",
+          "ordinal": "22",
+          "text": "εἰσιν",
+          "func_morph": "V-PAI-3P",
+          "form_morph": "V-PAI-3P",
+          "strongs": "1510&5719",
+          "lemma": "εἰμί",
+          "normalized": "εἰσιν"
+        },
+        {
+          "reference": "Heb 11:13",
+          "ordinal": "23",
+          "text": "ἐπὶ",
+          "func_morph": "PREP",
+          "form_morph": "PREP",
+          "strongs": "1909",
+          "lemma": "ἐπί",
+          "normalized": "ἐπί"
+        },
+        {
+          "reference": "Heb 11:13",
+          "ordinal": "24",
+          "text": "τῆς",
+          "func_morph": "T-GSF",
+          "form_morph": "T-GSF",
+          "strongs": "3588",
+          "lemma": "ὁ",
+          "normalized": "τῆς"
+        },
+        {
+          "reference": "Heb 11:13",
+          "ordinal": "25",
+          "text": "γῆς.",
+          "func_morph": "N-GSF",
+          "form_morph": "N-GSF",
+          "strongs": "1093",
+          "lemma": "γῆ",
+          "normalized": "γῆς"
+        }
+      ],
+      "positions": [
+        2,
+        5,
+        6,
+        8
+      ]
+    }
+  ],
+  "correspondence": [
+    {
+      "id": "gen_16_3_tag_vector",
+      "lean": "JCS.IsaacIshmaelElection.gen_16_3_tag_vector",
+      "isabelle": "gen_16_3_tag_vector",
+      "scope": "ordered tag vector length and consequential position checks, full fields compared in regeneration"
+    },
+    {
+      "id": "gen_16_6_tag_vector",
+      "lean": "JCS.IsaacIshmaelElection.gen_16_6_tag_vector",
+      "isabelle": "gen_16_6_tag_vector",
+      "scope": "ordered tag vector length and consequential position checks, full fields compared in regeneration"
+    },
+    {
+      "id": "gen_16_9_tag_vector",
+      "lean": "JCS.IsaacIshmaelElection.gen_16_9_tag_vector",
+      "isabelle": "gen_16_9_tag_vector",
+      "scope": "ordered tag vector length and consequential position checks, full fields compared in regeneration"
+    },
+    {
+      "id": "gen_16_10_tag_vector",
+      "lean": "JCS.IsaacIshmaelElection.gen_16_10_tag_vector",
+      "isabelle": "gen_16_10_tag_vector",
+      "scope": "ordered tag vector length and consequential position checks, full fields compared in regeneration"
+    },
+    {
+      "id": "gen_16_11_tag_vector",
+      "lean": "JCS.IsaacIshmaelElection.gen_16_11_tag_vector",
+      "isabelle": "gen_16_11_tag_vector",
+      "scope": "ordered tag vector length and consequential position checks, full fields compared in regeneration"
+    },
+    {
+      "id": "gen_17_7_tag_vector",
+      "lean": "JCS.IsaacIshmaelElection.gen_17_7_tag_vector",
+      "isabelle": "gen_17_7_tag_vector",
+      "scope": "ordered tag vector length and consequential position checks, full fields compared in regeneration"
+    },
+    {
+      "id": "gen_17_11_tag_vector",
+      "lean": "JCS.IsaacIshmaelElection.gen_17_11_tag_vector",
+      "isabelle": "gen_17_11_tag_vector",
+      "scope": "ordered tag vector length and consequential position checks, full fields compared in regeneration"
+    },
+    {
+      "id": "gen_17_12_tag_vector",
+      "lean": "JCS.IsaacIshmaelElection.gen_17_12_tag_vector",
+      "isabelle": "gen_17_12_tag_vector",
+      "scope": "ordered tag vector length and consequential position checks, full fields compared in regeneration"
+    },
+    {
+      "id": "gen_17_14_tag_vector",
+      "lean": "JCS.IsaacIshmaelElection.gen_17_14_tag_vector",
+      "isabelle": "gen_17_14_tag_vector",
+      "scope": "ordered tag vector length and consequential position checks, full fields compared in regeneration"
+    },
+    {
+      "id": "gen_17_19_tag_vector",
+      "lean": "JCS.IsaacIshmaelElection.gen_17_19_tag_vector",
+      "isabelle": "gen_17_19_tag_vector",
+      "scope": "ordered tag vector length and consequential position checks, full fields compared in regeneration"
+    },
+    {
+      "id": "gen_17_20_tag_vector",
+      "lean": "JCS.IsaacIshmaelElection.gen_17_20_tag_vector",
+      "isabelle": "gen_17_20_tag_vector",
+      "scope": "ordered tag vector length and consequential position checks, full fields compared in regeneration"
+    },
+    {
+      "id": "gen_17_21_tag_vector",
+      "lean": "JCS.IsaacIshmaelElection.gen_17_21_tag_vector",
+      "isabelle": "gen_17_21_tag_vector",
+      "scope": "ordered tag vector length and consequential position checks, full fields compared in regeneration"
+    },
+    {
+      "id": "gen_17_23_tag_vector",
+      "lean": "JCS.IsaacIshmaelElection.gen_17_23_tag_vector",
+      "isabelle": "gen_17_23_tag_vector",
+      "scope": "ordered tag vector length and consequential position checks, full fields compared in regeneration"
+    },
+    {
+      "id": "gen_21_10_tag_vector",
+      "lean": "JCS.IsaacIshmaelElection.gen_21_10_tag_vector",
+      "isabelle": "gen_21_10_tag_vector",
+      "scope": "ordered tag vector length and consequential position checks, full fields compared in regeneration"
+    },
+    {
+      "id": "gen_21_13_tag_vector",
+      "lean": "JCS.IsaacIshmaelElection.gen_21_13_tag_vector",
+      "isabelle": "gen_21_13_tag_vector",
+      "scope": "ordered tag vector length and consequential position checks, full fields compared in regeneration"
+    },
+    {
+      "id": "gen_25_5_tag_vector",
+      "lean": "JCS.IsaacIshmaelElection.gen_25_5_tag_vector",
+      "isabelle": "gen_25_5_tag_vector",
+      "scope": "ordered tag vector length and consequential position checks, full fields compared in regeneration"
+    },
+    {
+      "id": "gen_26_3_tag_vector",
+      "lean": "JCS.IsaacIshmaelElection.gen_26_3_tag_vector",
+      "isabelle": "gen_26_3_tag_vector",
+      "scope": "ordered tag vector length and consequential position checks, full fields compared in regeneration"
+    },
+    {
+      "id": "gen_28_13_tag_vector",
+      "lean": "JCS.IsaacIshmaelElection.gen_28_13_tag_vector",
+      "isabelle": "gen_28_13_tag_vector",
+      "scope": "ordered tag vector length and consequential position checks, full fields compared in regeneration"
+    },
+    {
+      "id": "rom_4_11_tag_vector",
+      "lean": "JCS.IsaacIshmaelElection.rom_4_11_tag_vector",
+      "isabelle": "rom_4_11_tag_vector",
+      "scope": "ordered tag vector length and consequential position checks, full fields compared in regeneration"
+    },
+    {
+      "id": "rom_9_8_tag_vector",
+      "lean": "JCS.IsaacIshmaelElection.rom_9_8_tag_vector",
+      "isabelle": "rom_9_8_tag_vector",
+      "scope": "ordered tag vector length and consequential position checks, full fields compared in regeneration"
+    },
+    {
+      "id": "rom_9_11_tag_vector",
+      "lean": "JCS.IsaacIshmaelElection.rom_9_11_tag_vector",
+      "isabelle": "rom_9_11_tag_vector",
+      "scope": "ordered tag vector length and consequential position checks, full fields compared in regeneration"
+    },
+    {
+      "id": "rom_11_20_tag_vector",
+      "lean": "JCS.IsaacIshmaelElection.rom_11_20_tag_vector",
+      "isabelle": "rom_11_20_tag_vector",
+      "scope": "ordered tag vector length and consequential position checks, full fields compared in regeneration"
+    },
+    {
+      "id": "rom_11_23_tag_vector",
+      "lean": "JCS.IsaacIshmaelElection.rom_11_23_tag_vector",
+      "isabelle": "rom_11_23_tag_vector",
+      "scope": "ordered tag vector length and consequential position checks, full fields compared in regeneration"
+    },
+    {
+      "id": "gal_3_16_tag_vector",
+      "lean": "JCS.IsaacIshmaelElection.gal_3_16_tag_vector",
+      "isabelle": "gal_3_16_tag_vector",
+      "scope": "ordered tag vector length and consequential position checks, full fields compared in regeneration"
+    },
+    {
+      "id": "gal_3_29_tag_vector",
+      "lean": "JCS.IsaacIshmaelElection.gal_3_29_tag_vector",
+      "isabelle": "gal_3_29_tag_vector",
+      "scope": "ordered tag vector length and consequential position checks, full fields compared in regeneration"
+    },
+    {
+      "id": "gal_4_24_tag_vector",
+      "lean": "JCS.IsaacIshmaelElection.gal_4_24_tag_vector",
+      "isabelle": "gal_4_24_tag_vector",
+      "scope": "ordered tag vector length and consequential position checks, full fields compared in regeneration"
+    },
+    {
+      "id": "gal_4_30_tag_vector",
+      "lean": "JCS.IsaacIshmaelElection.gal_4_30_tag_vector",
+      "isabelle": "gal_4_30_tag_vector",
+      "scope": "ordered tag vector length and consequential position checks, full fields compared in regeneration"
+    },
+    {
+      "id": "eph_3_6_tag_vector",
+      "lean": "JCS.IsaacIshmaelElection.eph_3_6_tag_vector",
+      "isabelle": "eph_3_6_tag_vector",
+      "scope": "ordered tag vector length and consequential position checks, full fields compared in regeneration"
+    },
+    {
+      "id": "heb_11_9_tag_vector",
+      "lean": "JCS.IsaacIshmaelElection.heb_11_9_tag_vector",
+      "isabelle": "heb_11_9_tag_vector",
+      "scope": "ordered tag vector length and consequential position checks, full fields compared in regeneration"
+    },
+    {
+      "id": "heb_11_13_tag_vector",
+      "lean": "JCS.IsaacIshmaelElection.heb_11_13_tag_vector",
+      "isabelle": "heb_11_13_tag_vector",
+      "scope": "ordered tag vector length and consequential position checks, full fields compared in regeneration"
+    },
+    {
+      "id": "both_sons_offspring",
+      "lean": "JCS.IsaacIshmaelElection.both_sons_offspring",
+      "isabelle": "both_sons_offspring",
+      "scope": "scoped explicit model, proof not an independent linguistic inference"
+    },
+    {
+      "id": "both_sons_sign",
+      "lean": "JCS.IsaacIshmaelElection.both_sons_sign",
+      "isabelle": "both_sons_sign",
+      "scope": "scoped explicit model, proof not an independent linguistic inference"
+    },
+    {
+      "id": "ishmael_heard_blessed_not_named",
+      "lean": "JCS.IsaacIshmaelElection.ishmael_heard_blessed_not_named",
+      "isabelle": "ishmael_heard_blessed_not_named",
+      "scope": "scoped explicit model, proof not an independent linguistic inference"
+    },
+    {
+      "id": "unique_named_continuation",
+      "lean": "JCS.IsaacIshmaelElection.unique_named_continuation",
+      "isabelle": "unique_named_continuation",
+      "scope": "scoped explicit model, proof not an independent linguistic inference"
+    },
+    {
+      "id": "offspring_not_sufficient",
+      "lean": "JCS.IsaacIshmaelElection.offspring_not_sufficient",
+      "isabelle": "offspring_not_sufficient",
+      "scope": "scoped explicit model, proof not an independent linguistic inference"
+    },
+    {
+      "id": "sign_not_sufficient_for_line",
+      "lean": "JCS.IsaacIshmaelElection.sign_not_sufficient_for_line",
+      "isabelle": "sign_not_sufficient_for_line",
+      "scope": "scoped explicit model, proof not an independent linguistic inference"
+    },
+    {
+      "id": "sign_not_limited_to_seed",
+      "lean": "JCS.IsaacIshmaelElection.sign_not_limited_to_seed",
+      "isabelle": "sign_not_limited_to_seed",
+      "scope": "scoped explicit model, proof not an independent linguistic inference"
+    },
+    {
+      "id": "blessing_not_sufficient_for_line",
+      "lean": "JCS.IsaacIshmaelElection.blessing_not_sufficient_for_line",
+      "isabelle": "blessing_not_sufficient_for_line",
+      "scope": "scoped explicit model, proof not an independent linguistic inference"
+    },
+    {
+      "id": "named_line_is_seed_and_sign",
+      "lean": "JCS.IsaacIshmaelElection.named_line_is_seed_and_sign",
+      "isabelle": "named_line_is_seed_and_sign",
+      "scope": "scoped explicit model, proof not an independent linguistic inference"
+    },
+    {
+      "id": "unequal_son_inheritance_despite_shared_seed_sign",
+      "lean": "JCS.IsaacIshmaelElection.unequal_son_inheritance_despite_shared_seed_sign",
+      "isabelle": "unequal_son_inheritance_despite_shared_seed_sign",
+      "scope": "scoped explicit model, proof not an independent linguistic inference"
+    },
+    {
+      "id": "historical_model_exists",
+      "lean": "JCS.IsaacIshmaelElection.historical_model_exists",
+      "isabelle": "historical_model_exists",
+      "scope": "scoped explicit model, proof not an independent linguistic inference"
+    },
+    {
+      "id": "historical_line_identified",
+      "lean": "JCS.IsaacIshmaelElection.historical_line_identified",
+      "isabelle": "historical_line_identified",
+      "scope": "scoped explicit model, proof not an independent linguistic inference"
+    },
+    {
+      "id": "final_state_not_identified_by_history",
+      "lean": "JCS.IsaacIshmaelElection.final_state_not_identified_by_history",
+      "isabelle": "final_state_not_identified_by_history",
+      "scope": "scoped explicit model, proof not an independent linguistic inference"
+    },
+    {
+      "id": "appointment_before_birth",
+      "lean": "JCS.IsaacIshmaelElection.appointment_before_birth",
+      "isabelle": "appointment_before_birth",
+      "scope": "scoped explicit model, proof not an independent linguistic inference"
+    },
+    {
+      "id": "natural_origin_not_sufficient_for_standing",
+      "lean": "JCS.IsaacIshmaelElection.natural_origin_not_sufficient_for_standing",
+      "isabelle": "natural_origin_not_sufficient_for_standing",
+      "scope": "scoped explicit model, proof not an independent linguistic inference"
+    },
+    {
+      "id": "nonnatural_origin_compatible_with_heir",
+      "lean": "JCS.IsaacIshmaelElection.nonnatural_origin_compatible_with_heir",
+      "isabelle": "nonnatural_origin_compatible_with_heir",
+      "scope": "scoped explicit model, proof not an independent linguistic inference"
+    },
+    {
+      "id": "sign_not_sufficient_for_standing",
+      "lean": "JCS.IsaacIshmaelElection.sign_not_sufficient_for_standing",
+      "isabelle": "sign_not_sufficient_for_standing",
+      "scope": "scoped explicit model, proof not an independent linguistic inference"
+    },
+    {
+      "id": "sign_not_necessary_for_heir_in_model",
+      "lean": "JCS.IsaacIshmaelElection.sign_not_necessary_for_heir_in_model",
+      "isabelle": "sign_not_necessary_for_heir_in_model",
+      "scope": "scoped explicit model, proof not an independent linguistic inference"
+    },
+    {
+      "id": "joint_heir_distinct_origins",
+      "lean": "JCS.IsaacIshmaelElection.joint_heir_distinct_origins",
+      "isabelle": "joint_heir_distinct_origins",
+      "scope": "scoped explicit model, proof not an independent linguistic inference"
+    },
+    {
+      "id": "christ_participation_entails_heir",
+      "lean": "JCS.IsaacIshmaelElection.christ_participation_entails_heir",
+      "isabelle": "christ_participation_entails_heir",
+      "scope": "scoped explicit model, proof not an independent linguistic inference"
+    },
+    {
+      "id": "restoration_compatible_with_election",
+      "lean": "JCS.IsaacIshmaelElection.restoration_compatible_with_election",
+      "isabelle": "restoration_compatible_with_election",
+      "scope": "scoped explicit model, proof not an independent linguistic inference"
+    },
+    {
+      "id": "rejection_equals_final_loss_not_entailed",
+      "lean": "JCS.IsaacIshmaelElection.rejection_equals_final_loss_not_entailed",
+      "isabelle": "rejection_equals_final_loss_not_entailed",
+      "scope": "scoped explicit model, proof not an independent linguistic inference"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+# Edition excerpts
+- Hebrew: canonical pinned JCS OSHB Genesis XML. Original work of Open Scriptures Hebrew Bible (https://github.com/openscriptures/morphhb); WLC text public domain, annotations CC BY 4.0.
+- Greek OT: H. B. Swete, The Old Testament in Greek, vol. I, fourth edition 1909 (1925 reprint), public domain; OpenLXX CC0 transcription (https://github.com/openlxx/openlxx.org/blob/3cdcb910b1574976428fc24c1914f42267411c47/data/sources/swete/01-gen.tsv). Exact retained rows for seven complete chapters.
+- Greek NT: Nestle 1904 public-domain edition; Diego Renato dos Santos transcription, Ulrik Sandborg-Petersen CC0 word annotations (https://github.com/biblicalhumanities/Nestle1904/blob/713f28a3b7d4d66132f5aa809fa223fe79762e5d/morph/Nestle1904.csv). Manifest identifies retained predecessor word TSVs and hashes, selected verse origins, excerpt hashes. Ordinals added; other retained word fields unchanged.
+- Source reuse from ScriptureLean v0.45.1 is not independent textual corroboration or full variant collation.

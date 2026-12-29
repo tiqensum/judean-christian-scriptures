@@ -1,0 +1,1318 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "verse": "Gen.17.1",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01uj4",
+        "01Rhy",
+        "016gh",
+        "012w9",
+        "01y4p",
+        "01bSv",
+        "01LRa",
+        "01mX8",
+        "01mV2",
+        "01t7q",
+        "01cXi",
+        "01d7W",
+        "01Sin",
+        "015Jk",
+        "01iSM",
+        "01vpV",
+        "01gVD",
+        "01kVy",
+        "01S4D",
+        "01SxU"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "e39c132552aceb21c07c62df2a1745b971771e84efa1a0793a0c69b3be84c36b",
+      "candidate": "When Abram was ninety-nine years old, YHWH appeared to Abram and said to him, “I am El Shaddai. Walk before me and be whole.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Retain disputed divine title; tamim imperative is a demand for integrity, not retrospective sinlessness.",
+        "alternatives": [
+          "I am God Almighty",
+          "be blameless"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.17.2",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01Z54",
+        "013Xf",
+        "01JWr",
+        "01f43",
+        "01hFp",
+        "01fgh",
+        "01YsB",
+        "01PRQ"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "854d40cd3c3688a41847f45cac14296b242ea1079aa5f121097604eb9f1fae4d",
+      "candidate": "I will set my covenant between me and you, and multiply you exceedingly.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Covenant and multiplication are linked but not synonymous.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.17.3",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01dUa",
+        "01sYy",
+        "01fdJ",
+        "01Bkg",
+        "013kt",
+        "01zPh",
+        "0128Z",
+        "01scJ"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "088125bbb27673cfa58bfc4e025d8290faef186354618ef9f830ed62596a8218",
+      "candidate": "Abram fell on his face, and God spoke with him, saying,",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Hebrew switches designation to Elohim.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.17.4",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01U5T",
+        "01cuM",
+        "01Js8",
+        "01nt3",
+        "01VkC",
+        "01nou",
+        "01P34",
+        "01xcW"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "c6367518b76c3480581d32256f0fce6a3804671b9d4c9c62affffbd5abba323c",
+      "candidate": "“As for me, look, my covenant is with you, and you shall become the father of a multitude of nations.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Plural nations: broader than the uniquely appointed continuation in 17:19–21.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.17.5",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01vsd",
+        "01evR",
+        "014vP",
+        "01wdA",
+        "01RZq",
+        "01tWF",
+        "01n2n",
+        "01Ycg",
+        "01TCv",
+        "01QXK",
+        "015zK",
+        "01kjj",
+        "01Ja6",
+        "014n4"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "6529c52bbdb09a428a31fdcce6431f6b0930faea8548f2405d703e9407fc7c22",
+      "candidate": "Your name shall no longer be called Abram; your name shall be Abraham, for I have made you the father of a multitude of nations.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "The speech relates name and promise; qatal of making need not imply all descendants are already present.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.17.6",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "018MY",
+        "01wqE",
+        "01agQ",
+        "01TdF",
+        "016uC",
+        "01hdS",
+        "01Prc",
+        "017wA",
+        "01mxY"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "37402dcb8f3ecc07db7a11b00434c4fa6ea6628ed7bd3e136acc32379c45a1ce",
+      "candidate": "I will make you exceedingly fruitful; I will make nations of you, and kings will come from you.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Plural nations and kings; do not specify the covenant continuation from this alone.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.17.7",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01F8v",
+        "016CL",
+        "01mjS",
+        "01dzV",
+        "01G8J",
+        "01pBn",
+        "01Ecc",
+        "01WaP",
+        "01x2T",
+        "01HSC",
+        "01sU3",
+        "01mBa",
+        "01XXV",
+        "01vSJ",
+        "01VpS",
+        "01hub"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "1ad34d4708b2ac43f7534ddc1ba72d4158931b2180631a103cfc428a461cf45e",
+      "candidate": "I will establish my covenant between me and you and your offspring after you, throughout their generations, as a lasting covenant, to be God to you and to your offspring after you.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "The broad offspring wording is constrained by the named continuation in 17:19–21, without erasing wider blessing. Olam duration is contextual.",
+        "alternatives": [
+          "an everlasting covenant"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.17.8",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01NfR",
+        "019bN",
+        "01k15",
+        "01UXx",
+        "01hup",
+        "017an",
+        "01MJY",
+        "01yhT",
+        "01PxD",
+        "01H1z",
+        "01kYj",
+        "01RHd",
+        "01LYs",
+        "015iP",
+        "01Wm3",
+        "01TsQ"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "fd7097a67512a19f7d9d581114eec9b74f581c09db4644731e0fa5ce34b9b7a9",
+      "candidate": "I will give to you and to your offspring after you the land of your sojournings, all the land of Canaan, as a lasting possession; and I will be God to them.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Personal and descendant grant retained. Grant not equated to immediate or exhaustive possession.",
+        "alternatives": [
+          "an everlasting possession"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.17.9",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01fuL",
+        "01HAP",
+        "01jLC",
+        "01adr",
+        "01f5u",
+        "01cU4",
+        "01TnS",
+        "01odJ",
+        "01bVo",
+        "01tkF",
+        "01xeK",
+        "017FR"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "519e0c68b591dfeb01d04942af90946ea95d75cde6e1c2e60369e30996579233",
+      "candidate": "God said to Abraham, “As for you, you shall keep my covenant, you and your offspring after you throughout their generations.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Divine undertaking and human responsibility are distinguished.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.17.10",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "013fY",
+        "014sy",
+        "01xWC",
+        "01Kn3",
+        "01ifk",
+        "01TaB",
+        "01gyf",
+        "01aga",
+        "01Vy3",
+        "01A9Y",
+        "01D7i",
+        "01ing",
+        "01meH"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "2d9c97dfdc78fdbc17c90c16c561df84c8e34bcfc6d1f8a21cf085130782ad76",
+      "candidate": "This is my covenant which you shall keep, between me and you and your offspring after you: every male among you shall be circumcised.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Plural you; enacted household obligation, clarified as sign in 17:11.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.17.11",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01Do2",
+        "01CBX",
+        "011D5",
+        "01xwi",
+        "01SM8",
+        "01vUR",
+        "01PNk",
+        "01tL1",
+        "01jNR"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "ddbed4b9cc460075df034a6e3e6f835800695e6b692c6d5e19e53dc22f3334e0",
+      "candidate": "You shall circumcise the flesh of your foreskins; it shall be a sign of the covenant between me and you.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Sign relation is explicit; sign is not definitionally identical to named successor or receipt of inheritance.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.17.12",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01zpg",
+        "01HB7",
+        "01BkQ",
+        "01PD3",
+        "01FWp",
+        "012oV",
+        "01ghg",
+        "01x5M",
+        "01ViT",
+        "01jka",
+        "01Hyg",
+        "013BN",
+        "01Gqg",
+        "016Rj",
+        "01bzr",
+        "01nXP",
+        "01ceA",
+        "01Baa",
+        "01rR7"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "7950b7f1bb617894fb89b78c605dfdd315a88880a33d7e1c573734a85ea70e87",
+      "candidate": "At eight days old every male among you shall be circumcised throughout your generations, one born in the household or bought with silver from any foreigner who is not of your offspring.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Non-offspring explicitly within the sign's scope.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.17.13",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "015jH",
+        "015us",
+        "01Kgs",
+        "01Zij",
+        "01VE6",
+        "01iDE",
+        "01dza",
+        "01FBM",
+        "01RBD",
+        "01u19",
+        "01cT3"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "f414f38fdf47c1fd8dbde4e85936862fe3e15ad558883d28d2203fd0b190b722",
+      "candidate": "The one born in your household and the one bought with your silver shall surely be circumcised; my covenant shall be in your flesh as a lasting covenant.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Reiterated sign requirement. Does not make every sign-bearer the named successor.",
+        "alternatives": [
+          "everlasting covenant"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.17.14",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01KA6",
+        "01c6h",
+        "01oqA",
+        "01FwU",
+        "019Yo",
+        "01jBe",
+        "01t1Z",
+        "01hvs",
+        "01J2L",
+        "01c7R",
+        "01Yoy",
+        "01HqH",
+        "01fWw",
+        "01HSo",
+        "015Sv"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "b7fd6bc94f33e4d65bc6b079a9cd1e6e86e26302f77c724389bbd5448ef304db",
+      "candidate": "An uncircumcised male who is not circumcised in the flesh of his foreskin—that person shall be cut off from his people; he has broken my covenant.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Nephesh denotes the person here. Swete explicitly adds eighth day; Hebrew does not in this verse. Cutting off is not automatically final condemnation.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.17.15",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01jaB",
+        "01wNv",
+        "01V6g",
+        "01jfK",
+        "01yXw",
+        "01x5y",
+        "01b7a",
+        "01TNv",
+        "01Eb5",
+        "01hZ8",
+        "01iYK",
+        "01z3c",
+        "01B7n",
+        "01C22"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "96a2d9c1c23916debdee0c29d1523459be4954afceb375b7459cbacd8f55c59b",
+      "candidate": "God said to Abraham, “As for Sarai your wife, you shall not call her name Sarai; Sarah is her name.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Sarah's name and role explicitly distinguished.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.17.16",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01kX9",
+        "013n3",
+        "01cMk",
+        "01Jpy",
+        "01Nka",
+        "018Wu",
+        "01Jgp",
+        "01CXM",
+        "013R8",
+        "01d1m",
+        "01EHw",
+        "01hPq",
+        "01oBv",
+        "01FXM"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "95a24fdd543eb484ae1347002de142bac7023ef66c0afc20fa814e9d7c54ad45",
+      "candidate": "I will bless her, and I will also give you a son from her. I will bless her, and she shall become nations; kings of peoples shall come from her.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "WLC feminine references both blessings and origins; Swete has masculine pronouns in latter clauses. Preserve Hebrew witness.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.17.17",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01qQy",
+        "01vXa",
+        "016pa",
+        "01XBs",
+        "014Sd",
+        "01ic3",
+        "01Wo6",
+        "01EGe",
+        "01D3g",
+        "01ZxC",
+        "01ocE",
+        "015NY",
+        "01ZXC",
+        "01bW5",
+        "01ahu",
+        "01wEv",
+        "01owX"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "8bba4f34db3cac684efcda56c12625dcf3ff8c0af9ddadc721d3da92d80f4c79",
+      "candidate": "Abraham fell on his face and laughed. He said in his heart, “Will a child be born to a man a hundred years old? Will Sarah, a woman ninety years old, bear?”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Narrated laughter and questions; no irreversible moral classification. Compare Rom 4:19–21.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.17.18",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01ece",
+        "01cUM",
+        "01K7y",
+        "01zfg",
+        "01eSi",
+        "01Rkx",
+        "01WU8",
+        "01FCx"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "d338a8edb0b253c15539ec77d9b01b94e39461dd04ed3c260bca4bffd1bdf41e",
+      "candidate": "Abraham said to God, “Oh, that Ishmael might live before you!”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Abraham's request is answered in 17:20; not itself a covenant succession appointment.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.17.19",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01zYs",
+        "01t82",
+        "01Lnu",
+        "01ko3",
+        "01LAQ",
+        "01kre",
+        "014VQ",
+        "01vXv",
+        "01aca",
+        "01B8J",
+        "016iZ",
+        "01qCy",
+        "01jG7",
+        "01C4J",
+        "01Xc8",
+        "01q7V",
+        "013hw",
+        "01qQm",
+        "01tA2",
+        "019ZJ"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "6ebcdbfdda6c50f7bec96e71cdee7506bdf71ae7707d61e02b6d5fb8e39b2381",
+      "candidate": "God said, “Rather, Sarah your wife shall bear you a son, and you shall call his name Isaac. I will establish my covenant with him as a lasting covenant for his offspring after him.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Aval insists on Sarah's promised son; Isaac is explicitly named for continuing the covenant. Not a denial of Ishmael's blessing.",
+        "alternatives": [
+          "Indeed, Sarah your wife shall bear you a son"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.17.20",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "018mZ",
+        "013dL",
+        "01nqx",
+        "01kZH",
+        "016Ly",
+        "01Azm",
+        "01AuX",
+        "01gS3",
+        "01WLs",
+        "0172j",
+        "01JA8",
+        "0133v",
+        "01cuG",
+        "01F8H",
+        "012fZ",
+        "019FM",
+        "019zz",
+        "018WW"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "958cd79e64f2a272ed0267d37e0929df66f4727714199e1450e1c6ff89555992",
+      "candidate": "As for Ishmael, I have heard you. Look, I have blessed him, and I will make him fruitful and multiply him exceedingly. Twelve chieftains he shall father, and I will make him a great nation.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Explicit blessing and hearing. Hebrew nesi'im chieftains; Swete twelve nations. Compare fulfillment Gen 25:12–18.",
+        "alternatives": [
+          "twelve princes"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.17.21",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01Ztw",
+        "01Rro",
+        "01ymu",
+        "01RrX",
+        "01omm",
+        "01LfE",
+        "01KT7",
+        "01fGo",
+        "01EoR",
+        "01LQH",
+        "01bmm",
+        "01oHh",
+        "01Wc4"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "afbdc78f771566f304739cf382c3d90ba75b8bc5a957f2334e98079e5eef66e5",
+      "candidate": "But my covenant I will establish with Isaac, whom Sarah will bear to you at this appointed time next year.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Contrast concerns specifically named covenant continuation; it precedes Isaac's birth. Not a statement of Ishmael's ultimate destiny.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.17.22",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01Khc",
+        "01Ghm",
+        "01FVs",
+        "01fZC",
+        "01jvx",
+        "01qwG",
+        "01k7i"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "0e9bd385d7e051e280cefa8f015b2bc957513fd5e5a8f34a94b6f2579d20a45c",
+      "candidate": "When he finished speaking with him, God went up from Abraham.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Narrative departure; do not derive a geography of heaven from this idiom alone.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.17.23",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01Yp6",
+        "01VcG",
+        "01ehE",
+        "01hvg",
+        "015Zp",
+        "01Nw9",
+        "01MNP",
+        "01kig",
+        "01rHR",
+        "01vq2",
+        "01Exx",
+        "01vaE",
+        "01H2u",
+        "01iog",
+        "01ZR9",
+        "01z2U",
+        "01rrY",
+        "01bPn",
+        "01cD3",
+        "01cLr",
+        "01Qpi",
+        "01p6Q",
+        "01dvn",
+        "01eV2",
+        "01Juw",
+        "01f7A",
+        "01nU3",
+        "01i3X",
+        "01cws"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "dad53ddcc310be419cc1492156f68f7eaf447b67cd53952f0c29840df0746ec5",
+      "candidate": "Abraham took Ishmael his son, all those born in his household and all those bought with his silver, every male among the men of Abraham’s household, and circumcised the flesh of their foreskins on that very day, as God had spoken to him.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Ishmael is explicitly son and receives covenant sign with non-offspring household members.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.17.24",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01jKx",
+        "01wes",
+        "01i2Q",
+        "01PGa",
+        "01qpS",
+        "01TaF",
+        "01d9X",
+        "01DJK"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "f8f614da762997cb4f05b2ac8306a1fd78ab4a96abbdf07beda51bcae0f733a8",
+      "candidate": "Abraham was ninety-nine years old when he was circumcised in the flesh of his foreskin.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Chronological notice.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.17.25",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01yuf",
+        "01BaE",
+        "01N7A",
+        "019MH",
+        "01k2Q",
+        "01Wgg",
+        "01RXq",
+        "01xUt",
+        "01dQH",
+        "0153j"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "1255f85548505b9a281466b57ae50f38fba4f0d58c021ab5359008a8ca630ae0",
+      "candidate": "Ishmael his son was thirteen years old when he was circumcised in the flesh of his foreskin.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Ishmael's participation in the sign is explicit.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.17.26",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01ubQ",
+        "01H2p",
+        "01Snw",
+        "01RgS",
+        "0173F",
+        "01vYe",
+        "01VX2"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "a08c83fb12f06f209cf0319c5597e4d0c4271f14110f26da5c08120e9840d568",
+      "candidate": "On that very day Abraham and Ishmael his son were circumcised.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Joint historical act, distinct from the later Isaac appointment's fulfillment.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.17.27",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01nt7",
+        "01Pk3",
+        "01sGy",
+        "01g9J",
+        "01ZYF",
+        "01mjh",
+        "01ugU",
+        "01XTu",
+        "01aA5",
+        "016n5",
+        "01bTj",
+        "01HCK"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "0edd3731b6513e4420fb32cf9c7cbda127a459f05b3a517043d73b88d02542c0",
+      "candidate": "All the men of his household, those born in the household and those bought with silver from a foreigner, were circumcised with him.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Household sign reaches beyond biological descendants; does not equate all inheritance roles.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    }
+  ]
+}

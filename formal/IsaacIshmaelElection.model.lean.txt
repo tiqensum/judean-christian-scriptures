@@ -1,0 +1,104 @@
+/-! Scoped models, not theological axioms. Historical roles and later reception are separate.
+    Negative implications are countermodels to proposed conflations, not judgments about individuals. -/
+inductive HousePerson where
+  | ishmael | isaac | household
+  deriving DecidableEq
+
+def offspring : HousePerson → Bool
+  | .ishmael | .isaac => true
+  | .household => false
+def signBearer : HousePerson → Bool
+  | .ishmael | .isaac | .household => true
+def namedContinuation : HousePerson → Bool
+  | .isaac => true
+  | _ => false
+-- "Blessed" refers to the specific promised blessing for the two sons, not exhaustive household status.
+def promisedBlessing (p : HousePerson) : Prop := p = .ishmael ∨ p = .isaac
+-- Genesis 21:10–13, 25:5: only the two sons' compared patrimonial inheritance is modeled.
+def sonCoInheritance (p : HousePerson) : Prop := p = .isaac
+
+theorem both_sons_offspring : offspring .ishmael = true ∧ offspring .isaac = true := by decide
+theorem both_sons_sign : signBearer .ishmael = true ∧ signBearer .isaac = true := by decide
+theorem ishmael_heard_blessed_not_named :
+    promisedBlessing .ishmael ∧ namedContinuation .ishmael = false := by
+  exact ⟨Or.inl rfl, rfl⟩
+theorem unique_named_continuation (p : HousePerson) :
+    namedContinuation p = true ↔ p = .isaac := by cases p <;> decide
+theorem offspring_not_sufficient : ∃ p, offspring p = true ∧ namedContinuation p = false :=
+  ⟨.ishmael, rfl, rfl⟩
+theorem sign_not_sufficient_for_line : ∃ p, signBearer p = true ∧ namedContinuation p = false :=
+  ⟨.ishmael, rfl, rfl⟩
+theorem sign_not_limited_to_seed : ∃ p, signBearer p = true ∧ offspring p = false :=
+  ⟨.household, rfl, rfl⟩
+theorem blessing_not_sufficient_for_line : ∃ p, promisedBlessing p ∧ namedContinuation p = false :=
+  ⟨.ishmael, Or.inl rfl, rfl⟩
+theorem named_line_is_seed_and_sign (p : HousePerson) :
+    namedContinuation p = true → offspring p = true ∧ signBearer p = true := by cases p <;> decide
+theorem unequal_son_inheritance_despite_shared_seed_sign :
+    sonCoInheritance .isaac ∧ ¬ sonCoInheritance .ishmael ∧
+    offspring .isaac = offspring .ishmael ∧ signBearer .isaac = signBearer .ishmael := by
+  simp [sonCoInheritance, offspring, signBearer]
+-- If only explicit historical role facts are required, final-life assignments are free.
+def historyCompatible (s l : HousePerson → Bool) : Prop :=
+  s .ishmael = true ∧ s .isaac = true ∧ s .household = true ∧
+  l .ishmael = false ∧ l .isaac = true ∧ l .household = false
+theorem historical_model_exists : historyCompatible signBearer namedContinuation := by simp [historyCompatible, signBearer, namedContinuation]
+theorem historical_line_identified (s l : HousePerson → Bool) (h : historyCompatible s l) :
+    l .ishmael = false ∧ l .isaac = true ∧ s .ishmael = s .isaac := by
+  unfold historyCompatible at h
+  rcases h with ⟨hi,hj,_,li,lj,_⟩
+  exact ⟨li,lj,hi.trans hj.symm⟩
+def historyWithOutcome (s l finalLife : HousePerson → Bool) : Prop :=
+  historyCompatible s l ∧ (∀ p, finalLife p = true ∨ finalLife p = false)
+theorem final_state_not_identified_by_history :
+    (∃ f, historyWithOutcome signBearer namedContinuation f ∧ f .ishmael = true) ∧
+    (∃ f, historyWithOutcome signBearer namedContinuation f ∧ f .ishmael = false) := by
+  exact ⟨⟨fun _ => true, ⟨historical_model_exists, fun _ => Or.inl rfl⟩, rfl⟩,
+    ⟨fun _ => false, ⟨historical_model_exists, fun _ => Or.inr rfl⟩, rfl⟩⟩
+-- Time-bound appointment, not a statement about all divine causation or individual destiny.
+def appointedYear : Nat := 99
+def isaacBirthYear : Nat := 100
+theorem appointment_before_birth : appointedYear < isaacBirthYear := by decide
+-- Pauline scoped reception. In-Christ -> heir is a one-way rule; no converse imported.
+structure Reception where
+  naturalOrigin : Bool
+  circumcised : Bool
+  inChrist : Bool
+  faith : Bool
+  heir : Bool
+  standing : Bool
+  deriving DecidableEq
+
+def receptionConstraints (r : Reception) : Prop :=
+  (r.inChrist = true → r.heir = true) ∧
+  (r.standing = true → r.faith = true)
+def naturalBroken : Reception := ⟨true,true,false,false,false,false⟩
+def wildStanding : Reception := ⟨false,false,true,true,true,true⟩
+def naturalStanding : Reception := ⟨true,true,true,true,true,true⟩
+theorem natural_origin_not_sufficient_for_standing :
+    receptionConstraints naturalBroken ∧ naturalBroken.naturalOrigin = true ∧
+    naturalBroken.standing = false := by simp [receptionConstraints, naturalBroken]
+theorem nonnatural_origin_compatible_with_heir :
+    receptionConstraints wildStanding ∧ wildStanding.naturalOrigin = false ∧ wildStanding.heir = true := by simp [receptionConstraints, wildStanding]
+theorem sign_not_sufficient_for_standing :
+    receptionConstraints naturalBroken ∧ naturalBroken.circumcised = true ∧ naturalBroken.standing = false := by simp [receptionConstraints, naturalBroken]
+theorem sign_not_necessary_for_heir_in_model :
+    receptionConstraints wildStanding ∧ wildStanding.circumcised = false ∧ wildStanding.heir = true := by simp [receptionConstraints, wildStanding]
+theorem joint_heir_distinct_origins :
+    receptionConstraints naturalStanding ∧ receptionConstraints wildStanding ∧
+    naturalStanding.naturalOrigin ≠ wildStanding.naturalOrigin ∧ naturalStanding.heir = true ∧
+    wildStanding.heir = true := by simp [receptionConstraints, naturalStanding, wildStanding]
+theorem christ_participation_entails_heir (r : Reception) (h : receptionConstraints r) :
+    r.inChrist = true → r.heir = true := h.1
+-- Rom 11:20–23: restoration under God's grafting and faith, not independent human causation.
+def restoredByGod (before after : Reception) (godGrafts : Bool) : Prop :=
+  before.naturalOrigin = true ∧ before.standing = false ∧
+  after.naturalOrigin = true ∧ godGrafts = true ∧ after.faith = true ∧ after.standing = true
+theorem restoration_compatible_with_election :
+    receptionConstraints naturalBroken ∧ receptionConstraints naturalStanding ∧
+    restoredByGod naturalBroken naturalStanding true := by simp [receptionConstraints, restoredByGod, naturalBroken, naturalStanding]
+-- An extra premise, such as a universal historical-role-to-final-state law, would be needed.
+theorem rejection_equals_final_loss_not_entailed :
+    ∃ f, historyWithOutcome signBearer namedContinuation f ∧
+      namedContinuation .ishmael = false ∧ f .ishmael = true :=
+  ⟨fun _ => true, ⟨historical_model_exists, fun _ => Or.inl rfl⟩, rfl, rfl⟩

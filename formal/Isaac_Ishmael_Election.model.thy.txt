@@ -1,0 +1,81 @@
+text \<open>Scoped models: named Abrahamic succession, sign, blessing, and later participation are disjoint predicates, not a total theology.\<close>
+datatype house_person = Ishmael | Isaac | Household
+fun offspring :: "house_person \<Rightarrow> bool" where
+  "offspring Ishmael = True" | "offspring Isaac = True" | "offspring Household = False"
+fun sign_bearer :: "house_person \<Rightarrow> bool" where
+  "sign_bearer Ishmael = True" | "sign_bearer Isaac = True" | "sign_bearer Household = True"
+fun named_continuation :: "house_person \<Rightarrow> bool" where
+  "named_continuation Isaac = True" | "named_continuation Ishmael = False" | "named_continuation Household = False"
+definition promised_blessing where "promised_blessing p \<longleftrightarrow> p = Ishmael \<or> p = Isaac"
+definition son_co_inheritance where "son_co_inheritance p \<longleftrightarrow> p = Isaac"
+lemma both_sons_offspring: "offspring Ishmael \<and> offspring Isaac" by simp
+lemma both_sons_sign: "sign_bearer Ishmael \<and> sign_bearer Isaac" by simp
+lemma ishmael_heard_blessed_not_named: "promised_blessing Ishmael \<and> \<not> named_continuation Ishmael" by (simp add: promised_blessing_def)
+lemma unique_named_continuation: "named_continuation p \<longleftrightarrow> p = Isaac" by (cases p) simp_all
+lemma offspring_not_sufficient: "\<exists>p. offspring p \<and> \<not> named_continuation p" by (rule exI[where x=Ishmael], simp)
+lemma sign_not_sufficient_for_line: "\<exists>p. sign_bearer p \<and> \<not> named_continuation p" by (rule exI[where x=Ishmael], simp)
+lemma sign_not_limited_to_seed: "\<exists>p. sign_bearer p \<and> \<not> offspring p" by (rule exI[where x=Household], simp)
+lemma blessing_not_sufficient_for_line: "\<exists>p. promised_blessing p \<and> \<not> named_continuation p" by (rule exI[where x=Ishmael], simp add: promised_blessing_def)
+lemma named_line_is_seed_and_sign: "named_continuation p \<Longrightarrow> offspring p \<and> sign_bearer p" by (cases p) simp_all
+lemma unequal_son_inheritance_despite_shared_seed_sign:
+  "son_co_inheritance Isaac \<and> \<not> son_co_inheritance Ishmael \<and> offspring Isaac = offspring Ishmael \<and> sign_bearer Isaac = sign_bearer Ishmael"
+  by (simp add: son_co_inheritance_def)
+definition history_compatible where
+  "history_compatible s l \<longleftrightarrow> s Ishmael \<and> s Isaac \<and> s Household \<and> \<not> l Ishmael \<and> l Isaac \<and> \<not> l Household"
+lemma historical_model_exists: "history_compatible sign_bearer named_continuation" by (simp add: history_compatible_def)
+lemma historical_line_identified: "history_compatible s l \<Longrightarrow> \<not> l Ishmael \<and> l Isaac \<and> s Ishmael = s Isaac" by (auto simp: history_compatible_def)
+definition history_with_outcome where
+  "history_with_outcome s l (f :: house_person \<Rightarrow> bool) \<longleftrightarrow> history_compatible s l \<and> (\<forall>p. f p \<or> \<not> f p)"
+lemma final_state_not_identified_by_history:
+  "(\<exists>f. history_with_outcome sign_bearer named_continuation f \<and> f Ishmael) \<and>
+   (\<exists>f. history_with_outcome sign_bearer named_continuation f \<and> \<not> f Ishmael)"
+proof
+  show "\<exists>f. history_with_outcome sign_bearer named_continuation f \<and> f Ishmael"
+    by (rule exI[where x="\<lambda>_. True"], simp add: history_with_outcome_def historical_model_exists)
+  show "\<exists>f. history_with_outcome sign_bearer named_continuation f \<and> \<not> f Ishmael"
+    by (rule exI[where x="\<lambda>_. False"], simp add: history_with_outcome_def historical_model_exists)
+qed
+definition appointed_year :: nat where "appointed_year = 99"
+definition isaac_birth_year :: nat where "isaac_birth_year = 100"
+lemma appointment_before_birth: "appointed_year < isaac_birth_year" by (simp add: appointed_year_def isaac_birth_year_def)
+record reception =
+  natural_origin :: bool
+  circumcised :: bool
+  in_christ :: bool
+  faith :: bool
+  heir :: bool
+  standing :: bool
+definition reception_constraints where
+  "reception_constraints r \<longleftrightarrow> (in_christ r \<longrightarrow> heir r) \<and> (standing r \<longrightarrow> faith r)"
+definition natural_broken :: reception where
+  "natural_broken = \<lparr>natural_origin=True, circumcised=True, in_christ=False, faith=False, heir=False, standing=False\<rparr>"
+definition wild_standing :: reception where
+  "wild_standing = \<lparr>natural_origin=False, circumcised=False, in_christ=True, faith=True, heir=True, standing=True\<rparr>"
+definition natural_standing :: reception where
+  "natural_standing = \<lparr>natural_origin=True, circumcised=True, in_christ=True, faith=True, heir=True, standing=True\<rparr>"
+lemma natural_origin_not_sufficient_for_standing:
+  "reception_constraints natural_broken \<and> natural_origin natural_broken \<and> \<not> standing natural_broken"
+  by (simp add: reception_constraints_def natural_broken_def)
+lemma nonnatural_origin_compatible_with_heir:
+  "reception_constraints wild_standing \<and> \<not> natural_origin wild_standing \<and> heir wild_standing"
+  by (simp add: reception_constraints_def wild_standing_def)
+lemma sign_not_sufficient_for_standing:
+  "reception_constraints natural_broken \<and> circumcised natural_broken \<and> \<not> standing natural_broken"
+  by (simp add: reception_constraints_def natural_broken_def)
+lemma sign_not_necessary_for_heir_in_model:
+  "reception_constraints wild_standing \<and> \<not> circumcised wild_standing \<and> heir wild_standing"
+  by (simp add: reception_constraints_def wild_standing_def)
+lemma joint_heir_distinct_origins:
+  "reception_constraints natural_standing \<and> reception_constraints wild_standing \<and> natural_origin natural_standing \<noteq> natural_origin wild_standing \<and> heir natural_standing \<and> heir wild_standing"
+  by (simp add: reception_constraints_def natural_standing_def wild_standing_def)
+lemma christ_participation_entails_heir:
+  "reception_constraints r \<Longrightarrow> in_christ r \<Longrightarrow> heir r" by (simp add: reception_constraints_def)
+definition restored_by_god where
+  "restored_by_god before after god_grafts \<longleftrightarrow>
+   natural_origin before \<and> \<not> standing before \<and> natural_origin after \<and> god_grafts \<and> faith after \<and> standing after"
+lemma restoration_compatible_with_election:
+  "reception_constraints natural_broken \<and> reception_constraints natural_standing \<and> restored_by_god natural_broken natural_standing True"
+  by (simp add: reception_constraints_def natural_broken_def natural_standing_def restored_by_god_def)
+lemma rejection_equals_final_loss_not_entailed:
+  "\<exists>f. history_with_outcome sign_bearer named_continuation f \<and> \<not> named_continuation Ishmael \<and> f Ishmael"
+  by (rule exI[where x="\<lambda>_. True"], simp add: history_with_outcome_def historical_model_exists)
