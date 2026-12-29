@@ -1,0 +1,282 @@
+{
+  "id": "SCRIPTURE-FAITH-SPINE-015",
+  "parent": "SCRIPTURE-ATONEMENT-SPINE-014",
+  "parent_sha256": "d31dc22a4f8309c0a2ba7aa3bcc24916abc161bc5569b946a1d875791d2df84e",
+  "policy": "Dependencies are research integration prerequisites, not asserted entailments. Christadelphian framework generates hypotheses only. Source, reception and conditional bridge lanes retained.",
+  "nodes": [
+    {
+      "id": "Z01",
+      "name": "God delivers before giving commandments; covenant response",
+      "lane": "text",
+      "dependencies": [
+        "Y01",
+        "Y02",
+        "U02"
+      ],
+      "anchors": [
+        "Exod 19:4–5;20:2",
+        "Deut 5:1–6;6:4–6;8:2–3"
+      ]
+    },
+    {
+      "id": "Z02",
+      "name": "Abraham belief reckoned, later seal and tested offering",
+      "lane": "text/reception",
+      "dependencies": [
+        "Y01",
+        "U01",
+        "U05"
+      ],
+      "anchors": [
+        "Gen 15:6;17:10–11;22:12–18",
+        "Rom 4:3,10–11",
+        "Jas 2:21–23"
+      ]
+    },
+    {
+      "id": "Z03",
+      "name": "Righteous lives by faith or faithfulness; edition-specific reception",
+      "lane": "reception",
+      "dependencies": [
+        "Z02",
+        "Y09"
+      ],
+      "anchors": [
+        "Hab 2:4 MT/Swete",
+        "Rom 1:17",
+        "Gal 3:11",
+        "Heb 10:38"
+      ]
+    },
+    {
+      "id": "Z04",
+      "name": "Faith credited without wage-debt; forgiveness and non-reckoning",
+      "lane": "text/reception",
+      "dependencies": [
+        "Z02",
+        "Y12",
+        "L03"
+      ],
+      "anchors": [
+        "Ps 32:1–2",
+        "Rom 3:19–28;4:3–8,16,24–25"
+      ]
+    },
+    {
+      "id": "Z05",
+      "name": "Law holy, reveals sin but cannot confer life by itself",
+      "lane": "text/bridge",
+      "dependencies": [
+        "Z01",
+        "Y05",
+        "Y11"
+      ],
+      "anchors": [
+        "Lev 18:5",
+        "Rom 3:20;7:7–25;8:3",
+        "Gal 3:10–13,21"
+      ]
+    },
+    {
+      "id": "Z06",
+      "name": "Promise prior to law; temporary guardian until seed",
+      "lane": "text/bridge",
+      "dependencies": [
+        "Z02",
+        "Z05",
+        "U09"
+      ],
+      "anchors": [
+        "Gal 3:15–25",
+        "Heb 8:13"
+      ]
+    },
+    {
+      "id": "Z07",
+      "name": "Christ receives curse and provides blessing and Spirit to nations",
+      "lane": "text/reception",
+      "dependencies": [
+        "Z03",
+        "Z06",
+        "Y12",
+        "U05"
+      ],
+      "anchors": [
+        "Deut 21:23;27:26",
+        "Gal 3:10–14,26–29"
+      ]
+    },
+    {
+      "id": "Z08",
+      "name": "Faith of/faith in Christ and explicit believing/covenant participation",
+      "lane": "text/bridge",
+      "dependencies": [
+        "Z04",
+        "Z07",
+        "Y14"
+      ],
+      "anchors": [
+        "Rom 3:22;10:8–10",
+        "Gal 2:16,19–21;3:26–29"
+      ]
+    },
+    {
+      "id": "Z09",
+      "name": "James work-completed faith and Paul faith working through love",
+      "lane": "text/bridge",
+      "dependencies": [
+        "Z02",
+        "Z04",
+        "Z08"
+      ],
+      "anchors": [
+        "Jas 2:14–26",
+        "Gal 5:6,13–14",
+        "Rom 13:8–10"
+      ]
+    },
+    {
+      "id": "Z10",
+      "name": "Grace not permission to sin; divine gift educates good works",
+      "lane": "text/bridge",
+      "dependencies": [
+        "Z08",
+        "Z09",
+        "Y14",
+        "Y16"
+      ],
+      "anchors": [
+        "Rom 6:1–2,14–15",
+        "Titus 2:11–14;3:5–8"
+      ]
+    },
+    {
+      "id": "Z11",
+      "name": "Desire, conception, sin and death; sinless flesh distinction",
+      "lane": "text/bridge",
+      "dependencies": [
+        "Z05",
+        "Y08",
+        "X08",
+        "L04"
+      ],
+      "anchors": [
+        "Jas 1:13–15",
+        "Rom 7:7–25;8:3",
+        "Heb 4:15"
+      ]
+    },
+    {
+      "id": "Z12",
+      "name": "Heart circumcision commanded and supplied; covenant inward law",
+      "lane": "text/reception",
+      "dependencies": [
+        "Z01",
+        "Z09",
+        "Y09"
+      ],
+      "anchors": [
+        "Deut 10:16;30:6,14",
+        "Jer 31:33",
+        "Ezek 36:26–27",
+        "Rom 2:29;10:8"
+      ]
+    },
+    {
+      "id": "Z13",
+      "name": "Spirit life and flesh weakness; law requirement fulfilled in walk",
+      "lane": "text/bridge",
+      "dependencies": [
+        "Z05",
+        "Z11",
+        "Z12",
+        "Y14"
+      ],
+      "anchors": [
+        "Rom 8:1–13",
+        "Gal 5:16–18,22–25",
+        "2 Cor 3:3,6,18"
+      ]
+    },
+    {
+      "id": "Z14",
+      "name": "Received adoption and Spirit-led children; awaited body redemption",
+      "lane": "text/bridge",
+      "dependencies": [
+        "Z08",
+        "Z13",
+        "X09",
+        "X12"
+      ],
+      "anchors": [
+        "Rom 8:14–17,23–24",
+        "Gal 4:4–7"
+      ]
+    },
+    {
+      "id": "Z15",
+      "name": "Different gifts, common good, one body and priority of love",
+      "lane": "text/bridge",
+      "dependencies": [
+        "Z07",
+        "Z13",
+        "U06",
+        "Y13"
+      ],
+      "anchors": [
+        "Acts 15:8–11",
+        "1 Cor 12:4–13,29;13:1–3,13"
+      ]
+    },
+    {
+      "id": "Z16",
+      "name": "Father and Son send; Spirit testifies, guides and glorifies Son",
+      "lane": "text/bridge",
+      "dependencies": [
+        "Z13",
+        "Z15",
+        "X05"
+      ],
+      "anchors": [
+        "John 14:26;15:26;16:13–14",
+        "Eph 4:30"
+      ]
+    },
+    {
+      "id": "Z17",
+      "name": "Faithful life, moral formation and fruit; reject mere assent",
+      "lane": "text/bridge",
+      "dependencies": [
+        "Z09",
+        "Z10",
+        "Z13",
+        "Y15"
+      ],
+      "anchors": [
+        "Jas 1:18,21–25;2:19;3:17",
+        "Rom 12:1–2",
+        "Gal 5:22–25;6:7–10",
+        "2 Pet 1:4–10"
+      ]
+    },
+    {
+      "id": "Z18",
+      "name": "Justified by grace, reconciled, formed and glorified; resurrection heirs",
+      "lane": "bridge",
+      "dependencies": [
+        "Z04",
+        "Z07",
+        "Z10",
+        "Z14",
+        "Z17",
+        "Y17"
+      ],
+      "anchors": [
+        "Rom 5:1–2;6:22;8:11,17,29–30",
+        "Gal 3:29;6:8",
+        "Titus 3:5–8",
+        "1 Cor 15:23"
+      ]
+    }
+  ]
+}
