@@ -1,0 +1,186 @@
+{
+  "id": "SCRIPTURE-KINGDOM-SPINE-012",
+  "parent": "SCRIPTURE-PEOPLE-SPINE-011",
+  "parent_sha256": "98fdcdc758589768e3fb65e616ca6f7d2680bb731fcbc5c1aeab8720bb5ef7a8",
+  "policy": "Dependencies are research integration prerequisites, not asserted entailments. Source, reception and conditional bridge lanes retained.",
+  "nodes": [
+    {
+      "id": "W01",
+      "name": "Shared Zion instruction and adjudication formula",
+      "lane": "text",
+      "dependencies": [
+        "U02",
+        "U03",
+        "U04"
+      ],
+      "anchors": [
+        "Isa 2:2–4",
+        "Mic 4:1–3"
+      ]
+    },
+    {
+      "id": "W02",
+      "name": "Gathered afflicted remnant; sovereign reign in Zion",
+      "lane": "text",
+      "dependencies": [
+        "W01",
+        "U04",
+        "U08"
+      ],
+      "anchors": [
+        "Mic 4:4–8",
+        "Ezek 37:21–28"
+      ]
+    },
+    {
+      "id": "W03",
+      "name": "Jesse root and nations; Davidic rule and Israel/Judah gathered",
+      "lane": "text",
+      "dependencies": [
+        "W02",
+        "P05",
+        "U04"
+      ],
+      "anchors": [
+        "Isa 11:1–12"
+      ]
+    },
+    {
+      "id": "W04",
+      "name": "Explicit reception of Jesse root and nations in Romans",
+      "lane": "reception",
+      "dependencies": [
+        "W03",
+        "U05",
+        "U06",
+        "U09"
+      ],
+      "anchors": [
+        "Isa 11:10 (WLC/Old Greek)",
+        "Rom 15:8–12"
+      ]
+    },
+    {
+      "id": "W05",
+      "name": "One King; surviving nations and conditional sanctions",
+      "lane": "text/bridge",
+      "dependencies": [
+        "W01",
+        "W03",
+        "U13"
+      ],
+      "anchors": [
+        "Zech 14:9,16–21"
+      ]
+    },
+    {
+      "id": "W06",
+      "name": "Son of Man and saints granted kingdom, bounded delegation",
+      "lane": "text/bridge",
+      "dependencies": [
+        "W03",
+        "V08",
+        "V09",
+        "K01"
+      ],
+      "anchors": [
+        "Dan 7:13–14,27",
+        "Rev 20:4–6"
+      ]
+    },
+    {
+      "id": "W07",
+      "name": "Feast for peoples, death swallowed, wiping tears",
+      "lane": "reception",
+      "dependencies": [
+        "W01",
+        "W04",
+        "R02",
+        "U13"
+      ],
+      "anchors": [
+        "Isa 25:6–8",
+        "1 Cor 15:54",
+        "Rev 21:4"
+      ]
+    },
+    {
+      "id": "W08",
+      "name": "New creation imagery with distinct mortality predicates",
+      "lane": "text/bridge",
+      "dependencies": [
+        "W05",
+        "W07",
+        "K02",
+        "R03"
+      ],
+      "anchors": [
+        "Isa 65:17–25",
+        "Rev 21:1–4"
+      ]
+    },
+    {
+      "id": "W09",
+      "name": "Raised heirs and shared priestly rule; second death scoped",
+      "lane": "reception/bridge",
+      "dependencies": [
+        "W06",
+        "U11",
+        "U12",
+        "R02"
+      ],
+      "anchors": [
+        "Gal 3:29",
+        "1 Cor 15:23",
+        "Rev 20:4–6"
+      ]
+    },
+    {
+      "id": "W10",
+      "name": "Last enemy and ordered handover, source exception",
+      "lane": "text/bridge",
+      "dependencies": [
+        "W06",
+        "W07",
+        "W08",
+        "V09"
+      ],
+      "anchors": [
+        "1 Cor 15:23–28,53–54"
+      ]
+    },
+    {
+      "id": "W11",
+      "name": "Judgment and death/Hades removed, deathless dwelling",
+      "lane": "reception",
+      "dependencies": [
+        "W07",
+        "W08",
+        "W09",
+        "W10",
+        "U13"
+      ],
+      "anchors": [
+        "Rev 20:11–15;21:3–4;22:3–5"
+      ]
+    },
+    {
+      "id": "W12",
+      "name": "Enduring sovereignty versus delegated subduing task",
+      "lane": "bridge",
+      "dependencies": [
+        "W02",
+        "W06",
+        "W10",
+        "W11",
+        "K03"
+      ],
+      "anchors": [
+        "Mic 4:7",
+        "Dan 7:14,27",
+        "1 Cor 15:24–28",
+        "Rev 22:3–5"
+      ]
+    }
+  ]
+}
