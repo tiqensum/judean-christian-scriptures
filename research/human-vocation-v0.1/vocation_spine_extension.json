@@ -1,0 +1,173 @@
+{
+  "id": "SCRIPTURE-VOCATION-SPINE-013",
+  "parent": "SCRIPTURE-KINGDOM-SPINE-012",
+  "parent_sha256": "bc584bb66bb33a538c0c770b73e27a57f42bab8b86688f4a3c1aa18aa593ed57",
+  "policy": "Dependencies are research integration prerequisites, not asserted entailments. Source, reception and conditional bridge lanes retained.",
+  "nodes": [
+    {
+      "id": "X01",
+      "name": "Human image, commission and stewardship",
+      "lane": "text",
+      "dependencies": [
+        "W01",
+        "W08"
+      ],
+      "anchors": [
+        "Gen 1:26–28;2:15",
+        "Ps 8:5–9"
+      ]
+    },
+    {
+      "id": "X02",
+      "name": "Psalm 8 MT/Greek rank difference and Hebrews quotation",
+      "lane": "reception",
+      "dependencies": [
+        "X01",
+        "W06"
+      ],
+      "anchors": [
+        "Ps 8:5–7 native numbering",
+        "Heb 2:6–8"
+      ]
+    },
+    {
+      "id": "X03",
+      "name": "Angelic ministry vs coming-world jurisdiction",
+      "lane": "text/bridge",
+      "dependencies": [
+        "X02",
+        "W06",
+        "W09"
+      ],
+      "anchors": [
+        "Heb 1:14;2:5"
+      ]
+    },
+    {
+      "id": "X04",
+      "name": "Grant versus observed realized subjection",
+      "lane": "text/bridge",
+      "dependencies": [
+        "X01",
+        "X02",
+        "W10"
+      ],
+      "anchors": [
+        "Heb 2:8–9",
+        "Eph 1:20–23",
+        "1 Cor 15:24–28"
+      ]
+    },
+    {
+      "id": "X05",
+      "name": "Royal sonship and inherited appointment",
+      "lane": "reception",
+      "dependencies": [
+        "X03",
+        "W03",
+        "W06"
+      ],
+      "anchors": [
+        "Ps 2:7",
+        "2 Sam 7:12–14",
+        "Heb 1:4–5;5:5"
+      ]
+    },
+    {
+      "id": "X06",
+      "name": "Right-hand enthronement and priestly oath",
+      "lane": "reception",
+      "dependencies": [
+        "X05",
+        "W10",
+        "W12"
+      ],
+      "anchors": [
+        "Ps 110:1,4",
+        "Heb 1:13;5:6;7:17,21"
+      ]
+    },
+    {
+      "id": "X07",
+      "name": "Shared mortal flesh, victory through death, relief of bondage",
+      "lane": "text/bridge",
+      "dependencies": [
+        "X04",
+        "X05",
+        "W07"
+      ],
+      "anchors": [
+        "Heb 2:9,14–15"
+      ]
+    },
+    {
+      "id": "X08",
+      "name": "Seed of Abraham helped; brotherhood, sinless testing and priesthood",
+      "lane": "text/bridge",
+      "dependencies": [
+        "X07",
+        "X05",
+        "U11"
+      ],
+      "anchors": [
+        "Heb 2:16–18;4:15"
+      ]
+    },
+    {
+      "id": "X09",
+      "name": "Son before suffering and completed priestly qualification",
+      "lane": "text/bridge",
+      "dependencies": [
+        "X06",
+        "X08",
+        "W09"
+      ],
+      "anchors": [
+        "Heb 2:10;5:5–10;7:28"
+      ]
+    },
+    {
+      "id": "X10",
+      "name": "Abraham oath, hope, forerunner, sanctuary access",
+      "lane": "text/bridge",
+      "dependencies": [
+        "X06",
+        "X08",
+        "U11"
+      ],
+      "anchors": [
+        "Heb 6:13–20"
+      ]
+    },
+    {
+      "id": "X11",
+      "name": "Indestructible life and continuing priesthood",
+      "lane": "text/bridge",
+      "dependencies": [
+        "X09",
+        "X10",
+        "W09"
+      ],
+      "anchors": [
+        "Heb 7:16,23–25,28"
+      ]
+    },
+    {
+      "id": "X12",
+      "name": "Many sons brought to glory; residual rest and final death defeat",
+      "lane": "bridge",
+      "dependencies": [
+        "X04",
+        "X09",
+        "X11",
+        "W10",
+        "W11"
+      ],
+      "anchors": [
+        "Heb 2:10;4:4–11",
+        "1 Cor 15:23–28",
+        "Heb 10:14"
+      ]
+    }
+  ]
+}
