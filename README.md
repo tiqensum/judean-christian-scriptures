@@ -45,7 +45,7 @@ This is an inquiry, not a creed or a conclusion. No religious institution, denom
     python3 tools/jcs.py render
     python3 tools/jcs.py release-check
 
-The last command intentionally fails until human review and independent source/variant verification have been recorded. Open `genesis-pilot.html` in a browser for the twenty-five-chapter draft and Hebrew word analyses.
+The last command intentionally fails until human review and independent source/variant verification have been recorded. Open `genesis-pilot.html` in a browser for the thirty-one-chapter draft and Hebrew word analyses.
 
 ## Repository workflow
 - `main`: governance, pinned sources, validated infrastructure and explicitly unapproved pilot checkpoints.
