@@ -1,5 +1,5 @@
 # Checkpoint 021 — inheritance, death, succession, Jacob and Esau
-Scope: Genesis 23–25, Genesis-wide context and later Hebrew/Greek Scripture. No established theology is an axiom. Preliminary Hebrew-first English candidates only; independent review and variant collation remain required. **Both standalone proof kernels passed** on the repaired checkpoint 021 modules ([GitHub Actions run](https://github.com/tiqensum/judean-christian-scriptures/actions/runs/52538131811)). The cumulative Lean and Isabelle builds remain PENDING; checkpoint 020 remains the latest cumulative kernel-verified release.
+Scope: Genesis 23–25, Genesis-wide context and later Hebrew/Greek Scripture. No established theology is an axiom. Preliminary Hebrew-first English candidates only; independent review and variant collation remain required. **Both standalone proof kernels passed** on the repaired checkpoint 021 modules ([GitHub Actions run](https://github.com/tiqensum/judean-christian-scriptures/actions/runs/52538131811)). Both cumulative Lean and Isabelle builds subsequently passed (Lean 658 jobs, 97 regression files and 29,303 audited project declarations; Isabelle 30 theories with quick_and_dirty=false). Translation approval remains separate.
 
 ## Resolved relations and limits
 
