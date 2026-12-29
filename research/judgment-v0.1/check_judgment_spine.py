@@ -23,7 +23,7 @@ for p,k,n,side in [('ScriptureLean/Studies/JudgmentClosure.lean','lean_sha256','
   names=re.findall(r'^'+n+r' (\w+)',s,re.M)
   assert names==[m[side].split('.')[-1] for m in co['matched']]
   for name,expected in c['vectors'].items():
-   m=re.search(r'\b'+re.escape(name)+'Rows\s*(?:: List Nat :=|=)\s*\[([^\]]*)\]',s)
+   m=re.search(r'\b'+re.escape(name)+r'Rows\s*(?:: List Nat :=|=)\s*\[([^\]]*)\]',s)
    assert m, (side,name)
    got=[int(t.strip()) for t in m.group(1).split(',') if t.strip()]
    assert got==expected,(side,name,got,expected)
