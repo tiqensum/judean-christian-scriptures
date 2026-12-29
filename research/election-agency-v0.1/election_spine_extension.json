@@ -1,0 +1,277 @@
+{
+  "id": "SCRIPTURE-ELECTION-SPINE-016",
+  "parent": "SCRIPTURE-FAITH-SPINE-015",
+  "parent_sha256": "dfebca0676972405b0574f408aa28e8d8bb98acfb878e45e0864ac9d03e84c72",
+  "policy": "Research dependency graph, not entailment. Hypotheses remain distinct from textual evidence and finite consistency witnesses.",
+  "nodes": [
+    {
+      "id": "AA01",
+      "name": "Election for covenant love/promise rather than numerical or moral merit",
+      "lane": "text",
+      "dependencies": [
+        "U01",
+        "Z01",
+        "Z04"
+      ],
+      "anchors": [
+        "Deut 7:6–8;9:4–6;10:15"
+      ]
+    },
+    {
+      "id": "AA02",
+      "name": "Jacob/Esau two nations and promise seed, not mere descent",
+      "lane": "text/reception",
+      "dependencies": [
+        "AA01",
+        "U05",
+        "Z02",
+        "Z07"
+      ],
+      "anchors": [
+        "Gen 25:23;27:29",
+        "Mal 1:2–4",
+        "Rom 9:6–13"
+      ]
+    },
+    {
+      "id": "AA03",
+      "name": "Foreknowledge distinct from temporal fulfillment and divine vocation",
+      "lane": "text/bridge",
+      "dependencies": [
+        "AA01",
+        "Z14",
+        "X09"
+      ],
+      "anchors": [
+        "Jer 1:5",
+        "Isa 46:10",
+        "1 Pet 1:2,20"
+      ]
+    },
+    {
+      "id": "AA04",
+      "name": "Pharaoh announced, self-hardening, divine hardening, repeated human sin",
+      "lane": "text/chronology",
+      "dependencies": [
+        "Z11",
+        "AA03",
+        "Z05"
+      ],
+      "anchors": [
+        "Exod 4:21;7:3,13–14;8:11,28;9:12,16,34;10:1",
+        "Rom 9:17–19"
+      ]
+    },
+    {
+      "id": "AA05",
+      "name": "One act can manifest distinct human/divine intentions and judgment",
+      "lane": "text/bridge",
+      "dependencies": [
+        "AA04",
+        "Z11",
+        "X08"
+      ],
+      "anchors": [
+        "Gen 50:20",
+        "Isa 10:5–12"
+      ]
+    },
+    {
+      "id": "AA06",
+      "name": "Potter authority includes response-sensitive announced judgment",
+      "lane": "text/model",
+      "dependencies": [
+        "AA05",
+        "Z12",
+        "AA01"
+      ],
+      "anchors": [
+        "Jer 18:6–10",
+        "Isa 29:16;45:9;64:7",
+        "Rom 9:20–23"
+      ]
+    },
+    {
+      "id": "AA07",
+      "name": "Vessel imagery and cleansing to honor; prepared-vessel asymmetry",
+      "lane": "text/bridge",
+      "dependencies": [
+        "AA06",
+        "Y14",
+        "Z17"
+      ],
+      "anchors": [
+        "2 Tim 2:19–21",
+        "Rom 9:22–23"
+      ]
+    },
+    {
+      "id": "AA08",
+      "name": "Not-my-people restoration, called Jews/nations and remnant",
+      "lane": "text/reception",
+      "dependencies": [
+        "AA02",
+        "AA01",
+        "AA06",
+        "U06"
+      ],
+      "anchors": [
+        "Hos 1:9;2:1,25",
+        "Isa 10:22",
+        "Rom 9:24–27"
+      ]
+    },
+    {
+      "id": "AA09",
+      "name": "Foreknown to conformity to Son, called/justified/glorified",
+      "lane": "text/bridge",
+      "dependencies": [
+        "AA03",
+        "Z18",
+        "Z14",
+        "X12"
+      ],
+      "anchors": [
+        "Rom 8:28–30",
+        "Eph 1:4–5,9–13"
+      ]
+    },
+    {
+      "id": "AA10",
+      "name": "Factivity and causal or modal invariance are separate hypotheses",
+      "lane": "model",
+      "dependencies": [
+        "AA03",
+        "AA05",
+        "AA09"
+      ],
+      "anchors": [
+        "Isa 46:10",
+        "Rom 8:29",
+        "1 Pet 1:20"
+      ]
+    },
+    {
+      "id": "AA11",
+      "name": "Predestined in Christ for holy life; grace and prepared works",
+      "lane": "text/bridge",
+      "dependencies": [
+        "AA09",
+        "Z10",
+        "Z09",
+        "Z17"
+      ],
+      "anchors": [
+        "Eph 1:4–13;2:8–10",
+        "2 Tim 1:9"
+      ]
+    },
+    {
+      "id": "AA12",
+      "name": "God gives/draws, hears and learns, receives and raises",
+      "lane": "text/bridge",
+      "dependencies": [
+        "AA09",
+        "Z08",
+        "Z13"
+      ],
+      "anchors": [
+        "John 6:37–45,65–66;10:27–28"
+      ]
+    },
+    {
+      "id": "AA13",
+      "name": "Gospel call, actual rejection, believing and appointment",
+      "lane": "text/bridge",
+      "dependencies": [
+        "AA12",
+        "Z08",
+        "AA04"
+      ],
+      "anchors": [
+        "Acts 13:46,48",
+        "Rom 10:9–17,21",
+        "2 Thess 2:10–15"
+      ]
+    },
+    {
+      "id": "AA14",
+      "name": "Divine desire for life, repentance, and diligent response",
+      "lane": "text/bridge",
+      "dependencies": [
+        "AA06",
+        "AA11",
+        "AA13",
+        "Z17"
+      ],
+      "anchors": [
+        "Ezek 18:23,30–32;33:11",
+        "1 Tim 2:4",
+        "2 Tim 2:25",
+        "2 Pet 1:10;3:9"
+      ]
+    },
+    {
+      "id": "AA15",
+      "name": "Foreknown people not rejected; grace remnant and partial hardening",
+      "lane": "text/reception",
+      "dependencies": [
+        "AA01",
+        "AA08",
+        "AA04",
+        "AA09"
+      ],
+      "anchors": [
+        "1 Kgs 19:18",
+        "Rom 11:1–12,25"
+      ]
+    },
+    {
+      "id": "AA16",
+      "name": "Root and shared participation: breaking, standing, regrafting",
+      "lane": "text/model",
+      "dependencies": [
+        "AA15",
+        "AA02",
+        "AA13",
+        "Z08"
+      ],
+      "anchors": [
+        "Rom 11:17–24"
+      ]
+    },
+    {
+      "id": "AA17",
+      "name": "Gifts/call irrevocable, covenant restoration and all-Israel scope retained",
+      "lane": "text/bridge",
+      "dependencies": [
+        "AA15",
+        "AA16",
+        "AA08",
+        "U09"
+      ],
+      "anchors": [
+        "Rom 11:25–32",
+        "Isa 59:20",
+        "Eph 3:6"
+      ]
+    },
+    {
+      "id": "AA18",
+      "name": "Mercy and covenant faith across origins, future glory and sonship",
+      "lane": "bridge",
+      "dependencies": [
+        "AA09",
+        "AA11",
+        "AA16",
+        "AA17",
+        "Z18"
+      ],
+      "anchors": [
+        "Rom 8:15–30;11:30–32",
+        "Eph 2:8–22;3:6",
+        "Gal 3:29"
+      ]
+    }
+  ]
+}
