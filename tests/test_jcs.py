@@ -13,14 +13,14 @@ class TestJCS(unittest.TestCase):
         self.assertEqual(len({r.split(".")[1] for r in self.c}),50)
         self.assertIn("Gen.50.26",self.c)
     def test_contiguous_pilot(self):
-        self.assertEqual([r["verse"] for r in self.records],[v for v in self.c if v.startswith(("Gen.1.","Gen.2.","Gen.3.","Gen.4.","Gen.5.","Gen.6.","Gen.7.","Gen.8.","Gen.9.","Gen.10.","Gen.11.","Gen.12.","Gen.13.","Gen.14.","Gen.15.","Gen.16.","Gen.17.","Gen.18.","Gen.19.","Gen.20.","Gen.21.","Gen.22.","Gen.23.","Gen.24.","Gen.25.","Gen.26.","Gen.27.","Gen.28.","Gen.29.","Gen.30.","Gen.31."))])
-        self.assertEqual(self.records[-1]["verse"],"Gen.31.54")
+        self.assertEqual([r["verse"] for r in self.records],[v for v in self.c if 1 <= int(v.split(".")[1]) <= 34])
+        self.assertEqual(self.records[-1]["verse"],"Gen.34.31")
     def test_pin(self):
         self.assertEqual(jcs.verify_source()["git_blob_sha1"],"09ac9cab0a47c5fae8d747c2868f1cf50d6d1131")
     def test_pilot(self):
-        self.assertEqual(len(jcs.validate(self.c)),928)
+        self.assertEqual(len(jcs.validate(self.c)),1012)
     def test_every_draft_blocked(self):
-        self.assertEqual(len(jcs.release_errors(self.records)),928)
+        self.assertEqual(len(jcs.release_errors(self.records)),1012)
     def test_lexical_probes(self):
         d=lexical_probes.probe(self.c)
         self.assertEqual(d,jcs.read("lexicon/genesis-lexical-probes.json"))

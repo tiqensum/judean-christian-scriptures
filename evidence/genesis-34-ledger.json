@@ -1,0 +1,1515 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "verse": "Gen.34.1",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01qfU",
+        "01R6p",
+        "01PNe",
+        "01pmU",
+        "01FWU",
+        "01gXX",
+        "01Xto",
+        "01KNX",
+        "01vai",
+        "01Pg3"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "7607f992d41f0377682be198bd93dd2f63ba15f1c10b26a9432417d17583cc68",
+      "candidate": "Dinah daughter of Leah, whom she bore to Jacob, went out to see the daughters of the land.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "No allegation of wrongdoing by Dinah.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.34.2",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01faY",
+        "01hLj",
+        "01btt",
+        "01v9h",
+        "01Zfk",
+        "01y8f",
+        "01tJE",
+        "01ja5",
+        "01h2W",
+        "01w3j",
+        "01RG2",
+        "01Nkm",
+        "012os"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "a5d1b729693df511692c45db923f45bf938d0bc4b4a51549205bad7fe3623c59",
+      "candidate": "Shechem son of Hamor the Hivite, ruler of the land, saw her, took her, lay with her and violated her.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Anah Piel in sexual context, affliction/violation; no consent stated, narrator condemns 34:7. Swete ethnonym differs.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.34.3",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "016QN",
+        "018D2",
+        "015oV",
+        "01SDA",
+        "01EED",
+        "01GSW",
+        "018RP",
+        "01Qx7",
+        "016D7",
+        "01DQw",
+        "01jH1",
+        "01vvc"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "61204d845c906c04c41e0ddae5b3b61b9684290eab5b7d2ad8d82f5bfdcb618f",
+      "candidate": "His very self clung to Dinah daughter of Jacob, and he loved the young woman and spoke to the heart of the young woman.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Nephesh and affectionate language after violation do not retroactively establish consent or repair.",
+        "alternatives": [
+          "His soul clung to Dinah"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.34.4",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01Rxi",
+        "01kHL",
+        "011Qh",
+        "01Kud",
+        "01cgf",
+        "01wyb",
+        "01UG7",
+        "01CJE",
+        "01ZLF",
+        "017pp",
+        "01CSn",
+        "01hmZ"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "b38a81ac352f6febe347f8d723f9d6b444369a8f874e08875bbfe2894c727dea",
+      "candidate": "Shechem said to Hamor his father, “Get me this girl as a wife.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Marriage request from perpetrator, no voice of Dinah recorded.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.34.5",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01jUx",
+        "01M49",
+        "01CnU",
+        "011sW",
+        "01P6P",
+        "01tto",
+        "01P4t",
+        "01Hiu",
+        "01gfm",
+        "01ua2",
+        "01EBF",
+        "01i7Z",
+        "01kBL",
+        "01ae2",
+        "01HS2",
+        "013gm"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "ab3f40b9b5e736e9d51958521b052e47e5a2ffd7d7fddb36127a19937402f0da",
+      "candidate": "Jacob heard that he had defiled Dinah his daughter, but his sons were with his livestock in the field, and Jacob remained silent until they came.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Silence temporal; not assent or moral evaluation.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.34.6",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01d9y",
+        "01dds",
+        "01Tnf",
+        "018BF",
+        "01Lv6",
+        "01MtK",
+        "01yAb",
+        "01TYU"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "323c5b8dd17c4cf81d767c39263da0e2c1ad64d2d3a64b266abab298bc6a2ab9",
+      "candidate": "Hamor, Shechem's father, went out to Jacob to speak with him.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Negotiation.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.34.7",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01iL2",
+        "01j8g",
+        "01rBp",
+        "01FHS",
+        "019DB",
+        "01fp9",
+        "01m4z",
+        "01kw2",
+        "01CFC",
+        "01Muj",
+        "01h2p",
+        "01mU5",
+        "01ewS",
+        "01Qvw",
+        "01ohw",
+        "01EvD",
+        "0181g",
+        "01ZdA",
+        "01dNU",
+        "01W8r",
+        "01QGA",
+        "01Zz5"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "3fed576d3ff7c6e33d9918bb029f673c414b6cf0b15eaabcba33320d1c13cc47",
+      "candidate": "Jacob's sons came from the field when they heard. The men were grieved and very angry, because he had done an outrage in Israel by lying with Jacob's daughter, and such a thing must not be done.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Nebalah outrage; explicit normative condemnation, not generic ethnic hostility.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.34.8",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01PSC",
+        "01mQu",
+        "01ysQ",
+        "01Lxp",
+        "01Qqm",
+        "01ujF",
+        "016as",
+        "01UwH",
+        "01BJz",
+        "01Ecy",
+        "01JcA",
+        "01Cd5",
+        "0164H",
+        "01ion"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "9606656983c4bb0cd7f79d594f457b77ca07b32a47a2b7ef74ff3ae283dfbb33",
+      "candidate": "Hamor spoke with them, saying, “The very self of my son Shechem longs for your daughter; please give her to him as a wife.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Hamor's appeal describes son's desire, not Dinah's own assent.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.34.9",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01WQh",
+        "0177c",
+        "01mMn",
+        "01eee",
+        "01pjk",
+        "01qfg",
+        "01k9d",
+        "01Eh5",
+        "01Lz9"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "8e6cebbb58571960e206fbbb484638b0a3ca52fe8c376bbd7875c8ac85ba7d6a",
+      "candidate": "Intermarry with us; give your daughters to us and take our daughters for yourselves.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Proposed arrangement; not automatic covenant succession.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.34.10",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01Vbk",
+        "01A9X",
+        "01gGn",
+        "01ASC",
+        "01hiY",
+        "01eoE",
+        "01KVo",
+        "01AKC",
+        "01YbU"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "1d416de55316fe62dd2a8f32066eaf2139f8379df78842087e9988630f375ae1",
+      "candidate": "Live with us, and the land will be before you. Live and trade in it, and acquire holdings in it.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Human offer of access distinct from divine grant.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.34.11",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01CBC",
+        "01d88",
+        "01NjE",
+        "011Dh",
+        "01sTT",
+        "01CWX",
+        "01zPJ",
+        "01hdg",
+        "01zsU",
+        "01BAA",
+        "01tBG",
+        "01njA",
+        "01tjZ"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "a273639253fca6bfad5deaebe2bdcd79988aa2adf6aae081182c18770296483e",
+      "candidate": "Shechem said to her father and her brothers, “Let me find favor in your eyes, and whatever you say to me I will give.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Negotiation with relatives, not victim's consent.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.34.12",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01PVB",
+        "014jf",
+        "01y9S",
+        "01V59",
+        "01cYY",
+        "01oZZ",
+        "01fU2",
+        "01dCC",
+        "01Fm3",
+        "01R5E",
+        "01pdU",
+        "01Tjf",
+        "01PME",
+        "01tma"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "9039ce3ee3b737a0e69073b58805d5461bbf394453b5b3bc39ceaf543d12ce55",
+      "candidate": "Make the bride-price and gift very great upon me, and I will give as you say to me; only give me the young woman as a wife.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Bride-price offer not moral remediation by itself.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.34.13",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01c8B",
+        "01kX5",
+        "01fG2",
+        "01PdY",
+        "01MNG",
+        "01K67",
+        "01hVg",
+        "01PHn",
+        "01ueJ",
+        "018qc",
+        "01gKZ",
+        "01Bbm",
+        "01X1N",
+        "01C7W",
+        "01nCz"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "aacbc2018459ee739afeef08a67452db99bc0c29ce5e82bcdc68fa8912aee26e",
+      "candidate": "Jacob's sons answered Shechem and Hamor his father deceitfully, and spoke because he had defiled Dinah their sister.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Mirmah narrator marks deception; real wrong does not authorize all responses.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.34.14",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "014Za",
+        "01dwG",
+        "01mMJ",
+        "01Arh",
+        "01Swv",
+        "01iud",
+        "01gQV",
+        "015Y1",
+        "01BLB",
+        "01LkZ",
+        "01bHT",
+        "01aVR",
+        "01oPR",
+        "01Mh4",
+        "01dmL",
+        "01MaQ",
+        "018tw",
+        "01R8q"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "e9bf5184ffa37a3d33d245957e72166a47fe420253046dc1513f813eb09440c4",
+      "candidate": "They said to them, “We cannot do this thing, to give our sister to a man who has a foreskin, for that is a disgrace to us.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Their speech, not divine directive for this negotiation.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.34.15",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01KWb",
+        "01Db1",
+        "01bq9",
+        "01e2p",
+        "01oDZ",
+        "014YJ",
+        "01vo5",
+        "01esg",
+        "01Fsu",
+        "01nwi",
+        "014ji"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "eccc06d60caabd0d5a7b3e1d70511e37586b4b95bfa3f6afe28572dc8083bafc",
+      "candidate": "Only on this condition will we consent to you: if you become as we are, by every male among you being circumcised.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Reported condition; Gen 17 sign in distinct context.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.34.16",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01GNR",
+        "01BmK",
+        "01oon",
+        "01Ajm",
+        "01SP2",
+        "01k6M",
+        "01uYE",
+        "018K6",
+        "01wJw",
+        "01Cc1",
+        "01iiM",
+        "01MTh",
+        "018N2"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "b7d48574e0ce3f1608539cde031641ce3c19d2dc617cb8de4fb1e404474efcfa",
+      "candidate": "Then we will give our daughters to you and take your daughters for ourselves; we will live with you and become one people.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "One-people proposal is not recorded fulfillment nor divine election.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.34.17",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "017Qr",
+        "01ptT",
+        "01Y67",
+        "01urx",
+        "01Mey",
+        "01FSp",
+        "01CZo",
+        "014eL",
+        "01Ete"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "c2d22e90d3668581c27ed94abb2eb860b68ba5792644ad02c5fa09df832fd6c3",
+      "candidate": "But if you do not listen to us to be circumcised, we will take our daughter and go.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Family's conditional statement.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.34.18",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "019ck",
+        "01D7U",
+        "0184j",
+        "013Lq",
+        "01qYF",
+        "01EZs",
+        "01daS",
+        "01may"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "bf2960a37af542405f75ff8d6733a2737fb862df34f61f2e7abc7e49b0e6842d",
+      "candidate": "Their words were good in the eyes of Hamor and in the eyes of Shechem son of Hamor.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Approval of proposal not truth of its premise.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.34.19",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01DYY",
+        "01SpJ",
+        "01Z7E",
+        "0129M",
+        "01ZZc",
+        "01WMq",
+        "01Cjb",
+        "013UC",
+        "01s8J",
+        "017rA",
+        "01ZE6",
+        "01ZtY",
+        "01QRM",
+        "01BjJ"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "436f92bfb434145c4d8c2863927a35b9123a27d750e70cccf6e2a044174d70f0",
+      "candidate": "The young man did not delay to do the thing, for he delighted in Jacob's daughter; he was the most honored of all his father's house.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Rank and desire not proof of moral righteousness.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.34.20",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01mXL",
+        "01Wd7",
+        "01YYf",
+        "01sAn",
+        "01FvF",
+        "012iH",
+        "01d9m",
+        "01Bpo",
+        "01YNA",
+        "01bJ4",
+        "01NXE",
+        "01CMw"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "36f6ecbb38b9ef67d70e00353b15460bad4a816a068903574a68f537454ae937",
+      "candidate": "Hamor and Shechem his son came to the gate of their city and spoke to the men of their city, saying,",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Public speech.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.34.21",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01Eki",
+        "013Po",
+        "01Rvn",
+        "01WyN",
+        "011ZF",
+        "01wSo",
+        "01pFs",
+        "01r8m",
+        "01UaC",
+        "01uBR",
+        "019oh",
+        "01ARo",
+        "01Gxh",
+        "01cah",
+        "01toK",
+        "01tSn",
+        "01Wyh",
+        "01wZ3",
+        "013jP",
+        "015LU",
+        "019xN",
+        "01FDY",
+        "01Aj4"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "3f6d9e16c97902e9dd65b78bad8c5aa399fc46205b582494fb8b5957adbd20c0",
+      "candidate": "These men are at peace with us; let them live in the land and trade in it, for look, the land is broad before them. Let us take their daughters as wives and give our daughters to them.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Speech claims peaceful intent; 34:13 and later conduct constrain reliability.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.34.22",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01AkW",
+        "01uiE",
+        "01PYM",
+        "01STV",
+        "01ws2",
+        "01DSK",
+        "01CPR",
+        "01X1u",
+        "01EBz",
+        "018r7",
+        "01Dgw",
+        "0177t",
+        "016DN",
+        "01Au6",
+        "01AdW",
+        "01URP",
+        "01KcE"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "b30e2d0f8468a542278c988e29174de0bffe0d263d75fcd09da4178585f46666",
+      "candidate": "Only on this condition will the men consent to live with us, to become one people: every male among us being circumcised as they are circumcised.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Human proposal repeated, not covenant oracle.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.34.23",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01fck",
+        "01KWZ",
+        "01GxF",
+        "01heY",
+        "01Qp8",
+        "01i3M",
+        "01CHY",
+        "014Nf",
+        "015L5",
+        "01enK",
+        "01K5U",
+        "01efE"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "245ba749ff271701e5e7b878d02dc74cead0fb752e3bba77874b7b15a7e81977",
+      "candidate": "Will not their livestock, their possessions and all their animals be ours? Only let us consent to them, and they will live with us.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Economic appeal in speech, distinguish from individual motives of all participants.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.34.24",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01KYn",
+        "01BXC",
+        "01rjU",
+        "01J3e",
+        "011sE",
+        "01kg7",
+        "01AFg",
+        "01bvx",
+        "01GfB",
+        "014je",
+        "01i7S",
+        "01aow",
+        "019bQ",
+        "01Yq9",
+        "01uGN",
+        "01FAy",
+        "01BG9"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "9437cbc48c786234b389e6ba29efdb13b569f6747049d68201081b167e13edcd",
+      "candidate": "All who went out of his city gate listened to Hamor and Shechem his son, and every male among those who went out of his city gate was circumcised.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Narrative collective compliance not proof of individual culpability for Dinah.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.34.25",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01x4e",
+        "01Yqj",
+        "01NTm",
+        "01hm4",
+        "01xHs",
+        "01P9p",
+        "01QDF",
+        "01PxA",
+        "014Kq",
+        "01eWp",
+        "01ERL",
+        "011QN",
+        "01b7N",
+        "012Lq",
+        "01k6u",
+        "01GH2",
+        "01FCm",
+        "01XiL",
+        "01tAh",
+        "01ckt",
+        "013hn",
+        "01PT7"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "2dc8c0dd4d507aa6ae0c43474f40087d5e3bb74a5dad59158d010420022fc760",
+      "candidate": "On the third day, while they were in pain, two sons of Jacob, Simeon and Levi, Dinah's brothers, each took his sword, came upon the city unopposed and killed every male.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Narrative of retaliation; betach security/confidence ambiguity; compare 49:5–7. Not a prescribed act.",
+        "alternatives": [
+          "came upon the unsuspecting city"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.34.26",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01WGv",
+        "01DwC",
+        "01HXr",
+        "01nA4",
+        "01FFy",
+        "01WTq",
+        "01hbs",
+        "0163S",
+        "01fX1",
+        "01KVY",
+        "01UAj",
+        "01mgd",
+        "01Vnb",
+        "01trY"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "092c995aa89cfc356aeef35d988bca0845827799b94bccc34fb6c494eb8362d5",
+      "candidate": "They killed Hamor and Shechem his son by the sword, took Dinah from Shechem's house and went out.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Rescue and lethal retaliation distinguishable.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.34.27",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01aK5",
+        "01okA",
+        "015H7",
+        "016GM",
+        "016Ep",
+        "01GQh",
+        "01oLz",
+        "01Jvw",
+        "01o7k",
+        "01Mgn"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "de99bb05f9f205dd3404cfd8e31e9003845cd4e69789cfa3b4b26a53244d1014",
+      "candidate": "Jacob's sons came upon the slain and plundered the city because they had defiled their sister.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Plural defiled, collective city description, not a separate finding of each person's guilt.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.34.28",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01xS9",
+        "01p8V",
+        "01dgX",
+        "01Pwe",
+        "01D5n",
+        "01UV2",
+        "01f51",
+        "019pN",
+        "01sDi",
+        "01MKj",
+        "01VPX",
+        "01Mwx",
+        "01D2u"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "e56a5c56ac11b875380cb0bdc6e811c146526a035baf50550158a7e64d0aa861",
+      "candidate": "They took their flocks, cattle, donkeys, what was in the city and what was in the field.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Plunder distinct from rescue.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.34.29",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01s62",
+        "017JY",
+        "01qoF",
+        "01Nvz",
+        "01mG4",
+        "01qdX",
+        "011Rs",
+        "0146D",
+        "017Kq",
+        "01KbV",
+        "01BBe",
+        "01DST",
+        "01DQH",
+        "01EDQ"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "c062d7c13267f56b4eebd6a12fe3eef735f396a4c16f7a661332e63c5486aa23",
+      "candidate": "All their wealth, all their little ones and their wives they took captive and plundered, and all that was in the houses.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Captivity and property plunder explicit; do not conflate with justice for Dinah.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.34.30",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01XXm",
+        "01KwK",
+        "01Zii",
+        "01uQR",
+        "01u39",
+        "01m9g",
+        "01VXr",
+        "01iQV",
+        "012JV",
+        "019y8",
+        "01HPu",
+        "01ooa",
+        "01oNZ",
+        "01FRX",
+        "01125",
+        "018eG",
+        "01EbF",
+        "014Jo",
+        "01Rgq",
+        "01pUz",
+        "01GbB",
+        "012Eu"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "13b84612c500ad4aad665396ef40eb067afe3774b260aa371b3c0e4ee7ad333d",
+      "candidate": "Jacob said to Simeon and Levi, “You have troubled me, making me odious to the inhabitants of the land, to the Canaanite and the Perizzite. I am few in number; they will gather against me and strike me, and I and my house will be destroyed.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Immediate objection explicitly danger; later Gen 49:5–7 rejects fierce anger and violence.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.34.31",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01Vys",
+        "01mpZ",
+        "018G9",
+        "01TsV",
+        "01idq"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "b11d70c68baed1912ddf58f6562ff022a41107b0aab8ad2574442a2fb5ddffc5",
+      "candidate": "They said, “Should he treat our sister like a prostitute?”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Rhetorical protest against harm is not proof every responsive act just. Dinah's voice remains unrecorded.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    }
+  ]
+}

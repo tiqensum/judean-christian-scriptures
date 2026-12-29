@@ -20,4 +20,4 @@ class TestAnthropology(unittest.TestCase):
         self.assertEqual(self.d["today_probe"]["deuteronomy_controls"],4)
     def test_no_approval_bypass(self):
         self.assertIn("no publication approval",self.d["status"])
-        self.assertEqual(len(jcs.release_errors(jcs.validate())),928)
+        self.assertEqual(len(jcs.release_errors(jcs.validate())),1012)

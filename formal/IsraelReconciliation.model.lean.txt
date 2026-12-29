@@ -1,0 +1,273 @@
+/-! Explicit narrative observations, typed roles, constrained countervaluations.
+No countervaluation is a competing historical assertion. Predicates describe only
+the evidence named by their fields. Moral models are limited by stated premises. -/
+inductive Sender where | god | jacob deriving DecidableEq
+inductive MessengerEncounter where | mahanaim | esauMission deriving DecidableEq
+def sender : MessengerEncounter → Sender
+ | .mahanaim => .god | .esauMission => .jacob
+inductive Name where | jacob | israel deriving DecidableEq
+inductive Person where | jacob | esau | shechem | dinah | simeon | levi | otherResident deriving DecidableEq
+def namedPerson (_ : Name) : Person := .jacob
+def nameUsedAfterRenaming : Name → Bool
+ | .jacob => true | .israel => true
+def memberOfJacobsHouse : Person → Bool
+ | .jacob | .dinah | .simeon | .levi => true | _ => false
+
+
+theorem messenger_role_distinguished_by_sender : sender .mahanaim ≠ sender .esauMission := by decide
+
+theorem new_name_preserves_personal_identity : Name.jacob ≠ Name.israel ∧ namedPerson .jacob = namedPerson .israel := by decide
+
+theorem both_names_used_after_peniel : nameUsedAfterRenaming .jacob = true ∧ nameUsedAfterRenaming .israel = true := by decide
+
+structure ApproachFrame where
+  approachReported : Bool
+  jacobAfraid : Bool
+  prayed : Bool
+  protectivePlanning : Bool
+  hostileIntention : Bool
+  deriving DecidableEq
+
+def approachA : ApproachFrame := ⟨true,true,true,true,false⟩
+
+def approachB : ApproachFrame := ⟨true,true,true,true,true⟩
+
+theorem reported_approach_and_fear_not_proof_of_hostile_intent : approachA.approachReported = approachB.approachReported ∧ approachA.jacobAfraid = approachB.jacobAfraid ∧ approachA.hostileIntention ≠ approachB.hostileIntention := by decide
+
+theorem prayer_and_practical_preparation_coexist : approachA.prayed = true ∧ approachA.protectivePlanning = true ∧ approachA.jacobAfraid = true := by decide
+
+structure PrayerFrame where
+  promiseInvoked : Bool
+  unworthinessSpoken : Bool
+  requestForRescue : Bool
+  meritEntitlement : Bool
+  deriving DecidableEq
+
+def prayerA : PrayerFrame := ⟨true,true,true,false⟩
+
+def prayerB : PrayerFrame := ⟨true,true,true,true⟩
+
+theorem promise_request_not_proof_of_merit_entitlement : prayerA.promiseInvoked = prayerB.promiseInvoked ∧ prayerA.unworthinessSpoken = prayerB.unworthinessSpoken ∧ prayerA.requestForRescue = prayerB.requestForRescue ∧ prayerA.meritEntitlement ≠ prayerB.meritEntitlement := by decide
+
+structure EncounterFrame where
+  manInGenesis : Bool
+  messengerInHosea : Bool
+  faceOfGodReported : Bool
+  localNonprevail : Bool
+  injuryInflicted : Bool
+  blessingGiven : Bool
+  nameDisclosed : Bool
+  numericallyIdenticalToGod : Bool
+  unrestrictedPowerDefeated : Bool
+  deriving DecidableEq
+
+def encounterA : EncounterFrame := ⟨true,true,true,true,true,true,false,false,false⟩
+
+def encounterB : EncounterFrame := ⟨true,true,true,true,true,true,false,true,false⟩
+
+def encounterC : EncounterFrame := ⟨true,true,true,true,true,true,false,false,true⟩
+
+theorem man_messenger_and_divine_encounter_not_identity_determination : encounterA.manInGenesis = encounterB.manInGenesis ∧ encounterA.messengerInHosea = encounterB.messengerInHosea ∧ encounterA.faceOfGodReported = encounterB.faceOfGodReported ∧ encounterA.blessingGiven = encounterB.blessingGiven ∧ encounterA.nameDisclosed = encounterB.nameDisclosed ∧ encounterA.numericallyIdenticalToGod ≠ encounterB.numericallyIdenticalToGod := by decide
+
+theorem local_nonprevailing_not_universal_power_comparison : encounterA.localNonprevail = encounterC.localNonprevail ∧ encounterA.injuryInflicted = encounterC.injuryInflicted ∧ encounterA.blessingGiven = encounterC.blessingGiven ∧ encounterA.unrestrictedPowerDefeated ≠ encounterC.unrestrictedPowerDefeated := by decide
+
+theorem injury_and_blessing_coexist : encounterA.injuryInflicted = true ∧ encounterA.blessingGiven = true := by decide
+
+theorem blessing_granted_without_disclosed_name : encounterA.blessingGiven = true ∧ encounterA.nameDisclosed = false := by decide
+
+structure HoseaFrame where
+  strivingReported : Bool
+  weepingReported : Bool
+  pleaReported : Bool
+  blessingWon : Bool
+  onlyPhysicalStrength : Bool
+  deriving DecidableEq
+
+def hoseaA : HoseaFrame := ⟨true,true,true,true,false⟩
+
+def hoseaB : HoseaFrame := ⟨true,true,true,true,true⟩
+
+theorem hosea_wrestling_includes_plea_and_weeping : hoseaA.strivingReported = true ∧ hoseaA.weepingReported = true ∧ hoseaA.pleaReported = true := by decide
+
+structure LifeFrame where
+  nepheshRescued : Bool
+  bodilyLimp : Bool
+  immaterialSubstance : Bool
+  deriving DecidableEq
+
+def lifeA : LifeFrame := ⟨true,true,false⟩
+
+def lifeB : LifeFrame := ⟨true,true,true⟩
+
+theorem rescued_nephesh_and_limp_do_not_settle_ontology : lifeA.nepheshRescued = lifeB.nepheshRescued ∧ lifeA.bodilyLimp = lifeB.bodilyLimp ∧ lifeA.immaterialSubstance ≠ lifeB.immaterialSubstance := by decide
+
+structure GiftFrame where
+  giftSent : Bool
+  appeasementIntended : Bool
+  acceptanceHoped : Bool
+  embraceBeforeGiftAcceptance : Bool
+  giftAccepted : Bool
+  divineGrantTransferred : Bool
+  giftNecessaryForWelcome : Bool
+  permanentTrustEstablished : Bool
+  deriving DecidableEq
+
+def giftA : GiftFrame := ⟨true,true,true,true,true,false,false,false⟩
+
+def giftB : GiftFrame := ⟨true,true,true,true,true,true,false,false⟩
+
+def giftC : GiftFrame := ⟨true,true,true,true,true,false,true,false⟩
+
+def giftD : GiftFrame := ⟨true,true,true,true,true,false,false,true⟩
+
+theorem welcome_precedes_recorded_acceptance_of_gift : giftA.embraceBeforeGiftAcceptance = true ∧ giftA.giftAccepted = true := by decide
+
+theorem material_blessing_not_proof_of_covenant_transfer : giftA.giftSent = giftB.giftSent ∧ giftA.giftAccepted = giftB.giftAccepted ∧ giftA.embraceBeforeGiftAcceptance = giftB.embraceBeforeGiftAcceptance ∧ giftA.divineGrantTransferred ≠ giftB.divineGrantTransferred := by decide
+
+theorem gift_and_welcome_not_proof_of_necessary_causal_mechanism : giftA.giftSent = giftC.giftSent ∧ giftA.giftAccepted = giftC.giftAccepted ∧ giftA.embraceBeforeGiftAcceptance = giftC.embraceBeforeGiftAcceptance ∧ giftA.giftNecessaryForWelcome ≠ giftC.giftNecessaryForWelcome := by decide
+
+theorem reconciliation_observation_not_permanent_trust_guarantee : giftA.giftSent = giftD.giftSent ∧ giftA.giftAccepted = giftD.giftAccepted ∧ giftA.embraceBeforeGiftAcceptance = giftD.embraceBeforeGiftAcceptance ∧ giftA.permanentTrustEstablished ≠ giftD.permanentTrustEstablished := by decide
+
+structure ContinuityFrame where
+  giftAcceptedEarlier : Bool
+  israelNameReaffirmed : Bool
+  seedPromiseReaffirmed : Bool
+  landGrantReaffirmed : Bool
+  revocationRecorded : Bool
+  deriving DecidableEq
+
+def continuityRecord : ContinuityFrame := ⟨true,true,true,true,false⟩
+
+theorem post_reconciliation_covenant_reaffirmed_to_jacob : continuityRecord.giftAcceptedEarlier = true ∧ continuityRecord.israelNameReaffirmed = true ∧ continuityRecord.seedPromiseReaffirmed = true ∧ continuityRecord.landGrantReaffirmed = true ∧ continuityRecord.revocationRecorded = false := by decide
+
+structure RouteFrame where
+  esauToSeir : Bool
+  jacobToSuccoth : Bool
+  arrivalInSeirProjected : Bool
+  laterSeirVisit : Bool
+  jointTravel : Bool
+  deriving DecidableEq
+
+def routeA : RouteFrame := ⟨true,true,true,false,false⟩
+
+def routeB : RouteFrame := ⟨true,true,true,true,false⟩
+
+theorem recorded_route_and_projected_arrival_not_proof_of_never_visiting : routeA.esauToSeir = routeB.esauToSeir ∧ routeA.jacobToSuccoth = routeB.jacobToSuccoth ∧ routeA.arrivalInSeirProjected = routeB.arrivalInSeirProjected ∧ routeA.laterSeirVisit ≠ routeB.laterSeirVisit := by decide
+
+theorem reconciliation_compatible_with_separate_routes : routeA.esauToSeir = true ∧ routeA.jacobToSuccoth = true ∧ routeA.jointTravel = false := by decide
+
+structure ComparisonFrame where
+  faceComparison : Bool
+  acceptanceSpoken : Bool
+  esauNumericallyGod : Bool
+  deriving DecidableEq
+
+def comparisonA : ComparisonFrame := ⟨true,true,false⟩
+
+def comparisonB : ComparisonFrame := ⟨true,true,true⟩
+
+theorem likeness_of_face_not_numerical_identity : comparisonA.faceComparison = comparisonB.faceComparison ∧ comparisonA.acceptanceSpoken = comparisonB.acceptanceSpoken ∧ comparisonA.esauNumericallyGod ≠ comparisonB.esauNumericallyGod := by decide
+
+structure ViolationFrame where
+  violationNarrated : Bool
+  outrageCondemned : Bool
+  laterAffection : Bool
+  marriageRequested : Bool
+  paymentOffered : Bool
+  consentRecorded : Bool
+  harmRepaired : Bool
+  deriving DecidableEq
+
+def violationA : ViolationFrame := ⟨true,true,true,true,true,false,false⟩
+
+def violationB : ViolationFrame := ⟨true,true,true,true,true,false,true⟩
+
+theorem later_affection_does_not_erase_narrated_violation : violationA.violationNarrated = true ∧ violationA.outrageCondemned = true ∧ violationA.laterAffection = true := by decide
+
+theorem marriage_request_and_payment_not_recorded_consent : violationA.marriageRequested = true ∧ violationA.paymentOffered = true ∧ violationA.consentRecorded = false := by decide
+
+theorem payment_and_affection_not_evidence_of_completed_repair : violationA.laterAffection = violationB.laterAffection ∧ violationA.marriageRequested = violationB.marriageRequested ∧ violationA.paymentOffered = violationB.paymentOffered ∧ violationA.harmRepaired ≠ violationB.harmRepaired := by decide
+
+inductive SignBearer where | isaac | ishmael | shechemite deriving DecidableEq
+def circumcised : SignBearer → Bool
+ | _ => true
+def namedCovenantSuccessor : SignBearer → Bool
+ | .isaac => true | _ => false
+def successionCriteria (s : SignBearer) : Prop :=
+  circumcised s = true ∧ namedCovenantSuccessor s = true
+
+
+theorem circumcision_not_sufficient_for_named_covenant_succession : circumcised .isaac = true ∧ circumcised .ishmael = true ∧ circumcised .shechemite = true ∧ successionCriteria .isaac ∧ ¬ successionCriteria .ishmael ∧ ¬ successionCriteria .shechemite := by simp [circumcised, successionCriteria, namedCovenantSuccessor]
+
+structure AgreementFrame where
+  circumcisionCompleted : Bool
+  unityPromised : Bool
+  deceitNarrated : Bool
+  economicAppeal : Bool
+  actualUnity : Bool
+  deriving DecidableEq
+
+def agreementA : AgreementFrame := ⟨true,true,true,true,false⟩
+
+theorem ritual_compliance_with_deceit_not_realized_unity : agreementA.circumcisionCompleted = true ∧ agreementA.unityPromised = true ∧ agreementA.deceitNarrated = true ∧ agreementA.actualUnity = false := by decide
+
+structure Liability where
+  sharedCity : Bool
+  individualWrongEstablished : Bool
+  deriving DecidableEq
+def individualLiabilitySupported (l : Liability) : Prop :=
+  l.individualWrongEstablished = true
+def bystanderEvidence : Liability := ⟨true,false⟩
+def offenderEvidence : Liability := ⟨true,true⟩
+
+
+theorem same_city_membership_not_individual_guilt_evidence : bystanderEvidence.sharedCity = offenderEvidence.sharedCity ∧ ¬ individualLiabilitySupported bystanderEvidence ∧ individualLiabilitySupported offenderEvidence := by simp [bystanderEvidence, offenderEvidence, individualLiabilitySupported]
+
+theorem liability_requires_individual_evidence_in_scoped_rule (l : Liability) (h : individualLiabilitySupported l) : l.individualWrongEstablished = true := h
+
+structure ResponseFrame where
+  rescueOccurred : Bool
+  retaliationOccurred : Bool
+  plunderOccurred : Bool
+  captivityOccurred : Bool
+  divineOrderRecorded : Bool
+  angerCondemnedLater : Bool
+  deriving DecidableEq
+
+def responseA : ResponseFrame := ⟨true,true,true,true,false,true⟩
+
+theorem rescue_does_not_erase_distinct_retaliation_and_plunder : responseA.rescueOccurred = true ∧ responseA.retaliationOccurred = true ∧ responseA.plunderOccurred = true ∧ responseA.captivityOccurred = true := by decide
+
+theorem response_not_divine_command_and_later_anger_condemned : responseA.divineOrderRecorded = false ∧ responseA.angerCondemnedLater = true := by decide
+
+def angerCondemned : Person → Bool
+ | .simeon | .levi => true | _ => false
+def laterDispersion : Person → Bool
+ | .simeon | .levi => true | _ => false
+
+
+theorem covenant_family_membership_compatible_with_condemned_anger : memberOfJacobsHouse .simeon = true ∧ memberOfJacobsHouse .levi = true ∧ angerCondemned .simeon = true ∧ angerCondemned .levi = true := by decide
+
+theorem condemnation_and_dispersion_not_erasure_of_family_membership : laterDispersion .simeon = true ∧ laterDispersion .levi = true ∧ memberOfJacobsHouse .simeon = true ∧ memberOfJacobsHouse .levi = true := by decide
+
+structure JusticeConstraint where
+  realWrong : Bool
+  restorationSought : Bool
+  individualEvidence : Bool
+  privateVengeance : Bool
+  harmToUnadjudicated : Bool
+  deriving DecidableEq
+def constrainedResponse (r : JusticeConstraint) : Prop :=
+  r.realWrong = true ∧ r.restorationSought = true ∧ r.individualEvidence = true ∧
+  r.privateVengeance = false ∧ r.harmToUnadjudicated = false
+def righteousConcernOnly : JusticeConstraint := ⟨true,true,false,true,true⟩
+def limitedResponse : JusticeConstraint := ⟨true,true,true,false,false⟩
+-- Explicit scoped constraint from Gen 18:19, Lev 19:18, Deut 24:16,
+-- Ezek 18:20, Rom 12:19 and Jas 1:20; not a complete legal theory.
+
+
+theorem real_wrong_and_restorative_intent_not_sufficient_for_justice : righteousConcernOnly.realWrong = true ∧ righteousConcernOnly.restorationSought = true ∧ ¬ constrainedResponse righteousConcernOnly ∧ constrainedResponse limitedResponse := by simp [righteousConcernOnly, limitedResponse, constrainedResponse]
+
+theorem scoped_justice_constraint_excludes_private_vengeance (r : JusticeConstraint) (h : constrainedResponse r) : r.privateVengeance = false ∧ r.harmToUnadjudicated = false := ⟨h.2.2.2.1,h.2.2.2.2⟩
+
+theorem scoped_justice_constraint_requires_individual_evidence (r : JusticeConstraint) (h : constrainedResponse r) : r.individualEvidence = true := h.2.2.1

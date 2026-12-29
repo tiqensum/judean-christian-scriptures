@@ -21,4 +21,4 @@ class TestGenesisPromiseBridge(unittest.TestCase):
         self.assertIn("you will be buried",d["Gen.15.15"])
         self.assertIn("fourth generation",d["Gen.15.16"])
         self.assertIn("I have given",d["Gen.15.18"])
-        self.assertEqual(len(jcs.release_errors(jcs.validate())),928)
+        self.assertEqual(len(jcs.release_errors(jcs.validate())),1012)

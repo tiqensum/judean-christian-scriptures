@@ -7,7 +7,7 @@ This is an inquiry, not a creed or a conclusion. No religious institution, denom
 ## Current state — v0.15 working branch
 - Complete Genesis source: 50 chapters, 1,533 verses, Westminster Leningrad Codex via Open Scriptures Hebrew Bible (OSHB).
 - Original source bytes and morphology preserved; Git blob and SHA-256 checks verified.
-- Genesis 1–31 (928 verses): preliminary English candidates, verse-level source anchors, and selected ambiguity records. No verse is human approved.
+- Genesis 1–34 (1,012 verses): preliminary English candidates, verse-level source anchors, and selected ambiguity records. No verse is human approved.
 - A SILO-inspired evidence-governance adapter implements an inspectable model → probe → repair → verify loop. It is a project-specific implementation, not a release of the SILO core.
 - 13 reproducible Genesis-wide lexical probes establish exact occurrence locators, not semantic conclusions.
 - Genesis seedbed method and first contextual dossier: [nephesh chayyah](docs/NEPHESH_CHAYYAH.md), all 43 Genesis lexical tokens and ten adjacent phrase candidates, with selected Greek reception evidence.
@@ -21,6 +21,7 @@ This is an inquiry, not a creed or a conclusion. No religious institution, denom
 - [Abraham’s test, offering, faith and resurrection](docs/ABRAHAM_TEST_OFFERING.md): Genesis 20–22 (76 drafts), 77 paired full tag vectors, 31 scoped model obligations and 11 edition phrase checks.
 - [Inheritance, death and covenant succession](docs/INHERITANCE_SUCCESSION.md): Genesis 23–25 (121 drafts), 110 paired full tag vectors, 32 scoped model obligations and 15 edition phrase checks; standalone Lean and Isabelle PASS ([CI](https://github.com/tiqensum/judean-christian-scriptures/actions/runs/52538131811)); full cumulative Lean and Isabelle PASS (658 Lean jobs, 97 regression files, 29,303 audited declarations; 30 Isabelle theories); translation approval remains separate.
 - [Covenant renewal, blessing, deception and Bethel](docs/COVENANT_RENEWAL.md): Genesis 26–28 (103 drafts), 121 paired tag vectors, 31 scoped obligations and 13 edition phrase checks. Both cumulative kernels passed on the authorized proof runtime (Lean 660 jobs, 98 regression files and 30,097 audited declarations; Isabelle 31 theories, quick_and_dirty=false).
+- [Israel, reconciliation and justice](docs/ISRAEL_RECONCILIATION.md): Genesis 32–34 (84 drafts), 182 paired tag vectors, 34 scoped model obligations and 22 edition phrase checks. Cumulative Lean and Isabelle kernel verification PASS (664 Lean jobs / 100 regressions / 32,139 audited project declarations; full 33-theory Isabelle session, quick_and_dirty=false).
 - [Formation, providence, labor and accountability](docs/FORMATION_PROVIDENCE.md): Genesis 29–31 (132 drafts), 174 paired tag vectors, 34 scoped obligations and 17 edition phrase checks. Cumulative Lean and Isabelle kernel verification PASS (662 Lean build jobs / 99 regressions / 31,136 audited project declarations; full 32-theory Isabelle session, quick_and_dirty=false).
 - No full manuscript collation, word-to-English alignment, external linguistic review, or doctrinal conclusions have been completed.
 
@@ -45,7 +46,7 @@ This is an inquiry, not a creed or a conclusion. No religious institution, denom
     python3 tools/jcs.py render
     python3 tools/jcs.py release-check
 
-The last command intentionally fails until human review and independent source/variant verification have been recorded. Open `genesis-pilot.html` in a browser for the thirty-one-chapter draft and Hebrew word analyses.
+The last command intentionally fails until human review and independent source/variant verification have been recorded. Open `genesis-pilot.html` in a browser for the thirty-four-chapter draft and Hebrew word analyses.
 
 ## Repository workflow
 - `main`: governance, pinned sources, validated infrastructure and explicitly unapproved pilot checkpoints.

@@ -1,0 +1,250 @@
+datatype sender_kind = DivineSender | JacobSender
+datatype messenger_encounter = Mahanaim | EsauMission
+fun senderOf :: "messenger_encounter => sender_kind" where
+ "senderOf Mahanaim = DivineSender" | "senderOf EsauMission = JacobSender"
+datatype patriarch_name = JacobName | IsraelName
+datatype person = Jacob | Esau | Shechem | Dinah | Simeon | Levi | OtherResident
+definition namedPerson :: "patriarch_name => person" where "namedPerson _ = Jacob"
+fun nameUsedAfterRenaming :: "patriarch_name => bool" where
+ "nameUsedAfterRenaming JacobName = True" | "nameUsedAfterRenaming IsraelName = True"
+fun memberOfJacobsHouse :: "person => bool" where
+ "memberOfJacobsHouse Jacob = True" | "memberOfJacobsHouse Simeon = True"
+ | "memberOfJacobsHouse Levi = True" | "memberOfJacobsHouse Dinah = True" | "memberOfJacobsHouse _ = False"
+
+lemma messenger_role_distinguished_by_sender: "senderOf Mahanaim ~= senderOf EsauMission" by simp
+
+lemma new_name_preserves_personal_identity: "JacobName ~= IsraelName & namedPerson JacobName = namedPerson IsraelName" by (simp add: namedPerson_def)
+
+lemma both_names_used_after_peniel: "nameUsedAfterRenaming JacobName & nameUsedAfterRenaming IsraelName" by simp
+
+record approach_frame =
+  approachReported :: bool
+  jacobAfraid :: bool
+  prayed :: bool
+  protectivePlanning :: bool
+  hostileIntention :: bool
+
+definition approachA :: approach_frame where "approachA = (|approachReported=True,jacobAfraid=True,prayed=True,protectivePlanning=True,hostileIntention=False|)"
+
+definition approachB :: approach_frame where "approachB = (|approachReported=True,jacobAfraid=True,prayed=True,protectivePlanning=True,hostileIntention=True|)"
+
+lemma reported_approach_and_fear_not_proof_of_hostile_intent: "approachReported approachA = approachReported approachB & jacobAfraid approachA = jacobAfraid approachB & hostileIntention approachA ~= hostileIntention approachB" by (simp add: approachA_def approachB_def)
+
+lemma prayer_and_practical_preparation_coexist: "prayed approachA & protectivePlanning approachA & jacobAfraid approachA" by (simp add: approachA_def)
+
+record prayer_frame =
+  promiseInvoked :: bool
+  unworthinessSpoken :: bool
+  requestForRescue :: bool
+  meritEntitlement :: bool
+
+definition prayerA :: prayer_frame where "prayerA = (|promiseInvoked=True,unworthinessSpoken=True,requestForRescue=True,meritEntitlement=False|)"
+
+definition prayerB :: prayer_frame where "prayerB = (|promiseInvoked=True,unworthinessSpoken=True,requestForRescue=True,meritEntitlement=True|)"
+
+lemma promise_request_not_proof_of_merit_entitlement: "promiseInvoked prayerA = promiseInvoked prayerB & unworthinessSpoken prayerA = unworthinessSpoken prayerB & requestForRescue prayerA = requestForRescue prayerB & meritEntitlement prayerA ~= meritEntitlement prayerB" by (simp add: prayerA_def prayerB_def)
+
+record encounter_frame =
+  manInGenesis :: bool
+  messengerInHosea :: bool
+  faceOfGodReported :: bool
+  localNonprevail :: bool
+  injuryInflicted :: bool
+  blessingGiven :: bool
+  nameDisclosed :: bool
+  numericallyIdenticalToGod :: bool
+  unrestrictedPowerDefeated :: bool
+
+definition encounterA :: encounter_frame where "encounterA = (|manInGenesis=True,messengerInHosea=True,faceOfGodReported=True,localNonprevail=True,injuryInflicted=True,blessingGiven=True,nameDisclosed=False,numericallyIdenticalToGod=False,unrestrictedPowerDefeated=False|)"
+
+definition encounterB :: encounter_frame where "encounterB = (|manInGenesis=True,messengerInHosea=True,faceOfGodReported=True,localNonprevail=True,injuryInflicted=True,blessingGiven=True,nameDisclosed=False,numericallyIdenticalToGod=True,unrestrictedPowerDefeated=False|)"
+
+definition encounterC :: encounter_frame where "encounterC = (|manInGenesis=True,messengerInHosea=True,faceOfGodReported=True,localNonprevail=True,injuryInflicted=True,blessingGiven=True,nameDisclosed=False,numericallyIdenticalToGod=False,unrestrictedPowerDefeated=True|)"
+
+lemma man_messenger_and_divine_encounter_not_identity_determination: "manInGenesis encounterA = manInGenesis encounterB & messengerInHosea encounterA = messengerInHosea encounterB & faceOfGodReported encounterA = faceOfGodReported encounterB & blessingGiven encounterA = blessingGiven encounterB & nameDisclosed encounterA = nameDisclosed encounterB & numericallyIdenticalToGod encounterA ~= numericallyIdenticalToGod encounterB" by (simp add: encounterA_def encounterB_def)
+
+lemma local_nonprevailing_not_universal_power_comparison: "localNonprevail encounterA = localNonprevail encounterC & injuryInflicted encounterA = injuryInflicted encounterC & blessingGiven encounterA = blessingGiven encounterC & unrestrictedPowerDefeated encounterA ~= unrestrictedPowerDefeated encounterC" by (simp add: encounterA_def encounterC_def)
+
+lemma injury_and_blessing_coexist: "injuryInflicted encounterA & blessingGiven encounterA" by (simp add: encounterA_def)
+
+lemma blessing_granted_without_disclosed_name: "blessingGiven encounterA & ~ nameDisclosed encounterA" by (simp add: encounterA_def)
+
+record hosea_frame =
+  strivingReported :: bool
+  weepingReported :: bool
+  pleaReported :: bool
+  blessingWon :: bool
+  onlyPhysicalStrength :: bool
+
+definition hoseaA :: hosea_frame where "hoseaA = (|strivingReported=True,weepingReported=True,pleaReported=True,blessingWon=True,onlyPhysicalStrength=False|)"
+
+definition hoseaB :: hosea_frame where "hoseaB = (|strivingReported=True,weepingReported=True,pleaReported=True,blessingWon=True,onlyPhysicalStrength=True|)"
+
+lemma hosea_wrestling_includes_plea_and_weeping: "strivingReported hoseaA & weepingReported hoseaA & pleaReported hoseaA" by (simp add: hoseaA_def)
+
+record life_frame =
+  nepheshRescued :: bool
+  bodilyLimp :: bool
+  immaterialSubstance :: bool
+
+definition lifeA :: life_frame where "lifeA = (|nepheshRescued=True,bodilyLimp=True,immaterialSubstance=False|)"
+
+definition lifeB :: life_frame where "lifeB = (|nepheshRescued=True,bodilyLimp=True,immaterialSubstance=True|)"
+
+lemma rescued_nephesh_and_limp_do_not_settle_ontology: "nepheshRescued lifeA = nepheshRescued lifeB & bodilyLimp lifeA = bodilyLimp lifeB & immaterialSubstance lifeA ~= immaterialSubstance lifeB" by (simp add: lifeA_def lifeB_def)
+
+record gift_frame =
+  giftSent :: bool
+  appeasementIntended :: bool
+  acceptanceHoped :: bool
+  embraceBeforeGiftAcceptance :: bool
+  giftAccepted :: bool
+  divineGrantTransferred :: bool
+  giftNecessaryForWelcome :: bool
+  permanentTrustEstablished :: bool
+
+definition giftA :: gift_frame where "giftA = (|giftSent=True,appeasementIntended=True,acceptanceHoped=True,embraceBeforeGiftAcceptance=True,giftAccepted=True,divineGrantTransferred=False,giftNecessaryForWelcome=False,permanentTrustEstablished=False|)"
+
+definition giftB :: gift_frame where "giftB = (|giftSent=True,appeasementIntended=True,acceptanceHoped=True,embraceBeforeGiftAcceptance=True,giftAccepted=True,divineGrantTransferred=True,giftNecessaryForWelcome=False,permanentTrustEstablished=False|)"
+
+definition giftC :: gift_frame where "giftC = (|giftSent=True,appeasementIntended=True,acceptanceHoped=True,embraceBeforeGiftAcceptance=True,giftAccepted=True,divineGrantTransferred=False,giftNecessaryForWelcome=True,permanentTrustEstablished=False|)"
+
+definition giftD :: gift_frame where "giftD = (|giftSent=True,appeasementIntended=True,acceptanceHoped=True,embraceBeforeGiftAcceptance=True,giftAccepted=True,divineGrantTransferred=False,giftNecessaryForWelcome=False,permanentTrustEstablished=True|)"
+
+lemma welcome_precedes_recorded_acceptance_of_gift: "embraceBeforeGiftAcceptance giftA & giftAccepted giftA" by (simp add: giftA_def)
+
+lemma material_blessing_not_proof_of_covenant_transfer: "giftSent giftA = giftSent giftB & giftAccepted giftA = giftAccepted giftB & embraceBeforeGiftAcceptance giftA = embraceBeforeGiftAcceptance giftB & divineGrantTransferred giftA ~= divineGrantTransferred giftB" by (simp add: giftA_def giftB_def)
+
+lemma gift_and_welcome_not_proof_of_necessary_causal_mechanism: "giftSent giftA = giftSent giftC & giftAccepted giftA = giftAccepted giftC & embraceBeforeGiftAcceptance giftA = embraceBeforeGiftAcceptance giftC & giftNecessaryForWelcome giftA ~= giftNecessaryForWelcome giftC" by (simp add: giftA_def giftC_def)
+
+lemma reconciliation_observation_not_permanent_trust_guarantee: "giftSent giftA = giftSent giftD & giftAccepted giftA = giftAccepted giftD & embraceBeforeGiftAcceptance giftA = embraceBeforeGiftAcceptance giftD & permanentTrustEstablished giftA ~= permanentTrustEstablished giftD" by (simp add: giftA_def giftD_def)
+
+record continuity_frame =
+  giftAcceptedEarlier :: bool
+  israelNameReaffirmed :: bool
+  seedPromiseReaffirmed :: bool
+  landGrantReaffirmed :: bool
+  revocationRecorded :: bool
+
+definition continuityRecord :: continuity_frame where "continuityRecord = (|giftAcceptedEarlier=True,israelNameReaffirmed=True,seedPromiseReaffirmed=True,landGrantReaffirmed=True,revocationRecorded=False|)"
+
+lemma post_reconciliation_covenant_reaffirmed_to_jacob: "giftAcceptedEarlier continuityRecord & israelNameReaffirmed continuityRecord & seedPromiseReaffirmed continuityRecord & landGrantReaffirmed continuityRecord & ~ revocationRecorded continuityRecord" by (simp add: continuityRecord_def)
+
+record route_frame =
+  esauToSeir :: bool
+  jacobToSuccoth :: bool
+  arrivalInSeirProjected :: bool
+  laterSeirVisit :: bool
+  jointTravel :: bool
+
+definition routeA :: route_frame where "routeA = (|esauToSeir=True,jacobToSuccoth=True,arrivalInSeirProjected=True,laterSeirVisit=False,jointTravel=False|)"
+
+definition routeB :: route_frame where "routeB = (|esauToSeir=True,jacobToSuccoth=True,arrivalInSeirProjected=True,laterSeirVisit=True,jointTravel=False|)"
+
+lemma recorded_route_and_projected_arrival_not_proof_of_never_visiting: "esauToSeir routeA = esauToSeir routeB & jacobToSuccoth routeA = jacobToSuccoth routeB & arrivalInSeirProjected routeA = arrivalInSeirProjected routeB & laterSeirVisit routeA ~= laterSeirVisit routeB" by (simp add: routeA_def routeB_def)
+
+lemma reconciliation_compatible_with_separate_routes: "esauToSeir routeA & jacobToSuccoth routeA & ~ jointTravel routeA" by (simp add: routeA_def)
+
+record comparison_frame =
+  faceComparison :: bool
+  acceptanceSpoken :: bool
+  esauNumericallyGod :: bool
+
+definition comparisonA :: comparison_frame where "comparisonA = (|faceComparison=True,acceptanceSpoken=True,esauNumericallyGod=False|)"
+
+definition comparisonB :: comparison_frame where "comparisonB = (|faceComparison=True,acceptanceSpoken=True,esauNumericallyGod=True|)"
+
+lemma likeness_of_face_not_numerical_identity: "faceComparison comparisonA = faceComparison comparisonB & acceptanceSpoken comparisonA = acceptanceSpoken comparisonB & esauNumericallyGod comparisonA ~= esauNumericallyGod comparisonB" by (simp add: comparisonA_def comparisonB_def)
+
+record violation_frame =
+  violationNarrated :: bool
+  outrageCondemned :: bool
+  laterAffection :: bool
+  marriageRequested :: bool
+  paymentOffered :: bool
+  consentRecorded :: bool
+  harmRepaired :: bool
+
+definition violationA :: violation_frame where "violationA = (|violationNarrated=True,outrageCondemned=True,laterAffection=True,marriageRequested=True,paymentOffered=True,consentRecorded=False,harmRepaired=False|)"
+
+definition violationB :: violation_frame where "violationB = (|violationNarrated=True,outrageCondemned=True,laterAffection=True,marriageRequested=True,paymentOffered=True,consentRecorded=False,harmRepaired=True|)"
+
+lemma later_affection_does_not_erase_narrated_violation: "violationNarrated violationA & outrageCondemned violationA & laterAffection violationA" by (simp add: violationA_def)
+
+lemma marriage_request_and_payment_not_recorded_consent: "marriageRequested violationA & paymentOffered violationA & ~ consentRecorded violationA" by (simp add: violationA_def)
+
+lemma payment_and_affection_not_evidence_of_completed_repair: "laterAffection violationA = laterAffection violationB & marriageRequested violationA = marriageRequested violationB & paymentOffered violationA = paymentOffered violationB & harmRepaired violationA ~= harmRepaired violationB" by (simp add: violationA_def violationB_def)
+
+datatype sign_bearer = Isaac | Ishmael | Shechemite
+definition circumcised :: "sign_bearer => bool" where "circumcised _ = True"
+fun namedCovenantSuccessor :: "sign_bearer => bool" where
+ "namedCovenantSuccessor Isaac = True" | "namedCovenantSuccessor _ = False"
+definition successionCriteria :: "sign_bearer => bool" where
+ "successionCriteria s = (circumcised s & namedCovenantSuccessor s)"
+
+lemma circumcision_not_sufficient_for_named_covenant_succession: "circumcised Isaac & circumcised Ishmael & circumcised Shechemite & successionCriteria Isaac & ~ successionCriteria Ishmael & ~ successionCriteria Shechemite" by (simp add: circumcised_def successionCriteria_def)
+
+record agreement_frame =
+  circumcisionCompleted :: bool
+  unityPromised :: bool
+  deceitNarrated :: bool
+  economicAppeal :: bool
+  actualUnity :: bool
+
+definition agreementA :: agreement_frame where "agreementA = (|circumcisionCompleted=True,unityPromised=True,deceitNarrated=True,economicAppeal=True,actualUnity=False|)"
+
+lemma ritual_compliance_with_deceit_not_realized_unity: "circumcisionCompleted agreementA & unityPromised agreementA & deceitNarrated agreementA & ~ actualUnity agreementA" by (simp add: agreementA_def)
+
+record liability =
+  sharedCity :: bool
+  individualWrongEstablished :: bool
+definition individualLiabilitySupported :: "liability => bool" where
+ "individualLiabilitySupported l = individualWrongEstablished l"
+definition bystanderEvidence :: liability where "bystanderEvidence = (|sharedCity=True,individualWrongEstablished=False|)"
+definition offenderEvidence :: liability where "offenderEvidence = (|sharedCity=True,individualWrongEstablished=True|)"
+
+lemma same_city_membership_not_individual_guilt_evidence: "sharedCity bystanderEvidence = sharedCity offenderEvidence & ~ individualLiabilitySupported bystanderEvidence & individualLiabilitySupported offenderEvidence" by (simp add: bystanderEvidence_def offenderEvidence_def individualLiabilitySupported_def)
+
+lemma liability_requires_individual_evidence_in_scoped_rule: "individualLiabilitySupported l ==> individualWrongEstablished l" by (simp add: individualLiabilitySupported_def)
+
+record response_frame =
+  rescueOccurred :: bool
+  retaliationOccurred :: bool
+  plunderOccurred :: bool
+  captivityOccurred :: bool
+  divineOrderRecorded :: bool
+  angerCondemnedLater :: bool
+
+definition responseA :: response_frame where "responseA = (|rescueOccurred=True,retaliationOccurred=True,plunderOccurred=True,captivityOccurred=True,divineOrderRecorded=False,angerCondemnedLater=True|)"
+
+lemma rescue_does_not_erase_distinct_retaliation_and_plunder: "rescueOccurred responseA & retaliationOccurred responseA & plunderOccurred responseA & captivityOccurred responseA" by (simp add: responseA_def)
+
+lemma response_not_divine_command_and_later_anger_condemned: "~ divineOrderRecorded responseA & angerCondemnedLater responseA" by (simp add: responseA_def)
+
+fun angerCondemned :: "person => bool" where
+ "angerCondemned Simeon = True" | "angerCondemned Levi = True" | "angerCondemned _ = False"
+fun laterDispersion :: "person => bool" where
+ "laterDispersion Simeon = True" | "laterDispersion Levi = True" | "laterDispersion _ = False"
+
+lemma covenant_family_membership_compatible_with_condemned_anger: "memberOfJacobsHouse Simeon & memberOfJacobsHouse Levi & angerCondemned Simeon & angerCondemned Levi" by simp
+
+lemma condemnation_and_dispersion_not_erasure_of_family_membership: "laterDispersion Simeon & laterDispersion Levi & memberOfJacobsHouse Simeon & memberOfJacobsHouse Levi" by simp
+
+record justice_constraint =
+  realWrong :: bool
+  restorationSought :: bool
+  individualEvidence :: bool
+  privateVengeance :: bool
+  harmToUnadjudicated :: bool
+definition constrainedResponse :: "justice_constraint => bool" where
+ "constrainedResponse r = (realWrong r & restorationSought r & individualEvidence r & ~ privateVengeance r & ~ harmToUnadjudicated r)"
+definition righteousConcernOnly :: justice_constraint where
+ "righteousConcernOnly = (|realWrong=True,restorationSought=True,individualEvidence=False,privateVengeance=True,harmToUnadjudicated=True|)"
+definition limitedResponse :: justice_constraint where
+ "limitedResponse = (|realWrong=True,restorationSought=True,individualEvidence=True,privateVengeance=False,harmToUnadjudicated=False|)"
+
+lemma real_wrong_and_restorative_intent_not_sufficient_for_justice: "realWrong righteousConcernOnly & restorationSought righteousConcernOnly & ~ constrainedResponse righteousConcernOnly & constrainedResponse limitedResponse" by (simp add: righteousConcernOnly_def limitedResponse_def constrainedResponse_def)
+
+lemma scoped_justice_constraint_excludes_private_vengeance: "constrainedResponse r ==> ~ privateVengeance r & ~ harmToUnadjudicated r" by (simp add: constrainedResponse_def)
+
+lemma scoped_justice_constraint_requires_individual_evidence: "constrainedResponse r ==> individualEvidence r" by (simp add: constrainedResponse_def)

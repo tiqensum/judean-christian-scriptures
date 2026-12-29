@@ -1,0 +1,979 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "verse": "Gen.33.1",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01X8E",
+        "01XV3",
+        "018FL",
+        "01Rmg",
+        "01TKu",
+        "01d9C",
+        "017Ec",
+        "01zGZ",
+        "01KRo",
+        "0171x",
+        "01Xvr",
+        "01XjM",
+        "01xov",
+        "01aVX",
+        "01MAP",
+        "014FL",
+        "01ntc",
+        "01uwH",
+        "01ahq",
+        "01gn7",
+        "01qcT"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "5299c31302c95c7f3deb0cb5c324067df788829ba14607eb4fc1a92a4e4cb032",
+      "candidate": "Jacob lifted his eyes and saw, and look, Esau was coming, with four hundred men with him. He divided the children among Leah, Rachel and the two female servants.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Approach corroborates report; intentions not quantified.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.33.2",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01QmJ",
+        "01j7A",
+        "01Lt5",
+        "01hXj",
+        "01WnM",
+        "01TFN",
+        "01Zeq",
+        "01ov2",
+        "01f18",
+        "01NLh",
+        "01JWS",
+        "01Vdv",
+        "01Fnw",
+        "01N4r",
+        "01Fov"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "0fc078bcf161c7599990491469cf724ca9b13708c49f60f2fdaa1c2237c0f830",
+      "candidate": "He placed the female servants and their children first, Leah and her children next, and Rachel and Joseph last.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Ordering visible; motivation not explicitly supplied.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.33.3",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "011Bi",
+        "01vJ9",
+        "017BK",
+        "01VGu",
+        "01GdN",
+        "01V6G",
+        "01tuT",
+        "01WDG",
+        "01odV",
+        "01HHT",
+        "01eaU"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "801a8644d2b1934dd822770e7a86891ddcfc15d72b1564de87784248849f8b61",
+      "candidate": "He himself passed ahead of them and bowed to the ground seven times until he came near his brother.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Submission gesture coexists with covenant identity; not automatic covenant reversal.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.33.4",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01kqM",
+        "01WxM",
+        "012LJ",
+        "01Gis",
+        "01K7N",
+        "017rd",
+        "01CZf",
+        "01wVM",
+        "01HVY"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "76cd9cdadae939412e5b8b395c13cb1159513c330a67255a8332be64757b06ae",
+      "candidate": "Esau ran to meet him, embraced him, fell upon his neck and kissed him; and they wept.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Masoretic dots over kissed; Swete retains kiss. Retain visible marks, not infer hostile motive or dismiss narrative encounter.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.33.5",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01mjC",
+        "01ddu",
+        "01uji",
+        "01Vo7",
+        "012w6",
+        "01p6v",
+        "01rpi",
+        "01zrY",
+        "01n67",
+        "01mZS",
+        "01XwD",
+        "01b4B",
+        "0158u",
+        "016kN",
+        "01hWa",
+        "01ASY",
+        "01HYe",
+        "01zHS",
+        "01REW"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "4a26eacd149120f7f158cfc63fa16088a1fd6930bf98d30f0d17ac353ec266c0",
+      "candidate": "He lifted his eyes and saw the women and children and said, “Who are these to you?” He said, “The children with whom God has graciously favored your servant.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Hanan favor; Jacob's attribution.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.33.6",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01DRB",
+        "01Y9x",
+        "01B5n",
+        "01c6c",
+        "01VWb"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "d988daf660c2314369c4212859db0b0e45a45adefe6b32fa83f59518543f3591",
+      "candidate": "The female servants approached, they and their children, and bowed down.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Narrated courtesy.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.33.7",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01MA9",
+        "01dcR",
+        "01YrN",
+        "013ra",
+        "01NJV",
+        "01BGx",
+        "01eE3",
+        "01cMP",
+        "01SDh",
+        "01nD7"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "c8b889036b73ffd7a6687900a419f34dd3759a26026ee6af8c3eb44c6af6d0e7",
+      "candidate": "Leah also approached with her children, and they bowed down. Afterward Joseph and Rachel approached and bowed down.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Order preserved.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.33.8",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01Rk8",
+        "017bt",
+        "01REU",
+        "017jo",
+        "01tiQ",
+        "01VDp",
+        "01uaG",
+        "01zh5",
+        "01iE8",
+        "01kWs",
+        "01JS2",
+        "01UTq",
+        "01tpb"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "5093883ce05d404dc0832c1c81dbba6a2da0c04cd4f16dd944e913925264e25e",
+      "candidate": "He said, “What is all this camp to you that I met?” He said, “To find favor in the eyes of my lord.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Minchah purpose, not purchase of covenant.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.33.9",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "016i2",
+        "01vLw",
+        "01XzD",
+        "01s5t",
+        "01U5X",
+        "012UN",
+        "01Ss1",
+        "01K7M",
+        "01HG8",
+        "01X6P"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "3901d47046110aac098f2e4ba8c0e04ce1edcd214c5621d616e87db1e8c357f5",
+      "candidate": "Esau said, “I have much, my brother; let what is yours be yours.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Initial refusal, material abundance independent of inheritance line.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.33.10",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01dvV",
+        "01HNV",
+        "01e6x",
+        "01Chi",
+        "01LJr",
+        "01gif",
+        "01Mzn",
+        "01pgt",
+        "01T82",
+        "01uKA",
+        "012FH",
+        "017D9",
+        "01Xdq",
+        "01pNo",
+        "01H65",
+        "01ubq",
+        "01svn",
+        "01vHT",
+        "01E3a",
+        "01TTL",
+        "01xno"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "3fa0e52cc50f681568d5548a2e941e6d48b9e3b52dd08f6ecdccc1f2d952c6f7",
+      "candidate": "Jacob said, “No, please. If now I have found favor in your eyes, then take my gift from my hand; for I have seen your face as one sees the face of God, and you have accepted me.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Explicit comparison, not identification of Esau as God; 32:31 face motif.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.33.11",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01syT",
+        "012wr",
+        "01tjE",
+        "01in1",
+        "01F2K",
+        "01h7m",
+        "01Pfv",
+        "01UPh",
+        "01ypp",
+        "01FtE",
+        "01PZQ",
+        "01kWG",
+        "01z1W",
+        "01wSw",
+        "01jar",
+        "01Tpk",
+        "01Gjq"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "0c4f0ff6255965b30b4a4f022003d7a83efcd2072a824f2187e79b06c335759a",
+      "candidate": "Please take my blessing that has been brought to you, for God has graciously favored me, and I have everything.” He pressed him, and he took it.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Berakhah gift here; lexical echo of Gen 27, no statement of transfer of Abrahamic grant.",
+        "alternatives": [
+          "Please accept my gift of blessing"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.33.12",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01n8W",
+        "01mPd",
+        "01Vbd",
+        "01H2d",
+        "01eDw"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "28eecf526353e46ecc0ee4640c6f15ff336b625b47217753f730720cfd48303a",
+      "candidate": "He said, “Let us set out and go, and I will go alongside you.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Esau's invitation.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.33.13",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01ZxE",
+        "01pw2",
+        "01RS3",
+        "01Tmq",
+        "01Q96",
+        "011RT",
+        "01Qjq",
+        "01e5C",
+        "01yGy",
+        "01X3s",
+        "01Yb4",
+        "015d4",
+        "01rnk",
+        "01dLn",
+        "01xkR",
+        "01VmR",
+        "01ZYc"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "304c9245a164c43e94b320df82305db5a4609c580c49df848612003e6b1c6057",
+      "candidate": "He said to him, “My lord knows that the children are tender, and the nursing flocks and cattle are my responsibility; if they drive them hard one day, all the flock will die.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Jacob's stated concern not verified counterfactual.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.33.14",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01hZA",
+        "015E4",
+        "01QFP",
+        "01mo6",
+        "01Atc",
+        "01Yx8",
+        "01YwD",
+        "018Ut",
+        "01DDd",
+        "01eWa",
+        "01xvX",
+        "01tha",
+        "01Kev",
+        "01Mt9",
+        "01FLn",
+        "01R5x",
+        "01VtK",
+        "01HRP",
+        "01LMD",
+        "01YZ7"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "fb5923d935c8bea092f64a8507bd0cda2dadfdec519ecd3f23b236487a13c4e9",
+      "candidate": "Please let my lord pass ahead of his servant, and I shall proceed slowly according to the pace of the livestock before me and the pace of the children, until I come to my lord in Seir.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Projected arrival; recorded route differs; no explicit subsequent visit or verdict on sincerity.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.33.15",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01AXz",
+        "011WN",
+        "0155B",
+        "01grY",
+        "01Fa2",
+        "017JT",
+        "01b2W",
+        "01BTb",
+        "01y1s",
+        "01z4n",
+        "01Ghz",
+        "0116f",
+        "01WZu",
+        "01MRJ",
+        "01M4n",
+        "01wrP"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "edac5294ef2db123f28486e693664172e5177a6f5804a8f7ab050c99681a4bbe",
+      "candidate": "Esau said, “Please let me leave with you some of the people who are with me.” He said, “Why this? Let me find favor in the eyes of my lord.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Declines escort; reconciliation not required joint travel.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.33.16",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01PSB",
+        "01BCU",
+        "01fgg",
+        "01jHR",
+        "01MxV",
+        "01r5p"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "61543157032f65c476b47bd20ec518de2ecc54135b567b6b4f6b4c4cec53b222",
+      "candidate": "Esau returned that day on his way to Seir.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Distinct destination.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.33.17",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "016bs",
+        "01sfG",
+        "01e64",
+        "01LpV",
+        "01msx",
+        "01Jes",
+        "016nd",
+        "01cnD",
+        "01ahD",
+        "01ft3",
+        "01KLj",
+        "01n4b",
+        "01xH7",
+        "01EPe",
+        "013hk"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "e73ddcd4178662aa33aba6317029e6a225116fd6d5d32a32d9cfe3bc419c6eb7",
+      "candidate": "Jacob set out for Succoth and built himself a house, and made shelters for his livestock. Therefore he called the name of the place Succoth.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Reported immediate route to Succoth; not proof never visited Seir.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.33.18",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01LjJ",
+        "01Cj8",
+        "0157s",
+        "01Gep",
+        "01baG",
+        "01MkC",
+        "01vDP",
+        "01wBm",
+        "01Dik",
+        "01k92",
+        "01PfP",
+        "01GHF",
+        "01Sj4",
+        "01wkc",
+        "013Jn"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "351af49eaa1e92a930870d45d1a42c17dcda38b162a2d5db5edb1b1046104582",
+      "candidate": "Jacob came safely to the city of Shechem, which is in the land of Canaan, when he came from Paddan-aram, and camped facing the city.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Shalem adjectival safely/whole or place name; Swete Salem place name; preserve alternative.",
+        "alternatives": [
+          "Jacob came to Shalem, a city of Shechem"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.33.19",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "013AH",
+        "01FR3",
+        "01NPs",
+        "013cR",
+        "01Csb",
+        "01Zau",
+        "01RdP",
+        "01HJr",
+        "019na",
+        "01ibP",
+        "01cyX",
+        "01WSJ",
+        "01Qs8",
+        "01NjR",
+        "01cWL"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "f5f93c4a4158e81e362a532a7969eb74a0a9588e03feda017f5721220b1b9778",
+      "candidate": "He bought the portion of the field where he had pitched his tent from the sons of Hamor, Shechem's father, for a hundred qesitahs.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Unit value uncertain; purchase distinct from promised land grant.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.33.20",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01GgJ",
+        "01XkR",
+        "01Lqv",
+        "011VT",
+        "01SdA",
+        "01AJf",
+        "01U2h",
+        "01fv7"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "7aaf2b8f61b7bc588cbd6eb443caad1e1ebbcfee9e089a81e8bef68c4d096f9c",
+      "candidate": "He set up an altar there and called it El, God of Israel.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Hebrew El Elohei Israel altar designation; Swete invokes God of Israel.",
+        "alternatives": [
+          "He called it El-Elohe-Israel"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    }
+  ]
+}
