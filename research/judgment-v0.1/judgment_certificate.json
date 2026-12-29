@@ -1,0 +1,792 @@
+{
+  "source": {
+    "edition": "Nestle 1904; CC0 morphology; public domain transcription",
+    "url": "https://github.com/biblicalhumanities/Nestle1904/blob/713f28a3b7d4d66132f5aa809fa223fe79762e5d/morph/Nestle1904.csv",
+    "blob_sha": "089f908875526b7b7d36d826ad92649e8bd7c5",
+    "inclusive_source_lines": [
+      [
+        123794,
+        124891
+      ],
+      [
+        127492,
+        127948
+      ]
+    ],
+    "sha256": "c66faa280efbcc55b730da2455917affbd3ab3070ae1da8a71ad019354eabf65",
+    "verse_count": 86,
+    "token_count": 1555
+  },
+  "lexemes": {
+    "angel": [
+      {
+        "verse": 10106,
+        "form": "ἀγγέλους",
+        "lemma": "ἄγγελος",
+        "morph": "N-APM",
+        "ordinal": 1
+      },
+      {
+        "verse": 20204,
+        "form": "ἀγγέλων",
+        "lemma": "ἄγγελος",
+        "morph": "N-GPM",
+        "ordinal": 5
+      },
+      {
+        "verse": 20211,
+        "form": "ἄγγελοι",
+        "lemma": "ἄγγελος",
+        "morph": "N-NPM",
+        "ordinal": 2
+      }
+    ],
+    "archangel": [
+      {
+        "verse": 10109,
+        "form": "ἀρχάγγελος,",
+        "lemma": "ἀρχάγγελος",
+        "morph": "N-NSM",
+        "ordinal": 5
+      }
+    ],
+    "keep": [
+      {
+        "verse": 10101,
+        "form": "τετηρημένοις",
+        "lemma": "τηρέω",
+        "morph": "V-RPP-DPM",
+        "ordinal": 16
+      },
+      {
+        "verse": 10106,
+        "form": "τηρήσαντας",
+        "lemma": "τηρέω",
+        "morph": "V-AAP-APM",
+        "ordinal": 5
+      },
+      {
+        "verse": 10106,
+        "form": "τετήρηκεν·",
+        "lemma": "τηρέω",
+        "morph": "V-RAI-3S",
+        "ordinal": 22
+      },
+      {
+        "verse": 10113,
+        "form": "τετήρηται.",
+        "lemma": "τηρέω",
+        "morph": "V-RPI-3S",
+        "ordinal": 17
+      },
+      {
+        "verse": 10121,
+        "form": "τηρήσατε,",
+        "lemma": "τηρέω",
+        "morph": "V-AAM-2P",
+        "ordinal": 5
+      },
+      {
+        "verse": 20204,
+        "form": "τηρουμένους,",
+        "lemma": "τηρέω",
+        "morph": "V-PEP-APM",
+        "ordinal": 16
+      },
+      {
+        "verse": 20209,
+        "form": "τηρεῖν,",
+        "lemma": "τηρέω",
+        "morph": "V-PAN",
+        "ordinal": 13
+      },
+      {
+        "verse": 20217,
+        "form": "τετήρηται.",
+        "lemma": "τηρέω",
+        "morph": "V-RPI-3S",
+        "ordinal": 15
+      },
+      {
+        "verse": 20307,
+        "form": "τηρούμενοι",
+        "lemma": "τηρέω",
+        "morph": "V-PEP-NPM",
+        "ordinal": 14
+      }
+    ],
+    "guard": [
+      {
+        "verse": 10124,
+        "form": "φυλάξαι",
+        "lemma": "φυλάσσω",
+        "morph": "V-AAN",
+        "ordinal": 4
+      },
+      {
+        "verse": 20205,
+        "form": "ἐφύλαξεν,",
+        "lemma": "φυλάσσω",
+        "morph": "V-AAI-3S",
+        "ordinal": 11
+      },
+      {
+        "verse": 20317,
+        "form": "φυλάσσεσθε",
+        "lemma": "φυλάσσω",
+        "morph": "V-PEM-2P",
+        "ordinal": 5
+      }
+    ],
+    "escape": [
+      {
+        "verse": 20104,
+        "form": "ἀποφυγόντες",
+        "lemma": "ἀποφεύγω",
+        "morph": "V-2AAP-NPM",
+        "ordinal": 17
+      },
+      {
+        "verse": 20218,
+        "form": "ἀποφεύγοντας",
+        "lemma": "ἀποφεύγω",
+        "morph": "V-PAP-APM",
+        "ordinal": 12
+      },
+      {
+        "verse": 20220,
+        "form": "ἀποφυγόντες",
+        "lemma": "ἀποφεύγω",
+        "morph": "V-2AAP-NPM",
+        "ordinal": 3
+      }
+    ],
+    "gloom": [
+      {
+        "verse": 10106,
+        "form": "ζόφον",
+        "lemma": "ζόφος",
+        "morph": "N-ASM",
+        "ordinal": 21
+      },
+      {
+        "verse": 10113,
+        "form": "ζόφος",
+        "lemma": "ζόφος",
+        "morph": "N-NSM",
+        "ordinal": 12
+      },
+      {
+        "verse": 20204,
+        "form": "ζόφου",
+        "lemma": "ζόφος",
+        "morph": "N-GSM",
+        "ordinal": 11
+      },
+      {
+        "verse": 20217,
+        "form": "ζόφος",
+        "lemma": "ζόφος",
+        "morph": "N-NSM",
+        "ordinal": 12
+      }
+    ],
+    "dwelling": [
+      {
+        "verse": 10106,
+        "form": "οἰκητήριον",
+        "lemma": "οἰκητήριον",
+        "morph": "N-ASN",
+        "ordinal": 13
+      }
+    ],
+    "tartarus": [
+      {
+        "verse": 20204,
+        "form": "ταρταρώσας",
+        "lemma": "ταρταρόω",
+        "morph": "V-AAP-NSM",
+        "ordinal": 12
+      }
+    ],
+    "satan": [],
+    "devil": [
+      {
+        "verse": 10109,
+        "form": "διαβόλῳ",
+        "lemma": "διάβολος",
+        "morph": "A-DSM",
+        "ordinal": 8
+      }
+    ],
+    "dominion": [
+      {
+        "verse": 10108,
+        "form": "κυριότητα",
+        "lemma": "κυριότης",
+        "morph": "N-ASF",
+        "ordinal": 9
+      },
+      {
+        "verse": 20210,
+        "form": "κυριότητος",
+        "lemma": "κυριότης",
+        "morph": "N-GSF",
+        "ordinal": 11
+      }
+    ],
+    "master": [
+      {
+        "verse": 10104,
+        "form": "Δεσπότην",
+        "lemma": "δεσπότης",
+        "morph": "N-ASM",
+        "ordinal": 24
+      },
+      {
+        "verse": 20201,
+        "form": "δεσπότην",
+        "lemma": "δεσπότης",
+        "morph": "N-ASM",
+        "ordinal": 22
+      }
+    ],
+    "spare": [
+      {
+        "verse": 20204,
+        "form": "ἐφείσατο,",
+        "lemma": "φείδομαι",
+        "morph": "V-ADI-3S",
+        "ordinal": 8
+      },
+      {
+        "verse": 20205,
+        "form": "ἐφείσατο,",
+        "lemma": "φείδομαι",
+        "morph": "V-ADI-3S",
+        "ordinal": 5
+      }
+    ],
+    "sin": [
+      {
+        "verse": 20204,
+        "form": "ἁμαρτησάντων",
+        "lemma": "ἁμαρτάνω",
+        "morph": "V-AAP-GPM",
+        "ordinal": 6
+      }
+    ],
+    "judgment": [
+      {
+        "verse": 10106,
+        "form": "κρίσιν",
+        "lemma": "κρίσις",
+        "morph": "N-ASF",
+        "ordinal": 15
+      },
+      {
+        "verse": 10109,
+        "form": "κρίσιν",
+        "lemma": "κρίσις",
+        "morph": "N-ASF",
+        "ordinal": 17
+      },
+      {
+        "verse": 10115,
+        "form": "κρίσιν",
+        "lemma": "κρίσις",
+        "morph": "N-ASF",
+        "ordinal": 2
+      },
+      {
+        "verse": 20204,
+        "form": "κρίσιν",
+        "lemma": "κρίσις",
+        "morph": "N-ASF",
+        "ordinal": 15
+      },
+      {
+        "verse": 20209,
+        "form": "κρίσεως",
+        "lemma": "κρίσις",
+        "morph": "N-GSF",
+        "ordinal": 11
+      },
+      {
+        "verse": 20211,
+        "form": "κρίσιν.",
+        "lemma": "κρίσις",
+        "morph": "N-ASF",
+        "ordinal": 15
+      },
+      {
+        "verse": 20307,
+        "form": "κρίσεως",
+        "lemma": "κρίσις",
+        "morph": "N-GSF",
+        "ordinal": 17
+      }
+    ],
+    "corruption": [
+      {
+        "verse": 20104,
+        "form": "φθορᾶς.",
+        "lemma": "φθορά",
+        "morph": "N-GSF",
+        "ordinal": 24
+      },
+      {
+        "verse": 20212,
+        "form": "φθοράν,",
+        "lemma": "φθορά",
+        "morph": "N-ASF",
+        "ordinal": 11
+      },
+      {
+        "verse": 20212,
+        "form": "φθορᾷ",
+        "lemma": "φθορά",
+        "morph": "N-DSF",
+        "ordinal": 18
+      },
+      {
+        "verse": 20219,
+        "form": "φθορᾶς·",
+        "lemma": "φθορά",
+        "morph": "N-GSF",
+        "ordinal": 8
+      }
+    ],
+    "hand_over": [
+      {
+        "verse": 10103,
+        "form": "παραδοθείσῃ",
+        "lemma": "παραδίδωμι",
+        "morph": "V-APP-DSF",
+        "ordinal": 20
+      },
+      {
+        "verse": 20204,
+        "form": "παρέδωκεν",
+        "lemma": "παραδίδωμι",
+        "morph": "V-AAI-3S",
+        "ordinal": 13
+      },
+      {
+        "verse": 20221,
+        "form": "παραδοθείσης",
+        "lemma": "παραδίδωμι",
+        "morph": "V-APP-GSF",
+        "ordinal": 16
+      }
+    ],
+    "revile": [
+      {
+        "verse": 10108,
+        "form": "βλασφημοῦσιν.",
+        "lemma": "βλασφημέω",
+        "morph": "V-PAI-3P",
+        "ordinal": 14
+      },
+      {
+        "verse": 10110,
+        "form": "βλασφημοῦσιν,",
+        "lemma": "βλασφημέω",
+        "morph": "V-PAI-3P",
+        "ordinal": 7
+      },
+      {
+        "verse": 20202,
+        "form": "βλασφημηθήσεται·",
+        "lemma": "βλασφημέω",
+        "morph": "V-FPI-3S",
+        "ordinal": 13
+      },
+      {
+        "verse": 20210,
+        "form": "βλασφημοῦντες,",
+        "lemma": "βλασφημέω",
+        "morph": "V-PAP-NPM",
+        "ordinal": 18
+      },
+      {
+        "verse": 20212,
+        "form": "βλασφημοῦντες,",
+        "lemma": "βλασφημέω",
+        "morph": "V-PAP-NPM",
+        "ordinal": 15
+      }
+    ],
+    "revilingNoun": [
+      {
+        "verse": 10109,
+        "form": "βλασφημίας,",
+        "lemma": "βλασφημία",
+        "morph": "N-GSF",
+        "ordinal": 19
+      }
+    ],
+    "revilingAdj": [
+      {
+        "verse": 20211,
+        "form": "βλάσφημον",
+        "lemma": "βλάσφημος",
+        "morph": "A-ASF",
+        "ordinal": 14
+      }
+    ],
+    "ifToken": [
+      {
+        "verse": 20204,
+        "form": "εἰ",
+        "lemma": "εἰ",
+        "morph": "COND",
+        "ordinal": 1
+      },
+      {
+        "verse": 20220,
+        "form": "εἰ",
+        "lemma": "εἰ",
+        "morph": "COND",
+        "ordinal": 1
+      }
+    ],
+    "heaven": [
+      {
+        "verse": 20118,
+        "form": "οὐρανοῦ",
+        "lemma": "οὐρανός",
+        "morph": "N-GSM",
+        "ordinal": 8
+      },
+      {
+        "verse": 20305,
+        "form": "οὐρανοὶ",
+        "lemma": "οὐρανός",
+        "morph": "N-NPM",
+        "ordinal": 7
+      },
+      {
+        "verse": 20307,
+        "form": "οὐρανοὶ",
+        "lemma": "οὐρανός",
+        "morph": "N-NPM",
+        "ordinal": 4
+      },
+      {
+        "verse": 20310,
+        "form": "οὐρανοὶ",
+        "lemma": "οὐρανός",
+        "morph": "N-NPM",
+        "ordinal": 10
+      },
+      {
+        "verse": 20312,
+        "form": "οὐρανοὶ",
+        "lemma": "οὐρανός",
+        "morph": "N-NPM",
+        "ordinal": 12
+      },
+      {
+        "verse": 20313,
+        "form": "οὐρανοὺς",
+        "lemma": "οὐρανός",
+        "morph": "N-APM",
+        "ordinal": 3
+      }
+    ],
+    "enoch": [
+      {
+        "verse": 10114,
+        "form": "Ἑνὼχ",
+        "lemma": "Ἑνώχ",
+        "morph": "N-PRI",
+        "ordinal": 8
+      }
+    ],
+    "michael": [
+      {
+        "verse": 10109,
+        "form": "Μιχαὴλ",
+        "lemma": "Μιχαήλ",
+        "morph": "N-PRI",
+        "ordinal": 3
+      }
+    ],
+    "korah": [
+      {
+        "verse": 10111,
+        "form": "Κόρε",
+        "lemma": "Κόρε",
+        "morph": "N-PRI",
+        "ordinal": 20
+      }
+    ],
+    "balaam": [
+      {
+        "verse": 10111,
+        "form": "Βαλαὰμ",
+        "lemma": "Βαλαάμ",
+        "morph": "N-PRI",
+        "ordinal": 13
+      },
+      {
+        "verse": 20215,
+        "form": "Βαλαὰμ",
+        "lemma": "Βαλαάμ",
+        "morph": "N-PRI",
+        "ordinal": 9
+      }
+    ],
+    "noah": [
+      {
+        "verse": 20205,
+        "form": "Νῶε",
+        "lemma": "Νῶε",
+        "morph": "N-PRI",
+        "ordinal": 8
+      }
+    ],
+    "sodom": [
+      {
+        "verse": 10107,
+        "form": "Σόδομα",
+        "lemma": "Σόδομα",
+        "morph": "N-NSF",
+        "ordinal": 2
+      },
+      {
+        "verse": 20206,
+        "form": "Σοδόμων",
+        "lemma": "Σόδομα",
+        "morph": "N-GPN",
+        "ordinal": 3
+      }
+    ],
+    "cain": [
+      {
+        "verse": 10111,
+        "form": "Κάϊν",
+        "lemma": "Κάϊν",
+        "morph": "N-PRI",
+        "ordinal": 7
+      }
+    ]
+  },
+  "vectors": {
+    "angel": [
+      10106,
+      20204,
+      20211
+    ],
+    "archangel": [
+      10109
+    ],
+    "keep": [
+      10101,
+      10106,
+      10106,
+      10113,
+      10121,
+      20204,
+      20209,
+      20217,
+      20307
+    ],
+    "guard": [
+      10124,
+      20205,
+      20317
+    ],
+    "escape": [
+      20104,
+      20218,
+      20220
+    ],
+    "gloom": [
+      10106,
+      10113,
+      20204,
+      20217
+    ],
+    "dwelling": [
+      10106
+    ],
+    "tartarus": [
+      20204
+    ],
+    "satan": [],
+    "devil": [
+      10109
+    ],
+    "dominion": [
+      10108,
+      20210
+    ],
+    "master": [
+      10104,
+      20201
+    ],
+    "spare": [
+      20204,
+      20205
+    ],
+    "sin": [
+      20204
+    ],
+    "judgment": [
+      10106,
+      10109,
+      10115,
+      20204,
+      20209,
+      20211,
+      20307
+    ],
+    "corruption": [
+      20104,
+      20212,
+      20212,
+      20219
+    ],
+    "hand_over": [
+      10103,
+      20204,
+      20221
+    ],
+    "revile": [
+      10108,
+      10110,
+      20202,
+      20210,
+      20212
+    ],
+    "revilingNoun": [
+      10109
+    ],
+    "revilingAdj": [
+      20211
+    ],
+    "ifToken": [
+      20204,
+      20220
+    ],
+    "heaven": [
+      20118,
+      20305,
+      20307,
+      20310,
+      20312,
+      20313
+    ],
+    "enoch": [
+      10114
+    ],
+    "michael": [
+      10109
+    ],
+    "korah": [
+      10111
+    ],
+    "balaam": [
+      10111,
+      20215
+    ],
+    "noah": [
+      20205
+    ],
+    "sodom": [
+      10107,
+      20206
+    ],
+    "cain": [
+      10111
+    ]
+  },
+  "phrase_matches": {
+    "spared_not": {
+      "strongs": [
+        3756,
+        5339
+      ],
+      "positions": {
+        "20204": [
+          7
+        ],
+        "20205": [
+          4
+        ]
+      }
+    },
+    "for_judgment": {
+      "strongs": [
+        1519,
+        2920
+      ],
+      "positions": {
+        "10106": [
+          14
+        ],
+        "20204": [
+          14
+        ]
+      }
+    },
+    "reserved_gloom": {
+      "strongs": [
+        3739,
+        3588,
+        2217,
+        3588,
+        4655
+      ],
+      "positions": {
+        "10113": [
+          10
+        ],
+        "20217": [
+          10
+        ]
+      }
+    },
+    "flesh_following": {
+      "strongs": [
+        3694,
+        4561
+      ],
+      "positions": {
+        "10107": [
+          17
+        ],
+        "20210": [
+          4
+        ]
+      }
+    },
+    "purpose_participation": {
+      "strongs": [
+        2443,
+        1223,
+        3778,
+        1096,
+        2304,
+        2844,
+        5449
+      ],
+      "positions": {
+        "20104": [
+          10
+        ]
+      }
+    }
+  },
+  "syntax": {
+    "escape_same_form": true,
+    "spare_indicative": "V-ADI-3S",
+    "sin_participle": "V-AAP-GPM",
+    "jude_reservation": "V-RAI-3S",
+    "jude_reservation_ordinal": 22,
+    "peter_conditional_ordinal": 1,
+    "jude6_has_if": false
+  }
+}
