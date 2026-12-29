@@ -1,0 +1,213 @@
+{
+  "id": "SCRIPTURE-JUDGMENT-CORRESPONDENCE-010",
+  "lean_sha256": "12144b4872634d2a256052c92f6d46453347c1ff860fe255554526b57aa94f32",
+  "hol_sha256": "b02c90c82c84ca76e6d660f37dd62bf4bc784de6c0932bfcf311915494e0f7f6",
+  "certificate_sha256": "db98211c50f54afc25916abe49a78b0410b6882f49ee4a3a091bf0abf83e2ff6",
+  "scope": "23 exact local lexical-vector and relation obligations; 15 logical obligations with visible premises, including 2 direct compositions of prior studies; no total semantic equivalence or authorial intent claim.",
+  "matched": [
+    {
+      "lean": "ScriptureLean.JudgmentClosure.angel_local_exact",
+      "hol": "Judgment_Closure.angel_local_exact",
+      "kind": "source-vector"
+    },
+    {
+      "lean": "ScriptureLean.JudgmentClosure.archangel_and_devil_local",
+      "hol": "Judgment_Closure.archangel_and_devil_local",
+      "kind": "source-vector"
+    },
+    {
+      "lean": "ScriptureLean.JudgmentClosure.no_satan_lexeme",
+      "hol": "Judgment_Closure.no_satan_lexeme",
+      "kind": "source-vector"
+    },
+    {
+      "lean": "ScriptureLean.JudgmentClosure.keep_local_exact",
+      "hol": "Judgment_Closure.keep_local_exact",
+      "kind": "source-vector"
+    },
+    {
+      "lean": "ScriptureLean.JudgmentClosure.guard_local_exact",
+      "hol": "Judgment_Closure.guard_local_exact",
+      "kind": "source-vector"
+    },
+    {
+      "lean": "ScriptureLean.JudgmentClosure.escape_local_exact",
+      "hol": "Judgment_Closure.escape_local_exact",
+      "kind": "source-vector"
+    },
+    {
+      "lean": "ScriptureLean.JudgmentClosure.gloom_local_exact",
+      "hol": "Judgment_Closure.gloom_local_exact",
+      "kind": "source-vector"
+    },
+    {
+      "lean": "ScriptureLean.JudgmentClosure.dwelling_and_tartarus_local",
+      "hol": "Judgment_Closure.dwelling_and_tartarus_local",
+      "kind": "source-vector"
+    },
+    {
+      "lean": "ScriptureLean.JudgmentClosure.power_master_parallel",
+      "hol": "Judgment_Closure.power_master_parallel",
+      "kind": "source-vector"
+    },
+    {
+      "lean": "ScriptureLean.JudgmentClosure.not_spared_pair",
+      "hol": "Judgment_Closure.not_spared_pair",
+      "kind": "source-vector"
+    },
+    {
+      "lean": "ScriptureLean.JudgmentClosure.judgment_local_exact",
+      "hol": "Judgment_Closure.judgment_local_exact",
+      "kind": "source-vector"
+    },
+    {
+      "lean": "ScriptureLean.JudgmentClosure.corruption_local_exact",
+      "hol": "Judgment_Closure.corruption_local_exact",
+      "kind": "source-vector"
+    },
+    {
+      "lean": "ScriptureLean.JudgmentClosure.handed_over_faith_command_judgment",
+      "hol": "Judgment_Closure.handed_over_faith_command_judgment",
+      "kind": "source-vector"
+    },
+    {
+      "lean": "ScriptureLean.JudgmentClosure.reviling_local_exact",
+      "hol": "Judgment_Closure.reviling_local_exact",
+      "kind": "source-vector"
+    },
+    {
+      "lean": "ScriptureLean.JudgmentClosure.condition_scope_local",
+      "hol": "Judgment_Closure.condition_scope_local",
+      "kind": "source-vector"
+    },
+    {
+      "lean": "ScriptureLean.JudgmentClosure.heaven_local_exact",
+      "hol": "Judgment_Closure.heaven_local_exact",
+      "kind": "source-vector"
+    },
+    {
+      "lean": "ScriptureLean.JudgmentClosure.named_examples_local",
+      "hol": "Judgment_Closure.named_examples_local",
+      "kind": "source-vector"
+    },
+    {
+      "lean": "ScriptureLean.JudgmentClosure.judgment_gloom_parallel",
+      "hol": "Judgment_Closure.judgment_gloom_parallel",
+      "kind": "source-vector"
+    },
+    {
+      "lean": "ScriptureLean.JudgmentClosure.human_gloom_parallel",
+      "hol": "Judgment_Closure.human_gloom_parallel",
+      "kind": "source-vector"
+    },
+    {
+      "lean": "ScriptureLean.JudgmentClosure.divine_nature_escape_and_relapse_parallel",
+      "hol": "Judgment_Closure.divine_nature_escape_and_relapse_parallel",
+      "kind": "source-vector"
+    },
+    {
+      "lean": "ScriptureLean.JudgmentClosure.no_heaven_term_in_judged_messenger_verses",
+      "hol": "Judgment_Closure.no_heaven_term_in_judged_messenger_verses",
+      "kind": "source-vector"
+    },
+    {
+      "lean": "ScriptureLean.JudgmentClosure.devil_not_named_in_judged_messenger_verses",
+      "hol": "Judgment_Closure.devil_not_named_in_judged_messenger_verses",
+      "kind": "source-vector"
+    },
+    {
+      "lean": "ScriptureLean.JudgmentClosure.no_explicit_korah_name_in_judgment_passages",
+      "hol": "Judgment_Closure.no_explicit_korah_name_in_judgment_passages",
+      "kind": "source-vector"
+    },
+    {
+      "lean": "ScriptureLean.JudgmentClosure.conditional_past_cases_apply",
+      "hol": "Judgment_Closure.conditional_past_cases_apply",
+      "kind": "conditional-logic"
+    },
+    {
+      "lean": "ScriptureLean.JudgmentClosure.disputed_illustration_not_required",
+      "hol": "Judgment_Closure.disputed_illustration_not_required",
+      "kind": "conditional-logic"
+    },
+    {
+      "lean": "ScriptureLean.JudgmentClosure.conclusion_does_not_affirm_antecedent",
+      "hol": "Judgment_Closure.conclusion_does_not_affirm_antecedent",
+      "kind": "conditional-logic"
+    },
+    {
+      "lean": "ScriptureLean.JudgmentClosure.quotation_not_whole_document",
+      "hol": "Judgment_Closure.quotation_not_whole_document",
+      "kind": "conditional-logic"
+    },
+    {
+      "lean": "ScriptureLean.JudgmentClosure.actual_false_accusation_excludes_claim",
+      "hol": "Judgment_Closure.actual_false_accusation_excludes_claim",
+      "kind": "conditional-logic"
+    },
+    {
+      "lean": "ScriptureLean.JudgmentClosure.truthful_report_and_no_reviling_compatible",
+      "hol": "Judgment_Closure.truthful_report_and_no_reviling_compatible",
+      "kind": "conditional-logic"
+    },
+    {
+      "lean": "ScriptureLean.JudgmentClosure.relapse_excludes_prior_irreversible_state",
+      "hol": "Judgment_Closure.relapse_excludes_prior_irreversible_state",
+      "kind": "conditional-logic"
+    },
+    {
+      "lean": "ScriptureLean.JudgmentClosure.judgment_formula_not_heavenly_only",
+      "hol": "Judgment_Closure.judgment_formula_not_heavenly_only",
+      "kind": "conditional-logic"
+    },
+    {
+      "lean": "ScriptureLean.JudgmentClosure.confined_group_cannot_be_unrestricted",
+      "hol": "Judgment_Closure.confined_group_cannot_be_unrestricted",
+      "kind": "conditional-logic"
+    },
+    {
+      "lean": "ScriptureLean.JudgmentClosure.christadelphian_historical_exclusion",
+      "hol": "Judgment_Closure.christadelphian_historical_exclusion",
+      "kind": "conditional-logic"
+    },
+    {
+      "lean": "ScriptureLean.JudgmentClosure.historical_human_route",
+      "hol": "Judgment_Closure.historical_human_route",
+      "kind": "conditional-logic"
+    },
+    {
+      "lean": "ScriptureLean.JudgmentClosure.rhetorical_route_for_heavenly_imagery",
+      "hol": "Judgment_Closure.rhetorical_route_for_heavenly_imagery",
+      "kind": "conditional-logic"
+    },
+    {
+      "lean": "ScriptureLean.JudgmentClosure.human_route_not_specific_identity",
+      "hol": "Judgment_Closure.human_route_not_specific_identity",
+      "kind": "conditional-logic"
+    },
+    {
+      "lean": "ScriptureLean.JudgmentClosure.integrated_original_heavenly_route",
+      "hol": "Judgment_Closure.integrated_original_heavenly_route",
+      "kind": "conditional-logic"
+    },
+    {
+      "lean": "ScriptureLean.JudgmentClosure.integrated_priest_control",
+      "hol": "Judgment_Closure.integrated_priest_control",
+      "kind": "conditional-logic"
+    }
+  ],
+  "direct_dependencies": {
+    "lean": [
+      "ScriptureLean.HeavenlyContinuity.from_creation_and_permanence",
+      "ScriptureLean.HeavenlyContinuity.historical_completion_excludes_both_actions",
+      "ScriptureLean.SanctuaryOrder.culpable_priest_messenger",
+      "ScriptureLean.SanctuaryOrder.messenger_title_not_universal_completion"
+    ],
+    "hol": [
+      "Heavenly_Continuity.from_creation_and_permanence",
+      "Heavenly_Continuity.historical_completion_excludes_both_actions",
+      "Sanctuary_Order.culpable_priest_messenger",
+      "Sanctuary_Order.messenger_title_not_universal_completion"
+    ]
+  }
+}
