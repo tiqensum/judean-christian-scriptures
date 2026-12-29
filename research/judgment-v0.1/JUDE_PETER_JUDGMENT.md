@@ -34,6 +34,8 @@ Pinned Nestle 1904 public-domain Greek with CC0 morphology. Eberhard Nestle edit
 | οὐρανός | G3772 | 2 Pet 1:18; 3:5,7,10,12,13; none in Jude |
 | εἰ | G1487 (conditional particle) | 2 Pet 2:4,20 |
 
+Independent whole-NT concordance controls confirm the three instances of ἀποφεύγω are the only three in the Greek NT (https://www.billmounce.com/greek-dictionary/apopheugo). The five NT occurrences of ζόφος include the four above and Hebrews 12:18, where the word describes Sinai gloom (https://www.blueletterbible.org/lexicon/g2217/mgnt/mgnt/). This independent context explicitly defeats a lexical definition of ζόφος as a uniquely supernatural prison. It is a concordance-level control, not an additional whole-NT corpus extraction in this release.
+
 No οὐρανός in the judged-messenger clauses is a scope observation, not a proof that their referents cannot be heavenly. No σατανᾶς in either book and διάβολος only in a different Jude narrative; no identity equation follows. A reference can exist without naming its referent. No inference of lexical exclusivity across all Scripture.
 
 ## 2. The internal paired witness
@@ -82,7 +84,7 @@ Read Steven Cox, The Angels that Sinned, https://www.christadelphia.org/pamphlet
 | 1 En 15:8–12 | Offspring's spirits become harmful earthly spirits | No equivalent origin statement in Jude or 2 Peter: do not import this demon etiology or identify the confined agents with the offspring's spirits. |
 | 1 En 21:3–10 | Bound celestial stars and prison of angels | Jude 13 uses wandering-star imagery for human offenders. Do not equate the seven stars in this episode numerically with the Watchers of ch6 merely because prison imagery overlaps. |
 
-There is direct literary contact with the Enoch tradition, particularly 1 En 10 and 15 against Jude 6–7, and the explicit close parallel at Jude 14–15/1 En 1:9. The rare Tartarus word in 2 Peter (G5020, NT hapax from prior study) is a cultural/judicial term; no cosmological model is forced by using it. Nestle 1904 reads σειροῖς (pits); variant σειραῖς (chains) is well known. Jude clearly has δεσμοῖς. Both agree on gloom and restraint for coming judgment.
+There is direct literary contact with the Enoch tradition, particularly 1 En 10 and 15 against Jude 6–7, and the explicit close parallel at Jude 14–15/1 En 1:9. The prophecy of coming with holy myriads also has canonical substrate in Deut 33:2 and Zech 14:5; compare Dan 7:10. Recognizing that substrate does not erase the distinctive close correspondence with 1 Enoch 1:9. The rare Tartarus word in 2 Peter (G5020, NT hapax from prior study) is a cultural/judicial term; no cosmological model is forced by using it. Nestle 1904 reads σειροῖς (pits); variant σειραῖς (chains) is well known. Jude clearly has δεσμοῖς. Both agree on gloom and restraint for coming judgment.
 
 ### What passes in Cox
 - The moral and polemical context is not speculative: 2 Pet 1:16 rejects mythical invention in relation to apostolic testimony; 2:3 fabricated words; Jude 4,8,10 human intruders, reviling. The content of all the fabricated stories is not named.
