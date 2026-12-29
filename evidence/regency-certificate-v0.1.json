@@ -1,0 +1,123 @@
+{
+  "id": "SCRIPTURE-DIVINE-REGENCY-009",
+  "sources": {
+    "Genesis": {
+      "file": "Corpus/GenesisFoundation/Genesis.oshb.xml",
+      "sha256": "0526e5c9a5fb4d907847645f954ed3d1268fa69decbd872056cedd2668d86449"
+    },
+    "Exodus": {
+      "file": "Corpus/ExodusFoundation/Exodus.oshb.xml",
+      "sha256": "04868367cdacb6ccdc61488e923e20f918172042e6437842a0621f63ac5b847f"
+    }
+  },
+  "ledger_sha256": "488c94a83e59ea9f204ac2e14563c1387dbaba2e8b388b8a9d1d147436ff4c30",
+  "verse_count": 2746,
+  "verse_key": "10000*book+100*chapter+verse (1 Genesis, 2 Exodus)",
+  "selected_lemma_ids": [
+    430,
+    1823,
+    1961,
+    3533,
+    4910,
+    5414,
+    6754,
+    7287
+  ],
+  "ledger_columns": [
+    "book",
+    "chapter",
+    "verse",
+    "selected numeric lemma IDs in order",
+    "adjacent H1961 + pronominal l + l/H430",
+    "adjacent H5414 + H430",
+    "H5414 morph HVqp1cs/Sp2ms followed by H430"
+  ],
+  "vectors": {
+    "genElohimHist": [
+      164,
+      23,
+      3
+    ],
+    "exoElohimHist": [
+      92,
+      15,
+      1,
+      1,
+      2
+    ],
+    "imageRows": [
+      [
+        10126,
+        1
+      ],
+      [
+        10127,
+        2
+      ],
+      [
+        10503,
+        1
+      ],
+      [
+        10906,
+        1
+      ]
+    ],
+    "likenessVerses": [
+      10126,
+      10501,
+      10503
+    ],
+    "radahVerses": [
+      10126,
+      10128
+    ],
+    "mashalVerses": [
+      10118,
+      10316,
+      10407,
+      12402,
+      13708,
+      14508,
+      14526
+    ],
+    "kabashVerses": [
+      10128
+    ],
+    "beForElohim": [
+      11707,
+      11708,
+      20416,
+      20607,
+      22945
+    ],
+    "giveElohim": [
+      12804,
+      13018,
+      13107,
+      20701
+    ],
+    "giveDirectSecondPerson": [
+      20701
+    ]
+  },
+  "quote_vectors": {
+    "psalmQuote": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "johnQuote": [
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "attribution": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (CC BY 4.0). WLC base."
+}
