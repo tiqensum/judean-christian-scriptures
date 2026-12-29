@@ -1,0 +1,45 @@
+name: Verify inheritance succession proof candidates
+on:
+  workflow_dispatch:
+  push:
+    branches: [agnostic]
+    paths:
+      - '.github/workflows/verify-inheritance-succession.yml'
+      - 'formal/InheritanceSuccession.lean'
+      - 'formal/Inheritance_Succession.thy'
+permissions:
+  contents: read
+jobs:
+  lean:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check standalone Lean 4.36.0 proof module
+        shell: bash
+        run: |
+          set -euo pipefail
+          sha256sum formal/InheritanceSuccession.lean
+          curl -fsSL --retry 2 https://github.com/leanprover/lean4/releases/download/v4.36.0/lean-4.36.0-linux.tar.zst -o "$RUNNER_TEMP/lean.tar.zst"
+          echo "2b7ab1ed8b92d2e6abfaf41344823b510064dbc9c0260cac73eb496ab2dea6eb  $RUNNER_TEMP/lean.tar.zst" | sha256sum -c -
+          tar --zstd -xf "$RUNNER_TEMP/lean.tar.zst" -C "$RUNNER_TEMP"
+          "$RUNNER_TEMP/lean-4.36.0-linux/bin/lean" --version
+          "$RUNNER_TEMP/lean-4.36.0-linux/bin/lean" -E hasSorry formal/InheritanceSuccession.lean
+  isabelle:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check standalone Isabelle2026 theory
+        shell: bash
+        run: |
+          set -euo pipefail
+          sha256sum formal/Inheritance_Succession.thy
+          mkdir -p "$RUNNER_TEMP/succession021"
+          cp formal/Inheritance_Succession.thy "$RUNNER_TEMP/succession021/"
+          printf 'session Succession021_Standalone = HOL +\n  theories Inheritance_Succession\n' > "$RUNNER_TEMP/succession021/ROOT"
+          docker pull makarius/isabelle:Isabelle2026
+          image="$(docker image inspect --format '{{index .RepoDigests 0}}' makarius/isabelle:Isabelle2026)"
+          printf '%s\n' "$image"
+          docker run --rm "$image" version
+          docker run --rm -v "$RUNNER_TEMP/succession021:/work:ro" "$image" build -v -o quick_and_dirty=false -D /work
