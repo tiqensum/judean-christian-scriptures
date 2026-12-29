@@ -110,3 +110,8 @@ and the checkpoint-030 overlay are unchanged; every release gate remains closed.
 python3 tools/inheritance_life_judgment.py
 python3 -m unittest discover -s tests -v
 ```
+
+Supplemental [death-exception controls](evidence/death-exception-control.json)
+preserve Enoch's reported transfer, creaturely breath and the death-warning
+temporal comparison. Run `python3 tools/death_exception_control.py`. This
+adds three comparison sets, not another kernel theorem or translation approval.

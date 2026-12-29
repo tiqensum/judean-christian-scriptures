@@ -260,3 +260,37 @@ equivalence among city, Canaan, world and consummation.
 Reproduction: `python tools/inheritance_life_judgment.py` and
 `python -m unittest discover -s tests -v`. See formal correspondence
 ledger for the 21 paired model obligations and their source-case mappings.
+
+## Supplemental controls: Enoch, creaturely breath, and time of the death warning
+
+The independently regenerated [supplemental ledger](../evidence/death-exception-control.json)
+adds three focused comparison sets (40 distinct references within this supplement,
+41 witness uses). The main 12-group ledger and its metrics are unchanged.
+
+- **Enoch:** Genesis 5:24 omits the surrounding death refrain; God took him.
+  Hebrews 11:5 expressly says Enoch was transferred so as not to see death.
+  Hebrews 9:27 gives the ordinary once-to-die pattern in the Christ-offering
+  analogy. Neither the ordinary pattern nor “all in Adam die” may be used
+  to erase the explicitly reported exception, and 1 Cor 15:51–52 expressly
+  distinguishes those who will not sleep and those changed. Distinguish
+  mortality as vulnerability, experiencing death, and final incorruptibility.
+  The scope of Hebrews 11:13’s “all these” after the patriarchal sojourn
+  discussion must be checked rather than assumed to override 11:5.
+  Enoch’s reported transfer does not specify destination, eternal bodily state,
+  or indefinite survival; Elijah and John 3:13 are deferred until exact source
+  rows are verified. No claim of universally experiencing death is imported.
+- **Human and animal life:** Ecclesiastes 3:19–21 explicitly compares humans
+  and beasts, one ruach and the common event of death/dust, then poses the
+  question concerning upward human/downward animal ruach. Ecclesiastes
+  12:7’s return of ruach to God is a different positive relation. Preserve
+  question and assertion; neither makes all creaturely properties identical.
+- **Temporal scope:** Genesis 2:4 and 5:1 provide creation-recapitulation
+  controls for be-yom, while 2:17 and 20:7 contain emphatic death wording.
+  Gen 3:19 and 5:5 locate dust return and actual death separately from the
+  warning. The emphatic warning and idiom do not establish a particular death
+  mechanism or a precise interval on their own. Retain “in the day” and its
+  alternate “when”, without inserting an unsupported spiritual death.
+
+The already verified living-change-without-raising lemma is relevant to the
+first control; no additional proof claims are made for these textual comparisons.
+Run `python tools/death_exception_control.py` to regenerate and check.

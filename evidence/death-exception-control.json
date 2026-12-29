@@ -1,0 +1,780 @@
+{
+  "scope": "Supplemental control; original 12-group priority ledger unchanged. Selected existing witnesses; missing Elijah/John 3:13 sources explicitly deferred. No new formal theorem claims.",
+  "groups": [
+    {
+      "id": "enoch_and_living_change",
+      "observations": "Genesis 5:24 lacks the surrounding death formula and says God took Enoch; Heb 11:5 explicitly describes transfer so as not to see death. Heb 9:27 gives the ordinary appointed-to-die-once pattern within an analogy to Christ’s once-offering; 1 Cor 15:51 says not all will sleep, all will be changed. Heb 11:13 follows Abraham, Sarah and the sojourn/coheir discussion; Heb 11:39 speaks of nonreceipt, not universal prior death.",
+      "bounded_assessment": "Mortality is vulnerability/condition, not a claim that every human must experience death before any divine transformation. Retain Enoch’s exception in the transfer report. Do not assert final incorruptibility, destination, or indefinite survival solely from Gen 5:24 or Heb 11:5. Distinguish all in Adam and all in Christ from the event and recipient scopes; the 1 Cor 15:51–52 living-change control prevents a universal prerequisite of prior death.",
+      "reopen": "The precise scope of Heb 11:13’s “all these” and duration of Enoch’s exception remain open; do not use Heb 9:27 to negate Heb 11:5. Elijah’s account and John 3:13 require source acquisition/verification; they are not inferred or added from memory.",
+      "witnesses": [
+        {
+          "reference": "Gen.5.5",
+          "source_path": "sources/oshb/Gen.xml",
+          "source_sha256": "0526e5c9a5fb4d907847645f954ed3d1268fa69decbd872056cedd2668d86449",
+          "edition": "WLC/OSHB",
+          "text": "וַיִּֽהְי֞וּ כָּל יְמֵ֤י אָדָם֙ אֲשֶׁר חַ֔י תְּשַׁ֤ע מֵאוֹת֙ שָׁנָ֔ה וּשְׁלֹשִׁ֖ים שָׁנָ֑ה וַיָּמֹֽת",
+          "token_ids": [
+            "01Eq3",
+            "014c8",
+            "01Npb",
+            "01ETF",
+            "01TmV",
+            "01tBT",
+            "01BBm",
+            "01qKL",
+            "01qip",
+            "01p4D",
+            "01G5R",
+            "01GXr"
+          ]
+        },
+        {
+          "reference": "Gen.5.21",
+          "source_path": "sources/oshb/Gen.xml",
+          "source_sha256": "0526e5c9a5fb4d907847645f954ed3d1268fa69decbd872056cedd2668d86449",
+          "edition": "WLC/OSHB",
+          "text": "וַֽיְחִ֣י חֲנ֔וֹךְ חָמֵ֥שׁ וְשִׁשִּׁ֖ים שָׁנָ֑ה וַיּ֖וֹלֶד אֶת מְתוּשָֽׁלַח",
+          "token_ids": [
+            "01tJ1",
+            "01wT4",
+            "014QP",
+            "01esN",
+            "01tos",
+            "01YNQ",
+            "01H41",
+            "01uyq"
+          ]
+        },
+        {
+          "reference": "Gen.5.22",
+          "source_path": "sources/oshb/Gen.xml",
+          "source_sha256": "0526e5c9a5fb4d907847645f954ed3d1268fa69decbd872056cedd2668d86449",
+          "edition": "WLC/OSHB",
+          "text": "וַיִּתְהַלֵּ֨ךְ חֲנ֜וֹךְ אֶת הָֽאֱלֹהִ֗ים אַֽחֲרֵי֙ הוֹלִיד֣וֹ אֶת מְתוּשֶׁ֔לַח שְׁלֹ֥שׁ מֵא֖וֹת שָׁנָ֑ה וַיּ֥וֹלֶד בָּנִ֖ים וּבָנֽוֹת",
+          "token_ids": [
+            "01i8S",
+            "016z9",
+            "015Py",
+            "01AHL",
+            "01xF2",
+            "01rbR",
+            "01deN",
+            "01m4c",
+            "01Lrp",
+            "01c4q",
+            "01xqq",
+            "01XdH",
+            "01NvG",
+            "01vnB"
+          ]
+        },
+        {
+          "reference": "Gen.5.23",
+          "source_path": "sources/oshb/Gen.xml",
+          "source_sha256": "0526e5c9a5fb4d907847645f954ed3d1268fa69decbd872056cedd2668d86449",
+          "edition": "WLC/OSHB",
+          "text": "וַיְהִ֖י כָּל יְמֵ֣י חֲנ֑וֹךְ חָמֵ֤שׁ וְשִׁשִּׁים֙ שָׁנָ֔ה וּשְׁלֹ֥שׁ מֵא֖וֹת שָׁנָֽה",
+          "token_ids": [
+            "01U2p",
+            "01SG8",
+            "01kbN",
+            "016mC",
+            "01jug",
+            "01Vkq",
+            "01kRy",
+            "014Jr",
+            "01AJD",
+            "01w7S"
+          ]
+        },
+        {
+          "reference": "Gen.5.24",
+          "source_path": "sources/oshb/Gen.xml",
+          "source_sha256": "0526e5c9a5fb4d907847645f954ed3d1268fa69decbd872056cedd2668d86449",
+          "edition": "WLC/OSHB",
+          "text": "וַיִּתְהַלֵּ֥ךְ חֲנ֖וֹךְ אֶת הָֽאֱלֹהִ֑ים וְאֵינֶ֕נּוּ כִּֽי לָקַ֥ח אֹת֖וֹ אֱלֹהִֽים",
+          "token_ids": [
+            "01bwc",
+            "01tSL",
+            "01HZZ",
+            "01Bo3",
+            "01Mos",
+            "01JJB",
+            "01yAj",
+            "01Gon",
+            "01Fu4"
+          ]
+        },
+        {
+          "reference": "Gen.5.27",
+          "source_path": "sources/oshb/Gen.xml",
+          "source_sha256": "0526e5c9a5fb4d907847645f954ed3d1268fa69decbd872056cedd2668d86449",
+          "edition": "WLC/OSHB",
+          "text": "וַיִּהְיוּ֙ כָּל יְמֵ֣י מְתוּשֶׁ֔לַח תֵּ֤שַׁע וְשִׁשִּׁים֙ שָׁנָ֔ה וּתְשַׁ֥ע מֵא֖וֹת שָׁנָ֑ה וַיָּמֹֽת",
+          "token_ids": [
+            "01J1i",
+            "01xua",
+            "017BX",
+            "01mim",
+            "01Hbd",
+            "01SSi",
+            "01iS2",
+            "01Ua3",
+            "01X8d",
+            "01ASF",
+            "01qNw"
+          ]
+        },
+        {
+          "reference": "Heb 11:5",
+          "source_path": "sources/genesis-closure/nestle1904-closure.tsv",
+          "source_sha256": "89ac84ed781e3789e8a9cb2298a1781b819a6fa39a79e7e830c2f193bc7de346",
+          "edition": "Nestle 1904 word-row projection",
+          "text": "Πίστει Ἐνὼχ μετετέθη τοῦ μὴ ἰδεῖν θάνατον, καὶ οὐχ ηὑρίσκετο διότι μετέθηκεν αὐτὸν ὁ Θεός. πρὸ γὰρ τῆς μεταθέσεως μεμαρτύρηται εὐαρεστηκέναι τῷ Θεῷ·",
+          "text_sha256": "e5041446508012fedc4413b10a01f78ac36e60b8f188b5b0ef88de727b9d040e"
+        },
+        {
+          "reference": "19.09.27",
+          "source_path": "sources/anthropology/greek-selected.txt",
+          "source_sha256": "1b97c7625e909537881ac536a2df1482a35db26beaf2660c184fb755766c9586",
+          "edition": "Nestle 1904 verse format",
+          "text": "καὶ καθ’ ὅσον ἀπόκειται τοῖς ἀνθρώποις ἅπαξ ἀποθανεῖν, μετὰ δὲ τοῦτο κρίσις,",
+          "text_sha256": "5ce0fc828480c2bcea45ccaa2abe0e89ad6238e8df3765a7541763f551acc83f"
+        },
+        {
+          "reference": "19.09.28",
+          "source_path": "sources/anthropology/greek-selected.txt",
+          "source_sha256": "1b97c7625e909537881ac536a2df1482a35db26beaf2660c184fb755766c9586",
+          "edition": "Nestle 1904 verse format",
+          "text": "οὕτως καὶ ὁ Χριστός, ἅπαξ προσενεχθεὶς εἰς τὸ πολλῶν ἀνενεγκεῖν ἁμαρτίας, ἐκ δευτέρου χωρὶς ἁμαρτίας ὀφθήσεται τοῖς αὐτὸν ἀπεκδεχομένοις εἰς σωτηρίαν.",
+          "text_sha256": "95bbb8d1c2c215be97397162eeb66958293a2fd171eff23ac787210f1d7af166"
+        },
+        {
+          "reference": "19.11.09",
+          "source_path": "sources/anthropology/greek-selected.txt",
+          "source_sha256": "1b97c7625e909537881ac536a2df1482a35db26beaf2660c184fb755766c9586",
+          "edition": "Nestle 1904 verse format",
+          "text": "Πίστει παρῴκησεν εἰς γῆν τῆς ἐπαγγελίας ὡς ἀλλοτρίαν, ἐν σκηναῖς κατοικήσας, μετὰ Ἰσαὰκ καὶ Ἰακὼβ τῶν συνκληρονόμων τῆς ἐπαγγελίας τῆς αὐτῆς·",
+          "text_sha256": "a70aaec918efa5fc7a3009b8663bf899730d57bf3b4959671700fc353d2ef308"
+        },
+        {
+          "reference": "19.11.13",
+          "source_path": "sources/anthropology/greek-selected.txt",
+          "source_sha256": "1b97c7625e909537881ac536a2df1482a35db26beaf2660c184fb755766c9586",
+          "edition": "Nestle 1904 verse format",
+          "text": "Κατὰ πίστιν ἀπέθανον οὗτοι πάντες, μὴ κομισάμενοι τὰς ἐπαγγελίας, ἀλλὰ πόρρωθεν αὐτὰς ἰδόντες καὶ ἀσπασάμενοι, καὶ ὁμολογήσαντες ὅτι ξένοι καὶ παρεπίδημοί εἰσιν ἐπὶ τῆς γῆς.",
+          "text_sha256": "2ed90b5c85a65bae07715463b1991fa51738f0e70a6aa5f42746f9986edaf6cb"
+        },
+        {
+          "reference": "19.11.39",
+          "source_path": "sources/anthropology/greek-selected.txt",
+          "source_sha256": "1b97c7625e909537881ac536a2df1482a35db26beaf2660c184fb755766c9586",
+          "edition": "Nestle 1904 verse format",
+          "text": "Καὶ οὗτοι πάντες μαρτυρηθέντες διὰ τῆς πίστεως οὐκ ἐκομίσαντο τὴν ἐπαγγελίαν,",
+          "text_sha256": "ba285d07f2e200d21ab9cba4ba1d6f37c80bf4ecf3069e60884efccb7d9d1a85"
+        },
+        {
+          "reference": "19.11.40",
+          "source_path": "sources/anthropology/greek-selected.txt",
+          "source_sha256": "1b97c7625e909537881ac536a2df1482a35db26beaf2660c184fb755766c9586",
+          "edition": "Nestle 1904 verse format",
+          "text": "τοῦ Θεοῦ περὶ ἡμῶν κρεῖττόν τι προβλεψαμένου, ἵνα μὴ χωρὶς ἡμῶν τελειωθῶσιν.",
+          "text_sha256": "76b9210420c598ef1152f956f1427db7b09aa1b411d15260e312cd9d7864b5f4"
+        },
+        {
+          "reference": "07.15.22",
+          "source_path": "sources/anthropology/greek-selected.txt",
+          "source_sha256": "1b97c7625e909537881ac536a2df1482a35db26beaf2660c184fb755766c9586",
+          "edition": "Nestle 1904 verse format",
+          "text": "ὥσπερ γὰρ ἐν τῷ Ἀδὰμ πάντες ἀποθνήσκουσιν, οὕτως καὶ ἐν τῷ Χριστῷ πάντες ζωοποιηθήσονται.",
+          "text_sha256": "038a41bca53b992c0c5f354213fa363db0f26612018d00747b7085bf83658289"
+        },
+        {
+          "reference": "07.15.23",
+          "source_path": "sources/anthropology/greek-selected.txt",
+          "source_sha256": "1b97c7625e909537881ac536a2df1482a35db26beaf2660c184fb755766c9586",
+          "edition": "Nestle 1904 verse format",
+          "text": "Ἕκαστος δὲ ἐν τῷ ἰδίῳ τάγματι· ἀπαρχὴ Χριστός, ἔπειτα οἱ τοῦ Χριστοῦ ἐν τῇ παρουσίᾳ αὐτοῦ,",
+          "text_sha256": "ef1cb4a614c71a7163fdd531b6912535257f87b8794f896a62c32fc126ddcdfc"
+        },
+        {
+          "reference": "07.15.51",
+          "source_path": "sources/anthropology/greek-selected.txt",
+          "source_sha256": "1b97c7625e909537881ac536a2df1482a35db26beaf2660c184fb755766c9586",
+          "edition": "Nestle 1904 verse format",
+          "text": "ἰδοὺ μυστήριον ὑμῖν λέγω· πάντες οὐ κοιμηθησόμεθα, πάντες δὲ ἀλλαγησόμεθα,",
+          "text_sha256": "cec8066eeb909cce8bbb7d292bcaafd282e7aa3a957a7026e978407c5f1bffc1"
+        },
+        {
+          "reference": "07.15.52",
+          "source_path": "sources/anthropology/greek-selected.txt",
+          "source_sha256": "1b97c7625e909537881ac536a2df1482a35db26beaf2660c184fb755766c9586",
+          "edition": "Nestle 1904 verse format",
+          "text": "ἐν ἀτόμῳ, ἐν ῥιπῇ ὀφθαλμοῦ, ἐν τῇ ἐσχάτῃ σάλπιγγι· σαλπίσει γάρ, καὶ οἱ νεκροὶ ἐγερθήσονται ἄφθαρτοι, καὶ ἡμεῖς ἀλλαγησόμεθα.",
+          "text_sha256": "68b88a80907e8ea03802382ee42cdeb61c99fc436417b74f9abfa2e49159c2be"
+        }
+      ]
+    },
+    {
+      "id": "creature_breath_and_death",
+      "observations": "Eccl 3:19 states humans/beasts have one event of death and one ruach; 3:20 all go to one place/dust; 3:21 raises the question of upward human ruach vs downward animal ruach. Eccl 12:7 later says dust returns to earth and ruach returns to God. Flood breath/nostril language includes all dry-land flesh as scoped.",
+      "bounded_assessment": "Shared creaturely life/death vocabulary constrains a uniquely human immortal component inference from the words themselves. Retain Eccl 3:21 as a question rather than flattening it into an assertion for either side; the divine return in 12:7 is a distinct positive relation.",
+      "reopen": "Question form, comparison domain, and meaning of upward/downward return need full linguistic review. No inference that all animal and human properties or postmortem states are identical.",
+      "witnesses": [
+        {
+          "reference": "Gen.2.7",
+          "source_path": "sources/oshb/Gen.xml",
+          "source_sha256": "0526e5c9a5fb4d907847645f954ed3d1268fa69decbd872056cedd2668d86449",
+          "edition": "WLC/OSHB",
+          "text": "וַיִּיצֶר֩ יְהוָ֨ה אֱלֹהִ֜ים אֶת הָֽאָדָ֗ם עָפָר֙ מִן הָ֣אֲדָמָ֔ה וַיִּפַּ֥ח בְּאַפָּ֖יו נִשְׁמַ֣ת חַיִּ֑ים וַֽיְהִ֥י הָֽאָדָ֖ם לְנֶ֥פֶשׁ חַיָּֽה",
+          "token_ids": [
+            "01MDX",
+            "01pPp",
+            "01ieN",
+            "01Csj",
+            "01rHn",
+            "01ViB",
+            "01CFo",
+            "015Ja",
+            "01UXS",
+            "01YQ8",
+            "01Abd",
+            "012UV",
+            "01ZtS",
+            "01gMU",
+            "01nWb",
+            "01GXk"
+          ]
+        },
+        {
+          "reference": "Gen.6.17",
+          "source_path": "sources/oshb/Gen.xml",
+          "source_sha256": "0526e5c9a5fb4d907847645f954ed3d1268fa69decbd872056cedd2668d86449",
+          "edition": "WLC/OSHB",
+          "text": "וַאֲנִ֗י הִנְנִי֩ מֵבִ֨יא אֶת הַמַּבּ֥וּל מַ֨יִם֙ עַל הָאָ֔רֶץ לְשַׁחֵ֣ת כָּל בָּשָׂ֗ר אֲשֶׁר בּוֹ֙ ר֣וּחַ חַיִּ֔ים מִתַּ֖חַת הַשָּׁמָ֑יִם כֹּ֥ל אֲשֶׁר בָּאָ֖רֶץ יִגְוָֽע",
+          "token_ids": [
+            "01T4t",
+            "01CXn",
+            "01eoV",
+            "01z2s",
+            "01eW4",
+            "01Kox",
+            "01RGB",
+            "01Upn",
+            "01dXz",
+            "01Bbn",
+            "011Zv",
+            "01TB4",
+            "01oG9",
+            "01prm",
+            "01rwi",
+            "01EAA",
+            "01LxY",
+            "01Frb",
+            "01HJn",
+            "01LuD",
+            "01XnL"
+          ]
+        },
+        {
+          "reference": "Gen.7.22",
+          "source_path": "sources/oshb/Gen.xml",
+          "source_sha256": "0526e5c9a5fb4d907847645f954ed3d1268fa69decbd872056cedd2668d86449",
+          "edition": "WLC/OSHB",
+          "text": "כֹּ֡ל אֲשֶׁר֩ נִשְׁמַת ר֨וּחַ חַיִּ֜ים בְּאַפָּ֗יו מִכֹּ֛ל אֲשֶׁ֥ר בֶּחָֽרָבָ֖ה מֵֽתוּ",
+          "token_ids": [
+            "01oAy",
+            "013Rx",
+            "01rH2",
+            "012rT",
+            "01jsw",
+            "01VR2",
+            "01MrQ",
+            "01Fu8",
+            "01QCB",
+            "01VcL"
+          ]
+        },
+        {
+          "reference": "Eccl.3.18",
+          "source_path": "sources/anthropology/hebrew-selected.xml",
+          "source_sha256": "7da4038dd7250b457d7a1eb8cfd724dd7d41ee31eec5934e4a4360ac76e5d6a2",
+          "edition": "WLC/OSHB selected",
+          "text": "אָמַ֤רְתִּֽי אֲנִי֙ בְּלִבִּ֔י עַל דִּבְרַת֙ בְּנֵ֣י הָאָדָ֔ם לְבָרָ֖ם הָאֱלֹהִ֑ים וְלִרְא֕וֹת שְׁהֶם בְּהֵמָ֥ה הֵ֖מָּה לָהֶֽם",
+          "token_ids": [
+            "21XQw",
+            "21Ssi",
+            "21UtQ",
+            "21MVx",
+            "214dp",
+            "21nsw",
+            "21KGj",
+            "218xz",
+            "21y1Z",
+            "21Uq9",
+            "21TiM",
+            "21NqW",
+            "21emv",
+            "213r3"
+          ]
+        },
+        {
+          "reference": "Eccl.3.19",
+          "source_path": "sources/anthropology/hebrew-selected.xml",
+          "source_sha256": "7da4038dd7250b457d7a1eb8cfd724dd7d41ee31eec5934e4a4360ac76e5d6a2",
+          "edition": "WLC/OSHB selected",
+          "text": "כִּי֩ מִקְרֶ֨ה בְֽנֵי הָאָדָ֜ם וּמִקְרֶ֣ה הַבְּהֵמָ֗ה וּמִקְרֶ֤ה אֶחָד֙ לָהֶ֔ם כְּמ֥וֹת זֶה֙ כֵּ֣ן מ֣וֹת זֶ֔ה וְר֥וּחַ אֶחָ֖ד לַכֹּ֑ל וּמוֹתַ֨ר הָאָדָ֤ם מִן הַבְּהֵמָה֙ אָ֔יִן כִּ֥י הַכֹּ֖ל הָֽבֶל",
+          "token_ids": [
+            "21sEP",
+            "21BYi",
+            "21K78",
+            "21LG5",
+            "21pvY",
+            "21B6g",
+            "21UDg",
+            "21Baw",
+            "21MZ9",
+            "21Svn",
+            "21x62",
+            "21dQK",
+            "21dDm",
+            "21XwG",
+            "21iPC",
+            "218E1",
+            "214vF",
+            "21y7z",
+            "21bvs",
+            "21Gxe",
+            "21Qjd",
+            "21t98",
+            "21YfW",
+            "21P1s",
+            "21a9X"
+          ]
+        },
+        {
+          "reference": "Eccl.3.20",
+          "source_path": "sources/anthropology/hebrew-selected.xml",
+          "source_sha256": "7da4038dd7250b457d7a1eb8cfd724dd7d41ee31eec5934e4a4360ac76e5d6a2",
+          "edition": "WLC/OSHB selected",
+          "text": "הַכֹּ֥ל הוֹלֵ֖ךְ אֶל מָק֣וֹם אֶחָ֑ד הַכֹּל֙ הָיָ֣ה מִן הֶֽעָפָ֔ר וְהַכֹּ֖ל שָׁ֥ב אֶל הֶעָפָֽר",
+          "token_ids": [
+            "21RUp",
+            "217Kw",
+            "21E6n",
+            "214YU",
+            "21yMS",
+            "21RZD",
+            "21T97",
+            "215L1",
+            "21nY7",
+            "21S83",
+            "21SDb",
+            "21DKS",
+            "21YKr"
+          ]
+        },
+        {
+          "reference": "Eccl.3.21",
+          "source_path": "sources/anthropology/hebrew-selected.xml",
+          "source_sha256": "7da4038dd7250b457d7a1eb8cfd724dd7d41ee31eec5934e4a4360ac76e5d6a2",
+          "edition": "WLC/OSHB selected",
+          "text": "מִ֣י יוֹדֵ֗עַ ר֚וּחַ בְּנֵ֣י הָאָדָ֔ם הָעֹלָ֥ה הִ֖יא לְמָ֑עְלָה וְר֨וּחַ֙ הַבְּהֵמָ֔ה הַיֹּרֶ֥דֶת הִ֖יא לְמַ֥טָּה לָאָֽרֶץ",
+          "token_ids": [
+            "21r66",
+            "21TW5",
+            "21KaN",
+            "21FsE",
+            "217Np",
+            "21965",
+            "21MeK",
+            "21Pw8",
+            "21Bxn",
+            "21Gne",
+            "21uXm",
+            "21Cmf",
+            "21K6T",
+            "21XFF"
+          ]
+        },
+        {
+          "reference": "Eccl.12.7",
+          "source_path": "sources/anthropology/hebrew-selected.xml",
+          "source_sha256": "7da4038dd7250b457d7a1eb8cfd724dd7d41ee31eec5934e4a4360ac76e5d6a2",
+          "edition": "WLC/OSHB selected",
+          "text": "וְיָשֹׁ֧ב הֶעָפָ֛ר עַל הָאָ֖רֶץ כְּשֶׁהָיָ֑ה וְהָר֣וּחַ תָּשׁ֔וּב אֶל הָאֱלֹהִ֖ים אֲשֶׁ֥ר נְתָנָֽהּ",
+          "token_ids": [
+            "21WbS",
+            "21JSM",
+            "21LLT",
+            "219QD",
+            "21Wuu",
+            "21Pyy",
+            "21pqj",
+            "212yD",
+            "21ydy",
+            "21Au7",
+            "21GwZ"
+          ]
+        },
+        {
+          "reference": "Ps.104.29",
+          "source_path": "sources/anthropology/hebrew-selected.xml",
+          "source_sha256": "7da4038dd7250b457d7a1eb8cfd724dd7d41ee31eec5934e4a4360ac76e5d6a2",
+          "edition": "WLC/OSHB selected",
+          "text": "תַּסְתִּ֥יר פָּנֶיךָ֮ יִֽבָּהֵ֫ל֥וּן תֹּסֵ֣ף ר֭וּחָם יִגְוָע֑וּן וְֽאֶל עֲפָרָ֥ם יְשׁוּבֽוּן",
+          "token_ids": [
+            "19q89",
+            "19T93",
+            "19TzH",
+            "197LU",
+            "19qPv",
+            "196vN",
+            "19eN9",
+            "199FH",
+            "19wtn"
+          ]
+        },
+        {
+          "reference": "Ps.104.30",
+          "source_path": "sources/anthropology/hebrew-selected.xml",
+          "source_sha256": "7da4038dd7250b457d7a1eb8cfd724dd7d41ee31eec5934e4a4360ac76e5d6a2",
+          "edition": "WLC/OSHB selected",
+          "text": "תְּשַׁלַּ֣ח ר֭וּחֲךָ יִבָּרֵא֑וּן וּ֝תְחַדֵּ֗שׁ פְּנֵ֣י אֲדָמָֽה",
+          "token_ids": [
+            "19UqK",
+            "19Vif",
+            "19tiY",
+            "19dC9",
+            "19yuT",
+            "199HE"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "death_warning_time_and_execution",
+      "observations": "The Hebrew be-yom expression in 2:4 and 5:1 functions in creation recapitulation; the emphatic mot tamut is warning in 2:17 and conditional threat in 20:7. Adam is eventually said to die in 5:5. Gen 3:19 specifies dust return and 3:22–24 bars tree access. Rom 5:12 links sin and death.",
+      "bounded_assessment": "Retain in-the-day expression and temporal alternate “when”, rather than insert immediate spiritual death. Separate warning, disobedience, exclusion from life tree, eventual biological death and execution of judgment. The idiom alone does not specify the mechanism or elapsed duration.",
+      "reopen": "Precise construction in 2:17 and narrative timing need independent review; comparison with 2:4/5:1 is a scope control, not proof that these times are identical in reference.",
+      "witnesses": [
+        {
+          "reference": "Gen.2.4",
+          "source_path": "sources/oshb/Gen.xml",
+          "source_sha256": "0526e5c9a5fb4d907847645f954ed3d1268fa69decbd872056cedd2668d86449",
+          "edition": "WLC/OSHB",
+          "text": "אֵ֣לֶּה תוֹלְד֧וֹת הַשָּׁמַ֛יִם וְהָאָ֖רֶץ בְּהִבָּֽרְאָ֑ם בְּי֗וֹם עֲשׂ֛וֹת יְהוָ֥ה אֱלֹהִ֖ים אֶ֥רֶץ וְשָׁמָֽיִם",
+          "token_ids": [
+            "01idA",
+            "01Z4D",
+            "01VMC",
+            "01K8W",
+            "016RX",
+            "01bYm",
+            "01M7H",
+            "01gcK",
+            "01p7s",
+            "01ZBR",
+            "01ACh"
+          ]
+        },
+        {
+          "reference": "Gen.2.17",
+          "source_path": "sources/oshb/Gen.xml",
+          "source_sha256": "0526e5c9a5fb4d907847645f954ed3d1268fa69decbd872056cedd2668d86449",
+          "edition": "WLC/OSHB",
+          "text": "וּמֵעֵ֗ץ הַדַּ֨עַת֙ ט֣וֹב וָרָ֔ע לֹ֥א תֹאכַ֖ל מִמֶּ֑נּוּ כִּ֗י בְּי֛וֹם אֲכָלְךָ֥ מִמֶּ֖נּוּ מ֥וֹת תָּמֽוּת",
+          "token_ids": [
+            "01AFs",
+            "01aJe",
+            "01g2t",
+            "018HV",
+            "01j8W",
+            "01h73",
+            "019Yh",
+            "01SkM",
+            "01yXK",
+            "01hDf",
+            "01PuA",
+            "01myi",
+            "01YLn"
+          ]
+        },
+        {
+          "reference": "Gen.3.3",
+          "source_path": "sources/oshb/Gen.xml",
+          "source_sha256": "0526e5c9a5fb4d907847645f954ed3d1268fa69decbd872056cedd2668d86449",
+          "edition": "WLC/OSHB",
+          "text": "וּמִפְּרִ֣י הָעֵץ֮ אֲשֶׁ֣ר בְּתוֹךְ הַגָּן֒ אָמַ֣ר אֱלֹהִ֗ים לֹ֤א תֹֽאכְלוּ֙ מִמֶּ֔נּוּ וְלֹ֥א תִגְּע֖וּ בּ֑וֹ פֶּן תְּמֻתֽוּן",
+          "token_ids": [
+            "018xz",
+            "01y1Z",
+            "01Uq9",
+            "01TiM",
+            "01NqW",
+            "01emv",
+            "013r3",
+            "01sEP",
+            "01BYi",
+            "01K78",
+            "01LG5",
+            "01pvY",
+            "01B6g",
+            "01UDg",
+            "01Baw"
+          ]
+        },
+        {
+          "reference": "Gen.3.4",
+          "source_path": "sources/oshb/Gen.xml",
+          "source_sha256": "0526e5c9a5fb4d907847645f954ed3d1268fa69decbd872056cedd2668d86449",
+          "edition": "WLC/OSHB",
+          "text": "וַיֹּ֥אמֶר הַנָּחָ֖שׁ אֶל הָֽאִשָּׁ֑ה לֹֽא מ֖וֹת תְּמֻתֽוּן",
+          "token_ids": [
+            "01MZ9",
+            "01Svn",
+            "01x62",
+            "01dQK",
+            "01dDm",
+            "01XwG",
+            "01iPC"
+          ]
+        },
+        {
+          "reference": "Gen.3.19",
+          "source_path": "sources/oshb/Gen.xml",
+          "source_sha256": "0526e5c9a5fb4d907847645f954ed3d1268fa69decbd872056cedd2668d86449",
+          "edition": "WLC/OSHB",
+          "text": "בְּזֵעַ֤ת אַפֶּ֨יךָ֙ תֹּ֣אכַל לֶ֔חֶם עַ֤ד שֽׁוּבְךָ֙ אֶל הָ֣אֲדָמָ֔ה כִּ֥י מִמֶּ֖נָּה לֻקָּ֑חְתָּ כִּֽי עָפָ֣ר אַ֔תָּה וְאֶל עָפָ֖ר תָּשֽׁוּב",
+          "token_ids": [
+            "01TD8",
+            "016R1",
+            "01c7o",
+            "012Ss",
+            "01JyU",
+            "01uF7",
+            "01fbk",
+            "01RxS",
+            "01PTT",
+            "011bY",
+            "01GMz",
+            "01uCN",
+            "01Wmn",
+            "01Lri",
+            "01ymB",
+            "01fac",
+            "01X2q"
+          ]
+        },
+        {
+          "reference": "Gen.3.22",
+          "source_path": "sources/oshb/Gen.xml",
+          "source_sha256": "0526e5c9a5fb4d907847645f954ed3d1268fa69decbd872056cedd2668d86449",
+          "edition": "WLC/OSHB",
+          "text": "וַיֹּ֣אמֶר יְהוָ֣ה אֱלֹהִ֗ים הֵ֤ן הָֽאָדָם֙ הָיָה֙ כְּאַחַ֣ד מִמֶּ֔נּוּ לָדַ֖עַת ט֣וֹב וָרָ֑ע וְעַתָּ֣ה פֶּן יִשְׁלַ֣ח יָד֗וֹ וְלָקַח֙ גַּ֚ם מֵעֵ֣ץ הַֽחַיִּ֔ים וְאָכַ֖ל וָחַ֥י לְעֹלָֽם",
+          "token_ids": [
+            "01sFr",
+            "01Q98",
+            "01e6Q",
+            "01Zzk",
+            "01Ynf",
+            "015pP",
+            "01Xxj",
+            "01eNB",
+            "01r8g",
+            "01sJk",
+            "01wBJ",
+            "01tvR",
+            "01Uoi",
+            "01H29",
+            "01m2e",
+            "01WQ1",
+            "017uv",
+            "01Z1J",
+            "01KZa",
+            "012u6",
+            "01CGY",
+            "01cy3"
+          ]
+        },
+        {
+          "reference": "Gen.3.24",
+          "source_path": "sources/oshb/Gen.xml",
+          "source_sha256": "0526e5c9a5fb4d907847645f954ed3d1268fa69decbd872056cedd2668d86449",
+          "edition": "WLC/OSHB",
+          "text": "וַיְגָ֖רֶשׁ אֶת הָֽאָדָ֑ם וַיַּשְׁכֵּן֩ מִקֶּ֨דֶם לְגַן עֵ֜דֶן אֶת הַכְּרֻבִ֗ים וְאֵ֨ת לַ֤הַט הַחֶ֨רֶב֙ הַמִּתְהַפֶּ֔כֶת לִשְׁמֹ֕ר אֶת דֶּ֖רֶךְ עֵ֥ץ הַֽחַיִּֽים",
+          "token_ids": [
+            "01rnW",
+            "01to2",
+            "01XrY",
+            "014De",
+            "01dPn",
+            "01Qve",
+            "013dz",
+            "01vcq",
+            "014Ed",
+            "01kfR",
+            "01FUa",
+            "01RZP",
+            "01qLo",
+            "01UwQ",
+            "01EG9",
+            "01fSj",
+            "01LGP",
+            "01oYa"
+          ]
+        },
+        {
+          "reference": "Gen.5.1",
+          "source_path": "sources/oshb/Gen.xml",
+          "source_sha256": "0526e5c9a5fb4d907847645f954ed3d1268fa69decbd872056cedd2668d86449",
+          "edition": "WLC/OSHB",
+          "text": "זֶ֣ה סֵ֔פֶר תּוֹלְדֹ֖ת אָדָ֑ם בְּי֗וֹם בְּרֹ֤א אֱלֹהִים֙ אָדָ֔ם בִּדְמ֥וּת אֱלֹהִ֖ים עָשָׂ֥ה אֹתֽוֹ",
+          "token_ids": [
+            "015Xt",
+            "018jj",
+            "013v4",
+            "01hFh",
+            "013it",
+            "01pf7",
+            "01Dne",
+            "01fqZ",
+            "017ev",
+            "01eWV",
+            "01DUZ",
+            "01abv"
+          ]
+        },
+        {
+          "reference": "Gen.5.2",
+          "source_path": "sources/oshb/Gen.xml",
+          "source_sha256": "0526e5c9a5fb4d907847645f954ed3d1268fa69decbd872056cedd2668d86449",
+          "edition": "WLC/OSHB",
+          "text": "זָכָ֥ר וּנְקֵבָ֖ה בְּרָאָ֑ם וַיְבָ֣רֶךְ אֹתָ֗ם וַיִּקְרָ֤א אֶת שְׁמָם֙ אָדָ֔ם בְּי֖וֹם הִבָּֽרְאָֽם",
+          "token_ids": [
+            "019XH",
+            "01tui",
+            "015mW",
+            "019p4",
+            "011AP",
+            "01Dh6",
+            "01q22",
+            "01Z1p",
+            "014mF",
+            "01PJU",
+            "01eKG"
+          ]
+        },
+        {
+          "reference": "Gen.5.5",
+          "source_path": "sources/oshb/Gen.xml",
+          "source_sha256": "0526e5c9a5fb4d907847645f954ed3d1268fa69decbd872056cedd2668d86449",
+          "edition": "WLC/OSHB",
+          "text": "וַיִּֽהְי֞וּ כָּל יְמֵ֤י אָדָם֙ אֲשֶׁר חַ֔י תְּשַׁ֤ע מֵאוֹת֙ שָׁנָ֔ה וּשְׁלֹשִׁ֖ים שָׁנָ֑ה וַיָּמֹֽת",
+          "token_ids": [
+            "01Eq3",
+            "014c8",
+            "01Npb",
+            "01ETF",
+            "01TmV",
+            "01tBT",
+            "01BBm",
+            "01qKL",
+            "01qip",
+            "01p4D",
+            "01G5R",
+            "01GXr"
+          ]
+        },
+        {
+          "reference": "Gen.20.3",
+          "source_path": "sources/oshb/Gen.xml",
+          "source_sha256": "0526e5c9a5fb4d907847645f954ed3d1268fa69decbd872056cedd2668d86449",
+          "edition": "WLC/OSHB",
+          "text": "וַיָּבֹ֧א אֱלֹהִ֛ים אֶל אֲבִימֶ֖לֶךְ בַּחֲל֣וֹם הַלָּ֑יְלָה וַיֹּ֣אמֶר ל֗וֹ הִנְּךָ֥ מֵת֙ עַל הָאִשָּׁ֣ה אֲשֶׁר לָקַ֔חְתָּ וְהִ֖וא בְּעֻ֥לַת בָּֽעַל",
+          "token_ids": [
+            "01G6H",
+            "01e1Q",
+            "01wM8",
+            "01xaJ",
+            "01M8s",
+            "01TuB",
+            "01h4J",
+            "01MMi",
+            "01g3H",
+            "01fBm",
+            "01uR2",
+            "01Z42",
+            "01feu",
+            "01SCB",
+            "012V8",
+            "01QjH",
+            "016H5"
+          ]
+        },
+        {
+          "reference": "Gen.20.7",
+          "source_path": "sources/oshb/Gen.xml",
+          "source_sha256": "0526e5c9a5fb4d907847645f954ed3d1268fa69decbd872056cedd2668d86449",
+          "edition": "WLC/OSHB",
+          "text": "וְעַתָּ֗ה הָשֵׁ֤ב אֵֽשֶׁת הָאִישׁ֙ כִּֽי נָבִ֣יא ה֔וּא וְיִתְפַּלֵּ֥ל בַּֽעַדְךָ֖ וֶֽחְיֵ֑ה וְאִם אֵֽינְךָ֣ מֵשִׁ֗יב דַּ֚ע כִּי מ֣וֹת תָּמ֔וּת אַתָּ֖ה וְכָל אֲשֶׁר לָֽךְ",
+          "token_ids": [
+            "01diL",
+            "01MzP",
+            "01soR",
+            "01oJs",
+            "01P7Z",
+            "01UMk",
+            "01yqU",
+            "01zhi",
+            "01HwR",
+            "01vo1",
+            "01jQT",
+            "01hL8",
+            "01PSr",
+            "01A7A",
+            "01Yn7",
+            "01LGS",
+            "017gX",
+            "01uwj",
+            "01jLM",
+            "01kdj",
+            "01adQ"
+          ]
+        },
+        {
+          "reference": "Gen.26.11",
+          "source_path": "sources/oshb/Gen.xml",
+          "source_sha256": "0526e5c9a5fb4d907847645f954ed3d1268fa69decbd872056cedd2668d86449",
+          "edition": "WLC/OSHB",
+          "text": "וַיְצַ֣ו אֲבִימֶ֔לֶךְ אֶת כָּל הָעָ֖ם לֵאמֹ֑ר הַנֹּגֵ֜עַ בָּאִ֥ישׁ הַזֶּ֛ה וּבְאִשְׁתּ֖וֹ מ֥וֹת יוּמָֽת",
+          "token_ids": [
+            "01jth",
+            "01Rbd",
+            "01XCe",
+            "0197G",
+            "015qf",
+            "01UBZ",
+            "019h4",
+            "01axx",
+            "01jdG",
+            "01J4J",
+            "01PWn",
+            "01HsD"
+          ]
+        },
+        {
+          "reference": "06.05.12",
+          "source_path": "sources/anthropology/greek-selected.txt",
+          "source_sha256": "1b97c7625e909537881ac536a2df1482a35db26beaf2660c184fb755766c9586",
+          "edition": "Nestle 1904 verse format",
+          "text": "Διὰ τοῦτο ὥσπερ δι’ ἑνὸς ἀνθρώπου ἡ ἁμαρτία εἰς τὸν κόσμον εἰσῆλθεν, καὶ διὰ τῆς ἁμαρτίας ὁ θάνατος, καὶ οὕτως εἰς πάντας ἀνθρώπους ὁ θάνατος διῆλθεν, ἐφ’ ᾧ πάντες ἥμαρτον·",
+          "text_sha256": "094c771b41d85a603124a5def2382fd38b62ed5e91443f197eca8535cd1a3b0a"
+        }
+      ]
+    }
+  ],
+  "distinct_references": 40,
+  "witness_uses": 41,
+  "release": "BLOCKED"
+}
