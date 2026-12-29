@@ -1,0 +1,198 @@
+{
+  "id": "SCRIPTURE-PEOPLE-SPINE-011",
+  "parent": "SCRIPTURE-JUDGMENT-SPINE-010",
+  "parent_sha256": "a7607f6df4d820c11747f884ff68c950dccc1311e2caf412fb74f6598dedbbf6",
+  "policy": "Dependencies are research integration prerequisites, not asserted entailment. Text, reception and conditional bridge lanes preserved.",
+  "nodes": [
+    {
+      "id": "U01",
+      "name": "God-to-Abraham-and-seed covenant promise",
+      "lane": "text",
+      "dependencies": [
+        "P01",
+        "P02"
+      ],
+      "anchors": [
+        "Gen 17:7–8",
+        "Exod 6:6–8"
+      ]
+    },
+    {
+      "id": "U02",
+      "name": "Covenant people and priestly vocation",
+      "lane": "text",
+      "dependencies": [
+        "U01",
+        "P03",
+        "S03"
+      ],
+      "anchors": [
+        "Exod 19:5–6;24:8",
+        "Lev 26:11–12"
+      ]
+    },
+    {
+      "id": "U03",
+      "name": "New-covenant renewal of God/people relation and heart",
+      "lane": "text",
+      "dependencies": [
+        "U02",
+        "P06",
+        "S08"
+      ],
+      "anchors": [
+        "Deut 30:1–6",
+        "Jer 31:31–34;32:37–41",
+        "Ezek 36:24–28"
+      ]
+    },
+    {
+      "id": "U04",
+      "name": "Davidic kingship, everlasting covenant and dwelling converge",
+      "lane": "text",
+      "dependencies": [
+        "U03",
+        "P05",
+        "P08",
+        "V06"
+      ],
+      "anchors": [
+        "Jer 33:14–26",
+        "Ezek 37:21–28"
+      ]
+    },
+    {
+      "id": "U05",
+      "name": "Abrahamic faith and seed inclusive of nations",
+      "lane": "reception",
+      "dependencies": [
+        "U01",
+        "P04",
+        "C01",
+        "C04"
+      ],
+      "anchors": [
+        "Rom 4:11–17",
+        "Gal 3:6–9,16–17,26–29"
+      ]
+    },
+    {
+      "id": "U06",
+      "name": "One body, joint inheritance and household dwelling",
+      "lane": "reception",
+      "dependencies": [
+        "U02",
+        "U03",
+        "U05",
+        "C02"
+      ],
+      "anchors": [
+        "Eph 2:11–22;3:6"
+      ]
+    },
+    {
+      "id": "U07",
+      "name": "Hosea restored people received in prophetic promise",
+      "lane": "reception",
+      "dependencies": [
+        "U03",
+        "U05",
+        "U06"
+      ],
+      "anchors": [
+        "Hos 1:9;2:1,25 (Hebrew)",
+        "Rom 9:24–26",
+        "1 Pet 2:10"
+      ]
+    },
+    {
+      "id": "U08",
+      "name": "Natural and wild branches, same root, conditional restoration",
+      "lane": "text/bridge",
+      "dependencies": [
+        "U05",
+        "U07",
+        "P06"
+      ],
+      "anchors": [
+        "Rom 11:1–5,17–24,25–29"
+      ]
+    },
+    {
+      "id": "U09",
+      "name": "First covenant obsolete, Abrahamic promise remains",
+      "lane": "text/bridge",
+      "dependencies": [
+        "U03",
+        "U05",
+        "P04"
+      ],
+      "anchors": [
+        "Gal 3:17",
+        "Heb 8:6–13"
+      ]
+    },
+    {
+      "id": "U10",
+      "name": "Death of mediator spans prior transgressions and eternal inheritance",
+      "lane": "reception",
+      "dependencies": [
+        "U06",
+        "U09",
+        "C02",
+        "R01"
+      ],
+      "anchors": [
+        "Heb 9:15,18–22;10:15–18"
+      ]
+    },
+    {
+      "id": "U11",
+      "name": "Shared inheritance composes with resurrection from both origins",
+      "lane": "bridge",
+      "dependencies": [
+        "U06",
+        "U08",
+        "U10",
+        "R02",
+        "R03"
+      ],
+      "anchors": [
+        "Gal 3:29",
+        "1 Cor 15:20–23",
+        "Heb 9:15;11:39–40"
+      ]
+    },
+    {
+      "id": "U12",
+      "name": "Royal priesthood and holy people as renewed vocation",
+      "lane": "reception",
+      "dependencies": [
+        "U02",
+        "U06",
+        "U07",
+        "S03"
+      ],
+      "anchors": [
+        "Exod 19:5–6",
+        "1 Pet 2:9–10",
+        "2 Cor 6:16–18"
+      ]
+    },
+    {
+      "id": "U13",
+      "name": "One city, tribes, apostles, nations and final dwelling",
+      "lane": "reception",
+      "dependencies": [
+        "U04",
+        "U06",
+        "U11",
+        "U12",
+        "K03"
+      ],
+      "anchors": [
+        "Rev 21:3,12,14,24,27;22:3–5"
+      ]
+    }
+  ]
+}
