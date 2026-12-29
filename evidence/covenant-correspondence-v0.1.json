@@ -1,0 +1,81 @@
+{
+  "id": "SCRIPTURE-COVENANT-CORRESPONDENCE-008",
+  "lean_sha256": "9ae9358926e8d51bb1fb6f832f9a70f07b5896c208e868f015db43291b8146f8",
+  "hol_sha256": "e9c419cd12e9b9afb03c3fc69b1d16fb042f9c4d207d6a975cf04f9c8a979ccd",
+  "matched": [
+    {
+      "lean": "ScriptureLean.CovenantChoice.see_good_twelve",
+      "hol": "Covenant_Choice.see_good_twelve"
+    },
+    {
+      "lean": "ScriptureLean.CovenantChoice.god_sees_good_seven_genesis_one",
+      "hol": "Covenant_Choice.god_sees_good_seven_genesis_one"
+    },
+    {
+      "lean": "ScriptureLean.CovenantChoice.see_good_take_exact",
+      "hol": "Covenant_Choice.see_good_take_exact"
+    },
+    {
+      "lean": "ScriptureLean.CovenantChoice.choose_only_two",
+      "hol": "Covenant_Choice.choose_only_two"
+    },
+    {
+      "lean": "ScriptureLean.CovenantChoice.choice_and_taking_overlap",
+      "hol": "Covenant_Choice.choice_and_taking_overlap"
+    },
+    {
+      "lean": "ScriptureLean.CovenantChoice.birth_pair_preflood_nine",
+      "hol": "Covenant_Choice.birth_pair_preflood_nine"
+    },
+    {
+      "lean": "ScriptureLean.CovenantChoice.birth_pair_postflood_eight",
+      "hol": "Covenant_Choice.birth_pair_postflood_eight"
+    },
+    {
+      "lean": "ScriptureLean.CovenantChoice.see_evil_four",
+      "hol": "Covenant_Choice.see_evil_four"
+    },
+    {
+      "lean": "ScriptureLean.CovenantChoice.father_does_not_determine_moral_relation",
+      "hol": "Covenant_Choice.father_does_not_determine_moral_relation"
+    },
+    {
+      "lean": "ScriptureLean.CovenantChoice.human_daughters_include_seth_line",
+      "hol": "Covenant_Choice.human_daughters_include_seth_line"
+    },
+    {
+      "lean": "ScriptureLean.CovenantChoice.cain_only_requires_narrowing",
+      "hol": "Covenant_Choice.cain_only_requires_narrowing"
+    },
+    {
+      "lean": "ScriptureLean.CovenantChoice.kinship_title_not_species",
+      "hol": "Covenant_Choice.kinship_title_not_species"
+    },
+    {
+      "lean": "ScriptureLean.CovenantChoice.role_and_household_failures_can_share_covenant",
+      "hol": "Covenant_Choice.role_and_household_failures_can_share_covenant"
+    },
+    {
+      "lean": "ScriptureLean.CovenantChoice.covenant_membership_not_ethnicity",
+      "hol": "Covenant_Choice.covenant_membership_not_ethnicity"
+    },
+    {
+      "lean": "ScriptureLean.CovenantChoice.relational_holiness_not_automatic_belief",
+      "hol": "Covenant_Choice.relational_holiness_not_automatic_belief"
+    },
+    {
+      "lean": "ScriptureLean.CovenantChoice.counsel_can_link_both_failures",
+      "hol": "Covenant_Choice.counsel_can_link_both_failures"
+    },
+    {
+      "lean": "ScriptureLean.CovenantChoice.kept_for_judgment_not_species",
+      "hol": "Covenant_Choice.kept_for_judgment_not_species"
+    },
+    {
+      "lean": "ScriptureLean.CovenantChoice.common_covenant_failure_not_necessary_identity",
+      "hol": "Covenant_Choice.common_covenant_failure_not_necessary_identity"
+    }
+  ],
+  "certificate_sha256": "aad4b11f477c5480982be26f98a8ef77a4ac6d4a7cd4bfde87e37fe9149542b9",
+  "scope": "Eight source projection facts and ten conditional logical relations. The named pairs are not a proof of total semantic equivalence."
+}
