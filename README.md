@@ -91,3 +91,22 @@ python3 -m unittest discover -s tests -v
 Lean and Isabelle source models describe scoped interpretation constraints,
 not proof of biblical ontology or the source interpretation. Current
 release remains blocked for independent review and textual variants.
+
+## Checkpoint 031 — death, resurrection, judgment and personal inheritance
+
+The [integrated priority report](docs/INHERITANCE_LIFE_JUDGMENT.md) and
+[source-bound evidence ledger](evidence/inheritance-life-judgment.json)
+reconcile 154 distinct retained Scripture references (201 witness uses,
+44 diagnostic source phrases) across 12 questions. The paired formal
+kernels test 21 scoped relationships, including a four-premise minimal
+dependency for resurrection when a deceased person must receive an outstanding
+embodied promise. All 16 bridge sets and 32 trial states are tested; no
+intermediate-state ontology is inferred from this entailment. Historical
+national fulfillment, personal promise, verdict, raising, bodily change,
+final deathlessness, and receipt remain distinct. Prior Genesis drafts
+and the checkpoint-030 overlay are unchanged; every release gate remains closed.
+
+```sh
+python3 tools/inheritance_life_judgment.py
+python3 -m unittest discover -s tests -v
+```

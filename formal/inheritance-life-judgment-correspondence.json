@@ -1,0 +1,110 @@
+{
+  "scope": "Independent scoped proof pairs. Source premises and competing readings recorded separately. Finite enumeration confirms entailment, not theology or source truth.",
+  "pairs": [
+    {
+      "lean": "ScriptureLean.InheritanceLifeJudgment.exact_bridge_count",
+      "isabelle": "Inheritance_Life_Judgment.exact_bridge_count",
+      "source_case": "abraham_personal_and_collective_receipt"
+    },
+    {
+      "lean": "ScriptureLean.InheritanceLifeJudgment.exact_trial_count",
+      "isabelle": "Inheritance_Life_Judgment.exact_trial_count",
+      "source_case": "abraham_personal_and_collective_receipt"
+    },
+    {
+      "lean": "ScriptureLean.InheritanceLifeJudgment.all_bridge_sets_consistent",
+      "isabelle": "Inheritance_Life_Judgment.all_bridge_sets_consistent",
+      "source_case": "abraham_personal_and_collective_receipt"
+    },
+    {
+      "lean": "ScriptureLean.InheritanceLifeJudgment.exact_minimal_dependency",
+      "isabelle": "Inheritance_Life_Judgment.exact_minimal_dependency",
+      "source_case": "abraham_personal_and_collective_receipt"
+    },
+    {
+      "lean": "ScriptureLean.InheritanceLifeJudgment.no_personal_due_countermodel",
+      "isabelle": "Inheritance_Life_Judgment.no_personal_due_countermodel",
+      "source_case": "abraham_personal_and_collective_receipt"
+    },
+    {
+      "lean": "ScriptureLean.InheritanceLifeJudgment.no_future_fulfillment_countermodel",
+      "isabelle": "Inheritance_Life_Judgment.no_future_fulfillment_countermodel",
+      "source_case": "abraham_personal_and_collective_receipt"
+    },
+    {
+      "lean": "ScriptureLean.InheritanceLifeJudgment.nonembodied_receipt_countermodel",
+      "isabelle": "Inheritance_Life_Judgment.nonembodied_receipt_countermodel",
+      "source_case": "abraham_personal_and_collective_receipt"
+    },
+    {
+      "lean": "ScriptureLean.InheritanceLifeJudgment.no_revival_bridge_countermodel",
+      "isabelle": "Inheritance_Life_Judgment.no_revival_bridge_countermodel",
+      "source_case": "abraham_personal_and_collective_receipt"
+    },
+    {
+      "lean": "ScriptureLean.InheritanceLifeJudgment.collective_receipt_not_personal",
+      "isabelle": "Inheritance_Life_Judgment.collective_receipt_not_personal",
+      "source_case": "abraham_personal_and_collective_receipt"
+    },
+    {
+      "lean": "ScriptureLean.InheritanceLifeJudgment.both_interval_models_under_full_bridges",
+      "isabelle": "Inheritance_Life_Judgment.both_interval_models_under_full_bridges",
+      "source_case": "ordinary_death_and_adverse_witnesses"
+    },
+    {
+      "lean": "ScriptureLean.InheritanceLifeJudgment.personal_embodied_receipt_after_death_requires_raising",
+      "isabelle": "Inheritance_Life_Judgment.personal_embodied_receipt_after_death_requires_raising",
+      "source_case": "abraham_personal_and_collective_receipt"
+    },
+    {
+      "lean": "ScriptureLean.InheritanceLifeJudgment.present_heirship_not_completed_delivery",
+      "isabelle": "Inheritance_Life_Judgment.present_heirship_not_completed_delivery",
+      "source_case": "christ_and_heirship"
+    },
+    {
+      "lean": "ScriptureLean.InheritanceLifeJudgment.raising_not_one_verdict",
+      "isabelle": "Inheritance_Life_Judgment.raising_not_one_verdict",
+      "source_case": "judgment_scope"
+    },
+    {
+      "lean": "ScriptureLean.InheritanceLifeJudgment.living_change_without_raising",
+      "isabelle": "Inheritance_Life_Judgment.living_change_without_raising",
+      "source_case": "raising_judgment_transformation_order"
+    },
+    {
+      "lean": "ScriptureLean.InheritanceLifeJudgment.same_event_mortal_raising_incompatible",
+      "isabelle": "Inheritance_Life_Judgment.same_event_mortal_raising_incompatible",
+      "source_case": "raising_judgment_transformation_order"
+    },
+    {
+      "lean": "ScriptureLean.InheritanceLifeJudgment.distinct_event_staged_candidate",
+      "isabelle": "Inheritance_Life_Judgment.distinct_event_staged_candidate",
+      "source_case": "raising_judgment_transformation_order"
+    },
+    {
+      "lean": "ScriptureLean.InheritanceLifeJudgment.universal_tomb_domain_requires_coverage",
+      "isabelle": "Inheritance_Life_Judgment.universal_tomb_domain_requires_coverage",
+      "source_case": "judgment_scope"
+    },
+    {
+      "lean": "ScriptureLean.InheritanceLifeJudgment.restricted_domain_countermodel",
+      "isabelle": "Inheritance_Life_Judgment.restricted_domain_countermodel",
+      "source_case": "judgment_scope"
+    },
+    {
+      "lean": "ScriptureLean.InheritanceLifeJudgment.duration_of_outcome_not_process",
+      "isabelle": "Inheritance_Life_Judgment.duration_of_outcome_not_process",
+      "source_case": "final_judgment_duration_and_subject"
+    },
+    {
+      "lean": "ScriptureLean.InheritanceLifeJudgment.named_subject_ascription_not_universal",
+      "isabelle": "Inheritance_Life_Judgment.named_subject_ascription_not_universal",
+      "source_case": "final_judgment_duration_and_subject"
+    },
+    {
+      "lean": "ScriptureLean.InheritanceLifeJudgment.ordered_events_distinct",
+      "isabelle": "Inheritance_Life_Judgment.ordered_events_distinct",
+      "source_case": "raising_judgment_transformation_order"
+    }
+  ]
+}
