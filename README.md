@@ -68,3 +68,26 @@ The last command intentionally fails until human review and independent source/v
 
 ## Licensing
 Software: MIT. Original translation, documentation and original evidence notes: CC BY 4.0. Third-party data remains separately licensed. Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb. The underlying WLC text is public domain; OSHB annotations are CC BY 4.0. See `sources/oshb/LICENSE.md` for original terms.
+
+## Checkpoint 030 — Genesis lexical reconciliation overlay
+
+Genesis 1–50 remains the unchanged, source-bound 1,533-verse draft. A separate
+[reconciliation ledger](evidence/genesis-reconciliation.json) classifies all
+310 exact selected tokens (17 families), identifies 35 bounded-open token
+occurrences, and proposes eight precise English revisions. No change is a
+scholarly approval; the [complete overlay preview](translation/genesis-reconciliation-preview.md)
+shows only those proposed verse changes against the immutable baseline.
+The [cross-witness ledger](evidence/genesis-reconciliation-witnesses.json)
+records 60 exact witness-row checks across seven reconciliation questions,
+including adverse evidence and edition conflicts. See [reconciliation
+report](docs/GENESIS_RECONCILIATION.md) for boundaries and next work.
+
+```sh
+python3 tools/reconcile_genesis.py
+python3 tools/reconcile_witnesses.py
+python3 -m unittest discover -s tests -v
+```
+
+Lean and Isabelle source models describe scoped interpretation constraints,
+not proof of biblical ontology or the source interpretation. Current
+release remains blocked for independent review and textual variants.

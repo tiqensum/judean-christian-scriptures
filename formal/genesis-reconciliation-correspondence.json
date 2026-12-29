@@ -1,0 +1,90 @@
+{
+  "scope": "Named scoped correspondence; models depend on contextual premises, not proof of the biblical interpretation or semantic equivalence in general.",
+  "pairs": [
+    {
+      "lean": "ScriptureLean.GenesisReconciliation.no_uniform_ruach",
+      "isabelle": "Genesis_Reconciliation.no_uniform_ruach",
+      "case": "ruach_range"
+    },
+    {
+      "lean": "ScriptureLean.GenesisReconciliation.hovering_not_unique",
+      "isabelle": "Genesis_Reconciliation.hovering_not_unique",
+      "case": "ruach_range"
+    },
+    {
+      "lean": "ScriptureLean.GenesisReconciliation.reported_endowment_not_disposition",
+      "isabelle": "Genesis_Reconciliation.reported_endowment_not_disposition",
+      "case": "ruach_range"
+    },
+    {
+      "lean": "ScriptureLean.GenesisReconciliation.common_living_being_not_identical_role",
+      "isabelle": "Genesis_Reconciliation.common_living_being_not_identical_role",
+      "case": "shared_living_being"
+    },
+    {
+      "lean": "ScriptureLean.GenesisReconciliation.warning_not_confirmation",
+      "isabelle": "Genesis_Reconciliation.warning_not_confirmation",
+      "case": "death_warning_and_report"
+    },
+    {
+      "lean": "ScriptureLean.GenesisReconciliation.conditional_not_confirmation",
+      "isabelle": "Genesis_Reconciliation.conditional_not_confirmation",
+      "case": "death_warning_and_report"
+    },
+    {
+      "lean": "ScriptureLean.GenesisReconciliation.character_report_not_confirmation",
+      "isabelle": "Genesis_Reconciliation.character_report_not_confirmation",
+      "case": "death_warning_and_report"
+    },
+    {
+      "lean": "ScriptureLean.GenesisReconciliation.emphasis_does_not_determine_timing",
+      "isabelle": "Genesis_Reconciliation.emphasis_does_not_determine_timing",
+      "case": "death_warning_and_report"
+    },
+    {
+      "lean": "ScriptureLean.GenesisReconciliation.gathering_not_burial",
+      "isabelle": "Genesis_Reconciliation.gathering_not_burial",
+      "case": "expiration_and_burial"
+    },
+    {
+      "lean": "ScriptureLean.GenesisReconciliation.holding_distinction",
+      "isabelle": "Genesis_Reconciliation.holding_distinction",
+      "case": "promise_vs_holding"
+    },
+    {
+      "lean": "ScriptureLean.GenesisReconciliation.singular_form_not_unique_referent",
+      "isabelle": "Genesis_Reconciliation.singular_form_not_unique_referent",
+      "case": "seed_roles"
+    },
+    {
+      "lean": "ScriptureLean.GenesisReconciliation.descent_not_sufficient_for_designation",
+      "isabelle": "Genesis_Reconciliation.descent_not_sufficient_for_designation",
+      "case": "seed_roles"
+    },
+    {
+      "lean": "ScriptureLean.GenesisReconciliation.royal_trajectory_not_reading",
+      "isabelle": "Genesis_Reconciliation.royal_trajectory_not_reading",
+      "case": "judah_trajectory"
+    },
+    {
+      "lean": "ScriptureLean.GenesisReconciliation.release_needs_independent_review",
+      "isabelle": "Genesis_Reconciliation.release_needs_independent_review",
+      "case": "release_gate"
+    },
+    {
+      "lean": "ScriptureLean.GenesisReconciliation.release_needs_variant_review",
+      "isabelle": "Genesis_Reconciliation.release_needs_variant_review",
+      "case": "release_gate"
+    },
+    {
+      "lean": "ScriptureLean.GenesisReconciliation.unresolved_blocks_release",
+      "isabelle": "Genesis_Reconciliation.unresolved_blocks_release",
+      "case": "release_gate"
+    },
+    {
+      "lean": "ScriptureLean.GenesisReconciliation.current_pass_blocked",
+      "isabelle": "Genesis_Reconciliation.current_pass_blocked",
+      "case": "release_gate"
+    }
+  ]
+}

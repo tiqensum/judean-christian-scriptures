@@ -1,0 +1,489 @@
+{
+  "basis": "OSHB WLC pinned Hebrew, Swete printed Old Greek, Nestle 1904 Greek; digital projections from prior source archives. Same edition copies are not independent manuscripts. No tradition imported as axiom.",
+  "groups": [
+    {
+      "id": "life_and_resurrection",
+      "supports": "Gen 2:7, animal uses, 35:18, death and revival vocabulary; 1 Kgs 17:21–22 explicitly has nephesh returning AND child living; Ezek 18:4 says sinning nephesh dies; Eccl 9 and 12 link death, dust, ruach and divine giver. 1 Cor 15:42–45 explicitly contrasts resurrection body and first/last Adam.",
+      "adverse": "Matt 10:28 distinguishes human killing of soma from inability to kill psyche; God can destroy both. Luke 16:22–31 depicts the dead speaking and being tormented, with resurrection referenced at end. Eccl 12:7 explicitly says ruach returns to God. Do not erase any of these.",
+      "resolution": "Contextually prefer living being/life/person in Genesis; distinguish physical death, resuscitation, resurrection and final divine judgment; an intrinsically immortal conscious entity is not entailed by these Genesis terms. Matt 10:28 and Luke 16 remain independent tests, not dismissed by a gloss. Universal intermediate-state ontology not closed.",
+      "witnesses": [
+        {
+          "path": "sources/reconciliation/Swete-Genesis-reconciliation.tsv",
+          "source_sha256": "2b6b23100fb4e5e930ecfb716b6ee03fa08d557931169aa41dde76561009f6d5",
+          "reference": "2.7",
+          "exact_text": "καὶ ἔπλασεν ὁ θεὸς τὸν ἄνθρωπον χοῦν ἀπὸ τῆς γῆς· καὶ ἐνεφύσησεν εἰς τὸ πρόσωπον αὐτοῦ πνοὴν ζωῆς, καὶ ἐγένετο ὁ ἄνθρωπος εἰς ψυχὴν ζῶσαν.",
+          "diagnostic_substring": "ψυχὴν ζῶσαν"
+        },
+        {
+          "path": "sources/reconciliation/Swete-Genesis-reconciliation.tsv",
+          "source_sha256": "2b6b23100fb4e5e930ecfb716b6ee03fa08d557931169aa41dde76561009f6d5",
+          "reference": "1.24",
+          "exact_text": "Καὶ εἶπεν ὁ θεός Ἐξαγαγ[έτω ἡ γῆ ψυχὴν] ζῶσαν κατὰ γένος, [τετράποδα] καὶ ἑρπετὰ καὶ θηρί[α τῆς γῆς κατὰ] γένος, καὶ ἐγένετο [οὕτως].",
+          "diagnostic_substring": "ψυχὴν"
+        },
+        {
+          "path": "sources/reconciliation/Swete-Genesis-reconciliation.tsv",
+          "source_sha256": "2b6b23100fb4e5e930ecfb716b6ee03fa08d557931169aa41dde76561009f6d5",
+          "reference": "35.18",
+          "exact_text": "ἐγένετο δὲ ἐν τῷ ἀφιέναι αὐτὴν τὴν ψυχήν, ἀπέθνησκεν γάρ, ἐκάλεσεν τὸ ὄνομα αὐτοῦ Υἱὸς ὀδύνης μου· ὁ δὲ πατὴρ αὐτοῦ ἐκάλεσεν αὐτὸν Βενιαμείν.",
+          "diagnostic_substring": "ἀφιέναι"
+        },
+        {
+          "path": "sources/anthropology/hebrew-selected.xml",
+          "source_sha256": "7da4038dd7250b457d7a1eb8cfd724dd7d41ee31eec5934e4a4360ac76e5d6a2",
+          "reference": "1Kgs.17.21",
+          "exact_text": "וַיִּתְמֹדֵ֤ד עַל הַיֶּ֨לֶד֙ שָׁלֹ֣שׁ פְּעָמִ֔ים וַיִּקְרָ֥א אֶל יְהוָ֖ה וַיֹּאמַ֑ר יְהוָ֣ה אֱלֹהָ֔י תָּ֥שָׁב נָ֛א נֶֽפֶשׁ הַיֶּ֥לֶד הַזֶּ֖ה עַל קִרְבּֽוֹ",
+          "diagnostic_substring": "נפש הילד"
+        },
+        {
+          "path": "sources/anthropology/hebrew-selected.xml",
+          "source_sha256": "7da4038dd7250b457d7a1eb8cfd724dd7d41ee31eec5934e4a4360ac76e5d6a2",
+          "reference": "1Kgs.17.22",
+          "exact_text": "וַיִּשְׁמַ֥ע יְהוָ֖ה בְּק֣וֹל אֵלִיָּ֑הוּ וַתָּ֧שָׁב נֶֽפֶשׁ הַיֶּ֛לֶד עַל קִרְבּ֖וֹ וַיֶּֽחִי",
+          "diagnostic_substring": "ויחי"
+        },
+        {
+          "path": "sources/anthropology/hebrew-selected.xml",
+          "source_sha256": "7da4038dd7250b457d7a1eb8cfd724dd7d41ee31eec5934e4a4360ac76e5d6a2",
+          "reference": "Eccl.9.5",
+          "exact_text": "כִּ֧י הַֽחַיִּ֛ים יוֹדְעִ֖ים שֶׁיָּמֻ֑תוּ וְהַמֵּתִ֞ים אֵינָ֧ם יוֹדְעִ֣ים מְא֗וּמָה וְאֵֽין ע֤וֹד לָהֶם֙ שָׂכָ֔ר כִּ֥י נִשְׁכַּ֖ח זִכְרָֽם",
+          "diagnostic_substring": "והמתים אינם יודעים מאומה"
+        },
+        {
+          "path": "sources/anthropology/hebrew-selected.xml",
+          "source_sha256": "7da4038dd7250b457d7a1eb8cfd724dd7d41ee31eec5934e4a4360ac76e5d6a2",
+          "reference": "Eccl.9.10",
+          "exact_text": "כֹּ֠ל אֲשֶׁ֨ר תִּמְצָ֧א יָֽדְךָ֛ לַעֲשׂ֥וֹת בְּכֹחֲךָ֖ עֲשֵׂ֑ה כִּי֩ אֵ֨ין מַעֲשֶׂ֤ה וְחֶשְׁבּוֹן֙ וְדַ֣עַת וְחָכְמָ֔ה בִּשְׁא֕וֹל אֲשֶׁ֥ר אַתָּ֖ה הֹלֵ֥ךְ שָֽׁמָּה",
+          "diagnostic_substring": "בשאול"
+        },
+        {
+          "path": "sources/anthropology/hebrew-selected.xml",
+          "source_sha256": "7da4038dd7250b457d7a1eb8cfd724dd7d41ee31eec5934e4a4360ac76e5d6a2",
+          "reference": "Eccl.12.7",
+          "exact_text": "וְיָשֹׁ֧ב הֶעָפָ֛ר עַל הָאָ֖רֶץ כְּשֶׁהָיָ֑ה וְהָר֣וּחַ תָּשׁ֔וּב אֶל הָאֱלֹהִ֖ים אֲשֶׁ֥ר נְתָנָֽהּ",
+          "diagnostic_substring": "והרוח תשוב אל האלהים"
+        },
+        {
+          "path": "sources/anthropology/hebrew-selected.xml",
+          "source_sha256": "7da4038dd7250b457d7a1eb8cfd724dd7d41ee31eec5934e4a4360ac76e5d6a2",
+          "reference": "Ezek.18.4",
+          "exact_text": "הֵ֤ן כָּל הַנְּפָשׁוֹת֙ לִ֣י הֵ֔נָּה כְּנֶ֧פֶשׁ הָאָ֛ב וּכְנֶ֥פֶשׁ הַבֵּ֖ן לִי הֵ֑נָּה הַנֶּ֥פֶשׁ הַחֹטֵ֖את הִ֥יא תָמֽוּת",
+          "diagnostic_substring": "הנפש החטאת היא תמות"
+        },
+        {
+          "path": "sources/anthropology/hebrew-selected.xml",
+          "source_sha256": "7da4038dd7250b457d7a1eb8cfd724dd7d41ee31eec5934e4a4360ac76e5d6a2",
+          "reference": "Ezek.37.5",
+          "exact_text": "כֹּ֤ה אָמַר֙ אֲדֹנָ֣י יְהוִ֔ה לָעֲצָמ֖וֹת הָאֵ֑לֶּה הִנֵּ֨ה אֲנִ֜י מֵבִ֥יא בָכֶ֛ם ר֖וּחַ וִחְיִיתֶֽם",
+          "diagnostic_substring": "רוח וחייתם"
+        },
+        {
+          "path": "sources/anthropology/hebrew-selected.xml",
+          "source_sha256": "7da4038dd7250b457d7a1eb8cfd724dd7d41ee31eec5934e4a4360ac76e5d6a2",
+          "reference": "Ezek.37.11",
+          "exact_text": "וַיֹּאמֶר֮ אֵלַי֒ בֶּן אָדָ֕ם הָעֲצָמ֣וֹת הָאֵ֔לֶּה כָּל בֵּ֥ית יִשְׂרָאֵ֖ל הֵ֑מָּה הִנֵּ֣ה אֹמְרִ֗ים יָבְשׁ֧וּ עַצְמוֹתֵ֛ינוּ וְאָבְדָ֥ה תִקְוָתֵ֖נוּ נִגְזַ֥רְנוּ לָֽנוּ",
+          "diagnostic_substring": "כל בית ישראל"
+        },
+        {
+          "path": "sources/greek/nestle1904-1cor15.tsv",
+          "source_sha256": "0faeea8579c5878679d35bccd6c9c233acf14d9a04b97873c387a481086e1a12",
+          "reference": "1Cor 15:45",
+          "exact_text": "οὕτως καὶ γέγραπται Ἐγένετο ὁ πρῶτος ἄνθρωπος Ἀδὰμ εἰς ψυχὴν ζῶσαν· ὁ ἔσχατος Ἀδὰμ εἰς πνεῦμα ζωοποιοῦν.",
+          "diagnostic_substring": "ψυχὴν ζῶσαν"
+        },
+        {
+          "path": "sources/covenant-identity/nestle1904-covenant.tsv",
+          "source_sha256": "c95bb51f7016acea64fe066a720f3a3f3c992cf8178aa6dea1c32d730ef621ff",
+          "reference": "1Cor 15:42",
+          "exact_text": "οὕτως καὶ ἡ ἀνάστασις τῶν νεκρῶν. σπείρεται ἐν φθορᾷ, ἐγείρεται ἐν ἀφθαρσίᾳ·",
+          "diagnostic_substring": "ἀνάστασις τῶν νεκρῶν"
+        },
+        {
+          "path": "sources/covenant-identity/nestle1904-covenant.tsv",
+          "source_sha256": "c95bb51f7016acea64fe066a720f3a3f3c992cf8178aa6dea1c32d730ef621ff",
+          "reference": "1Cor 15:44",
+          "exact_text": "σπείρεται σῶμα ψυχικόν, ἐγείρεται σῶμα πνευματικόν. Εἰ ἔστιν σῶμα ψυχικόν, ἔστιν καὶ πνευματικόν.",
+          "diagnostic_substring": "σῶμα ψυχικόν"
+        },
+        {
+          "path": "sources/anthropology/greek-selected.txt",
+          "source_sha256": "1b97c7625e909537881ac536a2df1482a35db26beaf2660c184fb755766c9586",
+          "reference": "01.10.28",
+          "exact_text": "καὶ μὴ φοβεῖσθε ἀπὸ τῶν ἀποκτεννόντων τὸ σῶμα, τὴν δὲ ψυχὴν μὴ δυναμένων ἀποκτεῖναι· φοβεῖσθε δὲ μᾶλλον τὸν δυνάμενον καὶ ψυχὴν καὶ σῶμα ἀπολέσαι ἐν γεέννῃ.",
+          "diagnostic_substring": "ψυχὴν καὶ σῶμα ἀπολέσαι"
+        },
+        {
+          "path": "sources/anthropology/greek-selected.txt",
+          "source_sha256": "1b97c7625e909537881ac536a2df1482a35db26beaf2660c184fb755766c9586",
+          "reference": "03.16.22",
+          "exact_text": "ἐγένετο δὲ ἀποθανεῖν τὸν πτωχὸν καὶ ἀπενεχθῆναι αὐτὸν ὑπὸ τῶν ἀγγέλων εἰς τὸν κόλπον Ἀβραάμ· ἀπέθανεν δὲ καὶ ὁ πλούσιος καὶ ἐτάφη.",
+          "diagnostic_substring": "ἀπέθανεν"
+        },
+        {
+          "path": "sources/anthropology/greek-selected.txt",
+          "source_sha256": "1b97c7625e909537881ac536a2df1482a35db26beaf2660c184fb755766c9586",
+          "reference": "03.16.23",
+          "exact_text": "καὶ ἐν τῷ Ἅιδῃ ἐπάρας τοὺς ὀφθαλμοὺς αὐτοῦ, ὑπάρχων ἐν βασάνοις, ὁρᾷ Ἀβραὰμ ἀπὸ μακρόθεν καὶ Λάζαρον ἐν τοῖς κόλποις αὐτοῦ.",
+          "diagnostic_substring": "ἐν τῷ Ἅιδῃ"
+        },
+        {
+          "path": "sources/anthropology/greek-selected.txt",
+          "source_sha256": "1b97c7625e909537881ac536a2df1482a35db26beaf2660c184fb755766c9586",
+          "reference": "03.16.31",
+          "exact_text": "εἶπεν δὲ αὐτῷ Εἰ Μωϋσέως καὶ τῶν προφητῶν οὐκ ἀκούουσιν, οὐδὲ ἐάν τις ἐκ νεκρῶν ἀναστῇ πεισθήσονται.",
+          "diagnostic_substring": "ἐκ νεκρῶν ἀναστῇ"
+        }
+      ],
+      "status": "bounded_reconciliation_no_release"
+    },
+    {
+      "id": "ruach",
+      "supports": "Swete renders 1:2 and 8:1 with pneuma; Hebrew explicitly distinguishes hovering and caused passing. 7:22 Swete pnoe zoes compresses the Hebrew compound. Psalm 104:29–30 pairs creatures’ ruach taken with dying/return to dust and God’s ruach sent with creation.",
+      "adverse": "Divine possessives and endowment differ from ordinary wind. Eccl 12:7 uses return to God; Ezek 37:14 has God’s ruach in the people. Ezek 37:11 identifies bones in vision as whole house of Israel; this is not a license to replace every ruach with weather.",
+      "resolution": "Constrain source-local meanings: wind 8:1, life breath flood context, disposition in living people, divine association/endowment elsewhere. Gen 1:2 wind/spirit/breath and relational syntax remain open; same Greek term is evidence of semantic overlap, not disambiguation.",
+      "witnesses": [
+        {
+          "path": "sources/reconciliation/Swete-Genesis-reconciliation.tsv",
+          "source_sha256": "2b6b23100fb4e5e930ecfb716b6ee03fa08d557931169aa41dde76561009f6d5",
+          "reference": "1.2",
+          "exact_text": "ἡ δὲ γῆ ἦν ἀόρατος καὶ ἀκατασκεύαστος, καὶ σκότος ἐπάνω τῆς ἀβύσσου· καὶ πνεῦμα θεοῦ ἐπεφέρετο ἐπάνω τοῦ ὕδατος.",
+          "diagnostic_substring": "πνεῦμα θεοῦ"
+        },
+        {
+          "path": "sources/reconciliation/Swete-Genesis-reconciliation.tsv",
+          "source_sha256": "2b6b23100fb4e5e930ecfb716b6ee03fa08d557931169aa41dde76561009f6d5",
+          "reference": "6.3",
+          "exact_text": "καὶ εἶπεν Κύριος ὁ θεός Οὐ μὴ καταμείνῃ τὸ πνεῦμά μου ἐν τοῖς ἀνθρώποις τούτοις εἰς τὸν αἰῶνα, διὰ τὸ εἶναι αὐτοὺς σάρκας· ἔσονται δὲ αἱ ἡμέραι αὐτῶν ἑκατὸν εἴκοσι ἔτη.",
+          "diagnostic_substring": "τὸ πνεῦμά μου"
+        },
+        {
+          "path": "sources/reconciliation/Swete-Genesis-reconciliation.tsv",
+          "source_sha256": "2b6b23100fb4e5e930ecfb716b6ee03fa08d557931169aa41dde76561009f6d5",
+          "reference": "6.17",
+          "exact_text": "ἐγὼ δὲ ἰδοὺ ἐπάγω τὸν κατακλυσμὸν ὕδωρ ἐπὶ τὴν γῆν, καταφθεῖραι πᾶσαν σάρκα ἐν ᾗ ἐστὶν ἐν αὐτῇ πνεῦμα ζωῆς ὑποκάτω τοῦ οὐρανοῦ· καὶ ὅσα ἐὰν ᾖ ἐπὶ τῆς γῆς τελευτήσει.",
+          "diagnostic_substring": "πνεῦμα ζωῆς"
+        },
+        {
+          "path": "sources/reconciliation/Swete-Genesis-reconciliation.tsv",
+          "source_sha256": "2b6b23100fb4e5e930ecfb716b6ee03fa08d557931169aa41dde76561009f6d5",
+          "reference": "7.22",
+          "exact_text": "καὶ πάντα ὅσα ἔχει πνοὴν ζωῆς καὶ πᾶς ὃς ἦν ἐπὶ τῆς ξηρᾶς ἀπέθανεν.",
+          "diagnostic_substring": "πνοὴν ζωῆς"
+        },
+        {
+          "path": "sources/reconciliation/Swete-Genesis-reconciliation.tsv",
+          "source_sha256": "2b6b23100fb4e5e930ecfb716b6ee03fa08d557931169aa41dde76561009f6d5",
+          "reference": "8.1",
+          "exact_text": "Καὶ ἐμνήσθη ὁ θεὸς τοῦ Νῶε, καὶ πάντων τῶν θηρίων καὶ πάντων τῶν κτηνῶν καὶ πάντων τῶν πετεινῶν καὶ πάντων τῶν ἑρπετῶν ὅσα ἦν μετ᾽ αὐτοῦ ἐν τῇ κιβωτῷ· καὶ ἐπήγαγεν ὁ θεὸς πνεῦμα ἐπὶ τὴν γῆν, καὶ ἐκόπασεν τὸ ὕδωρ.",
+          "diagnostic_substring": "πνεῦμα"
+        },
+        {
+          "path": "sources/anthropology/hebrew-selected.xml",
+          "source_sha256": "7da4038dd7250b457d7a1eb8cfd724dd7d41ee31eec5934e4a4360ac76e5d6a2",
+          "reference": "Ps.104.29",
+          "exact_text": "תַּסְתִּ֥יר פָּנֶיךָ֮ יִֽבָּהֵ֫ל֥וּן תֹּסֵ֣ף ר֭וּחָם יִגְוָע֑וּן וְֽאֶל עֲפָרָ֥ם יְשׁוּבֽוּן",
+          "diagnostic_substring": "רוחם יגועון"
+        },
+        {
+          "path": "sources/anthropology/hebrew-selected.xml",
+          "source_sha256": "7da4038dd7250b457d7a1eb8cfd724dd7d41ee31eec5934e4a4360ac76e5d6a2",
+          "reference": "Ps.104.30",
+          "exact_text": "תְּשַׁלַּ֣ח ר֭וּחֲךָ יִבָּרֵא֑וּן וּ֝תְחַדֵּ֗שׁ פְּנֵ֣י אֲדָמָֽה",
+          "diagnostic_substring": "תשלח רוחך יבראון"
+        },
+        {
+          "path": "sources/anthropology/hebrew-selected.xml",
+          "source_sha256": "7da4038dd7250b457d7a1eb8cfd724dd7d41ee31eec5934e4a4360ac76e5d6a2",
+          "reference": "Ezek.37.14",
+          "exact_text": "וְנָתַתִּ֨י רוּחִ֤י בָכֶם֙ וִחְיִיתֶ֔ם וְהִנַּחְתִּ֥י אֶתְכֶ֖ם עַל אַדְמַתְכֶ֑ם וִידַעְתֶּ֞ם כִּי אֲנִ֧י יְהוָ֛ה דִּבַּ֥רְתִּי וְעָשִׂ֖יתִי נְאֻם יְהוָֽה",
+          "diagnostic_substring": "רוחי בכם וחייתם"
+        },
+        {
+          "path": "sources/anthropology/hebrew-selected.xml",
+          "source_sha256": "7da4038dd7250b457d7a1eb8cfd724dd7d41ee31eec5934e4a4360ac76e5d6a2",
+          "reference": "Eccl.12.7",
+          "exact_text": "וְיָשֹׁ֧ב הֶעָפָ֛ר עַל הָאָ֖רֶץ כְּשֶׁהָיָ֑ה וְהָר֣וּחַ תָּשׁ֔וּב אֶל הָאֱלֹהִ֖ים אֲשֶׁ֥ר נְתָנָֽהּ",
+          "diagnostic_substring": "הרוח תשוב"
+        }
+      ],
+      "status": "bounded_reconciliation_no_release"
+    },
+    {
+      "id": "death_warning",
+      "supports": "Hebrew mot tamut emphatic construction and Greek thanato apothaneisthe in Gen 2:17. Gen 20:7 has comparable Hebrew emphatic conditional warning, but Swete renders it without the repeated death noun; 3:19 and 5:5 locate return to dust and eventual actual death; Rom 5:12 relates sin and death.",
+      "adverse": "The wording “in the day” cannot be silently removed; temporal interval and nature of consequence need independent syntax/narrative test. A later doctrinal reading cannot supply a missing mechanism.",
+      "resolution": "Retain “in the day ... surely die” with alternative “when”; do not infer immediate biological death or spiritual death from emphatic verb morphology alone.",
+      "witnesses": [
+        {
+          "path": "sources/reconciliation/Swete-Genesis-reconciliation.tsv",
+          "source_sha256": "2b6b23100fb4e5e930ecfb716b6ee03fa08d557931169aa41dde76561009f6d5",
+          "reference": "2.17",
+          "exact_text": "ἀπὸ δὲ τοῦ ξύλου τοῦ γινώσκειν καλὸν καὶ πονηρόν, οὐ φάγεσθε ἀπ᾽ αὐτοῦ· ᾗ δ᾽ ἂν ἡμέρᾳ φάγησθε ἀπ᾽ αὐτοῦ, θανάτῳ ἀποθανεῖσθε.",
+          "diagnostic_substring": "θανάτῳ ἀποθανεῖσθε"
+        },
+        {
+          "path": "sources/reconciliation/Swete-Genesis-reconciliation.tsv",
+          "source_sha256": "2b6b23100fb4e5e930ecfb716b6ee03fa08d557931169aa41dde76561009f6d5",
+          "reference": "20.7",
+          "exact_text": "νῦν δὲ ἀπόδος τὴν γυναῖκα τῷ ἀνθρώπῳ, ὅτι προφήτης ἐστὶν καὶ προσεύξεται περὶ σοῦ, καὶ ζήσῃ· εἰ δὲ μὴ ἀποδίδως, γνῶθι ὅτι ἀποθανῇ σὺ καὶ πάντα τὰ σά.",
+          "diagnostic_substring": "ἀποθανῇ σὺ"
+        },
+        {
+          "path": "sources/formation-providence/nestle1904-formation.tsv",
+          "source_sha256": "9b3767a77f8ca215c565d3b55073b5be3589eb453f8056dc2f0d92fab225d7c5",
+          "reference": "Rom 5:12",
+          "exact_text": "Διὰ τοῦτο ὥσπερ δι’ ἑνὸς ἀνθρώπου ἡ ἁμαρτία εἰς τὸν κόσμον εἰσῆλθεν, καὶ διὰ τῆς ἁμαρτίας ὁ θάνατος, καὶ οὕτως εἰς πάντας ἀνθρώπους ὁ θάνατος διῆλθεν, ἐφ’ ᾧ πάντες ἥμαρτον·",
+          "diagnostic_substring": "διὰ τῆς ἁμαρτίας ὁ θάνατος"
+        }
+      ],
+      "status": "bounded_reconciliation_no_release"
+    },
+    {
+      "id": "seed_and_land",
+      "supports": "Gen 13:15 and 17:8 include Abraham personally plus offspring. Acts 7:5 expressly denies inheritance of even a footstep while affirming promise. Heb 11:13,39–40 expressly links death, incomplete receipt and coordinated perfection. Gal 3:16 identifies Christ; Gal 3:29 names those of Christ as Abraham’s seed/heirs.",
+      "adverse": "Josh 21:43–45 explicitly reports Israel receiving the promised land and YHWH’s good word all coming to pass; do not deny the historical grant. Abraham bought burial land (Gen 23), and Joshua 24:32 names Joseph’s inherited burial field.",
+      "resolution": "Distinguish individual/collective reception, grant vs purchase vs possession, bounded historical fulfillment vs personal promise receipt. Gal 3:16 is explicit reception but Gen 13:16 and 22:17 attest collective usage; Gal 3:29 itself uses collective singular seed. This supports testing resurrection/inheritance synthesis without asserting all fulfillment is postponed or all accomplished.",
+      "witnesses": [
+        {
+          "path": "sources/reconciliation/Swete-Genesis-reconciliation.tsv",
+          "source_sha256": "2b6b23100fb4e5e930ecfb716b6ee03fa08d557931169aa41dde76561009f6d5",
+          "reference": "3.15",
+          "exact_text": "καὶ ἔχθραν θήσω ἀνὰ μέσον σου καὶ ἀνὰ μέσον τῆς γυναικός, καὶ ἀνὰ μέσον τοῦ σπέρματός σου καὶ ἀνὰ μέσον τοῦ σπέρματος αὐτῆς· αὐτός σου τηρήσει κεφαλήν, καὶ σὺ τηρήσεις αὐτοῦ πτέρναν.",
+          "diagnostic_substring": "σπέρματός"
+        },
+        {
+          "path": "sources/reconciliation/Swete-Genesis-reconciliation.tsv",
+          "source_sha256": "2b6b23100fb4e5e930ecfb716b6ee03fa08d557931169aa41dde76561009f6d5",
+          "reference": "13.15",
+          "exact_text": "ὅτι πᾶσαν τὴν γῆν ἣν σὺ ὁρᾷς, σοὶ δώσω αὐτὴν καὶ τῷ σπέρματί σου ἕως τοῦ αἰῶνος.",
+          "diagnostic_substring": "σπέρματί"
+        },
+        {
+          "path": "sources/reconciliation/Swete-Genesis-reconciliation.tsv",
+          "source_sha256": "2b6b23100fb4e5e930ecfb716b6ee03fa08d557931169aa41dde76561009f6d5",
+          "reference": "22.17",
+          "exact_text": "εἰ μὴν εὐλογῶν εὐλογήσω σε, καὶ πληθύνων πληθυνῶ τὸ σπέρμα σου ὡς τοὺς ἀστέρας τοῦ οὐρανοῦ καὶ ὡς τὴν ἄμμον τὴν παρὰ τὸ χεῖλος τῆς θαλάσσης· καὶ κληρονομήσει τὸ σπέρμα σου τὰς πόλεις τῶν ὑπεναντίων.",
+          "diagnostic_substring": "σπέρμα"
+        },
+        {
+          "path": "sources/inheritance-succession/nestle1904-acts7.tsv",
+          "source_sha256": "6460a9f2c4290948ab79327f81ffa67fe5f67b9570518f2e54580df79030cded",
+          "reference": "Acts 7:5",
+          "exact_text": "καὶ οὐκ ἔδωκεν αὐτῷ κληρονομίαν ἐν αὐτῇ οὐδὲ βῆμα ποδός, καὶ ἐπηγγείλατο δοῦναι αὐτῷ εἰς κατάσχεσιν αὐτὴν καὶ τῷ σπέρματι αὐτοῦ μετ’ αὐτόν, οὐκ ὄντος αὐτῷ τέκνου.",
+          "diagnostic_substring": "οὐδὲ βῆμα ποδός"
+        },
+        {
+          "path": "sources/genesis-closure/nestle1904-closure.tsv",
+          "source_sha256": "89ac84ed781e3789e8a9cb2298a1781b819a6fa39a79e7e830c2f193bc7de346",
+          "reference": "Gal 3:16",
+          "exact_text": "τῷ δὲ Ἀβραὰμ ἐρρέθησαν αἱ ἐπαγγελίαι καὶ τῷ σπέρματι αὐτοῦ. οὐ λέγει Καὶ τοῖς σπέρμασιν, ὡς ἐπὶ πολλῶν, ἀλλ’ ὡς ἐφ’ ἑνός Καὶ τῷ σπέρματί σου, ὅς ἐστιν Χριστός.",
+          "diagnostic_substring": "ὅς ἐστιν Χριστός"
+        },
+        {
+          "path": "sources/genesis-closure/nestle1904-closure.tsv",
+          "source_sha256": "89ac84ed781e3789e8a9cb2298a1781b819a6fa39a79e7e830c2f193bc7de346",
+          "reference": "Gal 3:29",
+          "exact_text": "εἰ δὲ ὑμεῖς Χριστοῦ, ἄρα τοῦ Ἀβραὰμ σπέρμα ἐστέ, κατ’ ἐπαγγελίαν κληρονόμοι.",
+          "diagnostic_substring": "σπέρμα ἐστέ"
+        },
+        {
+          "path": "sources/genesis-closure/nestle1904-closure.tsv",
+          "source_sha256": "89ac84ed781e3789e8a9cb2298a1781b819a6fa39a79e7e830c2f193bc7de346",
+          "reference": "Heb 11:13",
+          "exact_text": "Κατὰ πίστιν ἀπέθανον οὗτοι πάντες, μὴ κομισάμενοι τὰς ἐπαγγελίας, ἀλλὰ πόρρωθεν αὐτὰς ἰδόντες καὶ ἀσπασάμενοι, καὶ ὁμολογήσαντες ὅτι ξένοι καὶ παρεπίδημοί εἰσιν ἐπὶ τῆς γῆς.",
+          "diagnostic_substring": "μὴ κομισάμενοι τὰς ἐπαγγελίας"
+        },
+        {
+          "path": "sources/genesis-closure/nestle1904-closure.tsv",
+          "source_sha256": "89ac84ed781e3789e8a9cb2298a1781b819a6fa39a79e7e830c2f193bc7de346",
+          "reference": "Heb 11:39",
+          "exact_text": "Καὶ οὗτοι πάντες μαρτυρηθέντες διὰ τῆς πίστεως οὐκ ἐκομίσαντο τὴν ἐπαγγελίαν,",
+          "diagnostic_substring": "οὐκ ἐκομίσαντο"
+        },
+        {
+          "path": "sources/genesis-closure/nestle1904-closure.tsv",
+          "source_sha256": "89ac84ed781e3789e8a9cb2298a1781b819a6fa39a79e7e830c2f193bc7de346",
+          "reference": "Heb 11:40",
+          "exact_text": "τοῦ Θεοῦ περὶ ἡμῶν κρεῖττόν τι προβλεψαμένου, ἵνα μὴ χωρὶς ἡμῶν τελειωθῶσιν.",
+          "diagnostic_substring": "χωρὶς ἡμῶν"
+        },
+        {
+          "path": "sources/promises/hebrew-selected.xml",
+          "source_sha256": "f9c67d36583d0880baf5293a9edec64cc80e466b7441292071c79bd4777bb6af",
+          "reference": "Josh.21.43",
+          "exact_text": "וַיִּתֵּ֤ן יְהוָה֙ לְיִשְׂרָאֵ֔ל אֶת כָּל הָאָ֔רֶץ אֲשֶׁ֥ר נִשְׁבַּ֖ע לָתֵ֣ת לַאֲבוֹתָ֑ם וַיִּרָשׁ֖וּהָ וַיֵּ֥שְׁבוּ בָֽהּ",
+          "diagnostic_substring": "כל הארץ"
+        },
+        {
+          "path": "sources/promises/hebrew-selected.xml",
+          "source_sha256": "f9c67d36583d0880baf5293a9edec64cc80e466b7441292071c79bd4777bb6af",
+          "reference": "Josh.21.45",
+          "exact_text": "לֹֽא נָפַ֣ל דָּבָ֔ר מִכֹּל֙ הַדָּבָ֣ר הַטּ֔וֹב אֲשֶׁר דִּבֶּ֥ר יְהוָ֖ה אֶל בֵּ֣ית יִשְׂרָאֵ֑ל הַכֹּ֖ל בָּֽא",
+          "diagnostic_substring": "הכל בא"
+        },
+        {
+          "path": "sources/genesis-closure/hebrew-context.json",
+          "source_sha256": "7d0c361de96a7c435db3cc374342a0e31c1bcff184d68d5ac47e186fb81c18af",
+          "reference": "Josh.24.32",
+          "exact_text": "וְאֶת עַצְמ֣וֹת י֠וֹסֵף אֲשֶׁר הֶעֱל֨וּ בְנֵי יִשְׂרָאֵ֥ל מִמִּצְרַיִם֮ קָבְר֣וּ בִשְׁכֶם֒ בְּחֶלְקַ֣ת הַשָּׂדֶ֗ה אֲשֶׁ֨ר קָנָ֧ה יַעֲקֹ֛ב מֵאֵ֛ת בְּנֵֽי חֲמ֥וֹר אֲבִֽי שְׁכֶ֖ם בְּמֵאָ֣ה קְשִׂיטָ֑ה וַיִּֽהְי֥וּ לִבְנֵֽי יוֹסֵ֖ף לְנַחֲלָֽה",
+          "diagnostic_substring": "לנחלה"
+        }
+      ],
+      "status": "bounded_reconciliation_no_release"
+    },
+    {
+      "id": "judah_and_david",
+      "supports": "Gen 49:8–10 and 1 Chr 5:1–2 distinguish Judah’s ruler line from Joseph’s birthright. 2 Sam 7:12–16 adds offspring, kingdom/throne and enduring house; Acts 2:29–30 distinguishes David’s death and burial from sworn offspring on throne. Rev 5:5 explicitly names Lion of Judah and Root of David.",
+      "adverse": "Swete uses ruler/leader and “things reserved for him” plus expectation of nations, not a direct identification of the written Shiloh form. Later trajectory does not determine the exact Hebrew clause.",
+      "resolution": "Direct textual linkage to Davidic kingship and later Christ reception is stronger than any unique philological reconstruction of Shiloh. Keep Shiloh/rightful recipient/tribute/location readings in variant queue; do not force English harmonization.",
+      "witnesses": [
+        {
+          "path": "sources/reconciliation/Swete-Genesis-reconciliation.tsv",
+          "source_sha256": "2b6b23100fb4e5e930ecfb716b6ee03fa08d557931169aa41dde76561009f6d5",
+          "reference": "49.10",
+          "exact_text": "οὐκ ἐκλείψει ἄρχων ἐξ Ἰούδα, καὶ ἡγούμενος ἐκ τῶν μηρῶν αὐτοῦ, ἕως ἂν ἔλθῃ τὰ ἀποκείμενα αὐτῷ, καὶ αὐτὸς προσδοκία ἐθνῶν.",
+          "diagnostic_substring": "τὰ ἀποκείμενα αὐτῷ"
+        },
+        {
+          "path": "sources/promises/hebrew-selected.xml",
+          "source_sha256": "f9c67d36583d0880baf5293a9edec64cc80e466b7441292071c79bd4777bb6af",
+          "reference": "2Sam.7.12",
+          "exact_text": "כִּ֣י יִמְלְא֣וּ יָמֶ֗יךָ וְשָֽׁכַבְתָּ֙ אֶת אֲבֹתֶ֔יךָ וַהֲקִימֹתִ֤י אֶֽת זַרְעֲךָ֙ אַחֲרֶ֔יךָ אֲשֶׁ֥ר יֵצֵ֖א מִמֵּעֶ֑יךָ וַהֲכִינֹתִ֖י אֶת מַמְלַכְתּֽוֹ",
+          "diagnostic_substring": "זרעך אחריך"
+        },
+        {
+          "path": "sources/promises/hebrew-selected.xml",
+          "source_sha256": "f9c67d36583d0880baf5293a9edec64cc80e466b7441292071c79bd4777bb6af",
+          "reference": "2Sam.7.13",
+          "exact_text": "ה֥וּא יִבְנֶה בַּ֖יִת לִשְׁמִ֑י וְכֹנַנְתִּ֛י אֶת כִּסֵּ֥א מַמְלַכְתּ֖וֹ עַד עוֹלָֽם",
+          "diagnostic_substring": "כסא ממלכתו"
+        },
+        {
+          "path": "sources/promises/hebrew-selected.xml",
+          "source_sha256": "f9c67d36583d0880baf5293a9edec64cc80e466b7441292071c79bd4777bb6af",
+          "reference": "2Sam.7.16",
+          "exact_text": "וְנֶאְמַ֨ן בֵּיתְךָ֧ וּמַֽמְלַכְתְּךָ֛ עַד עוֹלָ֖ם לְפָנֶ֑יךָ כִּֽסְאֲךָ֔ יִהְיֶ֥ה נָכ֖וֹן עַד עוֹלָֽם",
+          "diagnostic_substring": "כסאך"
+        },
+        {
+          "path": "sources/genesis-closure/hebrew-context.json",
+          "source_sha256": "7d0c361de96a7c435db3cc374342a0e31c1bcff184d68d5ac47e186fb81c18af",
+          "reference": "1Chr.5.1",
+          "exact_text": "וּבְנֵ֨י רְאוּבֵ֥ן בְּכֽוֹר יִשְׂרָאֵל֮ כִּ֣י ה֣וּא הַבְּכוֹר֒ וּֽבְחַלְּלוֹ֙ יְצוּעֵ֣י אָבִ֔יו נִתְּנָה֙ בְּכֹ֣רָת֔וֹ לִבְנֵ֥י יוֹסֵ֖ף בֶּן יִשְׂרָאֵ֑ל וְלֹ֥א לְהִתְיַחֵ֖שׂ לַבְּכֹרָֽה",
+          "diagnostic_substring": "בכרתו"
+        },
+        {
+          "path": "sources/genesis-closure/hebrew-context.json",
+          "source_sha256": "7d0c361de96a7c435db3cc374342a0e31c1bcff184d68d5ac47e186fb81c18af",
+          "reference": "1Chr.5.2",
+          "exact_text": "כִּ֤י יְהוּדָה֙ גָּבַ֣ר בְּאֶחָ֔יו וּלְנָגִ֖יד מִמֶּ֑נּוּ וְהַבְּכֹרָ֖ה לְיוֹסֵֽף",
+          "diagnostic_substring": "יהודה גבר"
+        },
+        {
+          "path": "sources/joseph-judah/nestle1904-joseph.tsv",
+          "source_sha256": "789068c0e094d1c0a13e9cfefa72a55467caac3367cd5a71b9fc141bada14f45",
+          "reference": "Acts 2:29",
+          "exact_text": "Ἄνδρες ἀδελφοί, ἐξὸν εἰπεῖν μετὰ παρρησίας πρὸς ὑμᾶς περὶ τοῦ πατριάρχου Δαυείδ, ὅτι καὶ ἐτελεύτησεν καὶ ἐτάφη, καὶ τὸ μνῆμα αὐτοῦ ἔστιν ἐν ἡμῖν ἄχρι τῆς ἡμέρας ταύτης.",
+          "diagnostic_substring": "ἐτελεύτησεν καὶ ἐτάφη"
+        },
+        {
+          "path": "sources/joseph-judah/nestle1904-joseph.tsv",
+          "source_sha256": "789068c0e094d1c0a13e9cfefa72a55467caac3367cd5a71b9fc141bada14f45",
+          "reference": "Acts 2:30",
+          "exact_text": "προφήτης οὖν ὑπάρχων καὶ εἰδὼς ὅτι ὅρκῳ ὤμοσεν αὐτῷ ὁ Θεὸς ἐκ καρποῦ τῆς ὀσφύος αὐτοῦ καθίσαι ἐπὶ τὸν θρόνον αὐτοῦ,",
+          "diagnostic_substring": "καρποῦ τῆς ὀσφύος"
+        },
+        {
+          "path": "sources/genesis-closure/nestle1904-reception.tsv",
+          "source_sha256": "7b47b148ff55ce94c0bab7dbafaf25eb6453e8e0e83b5f422350e20801f1bbb7",
+          "reference": "Rev 5:5",
+          "exact_text": "καὶ εἷς ἐκ τῶν πρεσβυτέρων λέγει μοι Μὴ κλαῖε· ἰδοὺ ἐνίκησεν ὁ Λέων ὁ ἐκ τῆς φυλῆς Ἰούδα, ἡ Ῥίζα Δαυείδ, ἀνοῖξαι τὸ βιβλίον καὶ τὰς ἑπτὰ σφραγῖδας αὐτοῦ.",
+          "diagnostic_substring": "ἡ Ῥίζα Δαυείδ"
+        }
+      ],
+      "status": "bounded_reconciliation_no_release"
+    },
+    {
+      "id": "exodus_attention",
+      "supports": "Joseph says God will surely attend to you and requests his bones taken up; Exod 13:19 repeats emphatic paqad and oath; Josh 24:32 narrates burial at Shechem.",
+      "adverse": "The burial plot is Jacob’s purchase, not Abraham’s Machpelah acquisition; narrative fulfillment of bone transport is not proof that Joseph has received final personal inheritance.",
+      "resolution": "Distinct future promise, oath and later reported performance; preserve continuity in word choice and chronology.",
+      "witnesses": [
+        {
+          "path": "sources/reconciliation/Swete-Genesis-reconciliation.tsv",
+          "source_sha256": "2b6b23100fb4e5e930ecfb716b6ee03fa08d557931169aa41dde76561009f6d5",
+          "reference": "50.24",
+          "exact_text": "καὶ εἶπεν Ἰωσὴφ τοῖς ἀδελφοῖς αὐτοῦ λέγων Ἐγὼ ἀποθνήσκω· ἐπισκοπῇ δὲ ἐπισκέψεται ὑμᾶς ὁ θεός, καὶ ἀνάξει ὑμᾶς ἐκ τῆς γῆς ταύτης εἰς τὴν γῆν ἣν ὤμοσεν ὁ θεὸς τοῖς πατράσιν ἡμῶν, Ἀβραὰμ καὶ Ἰσαὰκ καὶ Ἰακώβ.",
+          "diagnostic_substring": "ἐπισκοπῇ"
+        },
+        {
+          "path": "sources/genesis-closure/hebrew-context.json",
+          "source_sha256": "7d0c361de96a7c435db3cc374342a0e31c1bcff184d68d5ac47e186fb81c18af",
+          "reference": "Exod.13.19",
+          "exact_text": "וַיִּקַּ֥ח מֹשֶׁ֛ה אֶת עַצְמ֥וֹת יוֹסֵ֖ף עִמּ֑וֹ כִּי֩ הַשְׁבֵּ֨עַ הִשְׁבִּ֜יעַ אֶת בְּנֵ֤י יִשְׂרָאֵל֙ לֵאמֹ֔ר פָּקֹ֨ד יִפְקֹ֤ד אֱלֹהִים֙ אֶתְכֶ֔ם וְהַעֲלִיתֶ֧ם אֶת עַצְמֹתַ֛י מִזֶּ֖ה אִתְּכֶֽם",
+          "diagnostic_substring": "פקד יפקד"
+        },
+        {
+          "path": "sources/genesis-closure/hebrew-context.json",
+          "source_sha256": "7d0c361de96a7c435db3cc374342a0e31c1bcff184d68d5ac47e186fb81c18af",
+          "reference": "Josh.24.32",
+          "exact_text": "וְאֶת עַצְמ֣וֹת י֠וֹסֵף אֲשֶׁר הֶעֱל֨וּ בְנֵי יִשְׂרָאֵ֥ל מִמִּצְרַיִם֮ קָבְר֣וּ בִשְׁכֶם֒ בְּחֶלְקַ֣ת הַשָּׂדֶ֗ה אֲשֶׁ֨ר קָנָ֧ה יַעֲקֹ֛ב מֵאֵ֛ת בְּנֵֽי חֲמ֥וֹר אֲבִֽי שְׁכֶ֖ם בְּמֵאָ֣ה קְשִׂיטָ֑ה וַיִּֽהְי֥וּ לִבְנֵֽי יוֹסֵ֖ף לְנַחֲלָֽה",
+          "diagnostic_substring": "עצמות יוסף"
+        }
+      ],
+      "status": "bounded_reconciliation_no_release"
+    },
+    {
+      "id": "edition_conflicts",
+      "supports": "Swete Gen 4:8 includes invitation to field absent in WLC main text; Swete 46:27 gives 75 persons and a differently expanded family total, matching Acts 7:14; Swete 47:31 has staff vs Hebrew bed.",
+      "adverse": "Acts 7:16 attributes a Shechem tomb purchase to Abraham; Genesis 23 and 50:13 place Abraham’s purchase at Machpelah from Ephron; Genesis 33:19 and Joshua 24:32 name Jacob’s Shechem field purchase from sons of Hamor. Historical/quotation/variant explanations remain hypotheses.",
+      "resolution": "Keep WLC and Swete distinct, not silently repair either. No forced alternative text or invented missing historical transaction. Separate variant and historical-reference reviewers needed.",
+      "witnesses": [
+        {
+          "path": "sources/reconciliation/Swete-Genesis-reconciliation.tsv",
+          "source_sha256": "2b6b23100fb4e5e930ecfb716b6ee03fa08d557931169aa41dde76561009f6d5",
+          "reference": "4.8",
+          "exact_text": "καὶ εἶπεν Κάιν πρὸς Ἅβελ τὸν ἀδελφὸν αὐτοῦ Διέλθωμεν εἰς τὸ πεδίον. καὶ ἐγένετο ἐν τῷ εἶναι αὐτοὺς ἐν τῷ πεδίῳ καὶ ἀνέστη Κάιν ἐπὶ Ἅβελ τὸν ἀδελφὸν αὐτοῦ καὶ ἀπέκτεινεν αὐτόν.",
+          "diagnostic_substring": "Διέλθωμεν εἰς τὸ πεδίον"
+        },
+        {
+          "path": "sources/reconciliation/Swete-Genesis-reconciliation.tsv",
+          "source_sha256": "2b6b23100fb4e5e930ecfb716b6ee03fa08d557931169aa41dde76561009f6d5",
+          "reference": "46.27",
+          "exact_text": "υἱοὶ δὲ Ἰωσὴφ οἱ γενόμενοι αὐτῷ ἐν γῇ Αἰγύπτῳ ψυχαὶ ἐννέα. πᾶσαι ψυχαὶ οἴκου Ἰακὼβ αἱ εἰσελθοῦσαι εἰς Αἴγυπτον ἑβδομήκοντα πέντε.",
+          "diagnostic_substring": "ἑβδομήκοντα πέντε"
+        },
+        {
+          "path": "sources/reconciliation/Swete-Genesis-reconciliation.tsv",
+          "source_sha256": "2b6b23100fb4e5e930ecfb716b6ee03fa08d557931169aa41dde76561009f6d5",
+          "reference": "47.31",
+          "exact_text": "εἶπεν δέ Ὄμοσόν μοι. καὶ ὤμοσεν αὐτῷ· καὶ προσεκύνησεν Ἰσραὴλ ἐπὶ τὸ ἄκρον τῆς ῥάβδου αὐτοῦ.",
+          "diagnostic_substring": "ῥάβδου"
+        },
+        {
+          "path": "sources/inheritance-succession/nestle1904-acts7.tsv",
+          "source_sha256": "6460a9f2c4290948ab79327f81ffa67fe5f67b9570518f2e54580df79030cded",
+          "reference": "Acts 7:14",
+          "exact_text": "ἀποστείλας δὲ Ἰωσὴφ μετεκαλέσατο Ἰακὼβ τὸν πατέρα αὐτοῦ καὶ πᾶσαν τὴν συγγένειαν ἐν ψυχαῖς ἑβδομήκοντα πέντε.",
+          "diagnostic_substring": "ἑβδομήκοντα πέντε"
+        },
+        {
+          "path": "sources/inheritance-succession/nestle1904-acts7.tsv",
+          "source_sha256": "6460a9f2c4290948ab79327f81ffa67fe5f67b9570518f2e54580df79030cded",
+          "reference": "Acts 7:16",
+          "exact_text": "καὶ μετετέθησαν εἰς Συχὲμ καὶ ἐτέθησαν ἐν τῷ μνήματι ᾧ ὠνήσατο Ἀβραὰμ τιμῆς ἀργυρίου παρὰ τῶν υἱῶν Ἐμμὼρ ἐν Συχέμ.",
+          "diagnostic_substring": "Ἀβραὰμ"
+        },
+        {
+          "path": "sources/genesis-closure/hebrew-context.json",
+          "source_sha256": "7d0c361de96a7c435db3cc374342a0e31c1bcff184d68d5ac47e186fb81c18af",
+          "reference": "Josh.24.32",
+          "exact_text": "וְאֶת עַצְמ֣וֹת י֠וֹסֵף אֲשֶׁר הֶעֱל֨וּ בְנֵי יִשְׂרָאֵ֥ל מִמִּצְרַיִם֮ קָבְר֣וּ בִשְׁכֶם֒ בְּחֶלְקַ֣ת הַשָּׂדֶ֗ה אֲשֶׁ֨ר קָנָ֧ה יַעֲקֹ֛ב מֵאֵ֛ת בְּנֵֽי חֲמ֥וֹר אֲבִֽי שְׁכֶ֖ם בְּמֵאָ֣ה קְשִׂיטָ֑ה וַיִּֽהְי֥וּ לִבְנֵֽי יוֹסֵ֖ף לְנַחֲלָֽה",
+          "diagnostic_substring": "קנה יעקב"
+        }
+      ],
+      "status": "bounded_reconciliation_no_release"
+    }
+  ],
+  "approval": "BLOCKED"
+}

@@ -1,0 +1,10 @@
+{
+  "edition": "Swete Genesis (1909, reprinted 1925), OpenLXX CC0 transcription",
+  "revision": "3cdcb910b1574976428fc24c1914f42267411c47",
+  "parent": "ScriptureLean v0.57.0 / Corpus/GenesisFoundation/Swete-Genesis.tsv",
+  "parent_sha256": "2005aab9dd61a6056486a6d36081db849a4eff94104b795fd3c1336f06f082c8",
+  "source": "https://github.com/openlxx/openlxx.org/blob/3cdcb910b1574976428fc24c1914f42267411c47/data/sources/swete/01-gen.tsv",
+  "projection_sha256": "2b6b23100fb4e5e930ecfb716b6ee03fa08d557931169aa41dde76561009f6d5",
+  "rows": 43,
+  "note": "Exact selected lines, normalized LF only; parent retained in existing ScriptureLean release. Not a new independent manuscript or critical apparatus."
+}
