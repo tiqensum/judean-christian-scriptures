@@ -1,0 +1,225 @@
+text \<open>Scoped observations, typed relations and countervaluations. No doctrinal axioms.\<close>
+
+datatype official = Cupbearer | Baker
+datatype official_outcome = Restored | Hanged
+definition dreamDays :: "official => nat" where "dreamDays x = 3"
+fun predictedOutcome :: "official => official_outcome" where
+ "predictedOutcome Cupbearer = Restored" | "predictedOutcome Baker = Hanged"
+fun narratedOutcome :: "official => official_outcome" where
+ "narratedOutcome Cupbearer = Restored" | "narratedOutcome Baker = Hanged"
+
+lemma same_three_days_distinct_outcomes: "dreamDays Cupbearer = dreamDays Baker & predictedOutcome Cupbearer ~= predictedOutcome Baker" by (simp add: dreamDays_def)
+
+lemma both_interpretations_match_narrated_outcomes: "predictedOutcome x = narratedOutcome x" by (cases x) simp_all
+
+record interpretation_frame =
+  favorableReport :: bool
+  fulfilledOutcome :: bool
+  interpretationDivinelyAttributed :: bool
+  josephMediatesReport :: bool
+  selfOriginatingKnowledge :: bool
+
+definition intA :: interpretation_frame where "intA = (|favorableReport=True,fulfilledOutcome=True,interpretationDivinelyAttributed=True,josephMediatesReport=True,selfOriginatingKnowledge=False|)"
+
+definition intB :: interpretation_frame where "intB = (|favorableReport=True,fulfilledOutcome=False,interpretationDivinelyAttributed=True,josephMediatesReport=True,selfOriginatingKnowledge=False|)"
+
+definition intC :: interpretation_frame where "intC = (|favorableReport=True,fulfilledOutcome=True,interpretationDivinelyAttributed=True,josephMediatesReport=True,selfOriginatingKnowledge=True|)"
+
+lemma favorability_does_not_establish_accuracy: "favorableReport intA = favorableReport intB & fulfilledOutcome intA ~= fulfilledOutcome intB" by (simp add: intA_def intB_def)
+
+lemma source_attribution_and_mediation_do_not_make_joseph_source: "interpretationDivinelyAttributed intA = interpretationDivinelyAttributed intC & josephMediatesReport intA = josephMediatesReport intC & selfOriginatingKnowledge intA ~= selfOriginatingKnowledge intC" by (simp add: intA_def intC_def)
+
+datatype dream_representation = Cattle | Grain
+datatype harvest_period = Abundance | Famine
+definition singleForecast :: "harvest_period list" where "singleForecast = replicate 7 Abundance @ replicate 7 Famine"
+definition forecast :: "dream_representation => harvest_period list" where "forecast x = singleForecast"
+
+lemma two_dream_representations_one_forecast: "forecast Cattle = forecast Grain" by (simp add: forecast_def)
+
+lemma seven_plus_seven_not_twenty_eight_years: "length singleForecast = 14 & length (singleForecast @ singleForecast) = 28" by (simp add: singleForecast_def)
+
+lemma abundance_precedes_famine: "singleForecast = replicate 7 Abundance @ replicate 7 Famine" by (simp add: singleForecast_def)
+
+record repetition_frame =
+  dreamRepeated :: bool
+  specificMatterEstablishedByGod :: bool
+  specificMatterHastened :: bool
+  everyRepeatedDreamDivinelyEstablished :: bool
+
+definition repeatA :: repetition_frame where "repeatA = (|dreamRepeated=True,specificMatterEstablishedByGod=True,specificMatterHastened=True,everyRepeatedDreamDivinelyEstablished=False|)"
+
+definition repeatB :: repetition_frame where "repeatB = (|dreamRepeated=True,specificMatterEstablishedByGod=True,specificMatterHastened=True,everyRepeatedDreamDivinelyEstablished=True|)"
+
+lemma specific_repetition_not_universal_revelation_rule: "dreamRepeated repeatA = dreamRepeated repeatB & specificMatterEstablishedByGod repeatA = specificMatterEstablishedByGod repeatB & specificMatterHastened repeatA = specificMatterHastened repeatB & everyRepeatedDreamDivinelyEstablished repeatA ~= everyRepeatedDreamDivinelyEstablished repeatB" by (simp add: repeatA_def repeatB_def)
+
+datatype process_stage = Disclosure | Proposal | Approval | Storage | Onset
+fun stageIndex :: "process_stage => nat" where
+ "stageIndex Disclosure = 0" | "stageIndex Proposal = 1" | "stageIndex Approval = 2" | "stageIndex Storage = 3" | "stageIndex Onset = 4"
+definition reserves :: "nat list => nat" where "reserves xs = sum_list xs"
+
+lemma disclosure_proposal_authorization_storage_onset_distinct: "stageIndex Disclosure < stageIndex Proposal & stageIndex Proposal < stageIndex Approval & stageIndex Approval < stageIndex Storage & stageIndex Storage < stageIndex Onset" by simp
+
+lemma same_forecast_different_reserves_under_different_action: "reserves (replicate 7 1) = 7 & reserves (replicate 7 0) = 0"
+proof -
+  have ones: "sum_list (replicate n (1::nat)) = n" for n
+    by (induction n) simp_all
+  have zeros: "sum_list (replicate n (0::nat)) = 0" for n
+    by (induction n) simp_all
+  show ?thesis by (simp add: reserves_def ones zeros)
+qed
+
+record policy_frame =
+  comingFamineDisclosed :: bool
+  josephProposesStorage :: bool
+  pharaohApproves :: bool
+  storageImplemented :: bool
+  proposalExplicitDivineCommand :: bool
+  universalFiscalRule :: bool
+
+definition policyA :: policy_frame where "policyA = (|comingFamineDisclosed=True,josephProposesStorage=True,pharaohApproves=True,storageImplemented=True,proposalExplicitDivineCommand=False,universalFiscalRule=False|)"
+
+definition policyB :: policy_frame where "policyB = (|comingFamineDisclosed=True,josephProposesStorage=True,pharaohApproves=True,storageImplemented=True,proposalExplicitDivineCommand=True,universalFiscalRule=False|)"
+
+definition policyC :: policy_frame where "policyC = (|comingFamineDisclosed=True,josephProposesStorage=True,pharaohApproves=True,storageImplemented=True,proposalExplicitDivineCommand=False,universalFiscalRule=True|)"
+
+lemma disclosure_not_identical_to_direct_policy_command: "comingFamineDisclosed policyA = comingFamineDisclosed policyB & josephProposesStorage policyA = josephProposesStorage policyB & pharaohApproves policyA = pharaohApproves policyB & storageImplemented policyA = storageImplemented policyB & proposalExplicitDivineCommand policyA ~= proposalExplicitDivineCommand policyB" by (simp add: policyA_def policyB_def)
+
+lemma context_specific_reserve_not_universal_fiscal_rule: "comingFamineDisclosed policyA = comingFamineDisclosed policyC & josephProposesStorage policyA = josephProposesStorage policyC & universalFiscalRule policyA ~= universalFiscalRule policyC" by (simp add: policyA_def policyC_def)
+
+datatype office_holder = Pharaoh | Joseph
+datatype office_domain = Throne | LandManagement
+fun governs :: "office_holder => office_domain => bool" where
+ "governs Pharaoh x = True" | "governs Joseph LandManagement = True" | "governs Joseph Throne = False"
+
+lemma delegated_governance_does_not_transfer_throne: "governs Joseph LandManagement & ~ governs Joseph Throne & governs Pharaoh Throne" by simp
+
+record spirit_frame =
+  pharaohAttributesSpirit :: bool
+  godMadeKnownAccordingToPharaoh :: bool
+  discernmentAndWisdomRecognized :: bool
+  speakerOntologyDetermined :: bool
+  fullConversionEstablished :: bool
+
+definition spiritA :: spirit_frame where "spiritA = (|pharaohAttributesSpirit=True,godMadeKnownAccordingToPharaoh=True,discernmentAndWisdomRecognized=True,speakerOntologyDetermined=False,fullConversionEstablished=False|)"
+
+definition spiritB :: spirit_frame where "spiritB = (|pharaohAttributesSpirit=True,godMadeKnownAccordingToPharaoh=True,discernmentAndWisdomRecognized=True,speakerOntologyDetermined=True,fullConversionEstablished=False|)"
+
+definition spiritC :: spirit_frame where "spiritC = (|pharaohAttributesSpirit=True,godMadeKnownAccordingToPharaoh=True,discernmentAndWisdomRecognized=True,speakerOntologyDetermined=False,fullConversionEstablished=True|)"
+
+lemma functional_spirit_attribution_not_ontology_resolution: "pharaohAttributesSpirit spiritA = pharaohAttributesSpirit spiritB & godMadeKnownAccordingToPharaoh spiritA = godMadeKnownAccordingToPharaoh spiritB & discernmentAndWisdomRecognized spiritA = discernmentAndWisdomRecognized spiritB & speakerOntologyDetermined spiritA ~= speakerOntologyDetermined spiritB" by (simp add: spiritA_def spiritB_def)
+
+lemma pharaohs_spirit_utterance_not_full_conversion: "pharaohAttributesSpirit spiritA = pharaohAttributesSpirit spiritC & godMadeKnownAccordingToPharaoh spiritA = godMadeKnownAccordingToPharaoh spiritC & discernmentAndWisdomRecognized spiritA = discernmentAndWisdomRecognized spiritC & fullConversionEstablished spiritA ~= fullConversionEstablished spiritC" by (simp add: spiritA_def spiritC_def)
+
+lemma age_difference_not_total_imprisonment: "(30::nat) - 17 = 13 & (30::nat) + 7 = 37" by simp
+
+record memory_frame =
+  manassehNamingForgetfulness :: bool
+  josephLaterRemembersDreams :: bool
+  erasureOfAllFamilyMemory :: bool
+
+definition memoryA :: memory_frame where "memoryA = (|manassehNamingForgetfulness=True,josephLaterRemembersDreams=True,erasureOfAllFamilyMemory=False|)"
+
+definition memoryB :: memory_frame where "memoryB = (|manassehNamingForgetfulness=True,josephLaterRemembersDreams=False,erasureOfAllFamilyMemory=True|)"
+
+lemma naming_forgetfulness_coexists_with_remembered_dreams: "manassehNamingForgetfulness memoryA & josephLaterRemembersDreams memoryA & ~ erasureOfAllFamilyMemory memoryA" by (simp add: memoryA_def)
+
+datatype joseph_son = Manasseh | Ephraim
+definition bornOfAsenath :: "joseph_son => bool" where "bornOfAsenath s = True"
+definition namedByJacobAsHis :: "joseph_son => bool" where "namedByJacobAsHis s = True"
+
+lemma egyptian_maternal_parentage_and_jacob_incorporation_coexist: "bornOfAsenath s & namedByJacobAsHis s" by (simp add: bornOfAsenath_def namedByJacobAsHis_def)
+
+lemma first_visit_ten_brothers_not_full_eleven: "(10::nat) + 1 + 1 = 12 & (10::nat) ~= 11" by simp
+
+record spy_frame =
+  cameToBuyGrain :: bool
+  accusedOfSpying :: bool
+  familyClaimCorroborated :: bool
+  everyHonestyClaimEstablished :: bool
+
+definition spyA :: spy_frame where "spyA = (|cameToBuyGrain=True,accusedOfSpying=True,familyClaimCorroborated=True,everyHonestyClaimEstablished=False|)"
+
+definition spyB :: spy_frame where "spyB = (|cameToBuyGrain=True,accusedOfSpying=True,familyClaimCorroborated=True,everyHonestyClaimEstablished=True|)"
+
+lemma family_claim_corroboration_not_global_integrity: "cameToBuyGrain spyA = cameToBuyGrain spyB & accusedOfSpying spyA = accusedOfSpying spyB & familyClaimCorroborated spyA = familyClaimCorroborated spyB & everyHonestyClaimEstablished spyA ~= everyHonestyClaimEstablished spyB" by (simp add: spyA_def spyB_def)
+
+record recognition_frame =
+  josephRecognizesBrothers :: bool
+  brothersRecognizeJoseph :: bool
+  interpreterPresent :: bool
+  josephComprehendsSpeech :: bool
+
+definition recognitionScene :: recognition_frame where "recognitionScene = (|josephRecognizesBrothers=True,brothersRecognizeJoseph=False,interpreterPresent=True,josephComprehendsSpeech=True|)"
+
+lemma asymmetric_recognition_and_interpreter_not_ignorance: "josephRecognizesBrothers recognitionScene & ~ brothersRecognizeJoseph recognitionScene & interpreterPresent recognitionScene & josephComprehendsSpeech recognitionScene" by (simp add: recognitionScene_def)
+
+datatype detention_plan = Initial | Revised
+fun detainedBrothers :: "detention_plan => nat" where "detainedBrothers Initial = 9" | "detainedBrothers Revised = 1"
+fun returningBrothers :: "detention_plan => nat" where "returningBrothers Initial = 1" | "returningBrothers Revised = 9"
+
+lemma revised_detention_releases_eight_more: "returningBrothers Revised = returningBrothers Initial + 8 & detainedBrothers Revised = 1" by simp
+
+lemma both_plans_account_for_ten_brothers: "detainedBrothers p + returningBrothers p = 10" by (cases p) simp_all
+
+record guilt_frame =
+  brothersConfessHarm :: bool
+  reubenReportsPriorWarning :: bool
+  brothersAttributePresentDistress :: bool
+  fullRepentanceEstablished :: bool
+  allSufferingCausedByOwnSin :: bool
+
+definition guiltA :: guilt_frame where "guiltA = (|brothersConfessHarm=True,reubenReportsPriorWarning=True,brothersAttributePresentDistress=True,fullRepentanceEstablished=False,allSufferingCausedByOwnSin=False|)"
+
+definition guiltB :: guilt_frame where "guiltB = (|brothersConfessHarm=True,reubenReportsPriorWarning=True,brothersAttributePresentDistress=True,fullRepentanceEstablished=True,allSufferingCausedByOwnSin=False|)"
+
+definition guiltC :: guilt_frame where "guiltC = (|brothersConfessHarm=True,reubenReportsPriorWarning=True,brothersAttributePresentDistress=True,fullRepentanceEstablished=False,allSufferingCausedByOwnSin=True|)"
+
+lemma confession_distinct_from_complete_repentance: "brothersConfessHarm guiltA = brothersConfessHarm guiltB & reubenReportsPriorWarning guiltA = reubenReportsPriorWarning guiltB & fullRepentanceEstablished guiltA ~= fullRepentanceEstablished guiltB" by (simp add: guiltA_def guiltB_def)
+
+lemma brothers_attribution_not_universal_suffering_rule: "brothersConfessHarm guiltA = brothersConfessHarm guiltC & brothersAttributePresentDistress guiltA = brothersAttributePresentDistress guiltC & allSufferingCausedByOwnSin guiltA ~= allSufferingCausedByOwnSin guiltC" by (simp add: guiltA_def guiltC_def)
+
+record silver_frame =
+  josephOrdersSilverReturned :: bool
+  brothersFindSilver :: bool
+  brothersFear :: bool
+  brothersAttributeToGod :: bool
+  theftByBrothersEstablished :: bool
+
+definition silverA :: silver_frame where "silverA = (|josephOrdersSilverReturned=True,brothersFindSilver=True,brothersFear=True,brothersAttributeToGod=True,theftByBrothersEstablished=False|)"
+
+definition silverB :: silver_frame where "silverB = (|josephOrdersSilverReturned=True,brothersFindSilver=True,brothersFear=True,brothersAttributeToGod=True,theftByBrothersEstablished=True|)"
+
+lemma returned_silver_and_fear_not_proof_of_theft: "josephOrdersSilverReturned silverA = josephOrdersSilverReturned silverB & brothersFindSilver silverA = brothersFindSilver silverB & brothersFear silverA = brothersFear silverB & theftByBrothersEstablished silverA ~= theftByBrothersEstablished silverB" by (simp add: silverA_def silverB_def)
+
+lemma narrated_proximate_cause_and_reported_divine_attribution_distinct: "josephOrdersSilverReturned silverA & brothersAttributeToGod silverA" by (simp add: silverA_def)
+
+record grief_frame =
+  josephWeeps :: bool
+  simeonBound :: bool
+  fullReconciliationEstablished :: bool
+
+definition griefA :: grief_frame where "griefA = (|josephWeeps=True,simeonBound=True,fullReconciliationEstablished=False|)"
+
+definition griefB :: grief_frame where "griefB = (|josephWeeps=True,simeonBound=True,fullReconciliationEstablished=True|)"
+
+lemma weeping_and_detention_not_complete_reconciliation: "josephWeeps griefA = josephWeeps griefB & simeonBound griefA = simeonBound griefB & fullReconciliationEstablished griefA ~= fullReconciliationEstablished griefB" by (simp add: griefA_def griefB_def)
+
+datatype pledge_person = Reuben | Judah
+datatype pledge_target = Sons | Self
+fun pledgeTarget :: "pledge_person => pledge_target" where "pledgeTarget Reuben = Sons" | "pledgeTarget Judah = Self"
+
+lemma third_party_pledge_distinct_from_personal_surety: "pledgeTarget Reuben ~= pledgeTarget Judah" by simp
+
+record sheol_frame =
+  jacobBelievesJosephDead :: bool
+  josephAliveInEgypt :: bool
+  jacobAnticipatesSheol :: bool
+  consciousReunionEstablished :: bool
+
+definition sheolA :: sheol_frame where "sheolA = (|jacobBelievesJosephDead=True,josephAliveInEgypt=True,jacobAnticipatesSheol=True,consciousReunionEstablished=False|)"
+
+definition sheolB :: sheol_frame where "sheolB = (|jacobBelievesJosephDead=True,josephAliveInEgypt=True,jacobAnticipatesSheol=True,consciousReunionEstablished=True|)"
+
+lemma jacobs_premise_contradicted_by_narrative: "jacobBelievesJosephDead sheolA & josephAliveInEgypt sheolA" by (simp add: sheolA_def)
+
+lemma sheol_lament_not_verified_conscious_reunion: "jacobBelievesJosephDead sheolA = jacobBelievesJosephDead sheolB & josephAliveInEgypt sheolA = josephAliveInEgypt sheolB & jacobAnticipatesSheol sheolA = jacobAnticipatesSheol sheolB & consciousReunionEstablished sheolA ~= consciousReunionEstablished sheolB" by (simp add: sheolA_def sheolB_def)

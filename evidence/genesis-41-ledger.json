@@ -1,0 +1,2788 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "verse": "Gen.41.1",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "0149A",
+        "01M3H",
+        "01F9Z",
+        "01UCJ",
+        "01jyx",
+        "01vWE",
+        "014fS",
+        "01JK4",
+        "01A1R",
+        "01mRq"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "da65b59e04ea253d81b94a50e2dbe5409ba76134ae25752ea165e887a2527c5d",
+      "candidate": "At the end of two full years Pharaoh was dreaming, and look, he was standing by the Nile.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Two years since preceding scene, not total imprisonment.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.41.2",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01jN9",
+        "01dxx",
+        "018xj",
+        "01JSt",
+        "01MFt",
+        "01gV5",
+        "01t71",
+        "01LMb",
+        "01tzm",
+        "01JVJ",
+        "01WDe",
+        "01Nxj"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "0a8cee6fbce052aeaef70408b01fecdd3135d6759cbf46c0ab57364093211bb6",
+      "candidate": "Look, from the Nile came up seven cows, beautiful in appearance and fat in flesh, and they grazed in the marsh grass.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Ahu Nile vegetation; count seven.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.41.3",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01eJe",
+        "01oVN",
+        "01cYX",
+        "01G7G",
+        "01AHe",
+        "01mnS",
+        "01q7h",
+        "01NuQ",
+        "01YTw",
+        "01GJn",
+        "017ge",
+        "01SWT",
+        "01pEj",
+        "011yT",
+        "01nvN",
+        "01jSW",
+        "01CKS",
+        "01Atf"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "245644701888ab46663a61f6e1d7819dd14cbd8dcbe6425db2b85cf279089de1",
+      "candidate": "And look, seven other cows came up behind them from the Nile, ugly in appearance and thin in flesh, and stood beside the cows on the bank of the Nile.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Contrast distinct groups.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.41.4",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01ezf",
+        "01gJy",
+        "01Jxz",
+        "01ZAj",
+        "01to1",
+        "01YZz",
+        "01RDF",
+        "01KWr",
+        "01aKd",
+        "01YzV",
+        "01LY7",
+        "01jqa",
+        "01oXH",
+        "01kDv"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "7116340eb3144475bd0d23e324ee28edc15d032f38749201addfd8e55fee7ac1",
+      "candidate": "The cows ugly in appearance and thin in flesh ate up the seven cows beautiful in appearance and fat. Then Pharaoh awoke.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Symbolic ingestion; meaning later given.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.41.5",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01j86",
+        "01Wm5",
+        "01hVo",
+        "01BdX",
+        "01rDt",
+        "0122s",
+        "01c2A",
+        "01ANL",
+        "012uj",
+        "01EfT",
+        "011QV"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "91316f3e2ec6c23868e67f97f20f237733224b8c62b9f3e71833954ba65f55bc",
+      "candidate": "He fell asleep and dreamed a second time, and look, seven ears of grain were coming up on one stalk, fat and good.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Second representation, not yet a second forecast.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.41.6",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01bVQ",
+        "01hzs",
+        "01iVB",
+        "01DuG",
+        "01Xdi",
+        "01jvw",
+        "01wNw",
+        "01WDo"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "9df9ff39c77f07072950e5a6d38f9872170ab0185515097e310acffd14db303c",
+      "candidate": "And look, seven ears, thin and scorched by the east wind, sprouted after them.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Wind describes agricultural damage.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.41.7",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01V2x",
+        "01FiW",
+        "01X62",
+        "012Yw",
+        "01bGW",
+        "01Bvi",
+        "01boF",
+        "01DsU",
+        "01uDD",
+        "01raq",
+        "01Yto",
+        "01ww1"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "b0582a169d1745c5765645d2fdc22210bfaf83dcb7f6a0c5cab819325a6c8348",
+      "candidate": "The thin ears swallowed the seven fat and full ears. Then Pharaoh awoke, and look, it was a dream.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Second symbolic scene.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.41.8",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01T7v",
+        "0168r",
+        "01DMt",
+        "01EMo",
+        "01nvk",
+        "01Fy3",
+        "016LM",
+        "019Rx",
+        "01FQe",
+        "01ZBK",
+        "01EPj",
+        "01xwb",
+        "01NFL",
+        "01MwK",
+        "01aPh",
+        "01TQg",
+        "01SWH",
+        "0149k",
+        "01Dj9",
+        "01jmM",
+        "01SaG",
+        "01KsK"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "e3d6edaea41c5258d33e6c207e662eed6e673187c73faf8cbc02e2cc0ea8184a",
+      "candidate": "In the morning his spirit was disturbed, and he sent and summoned all the magicians of Egypt and all its wise men. Pharaoh recounted his dreams to them, but there was no one to interpret them to Pharaoh.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Ruach denotes Pharaoh's troubled inner disposition in context; Swete uses psyche; compare Dan 2:1,3. Failure here, not universal inability.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.41.9",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01wyq",
+        "01ifz",
+        "01hYw",
+        "01fPx",
+        "01UoH",
+        "01x6g",
+        "01Mwv",
+        "01DfV",
+        "012Lg",
+        "01CYE",
+        "01FUJ"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "8e09bdb66c79a113e998a5a2968289260cc7f51f50fc25cf099986bbf0348dcb",
+      "candidate": "The chief cupbearer spoke to Pharaoh, saying, “My offenses I remember today.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Plural offenses, not necessarily only forgetting Joseph.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.41.10",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01pCg",
+        "01wTv",
+        "01rrD",
+        "011fi",
+        "01i6h",
+        "01rx5",
+        "01sM6",
+        "01S8u",
+        "01kJQ",
+        "01N49",
+        "01sA9",
+        "015Zr",
+        "01G7d",
+        "01LHt"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "7b1e452b8491d9beffb935f01916071dd641c494a350928d58bfd779d4c7063b",
+      "candidate": "Pharaoh was angry with his servants and placed me in custody in the house of the commander of the guard, me and the chief baker.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Recollection corresponds to 40:2–3.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.41.11",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "016tD",
+        "01BiB",
+        "01DWx",
+        "01wSi",
+        "01DD9",
+        "01sJ1",
+        "018rd",
+        "01FsK",
+        "01LR8",
+        "01FbJ"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "3847da28321d34ca8b76bb6ac8aac571ce3978d9de5f7d349d01d0f6a2ba896e",
+      "candidate": "We dreamed a dream in one night, I and he; we dreamed each according to the interpretation of his dream.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Recollection preserves distinction.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.41.12",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01edm",
+        "01EFj",
+        "01Svv",
+        "01h5k",
+        "01bP2",
+        "01Jzq",
+        "01fho",
+        "01kct",
+        "01MVN",
+        "01tsS",
+        "01XQS",
+        "01HC6",
+        "01ssL",
+        "01gg2",
+        "013Cd",
+        "01GyR"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "4e7b7b8b5d067c72ffb762614c0d60c0d7aa7e79eca1598daed9c77eb3a69d94",
+      "candidate": "A Hebrew youth was there with us, a servant of the commander of the guard. We recounted them to him, and he interpreted our dreams for us; he interpreted to each according to his dream.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Joseph identified by observed role, not self-originating source.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.41.13",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01Jyx",
+        "01uM4",
+        "01BYP",
+        "01ASp",
+        "01P6o",
+        "01yXP",
+        "01Mth",
+        "01JVp",
+        "01us2",
+        "01Rcj",
+        "01AVc",
+        "01wvB"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "a5e9987cb0f368f50e97a2735eac16596c8e9e7b8bd27297c921302dff347083",
+      "candidate": "And just as he interpreted to us, so it happened: me he restored to my position, and him he hanged.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Retrospective report independently matches narrator 40:21–22; not merely repeated favorable testimony.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.41.14",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "011RF",
+        "01Jn6",
+        "01s1f",
+        "01EBi",
+        "01NJP",
+        "01DZ5",
+        "01rNm",
+        "01Qv3",
+        "01ieU",
+        "01Ygp",
+        "01wxi",
+        "015TT",
+        "01K6E",
+        "01fnR"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "c548e0456ba55645b3ec713e4596b6cbf80735ba0dae9864d8fa6d683f454455",
+      "candidate": "Pharaoh sent and summoned Joseph, and they hurried him out of the pit. He shaved, changed his garments, and came to Pharaoh.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Bor prison/pit, as 40:15; preparation before audience.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.41.15",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01V5k",
+        "01qHn",
+        "01idM",
+        "01YxY",
+        "016md",
+        "01mav",
+        "01g3E",
+        "01Ywu",
+        "01y6M",
+        "01wW9",
+        "01yWr",
+        "013Eu",
+        "01hne",
+        "01UJ1",
+        "01MJK",
+        "01FNx",
+        "01FK1"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "d9173ed2ad7120e3115be94151d521549c57f4c5a4e09520f401fb41974dc733",
+      "candidate": "Pharaoh said to Joseph, “I have dreamed a dream, and there is no interpreter for it. I have heard it said about you that you hear a dream to interpret it.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Pharaoh's evidence is cupbearer's testimony.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.41.16",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01c74",
+        "01j4r",
+        "01o91",
+        "01VJT",
+        "01Fx7",
+        "01oKn",
+        "01kyR",
+        "01f2L",
+        "01Auo",
+        "01sGh",
+        "01d7e"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "88d330a59de4152d1f21c8cadc624216ad9fde201c5ee0d193a57d9708dac69f",
+      "candidate": "Joseph answered Pharaoh, saying, “Not I. God will answer concerning Pharaoh's well-being.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Bil'adai apart from me; shalom welfare, not guarantee of pleasant forecast. Swete without God the saving answer will not be given.",
+        "alternatives": [
+          "It is not in me; God will give Pharaoh an answer of well-being."
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.41.17",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01fjT",
+        "01zLC",
+        "01kbz",
+        "01eXX",
+        "01EEg",
+        "01cBm",
+        "01PcD",
+        "01rHb",
+        "01Ync",
+        "01qYC"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "5f58f8d9950b4ed4db008744e7feedfa9fc3dd35d5f9e81db1067b17fb55795d",
+      "candidate": "Pharaoh spoke to Joseph, “In my dream, look, I was standing on the bank of the Nile,",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Recounted from Pharaoh's perspective.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.41.18",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01uB5",
+        "01Joc",
+        "011Mw",
+        "01Azg",
+        "01N96",
+        "01qwY",
+        "01zCt",
+        "01KuV",
+        "014vw",
+        "01ZuF",
+        "01Ru4",
+        "0114h"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "4f28eb93d66ba5a8d91f61d1ab3bf6ecfc8be1cb5bd93e2b75164c5ebcd55dc7",
+      "candidate": "and look, from the Nile came up seven cows, fat in flesh and beautiful in form, and they grazed in the marsh grass.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Corresponds to v2.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.41.19",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01n3W",
+        "01Ywi",
+        "01PHy",
+        "01utA",
+        "01hmg",
+        "01cMR",
+        "016WU",
+        "01gFR",
+        "01xsA",
+        "01uPT",
+        "019vJ",
+        "01T6b",
+        "01QgU",
+        "01MkT",
+        "01sir",
+        "01jh2",
+        "01yic",
+        "01bkQ",
+        "016Ac"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "944036b536896f6ab2fa4e1f20ace7e8dd0e664e664d07181e10627d93b7038f",
+      "candidate": "And look, seven other cows came up after them, weak, very ugly in form and thin in flesh. I have not seen the like of them for ugliness in all the land of Egypt.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Speaker adds personal comparison.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.41.20",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "018G3",
+        "01Kcf",
+        "014Rj",
+        "01XoM",
+        "01bkc",
+        "01ohT",
+        "013hh",
+        "01xm6",
+        "01ypR"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "a7c89af36841de13095a0922739014b857e8ec7cce5e32a35b0a16d2aa26ba18",
+      "candidate": "The thin and ugly cows ate up the first seven fat cows.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Same symbolic sequence.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.41.21",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01qMe",
+        "01UTr",
+        "01jHz",
+        "01yXz",
+        "01AYG",
+        "01oqQ",
+        "01Fb1",
+        "014Nt",
+        "01mFb",
+        "01JvW",
+        "012BU",
+        "01tLi",
+        "014rf",
+        "018d5"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "dabb53d8e8ceff93619660871db0cb348a3ca4e4363fceb5031e07e893ac23b9",
+      "candidate": "They went into their bellies, but it was not known that they had gone into their bellies, for their appearance was ugly as at the beginning. Then I awoke.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Added detail anticipates famine erasing abundance.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.41.22",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01VwN",
+        "01G7x",
+        "01uTm",
+        "01HEn",
+        "01Aha",
+        "01iKt",
+        "01eax",
+        "01XbB",
+        "017L6",
+        "01Ai1"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "a4119dc30234e230358e538ac7f735aa9fbcec9002b289c26c1d5f49b50784d0",
+      "candidate": "I saw in my dream, and look, seven ears of grain were coming up on one stalk, full and good.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Second representation.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.41.23",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01Zyv",
+        "01JrS",
+        "01B2W",
+        "01NgW",
+        "01sv6",
+        "01PAa",
+        "01dqB",
+        "01Fs9",
+        "01KKd"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "9148af1a39c99f97967cee688d5685048e17de42c6d5516f07a225d1a97b96e5",
+      "candidate": "And look, seven ears, withered, thin and scorched by the east wind, sprouted after them.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Tsenumot withered/hardened, exact nuance uncertain.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.41.24",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01Eg4",
+        "01QMW",
+        "01pgQ",
+        "01hCj",
+        "01PoM",
+        "01MpW",
+        "01cgN",
+        "017tw",
+        "01uhB",
+        "013Sd",
+        "01LAG",
+        "01unp",
+        "011FY"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "7517a0b78e0d56e6b8a9bae8fc3d629f71f9920b67d33d1632ff5319ca83dffd",
+      "candidate": "The thin ears swallowed the seven good ears. I told it to the magicians, but there was no one to declare it to me.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Reports scene and inability.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.41.25",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01Z9n",
+        "0111e",
+        "01JpF",
+        "01Fk3",
+        "011b5",
+        "01j6c",
+        "01CyX",
+        "013Af",
+        "01iBB",
+        "018Zw",
+        "01b3J",
+        "01Fzd",
+        "01FxR",
+        "01xFf"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "ef1b57a115b1a36a3e748618625146e21e3bb59e9e09dd4359ed31448183445a",
+      "candidate": "Joseph said to Pharaoh, “Pharaoh's dream is one. What God is about to do he has declared to Pharaoh.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "One forecast, two representations. Distinguish divine declaration from subsequent policy proposal.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.41.26",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01jf6",
+        "01ghC",
+        "01c8g",
+        "01cGr",
+        "01K25",
+        "01Rnh",
+        "01UeQ",
+        "014dV",
+        "01Mae",
+        "01Zhj",
+        "01hU5",
+        "01QdV",
+        "01A43",
+        "01QFU",
+        "01yfk"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "d5ee65ac1dde635f9d63e7003e572087f83eae965d1d184c34edade899e88eca",
+      "candidate": "The seven good cows are seven years, and the seven good ears are seven years; it is one dream.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Not fourteen years of plenty.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.41.27",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01yGf",
+        "01EVL",
+        "01zLT",
+        "01LU7",
+        "01Cia",
+        "01e3H",
+        "01ENH",
+        "01dGX",
+        "0196o",
+        "01MAE",
+        "01i5X",
+        "01gGR",
+        "01kb7",
+        "014jh",
+        "01Gjr",
+        "01Hxk",
+        "01rSh",
+        "01Ssm"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "e4c1d6979bd2403a68ee0d2c0f0783cda3e15b3d9b5cc30d3c3da47ddf50e63f",
+      "candidate": "The seven thin and ugly cows coming up after them are seven years, and the seven empty ears scorched by the east wind will be seven years of famine.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Both representations of same famine interval.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.41.28",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "019Y3",
+        "017Hx",
+        "01afE",
+        "01LvU",
+        "01KLw",
+        "01U2f",
+        "01RDW",
+        "013xV",
+        "01S1J",
+        "01WZc",
+        "01Kv8",
+        "018ax"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "88b2d77c96ff50dd23986e8b3a52e044d552e47dd51f36c631e86ee89127a4f0",
+      "candidate": "This is the word I spoke to Pharaoh: what God is about to do he has shown Pharaoh.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Source attributed explicitly.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.41.29",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01eHj",
+        "01jMU",
+        "01H32",
+        "01U8S",
+        "01AJv",
+        "01fiP",
+        "01yrd",
+        "01k1m",
+        "01AHw"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "60e22b3f3bf4c0f5c27d5bbca86832d61316643199f15affd2480b943b91297b",
+      "candidate": "Look, seven years are coming of great abundance throughout all the land of Egypt.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "First phase.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.41.30",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01iBX",
+        "01WYb",
+        "01jVt",
+        "01kwQ",
+        "01Bvv",
+        "01JbA",
+        "01zui",
+        "01so9",
+        "01HSF",
+        "01JpP",
+        "01g4K",
+        "01JXi",
+        "017Ka",
+        "01x3g"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "b7baf75ef4916bfea3451d1a71b257432302e55ca2da5e7cc34b374861311278",
+      "candidate": "After them seven years of famine will arise, and all the abundance in the land of Egypt will be forgotten; the famine will consume the land.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Second phase; not literal loss of all memories.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.41.31",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01GG1",
+        "01nft",
+        "01U8T",
+        "0173q",
+        "01MAR",
+        "01s9T",
+        "01H2H",
+        "0131D",
+        "01LAW",
+        "01WNd",
+        "01SMX",
+        "01V6d",
+        "01K2r"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "52d45b4c60f065b127bef476b9cb36c614615604543bf7be550b4084e508945c",
+      "candidate": "The abundance will not be known in the land because of that famine afterward, for it will be very severe.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Contrast economic conditions, not universal psychological claim.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.41.32",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01gkF",
+        "01krT",
+        "01Bh7",
+        "01maL",
+        "01My5",
+        "017Ux",
+        "01KFD",
+        "01KDA",
+        "01RvZ",
+        "01qQu",
+        "01rXe",
+        "01owz",
+        "01tct",
+        "01QRV"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "371290ebce1cd0b05205191666a7c4184944ec9d9c61deb0b3e4158af762ca57",
+      "candidate": "As for the dream being repeated to Pharaoh twice, it is because the matter is established by God, and God is hastening to do it.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Interpretive explanation for this dream, not universal axiom of repetition.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.41.33",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "019Tk",
+        "01dTs",
+        "01yuh",
+        "01zs3",
+        "01PSv",
+        "01kMw",
+        "01jdT",
+        "016b9",
+        "01a2w",
+        "017DK"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "80d2889cbd53cb7f47c3ece664fe9641b9db5eac43f09469057a4ec528e90b29",
+      "candidate": "Now let Pharaoh look for a discerning and wise man and set him over the land of Egypt.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Joseph proposes response to revealed conditions; not recorded as divine direct command.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.41.34",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "016wW",
+        "01XZK",
+        "017ch",
+        "01bKC",
+        "01PQa",
+        "01SUm",
+        "01DxH",
+        "01dzM",
+        "01ccT",
+        "01XmQ",
+        "01nko",
+        "01mw9",
+        "01zrL"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "f9ac44edb992e5c65fb9bb721c33a760307d7f13735d42a561ab9bea541995b8",
+      "candidate": "Let Pharaoh act and appoint overseers over the land, and take a fifth of the land of Egypt during the seven years of abundance.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Chimesh commonly take a fifth, also organize into fifths; Swete fifth; precise collection base not specified.",
+        "alternatives": [
+          "organize the land of Egypt in fifths"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.41.35",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01RPg",
+        "01C5X",
+        "01XWz",
+        "01vAZ",
+        "01Aaq",
+        "01zPf",
+        "01716",
+        "01GTt",
+        "01vDu",
+        "01sGC",
+        "01NKZ",
+        "01wf6",
+        "01imb",
+        "01q8H",
+        "01A9u",
+        "01Ttd"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "ccddd99c909c5f70f1edccbb77a0243ab752baf30e2331c435ce5e7fbb9cda33",
+      "candidate": "Let them gather all the food of these good years that are coming, and pile up grain under Pharaoh's hand as food in the cities, and guard it.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Reserve under Pharaoh's authority and kept in cities.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.41.36",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "014Pg",
+        "01THX",
+        "01kFz",
+        "01WVg",
+        "01eP8",
+        "01HGW",
+        "01bie",
+        "01Ape",
+        "01yb6",
+        "01jGr",
+        "01uiJ",
+        "01p4Z",
+        "014vu",
+        "01fyN",
+        "01hxG"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "b1051d24ecc6a7f41d3a6c22da4ad0a3723bd2142440cd619b787fe59b1efea2",
+      "candidate": "Let the food be a reserve for the land for the seven years of famine that will be in the land of Egypt, so that the land will not be cut off by the famine.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Purpose preservation; foreknowledge does not make preparation unnecessary.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.41.37",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "011C4",
+        "014x9",
+        "01EZL",
+        "01mfw",
+        "01dZ6",
+        "01Tb3",
+        "01QmE"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "de1aa85c60d0600648b5e25ad4cd25f06fc15686df7f4475a6ab96884e222721",
+      "candidate": "The word was good in the eyes of Pharaoh and in the eyes of all his servants.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Approval of proposal, distinct from revelation.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.41.38",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01a9o",
+        "012Xt",
+        "01jLA",
+        "01Jyq",
+        "0179X",
+        "01BwY",
+        "01Dzh",
+        "01wfS",
+        "01paC",
+        "01Tcy",
+        "01eEv"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "8ccad29ec7c558ac859e241fec861007c44912e377469819159aa40a45880298",
+      "candidate": "Pharaoh said to his servants, “Could we find anyone like this, a man in whom is the spirit of God?”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Ruach elohim in Pharaoh's speech; possibly divine spirit/spirit of a god in speaker's idiom. Function in v39; no ontology or conversion inferred.",
+        "alternatives": [
+          "a man in whom is a divine spirit"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.41.39",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01cGc",
+        "015Qp",
+        "01YTp",
+        "01oj7",
+        "011np",
+        "01SBZ",
+        "01LEQ",
+        "01CAH",
+        "018yk",
+        "01hmd",
+        "01Rat",
+        "01vCH",
+        "01kSH",
+        "01xpt",
+        "01krm"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "9091bf0c810fafb82412b2825bed9eab28a2823979372d815ac927215ed9b213",
+      "candidate": "Pharaoh said to Joseph, “Since God has made all this known to you, there is none as discerning and wise as you.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Recognition of received disclosure, discernment and wisdom.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.41.40",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01Yy8",
+        "01nPk",
+        "01T4W",
+        "01WtT",
+        "01R6V",
+        "01eKz",
+        "01cUH",
+        "013FS",
+        "01yQE",
+        "0133u",
+        "01aKZ",
+        "01gAj",
+        "01TGv"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "fa013a9794d87eba4666e5c40c57c93f79fe5b94ca543623e679a16498c22e6f",
+      "candidate": "You shall be over my house, and at your word all my people shall submit. Only with respect to the throne will I be greater than you.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Yishaq rare; obey/submit context, Swete obey your mouth. Delegation explicitly bounded.",
+        "alternatives": [
+          "at your mouth all my people shall be ordered"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.41.41",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01xs2",
+        "01bw3",
+        "01Ksb",
+        "01HCL",
+        "01Z5F",
+        "01kRW",
+        "01kt2",
+        "01jVF",
+        "01E71",
+        "01j7e",
+        "011cT"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "55a3ef246fa8fc42ef3dfd19dcfa7225d89c69e4791c88365d72a9db5dc530fa",
+      "candidate": "Pharaoh said to Joseph, “See, I have set you over all the land of Egypt.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Authorizing act, not transfer of throne or identity.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.41.42",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01oMa",
+        "01q6S",
+        "01oC7",
+        "017tN",
+        "01ywE",
+        "01458",
+        "01uFY",
+        "01K3C",
+        "01i1T",
+        "01SuK",
+        "01BZp",
+        "01jjs",
+        "01d63",
+        "0172N",
+        "01WG1",
+        "01UM8",
+        "017Zi",
+        "01LYy",
+        "01CTS",
+        "01Sj7"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "6da8116a35760092eaab97b4bd9230ad51b5c966052f5a2e7630f96bd5fd8a01",
+      "candidate": "Pharaoh removed his signet ring from his hand and put it on Joseph's hand, clothed him in garments of fine linen, and placed a gold chain around his neck.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Tokens of delegated office, not proof of inherent royal identity.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.41.43",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01CYk",
+        "01b6p",
+        "01Nwa",
+        "01YZg",
+        "017E8",
+        "01qwK",
+        "017j7",
+        "01CTX",
+        "01knu",
+        "01rDL",
+        "01uEQ",
+        "01WLm",
+        "01dDb",
+        "01yTq",
+        "01ZtD"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "a6c15b9c8f3d210e09547c59a814cff4f8da9c4c7d0802d9483c5cafa0e21f60",
+      "candidate": "He made him ride in the second chariot that he had, and they called out before him, “Abrek!” Thus he set him over all the land of Egypt.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Abrek uncertain Egyptian or Semitic expression; traditional bow the knee not forced; Swete herald proclamation.",
+        "alternatives": [
+          "they cried before him, “Bow the knee!”"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.41.44",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "015RF",
+        "01x8d",
+        "01UUF",
+        "01ceG",
+        "01Zon",
+        "01QFn",
+        "01Uiw",
+        "01pHM",
+        "01Ztn",
+        "017z1",
+        "01F2o",
+        "01zvk",
+        "01dAz",
+        "016H1",
+        "01kpn",
+        "01SSo",
+        "01Lga"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "7a6c1bf52e0671b9b29fc5eede3ff6d52bbb2df5f0b9358876c64f9ac6acc36c",
+      "candidate": "Pharaoh said to Joseph, “I am Pharaoh, and without you no man shall lift up his hand or his foot in all the land of Egypt.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Royal authorizer expressly retains identity; scope governmental.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.41.45",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01M2Y",
+        "012dQ",
+        "01pxv",
+        "01Ry2",
+        "01mqD",
+        "01qKE",
+        "018Ns",
+        "01oWu",
+        "01bis",
+        "01Ncv",
+        "011aV",
+        "01DAD",
+        "01qVh",
+        "01C1r",
+        "01YPq",
+        "01xmZ",
+        "01cPs",
+        "01cgd",
+        "01QJV",
+        "01N5e",
+        "01PgN"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "9126d0cf76dc30097a47effca7a0a0e5c09ec23b01a4d354c5772382807038a3",
+      "candidate": "Pharaoh called Joseph's name Zaphenath-paneah and gave him Asenath daughter of Potiphera, priest of On, as wife. Joseph went out over the land of Egypt.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Egyptian name etymology uncertain; Potiphera not identified with Potiphar. Egyptian mother relevant to 48:5.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.41.46",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01gba",
+        "01sxs",
+        "01UK5",
+        "01RvJ",
+        "01G8F",
+        "016Bg",
+        "01vBR",
+        "01f6V",
+        "01Cjs",
+        "01a1i",
+        "01oK5",
+        "01Q2X",
+        "01jbQ",
+        "01muR",
+        "012YG",
+        "01T31",
+        "01xnk"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "77adf2118d6684128290288b0b09392803239de983c3c0703e63e98e08440cfc",
+      "candidate": "Joseph was thirty years old when he stood before Pharaoh king of Egypt. Joseph went out from Pharaoh's presence and passed through all the land of Egypt.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Age 17 at 37:2; thirteen-year age difference, not precisely years imprisoned.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.41.47",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01roS",
+        "01tLT",
+        "014wt",
+        "014L1",
+        "01qvj",
+        "01gRB"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "48f20b508733da12130288958be3f1eb0e185871c880b9fbe947134563175191",
+      "candidate": "During the seven years of abundance the land produced by handfuls.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Liqematsim abundant yield; no quantitative actual yield supplied.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.41.48",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01Kg2",
+        "01WKF",
+        "01NVt",
+        "01C5w",
+        "01sxh",
+        "01rgu",
+        "01uTc",
+        "01Xur",
+        "019FZ",
+        "01YDD",
+        "01F5c",
+        "01P3W",
+        "01WFe",
+        "01wPu",
+        "01Y6Q",
+        "01ivc",
+        "01fcQ",
+        "01XdM",
+        "01sDz",
+        "01NzS"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "e012e18354baf40dcdd9318e3583d033c66a6fdbb0ad1f035441a8961a2b12dd",
+      "candidate": "He gathered all the food of the seven years that were in the land of Egypt and put food in the cities; the food of the fields surrounding each city he put within it.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Local storage implements preparation; all food idiomatic scope, compare fifth proposal.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.41.49",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "013mM",
+        "01pvj",
+        "01WKC",
+        "01eKc",
+        "01Bqd",
+        "01uNm",
+        "018C9",
+        "01pYR",
+        "01RDh",
+        "01h7h",
+        "01AVP",
+        "01Xu4",
+        "01jjn",
+        "01aXT"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "0160e84336dd1938cf81f9da2e289c30c560f4e00c232b24642f3d695f5bba1d",
+      "candidate": "Joseph piled up grain like the sand of the sea, very much, until he ceased counting, for it was beyond counting.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Abundance simile, not infinite stock.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.41.50",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01jqX",
+        "01588",
+        "01HZr",
+        "01fuE",
+        "01FKN",
+        "01MR1",
+        "01P59",
+        "01NHM",
+        "016ie",
+        "01zf1",
+        "01ZhT",
+        "01CcZ",
+        "01N7D",
+        "01nYq",
+        "01eYj",
+        "01rSN",
+        "01u8a"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "72a59f8d6190d4eb7508a067c32e1a057c2fb5e454ee918eb9bb8bb72ab252dc",
+      "candidate": "To Joseph were born two sons before the year of famine came, whom Asenath daughter of Potiphera, priest of On, bore to him.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Egyptian maternal ancestry explicit; both incorporated in 48:5.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.41.51",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01FxH",
+        "01WRg",
+        "01TY2",
+        "01Z6G",
+        "01Dwt",
+        "01MXa",
+        "01UgU",
+        "01qkx",
+        "01etW",
+        "01QHL",
+        "01Jve",
+        "01UZQ",
+        "01qHb",
+        "01Nmk",
+        "01xRZ",
+        "013SG"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "f937372219022b3da971fb40e93044c5796e18bfdf92b1feefc25b52934263f7",
+      "candidate": "Joseph called the name of the firstborn Manasseh, “For God has made me forget all my toil and all my father's house.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Name linked to forgetting distress; cannot denote complete erasure because 42:9 and later recognition.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.41.52",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "018wY",
+        "01zuf",
+        "016uN",
+        "01H1E",
+        "01zCA",
+        "01P4R",
+        "016va",
+        "01F9g",
+        "01JAD",
+        "01m7B"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "0064bb067b50799cd88388c52d5f8d83c6926756119277a3037222e436e8351c",
+      "candidate": "He called the name of the second Ephraim, “For God has made me fruitful in the land of my affliction.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Fruitfulness amid affliction; does not deny suffering. Swete has God raised me up in land of humiliation.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.41.53",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01yqE",
+        "01nv7",
+        "015Z7",
+        "01nKs",
+        "01W1K",
+        "01r7Q",
+        "01Ndj",
+        "01VfV"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "1d2b254c9e2001cb63af8f27af685f93fe47400247a316270978f5b026d09117",
+      "candidate": "The seven years of abundance that were in the land of Egypt came to an end.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "End of first phase.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.41.54",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "018pD",
+        "01oAf",
+        "01rVA",
+        "01EoU",
+        "014ez",
+        "01eJa",
+        "01sDu",
+        "012tZ",
+        "01wgF",
+        "016gF",
+        "018pT",
+        "01qLB",
+        "01sMM",
+        "01yRG",
+        "01Qee",
+        "012LB",
+        "01jte"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "0a73c45e21c264031112a46c2780998410750c6d719aac4b68078f36b66bc82c",
+      "candidate": "The seven years of famine began to come, just as Joseph had said. Famine was in all the lands, but throughout the land of Egypt there was bread.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Narrator verifies temporal phase and stored provision. Retained Swete edition reads no loaves in Egypt, contrary to MT; do not silently harmonize.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.41.55",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01gEo",
+        "01qDA",
+        "01aXh",
+        "01b61",
+        "01Dt6",
+        "01aNs",
+        "01g3i",
+        "01Dko",
+        "01htp",
+        "01Ekv",
+        "01SAk",
+        "01t6Q",
+        "01Pa4",
+        "018sT",
+        "01cLX",
+        "01mFC",
+        "01eYV",
+        "01xQ1",
+        "01yDo",
+        "011rV"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "78ecb69fc70794680942480bcf88db643cc4f3bf37c283bf49e751fbf88ba980",
+      "candidate": "All the land of Egypt became hungry, and the people cried to Pharaoh for bread. Pharaoh said to all Egypt, “Go to Joseph; what he says to you, do.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Delegated direction remains under Pharaoh.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.41.56",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01dmU",
+        "01UTs",
+        "01uJF",
+        "01Gm5",
+        "01cgc",
+        "01G8d",
+        "0148D",
+        "01g72",
+        "018Tz",
+        "01wEQ",
+        "01epy",
+        "01TEN",
+        "01sA5",
+        "01q7f",
+        "01jXr",
+        "01hJ4",
+        "01aMS",
+        "01jm6"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "f88e855944deab8e58db11e6e98f7265a4681218e48cd60907b5ce4c68c32ea8",
+      "candidate": "The famine was over all the face of the land. Joseph opened all the stores and sold grain to Egypt, for the famine grew severe in the land of Egypt.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "MT opened all that was in them; stores contextually supplied, Swete granaries.",
+        "alternatives": [
+          "Joseph opened all that was in them"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.41.57",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01yn7",
+        "01Kxn",
+        "01fEj",
+        "0124p",
+        "01RCs",
+        "01xmf",
+        "01XR5",
+        "01rnq",
+        "01L4u",
+        "01K1L",
+        "01deZ",
+        "0188i"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "b01a4802d66a2827f8d455ecf767c3ed15adabefdc0884862f757d5f0b838d82",
+      "candidate": "All the lands came to Egypt to buy grain from Joseph, because the famine was severe throughout all the lands.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Collective geographical language; not evidence of every person or continent.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    }
+  ]
+}

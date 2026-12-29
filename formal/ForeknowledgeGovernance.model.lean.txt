@@ -1,0 +1,232 @@
+/-! Scoped observations, typed relations and countervaluations. No doctrinal axioms. -/
+
+inductive Official where | cupbearer | baker deriving DecidableEq
+inductive OfficialOutcome where | restored | hanged deriving DecidableEq
+def dreamDays (_ : Official) : Nat := 3
+def predictedOutcome : Official → OfficialOutcome
+ | .cupbearer => .restored | .baker => .hanged
+def narratedOutcome : Official → OfficialOutcome
+ | .cupbearer => .restored | .baker => .hanged
+
+theorem same_three_days_distinct_outcomes : dreamDays .cupbearer = dreamDays .baker ∧ predictedOutcome .cupbearer ≠ predictedOutcome .baker := by decide
+
+theorem both_interpretations_match_narrated_outcomes (x : Official) : predictedOutcome x = narratedOutcome x := by cases x <;> rfl
+
+structure InterpretationFrame where
+  favorableReport : Bool
+  fulfilledOutcome : Bool
+  interpretationDivinelyAttributed : Bool
+  josephMediatesReport : Bool
+  selfOriginatingKnowledge : Bool
+  deriving DecidableEq
+
+def intA : InterpretationFrame := ⟨true,true,true,true,false⟩
+
+def intB : InterpretationFrame := ⟨true,false,true,true,false⟩
+
+def intC : InterpretationFrame := ⟨true,true,true,true,true⟩
+
+theorem favorability_does_not_establish_accuracy : intA.favorableReport = intB.favorableReport ∧ intA.fulfilledOutcome ≠ intB.fulfilledOutcome := by decide
+
+theorem source_attribution_and_mediation_do_not_make_joseph_source : intA.interpretationDivinelyAttributed = intC.interpretationDivinelyAttributed ∧ intA.josephMediatesReport = intC.josephMediatesReport ∧ intA.selfOriginatingKnowledge ≠ intC.selfOriginatingKnowledge := by decide
+
+inductive DreamRepresentation where | cattle | grain deriving DecidableEq
+inductive HarvestPeriod where | abundance | famine deriving DecidableEq
+def singleForecast : List HarvestPeriod := List.replicate 7 .abundance ++ List.replicate 7 .famine
+def forecast (_ : DreamRepresentation) := singleForecast
+
+theorem two_dream_representations_one_forecast : forecast .cattle = forecast .grain := by decide
+
+theorem seven_plus_seven_not_twenty_eight_years : singleForecast.length = 14 ∧ (singleForecast ++ singleForecast).length = 28 := by decide
+
+theorem abundance_precedes_famine : singleForecast = List.replicate 7 .abundance ++ List.replicate 7 .famine := by decide
+
+structure RepetitionFrame where
+  dreamRepeated : Bool
+  specificMatterEstablishedByGod : Bool
+  specificMatterHastened : Bool
+  everyRepeatedDreamDivinelyEstablished : Bool
+  deriving DecidableEq
+
+def repeatA : RepetitionFrame := ⟨true,true,true,false⟩
+
+def repeatB : RepetitionFrame := ⟨true,true,true,true⟩
+
+theorem specific_repetition_not_universal_revelation_rule : repeatA.dreamRepeated = repeatB.dreamRepeated ∧ repeatA.specificMatterEstablishedByGod = repeatB.specificMatterEstablishedByGod ∧ repeatA.specificMatterHastened = repeatB.specificMatterHastened ∧ repeatA.everyRepeatedDreamDivinelyEstablished ≠ repeatB.everyRepeatedDreamDivinelyEstablished := by decide
+
+inductive ProcessStage where | disclosure | proposal | approval | storage | onset deriving DecidableEq
+def stageIndex : ProcessStage → Nat
+ | .disclosure => 0 | .proposal => 1 | .approval => 2 | .storage => 3 | .onset => 4
+def reserves (deposits : List Nat) := deposits.foldl (· + ·) 0
+
+theorem disclosure_proposal_authorization_storage_onset_distinct : stageIndex .disclosure < stageIndex .proposal ∧ stageIndex .proposal < stageIndex .approval ∧ stageIndex .approval < stageIndex .storage ∧ stageIndex .storage < stageIndex .onset := by decide
+
+theorem same_forecast_different_reserves_under_different_action : reserves (List.replicate 7 1) = 7 ∧ reserves (List.replicate 7 0) = 0 := by decide
+
+structure PolicyFrame where
+  comingFamineDisclosed : Bool
+  josephProposesStorage : Bool
+  pharaohApproves : Bool
+  storageImplemented : Bool
+  proposalExplicitDivineCommand : Bool
+  universalFiscalRule : Bool
+  deriving DecidableEq
+
+def policyA : PolicyFrame := ⟨true,true,true,true,false,false⟩
+
+def policyB : PolicyFrame := ⟨true,true,true,true,true,false⟩
+
+def policyC : PolicyFrame := ⟨true,true,true,true,false,true⟩
+
+theorem disclosure_not_identical_to_direct_policy_command : policyA.comingFamineDisclosed = policyB.comingFamineDisclosed ∧ policyA.josephProposesStorage = policyB.josephProposesStorage ∧ policyA.pharaohApproves = policyB.pharaohApproves ∧ policyA.storageImplemented = policyB.storageImplemented ∧ policyA.proposalExplicitDivineCommand ≠ policyB.proposalExplicitDivineCommand := by decide
+
+theorem context_specific_reserve_not_universal_fiscal_rule : policyA.comingFamineDisclosed = policyC.comingFamineDisclosed ∧ policyA.josephProposesStorage = policyC.josephProposesStorage ∧ policyA.universalFiscalRule ≠ policyC.universalFiscalRule := by decide
+
+inductive OfficeHolder where | pharaoh | joseph deriving DecidableEq
+inductive OfficeDomain where | throne | landManagement deriving DecidableEq
+def governs : OfficeHolder → OfficeDomain → Bool
+ | .pharaoh, _ => true | .joseph, .landManagement => true | .joseph, .throne => false
+
+theorem delegated_governance_does_not_transfer_throne : governs .joseph .landManagement = true ∧ governs .joseph .throne = false ∧ governs .pharaoh .throne = true := by decide
+
+structure SpiritFrame where
+  pharaohAttributesSpirit : Bool
+  godMadeKnownAccordingToPharaoh : Bool
+  discernmentAndWisdomRecognized : Bool
+  speakerOntologyDetermined : Bool
+  fullConversionEstablished : Bool
+  deriving DecidableEq
+
+def spiritA : SpiritFrame := ⟨true,true,true,false,false⟩
+
+def spiritB : SpiritFrame := ⟨true,true,true,true,false⟩
+
+def spiritC : SpiritFrame := ⟨true,true,true,false,true⟩
+
+theorem functional_spirit_attribution_not_ontology_resolution : spiritA.pharaohAttributesSpirit = spiritB.pharaohAttributesSpirit ∧ spiritA.godMadeKnownAccordingToPharaoh = spiritB.godMadeKnownAccordingToPharaoh ∧ spiritA.discernmentAndWisdomRecognized = spiritB.discernmentAndWisdomRecognized ∧ spiritA.speakerOntologyDetermined ≠ spiritB.speakerOntologyDetermined := by decide
+
+theorem pharaohs_spirit_utterance_not_full_conversion : spiritA.pharaohAttributesSpirit = spiritC.pharaohAttributesSpirit ∧ spiritA.godMadeKnownAccordingToPharaoh = spiritC.godMadeKnownAccordingToPharaoh ∧ spiritA.discernmentAndWisdomRecognized = spiritC.discernmentAndWisdomRecognized ∧ spiritA.fullConversionEstablished ≠ spiritC.fullConversionEstablished := by decide
+
+theorem age_difference_not_total_imprisonment : (30 : Nat) - 17 = 13 ∧ (30 : Nat) + 7 = 37 := by decide
+
+structure MemoryFrame where
+  manassehNamingForgetfulness : Bool
+  josephLaterRemembersDreams : Bool
+  erasureOfAllFamilyMemory : Bool
+  deriving DecidableEq
+
+def memoryA : MemoryFrame := ⟨true,true,false⟩
+
+def memoryB : MemoryFrame := ⟨true,false,true⟩
+
+theorem naming_forgetfulness_coexists_with_remembered_dreams : memoryA.manassehNamingForgetfulness = true ∧ memoryA.josephLaterRemembersDreams = true ∧ memoryA.erasureOfAllFamilyMemory = false := by decide
+
+inductive JosephSon where | manasseh | ephraim deriving DecidableEq
+def bornOfAsenath (_ : JosephSon) : Bool := true
+def namedByJacobAsHis (_ : JosephSon) : Bool := true
+
+theorem egyptian_maternal_parentage_and_jacob_incorporation_coexist (s : JosephSon) : bornOfAsenath s = true ∧ namedByJacobAsHis s = true := by cases s <;> decide
+
+theorem first_visit_ten_brothers_not_full_eleven : (10 : Nat) + 1 + 1 = 12 ∧ (10 : Nat) ≠ 11 := by decide
+
+structure SpyFrame where
+  cameToBuyGrain : Bool
+  accusedOfSpying : Bool
+  familyClaimCorroborated : Bool
+  everyHonestyClaimEstablished : Bool
+  deriving DecidableEq
+
+def spyA : SpyFrame := ⟨true,true,true,false⟩
+
+def spyB : SpyFrame := ⟨true,true,true,true⟩
+
+theorem family_claim_corroboration_not_global_integrity : spyA.cameToBuyGrain = spyB.cameToBuyGrain ∧ spyA.accusedOfSpying = spyB.accusedOfSpying ∧ spyA.familyClaimCorroborated = spyB.familyClaimCorroborated ∧ spyA.everyHonestyClaimEstablished ≠ spyB.everyHonestyClaimEstablished := by decide
+
+structure RecognitionFrame where
+  josephRecognizesBrothers : Bool
+  brothersRecognizeJoseph : Bool
+  interpreterPresent : Bool
+  josephComprehendsSpeech : Bool
+  deriving DecidableEq
+
+def recognitionScene : RecognitionFrame := ⟨true,false,true,true⟩
+
+theorem asymmetric_recognition_and_interpreter_not_ignorance : recognitionScene.josephRecognizesBrothers = true ∧ recognitionScene.brothersRecognizeJoseph = false ∧ recognitionScene.interpreterPresent = true ∧ recognitionScene.josephComprehendsSpeech = true := by decide
+
+inductive DetentionPlan where | initial | revised deriving DecidableEq
+def detainedBrothers : DetentionPlan → Nat
+ | .initial => 9 | .revised => 1
+def returningBrothers : DetentionPlan → Nat
+ | .initial => 1 | .revised => 9
+
+theorem revised_detention_releases_eight_more : returningBrothers .revised = returningBrothers .initial + 8 ∧ detainedBrothers .revised = 1 := by decide
+
+theorem both_plans_account_for_ten_brothers (p : DetentionPlan) : detainedBrothers p + returningBrothers p = 10 := by cases p <;> decide
+
+structure GuiltFrame where
+  brothersConfessHarm : Bool
+  reubenReportsPriorWarning : Bool
+  brothersAttributePresentDistress : Bool
+  fullRepentanceEstablished : Bool
+  allSufferingCausedByOwnSin : Bool
+  deriving DecidableEq
+
+def guiltA : GuiltFrame := ⟨true,true,true,false,false⟩
+
+def guiltB : GuiltFrame := ⟨true,true,true,true,false⟩
+
+def guiltC : GuiltFrame := ⟨true,true,true,false,true⟩
+
+theorem confession_distinct_from_complete_repentance : guiltA.brothersConfessHarm = guiltB.brothersConfessHarm ∧ guiltA.reubenReportsPriorWarning = guiltB.reubenReportsPriorWarning ∧ guiltA.fullRepentanceEstablished ≠ guiltB.fullRepentanceEstablished := by decide
+
+theorem brothers_attribution_not_universal_suffering_rule : guiltA.brothersConfessHarm = guiltC.brothersConfessHarm ∧ guiltA.brothersAttributePresentDistress = guiltC.brothersAttributePresentDistress ∧ guiltA.allSufferingCausedByOwnSin ≠ guiltC.allSufferingCausedByOwnSin := by decide
+
+structure SilverFrame where
+  josephOrdersSilverReturned : Bool
+  brothersFindSilver : Bool
+  brothersFear : Bool
+  brothersAttributeToGod : Bool
+  theftByBrothersEstablished : Bool
+  deriving DecidableEq
+
+def silverA : SilverFrame := ⟨true,true,true,true,false⟩
+
+def silverB : SilverFrame := ⟨true,true,true,true,true⟩
+
+theorem returned_silver_and_fear_not_proof_of_theft : silverA.josephOrdersSilverReturned = silverB.josephOrdersSilverReturned ∧ silverA.brothersFindSilver = silverB.brothersFindSilver ∧ silverA.brothersFear = silverB.brothersFear ∧ silverA.theftByBrothersEstablished ≠ silverB.theftByBrothersEstablished := by decide
+
+theorem narrated_proximate_cause_and_reported_divine_attribution_distinct : silverA.josephOrdersSilverReturned = true ∧ silverA.brothersAttributeToGod = true := by decide
+
+structure GriefFrame where
+  josephWeeps : Bool
+  simeonBound : Bool
+  fullReconciliationEstablished : Bool
+  deriving DecidableEq
+
+def griefA : GriefFrame := ⟨true,true,false⟩
+
+def griefB : GriefFrame := ⟨true,true,true⟩
+
+theorem weeping_and_detention_not_complete_reconciliation : griefA.josephWeeps = griefB.josephWeeps ∧ griefA.simeonBound = griefB.simeonBound ∧ griefA.fullReconciliationEstablished ≠ griefB.fullReconciliationEstablished := by decide
+
+inductive PledgePerson where | reuben | judah deriving DecidableEq
+inductive PledgeTarget where | sons | self deriving DecidableEq
+def pledgeTarget : PledgePerson → PledgeTarget
+ | .reuben => .sons | .judah => .self
+
+theorem third_party_pledge_distinct_from_personal_surety : pledgeTarget .reuben ≠ pledgeTarget .judah := by decide
+
+structure SheolFrame where
+  jacobBelievesJosephDead : Bool
+  josephAliveInEgypt : Bool
+  jacobAnticipatesSheol : Bool
+  consciousReunionEstablished : Bool
+  deriving DecidableEq
+
+def sheolA : SheolFrame := ⟨true,true,true,false⟩
+
+def sheolB : SheolFrame := ⟨true,true,true,true⟩
+
+theorem jacobs_premise_contradicted_by_narrative : sheolA.jacobBelievesJosephDead = true ∧ sheolA.josephAliveInEgypt = true := by decide
+
+theorem sheol_lament_not_verified_conscious_reunion : sheolA.jacobBelievesJosephDead = sheolB.jacobBelievesJosephDead ∧ sheolA.josephAliveInEgypt = sheolB.josephAliveInEgypt ∧ sheolA.jacobAnticipatesSheol = sheolB.jacobAnticipatesSheol ∧ sheolA.consciousReunionEstablished ≠ sheolB.consciousReunionEstablished := by decide

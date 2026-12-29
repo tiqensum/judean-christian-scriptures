@@ -1,0 +1,1865 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "verse": "Gen.42.1",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01ZfT",
+        "0152G",
+        "01N5M",
+        "01JRU",
+        "01pra",
+        "01Yo6",
+        "01CAQ",
+        "01TEq",
+        "01GTr",
+        "01XLN",
+        "01MiC"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "fb3b812ad431faac1ae858dfa0a10506d0c5f23afc57f5f3a06c503b849f37de",
+      "candidate": "Jacob saw that there was grain for purchase in Egypt, and Jacob said to his sons, “Why do you look at one another?”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Shever grain for sale, not generic grain alone.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.42.2",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01ewd",
+        "01Xm3",
+        "01cZD",
+        "01psT",
+        "01wuz",
+        "019nd",
+        "01gq2",
+        "01ueT",
+        "01W5U",
+        "01jzY",
+        "01QJ3",
+        "01J5H",
+        "01a1r",
+        "017yf",
+        "01Z74"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "0e3998e550557f16493397960efe60c1286b418cea35ae66202aacdd96d1fa4d",
+      "candidate": "He said, “Look, I have heard that there is grain for purchase in Egypt. Go down there and buy for us from there, that we may live and not die.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Explicit survival purpose.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.42.3",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01uBg",
+        "015Xv",
+        "01m5X",
+        "01Bjb",
+        "01oAv",
+        "01Gdt",
+        "0188w"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "2d4479f9717ba8a47fa2919bfcb316ce77de58333fd18f81787aa3d8042604e5",
+      "candidate": "Ten of Joseph's brothers went down to buy grain from Egypt.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Ten excludes Benjamin and Joseph.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.42.4",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01Jzr",
+        "01wJJ",
+        "01t9j",
+        "01QYJ",
+        "01tyK",
+        "01wkv",
+        "011YQ",
+        "01Ghq",
+        "01Fds",
+        "01xXm",
+        "01stb",
+        "011tj",
+        "011s1",
+        "01Dzq"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "f287f1799ba3b1f00850586cbe8489862df13a8afb64dcc672b1f4155aa59626",
+      "candidate": "But Benjamin, Joseph's brother, Jacob did not send with his brothers, for he said, “Lest harm befall him.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Jacob's fear, not forecast of harm.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.42.5",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01dbw",
+        "011Hs",
+        "01B2f",
+        "01ov9",
+        "01KmL",
+        "01ZwV",
+        "015Wn",
+        "01oKo",
+        "01GTe",
+        "01gBU",
+        "01GqP"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "45748e72ceebd2b8a05719d89076a6a4d0b4c0167b4932b86e38f1d85302843b",
+      "candidate": "The sons of Israel came to buy among those who were coming, for the famine was in the land of Canaan.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Canaan shares regional famine.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.42.6",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01ezM",
+        "01WoC",
+        "0174X",
+        "011Rw",
+        "019PW",
+        "01WpH",
+        "014z7",
+        "01AQN",
+        "01FKS",
+        "017dZ",
+        "01WWm",
+        "01J4g",
+        "01Zze",
+        "01N9E",
+        "01zMg",
+        "01zXq",
+        "01UYn"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "84d90a8b4667d04542026c64880eacd96d633e79d1e851af784346334e393aea",
+      "candidate": "Joseph was the governor over the land; he was the one selling grain to all the people of the land. Joseph's brothers came and bowed down to him with their faces to the ground.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Ten brothers bow: partial correspondence to 37:7–10, not all referents. Political homage.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.42.7",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01QwE",
+        "01uXC",
+        "01yjg",
+        "01K4q",
+        "015Ai",
+        "01DM8",
+        "01p4y",
+        "01t2s",
+        "01HjT",
+        "018sx",
+        "01UN6",
+        "01j7p",
+        "01AiF",
+        "01QGB",
+        "01BPd",
+        "01d1J",
+        "01Kgf",
+        "01b3Q",
+        "01b6Z"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "35a31a499c25ed88737930ccac30fecb2938dc32e08f1f767384bf7663152fab",
+      "candidate": "Joseph saw his brothers and recognized them, but he made himself a stranger to them and spoke harshly to them. He said to them, “From where have you come?” They said, “From the land of Canaan, to buy food.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Nakar recognition versus making strange; report agrees with narrated purpose.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.42.8",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01SJi",
+        "01xET",
+        "01a3L",
+        "013Vo",
+        "01cCa",
+        "01QKB",
+        "01nSX"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "9f35770a2e6204967bd0e297b3fccd961c22ea8c5bfea75ec2cb29d88c4be661",
+      "candidate": "Joseph recognized his brothers, but they did not recognize him.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Asymmetric recognition.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.42.9",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01n1X",
+        "01kLo",
+        "01NN9",
+        "0156q",
+        "01eUN",
+        "01XdY",
+        "012Tq",
+        "01RUH",
+        "01Qf8",
+        "01ZHR",
+        "017t7",
+        "01ez3",
+        "01A2p",
+        "01FnZ",
+        "01fBM",
+        "01RVk"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "bbc85739b826928424a2d6037dc86c96607b6305580da8221c87e9f2589b9a43",
+      "candidate": "Joseph remembered the dreams he had dreamed about them, and said to them, “You are spies! You have come to see the exposed places of the land.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Remembers despite 41:51; accusation distinguished from actual stated purpose; no exhaustive motive supplied.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.42.10",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01V2f",
+        "01u3B",
+        "018yL",
+        "01JrR",
+        "01mYW",
+        "01ghY",
+        "014RR",
+        "01293"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "8c78d81c63018893952a12ac9f582625cb88516b5300fcafcb8e50cc6d2aa8ba",
+      "candidate": "They said to him, “No, my lord; your servants have come to buy food.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Denial and purpose.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.42.11",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01KGP",
+        "01EVk",
+        "01L1F",
+        "01M5b",
+        "01jAv",
+        "0125a",
+        "01cuH",
+        "01ioE",
+        "01SZN",
+        "0126W",
+        "017Hp"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "a6920bb4f0523a9d10a0b68b062cea454948c8561bb06bd699f8908ab6671444",
+      "candidate": "We are all sons of one man. We are honest men; your servants have not been spies.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Kenim upright/honest is speaker claim; not global righteousness.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.42.12",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01ekA",
+        "01hAz",
+        "016Sy",
+        "01oMv",
+        "01gzR",
+        "01DKe",
+        "01gVX",
+        "01xkN"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "111232ab94d48763a2e157109a1abdf88f1070bd8558d31a02e5b800d60732d3",
+      "candidate": "He said to them, “No, for you have come to see the exposed places of the land.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Repeated accusation not independent proof.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.42.13",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01cgq",
+        "01rBX",
+        "01jie",
+        "01uzN",
+        "018jo",
+        "014wr",
+        "01izD",
+        "01N8R",
+        "01Vrd",
+        "01Um1",
+        "013Ra",
+        "01sXf",
+        "013zs",
+        "01LKu",
+        "01d8y",
+        "01d28",
+        "01ze6",
+        "01L5b"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "2e8511088acd4c918a63a97f2559641d1b1e445de2071cb1ad82c85c96a4b786",
+      "candidate": "They said, “Your servants were twelve brothers, sons of one man in the land of Canaan. Look, the youngest is with our father today, and one is no more.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Reported family status; Joseph alive despite claim.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.42.14",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01rQe",
+        "019is",
+        "01fAE",
+        "01eBt",
+        "01UBK",
+        "016sd",
+        "01mJY",
+        "01zWA",
+        "01QG7",
+        "018tr"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "047341c8380d9c743f80e453e2805da7118c461120ee0bd275fd3fe483d6dde6",
+      "candidate": "Joseph said to them, “It is just as I spoke to you, saying, ‘You are spies.’",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Claim repeated, not narrator-certified.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.42.15",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "017mi",
+        "01NRr",
+        "01Mkc",
+        "01cDV",
+        "01ciP",
+        "01Mrw",
+        "01rdK",
+        "01vFV",
+        "01XhG",
+        "01kNi",
+        "01vsu",
+        "01ZVK",
+        "01wwC"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "b6ea2f6f59a03fb886dbf90ff4ff26c7a3e8d9ab0a5ef3cb415a4526a41b2cf8",
+      "candidate": "By this you shall be tested: by the life of Pharaoh, you shall not go out from here unless your youngest brother comes here.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Oath and proposed test; verifies family claim, not unrestricted truth.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.42.16",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01NhX",
+        "01fAp",
+        "01L9c",
+        "01axp",
+        "01qRU",
+        "01eJU",
+        "014w3",
+        "01Dax",
+        "01KGu",
+        "01hoA",
+        "01Puy",
+        "012C4",
+        "01u7i",
+        "01qXa",
+        "01yuK",
+        "01RvA",
+        "01kzo",
+        "01wkS",
+        "01a3u"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "4a0626bbd13e5ec495fcb6d1203d24e1b62906a2aecf3a49c455e7478f13f74d",
+      "candidate": "Send one of you and let him bring your brother, while you are confined, and your words will be tested whether truth is with you. If not, by the life of Pharaoh, you are spies.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Initial proposal one sent, others detained; test scope cannot establish every claim about character.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.42.17",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01ecm",
+        "01oo3",
+        "01uYC",
+        "01gmh",
+        "01ezr",
+        "01vHF"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "ede1fc5b6b0f05fac3aee69e9e4c63752e6c444b8775c95b62af1041ab29df11",
+      "candidate": "He gathered them into custody for three days.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Duration explicit.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.42.18",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01XxF",
+        "01nT1",
+        "01JY7",
+        "016bS",
+        "01Dec",
+        "016ji",
+        "01SSR",
+        "01m9X",
+        "01oMR",
+        "01mLR",
+        "01MWW",
+        "01JRn"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "ec5a3b9f4f0bb7b8be8d61e47648159e76b98555c2bf461bce6f90a47ba4996d",
+      "candidate": "Joseph said to them on the third day, “Do this and live; I fear God.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Self-reported fear; change of conditions follows.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.42.19",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "0146c",
+        "01CGZ",
+        "01uJz",
+        "01zk4",
+        "01wBd",
+        "01Zwf",
+        "01jfJ",
+        "015kD",
+        "01xvY",
+        "01XMU",
+        "01S25",
+        "01HEs",
+        "01JAA",
+        "01vy9"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "583990ffc5c5ec5233890367a913478c1e4db9069829440b08d83dedaa9453ef",
+      "candidate": "If you are honest men, let one of your brothers be confined in the house of your custody, while you go and bring grain for the famine of your households.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Revised scope: one held, others bring grain, preserving households.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.42.20",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01sBq",
+        "013WT",
+        "011rr",
+        "01BNx",
+        "01isY",
+        "01tC4",
+        "01XNS",
+        "01ttH",
+        "01Qka",
+        "01rdo",
+        "01q1v"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "9e10bac1df563e6f3af1eb9b41e2cb9bffaa8c7851cbf2609f9e96f4f43f2eb0",
+      "candidate": "Bring your youngest brother to me, and your words will be shown trustworthy, and you will not die.” And they did so.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Specific corroboration, not comprehensive honesty test. Swete adds explicit if not, you will die.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.42.21",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01jb7",
+        "01EX5",
+        "01zXL",
+        "01kUh",
+        "01AGd",
+        "01av5",
+        "016Ys",
+        "01tgC",
+        "01DHR",
+        "01ftQ",
+        "01Ln4",
+        "01bUE",
+        "01mmE",
+        "01vqu",
+        "016UX",
+        "011KC",
+        "01oCL",
+        "01zor",
+        "01Pvi",
+        "01821",
+        "01RVR",
+        "01Hzt",
+        "01KtC"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "c362e264f5fbd057f0334501d1997a1f4d56fa11e08a3b227d7cdc329db9f88f",
+      "candidate": "They said to one another, “Truly we are guilty concerning our brother, for we saw the distress of his life when he pleaded with us, and we did not listen. Therefore this distress has come upon us.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Nephesh his life/person; reciprocal tsarah distress. Retrospective confession adds pleas; attribution by brothers, not universal theory of suffering.",
+        "alternatives": [
+          "we saw the distress of his person"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.42.22",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01ju2",
+        "01PmT",
+        "01J2z",
+        "01RGf",
+        "01sBF",
+        "01DHf",
+        "01ra6",
+        "01j1Y",
+        "01BMc",
+        "01ocX",
+        "01sQB",
+        "017Zs",
+        "01xYb",
+        "01TKt",
+        "01H6y",
+        "01YfZ",
+        "01iVb"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "63e8234e9e51949c2e4fa25cf69d997618bb52a9ab9195499f0b034fa7e967bb",
+      "candidate": "Reuben answered them, saying, “Did I not tell you, ‘Do not sin against the boy,’ but you did not listen? And look, his blood is being required.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Compare Gen 9:5,4:10; Reuben's attribution, not proof Joseph is dead.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.42.23",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01DDV",
+        "01Fkc",
+        "01SeN",
+        "01J8X",
+        "01x82",
+        "01Euz",
+        "01vke",
+        "01iwP",
+        "01PQm"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "5003e0bcf365ed1b4f1ecc5aa6ffe69a0e60ecb27cd1c671361ea1a51b704d28",
+      "candidate": "They did not know that Joseph understood them, for the interpreter was between them.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Interpreter's presence does not mean Joseph lacks comprehension.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.42.24",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01dMQ",
+        "016dG",
+        "01QU5",
+        "017M9",
+        "01DNT",
+        "01sty",
+        "01but",
+        "01D5u",
+        "01kXj",
+        "01C4V",
+        "01ZPH",
+        "01jvW",
+        "01DRL",
+        "017bo"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "5f88f8500b63b4e1d9101df48f56cde3ce72760a5a19d419e132ffea30ba3915",
+      "candidate": "He turned away from them and wept. He returned to them and spoke to them, took Simeon from among them, and bound him before their eyes.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Weeping and accountability coexist; reason for choosing Simeon unspecified.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.42.25",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01ymq",
+        "01Mi1",
+        "016VN",
+        "013x3",
+        "016zT",
+        "01RK7",
+        "01FSg",
+        "01wbN",
+        "017aF",
+        "01pvF",
+        "01bxM",
+        "01mGt",
+        "012FZ",
+        "014jT",
+        "012QP",
+        "01Qec",
+        "01cw2",
+        "01BzX"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "005f6c2f52fce8b6df3916810ea53274752728193449b0ab5b187d65892299e3",
+      "candidate": "Joseph commanded that their vessels be filled with grain, that their silver be returned, each to his sack, and that provisions be given them for the way. Thus it was done for them.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Narrated proximate cause of return, not theft by brothers.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.42.26",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01NmR",
+        "01J7d",
+        "01fP5",
+        "01aF8",
+        "01Rav",
+        "01oWL",
+        "01KdZ"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "17a79aeedda8cc6f572012e41889d12c497706e64f98323cdcb8c4cbc35a698b",
+      "candidate": "They loaded their grain upon their donkeys and went from there.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Departure.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.42.27",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01UnK",
+        "012KS",
+        "01738",
+        "01h9i",
+        "013td",
+        "01y7B",
+        "01992",
+        "01wAu",
+        "01GAo",
+        "01Xdo",
+        "01C1u",
+        "01oMy",
+        "01g3V",
+        "01VU3",
+        "01FGx"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "fe48a72edda17753d2c80b76804ae36a875ff35ede8596bb1825507ff776d8ce",
+      "candidate": "One opened his sack to give fodder to his donkey at the lodging place, and saw his silver; look, it was in the mouth of his sack.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "One discovers silver now; all discover later.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.42.28",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01vtf",
+        "01AcQ",
+        "01Xar",
+        "01CK3",
+        "011XE",
+        "01gc6",
+        "01SpB",
+        "0161q",
+        "014Fh",
+        "01VpB",
+        "01okn",
+        "01d6M",
+        "013bX",
+        "0123Z",
+        "01MsX",
+        "01xyx",
+        "01kTJ",
+        "01zFp",
+        "01xND",
+        "01uEt"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "ee319796f3012a3d6b316c2347435ba98cfb6f2b9474fe9043bd4a9bf58e2adb",
+      "candidate": "He said to his brothers, “My silver has been returned, and look, it is in my sack!” Their hearts failed them, and they trembled, saying to one another, “What is this God has done to us?”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Fear and attribution in speech; narrator supplies Joseph's order v25; causal levels not collapsed.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.42.29",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01J7a",
+        "01GBP",
+        "01mjk",
+        "01NKg",
+        "014BJ",
+        "018rP",
+        "01oBy",
+        "01YNu",
+        "01Mny",
+        "01sdt",
+        "01pvH",
+        "012mb",
+        "01eMy"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "82674318955f3d1099e3135eda025576cfcece10d8724dc1a26d3f7ee1a338eb",
+      "candidate": "They came to Jacob their father in the land of Canaan and told him all that had happened to them, saying,",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Retelling in speech, not independent witness.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.42.30",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01ykj",
+        "01tYY",
+        "01QGW",
+        "01fw2",
+        "01KXm",
+        "0183Y",
+        "01CQD",
+        "01HkE",
+        "01ax6",
+        "01FaF",
+        "01Nid"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "358526205664762a524be060bb3ec832bae29eab5a5ce04e9c522ea2d3a1a982",
+      "candidate": "“The man, the lord of the land, spoke harshly to us and regarded us as spies of the land.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Report of treatment.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.42.31",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "013xs",
+        "01xj9",
+        "01gLq",
+        "01EaX",
+        "01hYZ",
+        "01WKk",
+        "016p3"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "033ce8a146cdd743889da783b1525913a6d388c24edd91f9ddf90ac3a5354da9",
+      "candidate": "We said to him, ‘We are honest men; we have not been spies.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Their assertion, not universal righteousness.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.42.32",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "0199U",
+        "01mua",
+        "01Gua",
+        "01oNd",
+        "01QR9",
+        "01Kxh",
+        "01emt",
+        "01jWt",
+        "0178r",
+        "01HUN",
+        "01CJK",
+        "016Bq",
+        "01H6Z",
+        "01icG"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "afbbbf384002aa66d1a009209352590a74ad9e2131db4c4554411467edf98ecf",
+      "candidate": "We are twelve brothers, sons of our father; one is no more, and the youngest is today with our father in the land of Canaan.’",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "False belief concerning Joseph, partly verifiable family relation.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.42.33",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01AVC",
+        "01vik",
+        "01BmD",
+        "013Z7",
+        "01tzP",
+        "01RKB",
+        "012wN",
+        "01mCo",
+        "01VSK",
+        "0117E",
+        "01ZHH",
+        "01mzp",
+        "01xNX",
+        "01JHQ",
+        "01a12",
+        "019q2",
+        "01asr",
+        "01BSL",
+        "01xgS"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "9dcd65ca7b9c167457b2e17c0240afedab3c76b48b70aac46985d3e112c072f5",
+      "candidate": "The man, the lord of the land, said to us, ‘By this I will know that you are honest: leave one of your brothers with me, take grain for the famine of your households, and go.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Retelling revised proposal; leave with me understates custody.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.42.34",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01Q7Y",
+        "01Uta",
+        "01QX3",
+        "01YuB",
+        "01uJh",
+        "01zAo",
+        "0175L",
+        "01apK",
+        "01RsX",
+        "01XWS",
+        "01Gtc",
+        "01kFo",
+        "01yDq",
+        "01hWL",
+        "01xbw",
+        "01cvG",
+        "011Xt",
+        "01LTb",
+        "01jLf",
+        "01Q5m"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "a3a8cc8cda0f1908200ca2d4fdf730beb946c213ee30ffa9a4ede73f43d54b5b",
+      "candidate": "Bring your youngest brother to me, and I will know that you are not spies but honest. I will give your brother to you, and you may trade in the land.’”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Trading reported by speakers, not explicitly in v20; distinguish retelling and prior narration.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.42.35",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "018GR",
+        "012uz",
+        "01cCr",
+        "0195N",
+        "014mE",
+        "01QhJ",
+        "01Jtf",
+        "01ESi",
+        "01uzG",
+        "01KHk",
+        "01w7n",
+        "01y9W",
+        "01ACp",
+        "01Vyf",
+        "01WyY",
+        "01NnB"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "59b6e31cdc3a7ff565efd9c83fb84c75e4571b0167959ae61a858212d671801e",
+      "candidate": "As they emptied their sacks, look, each man's bundle of silver was in his sack. When they and their father saw the bundles of silver, they were afraid.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "All discover silver; consistent with one earlier.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.42.36",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01fhh",
+        "01Yvr",
+        "01t31",
+        "01kjm",
+        "0121H",
+        "01Cbr",
+        "0123Q",
+        "01jJq",
+        "01DVN",
+        "01xMJ",
+        "01EzF",
+        "01X2H",
+        "01wJ6",
+        "01LQy",
+        "01YhD",
+        "01ETb"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "394baa1a34068839f6c76fa74d2c48bbfea037ee7f3e82204d8ef98788355c8a",
+      "candidate": "Jacob their father said to them, “You have bereaved me: Joseph is no more, Simeon is no more, and you would take Benjamin. All these things are against me.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Jacob's belief about absent sons; not same actual fate.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.42.37",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01Qet",
+        "01tLz",
+        "01bYE",
+        "01WPG",
+        "01BLw",
+        "01FP4",
+        "01Yvo",
+        "01FwY",
+        "012F8",
+        "01PRF",
+        "01gaE",
+        "01RkV",
+        "01QSE",
+        "01QdJ",
+        "01KzM",
+        "01JST",
+        "01pXe",
+        "01KT5",
+        "01oa7",
+        "01tQC"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "55dd4ab6b56b91363523818bfcd12bddb0c4137ba954414f0637f182fc8ef9a0",
+      "candidate": "Reuben spoke to his father, saying, “You may put my two sons to death if I do not bring him to you. Put him in my hand, and I will return him to you.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Third-party pledge distinct from Judah's own accountability in 43:9,44:32–33; not endorsed as norm.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.42.38",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01mjH",
+        "01io1",
+        "015CY",
+        "01Avf",
+        "01CX6",
+        "012za",
+        "01rb3",
+        "01iZ7",
+        "01CFM",
+        "01nVr",
+        "01Hwj",
+        "01nWJ",
+        "01pjA",
+        "019vE",
+        "01AAE",
+        "01Hjp",
+        "01hW7",
+        "01GwM",
+        "01fZG",
+        "01KCF",
+        "01AEB",
+        "01E2o"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "97bdeb91ec82f5326ca03772618136c0d3c0867d02a8c56206cc910b567e4aa4",
+      "candidate": "He said, “My son shall not go down with you, for his brother is dead and he alone is left. If harm befalls him on the way you go, you will bring my gray hairs down in sorrow to Sheol.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Jacob believes Joseph dead contrary to narrative; Sheol mortality and sorrow, not verified conscious reunion. Compare 37:35,44:29–31.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    }
+  ]
+}

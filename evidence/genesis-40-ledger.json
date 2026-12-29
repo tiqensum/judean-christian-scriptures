@@ -1,0 +1,1125 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "verse": "Gen.40.1",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01ajR",
+        "01uwb",
+        "01keC",
+        "015Bm",
+        "01YXW",
+        "01Fdx",
+        "01RSt",
+        "01Vt9",
+        "01Pi1",
+        "01bh6",
+        "013y9",
+        "01oVF"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "3caf414e4c3b637ce993a464406422c71060c2ff4de501239b244d1bdcc634e9",
+      "candidate": "After these things the cupbearer of the king of Egypt and the baker offended their lord, the king of Egypt.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Offenses unspecified; do not infer actual nature or equal culpability.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.40.2",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "018tt",
+        "0196b",
+        "013Sy",
+        "01GNw",
+        "015qs",
+        "01TKk",
+        "01UJc",
+        "018cz",
+        "012ay",
+        "01daP",
+        "01MpQ"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "519b47018be2f7c4f80dc258256867b075cceb3f392e8c713fcdf422efb43913",
+      "candidate": "Pharaoh was angry with his two officials, the chief cupbearer and the chief baker.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Titles specify responsibility, not proof of guilt.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.40.3",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01Vuc",
+        "01BJu",
+        "01E16",
+        "015MB",
+        "01KKa",
+        "01jDt",
+        "01XUJ",
+        "013J4",
+        "01Kde",
+        "012p5",
+        "01FRa",
+        "01cVC",
+        "012iV",
+        "01xpW"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "2b455f8e5cf084de0fadf3cc4a20febcc1fd50a6f43189308de3b8b69862adcb",
+      "candidate": "He placed them in custody in the house of the commander of the guard, in the prison, the place where Joseph was confined.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Shared location without equating grounds of confinement.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.40.4",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01S89",
+        "01Nr7",
+        "01xZH",
+        "01biz",
+        "01XWT",
+        "01JnG",
+        "01Ww5",
+        "01ajf",
+        "01fUH",
+        "01X4u",
+        "01Q9b"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "858dd27fdc866b94eb645f29fcb060be2e985aadc1583ff4826ab0e4919f0924",
+      "candidate": "The commander of the guard assigned Joseph to them, and he served them. They were in custody for some time.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Yamim days/time, duration not specified.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.40.5",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "019av",
+        "016NU",
+        "0164R",
+        "012db",
+        "016C9",
+        "016ne",
+        "018NZ",
+        "01Vfv",
+        "01cNS",
+        "01vN2",
+        "01tBF",
+        "01uU4",
+        "01RmY",
+        "01vqH",
+        "01bL4",
+        "01Wz7",
+        "01H8h",
+        "01s4j",
+        "018w2"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "2f47651e70a46e19d426ddd704413a66d9f86db417b9343d0efcd00aad7d6e8c",
+      "candidate": "Each of them dreamed a dream, in the same night, each according to the interpretation of his dream—the cupbearer and the baker of the king of Egypt who were confined in the prison.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Distinct dreams and meanings even with shared features.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.40.6",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01pQU",
+        "01e3J",
+        "01bqc",
+        "01A2g",
+        "012Hk",
+        "01xrM",
+        "01dhx",
+        "01vRK"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "84582284d24e1250552599f2e8d929879e2f2ef8a82db2333da509314f091666",
+      "candidate": "Joseph came to them in the morning and saw them, and look, they were troubled.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Observation of visible distress.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.40.7",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01zrT",
+        "01gN2",
+        "018wP",
+        "01TS4",
+        "017oU",
+        "01rM4",
+        "01FSd",
+        "01ffV",
+        "01qtx",
+        "01nV4",
+        "01s1G",
+        "01Sok",
+        "01rJ4",
+        "01BaH"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "c371c200a1133cbf47f381097872af011392e39cf2e3d98bae59d7abca9475a4",
+      "candidate": "He asked Pharaoh's officials who were with him in custody in his master's house, saying, “Why are your faces sad today?”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Inquiry follows observation, not assumed access to their thoughts.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.40.8",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01AP3",
+        "01mjy",
+        "01pBZ",
+        "016NY",
+        "01pYK",
+        "01yiB",
+        "01kas",
+        "01QEt",
+        "01vJc",
+        "015iz",
+        "01cKC",
+        "01AWS",
+        "018o6",
+        "01xes",
+        "01ESH",
+        "016xR"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "6a69cb6fb5d8996914efbabe0c7610dc3fa6122f6f8bfabedcf51f6ebb9603d1",
+      "candidate": "They said to him, “We have dreamed a dream, and there is no interpreter for it.” Joseph said to them, “Do not interpretations belong to God? Tell them to me, please.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Interpretation attributed to God; Joseph receives reports and mediates. Compare 41:16 and Dan 2:28–30.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.40.9",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01bVe",
+        "01rML",
+        "01AfT",
+        "01BJt",
+        "01cVR",
+        "01XRW",
+        "01qLh",
+        "01tmy",
+        "01A7i",
+        "016rX",
+        "01bAz",
+        "01ifn"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "7c9c174fa5e44d46f8516d5017d42463d9fc9c5adeb5081b2545d718dc43c32f",
+      "candidate": "The chief cupbearer recounted his dream to Joseph and said to him, “In my dream, look, a vine was before me,",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Report of dream imagery.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.40.10",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01kHu",
+        "01qyo",
+        "01fC7",
+        "01m9w",
+        "01foY",
+        "01oCz",
+        "01oxw",
+        "01cW4",
+        "01xNR",
+        "01m95"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "552e8e976cd81399c686f69218c27a90cb5c5436418159ba618524d14ca45e5c",
+      "candidate": "and on the vine were three branches. As it budded, its blossom came out, and its clusters ripened into grapes.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Symbolic sequence, not ordinary time course.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.40.11",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01Zi9",
+        "01uzk",
+        "01xFq",
+        "01Rqx",
+        "01zzS",
+        "01xor",
+        "01Pjf",
+        "0143Y",
+        "01j2g",
+        "01jr1",
+        "01mzx",
+        "0154n",
+        "01NCY",
+        "01AEr",
+        "01oDm",
+        "014YM",
+        "01i5Q"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "29758f0de7e156f68e8e2bac2cafddf11293681c19d847cf2ccceaa799d29ba3",
+      "candidate": "Pharaoh's cup was in my hand. I took the grapes, squeezed them into Pharaoh's cup, and placed the cup in Pharaoh's hand.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Imagery of prior service.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.40.12",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01f5r",
+        "01XBv",
+        "01oJq",
+        "01vFF",
+        "01DVb",
+        "017fN",
+        "01FpH",
+        "01G4b",
+        "01erx",
+        "01KYF"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "647ea18a1b0c08e9fbe4cda2f39e62858484a180feec6bdc946962e0ff78ad5e",
+      "candidate": "Joseph said to him, “This is its interpretation: the three branches are three days.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Interpretation explicitly given rather than generalized numeric symbolism.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.40.13",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "016Sk",
+        "019en",
+        "01XDT",
+        "014VX",
+        "01oD7",
+        "01gSE",
+        "01KVm",
+        "018yY",
+        "01LRA",
+        "01Rwc",
+        "013AV",
+        "01KKb",
+        "01Hyn",
+        "01nFR",
+        "01wB8",
+        "01tNA",
+        "01ZRL",
+        "01jaX",
+        "01xew"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "f4eb42e1f3d0005da5fca99c82fdb4ed67c6f38f6104c1e1399aafea8eaa198c",
+      "candidate": "Within three more days Pharaoh will lift up your head and restore you to your position, and you will put Pharaoh's cup into his hand as formerly, when you were his cupbearer.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Lift up head here restoration; compare v19 where additional phrase changes outcome.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.40.14",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01afJ",
+        "01T16",
+        "01GRA",
+        "01576",
+        "01oeo",
+        "01PNC",
+        "01Egy",
+        "01vcc",
+        "01Qan",
+        "01sb8",
+        "01eik",
+        "01e4D",
+        "01SKK",
+        "01xY7",
+        "01X6H",
+        "01vvm",
+        "01bBd",
+        "01n6w"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "9966ae8ceaab8955ac7b378b6a3dbcfa10890666e35c9ed0e440d91072d67cc0",
+      "candidate": "But remember me when it goes well with you, and please show me kindness and mention me to Pharaoh, and bring me out of this house.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Chesed kindness; divine interpretation compatible with human petition.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.40.15",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01Mgk",
+        "01tB4",
+        "01beK",
+        "01jYo",
+        "01q68",
+        "01yUn",
+        "01ZMh",
+        "01Yzr",
+        "01pPA",
+        "01GGx",
+        "01LiF",
+        "01wwj",
+        "01X8D",
+        "01hgd"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "fc0da5037263b912cfc4c941b148c169a5961cd84ef536b4aeba16196893e3a5",
+      "candidate": "For I was surely stolen from the land of the Hebrews, and here also I have done nothing for which they should have put me in the pit.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Emphatic stealing; bor pit/dungeon as 37:24,41:14; claim of wrongful imprisonment supported by 39.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.40.16",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01qVq",
+        "01RFD",
+        "01NjP",
+        "01x8o",
+        "01Xru",
+        "01diM",
+        "017B4",
+        "01rWv",
+        "01Lfd",
+        "01wDd",
+        "01jef",
+        "01q11",
+        "017KT",
+        "01YSo",
+        "01ecH",
+        "01dcA",
+        "01QAU",
+        "01h9P"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "4b140d6cc2f7a5fd0fab1e47202830f02c923a9aee5f420f094be8a7e1ed21b0",
+      "candidate": "The chief baker saw that he had interpreted favorably, and said to Joseph, “I too was in my dream, and look, three baskets of bread were on my head.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Favorability precedes verification; baskets of hori uncertain.",
+        "alternatives": [
+          "three white baskets were on my head",
+          "three wicker baskets were on my head"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.40.17",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01Gdi",
+        "01TcG",
+        "01N3i",
+        "01WoA",
+        "01okz",
+        "01pkV",
+        "01ooP",
+        "01DFU",
+        "01n2u",
+        "016gN",
+        "01Cxs",
+        "01XKE",
+        "01D4X",
+        "01VuS"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "c3d2354df50314feb973f0cc1532c00f1c31fd8c6bfa19f09607653f2674684f",
+      "candidate": "In the upper basket were all sorts of food for Pharaoh, the work of a baker, and the birds were eating them from the basket upon my head.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Birds consume food, no service to Pharaoh.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.40.18",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01fnf",
+        "01hjn",
+        "01bRt",
+        "01sEe",
+        "013T4",
+        "0167b",
+        "01kvr",
+        "018Mk",
+        "01ias",
+        "01beY"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "b49824b64f2f1ff23fbf19d8b5c599ddff32498a1d590dd66d0581e4d966e382",
+      "candidate": "Joseph answered and said, “This is its interpretation: the three baskets are three days.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Same numerical interpretation as v12, different outcome.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.40.19",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01RwY",
+        "01PyX",
+        "01KAh",
+        "01xGp",
+        "01Rtg",
+        "01A4t",
+        "01HKu",
+        "01qfY",
+        "01rPW",
+        "018zE",
+        "01SUn",
+        "01TJZ",
+        "01kkr",
+        "01nwo",
+        "019U8",
+        "012Tj",
+        "019iA"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "91260deda7a0b4bf6134312b671f0816b46c342a6f4f8f8725bb2b1d61aa94c1",
+      "candidate": "Within three more days Pharaoh will lift up your head from upon you and hang you upon a tree, and the birds will eat your flesh from upon you.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Additional me'alekha from upon you distinguishes punitive outcome; tree/wood, no precise execution method inferred beyond text.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.40.20",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01aTj",
+        "01cey",
+        "01W4J",
+        "01Rtu",
+        "01ry2",
+        "01g6p",
+        "017AW",
+        "019W5",
+        "01Hk5",
+        "01UBq",
+        "01T8V",
+        "01Ngs",
+        "01QKm",
+        "01Jxr",
+        "01d5W",
+        "016hu",
+        "01B8T",
+        "012fg",
+        "01Hy4",
+        "016NF",
+        "01AKT",
+        "01oEC"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "2f381de1dd4feb656d3329d655335d8244040680b807a1edd40076a2804ef04f",
+      "candidate": "On the third day, Pharaoh's birthday, he made a feast for all his servants. He lifted up the head of the chief cupbearer and the head of the chief baker among his servants.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Both outcomes introduced with same idiom; v21–22 specify difference.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.40.21",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01UNS",
+        "01Ejm",
+        "01sQF",
+        "01jer",
+        "01prY",
+        "01vD3",
+        "01KWp",
+        "01vAP",
+        "01FzF",
+        "01R41",
+        "01g3a"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "2275bda1a459be0ac1459873b62952893deb5b3ad0845741466348070696551c",
+      "candidate": "He restored the chief cupbearer to his cupbearing, and he placed the cup upon Pharaoh's hand.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Narrated fulfillment of v13.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.40.22",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01Qgn",
+        "01ksu",
+        "01XE6",
+        "01fZj",
+        "01tzJ",
+        "01KfA",
+        "01N3h",
+        "01fnB"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "edf98249e1bb14e62b9edb1f02722362504af70cb48730b3dddd3d04877189d8",
+      "candidate": "But the chief baker he hanged, just as Joseph had interpreted to them.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Narrated fulfillment of v19, not generalized approval of Pharaoh's judgment.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.40.23",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01xoy",
+        "01gkY",
+        "018Mw",
+        "018uJ",
+        "01QK1",
+        "01gdD",
+        "016ta"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "9df1f1866c4b958d8a161be902f7e32421b186b27dc1ff8e3ae5f901ef61f2e0",
+      "candidate": "Yet the chief cupbearer did not remember Joseph, but forgot him.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Explicit failure to remember petition; 41:1 introduces two full years.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    }
+  ]
+}
