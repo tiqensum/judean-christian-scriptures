@@ -1,0 +1,888 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "verse": "Gen.13.1",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01Euf",
+        "01hmw",
+        "01Hme",
+        "01pDV",
+        "01zCP",
+        "01QxP",
+        "01ihJ",
+        "01NR3",
+        "01Wsp",
+        "01eVQ",
+        "01upN"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "fdb338dfb39832a4505d621fea20b933594459cbccf8e526f0e644482e73487d",
+      "candidate": "And Abram went up from Egypt to the Negev, he and his wife and all that belonged to him, with Lot accompanying him.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Negev retains geographical destination; Lot is reported with him.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.13.2",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01Zh8",
+        "01Pf6",
+        "01kEn",
+        "01det",
+        "01peM",
+        "01dMe"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "8c09762af55f6560f4255a68cc86f0c6585649ccb0dc17ceee1b0c634bdd6a96",
+      "candidate": "Abram was very wealthy in livestock, silver and gold.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Kaved literally heavy, here in possessions; do not read physical weight as the principal sense.",
+        "alternatives": [
+          "very rich"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.13.3",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01VmC",
+        "01wQx",
+        "01VMV",
+        "01GSm",
+        "015sF",
+        "01Rdh",
+        "01V35",
+        "01iQU",
+        "014GK",
+        "017A7",
+        "01W71",
+        "0188E",
+        "01h3q",
+        "01fkU",
+        "01Ass",
+        "0197U",
+        "01YSa",
+        "01FHj"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "a54d8ae425cda02949af3a66569b5aa94133aa427d4ef9f99f4c42a295ceda6e",
+      "candidate": "He went by his stages from the Negev as far as Bethel, to the place where his tent had been at first, between Bethel and Ai,",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Source note records the reading of the tent suffix; compare 12:8.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.13.4",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "018ZH",
+        "01vK2",
+        "01SNW",
+        "01Mrd",
+        "01mxr",
+        "01Rm3",
+        "01JFe",
+        "01Vat",
+        "014Nu",
+        "0159s",
+        "01yAS",
+        "01Drk"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "59ee46393777ecef488796e72bdd809550b5f9bd7e308718b1d330ea6eb4203e",
+      "candidate": "to the place of the altar that he had made there previously; and Abram called there on the name of YHWH.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "The Hebrew has made there previously; Swete has a reference to the tent. Preserve the Hebrew clause.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.13.5",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01kox",
+        "01qHe",
+        "01bLP",
+        "01VkX",
+        "01Cjp",
+        "019dQ",
+        "01VAa",
+        "01PY4",
+        "01N7X"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "280a2c2e820215238180a9989934a3cac3c98b996a9392ffd762bf47a14afbb6",
+      "candidate": "Lot also, who went with Abram, had flocks, cattle and tents.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Hebrew names tents; Swete names livestock in the third position.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.13.6",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "019vs",
+        "01C5h",
+        "01a7n",
+        "01zJe",
+        "01PcK",
+        "01c4r",
+        "011zb",
+        "0189i",
+        "01sCL",
+        "01faF",
+        "01kqz",
+        "0196q",
+        "01ret",
+        "01C7D"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "79ee2ea7f36c72b95708bb671d72352ad4df40d46961fe1deab01b20f21a83f9",
+      "candidate": "The land could not support them in dwelling together, because their possessions were numerous, and they could not dwell together.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Repeated dwelling-together idiom; land capacity, not an explicit moral verdict.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.13.7",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "012md",
+        "01XGJ",
+        "01hPa",
+        "01vef",
+        "01cJJ",
+        "01rbT",
+        "018Ea",
+        "01gVK",
+        "014HS",
+        "01mj8",
+        "01bJu",
+        "01MwN",
+        "01wWB",
+        "01trS",
+        "01i8H"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "759b98eb78448aaa10fe3967a40f50c36fa7a395a1de7a94f14b77a055ff23e7",
+      "candidate": "There was a dispute between the herders of Abram’s livestock and the herders of Lot’s livestock; the Canaanites and Perizzites were dwelling in the land then.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "The collective gentilic forms denote inhabitants. Their presence is recorded rather than explained as the cause of the dispute.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.13.8",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01rzM",
+        "01wUo",
+        "01R7j",
+        "01qgv",
+        "012zb",
+        "019RY",
+        "01sqX",
+        "01aqQ",
+        "01rK8",
+        "01LMs",
+        "01SGP",
+        "01wyN",
+        "013Wk",
+        "01MKh",
+        "01xqJ",
+        "01aoc",
+        "01aM6",
+        "01ujL"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "df23c087b9465fde64f372ced021354ee069a43ad9260b2b6e79e872fb2573a7",
+      "candidate": "Abram said to Lot, “Please let there be no strife between me and you, or between my herders and your herders, for we are kinsmen.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Achim can denote brothers or relatives; 12:5 and 14:12 identify Lot as his brother’s son.",
+        "alternatives": [
+          "for we are brothers"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.13.9",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01i5Y",
+        "01npa",
+        "01E9M",
+        "01x2c",
+        "01Y2D",
+        "01Meo",
+        "01h5c",
+        "01Nsn",
+        "01Pej",
+        "01tYz",
+        "01Pcn",
+        "01SiH",
+        "015cU"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "5e7ce24100a44fca1691aa2c19372107ec9cbd7a02a273482d5a900cdc67de5a",
+      "candidate": "Is not the whole land before you? Please separate from me. If you go left, I will go right; and if you go right, I will go left.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Left/right paired choices, not inherently moral directions.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.13.10",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01Eeo",
+        "01mie",
+        "01Unm",
+        "01kSG",
+        "01gGY",
+        "01wFV",
+        "01RCx",
+        "01ti5",
+        "01rN3",
+        "01BLX",
+        "01boU",
+        "01d1n",
+        "01b8r",
+        "01PBA",
+        "01V4e",
+        "01Es6",
+        "01Uhs",
+        "01aMR",
+        "01UuW",
+        "01RPy",
+        "01udF",
+        "01Sy4",
+        "01jnZ",
+        "01jnF",
+        "017ss"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "0a6f031a0e31a8900a4f3777a4835cda2b206056834297d09d238261c9b3b21d",
+      "candidate": "Lot lifted his eyes and saw the whole plain of the Jordan, that all of it was well watered, before YHWH destroyed Sodom and Gomorrah, like the garden of YHWH, like the land of Egypt, as you go toward Zoar.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Narrator marks the comparison as before destruction; scope of the Zoar expression and plain geography are not fully resolved.",
+        "alternatives": [
+          "the district of the Jordan"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.13.11",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01ino",
+        "01XLt",
+        "01ZsF",
+        "011cW",
+        "01AjK",
+        "01pFJ",
+        "01K1X",
+        "01mKX",
+        "01Mpt",
+        "01wP4",
+        "01jmU",
+        "01eRW",
+        "01tQY",
+        "01R4T"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "08df6eaf898ff812abbe4b9cb0cfea97be99228b822a7ac9e33a40b6785731a8",
+      "candidate": "Lot chose for himself the whole plain of the Jordan, and Lot journeyed eastward. Thus they separated, one from his kinsman.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Miqqedem can be read in relation to east/from the east; Greek apo anatolon is separately recorded. Compare the actual journey, without suppressing the directional uncertainty.",
+        "alternatives": [
+          "Lot journeyed from the east"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.13.12",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "014cT",
+        "01m9t",
+        "01MxN",
+        "01HKE",
+        "01HTT",
+        "01V1j",
+        "012Js",
+        "01W9E",
+        "01T7b",
+        "012vK",
+        "01uMy"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "7d9756fe9e6bd6b1d54cb078336094197a765d16dbe9c770108a7f6f1182f69f",
+      "candidate": "Abram dwelt in the land of Canaan, while Lot dwelt among the cities of the plain and pitched his tents as far as Sodom.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Hebrew ad Sedom, not yet necessarily inside Sodom; 14:12 explicitly says he was dwelling in Sodom.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.13.13",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01686",
+        "01afp",
+        "01kV5",
+        "01yK5",
+        "01kcg",
+        "01RRm"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "180ae34b61b58cea7297b3198198a386725bc3fa8447d6b8791b5730a8999d89",
+      "candidate": "The people of Sodom were exceedingly wicked and sinful against YHWH.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "The moral assessment concerns the inhabitants; compare the subsequent Sodom narrative.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.13.14",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "017pV",
+        "01HhQ",
+        "01zX3",
+        "01qit",
+        "01mju",
+        "01XGi",
+        "01UFc",
+        "017B8",
+        "01a34",
+        "01aKv",
+        "01v9T",
+        "012tz",
+        "012y9",
+        "01swM",
+        "01wiK",
+        "01sDy",
+        "01crC",
+        "01Bwp",
+        "01yNo",
+        "01zMn",
+        "01TXQ"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "c2eb5ff18a3e1150d5bd6414d6ac965d35bc16513f8fba31ee07b6f54d90cbe4",
+      "candidate": "YHWH said to Abram after Lot had separated from him, “Please lift your eyes and look from the place where you are, northward, southward, eastward and westward,",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Lot’s self-chosen plain and the divine address to Abram are distinct acts; yam means sea in the western directional idiom.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.13.15",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01hfV",
+        "01K2f",
+        "01hMA",
+        "01g6w",
+        "01Dxg",
+        "01hDt",
+        "01JoU",
+        "01zcL",
+        "015eb",
+        "01E5V",
+        "01shT",
+        "01Gxb"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "e7d848b0933fd7599897cd48a0d9cca85750987820a90cbfa8c7acde223ebd63",
+      "candidate": "for all the land that you see, I will give it to you and to your offspring for all time.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Lekha address is personal; ule-zar'akha adds offspring; ad olam marks enduring duration. Neither collective offspring nor personal recipient may be erased. Compare 12:7; 15:18; Acts 7:5.",
+        "alternatives": [
+          "to you and to your seed forever"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.13.16",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01xdy",
+        "01xcf",
+        "01R9X",
+        "01gMk",
+        "01wFk",
+        "011yV",
+        "01UKs",
+        "01mMQ",
+        "01akU",
+        "01FdP",
+        "01fBN",
+        "01QgK",
+        "01aPN",
+        "01XHx",
+        "01xxk",
+        "01ShD"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "ad1d9ffa8788389c087bb5f61ffd70f67a81f0a701c57dfb7e1510a9a4046aef",
+      "candidate": "I will make your offspring like the dust of the earth, so that if anyone can count the dust of the earth, your offspring too can be counted.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Zera has singular morphology but an innumerable collective comparison. Swete uses sand; retain Hebrew dust, as distinct from the earlier dust-of-formation context.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.13.17",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01MEx",
+        "0186V",
+        "014gS",
+        "01X5d",
+        "012oP",
+        "01fEW",
+        "01mbg",
+        "01uda"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "4cb8bd8ea08fd25a088cd8ac388d4039c7dc65419372a405a8a71ba4ebd6ec12",
+      "candidate": "Rise, walk about in the land through its length and breadth, for I will give it to you.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Hebrew explicitly repeats the personal grant; Swete also includes offspring and enduring duration. Do not harmonize the witnesses.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.13.18",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01fci",
+        "01FqG",
+        "01LVx",
+        "011w8",
+        "01wEJ",
+        "01X5H",
+        "01Zhq",
+        "01b1X",
+        "01w8M",
+        "01tdz",
+        "01giU",
+        "01iXF"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "d6c526e5e411d28be0dde22c625fd8502031fe0528b205cfbdb08030d597da00",
+      "candidate": "Abram moved his tents, came and settled by the terebinths of Mamre, which are at Hebron, and built an altar there to YHWH.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Elone may be oaks/terebinths; Swete has singular oak. The altar is associated with settlement.",
+        "alternatives": [
+          "the oaks of Mamre"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    }
+  ]
+}

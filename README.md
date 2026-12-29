@@ -4,10 +4,10 @@ An independent Tiqen open-source project investigating the Hebrew and Aramaic Sc
 
 This is an inquiry, not a creed or a conclusion. No religious institution, denomination, established theology, commentator, or later doctrinal tradition governs translation. No endorsement is claimed.
 
-## Current state — v0.8 working branch
+## Current state — v0.9 working branch
 - Complete Genesis source: 50 chapters, 1,533 verses, Westminster Leningrad Codex via Open Scriptures Hebrew Bible (OSHB).
 - Original source bytes and morphology preserved; Git blob and SHA-256 checks verified.
-- Genesis 1–12 (319 verses): preliminary English candidates, verse-level source anchors, and selected ambiguity records. No verse is human approved.
+- Genesis 1–15 (382 verses): preliminary English candidates, verse-level source anchors, and selected ambiguity records. No verse is human approved.
 - A SILO-inspired evidence-governance adapter implements an inspectable model → probe → repair → verify loop. It is a project-specific implementation, not a release of the SILO core.
 - 13 reproducible Genesis-wide lexical probes establish exact occurrence locators, not semantic conclusions.
 - Genesis seedbed method and first contextual dossier: [nephesh chayyah](docs/NEPHESH_CHAYYAH.md), all 43 Genesis lexical tokens and ten adjacent phrase candidates, with selected Greek reception evidence.
@@ -15,6 +15,7 @@ This is an inquiry, not a creed or a conclusion. No religious institution, denom
 - [Abrahamic and Davidic structural promises](docs/PROMISE_STRUCTURE.md): 224 additional Hebrew, 264 Old Greek and 385 Greek NT verse rows; typed 10-node dependency graph and 15 relations; fresh Lean module compiled.
 - [Flood and covenant study](docs/FLOOD_COVENANT.md): 97 new verses, 97 Old Greek comparison rows, 24 Greek NT reception rows, eight source-bound controls. Consulted Scripture Lean models; no new Lean build or human review claimed.
 - [Shared seedbed evidence](docs/SHARED_SEEDBED.md): 84 additional drafts, 84 Old Greek comparison rows, 20 NT comparison rows, seven source-bound observations, and three explicit historical-nature hypotheses; source reuse is not independent corroboration.
+- [Abram’s inheritance, priesthood and reckoning](docs/ABRAM_PROMISE_BRIDGE.md): 63 additional preliminary verses, full verse token ledgers, 63 Swete comparison rows, 70 selected Nestle reception rows, 15 paired source tag obligations and five matched finite-model controls. The source-binding verifier is reproducible; kernel results are recorded separately.
 - No full manuscript collation, word-to-English alignment, external linguistic review, or doctrinal conclusions have been completed.
 
 ## Run (Python 3.10+, standard library only)
@@ -27,11 +28,12 @@ This is an inquiry, not a creed or a conclusion. No religious institution, denom
     python3 tools/promises.py
     python3 tools/flood.py
     python3 tools/shared_seedbed.py
+    python3 tools/genesis_promise_bridge.py
     python3 -m unittest discover -s tests -v
     python3 tools/jcs.py render
     python3 tools/jcs.py release-check
 
-The last command intentionally fails until human review and independent source/variant verification have been recorded. Open `genesis-pilot.html` in a browser for the twelve-chapter draft and Hebrew word analyses.
+The last command intentionally fails until human review and independent source/variant verification have been recorded. Open `genesis-pilot.html` in a browser for the fifteen-chapter draft and Hebrew word analyses.
 
 ## Repository workflow
 - `main`: governance, pinned sources, validated infrastructure and explicitly unapproved pilot checkpoints.

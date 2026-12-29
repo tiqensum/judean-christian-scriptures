@@ -1,0 +1,1203 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "verse": "Gen.14.1",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01ssa",
+        "01REu",
+        "01Tdr",
+        "01BFg",
+        "01T8E",
+        "01WQf",
+        "01eUm",
+        "016Tw",
+        "01ywr",
+        "01oym",
+        "01Di6",
+        "01AXZ",
+        "01o2H",
+        "01MaF"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "79b38e2b3a7d46c6b56327871fad85c3952a5a639ab2b0de1c1d863c63220f4c",
+      "candidate": "And it happened in the days of Amraphel king of Shinar, Arioch king of Ellasar, Chedorlaomer king of Elam and Tidal king of Goiim,",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "The four rulers are named; identification with external historical figures is not assumed.",
+        "alternatives": [
+          "Tidal king of nations"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.14.2",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "015PZ",
+        "01Gcz",
+        "01kjt",
+        "01nTA",
+        "01Xw7",
+        "01X3d",
+        "015Mw",
+        "01uvu",
+        "01z1m",
+        "01BYB",
+        "01fDj",
+        "01UXN",
+        "01wXa",
+        "01CmE",
+        "01bdC",
+        "01gUj",
+        "01SLq",
+        "01W3H",
+        "01qJ4",
+        "01aVp"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "03d1032dcf4faff8a1c1063d3103f9c18eae6cf75858cc08dfe7869eaba56755",
+      "candidate": "that they made war with Bera king of Sodom, Birsha king of Gomorrah, Shinab king of Admah, Shemeber king of Zeboiim and the king of Bela, that is, Zoar.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Preserve the city-name identification and the unnamed fifth king; source reading note concerns Zeboiim.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.14.3",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01JGF",
+        "019aY",
+        "019pt",
+        "0124k",
+        "011M6",
+        "019Dg",
+        "01RHw",
+        "01J9s",
+        "01t9t"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "d6a1e3103ab036eac924016f2ad64f023bf135f999963ea814836ad414d51898",
+      "candidate": "All these joined together in the Valley of Siddim, that is, the Salt Sea.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Narratorial geographic identification; no modern archaeological site is asserted.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.14.4",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01ZqP",
+        "018Fu",
+        "01JNs",
+        "01xmF",
+        "01vVj",
+        "01pPj",
+        "01n48",
+        "01LQQ",
+        "01nFs",
+        "01zKb"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "592a39efd9063348686f194538cbe95b761644589f2442f86930868078126e95",
+      "candidate": "Twelve years they had served Chedorlaomer, but in the thirteenth year they rebelled.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "The Hebrew years are juxtaposed, with rebellion after service. The ordinal reading corresponds to Swete; 14:5 adds the fourteenth year.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.14.5",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01M2G",
+        "01p7o",
+        "01cvy",
+        "01uTh",
+        "0162r",
+        "01XAc",
+        "01XMh",
+        "01Pm6",
+        "01Exh",
+        "01Mhm",
+        "01k8r",
+        "01U2q",
+        "01f9x",
+        "01F3B",
+        "01u6M",
+        "01ttW",
+        "01Not",
+        "01QoS",
+        "01MfC",
+        "01KoV"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "ce31e4fd09fd85034064da3568a4f53cc96fff118754b481b694e48e4932c8fd",
+      "candidate": "In the fourteenth year Chedorlaomer came with the kings who were with him, and they struck the Rephaim at Ashteroth Karnaim, the Zuzim at Ham and the Emim at Shaveh Kiriathaim,",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Ethnonyms retained; Swete renders Rephaim giants here, but the Hebrew does not itself determine a supernatural ancestry. Toponym spellings remain provisional.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.14.6",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01592",
+        "01Vfx",
+        "01QkU",
+        "016L9",
+        "01cpC",
+        "012Ki",
+        "01XhP",
+        "01yML",
+        "01Kk2",
+        "01XAP"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "e72b3d7c30e8e515e51d0fa90837402e2e405ae0721d0c66ef3428bce9636d89",
+      "candidate": "and the Horites in their hill country of Seir, as far as El Paran, which is by the wilderness.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "El Paran may refer to a notable tree/place; preserve the name pending geographical adjudication.",
+        "alternatives": [
+          "the terebinth of Paran"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.14.7",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01DJo",
+        "01iXN",
+        "01czB",
+        "01QBD",
+        "01Gxu",
+        "01BQ9",
+        "01y8v",
+        "01wtg",
+        "01Seg",
+        "01Kcz",
+        "015MF",
+        "01eUp",
+        "01tEh",
+        "01x2S",
+        "01Npq",
+        "013ti",
+        "01QoP",
+        "01i6S"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "f01daa9bc6209aa831b67b518f05e2277921d011ef4f1cb3cdb809de960181f0",
+      "candidate": "They turned back and came to En Mishpat, that is, Kadesh, and struck all the territory of the Amalekites and also the Amorites who dwelt in Hazazon Tamar.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Treat Amalekite territory as the text’s geographic label, without resolving chronology of ethnonym use; Swete names rulers rather than terrain.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.14.8",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "012mi",
+        "01HbP",
+        "01Wi1",
+        "01beE",
+        "01DvH",
+        "016BE",
+        "01r7k",
+        "013kE",
+        "01UUW",
+        "0187K",
+        "01gvN",
+        "01Cye",
+        "01tsb",
+        "01RaB",
+        "012a9",
+        "01ob2",
+        "01jU7",
+        "01w2C"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "ff0ccc8851c164d42dc183ea402547c0c44f7341bfa2921ed09012d32eaf32c4",
+      "candidate": "The king of Sodom, the king of Gomorrah, the king of Admah, the king of Zeboiim and the king of Bela, that is, Zoar, went out and drew up for battle with them in the Valley of Siddim,",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Five opposing rulers; preserve the geographic gloss.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.14.9",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "012VS",
+        "014Jz",
+        "01C9r",
+        "01yLe",
+        "01Ww8",
+        "01HGy",
+        "01hGK",
+        "016pK",
+        "01VQD",
+        "01T3u",
+        "01c96",
+        "01YiK",
+        "01Lof",
+        "01ZT8",
+        "01s7k",
+        "013HC",
+        "01P6z"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "b455890c9f4b73228e1200ba13ceb3071471e69bc4536f68d63c99d0bba967ec",
+      "candidate": "against Chedorlaomer king of Elam, Tidal king of Goiim, Amraphel king of Shinar and Arioch king of Ellasar—four kings against five.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Explicit count and grouping; retain the title Goiim as in 14:1.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.14.10",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "011W5",
+        "01q9w",
+        "01UE1",
+        "01Rps",
+        "01Vbn",
+        "01Fm5",
+        "01Wct",
+        "01KQn",
+        "01TLX",
+        "01xcH",
+        "01LG4",
+        "01Vcf",
+        "01yU7",
+        "01WV1"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "da1a17caf7d09af2757f42a350e5670688e727fd37a87757fc0b5b255778928e",
+      "candidate": "Now the Valley of Siddim was full of bitumen pits. The kings of Sodom and Gomorrah fled, and they fell there; those who remained fled to the hill country.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Repeated pits expression; the text does not say the rulers died. The king of Sodom appears in 14:17.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.14.11",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01bXb",
+        "016sJ",
+        "01t4v",
+        "01ofA",
+        "01VgJ",
+        "01wSa",
+        "0122e",
+        "01jsX",
+        "01V1h",
+        "01awv"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "2862f005ef9845a629c1961e5d3b63e019140a80447ddf4dc04409ca776ed754",
+      "candidate": "They took all the possessions of Sodom and Gomorrah, and all their provisions, and went away.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "The victors are contextual subjects. Hebrew property term differs from Swete horse/cavalry wording.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.14.12",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01bdJ",
+        "01ixo",
+        "01iXs",
+        "01sdj",
+        "01GqS",
+        "01umc",
+        "01B2L",
+        "01zE3",
+        "01Y5f",
+        "01YWA",
+        "01mHM",
+        "01SDB"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "72297eee61bcdaceff8033baf855f5cb92527501f17860b470c42dbb28af50cc",
+      "candidate": "They also took Lot, the son of Abram’s brother, and his possessions, and went away, for he was dwelling in Sodom.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "The explicit kinship relation governs ach in 13:8 and 14:14,16. Compare the earlier location in 13:12.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.14.13",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01DuR",
+        "01VTa",
+        "015ZG",
+        "01Wzi",
+        "01Rvo",
+        "01TdV",
+        "01wCZ",
+        "01rRa",
+        "01UgC",
+        "01qBN",
+        "015VV",
+        "01Mo9",
+        "01C5P",
+        "01hyy",
+        "01yJd",
+        "017h8",
+        "01EAv",
+        "01D1Z"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "c9a10f246e041df414c968f8be688b1bb2fd4a4fc96542887e6542c32c9c5ddc",
+      "candidate": "A survivor came and told Abram the Hebrew. He was dwelling by the terebinths of Mamre the Amorite, brother of Eshcol and brother of Aner; these were Abram’s covenant partners.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Baaley berit is a covenant association; distinguish human alliance from YHWH’s covenant in 15:18.",
+        "alternatives": [
+          "Abram’s allies"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.14.14",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "011Cu",
+        "01j6C",
+        "01aRN",
+        "01C3d",
+        "01Lmq",
+        "01EVf",
+        "01eQX",
+        "01YNf",
+        "0183b",
+        "015fs",
+        "01ACe",
+        "01rv7",
+        "011YK",
+        "01kVU",
+        "01nXq",
+        "01Dcn",
+        "01WDZ"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "8305cfa36c3f3e171e079626c8d2a7b763560fbc1770d24cb7cd3d69eeee7ecc",
+      "candidate": "Abram heard that his kinsman had been taken captive, and he mustered his trained men, born in his household, 318 of them, and pursued as far as Dan.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Wayyareq and hanikhim are difficult; mustered/trained men is provisional. Hebrew ach is relational, not literal sibling here. Dan’s historical naming is unresolved.",
+        "alternatives": [
+          "he drew out his trained men"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.14.15",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01UzN",
+        "01v4E",
+        "01MrG",
+        "01HT2",
+        "016Qq",
+        "01XYe",
+        "0176X",
+        "015Ua",
+        "01ebC",
+        "019hc",
+        "01ovC",
+        "01XE9"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "3341e13504c66558ad071d259f61d1e87f6ace76ff5888ec7301aa9ba7946597",
+      "candidate": "He and his servants divided against them by night, struck them and pursued them as far as Hobah, which is north of Damascus.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Left of Damascus is a directional idiom; retain the nocturnal division rather than importing Swete's different verb.",
+        "alternatives": [
+          "which is to the left of Damascus"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.14.16",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "016iw",
+        "01eUw",
+        "01VkU",
+        "01dYi",
+        "01dMc",
+        "01S8k",
+        "01Yf4",
+        "011w3",
+        "01rcB",
+        "01pbQ",
+        "01N9a",
+        "01kiJ",
+        "01MRj",
+        "01j3M",
+        "01GBU"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "4bcc7151ceaed11c08496e77791015439fdcae74e493276aad79b3ba0e11d7d6",
+      "candidate": "He brought back all the possessions; he also brought back Lot his kinsman and his possessions, and the women and the people as well.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Property and persons are separately listed; this controls nephesh in 14:21.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.14.17",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01bgt",
+        "01T6V",
+        "01yRs",
+        "01Gbm",
+        "01YSC",
+        "01s2X",
+        "01bSC",
+        "01bHu",
+        "01h5C",
+        "01z6J",
+        "01Hqt",
+        "01ey4",
+        "01QMs",
+        "01Afb",
+        "0127y",
+        "01sEu",
+        "01rF3",
+        "01VF8",
+        "01jDj"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "544f6890dab07db46e79e73de824489164d17f0c40ee73058f97e8d3f1875513",
+      "candidate": "The king of Sodom went out to meet him after his return from striking Chedorlaomer and the kings who were with him, to the Valley of Shaveh, that is, the King’s Valley.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "The narrative reports the king of Sodom meeting Abram; 14:10 did not establish his death.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.14.18",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01eBr",
+        "01GCu",
+        "01rbd",
+        "01YG2",
+        "01kwy",
+        "013qw",
+        "01iWa",
+        "01cUQ",
+        "014xN",
+        "01rXs",
+        "01M3R"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "c4f7683082db4c893e19ecc31576a2de2deb090ff178a72ee60a58936b93ac8f",
+      "candidate": "Melchizedek king of Salem brought out bread and wine; he was priest of God Most High.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Distinct titles king and priest. Psalm 110:4 and Hebrews 7 receive the figure; Genesis does not state his genealogy, identity with a later figure, or a sacramental interpretation.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.14.19",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01d8N",
+        "01oTd",
+        "01owL",
+        "01QQs",
+        "012bu",
+        "01Cj3",
+        "01SKp",
+        "01yJh",
+        "01RYV"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "e4040838beb343c8f74a567ca17eadec89b403ccce00ce49b1a939ba1f1be9d0",
+      "candidate": "He blessed him and said, “Blessed be Abram by God Most High, possessor of heaven and earth;",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Qoneh is the participle of qnh, whose range includes acquisition/possession and creation. Swete uses ktizo; retain alternative without collapsing the senses.",
+        "alternatives": [
+          "maker of heaven and earth",
+          "Blessed be Abram to God Most High"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.14.20",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01EW6",
+        "01sNB",
+        "01mk1",
+        "01myk",
+        "01mjE",
+        "01QJA",
+        "01CPB",
+        "01113",
+        "01wq8",
+        "01FGW",
+        "01Ld7"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "6a8ca1ec40dfc537b436e706273686ec581176cf708f1ad99ce3fce1c94e2bbb",
+      "candidate": "and blessed be God Most High, who delivered your adversaries into your hand.” And he gave him a tenth of everything.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "The giving clause has a 3ms verb and a 3ms recipient suffix, without named giver/recipient. Hebrews 7:2,4 specifies Abraham as giver in reception. Preserve Hebrew pronouns; do not treat absence of explicit names as denial of direction.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.14.21",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01Xo3",
+        "01RHX",
+        "01BCV",
+        "01oTL",
+        "01DoL",
+        "014pE",
+        "01DFj",
+        "01rYe",
+        "01b8e",
+        "01jni",
+        "01Y7m"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "1261e11e33890b3180dd550c4952cbd286a5981152693a5b7383948e3b4f6699",
+      "candidate": "The king of Sodom said to Abram, “Give me the people, and take the possessions for yourself.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Nephesh singular collective is contrasted with property and follows rescue of women and people (14:16); Swete uses men/persons. Contextual person sense, not an independent ontology of death.",
+        "alternatives": [
+          "give me the persons"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.14.22",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01sPR",
+        "015tD",
+        "01m39",
+        "01ZsB",
+        "01VXi",
+        "01QxV",
+        "01c9a",
+        "01v9b",
+        "01Sw9",
+        "01in2",
+        "01cdx",
+        "016gi",
+        "019nq",
+        "01tmJ"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "e0e8ed0a8709be5114a84cc6d3382f3c4ea48e2c9890b553a053f0b6ab4f40a7",
+      "candidate": "Abram said to the king of Sodom, “I have raised my hand to YHWH, God Most High, possessor of heaven and earth,",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Hebrew explicitly juxtaposes YHWH and El Elyon in Abram’s oath; Swete lacks the explicit YHWH name here. The verbal title is preserved consistently with 14:19.",
+        "alternatives": [
+          "maker of heaven and earth"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.14.23",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01WgN",
+        "01m7K",
+        "01Qzb",
+        "01DPt",
+        "01AAx",
+        "01HFs",
+        "01duL",
+        "01Bdx",
+        "01o2X",
+        "01rWy",
+        "018Pg",
+        "01FxB",
+        "01eMv",
+        "01DrT",
+        "01uHY",
+        "01F9W"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "8bc624353d3e7be1198979c7dce320e7b4a3dc19e3cc4be831514aa63b11b2d1",
+      "candidate": "that I will take nothing of all that belongs to you, from a thread to a sandal strap, lest you say, ‘I made Abram rich.’",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Hebrew im formula in the oath indicates emphatic refusal; contrast the allowed shares in 14:24.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.14.24",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01mRM",
+        "01aY7",
+        "01r3M",
+        "01nzk",
+        "014we",
+        "01YKJ",
+        "0131a",
+        "01yFv",
+        "017a7",
+        "01wMY",
+        "01rQi",
+        "011TM",
+        "019HW",
+        "01Yoz",
+        "01KFq",
+        "01efx"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "f517e3d3e855924e5fc4f1a6e56463168c8b37a9b8fc4767f2a32881d472d5f1",
+      "candidate": "Nothing for me except what the young men have eaten; and as for the share of the men who went with me—Aner, Eshcol and Mamre—let them take their share.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Do not extend Abram’s refusal to the independently entitled companions.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    }
+  ]
+}

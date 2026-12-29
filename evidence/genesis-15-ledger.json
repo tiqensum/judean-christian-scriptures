@@ -1,0 +1,1013 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "verse": "Gen.15.1",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01Tt9",
+        "01yQh",
+        "01CAN",
+        "01Xva",
+        "01ef9",
+        "01JnZ",
+        "01qg7",
+        "01cSo",
+        "01Yyj",
+        "01opb",
+        "013dA",
+        "01m49",
+        "01HAZ",
+        "0118S",
+        "01pvu",
+        "01RzD",
+        "01b9d",
+        "01yKt",
+        "01kTv"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "5231da215e22b0a31e1c16caa0518feb3ab67480ac96d8b41a6be9bd183266da",
+      "candidate": "After these things the word of YHWH came to Abram in a vision, saying, “Do not fear, Abram. I am a shield for you; your reward will be very great.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Hebrew lacks overt copula in reward clause; Swete separates shield and future reward. The alternate predicate reading remains open; compare Abram’s reply about a gift and heir.",
+        "alternatives": [
+          "I am your shield, your exceedingly great reward"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.15.2",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "013Zu",
+        "01cNU",
+        "01w93",
+        "01hRC",
+        "01y8q",
+        "016Us",
+        "017EH",
+        "01xEy",
+        "01dYW",
+        "01Dbu",
+        "01biE",
+        "011oc",
+        "01X8S",
+        "01spk",
+        "01tvc",
+        "01Xj8"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "6659a4190696a5f85314d135d1d2f50587251aa06086a9c9c58e28d04448ab31",
+      "candidate": "Abram said, “Lord YHWH, what will you give me, since I am going childless, and the heir of my household is Eliezer of Damascus?”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Ben mesheq is difficult; the inheritance context supports heir/steward. Swete transliterates Masek, so do not claim lexical closure.",
+        "alternatives": [
+          "the one in charge of my household is Eliezer of Damascus"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.15.3",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "013ho",
+        "01u8J",
+        "01pVY",
+        "01biG",
+        "01pZy",
+        "01q48",
+        "01s4E",
+        "01h3h",
+        "01918",
+        "01oD9",
+        "01iih",
+        "01vUK"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "3b652f38a89766f40696dcfa2bbfb4fb2b3b195a60b71a0d5d29385293739368",
+      "candidate": "Abram said, “Look, to me you have given no offspring, and a member of my household is to inherit from me.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Ben bayit literally son of my house; distinguishes household membership from bodily offspring in 15:4.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.15.4",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01ZDx",
+        "01YCX",
+        "01YWB",
+        "01tQU",
+        "01CJW",
+        "01Y86",
+        "019vU",
+        "019R8",
+        "01moo",
+        "01gAE",
+        "01ZAq",
+        "01ubx",
+        "01cLd",
+        "01fc7",
+        "01zLa"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "748977fdab5172fdbffaa1cae41a39d98951331ebcb6bc86be60fef356adfd1b",
+      "candidate": "And look, the word of YHWH came to him, saying, “This one will not inherit from you; rather, one who comes forth from your own body will inherit from you.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Bodily origin is explicit. Do not yet name the successor in this clause; 17:19–21 differentiates later named lines.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.15.5",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01Dcd",
+        "01sHq",
+        "01Z4P",
+        "01n76",
+        "01bD6",
+        "01wcG",
+        "01S4Y",
+        "01pJA",
+        "01T7j",
+        "01fBv",
+        "01mGL",
+        "01m4P",
+        "01YX6",
+        "01aYb",
+        "01M4g",
+        "01WUC",
+        "01pov",
+        "013VU"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "d22e061ac206e38f7000012f3a9b0dc714ae004dbc1264a854870c8a0952169e",
+      "candidate": "He brought him outside and said, “Please look toward the heavens and count the stars, if you are able to count them.” And he said to him, “So will your offspring be.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Zera retains collective potential; star count parallels 13:16, and does not preclude representative use elsewhere.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.15.6",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "018qr",
+        "01Sag",
+        "01awo",
+        "01FpW",
+        "01Q3M"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "fc4a130b51a226e32600c4d882b191a9099ae45801595aef5832d1ec06debd9a",
+      "candidate": "He trusted in YHWH, and he reckoned it to him as righteousness.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "He'emin with b marks believing/trusting in YHWH; the second clause has 3ms subject and feminine object suffix, with 3ms beneficiary, no overt subject noun. Greek ἐλογίσθη is passive and Romans 4:3/Galatians 3:6/James 2:23 receive it. Preserve the Hebrew active wording; dominant contextual reading is divine reckoning to Abram, but competing antecedent parses remain explicit.",
+        "alternatives": [
+          "And Abram believed YHWH, and YHWH reckoned it to him as righteousness",
+          "He believed God, and it was reckoned to him as righteousness (Greek reception, not the Hebrew active form)"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.15.7",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01ztj",
+        "01uxE",
+        "018qh",
+        "01zk3",
+        "01art",
+        "01XTQ",
+        "01pgc",
+        "01nnX",
+        "019fu",
+        "01gcE",
+        "01EgB",
+        "01NgL",
+        "01oX6",
+        "01JwH"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "cc84c1dd71fddcd9d2fe6254a234e4f86910305264bef4ea7a7d998e11905ca3",
+      "candidate": "He said to him, “I am YHWH who brought you out of Ur of the Chaldeans, to give you this land to inherit it.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Grant purpose and inheritance are distinct from immediate possession. The explicit singular addressee repeats 13:15,17; compare Acts 7:5.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.15.8",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01LPw",
+        "01enA",
+        "01YX2",
+        "01TkZ",
+        "01VP3",
+        "019LC",
+        "016ty"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "a2b13ba628f8fd25a4951e58e1174bddabd616455a58d81ddaafc9ffc42efd6a",
+      "candidate": "He said, “Lord YHWH, how will I know that I will inherit it?”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Question about knowing the inheritance; do not infer either unbelief or complete certainty merely from the question.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.15.9",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01u6K",
+        "01PQd",
+        "01MHe",
+        "01Q1Y",
+        "01Y4x",
+        "01RLf",
+        "01R79",
+        "01xRL",
+        "01vxt",
+        "0126U",
+        "01ZvP",
+        "012eu"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "0075fed489980b966b99e3c48468b00213110a687923516fda67b0e43cc9aff2",
+      "candidate": "He said to him, “Bring me a three-year-old heifer, a three-year-old she-goat, a three-year-old ram, a turtledove and a young bird.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Meshulleshet/meshullash is form of sh-l-sh; Swete specifies three years. Young bird kind is less explicit than the traditional pigeon rendering.",
+        "alternatives": [
+          "a young pigeon"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.15.10",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01Xfm",
+        "01sGE",
+        "016g8",
+        "01BrJ",
+        "015mG",
+        "01wJu",
+        "01gKD",
+        "01hca",
+        "01khN",
+        "01nJG",
+        "012W7",
+        "018pa",
+        "01QNM",
+        "01KBD",
+        "01i6P",
+        "01TCC",
+        "016Em"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "d09d52a99795e4baa233b96272f84d0b254fa0ecd205f0d6f8ce4870011bccd9",
+      "candidate": "He brought him all these, cut them in two down the middle, and set each half opposite its counterpart; but he did not cut the birds in two.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "The bird is collective singular; no separate symbolic referents are specified.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.15.11",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "015S4",
+        "01MAJ",
+        "01eFY",
+        "019CN",
+        "013M5",
+        "015Ar",
+        "01315"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "2a14019355b1c0e3578fc787a8aa089e48a48bf9aed4523a03638a8081913f7a",
+      "candidate": "Birds of prey descended on the carcasses, and Abram drove them away.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Hebrew singular collective bird of prey and plural object; Swete says Abram sat with them. Preserve different witness report.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.15.12",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01EMQ",
+        "011qL",
+        "01sHh",
+        "01nw3",
+        "01hip",
+        "01qKh",
+        "01K3s",
+        "01Udm",
+        "01pSF",
+        "01wfx",
+        "01rqa",
+        "01ZRa",
+        "01XtJ"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "732a4b5567224c1d2b236aca5c2a1919b3e5344230f70c064d07891e50605ca4",
+      "candidate": "As the sun was about to set, a deep sleep fell upon Abram, and look, a great terror of darkness was falling upon him.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Tardemah is also used in 2:21; comparison of word use does not identify the events. The narrative reports his condition.",
+        "alternatives": [
+          "a dread, a great darkness"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.15.13",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01D2e",
+        "01Mu5",
+        "01nSW",
+        "018m3",
+        "01fBz",
+        "01yf4",
+        "01kib",
+        "01yQw",
+        "01vAd",
+        "01hNu",
+        "0193D",
+        "01Evy",
+        "01qSH",
+        "01vYV",
+        "01rDA",
+        "01Z3T",
+        "01fn2"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "83a2c215ecc87fb93d477ae0df8617f36290d6811aaf8877eb3dddeae3c80103",
+      "candidate": "He said to Abram, “Know for certain that your offspring will be a foreign resident in a land not theirs; they will serve them and will be afflicted by them, four hundred years.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Ger singular agrees with the collective offspring; plural suffixes and verbs carry the subsequent relations. Duration is stated; exact interval endpoints and how the coordinated clauses divide it remain open. Acts 7:6 receives the four hundred years.",
+        "alternatives": [
+          "and they will enslave and afflict them for four hundred years"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.15.14",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "014nS",
+        "019p2",
+        "015Sr",
+        "01np9",
+        "01au6",
+        "01Yj4",
+        "01P4Y",
+        "013AT",
+        "01MMh",
+        "01C6R",
+        "01Tsm",
+        "01C4T"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "1cce7c34698330c7f67f4200ec5b685350aa17c07d97fb848c04778f5306064d",
+      "candidate": "But the nation whom they serve I myself will judge; afterward they will go out with great possessions.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Divine judgment and subsequent departure are distinct clauses. No specific nation named in the speech here.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.15.15",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01ErU",
+        "01b1D",
+        "01RBu",
+        "01DAW",
+        "01Hip",
+        "01rvf",
+        "01EUu",
+        "01MRq"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "588eca9fbdd27aedd48fea0769153b8aa22963dd7df4eb676bf021575d9da236",
+      "candidate": "As for you, you will go to your fathers in peace; you will be buried at a good old age.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Personal death/burial report alongside the descendant return; compare 25:8–9. Do not turn the fathers idiom by itself into a location or state of postmortem consciousness.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.15.16",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01Rrp",
+        "0117A",
+        "01Q4z",
+        "01FYp",
+        "018m1",
+        "018mf",
+        "013kw",
+        "01wCh",
+        "01zrv",
+        "01zCn",
+        "013zp"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "ccacdb3968c505badd8bcc8187c7b9c24a552d34ad19bc3065724074c27705e4",
+      "candidate": "In the fourth generation they will return here, because the iniquity of the Amorites is not yet complete.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Fourth generation and four hundred years are distinct descriptions. No fixed duration per generation is given. Delay is tied to the Amorites’ iniquity.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.15.17",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01QAE",
+        "01jpx",
+        "01i8q",
+        "01TP4",
+        "019Ng",
+        "014MJ",
+        "01efU",
+        "01R3h",
+        "01icS",
+        "01hwb",
+        "01rTr",
+        "01bfb",
+        "01mEa",
+        "01ydN",
+        "01HVK"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "4247d66b05d1b8e4518c5ec4c246d6b3f9d4715f118ab828f0bc987247171989",
+      "candidate": "And when the sun had set and it was dark, look, a smoking oven and a flaming torch that passed between these pieces.",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "The singular relative verb is retained without naming the agent as Abram; do not convert the imagery into an independent ontological claim. Swete has plural torches.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.15.18",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01jiK",
+        "01Vqg",
+        "01yTL",
+        "013Xt",
+        "01dTm",
+        "016o3",
+        "01cZp",
+        "01diR",
+        "01kEs",
+        "01bvu",
+        "01a1T",
+        "01TnP",
+        "01JjK",
+        "01PFs",
+        "013pH",
+        "01eEz",
+        "01RwK",
+        "01vTf",
+        "01jRy",
+        "01kAg"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "10c9e9ec7b2212ec024061233ec4cba232e4bfe59f4a9db501d48ffe7ccaa5da",
+      "candidate": "On that day YHWH cut a covenant with Abram, saying, “To your offspring I have given this land, from the river of Egypt to the great river, the river Euphrates,",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Hebrew natan-ti is qatal 1cs; Swete has future dōsō. Preserve Hebrew covenant-grant wording without asserting immediate possession. Egypt river identification remains open; do not make modern boundary claims.",
+        "alternatives": [
+          "To your offspring I grant this land"
+        ]
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.15.19",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "016JK",
+        "01ibz",
+        "016Zt",
+        "01Ywk",
+        "012Ag",
+        "01Saf"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "1d38fa98ee8f70c29c98dbf9edad12d0ade3c0b65fbd056058d233abed9ca050",
+      "candidate": "the Kenites, the Kenizzites and the Kadmonites,",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "The ethnonyms specify the grant’s narrated inhabitants/territories; the syntax continues to 15:21.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.15.20",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01KVW",
+        "01ybr",
+        "01Rgy",
+        "01CDd",
+        "01Li1",
+        "01pYz"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "4c01bfa6426b374a40960d3dc50869d21174667fb5001e95ad03fc66fe0b7264",
+      "candidate": "the Hittites, the Perizzites and the Rephaim,",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Preserve Rephaim as an ethnonym, compare 14:5; do not automatically equate with every later use.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    },
+    {
+      "verse": "Gen.15.21",
+      "source_id": "oshb-genesis",
+      "source_blob_sha1": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+      "source_token_ids": [
+        "01mTQ",
+        "01yeW",
+        "015vv",
+        "01V6s",
+        "01FCH",
+        "011f5",
+        "01Z5P",
+        "015KP"
+      ],
+      "scope": "whole verse only; no word-to-English alignment yet",
+      "candidate_sha256": "b96fe8f227fc5e4d36d3f16c2a154000144261b4459c20b72ab37c47334a519a",
+      "candidate": "the Amorites, the Canaanites, the Girgashites and the Jebusites.”",
+      "model": {
+        "status": "draft",
+        "origin": "AI-assisted preliminary rendering",
+        "hypothesis": "Swete includes an additional Hivite group. Preserve Hebrew list unless manuscript evidence justifies a separate critical decision.",
+        "alternatives": []
+      },
+      "probe": {
+        "state": "pending",
+        "tests": [
+          "verify morphology against source tokens",
+          "test syntax within passage",
+          "compare lexical occurrences in Hebrew corpus",
+          "collate relevant textual witnesses"
+        ]
+      },
+      "repair": {
+        "state": "not yet performed",
+        "history": []
+      },
+      "verify": {
+        "state": "blocked",
+        "independent_human_review": null,
+        "variant_review": null,
+        "approval": null
+      }
+    }
+  ]
+}
