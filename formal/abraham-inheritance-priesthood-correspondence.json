@@ -1,0 +1,77 @@
+{
+  "lean": {
+    "path": "formal/AbrahamInheritancePriesthood.lean",
+    "sha256": "4daf8fd9bfffa2bc44055c50eecad40a72b4c5c39eee062b8b54176d9d124d3c",
+    "status": "PENDING_RUNTIME_OFFLINE",
+    "kernel": "Lean 4.36.0 -E hasSorry"
+  },
+  "isabelle": {
+    "path": "formal/Abraham_Inheritance_Priesthood.thy",
+    "sha256": "98809bdc7ee3845b82686797eabbf4ece14cceb7ee32063bfc2322100861fe17",
+    "status": "PENDING_RUNTIME_OFFLINE",
+    "kernel": "Isabelle2026 quick_and_dirty=false"
+  },
+  "obligations": [
+    {
+      "lean": "joint_grant_historical_partial_receipt",
+      "isabelle": "joint_grant_historical_partial_receipt",
+      "status": "PENDING_KERNEL_REPLAY"
+    },
+    {
+      "lean": "collective_receipt_not_personal_receipt",
+      "isabelle": "collective_receipt_not_personal_receipt",
+      "status": "PENDING_KERNEL_REPLAY"
+    },
+    {
+      "lean": "purchase_not_promised_inheritance",
+      "isabelle": "purchase_not_promised_inheritance",
+      "status": "PENDING_KERNEL_REPLAY"
+    },
+    {
+      "lean": "heavenly_origin_earthly_destination",
+      "isabelle": "heavenly_origin_earthly_destination",
+      "status": "PENDING_KERNEL_REPLAY"
+    },
+    {
+      "lean": "tithe_roles_distinct",
+      "isabelle": "tithe_roles_distinct",
+      "status": "PENDING_KERNEL_REPLAY"
+    },
+    {
+      "lean": "similarity_not_numerical_identity",
+      "isabelle": "similarity_not_numerical_identity",
+      "status": "PENDING_KERNEL_REPLAY"
+    },
+    {
+      "lean": "unrecorded_parentage_compatible",
+      "isabelle": "unrecorded_parentage_compatible",
+      "status": "PENDING_KERNEL_REPLAY"
+    },
+    {
+      "lean": "no_record_not_no_parents",
+      "isabelle": "no_record_not_no_parents",
+      "status": "PENDING_KERNEL_REPLAY"
+    },
+    {
+      "lean": "enduring_service_coherent",
+      "isabelle": "enduring_service_coherent",
+      "status": "PENDING_KERNEL_REPLAY"
+    },
+    {
+      "lean": "death_interrupts_service",
+      "isabelle": "death_interrupts_service",
+      "status": "PENDING_KERNEL_REPLAY"
+    },
+    {
+      "lean": "oath_service_not_lineage_appointment",
+      "isabelle": "oath_service_not_lineage_appointment",
+      "status": "PENDING_KERNEL_REPLAY"
+    },
+    {
+      "lean": "distinct_passage_and_response",
+      "isabelle": "distinct_passage_and_response",
+      "status": "PENDING_KERNEL_REPLAY"
+    }
+  ],
+  "runtime_attempt": "L-Tunnell offline; no local kernels available."
+}

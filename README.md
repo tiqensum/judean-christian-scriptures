@@ -240,3 +240,9 @@ verses remain release-blocked. See formal correspondence for actual kernel statu
 [Reconciliation review](docs/BABEL_NATIONS_ABRAHAMIC_ELECTION.md) · [Genesis candidate](translation/genesis-babel-nations-candidate.md) · [Evidence ledger](evidence/babel-nations.json) · [Lean/Isabelle correspondence](formal/babel-nations-correspondence.json).
 
 41 decisions, one revision (11:6), 13 bounded alternatives. Named scope of Noah's curse; edition-specific genealogies; Babel's conditions of coordination and self-made name contrasted with Abram's bestowed name, blessing scope, Zephaniah's pure lip and multilingual comprehension in Acts 2. Twelve matched formal obligations prepared; kernel replay pending device availability. Reproduce with `python tools/babel_nations.py`.
+
+### Checkpoint 043 — Abrahamic inheritance, priesthood and covenant
+
+[Reconciliation review](docs/ABRAHAM_INHERITANCE_PRIESTHOOD_COVENANT.md) · [Genesis candidate](translation/genesis-abraham-inheritance-priesthood-candidate.md) · [Evidence ledger](evidence/abraham-inheritance-priesthood.json) · [Lean/Isabelle correspondence](formal/abraham-inheritance-priesthood-correspondence.json).
+
+50 decisions, one revision (14:20, explicitly Abram as tenth-giver from Heb 7:2,4), eight bounded alternatives; 428 edition-specific diagnostic witnesses. Distinguish grant, collective reception and personal inheritance; heavenly origin and destination; Melchizedek likeness and identity, oath-based enduring priesthood, faith and confirmation. Twelve paired obligations prepared, kernel replay pending device availability. Reproduce with `python tools/abraham_inheritance_priesthood.py`.
