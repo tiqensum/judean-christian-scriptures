@@ -246,3 +246,9 @@ verses remain release-blocked. See formal correspondence for actual kernel statu
 [Reconciliation review](docs/ABRAHAM_INHERITANCE_PRIESTHOOD_COVENANT.md) · [Genesis candidate](translation/genesis-abraham-inheritance-priesthood-candidate.md) · [Evidence ledger](evidence/abraham-inheritance-priesthood.json) · [Lean/Isabelle correspondence](formal/abraham-inheritance-priesthood-correspondence.json).
 
 50 decisions, one revision (14:20, explicitly Abram as tenth-giver from Heb 7:2,4), eight bounded alternatives; 428 edition-specific diagnostic witnesses. Distinguish grant, collective reception and personal inheritance; heavenly origin and destination; Melchizedek likeness and identity, oath-based enduring priesthood, faith and confirmation. Twelve paired obligations prepared, kernel replay pending device availability. Reproduce with `python tools/abraham_inheritance_priesthood.py`.
+
+### Checkpoint 044 — Hagar, divine messenger agency and covenant election
+
+[Reconciliation review](docs/HAGAR_MESSENGER_AGENCY_ELECTION.md) · [Genesis candidate](translation/genesis-hagar-agency-election-candidate.md) · [Evidence ledger](evidence/hagar-agency-election.json) · [Lean/Isabelle correspondence](formal/hagar-agency-election-correspondence.json).
+
+49 decisions, two revisions (16:14 place-name gloss and 17:19 “Indeed”), six bounded alternatives; 495 diagnostic witnesses. Haggai 1:13's exact messenger title with divine first-person commission, sender/agent attribution, Hagar's hearing/seeing motifs, Ishmael's blessing and circumcision distinct from Isaac's named covenant continuation, physical sign and heart response. Twelve paired obligations prepared; kernel replay pending device availability. Reproduce with `python tools/hagar_agency_election.py`.

@@ -1,0 +1,77 @@
+{
+  "lean": {
+    "path": "formal/HagarAgencyElection.lean",
+    "sha256": "0b57b3910317af441b0e90be1a71612fd98e47950f5b943ea92aba4149895227",
+    "status": "PENDING_RUNTIME_OFFLINE",
+    "kernel": "Lean 4.36.0 -E hasSorry"
+  },
+  "isabelle": {
+    "path": "formal/Hagar_Agency_Election.thy",
+    "sha256": "6d0a64ab5900dc41bf2d6d9eeaa09ac2ee767ec90c32bde03067bfa12e536616",
+    "status": "PENDING_RUNTIME_OFFLINE",
+    "kernel": "Isabelle2026 quick_and_dirty=false"
+  },
+  "obligations": [
+    {
+      "lean": "authorized_representative_distinct",
+      "isabelle": "authorized_representative_distinct",
+      "status": "PENDING_KERNEL_REPLAY"
+    },
+    {
+      "lean": "attributed_speech_not_identity",
+      "isabelle": "attributed_speech_not_identity",
+      "status": "PENDING_KERNEL_REPLAY"
+    },
+    {
+      "lean": "hears_commissioned_delivery",
+      "isabelle": "hears_commissioned_delivery",
+      "status": "PENDING_KERNEL_REPLAY"
+    },
+    {
+      "lean": "ishmael_blessed_not_named_successor",
+      "isabelle": "ishmael_blessed_not_named_successor",
+      "status": "PENDING_KERNEL_REPLAY"
+    },
+    {
+      "lean": "biological_seed_not_unique_appointment",
+      "isabelle": "biological_seed_not_unique_appointment",
+      "status": "PENDING_KERNEL_REPLAY"
+    },
+    {
+      "lean": "sign_not_appointment",
+      "isabelle": "sign_not_appointment",
+      "status": "PENDING_KERNEL_REPLAY"
+    },
+    {
+      "lean": "sign_not_biological_descent",
+      "isabelle": "sign_not_biological_descent",
+      "status": "PENDING_KERNEL_REPLAY"
+    },
+    {
+      "lean": "appointed_and_other_blessing_compatible",
+      "isabelle": "appointed_and_other_blessing_compatible",
+      "status": "PENDING_KERNEL_REPLAY"
+    },
+    {
+      "lean": "faith_before_sign",
+      "isabelle": "faith_before_sign",
+      "status": "PENDING_KERNEL_REPLAY"
+    },
+    {
+      "lean": "outward_sign_not_heart",
+      "isabelle": "outward_sign_not_heart",
+      "status": "PENDING_KERNEL_REPLAY"
+    },
+    {
+      "lean": "sign_does_not_entail_heart",
+      "isabelle": "sign_does_not_entail_heart",
+      "status": "PENDING_KERNEL_REPLAY"
+    },
+    {
+      "lean": "return_command_not_general_permission",
+      "isabelle": "return_command_not_general_permission",
+      "status": "PENDING_KERNEL_REPLAY"
+    }
+  ],
+  "runtime_attempt": "L-Tunnell offline; no local kernels available."
+}
