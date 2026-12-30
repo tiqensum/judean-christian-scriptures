@@ -166,3 +166,21 @@ Genesis drafts and eight-patch overlay remain unchanged; release blocked.
 python3 tools/messiah_convergence.py
 python3 -m unittest discover -s tests -v
 ```
+
+## Checkpoint 035 — integrated Genesis translation closure
+
+The [review report](docs/GENESIS_TRANSLATION_CLOSURE.md),
+[complete working translation](translation/genesis-reviewed-candidate.md), and
+[decision ledger](evidence/genesis-translation-closure.json) apply the cumulative
+studies to all 309 inherited alternate-bearing verse records. All 380 original
+alternates survive. 238 previously deferred and 54 partially reviewed now have
+explicit dispositions, alongside the prior 17 open records. 186 are contextually
+preferred (137 retained, 49 revised); 123 bounded open. 68 new verse revisions
+plus eight inherited overlay changes. Full source-bound draft preserved; no
+human or full variant approval; all 1,533 remain release-blocked. No new kernel
+claim is made.
+
+```sh
+python3 tools/translation_closure.py
+python3 -m unittest discover -s tests -v
+```
