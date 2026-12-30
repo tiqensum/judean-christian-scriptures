@@ -228,3 +228,9 @@ verses remain release-blocked. See formal correspondence for actual kernel statu
 [Reconciliation review](docs/CAIN_ABEL_SIN_SACRIFICE_ACCEPTANCE.md) · [Genesis candidate](translation/genesis-cain-abel-candidate.md) · [Evidence ledger](evidence/cain-abel.json) · [Lean/Isabelle correspondence](formal/cain-abel-correspondence.json).
 
 18 decisions, one verse revision (4:7), 256 diagnostic witnesses. Distinguish desire from action, person and offering, protection and forgiveness, Hebrew and Old Greek readings; Gen 4:24 and Matt 18:22 exact Greek expression. 14 paired focused kernel checks passed. Reproduce with `python tools/cain_abel.py`.
+
+### Checkpoint 041 — Noah, sacrifice, blood, life and covenant restraint
+
+[Reconciliation review](docs/NOAH_SACRIFICE_BLOOD_COVENANT.md) · [Genesis candidate](translation/genesis-noah-covenant-candidate.md) · [Evidence ledger](evidence/noah-covenant.json) · [Lean/Isabelle correspondence](formal/noah-covenant-correspondence.json).
+
+27 decisions, three revisions (9:4–6), 219 diagnostic witnesses. Eleven Hebrew books (13,013 verses) and pinned Greek source scanned; 260 Hebrew and 108 Greek rows retained. Distinguish judgment from preservation, human inclination from each moral act, life/blood from all nephesh senses, covenant scope from individual redemption. Thirteen paired proof obligations prepared; kernel replay pending device availability. Reproduce with `python tools/noah_covenant.py`.
