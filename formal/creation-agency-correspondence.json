@@ -1,0 +1,69 @@
+{
+  "scope": "Matched conditional Boolean discriminator statements, not global semantic equivalence or ontology proofs.",
+  "lean_file": "CreationAgency.lean",
+  "lean_sha256": "24243d76723cf543cd372db08c5a9e88306920f985e8c5faad807ccd8c1ed033",
+  "isabelle_file": "Creation_Agency.thy",
+  "isabelle_sha256": "475339aa936e8f8bd50841910a682644826eb2c6a139bb9f5301311538682ad1",
+  "pairs": [
+    {
+      "lean": "CreationAgency.role_same_person_countermodel",
+      "isabelle": "Creation_Agency.role_same_person_countermodel"
+    },
+    {
+      "lean": "CreationAgency.role_distinct_person_countermodel",
+      "isabelle": "Creation_Agency.role_distinct_person_countermodel"
+    },
+    {
+      "lean": "CreationAgency.sending_distinct_shared_nature",
+      "isabelle": "Creation_Agency.sending_distinct_shared_nature"
+    },
+    {
+      "lean": "CreationAgency.sending_distinct_different_nature",
+      "isabelle": "Creation_Agency.sending_distinct_different_nature"
+    },
+    {
+      "lean": "CreationAgency.irreflexive_sending_blocks_same",
+      "isabelle": "Creation_Agency.irreflexive_sending_blocks_same"
+    },
+    {
+      "lean": "CreationAgency.exclusive_source_blocks_rival",
+      "isabelle": "Creation_Agency.exclusive_source_blocks_rival"
+    },
+    {
+      "lean": "CreationAgency.source_mediation_countermodel",
+      "isabelle": "Creation_Agency.source_mediation_countermodel"
+    },
+    {
+      "lean": "CreationAgency.strict_participation_ban_conflict",
+      "isabelle": "Creation_Agency.strict_participation_ban_conflict"
+    },
+    {
+      "lean": "CreationAgency.literal_spirit_trial",
+      "isabelle": "Creation_Agency.literal_spirit_trial"
+    },
+    {
+      "lean": "CreationAgency.attributed_spirit_trial",
+      "isabelle": "Creation_Agency.attributed_spirit_trial"
+    },
+    {
+      "lean": "CreationAgency.inert_without_attribution_conflict",
+      "isabelle": "Creation_Agency.inert_without_attribution_conflict"
+    },
+    {
+      "lean": "CreationAgency.prospective_without_prior_trial",
+      "isabelle": "Creation_Agency.prospective_without_prior_trial"
+    },
+    {
+      "lean": "CreationAgency.actual_prior_possession_requires_existence",
+      "isabelle": "Creation_Agency.actual_prior_possession_requires_existence"
+    }
+  ],
+  "kernel_status": "FOCUSED_BOTH_PASS",
+  "verification": {
+    "lean": "4.36.0, isolated source with Init, -E hasSorry, PASS",
+    "isabelle": "Isabelle2026, isolated Main/HOL session, quick_and_dirty=false, one thread, PASS",
+    "matched_obligations": 13,
+    "cumulative_rebuild": "NOT_RUN",
+    "receipt": "Both exact source SHA-256 values matched remote output. An initial Isabelle parse error from reserved variable o was corrected without changing the model."
+  }
+}

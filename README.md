@@ -184,3 +184,16 @@ claim is made.
 python3 tools/translation_closure.py
 python3 -m unittest discover -s tests -v
 ```
+
+## Checkpoint 036 — Creation and divine agency
+
+[Holistic inquiry and translation consequences](docs/CREATION_DIVINE_AGENCY.md),
+[exact source/decision ledger](evidence/creation-agency.json), and
+[complete Genesis working candidate](translation/genesis-creation-agency-candidate.md).
+Nine groups, 1,084 distinct edition-specific witness references; 36 focused verse
+decisions (27 context-preferred, 9 bounded-open), all 11 Genesis ruach and 17
+malakh occurrences, two reversible wording changes. Prior alternatives, source
+differences and human approval gate preserved. The 27 preferences do not erase
+all inherited ambiguities. Conditional models and 13 paired formal obligations
+distinguish role, source, person, nature and prior existence. See correspondence
+for kernel status. Translation release remains BLOCKED.
