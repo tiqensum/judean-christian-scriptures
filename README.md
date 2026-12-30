@@ -197,3 +197,14 @@ differences and human approval gate preserved. The 27 preferences do not erase
 all inherited ambiguities. Conditional models and 13 paired formal obligations
 distinguish role, source, person, nature and prior existence. See correspondence
 for kernel status. Translation release remains BLOCKED.
+
+## Checkpoint 037 — Sonship, judgment and adversarial agency
+
+[Holistic reconciliation](docs/SONSHIP_ANGELIC_JUDGMENT_ADVERSARY.md),
+[source-bound ledger](evidence/sonship-adversary.json),
+[Genesis working translation](translation/genesis-sonship-adversary-candidate.md).
+39 Hebrew/Aramaic books and full pinned Greek edition scanned for defined lexical
+forms; 1,737 selected edition-specific rows, 1,173 diagnostic references, 23 focused
+Genesis decisions, two reversible changes. Separate contextual reception data,
+source comparisons, interpretive hypotheses and formal implications. All 1,533
+verses remain release-blocked. See formal correspondence for actual kernel status.

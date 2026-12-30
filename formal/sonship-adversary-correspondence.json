@@ -1,0 +1,78 @@
+{
+  "scope": "Paired conditional discriminator statements, not a proof of the interpretation.",
+  "lean_file": "SonshipAdversary.lean",
+  "lean_sha256": "d07b394602410229d12c09bb373fd78fdde1d3531185a4c929bb8c3e2485cd00",
+  "isabelle_file": "Sonship_Adversary.thy",
+  "isabelle_sha256": "baf39818d6315a02af54a5a81eda5c2779aefeaf81fa85f65b485733b9cec9f1",
+  "pairs": [
+    {
+      "lean": "SonshipAdversary.deathless_and_sin_without_penalty_bridge",
+      "isabelle": "Sonship_Adversary.deathless_and_sin_without_penalty_bridge"
+    },
+    {
+      "lean": "SonshipAdversary.universal_own_death_bridge_conflict",
+      "isabelle": "Sonship_Adversary.universal_own_death_bridge_conflict"
+    },
+    {
+      "lean": "SonshipAdversary.obedience_does_not_exclude_past_sin",
+      "isabelle": "Sonship_Adversary.obedience_does_not_exclude_past_sin"
+    },
+    {
+      "lean": "SonshipAdversary.past_sin_conflicts_with_always_impeccable",
+      "isabelle": "Sonship_Adversary.past_sin_conflicts_with_always_impeccable"
+    },
+    {
+      "lean": "SonshipAdversary.equal_resurrection_state_different_species",
+      "isabelle": "Sonship_Adversary.equal_resurrection_state_different_species"
+    },
+    {
+      "lean": "SonshipAdversary.equal_resurrection_state_equal_moral_modality",
+      "isabelle": "Sonship_Adversary.equal_resurrection_state_equal_moral_modality"
+    },
+    {
+      "lean": "SonshipAdversary.normative_nonmarriage_violation_trial",
+      "isabelle": "Sonship_Adversary.normative_nonmarriage_violation_trial"
+    },
+    {
+      "lean": "SonshipAdversary.different_scope_nonmarriage_trial",
+      "isabelle": "Sonship_Adversary.different_scope_nonmarriage_trial"
+    },
+    {
+      "lean": "SonshipAdversary.absolute_same_scope_nonmarriage_conflict",
+      "isabelle": "Sonship_Adversary.absolute_same_scope_nonmarriage_conflict"
+    },
+    {
+      "lean": "SonshipAdversary.shared_title_distinct_agent_trial",
+      "isabelle": "Sonship_Adversary.shared_title_distinct_agent_trial"
+    },
+    {
+      "lean": "SonshipAdversary.explicit_identity_bridge_blocks_distinction",
+      "isabelle": "Sonship_Adversary.explicit_identity_bridge_blocks_distinction"
+    },
+    {
+      "lean": "SonshipAdversary.temptation_and_culpability_compatible",
+      "isabelle": "Sonship_Adversary.temptation_and_culpability_compatible"
+    },
+    {
+      "lean": "SonshipAdversary.culpability_without_external_temptation_trial",
+      "isabelle": "Sonship_Adversary.culpability_without_external_temptation_trial"
+    },
+    {
+      "lean": "SonshipAdversary.universal_immediate_ceiling_conflicts_with_exceedance",
+      "isabelle": "Sonship_Adversary.universal_immediate_ceiling_conflicts_with_exceedance"
+    },
+    {
+      "lean": "SonshipAdversary.nonapplication_ceiling_countermodel",
+      "isabelle": "Sonship_Adversary.nonapplication_ceiling_countermodel"
+    }
+  ],
+  "kernel_status": "FOCUSED_BOTH_PASS",
+  "verification": {
+    "lean": "Lean 4.36.0 isolated Init, -E hasSorry, PASS",
+    "isabelle": "Isabelle2026 isolated Main session, quick_and_dirty=false, one thread, PASS",
+    "matched_obligations": 15,
+    "exact_subject_hashes_verified": true,
+    "cumulative_rebuild": "NOT_RUN",
+    "local_tests": 119
+  }
+}

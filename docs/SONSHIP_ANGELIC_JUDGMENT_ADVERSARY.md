@@ -1,0 +1,100 @@
+# Checkpoint 037 — Sonship, Nephilim, angelic judgment and adversarial agency
+
+## Status and method
+
+Continue the holistic Genesis closure from checkpoint 036. The goal is to constrain translation and theological interpretations through the evidence rather than assume a system. Earlier ScriptureLean angel-nature, sonship and adversary studies are used as hypotheses and pinned by archive-path/SHA; they are not counted as independent textual witnesses.
+
+Fresh scan of all 39 pinned OSHB WLC books (23,213 verse elements) and the full pinned Nestle 1904 source (7,943 verse rows). The scan selects every candidate based on H7853, H7854, H5303 and adjacent son/divine noun lemmas, then verifies direct main-text tokens and candidate distinctions. It also records all explicitly enumerated normalized Greek surface forms for satanas, diabolos, angelos, archangelos and isangelos. The latter is a surface-form scan, not a new independently lemmatized NT or a survey of all possible synonyms. Full parent content was returned by the source provider during the scan; only selected projections and scan receipt retained. Greek spelling/form variants and native verse numbering not silently harmonized.
+
+1,737 selected source references (467 Hebrew/Aramaic, 1,010 Greek NT, 260 Swete historical Old Greek), 1,173 distinct diagnostic group witnesses including added Genesis controls, 236 exact overlaps with checkpoint 036. 609 selected inventory/context rows not explicitly used in the eight diagnostic groups are not claimed individually adjudicated. All source projections and hashes retained. 23 Genesis decisions (17 context-preferred wording, six bounded-open), two reversible revisions, 1,533 current candidate hashes; previous overlays preserved. No independent human review or new full manuscript collation.
+
+## 1. Sonship: derive relations, not biological or metaphysical identity
+
+### The exact phrase
+
+Four occurrences of the exact plural construct with definite elohim:
+- Gen 6:2 and 6:4: sons of God with daughters of humanity.
+- Job 1:6 and 2:1: sons of God presenting themselves before YHWH, the adversary also among them.
+
+Job 38:7 uses the same noun pair without article, in creation rejoicing. Related plural phrases Ps 29:1 and 89:7 (sons of elim), Ps 82:6 (sons of Most High, referent debated), Hos 2:1 WLC (sons of living El, clearly restored Israel). The scan also returns two adjacency false candidates: Deut 8:5 "his son" then YHWH as next subject; Judg 17:2 "my son" then to/by YHWH. These are not construct pairs. Dan 3:25 Aramaic royal speaker says a son of gods/God; Swete native 3:92 describes likeness of God's messenger. Do not erroneously align Swete 3:25, an interpolated prayer scene.
+
+Genesis 4:25–26 and 5:1–3 give genuine positive evidence for a human line (Seth appointed in place of Abel, calling on YHWH, Adam/Seth likeness). But 6:2 does not name Seth, Cain, ruler, priest or righteous lineage. Daughters of ha-adam is not grammatically restricted to Cain's line. Selection of wives at will can be read as abuse of power, but does not specify royal identity. Exact Job comparison and Genesis Swete 6:2 angels of God favor heavenly reference. Gen 6:4 in that same Greek edition says sons of God; it cannot be silently harmonized into angels in both places.
+
+**Working priority:** retain Hebrew "sons of God"; heavenly beings better supported by direct comparative phrase, with human-lineage/ruler alternatives still tested. This is a lexical-contextual preference, not a demonstration that the agents are ontologically identical to all other messengers or that Jude 6 refers to them.
+
+### Wider sonship
+
+Exod 4:22 Israel my firstborn son; Deut 14:1 children to YHWH; Hos 11:1 Israel loved/called son; 2 Sam 7:14 father-son covenant and Ps 2 royal begetting; John 1:12–13 children born of God; Rom 8:14–17 adoption/children/heirs and creation awaiting revelation of sons; Gal 3:26–29 sons through faith, Abraham's offspring; Gal 4:4–7 Son sent, born of woman, others receive adoption. Messiah distinguished from angels in Heb 1 and shares flesh/blood in Heb 2. Luke 20:36 explicitly calls those worthy of resurrection sons of God, sons of resurrection, equal to angels in deathless/nonmarrying condition. 1 John 3:9 active moral-begetting relation.
+
+Distinct relationships: created divine likeness; covenant sonship; royal designation; moral begetting/abiding; Messiah's unique sonship and inheritance; adopted heirs; resurrection state. Neither the shared title nor a shared property entails identical species, genesis or nature. Earlier checkpoint 036 preexistence/creation question remains separate; no new conclusion about Messiah's beginning of personal existence follows solely from sonship.
+
+## 2. Nephilim, mighty men and 120 years
+
+H5303 exactly three main-text tokens; Gen 6:4 one, Num 13:33 two. Genesis states they were on earth in those days and afterward, when sons of God went in to daughters of humanity and they bore children to them. The next masculine plural "these" introduces mighty ones of old, men of renown; the antecedent may favor the offspring but does not unambiguously define the Nephilim as identical to those offspring. Swete uses gigantes in Gen 6:4 and the shorter Num 13:33, omitting the fuller Hebrew identification with Anak's sons. The Num passage is the spies' reported speech, not God's eyewitness certification of every classification. Deut 2/3 and Josh 11 name Anakim, Rephaim and other groups; no generic "giant species" relation may be assumed.
+
+Translate the Hebrew label Nephilim, not an unsupported etymology "fallen ones" or genetically specified hybrid. Revise the explicit reproductive idiom to "went in to the daughters of humanity," consistent with Gen 16:4. Retain all candidate antecedents. Neither proof of precise offspring identity nor a post-Flood survival/reappearance mechanism is supplied. Gen 6:5,11–13 explicitly attributes judgment to humanity's evil, corruption and violence. This cannot be replaced by a conjectured nonhuman cause, nor does it negate the sons-of-God narrative.
+
+Gen 6:3 disputed yadon and 120 years: Swete supports remaining/abiding, while contend is an alternate. Noah lives 350 years *after* Flood (9:28); Shem fathers after Flood then lives another 500 (11:10–11). Thus an immediate, uniform hard lifespan ceiling of 120 for every subsequent human contradicts narrated ages. Countdown until Flood, gradual/delayed life limit, judgment interval or other temporal scope need additional argument; no exact utterance-to-Flood interval supplied. The result is a precise negative constraint, not an arbitrary selection of the next alternative.
+
+## 3. Angels, immortality and impeccability
+
+Positive agency: Ps 103:19–22 messengers do God's word, ministers his will; Heb 1:14 asks whether all are ministering spirits sent to serve; Ps 148:2–6 created hosts under God. Heb 1 Son greater than angels. Matt 24:36 and 1 Pet 1:12 knowledge distinctions. Matt 22:30 and Mark 12:25 resurrection nonmarriage like heavenly messengers; Luke 20:34–36 those worthy of that age and resurrection cannot die any longer because equal to angels, sons of God/sons of resurrection. Strong teaching of the deathless and nonmarrying comparison condition; do not downgrade to mere longevity. 1 Tim 6:16 only God has immortality in stated context, while 1 Cor 15:53–54 mortals put on immortality, and Rom 6:9 risen Christ no longer dies. Received life distinct from ultimate source. 2 Pet 1:4 participation in divine nature is real and does not imply total identity of attributes.
+
+Distinguish actual holy service, guaranteed enduring divine life, counterfactual moral capacity, office, earlier history, scope/time. Luke contains "cannot die"; 1 John 3:9 contains "cannot sin" of divinely begotten, with remaining seed. 1 John 1:8, 2:1, 3:6–10 and 5:16–18 require careful discourse treatment; the writer acknowledges sin/advocacy in the addressed community while setting divine begetting against sin. Neither a mere habitual-aspect gloss nor uniform historical impeccability resolves this by itself. James 1:13 divine untemptability is God's own property. Eliphaz's Job 4:18 and 15:15 charges about heavenly servants are speaker assertions, not automatically narrator truth (Job 42:7). 1 Cor 6:3 judgment of angels and 1 Tim 5:21 elect angels are adverse but do not by themselves prove wrongdoing or a non-elect angel species.
+
+**Conditional theorem:** if every act of sin by a given agent necessarily entails that agent's own actual death, and that agent cannot die in that same state/scope, that agent cannot sin. Both proof kernels test the implication. Romans 6:23 describes wages of sin and gift of eternal life in the human redemption discourse; it does not independently quantify a necessary executed death penalty for every class of being in every possible history. Ezek 18 allows repentance and life. Christ died though sinless. Consequently, the deathlessness-to-universal-impeccability inference cannot be promoted without an added bridge. This is not the assertion immortal angels can sin in their consummated holy order. It is an explicit distinction of what follows from the texts.
+
+The nonmarrying comparison also constrains Genesis if its agents are the same beings in the same absolute state. Merely normative nonmarriage can be violated; an absolute same-scope inability would conflict with Gen 6 unions. Reproduction is not established or excluded solely by appearing human-like, eating or not marrying. The required bridge is textual and temporal, not supplied by a formal model.
+
+## 4. Jude, 2 Peter and the spirits in prison
+
+Working renderings from Nestle 1904, with alternatives retained:
+
+**Jude 6:** "And the messengers who did not keep their own domain but abandoned their own dwelling, he has kept in enduring bonds under gloom for the judgment of the great day." Arche beginning/position/authority/domain; oikētērion dwelling, cf. 2 Cor 5:2; the text deliberately repeats keeping/not keeping. A heavenly referent is contextually preferred, not erased by messenger gloss. No date called precreation. Jude 7: cities act "in like manner to these" (toutois), sexual immorality and pursuit of other flesh. Nearest masculine plural antecedent is the messengers; comparison does not identify an exact act with certainty. Jude 8 flesh defilement, authority rejection, reviling glories; Jude 9 Michael's restraint; 11 explicitly names Cain, Balaam, Korah; 13 same gloom image about human false teachers.
+
+**2 Peter 2:4:** "For if God did not spare messengers who sinned, but consigned them to Tartarus, handing them over to pits of gloom, kept for judgment ..." Nestle σειροῖς ζόφου (pits of gloom), not silently the alternate reading σειραῖς (chains; earlier study noted variant, not newly collated). Tartaroō is not Hades or Gehenna. Punitive confinement awaiting judgment, not assertion of final duration or mechanics. 2:5 ancient world/Flood, 2:6–8 Sodom/Lot; 2:9 divine ability to rescue and keep unjust for judgment. This natural narrative progression weighs against a later Korah identity, without proving strict chronology for every example. 2:10–11 reviling contrasted with stronger restrained messengers; 2:17 darkness reserved for human false teachers.
+
+**1 Peter 3:18–22:** Messiah died, made alive, went and proclaimed to spirits in prison formerly disobedient in days of Noah; then baptism/resurrection, ascension and angels/authorities subjected. Explicit Noah dating strengthens link to Flood judgment cluster; no term "angels" for imprisoned spirits in v19, and 3:22 does not directly equate them. A preaching-through-Noah reading and proclamation-to-confined-spirits reading require explicit discourse/temporal argument. 4:6 gospel to dead another bounded relation. Keep actual proclamation, recipients, timing and identity separate.
+
+### Historical reception: not canonical axiom
+
+1 Enoch 1:9 (Charles 1917 historical translation) has a close parallel to Jude 14–15; 6:1–6 supplies a heavenly Watcher/union interpretation, 10:4–15 confinement in darkness for judgment. Significantly 15:3–11 describes those Watchers previously holy/spiritual, immortal and without appointed wives, yet transgressing. The reception tradition itself does not treat immortality or nonmarriage as impossibility of transgression. It also proposes an evil-spirits genealogy from offspring; the canonical comparison does not establish that genealogy. Historical data supports how an ancient reader could understand Jude and Genesis, not incorporation of all such claims into Scripture.
+
+Adverse scholarship: Kim Papaioannou, JBL 140.2 (2021), 391–408, abstract argues for a different angelic wrong, aspiration to divine status/blasphemy, from false-teacher parallels. Full article not reviewed. This keeps an alternative heavenly offense in evidence even if heavenly referent is preferred. Jude's Enoch parallel is not proof that every angelic judgment reference means every detail of the Watchers narrative. Sources and access URLs in reception-witnesses.json.
+
+## 5. Explicit hypothesis adjudication
+
+| Hypothesis | Positive evidence | Missing bridge or adverse witness | Status |
+|---|---|---|---|
+| Gen 6 heavenly beings, Jude/Peter heavenly judgment | Exact Job phrase; Gen 6:2 Greek angels; Jude/Peter explicit messengers; no independently established universal historical impeccability | Gen 6 does not name angelos in Hebrew, precise identities/acts not directly connected; nonmarriage/same-state question; Enoch contextual not axiom | Contextually strongest; identity link still open |
+| Human righteous lineage (Seth) | Gen 4:25–26, 5 lineage/likeness; human divine sonship elsewhere; messenger can mean human; clear human guilt | No explicit Sethite designation or Cainite restriction in 6:2; exact Job comparisons and Swete angel interpretation; Jude/Peter human identity needs additional bridge | Viable possibility but weaker direct lexical fit |
+| Human kings/rulers | Wives chosen at will, human oppression; possible royal/judicial reading of Ps 82 | Gen 6 does not name rulers or kings; Job comparison; no direct alternative title identity | Weaker; positive new evidence needed |
+| Korah group as angels of Jude 6/2 Pet 2:4 | Num 16 overreach of sanctuary service, death judgment, Jude 11 explicitly Korah; analogous human darkness/judgment language | Num 16:9 Swete has leitourgein tas leitourgias and latreuein, no angelos; 16:33 Hades not Tartarus; 16:35 distinct fire; no sexual offense; later than Flood/Sodom | Exact lexical claim falsified; thematic analogy remains, specific identity not established and disfavored |
+| Heavenly wrong other than the Watchers' sexual episode | Jude 8 and 2 Pet 2:10–11 overreach/reviling; arche plus dwelling; alternative scholarly reading | Jude 7 comparative sexual boundary, Enoch relationship and 2 Pet sequence | Serious alternative; exact offense bounded-open |
+| Nephilim precisely hybrid offspring, their dead spirits are demons | Enoch 15 provides historical reception; Genesis pronoun may connect offspring to mighty men | Genesis does not uniquely identify Nephilim with offspring; Numbers report/edition differences; NT never supplies the demon genealogy | Not promoted into translation or canonical doctrine |
+
+Rank is contextual argument, not quantitative probability or belief score. No theological axiom or denominational conclusion entered the kernel.
+
+## 6. Satan, Devil, serpent, sin and distinct demon language
+
+Fresh WLC scan: H7854 27 tokens/23 verses, H7853 six verbal tokens, 17 article-marked nouns in Job/Zech. Numbers 22:22,32 YHWH's messenger is a satan (righteous adversary); human adversaries 1 Sam 29:4, 2 Sam 19:23 Hebrew, 1 Kgs 5:18 Hebrew/11:14,23,25. Job 1–2 the adversary (definite article) acts under divine limits; Zech 3 the adversary accuses Joshua; Psalm 109:6 articleless accuser in petition. 1 Chr 21:1 articleless adversary incites David, Swete anarthrous diabolos; 2 Sam 24:1 attributes incitement to YHWH's anger. Preserve both, not automatically identify an agent or erase layered attribution.
+
+Fresh Nestle 1904 normalized surface inventory: satanas 36, diabolos 37, angelos 176, archangelos 2 and isangelos 1. Peter addressed Satan (Matt 16:23); Judas called diabolos (John 6:70–71); human plural slanderers (1 Tim 3:11). No one fixed ontological identity follows from these role words. Yet Job and wilderness narratives, Luke 22, John 13, Eph 6:12 spiritual opposition beyond flesh and blood, Rev 12/20 imagery provide real adversarial-agent evidence. Exclusively internal personification is not proved by broad lexical role; it must account for such passages. One universal independent cosmic evil deity is incompatible with source uniqueness; a subordinate adversarial agent is not excluded by sovereignty.
+
+Isaiah 14 addresses king of Babylon; Ezekiel 28 addresses Tyre leader/king, with poetic Eden/cherub imagery; neither names Satan. Rev 12 sign, child's exaltation and war narrative; Rev 20 binding/release/judgment separately. No demonstrated single chronological precreation fall sequence tying all texts. Rev 12:9 and 20:2 explicitly associate dragon, ancient serpent, Devil, Satan. Do not deny that association; Genesis itself contains no tagged satan noun/verb, calls the figure serpent, and explicitly narrates the human choice. Do not overwrite the Hebrew with a later name or invent mode/date of identification. Jude 9 Michael and devil dispute Moses's body; no stated identity with Jude 6's confined angels.
+
+Gen 4:7 personified sin crouching; Gen 6:5 and 8:21 evil human inclination; James 1:13–15 each drawn by desire; Mark 7:20–23 evil from within; Acts 5:3–4 combines Satan filling heart and Ananias conceiving the deception. External temptation and human responsibility coexist. Rom 5–8 sin/death and liberation through Messiah, Heb 2:14–18 through death defeats devil's death-power, Rom 6:6 same katargeō of body of sin, 1 John 3:8 dissolves works of devil; 1 Cor 15:24–28,56 death ultimately abolished. Shared outcome and verb do not entail ontological identity of devil and sin.
+
+Separate shedim/daimonia (Deut 32:17, Ps 106:37, 1 Cor 10:20–21) and Gospel deliverance from diabolos. No canonical genealogy equating them with Nephilim or the confined angels; 1 Enoch 15 historical witness only. Do not modern-medically diagnose ancient cases or flatten all sickness to one cause.
+
+## 7. Translation and formal verification
+
+Two new reversible English revisions:
+- Genesis 6:4: "went in to the daughters of humanity" (contextual reproductive idiom; related pronoun/genealogy uncertain).
+- Genesis 6:5: "every inclination of the thoughts of their heart" (yetser, consistent with 8:21). Preserve source's explicit attribution of human evil.
+
+Keep 6:2 sons of God; 6:3 preferred candidate remain with contend and 120-year scope open; 3:15 same striking root and collective/singular offspring alternative; 4:7 syntax and edition difference open; 4:8 WLC/Greek field invitation distinct. Complete 23 decisions, all alternatives and reopening conditions in decisions.tsv and ledger. The 17 context-preferred wording decisions do not clear 17 old ambiguities: separate agency/sonship questions and other verse-level uncertainties.
+
+72 finite model states across mortality, history, state-comparison, marriage/scope, role identity and culpability; 15 matched Lean/Isabelle conditional statements (including the separate lifespan-ceiling discriminator). Proofs assess explicit bridges, not whether the bridges themselves are true. See correspondence receipt for focused kernel status; cumulative full project replay separate. All 1,533 verses remain release-blocked.
+
+Next priority: moral sonship through Messiah, divine begetting and perfected/immortal life—reconcile 1 John 1–3/5, Romans 5–8, Hebrews 2–5, 2 Peter 1 and resurrection promise. Then return to Genesis 3:15 and 6:3 and Abraham's faith/reckoning. The present closure has constrained the foundational questions without forcing identities that the source doesn't assert.
