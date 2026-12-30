@@ -1,0 +1,77 @@
+{
+  "lean": {
+    "path": "formal/BabelNations.lean",
+    "sha256": "2798266fa550cc1c822b10574484750ea62eeb39b0f6c351bc5f24f046f89cfd",
+    "status": "PENDING_RUNTIME_OFFLINE",
+    "kernel": "Lean 4.36.0 -E hasSorry"
+  },
+  "isabelle": {
+    "path": "formal/Babel_Nations.thy",
+    "sha256": "f3652e1b56428769c6c987b49933445d58882ede054caa7f65db75cbc8df44fa",
+    "status": "PENDING_RUNTIME_OFFLINE",
+    "kernel": "Isabelle2026 quick_and_dirty=false"
+  },
+  "obligations": [
+    {
+      "lean": "named_scope",
+      "isabelle": "named_scope",
+      "status": "PENDING_KERNEL_REPLAY"
+    },
+    {
+      "lean": "not_all_ham_line_named",
+      "isabelle": "not_all_ham_line_named",
+      "status": "PENDING_KERNEL_REPLAY"
+    },
+    {
+      "lean": "named_curse_not_personal_guilt",
+      "isabelle": "named_curse_not_personal_guilt",
+      "status": "PENDING_KERNEL_REPLAY"
+    },
+    {
+      "lean": "shared_channel_supports_collaboration",
+      "isabelle": "shared_channel_supports_collaboration",
+      "status": "PENDING_KERNEL_REPLAY"
+    },
+    {
+      "lean": "disruption_blocks_without_alternate",
+      "isabelle": "disruption_blocks_without_alternate",
+      "status": "PENDING_KERNEL_REPLAY"
+    },
+    {
+      "lean": "language_diversity_not_universal_barrier",
+      "isabelle": "language_diversity_not_universal_barrier",
+      "status": "PENDING_KERNEL_REPLAY"
+    },
+    {
+      "lean": "initial_capacity_not_unconditional",
+      "isabelle": "initial_capacity_not_unconditional",
+      "status": "PENDING_KERNEL_REPLAY"
+    },
+    {
+      "lean": "comprehension_with_distinct_native_tongues",
+      "isabelle": "comprehension_with_distinct_native_tongues",
+      "status": "PENDING_KERNEL_REPLAY"
+    },
+    {
+      "lean": "different_source_of_name",
+      "isabelle": "different_source_of_name",
+      "status": "PENDING_KERNEL_REPLAY"
+    },
+    {
+      "lean": "election_and_wide_scope_compatible",
+      "isabelle": "election_and_wide_scope_compatible",
+      "status": "PENDING_KERNEL_REPLAY"
+    },
+    {
+      "lean": "scope_not_same_as_election",
+      "isabelle": "scope_not_same_as_election",
+      "status": "PENDING_KERNEL_REPLAY"
+    },
+    {
+      "lean": "promise_scope_not_individual_outcome",
+      "isabelle": "promise_scope_not_individual_outcome",
+      "status": "PENDING_KERNEL_REPLAY"
+    }
+  ],
+  "runtime_attempt": "L-Tunnell offline; no local kernels available."
+}

@@ -234,3 +234,9 @@ verses remain release-blocked. See formal correspondence for actual kernel statu
 [Reconciliation review](docs/NOAH_SACRIFICE_BLOOD_COVENANT.md) · [Genesis candidate](translation/genesis-noah-covenant-candidate.md) · [Evidence ledger](evidence/noah-covenant.json) · [Lean/Isabelle correspondence](formal/noah-covenant-correspondence.json).
 
 27 decisions, three revisions (9:4–6), 219 diagnostic witnesses. Eleven Hebrew books (13,013 verses) and pinned Greek source scanned; 260 Hebrew and 108 Greek rows retained. Distinguish judgment from preservation, human inclination from each moral act, life/blood from all nephesh senses, covenant scope from individual redemption. Thirteen paired proof obligations prepared; kernel replay pending device availability. Reproduce with `python tools/noah_covenant.py`.
+
+### Checkpoint 042 — Noah's household, nations, Babel and Abrahamic election
+
+[Reconciliation review](docs/BABEL_NATIONS_ABRAHAMIC_ELECTION.md) · [Genesis candidate](translation/genesis-babel-nations-candidate.md) · [Evidence ledger](evidence/babel-nations.json) · [Lean/Isabelle correspondence](formal/babel-nations-correspondence.json).
+
+41 decisions, one revision (11:6), 13 bounded alternatives. Named scope of Noah's curse; edition-specific genealogies; Babel's conditions of coordination and self-made name contrasted with Abram's bestowed name, blessing scope, Zephaniah's pure lip and multilingual comprehension in Acts 2. Twelve matched formal obligations prepared; kernel replay pending device availability. Reproduce with `python tools/babel_nations.py`.
