@@ -1,0 +1,88 @@
+{
+  "lean": {
+    "path": "formal/CainAbel.lean",
+    "sha256": "4b5c51dc4c4052d205fe140143e8cdcacf25813a7b55af6496e659bcdbc88379",
+    "status": "FOCUSED_PASS",
+    "kernel": "Lean 4.36.0 -E hasSorry"
+  },
+  "isabelle": {
+    "path": "formal/Cain_Abel.thy",
+    "sha256": "227946e39a18506f1f637280e215f2d5512853b15a096afc2c4ac4cdf460d395",
+    "status": "FOCUSED_PASS",
+    "kernel": "Isabelle2026 quick_and_dirty=false"
+  },
+  "obligations": [
+    {
+      "lean": "desire_and_resistance_compatible",
+      "isabelle": "desire_and_resistance_compatible",
+      "status": "FOCUSED_BOTH_PASS"
+    },
+    {
+      "lean": "warning_does_not_entail_compliance",
+      "isabelle": "warning_does_not_entail_compliance",
+      "status": "FOCUSED_BOTH_PASS"
+    },
+    {
+      "lean": "resistance_and_act_same_scope_conflict",
+      "isabelle": "resistance_and_act_same_scope_conflict",
+      "status": "FOCUSED_BOTH_PASS"
+    },
+    {
+      "lean": "bloodless_accepted_under_nonuniversal_requirement",
+      "isabelle": "bloodless_accepted_under_nonuniversal_requirement",
+      "status": "FOCUSED_BOTH_PASS"
+    },
+    {
+      "lean": "local_blood_required_conflict",
+      "isabelle": "local_blood_required_conflict",
+      "status": "FOCUSED_BOTH_PASS"
+    },
+    {
+      "lean": "blood_offering_not_sufficient",
+      "isabelle": "blood_offering_not_sufficient",
+      "status": "FOCUSED_BOTH_PASS"
+    },
+    {
+      "lean": "offering_not_sufficient_for_regard",
+      "isabelle": "offering_not_sufficient_for_regard",
+      "status": "FOCUSED_BOTH_PASS"
+    },
+    {
+      "lean": "guilty_can_be_judged_and_protected",
+      "isabelle": "guilty_can_be_judged_and_protected",
+      "status": "FOCUSED_BOTH_PASS"
+    },
+    {
+      "lean": "protection_does_not_entail_absolution",
+      "isabelle": "protection_does_not_entail_absolution",
+      "status": "FOCUSED_BOTH_PASS"
+    },
+    {
+      "lean": "same_lexeme_different_context_force",
+      "isabelle": "same_lexeme_different_context_force",
+      "status": "FOCUSED_BOTH_PASS"
+    },
+    {
+      "lean": "forced_same_force_conflict",
+      "isabelle": "forced_same_force_conflict",
+      "status": "FOCUSED_BOTH_PASS"
+    },
+    {
+      "lean": "warning_after_rejection_can_offer_reform",
+      "isabelle": "warning_after_rejection_can_offer_reform",
+      "status": "FOCUSED_BOTH_PASS"
+    },
+    {
+      "lean": "forced_persistent_rejection_conflicts_with_reform",
+      "isabelle": "forced_persistent_rejection_conflicts_with_reform",
+      "status": "FOCUSED_BOTH_PASS"
+    },
+    {
+      "lean": "necessity_not_sufficiency",
+      "isabelle": "necessity_not_sufficiency",
+      "status": "FOCUSED_BOTH_PASS"
+    }
+  ],
+  "cumulative_rebuild": "NOT_RUN",
+  "scope": "Independent relational discriminators; unremitted guilt and absolution refer to same state; not historical guilt."
+}

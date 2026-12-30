@@ -222,3 +222,9 @@ verses remain release-blocked. See formal correspondence for actual kernel statu
 [Reconciliation review](docs/SEED_SPIRIT_FAITH_CONVERGENCE.md) · [Genesis candidate](translation/genesis-seed-spirit-faith-candidate.md) · [Evidence ledger](evidence/seed-spirit-faith.json) · [Lean/Isabelle correspondence](formal/seed-spirit-faith-correspondence.json).
 
 19 verse decisions, two English revisions (6:3 and 15:6); 39 Hebrew/Aramaic books scanned, four focused groups, 202 diagnostic witnesses, 14 paired focused kernel checks passed. Distinguish the Niphal blessing forms (12:3,18:18,28:14) and Hitpael forms (22:18,26:4); correct prior overbroad grouping of Gen 28:14. Reproduce with `python tools/seed_spirit_faith.py`.
+
+### Checkpoint 040 — Cain, Abel, sin, sacrifice and acceptance
+
+[Reconciliation review](docs/CAIN_ABEL_SIN_SACRIFICE_ACCEPTANCE.md) · [Genesis candidate](translation/genesis-cain-abel-candidate.md) · [Evidence ledger](evidence/cain-abel.json) · [Lean/Isabelle correspondence](formal/cain-abel-correspondence.json).
+
+18 decisions, one verse revision (4:7), 256 diagnostic witnesses. Distinguish desire from action, person and offering, protection and forgiveness, Hebrew and Old Greek readings; Gen 4:24 and Matt 18:22 exact Greek expression. 14 paired focused kernel checks passed. Reproduce with `python tools/cain_abel.py`.
