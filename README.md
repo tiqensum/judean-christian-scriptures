@@ -115,3 +115,21 @@ Supplemental [death-exception controls](evidence/death-exception-control.json)
 preserve Enoch's reported transfer, creaturely breath and the death-warning
 temporal comparison. Run `python3 tools/death_exception_control.py`. This
 adds three comparison sets, not another kernel theorem or translation approval.
+
+## Checkpoint 032 — accountability, summons, judgment and immortality
+
+The [accountability reconciliation](docs/ACCOUNTABILITY_JUDGMENT.md) records
+187 distinct references across ten groups (267 witness uses, 47 diagnostic
+phrases) and 181 pinned Greek source rows, 91 exact overlaps and 90 new
+relative to the previous source loader. The paired models distinguish a
+knowledge-sensitive penalty from resurrection eligibility, adverse judgment
+from appearing before a tribunal, and emergence from incorruptibility.
+The 64 scope and 216 timing evaluations identify minimal incompatible
+constraint sets; 18 named paired obligations test those relations.
+They do not validate the interpretive bridges or impose a doctrine.
+All Genesis drafts and prior overlay remain unchanged; no release approval.
+
+```sh
+python3 tools/accountability_judgment.py
+python3 -m unittest discover -s tests -v
+```

@@ -1,0 +1,2788 @@
+{
+  "checkpoint": "032",
+  "basis": "Pinned public-domain Nestle 1904 verse rows and prior WLC/OSHB Hebrew. Greek selection is not a new manuscript collation.",
+  "prior_evidence_sha256": "70da0c40f83eed07ac0b73a7469163a053f8fea3c511b865e7ed8e448ce33a82",
+  "source_selection": {
+    "greek_rows": 181,
+    "same_edition_overlap_exact": 91,
+    "new_relative_to_prior_source_loader": 90
+  },
+  "metrics": {
+    "groups": 10,
+    "distinct_references": 187,
+    "witness_uses": 267,
+    "diagnostic_phrases": 47
+  },
+  "groups": [
+    {
+      "id": "knowledge_and_stewardship",
+      "direct_observation": "Luke 12 contrasts the knowing disobedient servant with the unknowing servant who nevertheless does things deserving blows; more entrusted, more required. Heb 10 describes willful sin after receiving knowledge, and greater punishment.",
+      "bounded_resolution": "Extent of entrusted knowledge aggravates accountability; ignorance of a particular instruction is not universal immunity from penalty. Luke addresses servants within a household scenario, not an explicit census of resurrected dead.",
+      "adverse_and_alternative": "A narrow resurrection-summons model can distinguish household disciplinary responsibility from resurrection eligibility. Conversely the passage cannot establish that ignorance excludes any judgment. Do not assign degrees of punishment numerically from the model.",
+      "reopening_test": "Demonstrate the mapping from servant and knowledge to candidate resurrection population before imposing an eligibility threshold.",
+      "witnesses": [
+        {
+          "reference": "03.12.35",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "Ἔστωσαν ὑμῶν αἱ ὀσφύες περιεζωσμέναι καὶ οἱ λύχνοι καιόμενοι·",
+          "text_sha256": "b945e18dce53a21f0998b19504be6116b6e554ea77636be0066c931b7d1d935b"
+        },
+        {
+          "reference": "03.12.36",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "καὶ ὑμεῖς ὅμοιοι ἀνθρώποις προσδεχομένοις τὸν κύριον ἑαυτῶν πότε ἀναλύσῃ ἐκ τῶν γάμων, ἵνα ἐλθόντος καὶ κρούσαντος εὐθέως ἀνοίξωσιν αὐτῷ.",
+          "text_sha256": "d4acc710f9c298292ecd840af88b476c93cfe1f234f319a46867887b87fafb60"
+        },
+        {
+          "reference": "03.12.37",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "μακάριοι οἱ δοῦλοι ἐκεῖνοι, οὓς ἐλθὼν ὁ κύριος εὑρήσει γρηγοροῦντας· ἀμὴν λέγω ὑμῖν ὅτι περιζώσεται καὶ ἀνακλινεῖ αὐτοὺς καὶ παρελθὼν διακονήσει αὐτοῖς.",
+          "text_sha256": "d107983be2f54c1df6a7c11f613b0a39020006492852ffa21ab1f05fff85d230"
+        },
+        {
+          "reference": "03.12.38",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "κἂν ἐν τῇ δευτέρᾳ κἂν ἐν τῇ τρίτῃ φυλακῇ ἔλθῃ καὶ εὕρῃ οὕτως, μακάριοί εἰσιν ἐκεῖνοι.",
+          "text_sha256": "4aa5e4f02908e8a52b1a618542e0bba61a7e249c887fbbdf322077a3b62afbc0"
+        },
+        {
+          "reference": "03.12.39",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "τοῦτο δὲ γινώσκετε ὅτι εἰ ᾔδει ὁ οἰκοδεσπότης ποίᾳ ὥρᾳ ὁ κλέπτης ἔρχεται, οὐκ ἂν ἀφῆκεν διορυχθῆναι τὸν οἶκον αὐτοῦ.",
+          "text_sha256": "0a095156e207db07513379a48c709ba86220b3a02ba30684cac081db0e957b07"
+        },
+        {
+          "reference": "03.12.40",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "καὶ ὑμεῖς γίνεσθε ἕτοιμοι, ὅτι ᾗ ὥρᾳ οὐ δοκεῖτε ὁ Υἱὸς τοῦ ἀνθρώπου ἔρχεται.",
+          "text_sha256": "501fb6a04b51c71ba2fb46540092894d88357f77d8923d97adc3844812af124e"
+        },
+        {
+          "reference": "03.12.41",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "Εἶπεν δὲ ὁ Πέτρος Κύριε, πρὸς ἡμᾶς τὴν παραβολὴν ταύτην λέγεις ἢ καὶ πρὸς πάντας;",
+          "text_sha256": "f7c7057863076aa04b5238e2192c4b6b9059e2c1467a51fdd409c9aeb38e54ee"
+        },
+        {
+          "reference": "03.12.42",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "καὶ εἶπεν ὁ Κύριος Τίς ἄρα ἐστὶν ὁ πιστὸς οἰκονόμος ὁ φρόνιμος, ὃν καταστήσει ὁ κύριος ἐπὶ τῆς θεραπείας αὐτοῦ τοῦ διδόναι ἐν καιρῷ τὸ σιτομέτριον;",
+          "text_sha256": "df6416832cc7e97bed168a2c09b52c7790ba2f6c27d18f958b13c6f102a06b58"
+        },
+        {
+          "reference": "03.12.43",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "μακάριος ὁ δοῦλος ἐκεῖνος, ὃν ἐλθὼν ὁ κύριος αὐτοῦ εὑρήσει ποιοῦντα οὕτως.",
+          "text_sha256": "0563a94e1167313dc9a66b605e11248c6a628a91b4bcfcef1c906ce4f4566900"
+        },
+        {
+          "reference": "03.12.44",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "ἀληθῶς λέγω ὑμῖν ὅτι ἐπὶ πᾶσιν τοῖς ὑπάρχουσιν αὐτοῦ καταστήσει αὐτόν.",
+          "text_sha256": "eec53f78f3d9294247fa1a93c17b771a8014677b445dd0dcc6fbc5c13e79d7b2"
+        },
+        {
+          "reference": "03.12.45",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "ἐὰν δὲ εἴπῃ ὁ δοῦλος ἐκεῖνος ἐν τῇ καρδίᾳ αὐτοῦ Χρονίζει ὁ κύριός μου ἔρχεσθαι, καὶ ἄρξηται τύπτειν τοὺς παῖδας καὶ τὰς παιδίσκας, ἐσθίειν τε καὶ πίνειν καὶ μεθύσκεσθαι,",
+          "text_sha256": "153efab7f790c1843f3b2e8b31753a8cf7ba1396ba8eddab9b3221f0db926540"
+        },
+        {
+          "reference": "03.12.46",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "ἥξει ὁ κύριος τοῦ δούλου ἐκείνου ἐν ἡμέρᾳ ᾗ οὐ προσδοκᾷ καὶ ἐν ὥρᾳ ᾗ οὐ γινώσκει, καὶ διχοτομήσει αὐτὸν, καὶ τὸ μέρος αὐτοῦ μετὰ τῶν ἀπίστων θήσει.",
+          "text_sha256": "41510079b4fe1b9d66901994ae317218b5a2d822d36a339ca1ef8317e12f82c3"
+        },
+        {
+          "reference": "03.12.47",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "ἐκεῖνος δὲ ὁ δοῦλος ὁ γνοὺς τὸ θέλημα τοῦ κυρίου αὐτοῦ καὶ μὴ ἑτοιμάσας ἢ ποιήσας πρὸς τὸ θέλημα αὐτοῦ δαρήσεται πολλάς·",
+          "text_sha256": "626f03eb305f7498a4aaa665371fb35527c433015ca4e4cfea97b3498ab84f9d",
+          "diagnostic_substring": "ὁ γνοὺς τὸ θέλημα"
+        },
+        {
+          "reference": "03.12.48",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "ὁ δὲ μὴ γνοὺς, ποιήσας δὲ ἄξια πληγῶν, δαρήσεται ὀλίγας. παντὶ δὲ ᾧ ἐδόθη πολύ, πολὺ ζητηθήσεται παρ’ αὐτοῦ, καὶ ᾧ παρέθεντο πολύ, περισσότερον αἰτήσουσιν αὐτόν.",
+          "text_sha256": "7a162c6648196522c6f30c0647229cf8fcc00909851eb23014a13390f3ac41cf",
+          "diagnostic_substring": "ὁ δὲ μὴ γνοὺς"
+        },
+        {
+          "reference": "19.10.26",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "Ἑκουσίως γὰρ ἁμαρτανόντων ἡμῶν μετὰ τὸ λαβεῖν τὴν ἐπίγνωσιν τῆς ἀληθείας, οὐκέτι περὶ ἁμαρτιῶν ἀπολείπεται θυσία,",
+          "text_sha256": "fdea0268077e51eaa2ec67c245bd2c28a90216b5d730339e5efad3409cc2ce1d",
+          "diagnostic_substring": "τὴν ἐπίγνωσιν τῆς ἀληθείας"
+        },
+        {
+          "reference": "19.10.27",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "φοβερὰ δέ τις ἐκδοχὴ κρίσεως καὶ πυρὸς ζῆλος ἐσθίειν μέλλοντος τοὺς ὑπεναντίους.",
+          "text_sha256": "c93aa29ef7222c8e8371bfee17c448b4c3554b5f5628ace1d7fc77178ae0b65b"
+        },
+        {
+          "reference": "19.10.28",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "ἀθετήσας τις νόμον Μωϋσέως χωρὶς οἰκτιρμῶν ἐπὶ δυσὶν ἢ τρισὶν μάρτυσιν ἀποθνήσκει·",
+          "text_sha256": "f2a4e940d479e094b7403d9898f120a5305f1f86c44b1380fa48bab68f954ba2"
+        },
+        {
+          "reference": "19.10.29",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "πόσῳ δοκεῖτε χείρονος ἀξιωθήσεται τιμωρίας ὁ τὸν Υἱὸν τοῦ Θεοῦ καταπατήσας καὶ τὸ αἷμα τῆς διαθήκης κοινὸν ἡγησάμενος ἐν ᾧ ἡγιάσθη, καὶ τὸ Πνεῦμα τῆς χάριτος ἐνυβρίσας.",
+          "text_sha256": "b13fd3544ef8112f61d61acc95b2f54c138e44526160ec1da0c98f3d4c42ba31",
+          "diagnostic_substring": "χείρονος ἀξιωθήσεται τιμωρίας"
+        },
+        {
+          "reference": "19.10.30",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "οἴδαμεν γὰρ τὸν εἰπόντα Ἐμοὶ ἐκδίκησις, ἐγὼ ἀνταποδώσω· καὶ πάλιν Κρινεῖ Κύριος τὸν λαὸν αὐτοῦ.",
+          "text_sha256": "229c471a61aa41c6ff33ca5e15d3101e900c6716775b7cf176f7f958a23f44d5"
+        },
+        {
+          "reference": "19.10.31",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "φοβερὸν τὸ ἐμπεσεῖν εἰς χεῖρας Θεοῦ ζῶντος.",
+          "text_sha256": "f4bc49934892d53bd02c97751a4d4561f9a39c7ce4be423dd4d80cc758cbea07"
+        }
+      ],
+      "status": "BOUNDED_OPEN"
+    },
+    {
+      "id": "sodom_and_comparative_judgment",
+      "direct_observation": "Abraham distinguishes righteous from wicked in asking the Judge of all the earth to do justice; Genesis narrates Sodom’s destruction. Jesus contrasts cities’ responses to mighty works and says Tyre, Sidon and the land of Sodom will have a more tolerable day of judgment.",
+      "bounded_resolution": "Judgment language reaches beyond hearers of Jesus in his ministry; comparative exposure matters. Prior historical destruction and later day of judgment must not be equated.",
+      "adverse_and_alternative": "The unit addressed can be a city or land, with representative or corporate rhetoric; the text does not explicitly state every historic individual of Sodom will be bodily raised. The restricted gospel-hearer-only theory needs an account of these older cities.",
+      "reopening_test": "Resolve corporate/person scope and day correspondence rather than asserting a list of historical individuals from city names.",
+      "witnesses": [
+        {
+          "reference": "Gen.18.23",
+          "source_path": "sources/oshb/Gen.xml",
+          "source_sha256": "0526e5c9a5fb4d907847645f954ed3d1268fa69decbd872056cedd2668d86449",
+          "edition": "WLC/OSHB",
+          "text": "וַיִּגַּ֥שׁ אַבְרָהָ֖ם וַיֹּאמַ֑ר הַאַ֣ף תִּסְפֶּ֔ה צַדִּ֖יק עִם רָשָֽׁע",
+          "token_ids": [
+            "01tTy",
+            "01T78",
+            "01q8b",
+            "01ehU",
+            "016io",
+            "01WEE",
+            "01dDG",
+            "01iLp"
+          ]
+        },
+        {
+          "reference": "Gen.18.25",
+          "source_path": "sources/oshb/Gen.xml",
+          "source_sha256": "0526e5c9a5fb4d907847645f954ed3d1268fa69decbd872056cedd2668d86449",
+          "edition": "WLC/OSHB",
+          "text": "חָלִ֨לָה לְּךָ֜ מֵעֲשֹׂ֣ת כַּדָּבָ֣ר הַזֶּ֗ה לְהָמִ֤ית צַדִּיק֙ עִם רָשָׁ֔ע וְהָיָ֥ה כַצַּדִּ֖יק כָּרָשָׁ֑ע חָלִ֣לָה לָּ֔ךְ הֲשֹׁפֵט֙ כָּל הָאָ֔רֶץ לֹ֥א יַעֲשֶׂ֖ה מִשְׁפָּֽט",
+          "token_ids": [
+            "01Bjn",
+            "0199z",
+            "01zYd",
+            "01scM",
+            "01cPY",
+            "01juj",
+            "01pkn",
+            "01dgR",
+            "01uxz",
+            "01Mge",
+            "01Ymi",
+            "01h2b",
+            "01E7Q",
+            "01g5W",
+            "016FM",
+            "015yw",
+            "01YRc",
+            "01zfB",
+            "01jg4",
+            "011yU"
+          ],
+          "diagnostic_substring": "השפט כל הארץ לא יעשה משפט"
+        },
+        {
+          "reference": "Gen.19.24",
+          "source_path": "sources/oshb/Gen.xml",
+          "source_sha256": "0526e5c9a5fb4d907847645f954ed3d1268fa69decbd872056cedd2668d86449",
+          "edition": "WLC/OSHB",
+          "text": "וַֽיהוָ֗ה הִמְטִ֧יר עַל סְדֹ֛ם וְעַל עֲמֹרָ֖ה גָּפְרִ֣ית וָאֵ֑שׁ מֵאֵ֥ת יְהוָ֖ה מִן הַשָּׁמָֽיִם",
+          "token_ids": [
+            "01j46",
+            "01tWx",
+            "013VF",
+            "01a9R",
+            "01BUv",
+            "016Ay",
+            "01buH",
+            "01s74",
+            "01Qem",
+            "01okp",
+            "015Q5",
+            "01qJK"
+          ]
+        },
+        {
+          "reference": "Gen.19.25",
+          "source_path": "sources/oshb/Gen.xml",
+          "source_sha256": "0526e5c9a5fb4d907847645f954ed3d1268fa69decbd872056cedd2668d86449",
+          "edition": "WLC/OSHB",
+          "text": "וַֽיַּהֲפֹךְ֙ אֶת הֶעָרִ֣ים הָאֵ֔ל וְאֵ֖ת כָּל הַכִּכָּ֑ר וְאֵת֙ כָּל יֹשְׁבֵ֣י הֶעָרִ֔ים וְצֶ֖מַח הָאֲדָמָֽה",
+          "token_ids": [
+            "01QZB",
+            "01Br9",
+            "01CaP",
+            "012Jq",
+            "01UQf",
+            "01koC",
+            "01xyV",
+            "01Leq",
+            "01RrD",
+            "01Kv1",
+            "01S8w",
+            "01hEe",
+            "01PTn"
+          ]
+        },
+        {
+          "reference": "Gen.19.29",
+          "source_path": "sources/oshb/Gen.xml",
+          "source_sha256": "0526e5c9a5fb4d907847645f954ed3d1268fa69decbd872056cedd2668d86449",
+          "edition": "WLC/OSHB",
+          "text": "וַיְהִ֗י בְּשַׁחֵ֤ת אֱלֹהִים֙ אֶת עָרֵ֣י הַכִּכָּ֔ר וַיִּזְכֹּ֥ר אֱלֹהִ֖ים אֶת אַבְרָהָ֑ם וַיְשַׁלַּ֤ח אֶת לוֹט֙ מִתּ֣וֹךְ הַהֲפֵכָ֔ה בַּהֲפֹךְ֙ אֶת הֶ֣עָרִ֔ים אֲשֶׁר יָשַׁ֥ב בָּהֵ֖ן לֽוֹט",
+          "token_ids": [
+            "0131w",
+            "01nHz",
+            "01yym",
+            "01yHv",
+            "01D9G",
+            "01ZkS",
+            "017eY",
+            "015KS",
+            "01QMc",
+            "01vNk",
+            "01Rs6",
+            "01aq4",
+            "01yyt",
+            "01J2d",
+            "01CqT",
+            "01MTY",
+            "01VoC",
+            "01Vpi",
+            "01PBT",
+            "01HGR",
+            "016sk",
+            "01k8E"
+          ]
+        },
+        {
+          "reference": "01.11.20",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "Τότε ἤρξατο ὀνειδίζειν τὰς πόλεις ἐν αἷς ἐγένοντο αἱ πλεῖσται δυνάμεις αὐτοῦ, ὅτι οὐ μετενόησαν·",
+          "text_sha256": "f4f3c691710752f552c49260a32668d424c5b4198a06b47a1feccf7cf54234eb"
+        },
+        {
+          "reference": "01.11.21",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "Οὐαί σοι, Χοραζείν· οὐαί σοι, Βηθσαϊδάν· ὅτι εἰ ἐν Τύρῳ καὶ Σιδῶνι ἐγένοντο αἱ δυνάμεις αἱ γενόμεναι ἐν ὑμῖν, πάλαι ἂν ἐν σάκκῳ καὶ σποδῷ μετενόησαν.",
+          "text_sha256": "78b25a653c62b37f2d98340270b654d4b26e1ab3bdcbf6ebdfc9929b85efa2c2"
+        },
+        {
+          "reference": "01.11.22",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "πλὴν λέγω ὑμῖν, Τύρῳ καὶ Σιδῶνι ἀνεκτότερον ἔσται ἐν ἡμέρᾳ κρίσεως ἢ ὑμῖν.",
+          "text_sha256": "287b4375618a6d3c03d65976d3f1aff51bb149664806a8facb0228284258c19d",
+          "diagnostic_substring": "ἀνεκτότερον ἔσται ἐν ἡμέρᾳ κρίσεως"
+        },
+        {
+          "reference": "01.11.23",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "καὶ σύ, Καφαρναούμ, μὴ ἕως οὐρανοῦ ὑψωθήσῃ; ἕως Ἅιδου καταβήσῃ· ὅτι εἰ ἐν Σοδόμοις ἐγενήθησαν αἱ δυνάμεις αἱ γενόμεναι ἐν σοί, ἔμεινεν ἂν μέχρι τῆς σήμερον.",
+          "text_sha256": "79a9555b924132c79faba85f8a5a818c2da02061d03b000967dae824c1a15d8e"
+        },
+        {
+          "reference": "01.11.24",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "πλὴν λέγω ὑμῖν ὅτι γῇ Σοδόμων ἀνεκτότερον ἔσται ἐν ἡμέρᾳ κρίσεως ἢ σοί.",
+          "text_sha256": "1509b9a1cd6a089df71a219db8dea306cde2312ecfb7ed9d0a36354af87f15d5",
+          "diagnostic_substring": "γῇ Σοδόμων ἀνεκτότερον"
+        }
+      ],
+      "status": "BOUNDED_OPEN"
+    },
+    {
+      "id": "conscience_beyond_written_law",
+      "direct_observation": "Romans 1 describes divine evidence and suppression; Romans 2 says sinners without law perish without law, sinners in law are judged through law; Gentiles may do things of law, conscience and thoughts accuse or defend, and God judges human secrets through Christ.",
+      "bounded_resolution": "Written-law possession is not an exhaustive criterion for accountability. Distinguish Mosaic law, knowledge of God, conscience, particular revelation and gospel reception. Impartial judgment and individual deeds are explicit.",
+      "adverse_and_alternative": "Without-law perish does not specify whether death is first death, final adverse outcome or a mechanism involving resurrection. Conscience may accuse or defend; it does not itself prove every conscience-holder is summoned or finally saved.",
+      "reopening_test": "A revealed-will-and-called threshold must explain Romans without silently redefining written law or conscience; a universal summons needs an independent population bridge.",
+      "witnesses": [
+        {
+          "reference": "06.01.18",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "Ἀποκαλύπτεται γὰρ ὀργὴ Θεοῦ ἀπ’ οὐρανοῦ ἐπὶ πᾶσαν ἀσέβειαν καὶ ἀδικίαν ἀνθρώπων τῶν τὴν ἀλήθειαν ἐν ἀδικίᾳ κατεχόντων,",
+          "text_sha256": "e4e16dace675ae56b9a6405e29049f8d0d3817f385bc023403b428bb3ebae010"
+        },
+        {
+          "reference": "06.01.19",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "διότι τὸ γνωστὸν τοῦ Θεοῦ φανερόν ἐστιν ἐν αὐτοῖς· ὁ Θεὸς γὰρ αὐτοῖς ἐφανέρωσεν.",
+          "text_sha256": "b69d7aebf92f8fcd2284849dda8bb372f583f9ac08e986226aa07144580303de"
+        },
+        {
+          "reference": "06.01.20",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "τὰ γὰρ ἀόρατα αὐτοῦ ἀπὸ κτίσεως κόσμου τοῖς ποιήμασιν νοούμενα καθορᾶται, ἥ τε ἀΐδιος αὐτοῦ δύναμις καὶ θειότης, εἰς τὸ εἶναι αὐτοὺς ἀναπολογήτους,",
+          "text_sha256": "1089cb078e1ede26a21cd6103b4704ddb1c5514f2a0f2ca0f82c29f83eb6f99f"
+        },
+        {
+          "reference": "06.01.21",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "διότι γνόντες τὸν Θεὸν οὐχ ὡς Θεὸν ἐδόξασαν ἢ ηὐχαρίστησαν, ἀλλὰ ἐματαιώθησαν ἐν τοῖς διαλογισμοῖς αὐτῶν, καὶ ἐσκοτίσθη ἡ ἀσύνετος αὐτῶν καρδία.",
+          "text_sha256": "63eb0849744c2cfedacd416c1b395c14d3f7c66f754aae09210be1bb2ef10474"
+        },
+        {
+          "reference": "06.01.22",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "φάσκοντες εἶναι σοφοὶ ἐμωράνθησαν,",
+          "text_sha256": "62cf2f6beb85287a1d60e1c816c0c802dbf74ab98216a67d0bc8259ef0323d93"
+        },
+        {
+          "reference": "06.01.23",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "καὶ ἤλλαξαν τὴν δόξαν τοῦ ἀφθάρτου Θεοῦ ἐν ὁμοιώματι εἰκόνος φθαρτοῦ ἀνθρώπου καὶ πετεινῶν καὶ τετραπόδων καὶ ἑρπετῶν.",
+          "text_sha256": "8eec94a45be20aa6bbe2509e084d25e940fb4b2d02c1fd724cf3c0b5e2c7436e"
+        },
+        {
+          "reference": "06.02.01",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "Διὸ ἀναπολόγητος εἶ, ὦ ἄνθρωπε πᾶς ὁ κρίνων· ἐν ᾧ γὰρ κρίνεις τὸν ἕτερον, σεαυτὸν κατακρίνεις· τὰ γὰρ αὐτὰ πράσσεις ὁ κρίνων.",
+          "text_sha256": "c33d05d09475277898fe5b25f8e64b107eb2a639a64e784e90f6d46bf529b6df"
+        },
+        {
+          "reference": "06.02.02",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "οἴδαμεν δὲ ὅτι τὸ κρίμα τοῦ Θεοῦ ἐστιν κατὰ ἀλήθειαν ἐπὶ τοὺς τὰ τοιαῦτα πράσσοντας.",
+          "text_sha256": "c47ae27f8b69e2459fcad75a84d3eaccc462f1491906f8c411f59ce26a96a390"
+        },
+        {
+          "reference": "06.02.03",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "λογίζῃ δὲ τοῦτο, ὦ ἄνθρωπε ὁ κρίνων τοὺς τὰ τοιαῦτα πράσσοντας καὶ ποιῶν αὐτά, ὅτι σὺ ἐκφεύξῃ τὸ κρίμα τοῦ Θεοῦ;",
+          "text_sha256": "e8b783d45dc7d9e74fa501129813010a203f02ab9be1c99433fdcda68f2674b3"
+        },
+        {
+          "reference": "06.02.04",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "ἢ τοῦ πλούτου τῆς χρηστότητος αὐτοῦ καὶ τῆς ἀνοχῆς καὶ τῆς μακροθυμίας καταφρονεῖς, ἀγνοῶν ὅτι τὸ χρηστὸν τοῦ Θεοῦ εἰς μετάνοιάν σε ἄγει;",
+          "text_sha256": "7226c2ed926ec09a3cab7e6eb2610b6a42aed1c8d53d4e6886a966cb5d24a68e"
+        },
+        {
+          "reference": "06.02.05",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "κατὰ δὲ τὴν σκληρότητά σου καὶ ἀμετανόητον καρδίαν θησαυρίζεις σεαυτῷ ὀργὴν ἐν ἡμέρᾳ ὀργῆς καὶ ἀποκαλύψεως δικαιοκρισίας τοῦ Θεοῦ,",
+          "text_sha256": "7f749d9390946f14bbb0d1d43a789e589c7579ebfe32329fe49bbba7b05ad3b0"
+        },
+        {
+          "reference": "06.02.06",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "ὃς ἀποδώσει ἑκάστῳ κατὰ τὰ ἔργα αὐτοῦ·",
+          "text_sha256": "7bc566b358ced39f04176de0075e7650f302fac44f74cb3ea70bc02e3e9fd6c7",
+          "diagnostic_substring": "κατὰ τὰ ἔργα αὐτοῦ"
+        },
+        {
+          "reference": "06.02.07",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "τοῖς μὲν καθ’ ὑπομονὴν ἔργου ἀγαθοῦ δόξαν καὶ τιμὴν καὶ ἀφθαρσίαν ζητοῦσιν ζωὴν αἰώνιον·",
+          "text_sha256": "2b3734048cee146a51a3f7989a17863f4beac2f4c06872ef1db8ee36db9d45c9",
+          "diagnostic_substring": "ἀφθαρσίαν ζητοῦσιν"
+        },
+        {
+          "reference": "06.02.08",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "τοῖς δὲ ἐξ ἐριθείας καὶ ἀπειθοῦσι τῇ ἀληθείᾳ πειθομένοις δὲ τῇ ἀδικίᾳ, ὀργὴ καὶ θυμός.",
+          "text_sha256": "622507466865cb4e2a941364060c6a9b660ab671eb19b470aa212fdcebacb448"
+        },
+        {
+          "reference": "06.02.09",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "θλῖψις καὶ στενοχωρία, ἐπὶ πᾶσαν ψυχὴν ἀνθρώπου τοῦ κατεργαζομένου τὸ κακόν, Ἰουδαίου τε πρῶτον καὶ Ἕλληνος·",
+          "text_sha256": "6ea03a06e3a04ce7b222a23190996a524c82e1b5e9a94e81a83200cff2f4a389"
+        },
+        {
+          "reference": "06.02.10",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "δόξα δὲ καὶ τιμὴ καὶ εἰρήνη παντὶ τῷ ἐργαζομένῳ τὸ ἀγαθόν, Ἰουδαίῳ τε πρῶτον καὶ Ἕλληνι.",
+          "text_sha256": "c7e0c39570dda49884799efc455fa7cdebe6a9e5242428c2578e62ba0f2cfe16"
+        },
+        {
+          "reference": "06.02.11",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "οὐ γάρ ἐστιν προσωπολημψία παρὰ τῷ Θεῷ.",
+          "text_sha256": "1bb4b69d8e62b760a7e7a9645ff8ced2aa831fca00fcdfa096b48743c1227dac",
+          "diagnostic_substring": "οὐ γάρ ἐστιν προσωπολημψία"
+        },
+        {
+          "reference": "06.02.12",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "Ὅσοι γὰρ ἀνόμως ἥμαρτον, ἀνόμως καὶ ἀπολοῦνται· καὶ ὅσοι ἐν νόμῳ ἥμαρτον, διὰ νόμου κριθήσονται·",
+          "text_sha256": "a71096704e58e35dacf2c63e2765483b342cbca597173e498e42bace7f44edf0",
+          "diagnostic_substring": "ἀνόμως καὶ ἀπολοῦνται"
+        },
+        {
+          "reference": "06.02.13",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "οὐ γὰρ οἱ ἀκροαταὶ νόμου δίκαιοι παρὰ τῷ Θεῷ, ἀλλ’ οἱ ποιηταὶ νόμου δικαιωθήσονται.",
+          "text_sha256": "f88154c16f3f9f3e26216d5a45687bf43ff9f41ad55874851b9de8924258f1c2"
+        },
+        {
+          "reference": "06.02.14",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "ὅταν γὰρ ἔθνη τὰ μὴ νόμον ἔχοντα φύσει τὰ τοῦ νόμου ποιῶσιν, οὗτοι νόμον μὴ ἔχοντες ἑαυτοῖς εἰσιν νόμος·",
+          "text_sha256": "ad179d91a872175edeb632dcdea60ca0302bc52441d57a128e4ebc381d0d6cfd",
+          "diagnostic_substring": "μὴ νόμον ἔχοντα"
+        },
+        {
+          "reference": "06.02.15",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "οἵτινες ἐνδείκνυνται τὸ ἔργον τοῦ νόμου γραπτὸν ἐν ταῖς καρδίαις αὐτῶν, συνμαρτυρούσης αὐτῶν τῆς συνειδήσεως καὶ μεταξὺ ἀλλήλων τῶν λογισμῶν κατηγορούντων ἢ καὶ ἀπολογουμένων,",
+          "text_sha256": "5a70a67f8f8c797d4c00d38deb4e0ec1f07ef01138e184438133df16f28f4b22",
+          "diagnostic_substring": "τῆς συνειδήσεως"
+        },
+        {
+          "reference": "06.02.16",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "ἐν ᾗ ἡμέρᾳ κρίνει ὁ Θεὸς τὰ κρυπτὰ τῶν ἀνθρώπων κατὰ τὸ εὐαγγέλιόν μου διὰ Χριστοῦ Ἰησοῦ.",
+          "text_sha256": "53decb748a10d550c0b12d265bec120dae8c10f450b4740afc681f7954e8f5a4",
+          "diagnostic_substring": "κρίνει ὁ Θεὸς τὰ κρυπτὰ"
+        }
+      ],
+      "status": "BOUNDED_OPEN"
+    },
+    {
+      "id": "revelation_increases_responsibility",
+      "direct_observation": "Jesus contrasts blindness and claimed sight, and speech/works with absence of excuse; rejected words judge on the last day. Acts says God overlooked times of ignorance, now commands all everywhere to repent, and set a day to judge the inhabited world through the appointed risen man.",
+      "bounded_resolution": "Receipt and rejection of revelation matter; the universal command and world judgment cannot be narrowed to a community merely by assertion. Earlier ignorance was overlooked, not characterized here as universal sinlessness.",
+      "adverse_and_alternative": "John 9 and 15 use context-specific counterfactual sin language; reading it as absolute sinlessness for all uninformed humans conflicts with Romans 1–3. Acts 17 does not say all historical individuals heard the command or will be raised at one event.",
+      "reopening_test": "Keep claim-specific culpability, past divine forbearance, instructed obedience and bodily summons separately typed.",
+      "witnesses": [
+        {
+          "reference": "04.09.39",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "καὶ εἶπεν ὁ Ἰησοῦς Εἰς κρίμα ἐγὼ εἰς τὸν κόσμον τοῦτον ἦλθον, ἵνα οἱ μὴ βλέποντες βλέπωσιν καὶ οἱ βλέποντες τυφλοὶ γένωνται.",
+          "text_sha256": "3cd55d30442907db07401429411ad6fc8851f27e3f345459b634cceed4a8f169"
+        },
+        {
+          "reference": "04.09.40",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "ἤκουσαν ἐκ τῶν Φαρισαίων ταῦτα οἱ μετ’ αὐτοῦ ὄντες, καὶ εἶπαν αὐτῷ Μὴ καὶ ἡμεῖς τυφλοί ἐσμεν;",
+          "text_sha256": "1af8fc19a181b7bc70482d98b5d31523bf6a3308957f00f71405f0e02489d2c7"
+        },
+        {
+          "reference": "04.09.41",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "εἶπεν αὐτοῖς ὁ Ἰησοῦς Εἰ τυφλοὶ ἦτε, οὐκ ἂν εἴχετε ἁμαρτίαν· νῦν δὲ λέγετε ὅτι Βλέπομεν· ἡ ἁμαρτία ὑμῶν μένει.",
+          "text_sha256": "76fab9bc4c0870e205d3ceef65103dc9768eb6a8cf1c80a00bd9cf2f55a5fce4",
+          "diagnostic_substring": "ἡ ἁμαρτία ὑμῶν μένει"
+        },
+        {
+          "reference": "04.15.18",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "Εἰ ὁ κόσμος ὑμᾶς μισεῖ, γινώσκετε ὅτι ἐμὲ πρῶτον ὑμῶν μεμίσηκεν.",
+          "text_sha256": "204eb15b9cd987040eb97c77e6fced7283877be91e9e5b20df5d9a6e3af67fcb"
+        },
+        {
+          "reference": "04.15.19",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "εἰ ἐκ τοῦ κόσμου ἦτε, ὁ κόσμος ἂν τὸ ἴδιον ἐφίλει· ὅτι δὲ ἐκ τοῦ κόσμου οὐκ ἐστέ, ἀλλ’ ἐγὼ ἐξελεξάμην ὑμᾶς ἐκ τοῦ κόσμου, διὰ τοῦτο μισεῖ ὑμᾶς ὁ κόσμος.",
+          "text_sha256": "d330afeb65365d3157483c74c2d76c2f71ce269f1970e9bb3731d40d925d811f"
+        },
+        {
+          "reference": "04.15.20",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "μνημονεύετε τοῦ λόγου οὗ ἐγὼ εἶπον ὑμῖν Οὐκ ἔστιν δοῦλος μείζων τοῦ κυρίου αὐτοῦ· εἰ ἐμὲ ἐδίωξαν, καὶ ὑμᾶς διώξουσιν· εἰ τὸν λόγον μου ἐτήρησαν, καὶ τὸν ὑμέτερον τηρήσουσιν.",
+          "text_sha256": "40d2402032eb9abd0116a1d0edbba68cd3c2899451d6b3624957c6edef1e02b8"
+        },
+        {
+          "reference": "04.15.21",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "ἀλλὰ ταῦτα πάντα ποιήσουσιν εἰς ὑμᾶς διὰ τὸ ὄνομά μου, ὅτι οὐκ οἴδασιν τὸν πέμψαντά με.",
+          "text_sha256": "f44d8af1c501bb67fcdc5bebc507380b8ec21d3e838d44b246aa07fbdcfdb8d2"
+        },
+        {
+          "reference": "04.15.22",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "εἰ μὴ ἦλθον καὶ ἐλάλησα αὐτοῖς, ἁμαρτίαν οὐκ εἴχοσαν· νῦν δὲ πρόφασιν οὐκ ἔχουσιν περὶ τῆς ἁμαρτίας αὐτῶν.",
+          "text_sha256": "a96d168d85b6ac9c142c5565c1e094924a084642346d304e173a99b988439d6c",
+          "diagnostic_substring": "πρόφασιν οὐκ ἔχουσιν"
+        },
+        {
+          "reference": "04.15.23",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "ὁ ἐμὲ μισῶν καὶ τὸν Πατέρα μου μισεῖ.",
+          "text_sha256": "ede8bd86422b513cd1b286dabe1c73eb37da3ffd1ab9b9fc98122e8be0db4ae1"
+        },
+        {
+          "reference": "04.15.24",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "εἰ τὰ ἔργα μὴ ἐποίησα ἐν αὐτοῖς ἃ οὐδεὶς ἄλλος ἐποίησεν, ἁμαρτίαν οὐκ εἴχοσαν· νῦν δὲ καὶ ἑωράκασιν καὶ μεμισήκασιν καὶ ἐμὲ καὶ τὸν Πατέρα μου.",
+          "text_sha256": "0be875c18d7651d56594f518d285104c9d7863b9b64864348eeb7602329bdbde",
+          "diagnostic_substring": "ἁμαρτίαν οὐκ εἴχοσαν"
+        },
+        {
+          "reference": "04.15.25",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "ἀλλ’ ἵνα πληρωθῇ ὁ λόγος ὁ ἐν τῷ νόμῳ αὐτῶν γεγραμμένος ὅτι Ἐμίσησάν με δωρεάν.",
+          "text_sha256": "8dd634cafeb183738b66753618c3a984bfcbb3eadbdacc5ba0f6a7f86d8a61d0"
+        },
+        {
+          "reference": "04.12.44",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "Ἰησοῦς δὲ ἔκραξεν καὶ εἶπεν Ὁ πιστεύων εἰς ἐμὲ οὐ πιστεύει εἰς ἐμὲ ἀλλὰ εἰς τὸν πέμψαντά με,",
+          "text_sha256": "78be790f6a85c31f28f1b24e1800d88da01dba22ef39716f4303dea7bac3e026"
+        },
+        {
+          "reference": "04.12.45",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "καὶ ὁ θεωρῶν ἐμὲ θεωρεῖ τὸν πέμψαντά με.",
+          "text_sha256": "4992bb9dd1c53b51e4e7d7b862338d8928ec62734eb32b61e25cdee04013149d"
+        },
+        {
+          "reference": "04.12.46",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "ἐγὼ φῶς εἰς τὸν κόσμον ἐλήλυθα, ἵνα πᾶς ὁ πιστεύων εἰς ἐμὲ ἐν τῇ σκοτίᾳ μὴ μείνῃ.",
+          "text_sha256": "98b212499525f0d48567ff985dfae1734134ccb2069071b88f87509390b70812"
+        },
+        {
+          "reference": "04.12.47",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "καὶ ἐάν τίς μου ἀκούσῃ τῶν ῥημάτων καὶ μὴ φυλάξῃ, ἐγὼ οὐ κρίνω αὐτόν· οὐ γὰρ ἦλθον ἵνα κρίνω τὸν κόσμον, ἀλλ’ ἵνα σώσω τὸν κόσμον.",
+          "text_sha256": "a50884d950ffa65576d44bb439b320055916ce69d56bd693f4e917e52760e388"
+        },
+        {
+          "reference": "04.12.48",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "ὁ ἀθετῶν ἐμὲ καὶ μὴ λαμβάνων τὰ ῥήματά μου ἔχει τὸν κρίνοντα αὐτόν· ὁ λόγος ὃν ἐλάλησα, ἐκεῖνος κρινεῖ αὐτὸν ἐν τῇ ἐσχάτῃ ἡμέρᾳ·",
+          "text_sha256": "57ce5a422fcadbf1e20aa7c8964adc674c56da6b9bd67391bab1ccaf9ab87f2e",
+          "diagnostic_substring": "κρινεῖ αὐτὸν ἐν τῇ ἐσχάτῃ ἡμέρᾳ"
+        },
+        {
+          "reference": "04.12.49",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "ὅτι ἐγὼ ἐξ ἐμαυτοῦ οὐκ ἐλάλησα, ἀλλ’ ὁ πέμψας με Πατὴρ αὐτός μοι ἐντολὴν δέδωκεν τί εἴπω καὶ τί λαλήσω.",
+          "text_sha256": "5765cfc27f6f1d13e88dfe7338d1700b27f44d8db96475a9ff2b06f42e4e04c8"
+        },
+        {
+          "reference": "04.12.50",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "καὶ οἶδα ὅτι ἡ ἐντολὴ αὐτοῦ ζωὴ αἰώνιός ἐστιν. ἃ οὖν ἐγὼ λαλῶ, καθὼς εἴρηκέν μοι ὁ Πατήρ, οὕτως λαλῶ.",
+          "text_sha256": "e08a10cca60052ad4e7d28c971e6c8f2c9f2e436f2dea8eb3fef920b9e15708e"
+        },
+        {
+          "reference": "05.17.22",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "Σταθεὶς δὲ Παῦλος ἐν μέσῳ τοῦ Ἀρείου Πάγου ἔφη Ἄνδρες Ἀθηναῖοι, κατὰ πάντα ὡς δεισιδαιμονεστέρους ὑμᾶς θεωρῶ.",
+          "text_sha256": "a5df82aa40b0441102bf1b645f5bfdc97c56551fb1a241ec50a73cf94f69d228"
+        },
+        {
+          "reference": "05.17.23",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "διερχόμενος γὰρ καὶ ἀναθεωρῶν τὰ σεβάσματα ὑμῶν εὗρον καὶ βωμὸν ἐν ᾧ ἐπεγέγραπτο ΑΓΝΩΣΤΩ ΘΕΩ. ὃ οὖν ἀγνοοῦντες εὐσεβεῖτε, τοῦτο ἐγὼ καταγγέλλω ὑμῖν.",
+          "text_sha256": "1784e75478ea546ffcc4670a3af16b0a99f30dfd44a95ea26d1b05ac235fa27f"
+        },
+        {
+          "reference": "05.17.24",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "ὁ Θεὸς ὁ ποιήσας τὸν κόσμον καὶ πάντα τὰ ἐν αὐτῷ, οὗτος οὐρανοῦ καὶ γῆς ὑπάρχων Κύριος οὐκ ἐν χειροποιήτοις ναοῖς κατοικεῖ,",
+          "text_sha256": "922b3c381d267018544a85ff7050f20214f0633aea07fa0979f69d099eb94bce"
+        },
+        {
+          "reference": "05.17.25",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "οὐδὲ ὑπὸ χειρῶν ἀνθρωπίνων θεραπεύεται προσδεόμενός τινος, αὐτὸς διδοὺς πᾶσι ζωὴν καὶ πνοὴν καὶ τὰ πάντα·",
+          "text_sha256": "bcb046d3e358f8b72b8195573e901b2120650522840f8dd44bbdafa163221a05"
+        },
+        {
+          "reference": "05.17.26",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "ἐποίησέν τε ἐξ ἑνὸς πᾶν ἔθνος ἀνθρώπων κατοικεῖν ἐπὶ παντὸς προσώπου τῆς γῆς, ὁρίσας προστεταγμένους καιροὺς καὶ τὰς ὁροθεσίας τῆς κατοικίας αὐτῶν,",
+          "text_sha256": "8eeaea96dfa9817cf56fbff43e7eddc731be6ea1500f471e60cf354d7e183e66"
+        },
+        {
+          "reference": "05.17.27",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "ζητεῖν τὸν Θεὸν, εἰ ἄρα γε ψηλαφήσειαν αὐτὸν καὶ εὕροιεν, καί γε οὐ μακρὰν ἀπὸ ἑνὸς ἑκάστου ἡμῶν ὑπάρχοντα.",
+          "text_sha256": "780ef352955cf199f34459d1bca34c759d1601163fca51114471647a1449ff34"
+        },
+        {
+          "reference": "05.17.28",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "ἐν αὐτῷ γὰρ ζῶμεν καὶ κινούμεθα καὶ ἐσμέν, ὡς καί τινες τῶν καθ’ ὑμᾶς ποιητῶν εἰρήκασιν Τοῦ γὰρ καὶ γένος ἐσμέν.",
+          "text_sha256": "31ff500e5b9769af70778d5306063d9e11cf774d17a4155b77ee4a0676cce11e"
+        },
+        {
+          "reference": "05.17.29",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "γένος οὖν ὑπάρχοντες τοῦ Θεοῦ οὐκ ὀφείλομεν νομίζειν, χρυσῷ ἢ ἀργύρῳ ἢ λίθῳ, χαράγματι τέχνης καὶ ἐνθυμήσεως ἀνθρώπου, τὸ Θεῖον εἶναι ὅμοιον.",
+          "text_sha256": "49790682b19174aae249346bf1adc0129a90eb47aca09dd992b26859e1635698"
+        },
+        {
+          "reference": "05.17.30",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "τοὺς μὲν οὖν χρόνους τῆς ἀγνοίας ὑπεριδὼν ὁ Θεὸς τὰ νῦν ἀπαγγέλλει τοῖς ἀνθρώποις πάντας πανταχοῦ μετανοεῖν,",
+          "text_sha256": "133558a68a2292d780642c38c4d43397024fc42f608eb67995811f1165d9adda",
+          "diagnostic_substring": "πάντας πανταχοῦ μετανοεῖν"
+        },
+        {
+          "reference": "05.17.31",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "καθότι ἔστησεν ἡμέραν ἐν ᾗ μέλλει κρίνειν τὴν οἰκουμένην ἐν δικαιοσύνῃ, ἐν ἀνδρὶ ᾧ ὥρισεν, πίστιν παρασχὼν πᾶσιν ἀναστήσας αὐτὸν ἐκ νεκρῶν.",
+          "text_sha256": "02ab2f104cbbde7a4b5d90391c72473cc8e23da753a889733c6ee5d861b89523",
+          "diagnostic_substring": "κρίνειν τὴν οἰκουμένην"
+        }
+      ],
+      "status": "BOUNDED_OPEN"
+    },
+    {
+      "id": "john_summons_domains",
+      "direct_observation": "Daniel has many sleepers awakening to two outcomes. John 5:25 says hour coming and now is; 5:28 says hour coming when all in tombs hear; 5:29 differentiates life and judgment. Acts 24 expects resurrection of just and unjust; Paul names Christ’s own at his coming.",
+      "bounded_resolution": "The explicit universal in John 5:28 ranges over those in tombs, not a specified subset of hearers of gospel. Many describes plurality, not logically only some. John 5:25 and 5:28 have distinct temporal phrasing; their referent identity is a separate question.",
+      "adverse_and_alternative": "Universal bodily-dead coverage may be the natural tomb idiom, but the bridge to every dead person at one event remains to be shown. Restricted appearance needs positive textual support for tomb-domain limitation, not a definitional substitution. A strictly universal total event must account for later raising populations.",
+      "reopening_test": "Resolve domain coverage, physical-entombment idiom and event identity; never use burial circumstances or a human roster as an eligibility rule.",
+      "witnesses": [
+        {
+          "reference": "Dan.12.2",
+          "source_path": "sources/anthropology/hebrew-selected.xml",
+          "source_sha256": "7da4038dd7250b457d7a1eb8cfd724dd7d41ee31eec5934e4a4360ac76e5d6a2",
+          "edition": "WLC/OSHB selected",
+          "text": "וְרַבִּ֕ים מִיְּשֵׁנֵ֥י אַדְמַת עָפָ֖ר יָקִ֑יצוּ אֵ֚לֶּה לְחַיֵּ֣י עוֹלָ֔ם וְאֵ֥לֶּה לַחֲרָפ֖וֹת לְדִרְא֥וֹן עוֹלָֽם",
+          "token_ids": [
+            "27Fdk",
+            "27Pwi",
+            "27kSx",
+            "27488",
+            "27Mix",
+            "27Nt6",
+            "27JC3",
+            "27ieh",
+            "27ASQ",
+            "27NoG",
+            "27CEp",
+            "27ngB"
+          ],
+          "diagnostic_substring": "ורבים מישני אדמת עפר יקיצו"
+        },
+        {
+          "reference": "04.05.19",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "Ἀπεκρίνατο οὖν ὁ Ἰησοῦς καὶ ἔλεγεν αὐτοῖς Ἀμὴν ἀμὴν λέγω ὑμῖν, οὐ δύναται ὁ Υἱὸς ποιεῖν ἀφ’ ἑαυτοῦ οὐδὲν, ἂν μή τι βλέπῃ τὸν Πατέρα ποιοῦντα· ἃ γὰρ ἂν ἐκεῖνος ποιῇ, ταῦτα καὶ ὁ Υἱὸς ὁμοίως ποιεῖ.",
+          "text_sha256": "98d5affad14cbc3a827c45d8fcf0cc0894d86f386515636e172f3c1b59c55b90"
+        },
+        {
+          "reference": "04.05.20",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "ὁ γὰρ Πατὴρ φιλεῖ τὸν Υἱὸν καὶ πάντα δείκνυσιν αὐτῷ ἃ αὐτὸς ποιεῖ, καὶ μείζονα τούτων δείξει αὐτῷ ἔργα, ἵνα ὑμεῖς θαυμάζητε.",
+          "text_sha256": "de302e234e372e611ead1fd3b9e028b2d36dc7a1245e03b396cf9a497ad7c6ac"
+        },
+        {
+          "reference": "04.05.21",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "ὥσπερ γὰρ ὁ Πατὴρ ἐγείρει τοὺς νεκροὺς καὶ ζωοποιεῖ, οὕτως καὶ ὁ Υἱὸς οὓς θέλει ζωοποιεῖ.",
+          "text_sha256": "ee9cd506ad0eb3235ec17ac0cdeceb2018ef6f910d81a4577ed9c24c9fc4c757"
+        },
+        {
+          "reference": "04.05.22",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "οὐδὲ γὰρ ὁ Πατὴρ κρίνει οὐδένα, ἀλλὰ τὴν κρίσιν πᾶσαν δέδωκεν τῷ Υἱῷ,",
+          "text_sha256": "7c90e84ca8f33f8da4646b045ca255bc007ae69e118d46c3bed987101626e9fe",
+          "diagnostic_substring": "τὴν κρίσιν πᾶσαν"
+        },
+        {
+          "reference": "04.05.23",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "ἵνα πάντες τιμῶσι τὸν Υἱὸν καθὼς τιμῶσι τὸν Πατέρα. ὁ μὴ τιμῶν τὸν Υἱὸν οὐ τιμᾷ τὸν Πατέρα τὸν πέμψαντα αὐτόν.",
+          "text_sha256": "d7d52a6e655ea113f2d3dfaac516dc5439a17669d930fa969366b1757bf2642c"
+        },
+        {
+          "reference": "04.05.24",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "ἀμὴν ἀμὴν λέγω ὑμῖν ὅτι ὁ τὸν λόγον μου ἀκούων καὶ πιστεύων τῷ πέμψαντί με ἔχει ζωὴν αἰώνιον, καὶ εἰς κρίσιν οὐκ ἔρχεται ἀλλὰ μεταβέβηκεν ἐκ τοῦ θανάτου εἰς τὴν ζωήν.",
+          "text_sha256": "916d45dac09c63ca25625030655b76dbf5e46975e4aaf059b43e22005e876f10",
+          "diagnostic_substring": "εἰς κρίσιν οὐκ ἔρχεται"
+        },
+        {
+          "reference": "04.05.25",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "ἀμὴν ἀμὴν λέγω ὑμῖν ὅτι ἔρχεται ὥρα καὶ νῦν ἐστιν ὅτε οἱ νεκροὶ ἀκούσουσιν τῆς φωνῆς τοῦ Υἱοῦ τοῦ Θεοῦ καὶ οἱ ἀκούσαντες ζήσουσιν.",
+          "text_sha256": "d346b99bcb9c2b13840702e364336b24bb891a3b26d26266daae1e01535d4fc0",
+          "diagnostic_substring": "ἔρχεται ὥρα καὶ νῦν ἐστιν"
+        },
+        {
+          "reference": "04.05.26",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "ὥσπερ γὰρ ὁ Πατὴρ ἔχει ζωὴν ἐν ἑαυτῷ, οὕτως καὶ τῷ Υἱῷ ἔδωκεν ζωὴν ἔχειν ἐν ἑαυτῷ.",
+          "text_sha256": "3f270a9fb81128e604dec5e514f7fc195f860623c18a6df067cfe172ed5071c8"
+        },
+        {
+          "reference": "04.05.27",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "καὶ ἐξουσίαν ἔδωκεν αὐτῷ κρίσιν ποιεῖν, ὅτι Υἱὸς ἀνθρώπου ἐστίν.",
+          "text_sha256": "0a4444e0a168d14ad8314c3a56685928c8d3fc597989a4346219b19b3212f463",
+          "diagnostic_substring": "κρίσιν ποιεῖν"
+        },
+        {
+          "reference": "04.05.28",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "μὴ θαυμάζετε τοῦτο, ὅτι ἔρχεται ὥρα ἐν ᾗ πάντες οἱ ἐν τοῖς μνημείοις ἀκούσουσιν τῆς φωνῆς αὐτοῦ",
+          "text_sha256": "9e6babd3e8246cc29bc5b6d13f70695e7fea10a2288846631cf3107244c5eeb2",
+          "diagnostic_substring": "πάντες οἱ ἐν τοῖς μνημείοις"
+        },
+        {
+          "reference": "04.05.29",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "καὶ ἐκπορεύσονται οἱ τὰ ἀγαθὰ ποιήσαντες εἰς ἀνάστασιν ζωῆς, οἱ τὰ φαῦλα πράξαντες εἰς ἀνάστασιν κρίσεως.",
+          "text_sha256": "f9132a1fe964a453cb18c3b17a19463ca4dfe041ea7c9ebe8e3cc9558d5af9b0",
+          "diagnostic_substring": "ἀνάστασιν κρίσεως"
+        },
+        {
+          "reference": "04.05.30",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "Οὐ δύναμαι ἐγὼ ποιεῖν ἀπ’ ἐμαυτοῦ οὐδέν· καθὼς ἀκούω κρίνω, καὶ ἡ κρίσις ἡ ἐμὴ δικαία ἐστίν, ὅτι οὐ ζητῶ τὸ θέλημα τὸ ἐμὸν ἀλλὰ τὸ θέλημα τοῦ πέμψαντός με.",
+          "text_sha256": "fd031a9f3eaec675794aaed75f142ba4d088bbf5e658e9fcfa0c59aaced63b93"
+        },
+        {
+          "reference": "05.24.14",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "ὁμολογῶ δὲ τοῦτό σοι, ὅτι κατὰ τὴν Ὁδὸν ἣν λέγουσιν αἵρεσιν οὕτως λατρεύω τῷ πατρῴῳ Θεῷ, πιστεύων πᾶσι τοῖς κατὰ τὸν νόμον καὶ τοῖς ἐν τοῖς προφήταις γεγραμμένοις,",
+          "text_sha256": "c5e6b88f4f3b531dbc76eb158756acd77151446de72f2afbaef0c621941c819a"
+        },
+        {
+          "reference": "05.24.15",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "ἐλπίδα ἔχων εἰς τὸν Θεόν, ἣν καὶ αὐτοὶ οὗτοι προσδέχονται, ἀνάστασιν μέλλειν ἔσεσθαι δικαίων τε καὶ ἀδίκων.",
+          "text_sha256": "e3d23b295ff5bd402ce7f08911d6b92ab6608d5ba126495d4709c8cb1d7ffae0",
+          "diagnostic_substring": "δικαίων τε καὶ ἀδίκων"
+        },
+        {
+          "reference": "05.24.16",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "ἐν τούτῳ καὶ αὐτὸς ἀσκῶ ἀπρόσκοπον συνείδησιν ἔχειν πρὸς τὸν Θεὸν καὶ τοὺς ἀνθρώπους διὰ παντός.",
+          "text_sha256": "5b443e01f8dc93d042d2cabc4b8b7364988cd55e89156162354107fecaec839d"
+        },
+        {
+          "reference": "07.15.20",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "Νυνὶ δὲ Χριστὸς ἐγήγερται ἐκ νεκρῶν, ἀπαρχὴ τῶν κεκοιμημένων.",
+          "text_sha256": "ac855098ebd9470abcfcee3c4fe363325646a97c0ffccfe675c9b906defc517b"
+        },
+        {
+          "reference": "07.15.21",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "ἐπειδὴ γὰρ δι’ ἀνθρώπου θάνατος, καὶ δι’ ἀνθρώπου ἀνάστασις νεκρῶν.",
+          "text_sha256": "753d1886974d4e686c879a50fe48f5991ffc7afa0d3575af9e64725c120bc134"
+        },
+        {
+          "reference": "07.15.22",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "ὥσπερ γὰρ ἐν τῷ Ἀδὰμ πάντες ἀποθνήσκουσιν, οὕτως καὶ ἐν τῷ Χριστῷ πάντες ζωοποιηθήσονται.",
+          "text_sha256": "038a41bca53b992c0c5f354213fa363db0f26612018d00747b7085bf83658289"
+        },
+        {
+          "reference": "07.15.23",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "Ἕκαστος δὲ ἐν τῷ ἰδίῳ τάγματι· ἀπαρχὴ Χριστός, ἔπειτα οἱ τοῦ Χριστοῦ ἐν τῇ παρουσίᾳ αὐτοῦ,",
+          "text_sha256": "ef1cb4a614c71a7163fdd531b6912535257f87b8794f896a62c32fc126ddcdfc",
+          "diagnostic_substring": "οἱ τοῦ Χριστοῦ"
+        },
+        {
+          "reference": "07.15.24",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "εἶτα τὸ τέλος, ὅταν παραδιδοῖ τὴν βασιλείαν τῷ Θεῷ καὶ Πατρί, ὅταν καταργήσῃ πᾶσαν ἀρχὴν καὶ πᾶσαν ἐξουσίαν καὶ δύναμιν,",
+          "text_sha256": "e08c7a9b75ea210df9886f997961ae42728df82d9be7c53312c51edacea7d057"
+        },
+        {
+          "reference": "07.15.25",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "δεῖ γὰρ αὐτὸν βασιλεύειν ἄχρι οὗ θῇ πάντας τοὺς ἐχθροὺς ὑπὸ τοὺς πόδας αὐτοῦ.",
+          "text_sha256": "302371ef8832e27d0b8e91fdb42a486fe6b53998b1f55510553ead12a46db797"
+        },
+        {
+          "reference": "07.15.26",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "ἔσχατος ἐχθρὸς καταργεῖται ὁ θάνατος·",
+          "text_sha256": "cf74dca3e76cb79f18bacb6182ffc3e8703e56cbbeac9e065c53846f60cb1254"
+        },
+        {
+          "reference": "07.15.27",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "πάντα γὰρ ὑπέταξεν ὑπὸ τοὺς πόδας αὐτοῦ. ὅταν δὲ εἴπῃ ὅτι πάντα ὑποτέτακται, δῆλον ὅτι ἐκτὸς τοῦ ὑποτάξαντος αὐτῷ τὰ πάντα.",
+          "text_sha256": "1428540dc2a8713d3c57a7d3e703e9bad6fdfca1743ac72d58a5554458c0922c"
+        },
+        {
+          "reference": "07.15.28",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "ὅταν δὲ ὑποταγῇ αὐτῷ τὰ πάντα, τότε καὶ αὐτὸς ὁ Υἱὸς ὑποταγήσεται τῷ ὑποτάξαντι αὐτῷ τὰ πάντα, ἵνα ᾖ ὁ Θεὸς πάντα ἐν πᾶσιν.",
+          "text_sha256": "f08531e834a6e6a82bb0d7cd287e9fb1ef4b9e14f9e1e6efdf264b620e122a9c"
+        }
+      ],
+      "status": "BOUNDED_OPEN"
+    },
+    {
+      "id": "krisis_and_tribunal",
+      "direct_observation": "John 5:22,27 ascribes judgment authority to the Son; 5:24 says the hearing/believing person does not come into krisis; 5:29 contrasts resurrection of life and krisis. 2 Cor 5:10 says all of us must be manifested before Christ’s bema to receive according to deeds.",
+      "bounded_resolution": "In John 5:29 adverse judgment is contextually favored by contrast with life; in 5:24 no adverse judgment can harmonize with appearing before the tribunal, if the subjects overlap. Preserve the word judgment in the source-facing translation with sense note rather than mechanically replace every krisis by condemnation.",
+      "adverse_and_alternative": "No judicial appearance remains a possible 5:24 interpretation if contexts, people or events differ. Neither all-us nor hear-and-believe is proven coextensive; later perseverance is not overridden by a bare present-tense predicate.",
+      "reopening_test": "Check the lexical range and identity of people and occasions; retain juridical appearance, adjudication and adverse verdict as three predicates.",
+      "witnesses": [
+        {
+          "reference": "04.05.19",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "Ἀπεκρίνατο οὖν ὁ Ἰησοῦς καὶ ἔλεγεν αὐτοῖς Ἀμὴν ἀμὴν λέγω ὑμῖν, οὐ δύναται ὁ Υἱὸς ποιεῖν ἀφ’ ἑαυτοῦ οὐδὲν, ἂν μή τι βλέπῃ τὸν Πατέρα ποιοῦντα· ἃ γὰρ ἂν ἐκεῖνος ποιῇ, ταῦτα καὶ ὁ Υἱὸς ὁμοίως ποιεῖ.",
+          "text_sha256": "98d5affad14cbc3a827c45d8fcf0cc0894d86f386515636e172f3c1b59c55b90"
+        },
+        {
+          "reference": "04.05.20",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "ὁ γὰρ Πατὴρ φιλεῖ τὸν Υἱὸν καὶ πάντα δείκνυσιν αὐτῷ ἃ αὐτὸς ποιεῖ, καὶ μείζονα τούτων δείξει αὐτῷ ἔργα, ἵνα ὑμεῖς θαυμάζητε.",
+          "text_sha256": "de302e234e372e611ead1fd3b9e028b2d36dc7a1245e03b396cf9a497ad7c6ac"
+        },
+        {
+          "reference": "04.05.21",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "ὥσπερ γὰρ ὁ Πατὴρ ἐγείρει τοὺς νεκροὺς καὶ ζωοποιεῖ, οὕτως καὶ ὁ Υἱὸς οὓς θέλει ζωοποιεῖ.",
+          "text_sha256": "ee9cd506ad0eb3235ec17ac0cdeceb2018ef6f910d81a4577ed9c24c9fc4c757"
+        },
+        {
+          "reference": "04.05.22",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "οὐδὲ γὰρ ὁ Πατὴρ κρίνει οὐδένα, ἀλλὰ τὴν κρίσιν πᾶσαν δέδωκεν τῷ Υἱῷ,",
+          "text_sha256": "7c90e84ca8f33f8da4646b045ca255bc007ae69e118d46c3bed987101626e9fe",
+          "diagnostic_substring": "τὴν κρίσιν πᾶσαν"
+        },
+        {
+          "reference": "04.05.23",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "ἵνα πάντες τιμῶσι τὸν Υἱὸν καθὼς τιμῶσι τὸν Πατέρα. ὁ μὴ τιμῶν τὸν Υἱὸν οὐ τιμᾷ τὸν Πατέρα τὸν πέμψαντα αὐτόν.",
+          "text_sha256": "d7d52a6e655ea113f2d3dfaac516dc5439a17669d930fa969366b1757bf2642c"
+        },
+        {
+          "reference": "04.05.24",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "ἀμὴν ἀμὴν λέγω ὑμῖν ὅτι ὁ τὸν λόγον μου ἀκούων καὶ πιστεύων τῷ πέμψαντί με ἔχει ζωὴν αἰώνιον, καὶ εἰς κρίσιν οὐκ ἔρχεται ἀλλὰ μεταβέβηκεν ἐκ τοῦ θανάτου εἰς τὴν ζωήν.",
+          "text_sha256": "916d45dac09c63ca25625030655b76dbf5e46975e4aaf059b43e22005e876f10",
+          "diagnostic_substring": "εἰς κρίσιν οὐκ ἔρχεται"
+        },
+        {
+          "reference": "04.05.25",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "ἀμὴν ἀμὴν λέγω ὑμῖν ὅτι ἔρχεται ὥρα καὶ νῦν ἐστιν ὅτε οἱ νεκροὶ ἀκούσουσιν τῆς φωνῆς τοῦ Υἱοῦ τοῦ Θεοῦ καὶ οἱ ἀκούσαντες ζήσουσιν.",
+          "text_sha256": "d346b99bcb9c2b13840702e364336b24bb891a3b26d26266daae1e01535d4fc0",
+          "diagnostic_substring": "ἔρχεται ὥρα καὶ νῦν ἐστιν"
+        },
+        {
+          "reference": "04.05.26",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "ὥσπερ γὰρ ὁ Πατὴρ ἔχει ζωὴν ἐν ἑαυτῷ, οὕτως καὶ τῷ Υἱῷ ἔδωκεν ζωὴν ἔχειν ἐν ἑαυτῷ.",
+          "text_sha256": "3f270a9fb81128e604dec5e514f7fc195f860623c18a6df067cfe172ed5071c8"
+        },
+        {
+          "reference": "04.05.27",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "καὶ ἐξουσίαν ἔδωκεν αὐτῷ κρίσιν ποιεῖν, ὅτι Υἱὸς ἀνθρώπου ἐστίν.",
+          "text_sha256": "0a4444e0a168d14ad8314c3a56685928c8d3fc597989a4346219b19b3212f463",
+          "diagnostic_substring": "κρίσιν ποιεῖν"
+        },
+        {
+          "reference": "04.05.28",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "μὴ θαυμάζετε τοῦτο, ὅτι ἔρχεται ὥρα ἐν ᾗ πάντες οἱ ἐν τοῖς μνημείοις ἀκούσουσιν τῆς φωνῆς αὐτοῦ",
+          "text_sha256": "9e6babd3e8246cc29bc5b6d13f70695e7fea10a2288846631cf3107244c5eeb2",
+          "diagnostic_substring": "πάντες οἱ ἐν τοῖς μνημείοις"
+        },
+        {
+          "reference": "04.05.29",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "καὶ ἐκπορεύσονται οἱ τὰ ἀγαθὰ ποιήσαντες εἰς ἀνάστασιν ζωῆς, οἱ τὰ φαῦλα πράξαντες εἰς ἀνάστασιν κρίσεως.",
+          "text_sha256": "f9132a1fe964a453cb18c3b17a19463ca4dfe041ea7c9ebe8e3cc9558d5af9b0",
+          "diagnostic_substring": "ἀνάστασιν κρίσεως"
+        },
+        {
+          "reference": "04.05.30",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "Οὐ δύναμαι ἐγὼ ποιεῖν ἀπ’ ἐμαυτοῦ οὐδέν· καθὼς ἀκούω κρίνω, καὶ ἡ κρίσις ἡ ἐμὴ δικαία ἐστίν, ὅτι οὐ ζητῶ τὸ θέλημα τὸ ἐμὸν ἀλλὰ τὸ θέλημα τοῦ πέμψαντός με.",
+          "text_sha256": "fd031a9f3eaec675794aaed75f142ba4d088bbf5e658e9fcfa0c59aaced63b93"
+        },
+        {
+          "reference": "08.05.01",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "οἴδαμεν γὰρ ὅτι ἐὰν ἡ ἐπίγειος ἡμῶν οἰκία τοῦ σκήνους καταλυθῇ, οἰκοδομὴν ἐκ Θεοῦ ἔχομεν, οἰκίαν ἀχειροποίητον αἰώνιον ἐν τοῖς οὐρανοῖς.",
+          "text_sha256": "5262c666e3054142fb1104c46d4a0aa2a64d2be5eb7e0203c9b14973a8361648"
+        },
+        {
+          "reference": "08.05.02",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "καὶ γὰρ ἐν τούτῳ στενάζομεν, τὸ οἰκητήριον ἡμῶν τὸ ἐξ οὐρανοῦ ἐπενδύσασθαι ἐπιποθοῦντες,",
+          "text_sha256": "b3541c151bf2e9247b2bcacf7c6acd71fac17fab41f098b53871280efaa92e62"
+        },
+        {
+          "reference": "08.05.03",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "εἴ γε καὶ ἐνδυσάμενοι οὐ γυμνοὶ εὑρεθησόμεθα.",
+          "text_sha256": "72c133d26b4d1c41054a4003d4b72b8d7f79b210ecd86fe6404953a802e9d76a"
+        },
+        {
+          "reference": "08.05.04",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "καὶ γὰρ οἱ ὄντες ἐν τῷ σκήνει στενάζομεν βαρούμενοι ἐφ’ ᾧ οὐ θέλομεν ἐκδύσασθαι ἀλλ’ ἐπενδύσασθαι, ἵνα καταποθῇ τὸ θνητὸν ὑπὸ τῆς ζωῆς.",
+          "text_sha256": "9e055db42d09f81eccfa9121941bc27c113bbe86fab22e1d220a1d001a37d708"
+        },
+        {
+          "reference": "08.05.05",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "ὁ δὲ κατεργασάμενος ἡμᾶς εἰς αὐτὸ τοῦτο Θεός, ὁ δοὺς ἡμῖν τὸν ἀρραβῶνα τοῦ Πνεύματος.",
+          "text_sha256": "68292d727f3aa9b0a3f043666a92a2118d2c6d1d4230843e67876f1914a713d4"
+        },
+        {
+          "reference": "08.05.06",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "Θαρροῦντες οὖν πάντοτε καὶ εἰδότες ὅτι ἐνδημοῦντες ἐν τῷ σώματι ἐκδημοῦμεν ἀπὸ τοῦ Κυρίου·",
+          "text_sha256": "e630fab06c7a18ebfaf009164b88203423fde29152f6d9f54e85909ab2a29913"
+        },
+        {
+          "reference": "08.05.07",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "διὰ πίστεως γὰρ περιπατοῦμεν, οὐ διὰ εἴδους·",
+          "text_sha256": "d6ff6a476c58f71d8da4a328d19551e43921834226faa45389c76587773d9fad"
+        },
+        {
+          "reference": "08.05.08",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "θαρροῦμεν δὲ καὶ εὐδοκοῦμεν μᾶλλον ἐκδημῆσαι ἐκ τοῦ σώματος καὶ ἐνδημῆσαι πρὸς τὸν Κύριον.",
+          "text_sha256": "916dd1fff8d61b0c1382eab1ea7ca17774569b9c9f48742802112d3005098022"
+        },
+        {
+          "reference": "08.05.09",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "διὸ καὶ φιλοτιμούμεθα, εἴτε ἐνδημοῦντες εἴτε ἐκδημοῦντες, εὐάρεστοι αὐτῷ εἶναι.",
+          "text_sha256": "32b90a64ef215e7a4e014cca4cca9f75faef9766088953f007eaf0708e63f92d"
+        },
+        {
+          "reference": "08.05.10",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "τοὺς γὰρ πάντας ἡμᾶς φανερωθῆναι δεῖ ἔμπροσθεν τοῦ βήματος τοῦ Χριστοῦ, ἵνα κομίσηται ἕκαστος τὰ διὰ τοῦ σώματος πρὸς ἃ ἔπραξεν, εἴτε ἀγαθὸν εἴτε φαῦλον.",
+          "text_sha256": "459076cc28c21707ff12efb9ef4dde6b8013ea4e42528544444f0b6db34201fd",
+          "diagnostic_substring": "πάντας ἡμᾶς φανερωθῆναι"
+        },
+        {
+          "reference": "04.12.44",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "Ἰησοῦς δὲ ἔκραξεν καὶ εἶπεν Ὁ πιστεύων εἰς ἐμὲ οὐ πιστεύει εἰς ἐμὲ ἀλλὰ εἰς τὸν πέμψαντά με,",
+          "text_sha256": "78be790f6a85c31f28f1b24e1800d88da01dba22ef39716f4303dea7bac3e026"
+        },
+        {
+          "reference": "04.12.45",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "καὶ ὁ θεωρῶν ἐμὲ θεωρεῖ τὸν πέμψαντά με.",
+          "text_sha256": "4992bb9dd1c53b51e4e7d7b862338d8928ec62734eb32b61e25cdee04013149d"
+        },
+        {
+          "reference": "04.12.46",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "ἐγὼ φῶς εἰς τὸν κόσμον ἐλήλυθα, ἵνα πᾶς ὁ πιστεύων εἰς ἐμὲ ἐν τῇ σκοτίᾳ μὴ μείνῃ.",
+          "text_sha256": "98b212499525f0d48567ff985dfae1734134ccb2069071b88f87509390b70812"
+        },
+        {
+          "reference": "04.12.47",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "καὶ ἐάν τίς μου ἀκούσῃ τῶν ῥημάτων καὶ μὴ φυλάξῃ, ἐγὼ οὐ κρίνω αὐτόν· οὐ γὰρ ἦλθον ἵνα κρίνω τὸν κόσμον, ἀλλ’ ἵνα σώσω τὸν κόσμον.",
+          "text_sha256": "a50884d950ffa65576d44bb439b320055916ce69d56bd693f4e917e52760e388"
+        },
+        {
+          "reference": "04.12.48",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "ὁ ἀθετῶν ἐμὲ καὶ μὴ λαμβάνων τὰ ῥήματά μου ἔχει τὸν κρίνοντα αὐτόν· ὁ λόγος ὃν ἐλάλησα, ἐκεῖνος κρινεῖ αὐτὸν ἐν τῇ ἐσχάτῃ ἡμέρᾳ·",
+          "text_sha256": "57ce5a422fcadbf1e20aa7c8964adc674c56da6b9bd67391bab1ccaf9ab87f2e",
+          "diagnostic_substring": "κρινεῖ αὐτὸν ἐν τῇ ἐσχάτῃ ἡμέρᾳ"
+        },
+        {
+          "reference": "04.12.49",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "ὅτι ἐγὼ ἐξ ἐμαυτοῦ οὐκ ἐλάλησα, ἀλλ’ ὁ πέμψας με Πατὴρ αὐτός μοι ἐντολὴν δέδωκεν τί εἴπω καὶ τί λαλήσω.",
+          "text_sha256": "5765cfc27f6f1d13e88dfe7338d1700b27f44d8db96475a9ff2b06f42e4e04c8"
+        },
+        {
+          "reference": "04.12.50",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "καὶ οἶδα ὅτι ἡ ἐντολὴ αὐτοῦ ζωὴ αἰώνιός ἐστιν. ἃ οὖν ἐγὼ λαλῶ, καθὼς εἴρηκέν μοι ὁ Πατήρ, οὕτως λαλῶ.",
+          "text_sha256": "e08a10cca60052ad4e7d28c971e6c8f2c9f2e436f2dea8eb3fef920b9e15708e"
+        }
+      ],
+      "status": "BOUNDED_OPEN"
+    },
+    {
+      "id": "justification_and_deeds",
+      "direct_observation": "Romans 2 says according to deeds and seeking incorruption; Romans 3 asserts freely justified by grace through redemption in Christ, and Romans 6 contrasts sin’s wages with God’s gift of eternal life. Revelation describes books and deed judgment plus life book.",
+      "bounded_resolution": "Ground of justification, evidence of response, verdict and life as gift are not equivalent relations. Both deed-account and grace clauses must remain true in a model.",
+      "adverse_and_alternative": "The place of good works in adjudication, perseverance and relation to justification cannot be made equivalent to merit merely from according-to-deeds. Conversely grace cannot erase the explicit judgment and ethical contrasts.",
+      "reopening_test": "Model entitlement ground and evidential response separately in the subsequent atonement study; do not approve a soteriology from this pass.",
+      "witnesses": [
+        {
+          "reference": "06.02.06",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "ὃς ἀποδώσει ἑκάστῳ κατὰ τὰ ἔργα αὐτοῦ·",
+          "text_sha256": "7bc566b358ced39f04176de0075e7650f302fac44f74cb3ea70bc02e3e9fd6c7",
+          "diagnostic_substring": "κατὰ τὰ ἔργα αὐτοῦ"
+        },
+        {
+          "reference": "06.02.07",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "τοῖς μὲν καθ’ ὑπομονὴν ἔργου ἀγαθοῦ δόξαν καὶ τιμὴν καὶ ἀφθαρσίαν ζητοῦσιν ζωὴν αἰώνιον·",
+          "text_sha256": "2b3734048cee146a51a3f7989a17863f4beac2f4c06872ef1db8ee36db9d45c9",
+          "diagnostic_substring": "ἀφθαρσίαν ζητοῦσιν"
+        },
+        {
+          "reference": "06.02.08",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "τοῖς δὲ ἐξ ἐριθείας καὶ ἀπειθοῦσι τῇ ἀληθείᾳ πειθομένοις δὲ τῇ ἀδικίᾳ, ὀργὴ καὶ θυμός.",
+          "text_sha256": "622507466865cb4e2a941364060c6a9b660ab671eb19b470aa212fdcebacb448"
+        },
+        {
+          "reference": "06.02.09",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "θλῖψις καὶ στενοχωρία, ἐπὶ πᾶσαν ψυχὴν ἀνθρώπου τοῦ κατεργαζομένου τὸ κακόν, Ἰουδαίου τε πρῶτον καὶ Ἕλληνος·",
+          "text_sha256": "6ea03a06e3a04ce7b222a23190996a524c82e1b5e9a94e81a83200cff2f4a389"
+        },
+        {
+          "reference": "06.02.10",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "δόξα δὲ καὶ τιμὴ καὶ εἰρήνη παντὶ τῷ ἐργαζομένῳ τὸ ἀγαθόν, Ἰουδαίῳ τε πρῶτον καὶ Ἕλληνι.",
+          "text_sha256": "c7e0c39570dda49884799efc455fa7cdebe6a9e5242428c2578e62ba0f2cfe16"
+        },
+        {
+          "reference": "06.02.11",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "οὐ γάρ ἐστιν προσωπολημψία παρὰ τῷ Θεῷ.",
+          "text_sha256": "1bb4b69d8e62b760a7e7a9645ff8ced2aa831fca00fcdfa096b48743c1227dac",
+          "diagnostic_substring": "οὐ γάρ ἐστιν προσωπολημψία"
+        },
+        {
+          "reference": "06.02.12",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "Ὅσοι γὰρ ἀνόμως ἥμαρτον, ἀνόμως καὶ ἀπολοῦνται· καὶ ὅσοι ἐν νόμῳ ἥμαρτον, διὰ νόμου κριθήσονται·",
+          "text_sha256": "a71096704e58e35dacf2c63e2765483b342cbca597173e498e42bace7f44edf0",
+          "diagnostic_substring": "ἀνόμως καὶ ἀπολοῦνται"
+        },
+        {
+          "reference": "06.02.13",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "οὐ γὰρ οἱ ἀκροαταὶ νόμου δίκαιοι παρὰ τῷ Θεῷ, ἀλλ’ οἱ ποιηταὶ νόμου δικαιωθήσονται.",
+          "text_sha256": "f88154c16f3f9f3e26216d5a45687bf43ff9f41ad55874851b9de8924258f1c2"
+        },
+        {
+          "reference": "06.02.14",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "ὅταν γὰρ ἔθνη τὰ μὴ νόμον ἔχοντα φύσει τὰ τοῦ νόμου ποιῶσιν, οὗτοι νόμον μὴ ἔχοντες ἑαυτοῖς εἰσιν νόμος·",
+          "text_sha256": "ad179d91a872175edeb632dcdea60ca0302bc52441d57a128e4ebc381d0d6cfd",
+          "diagnostic_substring": "μὴ νόμον ἔχοντα"
+        },
+        {
+          "reference": "06.02.15",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "οἵτινες ἐνδείκνυνται τὸ ἔργον τοῦ νόμου γραπτὸν ἐν ταῖς καρδίαις αὐτῶν, συνμαρτυρούσης αὐτῶν τῆς συνειδήσεως καὶ μεταξὺ ἀλλήλων τῶν λογισμῶν κατηγορούντων ἢ καὶ ἀπολογουμένων,",
+          "text_sha256": "5a70a67f8f8c797d4c00d38deb4e0ec1f07ef01138e184438133df16f28f4b22",
+          "diagnostic_substring": "τῆς συνειδήσεως"
+        },
+        {
+          "reference": "06.02.16",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "ἐν ᾗ ἡμέρᾳ κρίνει ὁ Θεὸς τὰ κρυπτὰ τῶν ἀνθρώπων κατὰ τὸ εὐαγγέλιόν μου διὰ Χριστοῦ Ἰησοῦ.",
+          "text_sha256": "53decb748a10d550c0b12d265bec120dae8c10f450b4740afc681f7954e8f5a4",
+          "diagnostic_substring": "κρίνει ὁ Θεὸς τὰ κρυπτὰ"
+        },
+        {
+          "reference": "06.03.19",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "Οἴδαμεν δὲ ὅτι ὅσα ὁ νόμος λέγει τοῖς ἐν τῷ νόμῳ λαλεῖ, ἵνα πᾶν στόμα φραγῇ καὶ ὑπόδικος γένηται πᾶς ὁ κόσμος τῷ Θεῷ·",
+          "text_sha256": "d73ad3bdc3b205a658a3697835506205530c84f10730f9d0601358b535ac8d1c"
+        },
+        {
+          "reference": "06.03.20",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "διότι ἐξ ἔργων νόμου οὐ δικαιωθήσεται πᾶσα σὰρξ ἐνώπιον αὐτοῦ· διὰ γὰρ νόμου ἐπίγνωσις ἁμαρτίας.",
+          "text_sha256": "065b238e2b86d645af54cf2ba97e021ee6bc33b282660967c91974deffb46f6b"
+        },
+        {
+          "reference": "06.03.21",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "Νυνὶ δὲ χωρὶς νόμου δικαιοσύνη Θεοῦ πεφανέρωται, μαρτυρουμένη ὑπὸ τοῦ νόμου καὶ τῶν προφητῶν,",
+          "text_sha256": "4d1eecc94fbfd7bc25c97fa458cb803a0f233809beab2b28f652b0e3c38e1837"
+        },
+        {
+          "reference": "06.03.22",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "δικαιοσύνη δὲ Θεοῦ διὰ πίστεως Ἰησοῦ Χριστοῦ, εἰς πάντας τοὺς πιστεύοντας· οὐ γάρ ἐστιν διαστολή·",
+          "text_sha256": "2f48cdd662936be578fc1d23eb57c6a243af5684c2bca47d88b564de15b7aa0e"
+        },
+        {
+          "reference": "06.03.23",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "πάντες γὰρ ἥμαρτον καὶ ὑστεροῦνται τῆς δόξης τοῦ Θεοῦ,",
+          "text_sha256": "019430107513e17f38c299c7cf278a421452ccdd6e362d7042d51c21775b6816"
+        },
+        {
+          "reference": "06.03.24",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "δικαιούμενοι δωρεὰν τῇ αὐτοῦ χάριτι διὰ τῆς ἀπολυτρώσεως τῆς ἐν Χριστῷ Ἰησοῦ·",
+          "text_sha256": "0320b642514549c80ad03318e1ff8cf2b282b0a0a013be1f1e3c943f0883fbc5",
+          "diagnostic_substring": "δικαιούμενοι δωρεὰν"
+        },
+        {
+          "reference": "06.03.25",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "ὃν προέθετο ὁ Θεὸς ἱλαστήριον διὰ πίστεως ἐν τῷ αὐτοῦ αἵματι, εἰς ἔνδειξιν τῆς δικαιοσύνης αὐτοῦ διὰ τὴν πάρεσιν τῶν προγεγονότων ἁμαρτημάτων",
+          "text_sha256": "ada7bc812104f74c4984c6ac850f66ac132c1e033ed1405e38ed16166b58c301"
+        },
+        {
+          "reference": "06.03.26",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "ἐν τῇ ἀνοχῇ τοῦ Θεοῦ, πρὸς τὴν ἔνδειξιν τῆς δικαιοσύνης αὐτοῦ ἐν τῷ νῦν καιρῷ, εἰς τὸ εἶναι αὐτὸν δίκαιον καὶ δικαιοῦντα τὸν ἐκ πίστεως Ἰησοῦ.",
+          "text_sha256": "5029b197bd67ae8c8d7d7822ab6643ce618fb2749dce14ac1de55c2a82aba892"
+        },
+        {
+          "reference": "06.06.20",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "ὅτε γὰρ δοῦλοι ἦτε τῆς ἁμαρτίας, ἐλεύθεροι ἦτε τῇ δικαιοσύνῃ.",
+          "text_sha256": "34b8f54e3e55c4c8ebf6cdf7598a7463eb13196c8cd8e56d9098ccec30637531"
+        },
+        {
+          "reference": "06.06.21",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "τίνα οὖν καρπὸν εἴχετε τότε; ἐφ’ οἷς νῦν ἐπαισχύνεσθε· τὸ γὰρ τέλος ἐκείνων θάνατος.",
+          "text_sha256": "e20643d11f1ad8a9f02a48c8c2066ddd5cc5c899e1027a6bf6855e0a3cf4a3f2"
+        },
+        {
+          "reference": "06.06.22",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "νυνὶ δέ ἐλευθερωθέντες ἀπὸ τῆς ἁμαρτίας δουλωθέντες δὲ τῷ Θεῷ, ἔχετε τὸν καρπὸν ὑμῶν εἰς ἁγιασμόν, τὸ δὲ τέλος ζωὴν αἰώνιον.",
+          "text_sha256": "62a34fcbdf46d417744a537547e23147000945e9e60ad0c48a178151dc15f241"
+        },
+        {
+          "reference": "06.06.23",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "τὰ γὰρ ὀψώνια τῆς ἁμαρτίας θάνατος, τὸ δὲ χάρισμα τοῦ Θεοῦ ζωὴ αἰώνιος ἐν Χριστῷ Ἰησοῦ τῷ Κυρίῳ ἡμῶν.",
+          "text_sha256": "722a4426840d6a4a6887c3bf70141ae28a984fde0d1ed86a306e9c6e3e82e57d",
+          "diagnostic_substring": "τὸ δὲ χάρισμα τοῦ Θεοῦ"
+        },
+        {
+          "reference": "08.05.10",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "τοὺς γὰρ πάντας ἡμᾶς φανερωθῆναι δεῖ ἔμπροσθεν τοῦ βήματος τοῦ Χριστοῦ, ἵνα κομίσηται ἕκαστος τὰ διὰ τοῦ σώματος πρὸς ἃ ἔπραξεν, εἴτε ἀγαθὸν εἴτε φαῦλον.",
+          "text_sha256": "459076cc28c21707ff12efb9ef4dde6b8013ea4e42528544444f0b6db34201fd",
+          "diagnostic_substring": "πάντας ἡμᾶς φανερωθῆναι"
+        },
+        {
+          "reference": "27.20.11",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "Καὶ εἶδον θρόνον μέγαν λευκὸν καὶ τὸν καθήμενον ἐπ’ αὐτόν οὗ ἀπὸ τοῦ προσώπου ἔφυγεν ἡ γῆ καὶ ὁ οὐρανός, καὶ τόπος οὐχ εὑρέθη αὐτοῖς.",
+          "text_sha256": "efa76f48a35610c884ad71f37a9c56c35bc04f8466f039dbc11094212c82b845"
+        },
+        {
+          "reference": "27.20.12",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "καὶ εἶδον τοὺς νεκρούς, τοὺς μεγάλους καὶ τοὺς μικρούς, ἑστῶτας ἐνώπιον τοῦ θρόνου, καὶ βιβλία ἠνοίχθησαν· καὶ ἄλλο βιβλίον ἠνοίχθη, ὅ ἐστιν τῆς ζωῆς· καὶ ἐκρίθησαν οἱ νεκροὶ ἐκ τῶν γεγραμμένων ἐν τοῖς βιβλίοις κατὰ τὰ ἔργα αὐτῶν.",
+          "text_sha256": "509ccd5dab29a4dec12ef4420c345b7805e56eac557d22649116f1f2d878952b",
+          "diagnostic_substring": "κατὰ τὰ ἔργα αὐτῶν"
+        },
+        {
+          "reference": "27.20.13",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "καὶ ἔδωκεν ἡ θάλασσα τοὺς νεκροὺς τοὺς ἐν αὐτῇ, καὶ ὁ θάνατος καὶ ὁ Ἅιδης ἔδωκαν τοὺς νεκροὺς τοὺς ἐν αὐτοῖς, καὶ ἐκρίθησαν ἕκαστος κατὰ τὰ ἔργα αὐτῶν.",
+          "text_sha256": "2093ed1611fb468e176cf26c438e326bf99fe7341955c085e81aeb2427fdec5a",
+          "diagnostic_substring": "ἔδωκεν ἡ θάλασσα τοὺς νεκρούς"
+        },
+        {
+          "reference": "27.20.14",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "καὶ ὁ θάνατος καὶ ὁ Ἅιδης ἐβλήθησαν εἰς τὴν λίμνην τοῦ πυρός. οὗτος ὁ θάνατος ὁ δεύτερός ἐστιν, ἡ λίμνη τοῦ πυρός.",
+          "text_sha256": "77280e4b6d2956e71c4b9b0ed9a3bc114981fa45f6f6bdfa31187974fa8a66cb"
+        },
+        {
+          "reference": "27.20.15",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "καὶ εἴ τις οὐχ εὑρέθη ἐν τῇ βίβλῳ τῆς ζωῆς γεγραμμένος, ἐβλήθη εἰς τὴν λίμνην τοῦ πυρός.",
+          "text_sha256": "85b743c3fa1e2b2ea23c4a2620106b66b1f07aeedc326b3c6df34552e8e44497",
+          "diagnostic_substring": "τῇ βίβλῳ τῆς ζωῆς"
+        }
+      ],
+      "status": "BOUNDED_OPEN"
+    },
+    {
+      "id": "immortality_qualified",
+      "direct_observation": "Luke 20 speaks of those counted worthy to attain that age and resurrection: they cannot die any more. Paul says resurrection is in incorruption, dead raised incorruptible, living changed, mortal puts on immortality. Revelation first resurrection participants are beyond second-death authority.",
+      "bounded_resolution": "Deathlessness is attributed to qualified recipients or the stated transformation, not to raising as an unqualified event. There is a distinction between ordinary bodily life and incorruptible life.",
+      "adverse_and_alternative": "Do not force every raising to be mortal revival; do not infer every raised human is granted immortality simply because Paul speaks of incorruptible raising. Luke’s worthiness clause qualifies its domain.",
+      "reopening_test": "Map recipient sets and distinguish incorruption, immortality and second-death immunity; the local alignment does not prove identity of every group.",
+      "witnesses": [
+        {
+          "reference": "03.20.34",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "καὶ εἶπεν αὐτοῖς ὁ Ἰησοῦς Οἱ υἱοὶ τοῦ αἰῶνος τούτου γαμοῦσιν καὶ γαμίσκονται,",
+          "text_sha256": "57994216cd15ffe3b0dba69391a89dfe89b0fd122be366ef772e252d35ed1332"
+        },
+        {
+          "reference": "03.20.35",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "οἱ δὲ καταξιωθέντες τοῦ αἰῶνος ἐκείνου τυχεῖν καὶ τῆς ἀναστάσεως τῆς ἐκ νεκρῶν οὔτε γαμοῦσιν οὔτε γαμίζονται·",
+          "text_sha256": "4ffdabe03784a3758ebee2431a780a14957d343bc5394d36c8d8b7b089305eee",
+          "diagnostic_substring": "οἱ δὲ καταξιωθέντες"
+        },
+        {
+          "reference": "03.20.36",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "οὐδὲ γὰρ ἀποθανεῖν ἔτι δύνανται, ἰσάγγελοι γάρ εἰσιν, καὶ υἱοί εἰσιν Θεοῦ τῆς ἀναστάσεως υἱοὶ ὄντες.",
+          "text_sha256": "f9314558858ab3e8d8682c41a79d88c3dd42a14a4b35f41dfaec451b72c51034",
+          "diagnostic_substring": "οὐδὲ γὰρ ἀποθανεῖν ἔτι δύνανται"
+        },
+        {
+          "reference": "03.20.37",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "ὅτι δὲ ἐγείρονται οἱ νεκροὶ, καὶ Μωϋσῆς ἐμήνυσεν ἐπὶ τῆς Βάτου, ὡς λέγει Κύριον τὸν Θεὸν Ἀβραὰμ καὶ Θεὸν Ἰσαὰκ καὶ Θεὸν Ἰακώβ·",
+          "text_sha256": "66e8b0d44d66f63f06ad297fa00776f7e9b8101c1a1fbb63610008fe659082ea"
+        },
+        {
+          "reference": "03.20.38",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "Θεὸς δὲ οὐκ ἔστιν νεκρῶν ἀλλὰ ζώντων· πάντες γὰρ αὐτῷ ζῶσιν.",
+          "text_sha256": "d131efe53754cbe9d332727db604bb7465346dc9ec5bb00b48a7399c46c6751f"
+        },
+        {
+          "reference": "07.15.42",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "οὕτως καὶ ἡ ἀνάστασις τῶν νεκρῶν. σπείρεται ἐν φθορᾷ, ἐγείρεται ἐν ἀφθαρσίᾳ·",
+          "text_sha256": "b5507d8de7d7b3bffddfff4f0f57e0ed75e37350ca6762e8f6040c6885afab1f",
+          "diagnostic_substring": "ἐγείρεται ἐν ἀφθαρσίᾳ"
+        },
+        {
+          "reference": "07.15.43",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "σπείρεται ἐν ἀτιμίᾳ, ἐγείρεται ἐν δόξῃ· σπείρεται ἐν ἀσθενείᾳ, ἐγείρεται ἐν δυνάμει·",
+          "text_sha256": "f044b27d7ceb3480502bdfbfd07041fe685b87a856a90f24c1e320335db64fbf"
+        },
+        {
+          "reference": "07.15.44",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "σπείρεται σῶμα ψυχικόν, ἐγείρεται σῶμα πνευματικόν. Εἰ ἔστιν σῶμα ψυχικόν, ἔστιν καὶ πνευματικόν.",
+          "text_sha256": "a254e7ab79583e33268acf4966fe5a60f688f2686268f8218ea703b2aa9ce814"
+        },
+        {
+          "reference": "07.15.45",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "οὕτως καὶ γέγραπται Ἐγένετο ὁ πρῶτος ἄνθρωπος Ἀδὰμ εἰς ψυχὴν ζῶσαν· ὁ ἔσχατος Ἀδὰμ εἰς πνεῦμα ζωοποιοῦν.",
+          "text_sha256": "fc9cb638a887cff628e8eb99523ac2a02d2a2ad618ceb04e6f8a1383f1da0c5b"
+        },
+        {
+          "reference": "07.15.46",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "ἀλλ’ οὐ πρῶτον τὸ πνευματικὸν ἀλλὰ τὸ ψυχικόν, ἔπειτα τὸ πνευματικόν.",
+          "text_sha256": "f1f5c9281887b1c62c12f6503698aa78d5382b8c394de35c96396e8333ad042f"
+        },
+        {
+          "reference": "07.15.47",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "ὁ πρῶτος ἄνθρωπος ἐκ γῆς χοϊκός, ὁ δεύτερος ἄνθρωπος ἐξ οὐρανοῦ.",
+          "text_sha256": "a0da4d06706bff9bc7d48b1b8c1f2be7813a5a316ed2835640641681a45bcadf"
+        },
+        {
+          "reference": "07.15.48",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "οἷος ὁ χοϊκός, τοιοῦτοι καὶ οἱ χοϊκοί, καὶ οἷος ὁ ἐπουράνιος, τοιοῦτοι καὶ οἱ ἐπουράνιοι·",
+          "text_sha256": "26ffa59ec97487356372921a44c390579fe48455e4c5c4ea746bba3e44f1d753"
+        },
+        {
+          "reference": "07.15.49",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "καὶ καθὼς ἐφορέσαμεν τὴν εἰκόνα τοῦ χοϊκοῦ, φορέσωμεν καὶ τὴν εἰκόνα τοῦ ἐπουρανίου.",
+          "text_sha256": "515d2fe7019825df9bedd2f9590635526136e6018d2f4f62c433151bcd5863e5"
+        },
+        {
+          "reference": "07.15.50",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "Τοῦτο δέ φημι, ἀδελφοί, ὅτι σὰρξ καὶ αἷμα βασιλείαν Θεοῦ κληρονομῆσαι οὐ δύναται, οὐδὲ ἡ φθορὰ τὴν ἀφθαρσίαν κληρονομεῖ.",
+          "text_sha256": "8644db95e973ffc30530522a54992a9fa2418d7390ae93784f8539084193e578"
+        },
+        {
+          "reference": "07.15.51",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "ἰδοὺ μυστήριον ὑμῖν λέγω· πάντες οὐ κοιμηθησόμεθα, πάντες δὲ ἀλλαγησόμεθα,",
+          "text_sha256": "cec8066eeb909cce8bbb7d292bcaafd282e7aa3a957a7026e978407c5f1bffc1"
+        },
+        {
+          "reference": "07.15.52",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "ἐν ἀτόμῳ, ἐν ῥιπῇ ὀφθαλμοῦ, ἐν τῇ ἐσχάτῃ σάλπιγγι· σαλπίσει γάρ, καὶ οἱ νεκροὶ ἐγερθήσονται ἄφθαρτοι, καὶ ἡμεῖς ἀλλαγησόμεθα.",
+          "text_sha256": "68b88a80907e8ea03802382ee42cdeb61c99fc436417b74f9abfa2e49159c2be",
+          "diagnostic_substring": "οἱ νεκροὶ ἐγερθήσονται ἄφθαρτοι"
+        },
+        {
+          "reference": "07.15.53",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "δεῖ γὰρ τὸ φθαρτὸν τοῦτο ἐνδύσασθαι ἀφθαρσίαν καὶ τὸ θνητὸν τοῦτο ἐνδύσασθαι ἀθανασίαν.",
+          "text_sha256": "89c80bfc23972e934e708537d9c29f4955f157cd85699e5c1d341800ec5b965d",
+          "diagnostic_substring": "ἐνδύσασθαι ἀθανασίαν"
+        },
+        {
+          "reference": "07.15.54",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "ὅταν δὲ τὸ φθαρτὸν τοῦτο ἐνδύσηται ἀφθαρσίαν καὶ τὸ θνητὸν τοῦτο ἐνδύσηται ἀθανασίαν, τότε γενήσεται ὁ λόγος ὁ γεγραμμένος Κατεπόθη ὁ θάνατος εἰς νῖκος.",
+          "text_sha256": "5b2c69a571626812ae733a4e19202b85bd544e03f694415de9c435c50c1f88a5"
+        },
+        {
+          "reference": "07.15.55",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "ποῦ σου, θάνατε, τὸ νῖκος; ποῦ σου, θάνατε, τὸ κέντρον;",
+          "text_sha256": "749e83a4bfcba11c8088b7a4be473654a7bf442ecc1601caf35360b901f69b6f"
+        },
+        {
+          "reference": "07.15.56",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "τὸ δὲ κέντρον τοῦ θανάτου ἡ ἁμαρτία, ἡ δὲ δύναμις τῆς ἁμαρτίας ὁ νόμος·",
+          "text_sha256": "03b1ce3e08a4ca88c575a6fcfdb20e324fb9796b118fa1061196780b0b938f2e"
+        },
+        {
+          "reference": "07.15.57",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "τῷ δὲ Θεῷ χάρις τῷ διδόντι ἡμῖν τὸ νῖκος διὰ τοῦ Κυρίου ἡμῶν Ἰησοῦ Χριστοῦ.",
+          "text_sha256": "6609560344568da17fc27fc7f6d2bc319a277cc319e1ec36eda031d47d2ee6ad"
+        },
+        {
+          "reference": "07.15.58",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "Ὥστε, ἀδελφοί μου ἀγαπητοί, ἑδραῖοι γίνεσθε, ἀμετακίνητοι, περισσεύοντες ἐν τῷ ἔργῳ τοῦ Κυρίου πάντοτε, εἰδότες ὅτι ὁ κόπος ὑμῶν οὐκ ἔστιν κενὸς ἐν Κυρίῳ.",
+          "text_sha256": "2ac5b141b8dfdd4e8610074226296fb86f6c4376fd5265e21ead2de1ff145e39"
+        },
+        {
+          "reference": "27.20.04",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "Καὶ εἶδον θρόνους, καὶ ἐκάθισαν ἐπ’ αὐτούς, καὶ κρίμα ἐδόθη αὐτοῖς, καὶ τὰς ψυχὰς τῶν πεπελεκισμένων διὰ τὴν μαρτυρίαν Ἰησοῦ καὶ διὰ τὸν λόγον τοῦ Θεοῦ, καὶ οἵτινες οὐ προσεκύνησαν τὸ θηρίον οὐδὲ τὴν εἰκόνα αὐτοῦ καὶ οὐκ ἔλαβον τὸ χάραγμα ἐπὶ τὸ μέτωπον καὶ ἐπὶ τὴν χεῖρα αὐτῶν· καὶ ἔζησαν καὶ ἐβασίλευσαν μετὰ τοῦ Χριστοῦ χίλια ἔτη.",
+          "text_sha256": "7a6199accddf4f3aa98db2ffab9274082977fe3e9f28387dbdf75bba0fa74470"
+        },
+        {
+          "reference": "27.20.05",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "οἱ λοιποὶ τῶν νεκρῶν οὐκ ἔζησαν ἄχρι τελεσθῇ τὰ χίλια ἔτη. αὕτη ἡ ἀνάστασις ἡ πρώτη.",
+          "text_sha256": "639569249db361d6dc8aa51053a27630f60ff0e44189d450ac4382a02c32397d",
+          "diagnostic_substring": "οἱ λοιποὶ τῶν νεκρῶν"
+        },
+        {
+          "reference": "27.20.06",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "μακάριος καὶ ἅγιος ὁ ἔχων μέρος ἐν τῇ ἀναστάσει τῇ πρώτῃ· ἐπὶ τούτων ὁ δεύτερος θάνατος οὐκ ἔχει ἐξουσίαν, ἀλλ’ ἔσονται ἱερεῖς τοῦ Θεοῦ καὶ τοῦ Χριστοῦ, καὶ βασιλεύσουσιν μετ’ αὐτοῦ τὰ χίλια ἔτη.",
+          "text_sha256": "bc8cdabe105fb2e07f2e3e119c04d2339bbe981f5d1f6d13b4f8f1a1487db794",
+          "diagnostic_substring": "ὁ δεύτερος θάνατος οὐκ ἔχει ἐξουσίαν"
+        }
+      ],
+      "status": "BOUNDED_OPEN"
+    },
+    {
+      "id": "time_and_event_granularity",
+      "direct_observation": "Paul places Christ first, his own at coming, then the end; dead in Christ precede gathering of living in 1 Thess 4. Revelation describes first resurrection, rest of dead, subsequent judgment. 1 Cor 15:52 says the dead shall be raised incorruptible.",
+      "bounded_resolution": "Same-recipient strict emergence < verdict < grant conflicts with incorruption-at-that-emergence if grant is the transition to incorruption. Co-temporal verdict/grant or prior verdict is mathematically possible; a phased reading needs separate emergence and completion event referents.",
+      "adverse_and_alternative": "A distinct phase might comport with a staged theory, but is not supplied by ordering symbols. Paul’s first and then are relative to the specified groups/actions, not automatically a chronological map of every judgment.",
+      "reopening_test": "No elapsed time, global chronology, or exact first-resurrection population assigned. Test phase semantics, not a change to the translation of egerthesontai aphthartoi.",
+      "witnesses": [
+        {
+          "reference": "07.15.20",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "Νυνὶ δὲ Χριστὸς ἐγήγερται ἐκ νεκρῶν, ἀπαρχὴ τῶν κεκοιμημένων.",
+          "text_sha256": "ac855098ebd9470abcfcee3c4fe363325646a97c0ffccfe675c9b906defc517b"
+        },
+        {
+          "reference": "07.15.21",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "ἐπειδὴ γὰρ δι’ ἀνθρώπου θάνατος, καὶ δι’ ἀνθρώπου ἀνάστασις νεκρῶν.",
+          "text_sha256": "753d1886974d4e686c879a50fe48f5991ffc7afa0d3575af9e64725c120bc134"
+        },
+        {
+          "reference": "07.15.22",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "ὥσπερ γὰρ ἐν τῷ Ἀδὰμ πάντες ἀποθνήσκουσιν, οὕτως καὶ ἐν τῷ Χριστῷ πάντες ζωοποιηθήσονται.",
+          "text_sha256": "038a41bca53b992c0c5f354213fa363db0f26612018d00747b7085bf83658289"
+        },
+        {
+          "reference": "07.15.23",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "Ἕκαστος δὲ ἐν τῷ ἰδίῳ τάγματι· ἀπαρχὴ Χριστός, ἔπειτα οἱ τοῦ Χριστοῦ ἐν τῇ παρουσίᾳ αὐτοῦ,",
+          "text_sha256": "ef1cb4a614c71a7163fdd531b6912535257f87b8794f896a62c32fc126ddcdfc",
+          "diagnostic_substring": "οἱ τοῦ Χριστοῦ"
+        },
+        {
+          "reference": "07.15.24",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "εἶτα τὸ τέλος, ὅταν παραδιδοῖ τὴν βασιλείαν τῷ Θεῷ καὶ Πατρί, ὅταν καταργήσῃ πᾶσαν ἀρχὴν καὶ πᾶσαν ἐξουσίαν καὶ δύναμιν,",
+          "text_sha256": "e08c7a9b75ea210df9886f997961ae42728df82d9be7c53312c51edacea7d057"
+        },
+        {
+          "reference": "07.15.25",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "δεῖ γὰρ αὐτὸν βασιλεύειν ἄχρι οὗ θῇ πάντας τοὺς ἐχθροὺς ὑπὸ τοὺς πόδας αὐτοῦ.",
+          "text_sha256": "302371ef8832e27d0b8e91fdb42a486fe6b53998b1f55510553ead12a46db797"
+        },
+        {
+          "reference": "07.15.26",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "ἔσχατος ἐχθρὸς καταργεῖται ὁ θάνατος·",
+          "text_sha256": "cf74dca3e76cb79f18bacb6182ffc3e8703e56cbbeac9e065c53846f60cb1254"
+        },
+        {
+          "reference": "07.15.27",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "πάντα γὰρ ὑπέταξεν ὑπὸ τοὺς πόδας αὐτοῦ. ὅταν δὲ εἴπῃ ὅτι πάντα ὑποτέτακται, δῆλον ὅτι ἐκτὸς τοῦ ὑποτάξαντος αὐτῷ τὰ πάντα.",
+          "text_sha256": "1428540dc2a8713d3c57a7d3e703e9bad6fdfca1743ac72d58a5554458c0922c"
+        },
+        {
+          "reference": "07.15.28",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "ὅταν δὲ ὑποταγῇ αὐτῷ τὰ πάντα, τότε καὶ αὐτὸς ὁ Υἱὸς ὑποταγήσεται τῷ ὑποτάξαντι αὐτῷ τὰ πάντα, ἵνα ᾖ ὁ Θεὸς πάντα ἐν πᾶσιν.",
+          "text_sha256": "f08531e834a6e6a82bb0d7cd287e9fb1ef4b9e14f9e1e6efdf264b620e122a9c"
+        },
+        {
+          "reference": "07.15.42",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "οὕτως καὶ ἡ ἀνάστασις τῶν νεκρῶν. σπείρεται ἐν φθορᾷ, ἐγείρεται ἐν ἀφθαρσίᾳ·",
+          "text_sha256": "b5507d8de7d7b3bffddfff4f0f57e0ed75e37350ca6762e8f6040c6885afab1f",
+          "diagnostic_substring": "ἐγείρεται ἐν ἀφθαρσίᾳ"
+        },
+        {
+          "reference": "07.15.43",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "σπείρεται ἐν ἀτιμίᾳ, ἐγείρεται ἐν δόξῃ· σπείρεται ἐν ἀσθενείᾳ, ἐγείρεται ἐν δυνάμει·",
+          "text_sha256": "f044b27d7ceb3480502bdfbfd07041fe685b87a856a90f24c1e320335db64fbf"
+        },
+        {
+          "reference": "07.15.44",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "σπείρεται σῶμα ψυχικόν, ἐγείρεται σῶμα πνευματικόν. Εἰ ἔστιν σῶμα ψυχικόν, ἔστιν καὶ πνευματικόν.",
+          "text_sha256": "a254e7ab79583e33268acf4966fe5a60f688f2686268f8218ea703b2aa9ce814"
+        },
+        {
+          "reference": "07.15.45",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "οὕτως καὶ γέγραπται Ἐγένετο ὁ πρῶτος ἄνθρωπος Ἀδὰμ εἰς ψυχὴν ζῶσαν· ὁ ἔσχατος Ἀδὰμ εἰς πνεῦμα ζωοποιοῦν.",
+          "text_sha256": "fc9cb638a887cff628e8eb99523ac2a02d2a2ad618ceb04e6f8a1383f1da0c5b"
+        },
+        {
+          "reference": "07.15.46",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "ἀλλ’ οὐ πρῶτον τὸ πνευματικὸν ἀλλὰ τὸ ψυχικόν, ἔπειτα τὸ πνευματικόν.",
+          "text_sha256": "f1f5c9281887b1c62c12f6503698aa78d5382b8c394de35c96396e8333ad042f"
+        },
+        {
+          "reference": "07.15.47",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "ὁ πρῶτος ἄνθρωπος ἐκ γῆς χοϊκός, ὁ δεύτερος ἄνθρωπος ἐξ οὐρανοῦ.",
+          "text_sha256": "a0da4d06706bff9bc7d48b1b8c1f2be7813a5a316ed2835640641681a45bcadf"
+        },
+        {
+          "reference": "07.15.48",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "οἷος ὁ χοϊκός, τοιοῦτοι καὶ οἱ χοϊκοί, καὶ οἷος ὁ ἐπουράνιος, τοιοῦτοι καὶ οἱ ἐπουράνιοι·",
+          "text_sha256": "26ffa59ec97487356372921a44c390579fe48455e4c5c4ea746bba3e44f1d753"
+        },
+        {
+          "reference": "07.15.49",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "καὶ καθὼς ἐφορέσαμεν τὴν εἰκόνα τοῦ χοϊκοῦ, φορέσωμεν καὶ τὴν εἰκόνα τοῦ ἐπουρανίου.",
+          "text_sha256": "515d2fe7019825df9bedd2f9590635526136e6018d2f4f62c433151bcd5863e5"
+        },
+        {
+          "reference": "07.15.50",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "Τοῦτο δέ φημι, ἀδελφοί, ὅτι σὰρξ καὶ αἷμα βασιλείαν Θεοῦ κληρονομῆσαι οὐ δύναται, οὐδὲ ἡ φθορὰ τὴν ἀφθαρσίαν κληρονομεῖ.",
+          "text_sha256": "8644db95e973ffc30530522a54992a9fa2418d7390ae93784f8539084193e578"
+        },
+        {
+          "reference": "07.15.51",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "ἰδοὺ μυστήριον ὑμῖν λέγω· πάντες οὐ κοιμηθησόμεθα, πάντες δὲ ἀλλαγησόμεθα,",
+          "text_sha256": "cec8066eeb909cce8bbb7d292bcaafd282e7aa3a957a7026e978407c5f1bffc1"
+        },
+        {
+          "reference": "07.15.52",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "ἐν ἀτόμῳ, ἐν ῥιπῇ ὀφθαλμοῦ, ἐν τῇ ἐσχάτῃ σάλπιγγι· σαλπίσει γάρ, καὶ οἱ νεκροὶ ἐγερθήσονται ἄφθαρτοι, καὶ ἡμεῖς ἀλλαγησόμεθα.",
+          "text_sha256": "68b88a80907e8ea03802382ee42cdeb61c99fc436417b74f9abfa2e49159c2be",
+          "diagnostic_substring": "οἱ νεκροὶ ἐγερθήσονται ἄφθαρτοι"
+        },
+        {
+          "reference": "07.15.53",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "δεῖ γὰρ τὸ φθαρτὸν τοῦτο ἐνδύσασθαι ἀφθαρσίαν καὶ τὸ θνητὸν τοῦτο ἐνδύσασθαι ἀθανασίαν.",
+          "text_sha256": "89c80bfc23972e934e708537d9c29f4955f157cd85699e5c1d341800ec5b965d",
+          "diagnostic_substring": "ἐνδύσασθαι ἀθανασίαν"
+        },
+        {
+          "reference": "07.15.54",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "ὅταν δὲ τὸ φθαρτὸν τοῦτο ἐνδύσηται ἀφθαρσίαν καὶ τὸ θνητὸν τοῦτο ἐνδύσηται ἀθανασίαν, τότε γενήσεται ὁ λόγος ὁ γεγραμμένος Κατεπόθη ὁ θάνατος εἰς νῖκος.",
+          "text_sha256": "5b2c69a571626812ae733a4e19202b85bd544e03f694415de9c435c50c1f88a5"
+        },
+        {
+          "reference": "07.15.55",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "ποῦ σου, θάνατε, τὸ νῖκος; ποῦ σου, θάνατε, τὸ κέντρον;",
+          "text_sha256": "749e83a4bfcba11c8088b7a4be473654a7bf442ecc1601caf35360b901f69b6f"
+        },
+        {
+          "reference": "07.15.56",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "τὸ δὲ κέντρον τοῦ θανάτου ἡ ἁμαρτία, ἡ δὲ δύναμις τῆς ἁμαρτίας ὁ νόμος·",
+          "text_sha256": "03b1ce3e08a4ca88c575a6fcfdb20e324fb9796b118fa1061196780b0b938f2e"
+        },
+        {
+          "reference": "07.15.57",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "τῷ δὲ Θεῷ χάρις τῷ διδόντι ἡμῖν τὸ νῖκος διὰ τοῦ Κυρίου ἡμῶν Ἰησοῦ Χριστοῦ.",
+          "text_sha256": "6609560344568da17fc27fc7f6d2bc319a277cc319e1ec36eda031d47d2ee6ad"
+        },
+        {
+          "reference": "07.15.58",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "Ὥστε, ἀδελφοί μου ἀγαπητοί, ἑδραῖοι γίνεσθε, ἀμετακίνητοι, περισσεύοντες ἐν τῷ ἔργῳ τοῦ Κυρίου πάντοτε, εἰδότες ὅτι ὁ κόπος ὑμῶν οὐκ ἔστιν κενὸς ἐν Κυρίῳ.",
+          "text_sha256": "2ac5b141b8dfdd4e8610074226296fb86f6c4376fd5265e21ead2de1ff145e39"
+        },
+        {
+          "reference": "13.04.13",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "Οὐ θέλομεν δὲ ὑμᾶς ἀγνοεῖν, ἀδελφοί, περὶ τῶν κοιμωμένων, ἵνα μὴ λυπῆσθε καθὼς καὶ οἱ λοιποὶ οἱ μὴ ἔχοντες ἐλπίδα.",
+          "text_sha256": "f7d046f9e5991104658e79fec009326b2f69e7b45d66a482bcd3cd16ce86f93f"
+        },
+        {
+          "reference": "13.04.14",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "εἰ γὰρ πιστεύομεν ὅτι Ἰησοῦς ἀπέθανεν καὶ ἀνέστη, οὕτως καὶ ὁ Θεὸς τοὺς κοιμηθέντας διὰ τοῦ Ἰησοῦ ἄξει σὺν αὐτῷ.",
+          "text_sha256": "2c1d2a74083a9019aa9aef11cea6770336a5f70069bb68bd19a71c6572cdaa47"
+        },
+        {
+          "reference": "13.04.15",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "Τοῦτο γὰρ ὑμῖν λέγομεν ἐν λόγῳ Κυρίου, ὅτι ἡμεῖς οἱ ζῶντες οἱ περιλειπόμενοι εἰς τὴν παρουσίαν τοῦ Κυρίου οὐ μὴ φθάσωμεν τοὺς κοιμηθέντας·",
+          "text_sha256": "78588949c116cd3ee107ae699d02ee2c4209ac33f4374450705c61379c4be7d3"
+        },
+        {
+          "reference": "13.04.16",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "ὅτι αὐτὸς ὁ Κύριος ἐν κελεύσματι, ἐν φωνῇ ἀρχαγγέλου καὶ ἐν σάλπιγγι Θεοῦ, καταβήσεται ἀπ’ οὐρανοῦ, καὶ οἱ νεκροὶ ἐν Χριστῷ ἀναστήσονται πρῶτον,",
+          "text_sha256": "97174218c7c97fdda7695cab8126c64b11ebf86df598eef7ca6651bf2153c072",
+          "diagnostic_substring": "ἀναστήσονται πρῶτον"
+        },
+        {
+          "reference": "13.04.17",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "ἔπειτα ἡμεῖς οἱ ζῶντες οἱ περιλειπόμενοι ἅμα σὺν αὐτοῖς ἁρπαγησόμεθα ἐν νεφέλαις εἰς ἀπάντησιν τοῦ Κυρίου εἰς ἀέρα· καὶ οὕτως πάντοτε σὺν Κυρίῳ ἐσόμεθα.",
+          "text_sha256": "193227169b1d809129c959c95475dac8bd3b402e518c99bf2a288656bcd98dfb"
+        },
+        {
+          "reference": "13.04.18",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "Ὥστε παρακαλεῖτε ἀλλήλους ἐν τοῖς λόγοις τούτοις.",
+          "text_sha256": "5a7fd9454ee70b750509c288b07ad6e87b2c3f1af6ce3e032d29fea9bc012f02"
+        },
+        {
+          "reference": "08.05.10",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "τοὺς γὰρ πάντας ἡμᾶς φανερωθῆναι δεῖ ἔμπροσθεν τοῦ βήματος τοῦ Χριστοῦ, ἵνα κομίσηται ἕκαστος τὰ διὰ τοῦ σώματος πρὸς ἃ ἔπραξεν, εἴτε ἀγαθὸν εἴτε φαῦλον.",
+          "text_sha256": "459076cc28c21707ff12efb9ef4dde6b8013ea4e42528544444f0b6db34201fd",
+          "diagnostic_substring": "πάντας ἡμᾶς φανερωθῆναι"
+        },
+        {
+          "reference": "27.20.04",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "Καὶ εἶδον θρόνους, καὶ ἐκάθισαν ἐπ’ αὐτούς, καὶ κρίμα ἐδόθη αὐτοῖς, καὶ τὰς ψυχὰς τῶν πεπελεκισμένων διὰ τὴν μαρτυρίαν Ἰησοῦ καὶ διὰ τὸν λόγον τοῦ Θεοῦ, καὶ οἵτινες οὐ προσεκύνησαν τὸ θηρίον οὐδὲ τὴν εἰκόνα αὐτοῦ καὶ οὐκ ἔλαβον τὸ χάραγμα ἐπὶ τὸ μέτωπον καὶ ἐπὶ τὴν χεῖρα αὐτῶν· καὶ ἔζησαν καὶ ἐβασίλευσαν μετὰ τοῦ Χριστοῦ χίλια ἔτη.",
+          "text_sha256": "7a6199accddf4f3aa98db2ffab9274082977fe3e9f28387dbdf75bba0fa74470"
+        },
+        {
+          "reference": "27.20.05",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "οἱ λοιποὶ τῶν νεκρῶν οὐκ ἔζησαν ἄχρι τελεσθῇ τὰ χίλια ἔτη. αὕτη ἡ ἀνάστασις ἡ πρώτη.",
+          "text_sha256": "639569249db361d6dc8aa51053a27630f60ff0e44189d450ac4382a02c32397d",
+          "diagnostic_substring": "οἱ λοιποὶ τῶν νεκρῶν"
+        },
+        {
+          "reference": "27.20.06",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "μακάριος καὶ ἅγιος ὁ ἔχων μέρος ἐν τῇ ἀναστάσει τῇ πρώτῃ· ἐπὶ τούτων ὁ δεύτερος θάνατος οὐκ ἔχει ἐξουσίαν, ἀλλ’ ἔσονται ἱερεῖς τοῦ Θεοῦ καὶ τοῦ Χριστοῦ, καὶ βασιλεύσουσιν μετ’ αὐτοῦ τὰ χίλια ἔτη.",
+          "text_sha256": "bc8cdabe105fb2e07f2e3e119c04d2339bbe981f5d1f6d13b4f8f1a1487db794",
+          "diagnostic_substring": "ὁ δεύτερος θάνατος οὐκ ἔχει ἐξουσίαν"
+        },
+        {
+          "reference": "27.20.07",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "Καὶ ὅταν τελεσθῇ τὰ χίλια ἔτη, λυθήσεται ὁ Σατανᾶς ἐκ τῆς φυλακῆς αὐτοῦ,",
+          "text_sha256": "06ced7db350fa7b45cf6ef264c4ec590bdfb84ae74edd88c86b917721b3b0da9"
+        },
+        {
+          "reference": "27.20.08",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "καὶ ἐξελεύσεται πλανῆσαι τὰ ἔθνη τὰ ἐν ταῖς τέσσαρσιν γωνίαις τῆς γῆς, τὸν Γὼγ καὶ Μαγώγ, συναγαγεῖν αὐτοὺς εἰς τὸν πόλεμον, ὧν ὁ ἀριθμὸς αὐτῶν ὡς ἡ ἄμμος τῆς θαλάσσης.",
+          "text_sha256": "07ee4c68acf19edcda4cc1e72139b316aece7f228aed0d88780b499cded9393a"
+        },
+        {
+          "reference": "27.20.09",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "καὶ ἀνέβησαν ἐπὶ τὸ πλάτος τῆς γῆς, καὶ ἐκύκλευσαν τὴν παρεμβολὴν τῶν ἁγίων καὶ τὴν πόλιν τὴν ἠγαπημένην· καὶ κατέβη πῦρ ἐκ τοῦ οὐρανοῦ καὶ κατέφαγεν αὐτούς·",
+          "text_sha256": "b35ef45c91d5810cb2ba9ee33e04f91e62f2b99a5530f1b97f274b661593bfd5"
+        },
+        {
+          "reference": "27.20.10",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "καὶ ὁ διάβολος ὁ πλανῶν αὐτοὺς ἐβλήθη εἰς τὴν λίμνην τοῦ πυρὸς καὶ θείου, ὅπου καὶ τὸ θηρίον καὶ ὁ ψευδοπροφήτης, καὶ βασανισθήσονται ἡμέρας καὶ νυκτὸς εἰς τοὺς αἰῶνας τῶν αἰώνων.",
+          "text_sha256": "a1043f830c787345c6afa32280570699259514d7429b908c7af544a28523f212"
+        },
+        {
+          "reference": "27.20.11",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "Καὶ εἶδον θρόνον μέγαν λευκὸν καὶ τὸν καθήμενον ἐπ’ αὐτόν οὗ ἀπὸ τοῦ προσώπου ἔφυγεν ἡ γῆ καὶ ὁ οὐρανός, καὶ τόπος οὐχ εὑρέθη αὐτοῖς.",
+          "text_sha256": "efa76f48a35610c884ad71f37a9c56c35bc04f8466f039dbc11094212c82b845"
+        },
+        {
+          "reference": "27.20.12",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "καὶ εἶδον τοὺς νεκρούς, τοὺς μεγάλους καὶ τοὺς μικρούς, ἑστῶτας ἐνώπιον τοῦ θρόνου, καὶ βιβλία ἠνοίχθησαν· καὶ ἄλλο βιβλίον ἠνοίχθη, ὅ ἐστιν τῆς ζωῆς· καὶ ἐκρίθησαν οἱ νεκροὶ ἐκ τῶν γεγραμμένων ἐν τοῖς βιβλίοις κατὰ τὰ ἔργα αὐτῶν.",
+          "text_sha256": "509ccd5dab29a4dec12ef4420c345b7805e56eac557d22649116f1f2d878952b",
+          "diagnostic_substring": "κατὰ τὰ ἔργα αὐτῶν"
+        },
+        {
+          "reference": "27.20.13",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "καὶ ἔδωκεν ἡ θάλασσα τοὺς νεκροὺς τοὺς ἐν αὐτῇ, καὶ ὁ θάνατος καὶ ὁ Ἅιδης ἔδωκαν τοὺς νεκροὺς τοὺς ἐν αὐτοῖς, καὶ ἐκρίθησαν ἕκαστος κατὰ τὰ ἔργα αὐτῶν.",
+          "text_sha256": "2093ed1611fb468e176cf26c438e326bf99fe7341955c085e81aeb2427fdec5a",
+          "diagnostic_substring": "ἔδωκεν ἡ θάλασσα τοὺς νεκρούς"
+        },
+        {
+          "reference": "27.20.14",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "καὶ ὁ θάνατος καὶ ὁ Ἅιδης ἐβλήθησαν εἰς τὴν λίμνην τοῦ πυρός. οὗτος ὁ θάνατος ὁ δεύτερός ἐστιν, ἡ λίμνη τοῦ πυρός.",
+          "text_sha256": "77280e4b6d2956e71c4b9b0ed9a3bc114981fa45f6f6bdfa31187974fa8a66cb"
+        },
+        {
+          "reference": "27.20.15",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "καὶ εἴ τις οὐχ εὑρέθη ἐν τῇ βίβλῳ τῆς ζωῆς γεγραμμένος, ἐβλήθη εἰς τὴν λίμνην τοῦ πυρός.",
+          "text_sha256": "85b743c3fa1e2b2ea23c4a2620106b66b1f07aeedc326b3c6df34552e8e44497",
+          "diagnostic_substring": "τῇ βίβλῳ τῆς ζωῆς"
+        }
+      ],
+      "status": "BOUNDED_OPEN"
+    },
+    {
+      "id": "universal_and_segmented_judgment",
+      "direct_observation": "Matthew’s Son of Man gathers all nations, separates groups and names enduring life and punishment. 1 Peter speaks of account to judge living and dead, gospel preached even to dead. Revelation depicts dead from sea, death and Hades, and individualized judgment.",
+      "bounded_resolution": "These expansive terms weigh against casual restriction of final judgment. Nations, living/dead and sea/death/Hades are different domains; first and later events cannot simply be collapsed.",
+      "adverse_and_alternative": "Matt 25 may be collective-nations imagery with individual separation; 1 Pet 4:6 leaves open whether dead at preaching or at reference time; Revelation may involve visions and distinct phases. Neither unified literal census nor a named theological restriction follows automatically.",
+      "reopening_test": "Test event-specific and overall coverage separately, and retain 1 Pet 4:6 timing and Revelation textual-variant questions for full collation.",
+      "witnesses": [
+        {
+          "reference": "01.25.31",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "Ὅταν δὲ ἔλθῃ ὁ υἱὸς τοῦ ἀνθρώπου ἐν τῇ δόξῃ αὐτοῦ καὶ πάντες οἱ ἄγγελοι μετ’ αὐτοῦ, τότε καθίσει ἐπὶ θρόνου δόξης αὐτοῦ·",
+          "text_sha256": "3064feb10c27299678f5d29d2a980c82eccd7d3a5245d888a8883fa9a943e020"
+        },
+        {
+          "reference": "01.25.32",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "καὶ συναχθήσονται ἔμπροσθεν αὐτοῦ πάντα τὰ ἔθνη, καὶ ἀφορίσει αὐτοὺς ἀπ’ ἀλλήλων, ὥσπερ ὁ ποιμὴν ἀφορίζει τὰ πρόβατα ἀπὸ τῶν ἐρίφων,",
+          "text_sha256": "c7665ac62288900cea87f9d4a7ca1b607bca3a252a0c48bb9cbb429050c1520d",
+          "diagnostic_substring": "πάντα τὰ ἔθνη"
+        },
+        {
+          "reference": "01.25.33",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "καὶ στήσει τὰ μὲν πρόβατα ἐκ δεξιῶν αὐτοῦ, τὰ δὲ ἐρίφια ἐξ εὐωνύμων.",
+          "text_sha256": "6d52b3f338a56f8cc8f1b819dd2efdb89c510c2aa0729f12ec4ed86c6aeafc4b"
+        },
+        {
+          "reference": "01.25.34",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "τότε ἐρεῖ ὁ Βασιλεὺς τοῖς ἐκ δεξιῶν αὐτοῦ Δεῦτε οἱ εὐλογημένοι τοῦ Πατρός μου, κληρονομήσατε τὴν ἡτοιμασμένην ὑμῖν βασιλείαν ἀπὸ καταβολῆς κόσμου.",
+          "text_sha256": "a00859fd2fd9e8fcf0f11c0fa5cd24bb6c7ffc4fc860b99a4c9924695ab944d4"
+        },
+        {
+          "reference": "01.25.35",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "ἐπείνασα γὰρ καὶ ἐδώκατέ μοι φαγεῖν, ἐδίψησα καὶ ἐποτίσατέ με, ξένος ἤμην καὶ συνηγάγετέ με,",
+          "text_sha256": "8be91adaa733cc4f69877a5ad488839401290aae7f2940893f44f2993b5c61eb"
+        },
+        {
+          "reference": "01.25.36",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "γυμνὸς καὶ περιεβάλετέ με, ἠσθένησα καὶ ἐπεσκέψασθέ με, ἐν φυλακῇ ἤμην καὶ ἤλθατε πρός με.",
+          "text_sha256": "83d751c8d341af20e0627244609d096354671a40bc425ae76184958780460777"
+        },
+        {
+          "reference": "01.25.37",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "τότε ἀποκριθήσονται αὐτῷ οἱ δίκαιοι λέγοντες Κύριε, πότε σε εἴδομεν πεινῶντα καὶ ἐθρέψαμεν, ἢ διψῶντα καὶ ἐποτίσαμεν;",
+          "text_sha256": "573a1363dc004501dcfa6dcf2f8dace77c97579af80dad54e04b5a8b9b65528c"
+        },
+        {
+          "reference": "01.25.38",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "πότε δέ σε εἴδομεν ξένον καὶ συνηγάγομεν, ἢ γυμνὸν καὶ περιεβάλομεν;",
+          "text_sha256": "517d410099e8ab3664de4dbf09ca97620ae994ce5a5e5268955116dce9e72029"
+        },
+        {
+          "reference": "01.25.39",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "πότε δέ σε εἴδομεν ἀσθενοῦντα ἢ ἐν φυλακῇ καὶ ἤλθομεν πρός σε;",
+          "text_sha256": "bf77950746c57b01e4fe60b6b21ea47e662ab1e6f93b4092ccb7c6bb2a53fd0a"
+        },
+        {
+          "reference": "01.25.40",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "καὶ ἀποκριθεὶς ὁ Βασιλεὺς ἐρεῖ αὐτοῖς Ἀμὴν λέγω ὑμῖν, ἐφ’ ὅσον ἐποιήσατε ἑνὶ τούτων τῶν ἀδελφῶν μου τῶν ἐλαχίστων, ἐμοὶ ἐποιήσατε.",
+          "text_sha256": "db47c401caaab11a7bca5d38e738807d90e99b1d46d556dc67f28510f5574564"
+        },
+        {
+          "reference": "01.25.41",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "τότε ἐρεῖ καὶ τοῖς ἐξ εὐωνύμων Πορεύεσθε ἀπ’ ἐμοῦ κατηραμένοι εἰς τὸ πῦρ τὸ αἰώνιον τὸ ἡτοιμασμένον τῷ διαβόλῳ καὶ τοῖς ἀγγέλοις αὐτοῦ.",
+          "text_sha256": "2aefe790082154232d90ce3952dcd28b4c18c045a6aa9feda57e07a3e4efec8c"
+        },
+        {
+          "reference": "01.25.42",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "ἐπείνασα γὰρ καὶ οὐκ ἐδώκατέ μοι φαγεῖν, ἐδίψησα καὶ οὐκ ἐποτίσατέ με,",
+          "text_sha256": "b294b89774ecb909ed52f85ec5a03a49e1c8a137c47d2d1a7725a1f385158050"
+        },
+        {
+          "reference": "01.25.43",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "ξένος ἤμην καὶ οὐ συνηγάγετέ με, γυμνὸς καὶ οὐ περιεβάλετέ με, ἀσθενὴς καὶ ἐν φυλακῇ καὶ οὐκ ἐπεσκέψασθέ με.",
+          "text_sha256": "b1977418281f14f67e328ea8e298ea3c3d6768196b218ea0dfd91e2ef341eb07"
+        },
+        {
+          "reference": "01.25.44",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "τότε ἀποκριθήσονται καὶ αὐτοὶ λέγοντες Κύριε, πότε σε εἴδομεν πεινῶντα ἢ διψῶντα ἢ ξένον ἢ γυμνὸν ἢ ἀσθενῆ ἢ ἐν φυλακῇ καὶ οὐ διηκονήσαμέν σοι;",
+          "text_sha256": "c41dcad494edd63caf99f41b909fe09585c7f70d7568545fda1f33f916bb564e"
+        },
+        {
+          "reference": "01.25.45",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "τότε ἀποκριθήσεται αὐτοῖς λέγων Ἀμὴν λέγω ὑμῖν, ἐφ’ ὅσον οὐκ ἐποιήσατε ἑνὶ τούτων τῶν ἐλαχίστων, οὐδὲ ἐμοὶ ἐποιήσατε.",
+          "text_sha256": "5915387cff7a49ab94b87a38edc672215c4dc21db29124a60be3c86be22128e9"
+        },
+        {
+          "reference": "01.25.46",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "καὶ ἀπελεύσονται οὗτοι εἰς κόλασιν αἰώνιον, οἱ δὲ δίκαιοι εἰς ζωὴν αἰώνιον.",
+          "text_sha256": "d8c66bcb0fbc4b450b9d319100a3c6f2e8ce0fef6169ec819f89151856bf2935",
+          "diagnostic_substring": "κόλασιν αἰώνιον"
+        },
+        {
+          "reference": "21.04.03",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "ἀρκετὸς γὰρ ὁ παρεληλυθὼς χρόνος τὸ βούλημα τῶν ἐθνῶν κατειργάσθαι, πεπορευμένους ἐν ἀσελγείαις, ἐπιθυμίαις, οἰνοφλυγίαις, κώμοις, πότοις, καὶ ἀθεμίτοις εἰδωλολατρείαις.",
+          "text_sha256": "df0f0f63e2a9367cb16767cab6858bd71a103f03f59c8bca2fac8c38b23eb9cb"
+        },
+        {
+          "reference": "21.04.04",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "ἐν ᾧ ξενίζονται μὴ συντρεχόντων ὑμῶν εἰς τὴν αὐτὴν τῆς ἀσωτίας ἀνάχυσιν, βλασφημοῦντες·",
+          "text_sha256": "c50ef01b4af2776ea9ca6f4664b1f89acaca7ab33028fe6ed7fb804a92f24ff9"
+        },
+        {
+          "reference": "21.04.05",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "οἳ ἀποδώσουσιν λόγον τῷ ἑτοίμως ἔχοντι κρῖναι ζῶντας καὶ νεκρούς.",
+          "text_sha256": "c1019163eb14ea20534bf60517e9cbcfa002b93df07dee61dbdb58a44721a89c",
+          "diagnostic_substring": "κρῖναι ζῶντας καὶ νεκρούς"
+        },
+        {
+          "reference": "21.04.06",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "εἰς τοῦτο γὰρ καὶ νεκροῖς εὐηγγελίσθη, ἵνα κριθῶσι μὲν κατὰ ἀνθρώπους σαρκί, ζῶσι δὲ κατὰ Θεὸν πνεύματι.",
+          "text_sha256": "c03fe70aa9f153a325d47be92f0e740e58479dab44eadfd8fa20b3e61178e534",
+          "diagnostic_substring": "νεκροῖς εὐηγγελίσθη"
+        },
+        {
+          "reference": "27.20.04",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "Καὶ εἶδον θρόνους, καὶ ἐκάθισαν ἐπ’ αὐτούς, καὶ κρίμα ἐδόθη αὐτοῖς, καὶ τὰς ψυχὰς τῶν πεπελεκισμένων διὰ τὴν μαρτυρίαν Ἰησοῦ καὶ διὰ τὸν λόγον τοῦ Θεοῦ, καὶ οἵτινες οὐ προσεκύνησαν τὸ θηρίον οὐδὲ τὴν εἰκόνα αὐτοῦ καὶ οὐκ ἔλαβον τὸ χάραγμα ἐπὶ τὸ μέτωπον καὶ ἐπὶ τὴν χεῖρα αὐτῶν· καὶ ἔζησαν καὶ ἐβασίλευσαν μετὰ τοῦ Χριστοῦ χίλια ἔτη.",
+          "text_sha256": "7a6199accddf4f3aa98db2ffab9274082977fe3e9f28387dbdf75bba0fa74470"
+        },
+        {
+          "reference": "27.20.05",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "οἱ λοιποὶ τῶν νεκρῶν οὐκ ἔζησαν ἄχρι τελεσθῇ τὰ χίλια ἔτη. αὕτη ἡ ἀνάστασις ἡ πρώτη.",
+          "text_sha256": "639569249db361d6dc8aa51053a27630f60ff0e44189d450ac4382a02c32397d",
+          "diagnostic_substring": "οἱ λοιποὶ τῶν νεκρῶν"
+        },
+        {
+          "reference": "27.20.06",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "μακάριος καὶ ἅγιος ὁ ἔχων μέρος ἐν τῇ ἀναστάσει τῇ πρώτῃ· ἐπὶ τούτων ὁ δεύτερος θάνατος οὐκ ἔχει ἐξουσίαν, ἀλλ’ ἔσονται ἱερεῖς τοῦ Θεοῦ καὶ τοῦ Χριστοῦ, καὶ βασιλεύσουσιν μετ’ αὐτοῦ τὰ χίλια ἔτη.",
+          "text_sha256": "bc8cdabe105fb2e07f2e3e119c04d2339bbe981f5d1f6d13b4f8f1a1487db794",
+          "diagnostic_substring": "ὁ δεύτερος θάνατος οὐκ ἔχει ἐξουσίαν"
+        },
+        {
+          "reference": "27.20.07",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "Καὶ ὅταν τελεσθῇ τὰ χίλια ἔτη, λυθήσεται ὁ Σατανᾶς ἐκ τῆς φυλακῆς αὐτοῦ,",
+          "text_sha256": "06ced7db350fa7b45cf6ef264c4ec590bdfb84ae74edd88c86b917721b3b0da9"
+        },
+        {
+          "reference": "27.20.08",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "καὶ ἐξελεύσεται πλανῆσαι τὰ ἔθνη τὰ ἐν ταῖς τέσσαρσιν γωνίαις τῆς γῆς, τὸν Γὼγ καὶ Μαγώγ, συναγαγεῖν αὐτοὺς εἰς τὸν πόλεμον, ὧν ὁ ἀριθμὸς αὐτῶν ὡς ἡ ἄμμος τῆς θαλάσσης.",
+          "text_sha256": "07ee4c68acf19edcda4cc1e72139b316aece7f228aed0d88780b499cded9393a"
+        },
+        {
+          "reference": "27.20.09",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "καὶ ἀνέβησαν ἐπὶ τὸ πλάτος τῆς γῆς, καὶ ἐκύκλευσαν τὴν παρεμβολὴν τῶν ἁγίων καὶ τὴν πόλιν τὴν ἠγαπημένην· καὶ κατέβη πῦρ ἐκ τοῦ οὐρανοῦ καὶ κατέφαγεν αὐτούς·",
+          "text_sha256": "b35ef45c91d5810cb2ba9ee33e04f91e62f2b99a5530f1b97f274b661593bfd5"
+        },
+        {
+          "reference": "27.20.10",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "καὶ ὁ διάβολος ὁ πλανῶν αὐτοὺς ἐβλήθη εἰς τὴν λίμνην τοῦ πυρὸς καὶ θείου, ὅπου καὶ τὸ θηρίον καὶ ὁ ψευδοπροφήτης, καὶ βασανισθήσονται ἡμέρας καὶ νυκτὸς εἰς τοὺς αἰῶνας τῶν αἰώνων.",
+          "text_sha256": "a1043f830c787345c6afa32280570699259514d7429b908c7af544a28523f212"
+        },
+        {
+          "reference": "27.20.11",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "Καὶ εἶδον θρόνον μέγαν λευκὸν καὶ τὸν καθήμενον ἐπ’ αὐτόν οὗ ἀπὸ τοῦ προσώπου ἔφυγεν ἡ γῆ καὶ ὁ οὐρανός, καὶ τόπος οὐχ εὑρέθη αὐτοῖς.",
+          "text_sha256": "efa76f48a35610c884ad71f37a9c56c35bc04f8466f039dbc11094212c82b845"
+        },
+        {
+          "reference": "27.20.12",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "καὶ εἶδον τοὺς νεκρούς, τοὺς μεγάλους καὶ τοὺς μικρούς, ἑστῶτας ἐνώπιον τοῦ θρόνου, καὶ βιβλία ἠνοίχθησαν· καὶ ἄλλο βιβλίον ἠνοίχθη, ὅ ἐστιν τῆς ζωῆς· καὶ ἐκρίθησαν οἱ νεκροὶ ἐκ τῶν γεγραμμένων ἐν τοῖς βιβλίοις κατὰ τὰ ἔργα αὐτῶν.",
+          "text_sha256": "509ccd5dab29a4dec12ef4420c345b7805e56eac557d22649116f1f2d878952b",
+          "diagnostic_substring": "κατὰ τὰ ἔργα αὐτῶν"
+        },
+        {
+          "reference": "27.20.13",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "καὶ ἔδωκεν ἡ θάλασσα τοὺς νεκροὺς τοὺς ἐν αὐτῇ, καὶ ὁ θάνατος καὶ ὁ Ἅιδης ἔδωκαν τοὺς νεκροὺς τοὺς ἐν αὐτοῖς, καὶ ἐκρίθησαν ἕκαστος κατὰ τὰ ἔργα αὐτῶν.",
+          "text_sha256": "2093ed1611fb468e176cf26c438e326bf99fe7341955c085e81aeb2427fdec5a",
+          "diagnostic_substring": "ἔδωκεν ἡ θάλασσα τοὺς νεκρούς"
+        },
+        {
+          "reference": "27.20.14",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "καὶ ὁ θάνατος καὶ ὁ Ἅιδης ἐβλήθησαν εἰς τὴν λίμνην τοῦ πυρός. οὗτος ὁ θάνατος ὁ δεύτερός ἐστιν, ἡ λίμνη τοῦ πυρός.",
+          "text_sha256": "77280e4b6d2956e71c4b9b0ed9a3bc114981fa45f6f6bdfa31187974fa8a66cb"
+        },
+        {
+          "reference": "27.20.15",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "καὶ εἴ τις οὐχ εὑρέθη ἐν τῇ βίβλῳ τῆς ζωῆς γεγραμμένος, ἐβλήθη εἰς τὴν λίμνην τοῦ πυρός.",
+          "text_sha256": "85b743c3fa1e2b2ea23c4a2620106b66b1f07aeedc326b3c6df34552e8e44497",
+          "diagnostic_substring": "τῇ βίβλῳ τῆς ζωῆς"
+        },
+        {
+          "reference": "05.17.30",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "τοὺς μὲν οὖν χρόνους τῆς ἀγνοίας ὑπεριδὼν ὁ Θεὸς τὰ νῦν ἀπαγγέλλει τοῖς ἀνθρώποις πάντας πανταχοῦ μετανοεῖν,",
+          "text_sha256": "133558a68a2292d780642c38c4d43397024fc42f608eb67995811f1165d9adda",
+          "diagnostic_substring": "πάντας πανταχοῦ μετανοεῖν"
+        },
+        {
+          "reference": "05.17.31",
+          "source_path": "sources/accountability/greek-selected.txt",
+          "source_sha256": "92c221c15bc95dce8ac765d4082a626e2cc3c29e367ca2489e17fd5a746c2360",
+          "edition": "Nestle 1904 verse projection",
+          "text": "καθότι ἔστησεν ἡμέραν ἐν ᾗ μέλλει κρίνειν τὴν οἰκουμένην ἐν δικαιοσύνῃ, ἐν ἀνδρὶ ᾧ ὥρισεν, πίστιν παρασχὼν πᾶσιν ἀναστήσας αὐτὸν ἐκ νεκρῶν.",
+          "text_sha256": "02ab2f104cbbde7a4b5d90391c72473cc8e23da753a889733c6ee5d861b89523",
+          "diagnostic_substring": "κρίνειν τὴν οἰκουμένην"
+        }
+      ],
+      "status": "BOUNDED_OPEN"
+    }
+  ],
+  "conditional_models": {
+    "scope": {
+      "anchor": "Dead person stipulated, no explicit revelation; John tomb-domain inclusion entails raising. No source identifies this constructed person.",
+      "bridge_sets": 8,
+      "trial_states": 8,
+      "evaluations": 64,
+      "inconsistent_sets": 1,
+      "rows": [
+        {
+          "bridges": {
+            "all_dead_in_tomb_domain": false,
+            "raising_requires_accountability": false,
+            "accountability_requires_explicit_revelation": false
+          },
+          "viable_states": [
+            {
+              "in_tomb_domain": false,
+              "raised": false,
+              "accountable": false
+            },
+            {
+              "in_tomb_domain": false,
+              "raised": false,
+              "accountable": true
+            },
+            {
+              "in_tomb_domain": false,
+              "raised": true,
+              "accountable": false
+            },
+            {
+              "in_tomb_domain": false,
+              "raised": true,
+              "accountable": true
+            },
+            {
+              "in_tomb_domain": true,
+              "raised": true,
+              "accountable": false
+            },
+            {
+              "in_tomb_domain": true,
+              "raised": true,
+              "accountable": true
+            }
+          ],
+          "conflict": false
+        },
+        {
+          "bridges": {
+            "all_dead_in_tomb_domain": false,
+            "raising_requires_accountability": false,
+            "accountability_requires_explicit_revelation": true
+          },
+          "viable_states": [
+            {
+              "in_tomb_domain": false,
+              "raised": false,
+              "accountable": false
+            },
+            {
+              "in_tomb_domain": false,
+              "raised": true,
+              "accountable": false
+            },
+            {
+              "in_tomb_domain": true,
+              "raised": true,
+              "accountable": false
+            }
+          ],
+          "conflict": false
+        },
+        {
+          "bridges": {
+            "all_dead_in_tomb_domain": false,
+            "raising_requires_accountability": true,
+            "accountability_requires_explicit_revelation": false
+          },
+          "viable_states": [
+            {
+              "in_tomb_domain": false,
+              "raised": false,
+              "accountable": false
+            },
+            {
+              "in_tomb_domain": false,
+              "raised": false,
+              "accountable": true
+            },
+            {
+              "in_tomb_domain": false,
+              "raised": true,
+              "accountable": true
+            },
+            {
+              "in_tomb_domain": true,
+              "raised": true,
+              "accountable": true
+            }
+          ],
+          "conflict": false
+        },
+        {
+          "bridges": {
+            "all_dead_in_tomb_domain": false,
+            "raising_requires_accountability": true,
+            "accountability_requires_explicit_revelation": true
+          },
+          "viable_states": [
+            {
+              "in_tomb_domain": false,
+              "raised": false,
+              "accountable": false
+            }
+          ],
+          "conflict": false
+        },
+        {
+          "bridges": {
+            "all_dead_in_tomb_domain": true,
+            "raising_requires_accountability": false,
+            "accountability_requires_explicit_revelation": false
+          },
+          "viable_states": [
+            {
+              "in_tomb_domain": true,
+              "raised": true,
+              "accountable": false
+            },
+            {
+              "in_tomb_domain": true,
+              "raised": true,
+              "accountable": true
+            }
+          ],
+          "conflict": false
+        },
+        {
+          "bridges": {
+            "all_dead_in_tomb_domain": true,
+            "raising_requires_accountability": false,
+            "accountability_requires_explicit_revelation": true
+          },
+          "viable_states": [
+            {
+              "in_tomb_domain": true,
+              "raised": true,
+              "accountable": false
+            }
+          ],
+          "conflict": false
+        },
+        {
+          "bridges": {
+            "all_dead_in_tomb_domain": true,
+            "raising_requires_accountability": true,
+            "accountability_requires_explicit_revelation": false
+          },
+          "viable_states": [
+            {
+              "in_tomb_domain": true,
+              "raised": true,
+              "accountable": true
+            }
+          ],
+          "conflict": false
+        },
+        {
+          "bridges": {
+            "all_dead_in_tomb_domain": true,
+            "raising_requires_accountability": true,
+            "accountability_requires_explicit_revelation": true
+          },
+          "viable_states": [],
+          "conflict": true
+        }
+      ]
+    },
+    "time": {
+      "anchor": "Same recipient and same raising/grant referents, ranks are ordinal only; grant constitutes receipt of incorruption.",
+      "constraint_sets": 8,
+      "rank_assignments": 27,
+      "evaluations": 216,
+      "inconsistent_sets": 1,
+      "rows": [
+        {
+          "constraints": {
+            "raising_before_verdict": false,
+            "verdict_before_grant": false,
+            "grant_no_later_than_same_raising": false
+          },
+          "viable": 27,
+          "example": [
+            0,
+            0,
+            0
+          ],
+          "conflict": false
+        },
+        {
+          "constraints": {
+            "raising_before_verdict": false,
+            "verdict_before_grant": false,
+            "grant_no_later_than_same_raising": true
+          },
+          "viable": 18,
+          "example": [
+            0,
+            0,
+            0
+          ],
+          "conflict": false
+        },
+        {
+          "constraints": {
+            "raising_before_verdict": false,
+            "verdict_before_grant": true,
+            "grant_no_later_than_same_raising": false
+          },
+          "viable": 9,
+          "example": [
+            0,
+            0,
+            1
+          ],
+          "conflict": false
+        },
+        {
+          "constraints": {
+            "raising_before_verdict": false,
+            "verdict_before_grant": true,
+            "grant_no_later_than_same_raising": true
+          },
+          "viable": 4,
+          "example": [
+            1,
+            0,
+            1
+          ],
+          "conflict": false
+        },
+        {
+          "constraints": {
+            "raising_before_verdict": true,
+            "verdict_before_grant": false,
+            "grant_no_later_than_same_raising": false
+          },
+          "viable": 9,
+          "example": [
+            0,
+            1,
+            0
+          ],
+          "conflict": false
+        },
+        {
+          "constraints": {
+            "raising_before_verdict": true,
+            "verdict_before_grant": false,
+            "grant_no_later_than_same_raising": true
+          },
+          "viable": 4,
+          "example": [
+            0,
+            1,
+            0
+          ],
+          "conflict": false
+        },
+        {
+          "constraints": {
+            "raising_before_verdict": true,
+            "verdict_before_grant": true,
+            "grant_no_later_than_same_raising": false
+          },
+          "viable": 1,
+          "example": [
+            0,
+            1,
+            2
+          ],
+          "conflict": false
+        },
+        {
+          "constraints": {
+            "raising_before_verdict": true,
+            "verdict_before_grant": true,
+            "grant_no_later_than_same_raising": true
+          },
+          "viable": 0,
+          "example": null,
+          "conflict": true
+        }
+      ],
+      "phased_countermodel": {
+        "emergence": 0,
+        "verdict": 1,
+        "grant": 2,
+        "completed_raising": 2
+      }
+    },
+    "hearing": {
+      "anchor": "Only for subject common to believer and tribunal populations. Apparent conflict disappears under adverse-verdict interpretation, not proof of common scope or unique lexical reading.",
+      "states": [
+        {
+          "appears": false,
+          "adverse": false,
+          "tribunal": false,
+          "no_adverse": true,
+          "no_appearance": true
+        },
+        {
+          "appears": false,
+          "adverse": true,
+          "tribunal": false,
+          "no_adverse": false,
+          "no_appearance": true
+        },
+        {
+          "appears": true,
+          "adverse": false,
+          "tribunal": true,
+          "no_adverse": true,
+          "no_appearance": false
+        },
+        {
+          "appears": true,
+          "adverse": true,
+          "tribunal": true,
+          "no_adverse": false,
+          "no_appearance": false
+        }
+      ]
+    },
+    "knowledge_control": {
+      "anchor": "Luke 12 servant cases. Ranks 0/1/2 schematic, not stripes counts or eschatological fate.",
+      "cases": [
+        {
+          "knows": false,
+          "wrong": false,
+          "penalty_rank": 0
+        },
+        {
+          "knows": false,
+          "wrong": true,
+          "penalty_rank": 1
+        },
+        {
+          "knows": true,
+          "wrong": false,
+          "penalty_rank": 0
+        },
+        {
+          "knows": true,
+          "wrong": true,
+          "penalty_rank": 2
+        }
+      ]
+    }
+  },
+  "translation_release": "BLOCKED"
+}

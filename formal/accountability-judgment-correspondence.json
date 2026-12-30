@@ -1,0 +1,95 @@
+{
+  "scope": "Conditional proof identity by named obligation, not source-premise approval or global equivalence.",
+  "pairs": [
+    {
+      "lean": "ScriptureLean.AccountabilityJudgment.scope_bridge_count",
+      "isabelle": "Accountability_Judgment.scope_bridge_count",
+      "source_case": "john_summons_domains"
+    },
+    {
+      "lean": "ScriptureLean.AccountabilityJudgment.scope_trial_count",
+      "isabelle": "Accountability_Judgment.scope_trial_count",
+      "source_case": "john_summons_domains"
+    },
+    {
+      "lean": "ScriptureLean.AccountabilityJudgment.exact_scope_conflict",
+      "isabelle": "Accountability_Judgment.exact_scope_conflict",
+      "source_case": "john_summons_domains"
+    },
+    {
+      "lean": "ScriptureLean.AccountabilityJudgment.narrow_domain_countermodel",
+      "isabelle": "Accountability_Judgment.narrow_domain_countermodel",
+      "source_case": "john_summons_domains"
+    },
+    {
+      "lean": "ScriptureLean.AccountabilityJudgment.raising_without_accountability_countermodel",
+      "isabelle": "Accountability_Judgment.raising_without_accountability_countermodel",
+      "source_case": "john_summons_domains"
+    },
+    {
+      "lean": "ScriptureLean.AccountabilityJudgment.broader_accountability_countermodel",
+      "isabelle": "Accountability_Judgment.broader_accountability_countermodel",
+      "source_case": "john_summons_domains"
+    },
+    {
+      "lean": "ScriptureLean.AccountabilityJudgment.scope_incompatibility",
+      "isabelle": "Accountability_Judgment.scope_incompatibility",
+      "source_case": "john_summons_domains"
+    },
+    {
+      "lean": "ScriptureLean.AccountabilityJudgment.ignorance_not_no_penalty",
+      "isabelle": "Accountability_Judgment.ignorance_not_no_penalty",
+      "source_case": "knowledge_and_stewardship"
+    },
+    {
+      "lean": "ScriptureLean.AccountabilityJudgment.knowledge_aggravates_penalty",
+      "isabelle": "Accountability_Judgment.knowledge_aggravates_penalty",
+      "source_case": "knowledge_and_stewardship"
+    },
+    {
+      "lean": "ScriptureLean.AccountabilityJudgment.knowledge_not_sufficient_for_penalty",
+      "isabelle": "Accountability_Judgment.knowledge_not_sufficient_for_penalty",
+      "source_case": "knowledge_and_stewardship"
+    },
+    {
+      "lean": "ScriptureLean.AccountabilityJudgment.adverse_reading_compatible",
+      "isabelle": "Accountability_Judgment.adverse_reading_compatible",
+      "source_case": "krisis_and_tribunal"
+    },
+    {
+      "lean": "ScriptureLean.AccountabilityJudgment.no_appearance_reading_conflict",
+      "isabelle": "Accountability_Judgment.no_appearance_reading_conflict",
+      "source_case": "krisis_and_tribunal"
+    },
+    {
+      "lean": "ScriptureLean.AccountabilityJudgment.strict_staging_conflicts_same_event",
+      "isabelle": "Accountability_Judgment.strict_staging_conflicts_same_event",
+      "source_case": "time_and_event_granularity"
+    },
+    {
+      "lean": "ScriptureLean.AccountabilityJudgment.simultaneous_verdict_grant_possible",
+      "isabelle": "Accountability_Judgment.simultaneous_verdict_grant_possible",
+      "source_case": "time_and_event_granularity"
+    },
+    {
+      "lean": "ScriptureLean.AccountabilityJudgment.prior_verdict_possible",
+      "isabelle": "Accountability_Judgment.prior_verdict_possible",
+      "source_case": "time_and_event_granularity"
+    },
+    {
+      "lean": "ScriptureLean.AccountabilityJudgment.phased_event_possible",
+      "isabelle": "Accountability_Judgment.phased_event_possible",
+      "source_case": "time_and_event_granularity"
+    },
+    {
+      "lean": "ScriptureLean.AccountabilityJudgment.plurality_compatible_with_all",
+      "isabelle": "Accountability_Judgment.plurality_compatible_with_all",
+      "source_case": "john_summons_domains"
+    },
+    {
+      "lean": "ScriptureLean.AccountabilityJudgment.plurality_compatible_with_subset",
+      "isabelle": "Accountability_Judgment.plurality_compatible_with_subset",
+      "source_case": "john_summons_domains"
+    }
+  ]
+}
