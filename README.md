@@ -208,3 +208,11 @@ forms; 1,737 selected edition-specific rows, 1,173 diagnostic references, 23 foc
 Genesis decisions, two reversible changes. Separate contextual reception data,
 source comparisons, interpretive hypotheses and formal implications. All 1,533
 verses remain release-blocked. See formal correspondence for actual kernel status.
+
+### Checkpoint 038 — divine sonship, perfection and inheritance
+
+- [Reconciliation review and targeted Greek renderings](docs/DIVINE_SONSHIP_PERFECTION_INHERITANCE.md).
+- [Integrated Genesis candidate](translation/genesis-divine-sonship-candidate.md): 27 focused references annotated, unchanged English wording; 18 context-preferred, 9 bounded-open in this pass. All 1,533 verses remain release-blocked. The previous candidate hashes are retained.
+- [Ledger](evidence/divine-sonship.json) and [selected Nestle 1904 source register](sources/divine-sonship/registry.json): 7,943 source rows scanned, 1,186 retained, 357 exact overlaps checked against checkpoint 037; 670 distinct diagnostic verse/edition witnesses. No independent manuscript claim.
+- [Lean/Isabelle correspondence](formal/divine-sonship-correspondence.json): 17 matched conditional discriminators passed focused checks in both kernels, not a cumulative project rebuild. No promoted theological axioms.
+- Reproduce: `python tools/divine_sonship.py`; run `python -m unittest discover -s tests -v`.

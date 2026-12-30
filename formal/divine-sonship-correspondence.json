@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "scope": "Conditional discriminators only, explicit premise bridge or countermodel. Paired declarations manually matched; not independent exegetical proof or full-project build.",
+  "lean": {
+    "path": "formal/DivineSonship.lean",
+    "sha256": "59901975f8b4623633110d5e8fef5b9901b61ee07e9761405a8d94f20860fb23",
+    "kernel": "Lean 4.36.0; -E hasSorry; focused PASS"
+  },
+  "isabelle": {
+    "path": "formal/Divine_Sonship.thy",
+    "sha256": "3fd1e681784c08fa74cc4b73060494a54f80a57855fc54f844c59c8cf5965b2d",
+    "kernel": "Isabelle2026; quick_and_dirty=false; one thread; focused PASS"
+  },
+  "obligations": [
+    {
+      "lean": "abiding_same_scope_excludes_sin",
+      "isabelle": "abiding_same_scope_excludes_sin",
+      "status": "FOCUSED_BOTH_PASS"
+    },
+    {
+      "lean": "blanket_birth_conflict",
+      "isabelle": "blanket_birth_conflict",
+      "status": "FOCUSED_BOTH_PASS"
+    },
+    {
+      "lean": "conditional_abiding_distinct_from_status",
+      "isabelle": "conditional_abiding_distinct_from_status",
+      "status": "FOCUSED_BOTH_PASS"
+    },
+    {
+      "lean": "unconditional_birth_blocks_same_scope_sin",
+      "isabelle": "unconditional_birth_blocks_same_scope_sin",
+      "status": "FOCUSED_BOTH_PASS"
+    },
+    {
+      "lean": "sinlessness_and_temptation_compatible",
+      "isabelle": "sinlessness_and_temptation_compatible",
+      "status": "FOCUSED_BOTH_PASS"
+    },
+    {
+      "lean": "later_completion_without_prior_sin",
+      "isabelle": "later_completion_without_prior_sin",
+      "status": "FOCUSED_BOTH_PASS"
+    },
+    {
+      "lean": "sinlessness_conflicts_with_prior_sin",
+      "isabelle": "sinlessness_conflicts_with_prior_sin",
+      "status": "FOCUSED_BOTH_PASS"
+    },
+    {
+      "lean": "present_adoption_before_redemption",
+      "isabelle": "present_adoption_before_redemption",
+      "status": "FOCUSED_BOTH_PASS"
+    },
+    {
+      "lean": "forced_same_stage_conflict",
+      "isabelle": "forced_same_stage_conflict",
+      "status": "FOCUSED_BOTH_PASS"
+    },
+    {
+      "lean": "unique_source_received_life_compatible",
+      "isabelle": "unique_source_received_life_compatible",
+      "status": "FOCUSED_BOTH_PASS"
+    },
+    {
+      "lean": "same_mode_absolute_exclusion_conflict",
+      "isabelle": "same_mode_absolute_exclusion_conflict",
+      "status": "FOCUSED_BOTH_PASS"
+    },
+    {
+      "lean": "participation_without_identity",
+      "isabelle": "participation_without_identity",
+      "status": "FOCUSED_BOTH_PASS"
+    },
+    {
+      "lean": "identical_subject_differing_property_conflict",
+      "isabelle": "identical_subject_differing_property_conflict",
+      "status": "FOCUSED_BOTH_PASS"
+    },
+    {
+      "lean": "promise_heir_without_physical_descent",
+      "isabelle": "promise_heir_without_physical_descent",
+      "status": "FOCUSED_BOTH_PASS"
+    },
+    {
+      "lean": "physical_descent_required_conflict",
+      "isabelle": "physical_descent_required_conflict",
+      "status": "FOCUSED_BOTH_PASS"
+    },
+    {
+      "lean": "credit_before_rite_with_later_obedience",
+      "isabelle": "credit_before_rite_with_later_obedience",
+      "status": "FOCUSED_BOTH_PASS"
+    },
+    {
+      "lean": "required_prior_rite_conflicts_with_credit",
+      "isabelle": "required_prior_rite_conflicts_with_credit",
+      "status": "FOCUSED_BOTH_PASS"
+    }
+  ],
+  "verification": {
+    "exact_subject_hashes_verified": true,
+    "matched_obligations": 17,
+    "cumulative_rebuild": "NOT_RUN",
+    "lean_warnings": "Two intentional unused dimensions (tempted and completed) in completionAllowed; independence from the explicit innocence/prior-sin constraint. The Boolean relation only demonstrates absence of that conflict, not actual possibility under all biblical premises."
+  }
+}
