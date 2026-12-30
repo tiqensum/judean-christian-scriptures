@@ -256,3 +256,7 @@ verses remain release-blocked. See formal correspondence for actual kernel statu
 ### Checkpoints 041–044 — focused replay completed
 
 [Dual-kernel replay and source hash receipt](formal/checkpoint-041-044-kernel-replay.md). All 49 paired obligations passed Lean 4.36.0 and Isabelle2026 (quick_and_dirty=false). Three Isabelle theories repaired for keyword/parser and closed record type scope matching Lean; no translation changes. Full cumulative rebuild and human review remain outstanding; translation release remains BLOCKED.
+
+### Checkpoint 045 — Genesis 18–19
+
+Provisional visitation, righteousness, justice and judgment overlay: 71 reviewed, three changes, 13 bounded open decisions, 16 paired focused obligations (Lean 4.36.0 and Isabelle2026 pass), 183 Python regressions pass. Cumulative kernel integration is a separate gate. All 1,533 Genesis candidates remain blocked from release. See [semantic review](docs/VISITATION_RIGHTEOUSNESS_JUSTICE_JUDGMENT.md), [correspondence](formal/visitation-justice-judgment-correspondence.json), [ledger](evidence/visitation-justice-judgment.json), and [candidate](translation/genesis-visitation-justice-judgment-candidate.md).

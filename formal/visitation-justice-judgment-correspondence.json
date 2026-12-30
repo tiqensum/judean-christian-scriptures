@@ -1,0 +1,101 @@
+{
+  "lean": {
+    "path": "formal/VisitationJusticeJudgment.lean",
+    "sha256": "a81bdfb229c9da3b50535d0f9a658f001f9a81b59245d8e9aa2ee540197ccdf5",
+    "status": "FOCUSED_PASS",
+    "kernel": "Lean 4.36.0 -E hasSorry"
+  },
+  "isabelle": {
+    "path": "formal/Visitation_Justice_Judgment.thy",
+    "sha256": "88773a33736004c6318b88424311f88af993707cb972bc9849fdbfd57a435749",
+    "status": "FOCUSED_PASS",
+    "kernel": "Isabelle2026 quick_and_dirty=false"
+  },
+  "obligations": [
+    {
+      "lean": "commissioned_execution_distinct_attribution",
+      "isabelle": "commissioned_execution_distinct_attribution",
+      "status": "FOCUSED_BOTH_PASS"
+    },
+    {
+      "lean": "appearance_role_not_nature",
+      "isabelle": "appearance_role_not_nature",
+      "status": "FOCUSED_BOTH_PASS"
+    },
+    {
+      "lean": "repeated_designation_underdetermined",
+      "isabelle": "repeated_designation_underdetermined",
+      "status": "FOCUSED_BOTH_PASS"
+    },
+    {
+      "lean": "election_purpose_not_performance",
+      "isabelle": "election_purpose_not_performance",
+      "status": "FOCUSED_BOTH_PASS"
+    },
+    {
+      "lean": "known_and_accountable_compatible",
+      "isabelle": "known_and_accountable_compatible",
+      "status": "FOCUSED_BOTH_PASS"
+    },
+    {
+      "lean": "outcry_not_confirmation",
+      "isabelle": "outcry_not_confirmation",
+      "status": "FOCUSED_BOTH_PASS"
+    },
+    {
+      "lean": "ten_pledge_excludes_destruction_if_found",
+      "isabelle": "ten_pledge_excludes_destruction_if_found",
+      "status": "FOCUSED_BOTH_PASS"
+    },
+    {
+      "lean": "ten_pledge_not_converse",
+      "isabelle": "ten_pledge_not_converse",
+      "status": "FOCUSED_BOTH_PASS"
+    },
+    {
+      "lean": "city_judgment_personal_rescue_compatible",
+      "isabelle": "city_judgment_personal_rescue_compatible",
+      "status": "FOCUSED_BOTH_PASS"
+    },
+    {
+      "lean": "compassion_despite_hesitation",
+      "isabelle": "compassion_despite_hesitation",
+      "status": "FOCUSED_BOTH_PASS"
+    },
+    {
+      "lean": "local_delay_not_intrinsic_incapacity",
+      "isabelle": "local_delay_not_intrinsic_incapacity",
+      "status": "FOCUSED_BOTH_PASS"
+    },
+    {
+      "lean": "righteous_label_not_blanket_approval",
+      "isabelle": "righteous_label_not_blanket_approval",
+      "status": "FOCUSED_BOTH_PASS"
+    },
+    {
+      "lean": "multiple_wrongdoing_dimensions_compatible",
+      "isabelle": "multiple_wrongdoing_dimensions_compatible",
+      "status": "FOCUSED_BOTH_PASS"
+    },
+    {
+      "lean": "reported_assertion_not_confirmed",
+      "isabelle": "reported_assertion_not_confirmed",
+      "status": "FOCUSED_BOTH_PASS"
+    },
+    {
+      "lean": "ancestry_not_inherited_verdict",
+      "isabelle": "ancestry_not_inherited_verdict",
+      "status": "FOCUSED_BOTH_PASS"
+    },
+    {
+      "lean": "question_and_fulfillment_compatible",
+      "isabelle": "question_and_fulfillment_compatible",
+      "status": "FOCUSED_BOTH_PASS"
+    }
+  ],
+  "scope": "Finite logical discriminators; not theological validation.",
+  "cumulative_status": "PENDING",
+  "regression_tests": 183,
+  "regression_status": "PASS",
+  "release": "BLOCKED"
+}
