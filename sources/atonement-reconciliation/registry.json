@@ -1,0 +1,3895 @@
+{
+  "schema_version": 1,
+  "hebrew": {
+    "repository": "openscriptures/morphhb",
+    "revision": "db6c5c9b46b8f39346f10915ddb1a70dcd429901",
+    "license": "WLC public domain; OSHB morphology CC BY 4.0",
+    "selection": [
+      {
+        "reference": "Hos.6.6",
+        "parent_archive_path": "AtonementStructure/Atonement-OSHB.xml",
+        "parent_sha256": "a133609289d89dc15b9e7f634242ebbffa73f15bc6fd157133c55c2bd2b64748",
+        "original_source_locator": {
+          "ref": "Hos.6.6",
+          "path": "wlc/Hos.xml",
+          "start": 1410,
+          "end": 1418,
+          "blob_sha": "4e737ff7ae7bdf9f21a9c85eaa6e023005ed51cd"
+        },
+        "token_ids": [
+          "28Eyi",
+          "28kz6",
+          "28PZP",
+          "28tkv",
+          "28YJk",
+          "28zp3",
+          "28GVz",
+          "28MRd"
+        ]
+      },
+      {
+        "reference": "Isa.1.11",
+        "parent_archive_path": "AtonementStructure/Atonement-OSHB.xml",
+        "parent_sha256": "a133609289d89dc15b9e7f634242ebbffa73f15bc6fd157133c55c2bd2b64748",
+        "original_source_locator": {
+          "ref": "Isa.1.11",
+          "path": "wlc/Isa.xml",
+          "start": 463,
+          "end": 479,
+          "blob_sha": "b64ca328892a998d0540b5a6bf89ac6a19b574b0"
+        },
+        "token_ids": [
+          "23Gq9",
+          "233y8",
+          "23TXw",
+          "23Y4K",
+          "23C32",
+          "23aMT",
+          "23Cof",
+          "23YWU",
+          "23rAQ",
+          "23fLi",
+          "23Ptj",
+          "23AJj",
+          "239Hv",
+          "23j1i",
+          "23J9J",
+          "23U4n",
+          "232Kt"
+        ]
+      },
+      {
+        "reference": "Isa.1.12",
+        "parent_archive_path": "AtonementStructure/Atonement-OSHB.xml",
+        "parent_sha256": "a133609289d89dc15b9e7f634242ebbffa73f15bc6fd157133c55c2bd2b64748",
+        "original_source_locator": {
+          "ref": "Isa.1.12",
+          "path": "wlc/Isa.xml",
+          "start": 480,
+          "end": 490,
+          "blob_sha": "b64ca328892a998d0540b5a6bf89ac6a19b574b0"
+        },
+        "token_ids": [
+          "23RmH",
+          "23SWL",
+          "2375P",
+          "233Lj",
+          "23Qa3",
+          "23WTe",
+          "236VM",
+          "23sKn",
+          "23oAj",
+          "23AxB"
+        ]
+      },
+      {
+        "reference": "Isa.1.13",
+        "parent_archive_path": "AtonementStructure/Atonement-OSHB.xml",
+        "parent_sha256": "a133609289d89dc15b9e7f634242ebbffa73f15bc6fd157133c55c2bd2b64748",
+        "original_source_locator": {
+          "ref": "Isa.1.13",
+          "path": "wlc/Isa.xml",
+          "start": 491,
+          "end": 507,
+          "blob_sha": "b64ca328892a998d0540b5a6bf89ac6a19b574b0"
+        },
+        "token_ids": [
+          "23Ap3",
+          "23CEu",
+          "23zpy",
+          "23FiN",
+          "23cLk",
+          "2392v",
+          "23j63",
+          "23LFW",
+          "23FbT",
+          "23Bx7",
+          "23btu",
+          "23rTK",
+          "23SHw",
+          "23VuH",
+          "23Axb",
+          "23xva",
+          "23NrT"
+        ]
+      },
+      {
+        "reference": "Isa.1.14",
+        "parent_archive_path": "AtonementStructure/Atonement-OSHB.xml",
+        "parent_sha256": "a133609289d89dc15b9e7f634242ebbffa73f15bc6fd157133c55c2bd2b64748",
+        "original_source_locator": {
+          "ref": "Isa.1.14",
+          "path": "wlc/Isa.xml",
+          "start": 508,
+          "end": 518,
+          "blob_sha": "b64ca328892a998d0540b5a6bf89ac6a19b574b0"
+        },
+        "token_ids": [
+          "23iAD",
+          "23372",
+          "23FMU",
+          "23SaV",
+          "234W9",
+          "23MmM",
+          "23wJn",
+          "23CQo",
+          "23XyU"
+        ]
+      },
+      {
+        "reference": "Isa.1.15",
+        "parent_archive_path": "AtonementStructure/Atonement-OSHB.xml",
+        "parent_sha256": "a133609289d89dc15b9e7f634242ebbffa73f15bc6fd157133c55c2bd2b64748",
+        "original_source_locator": {
+          "ref": "Isa.1.15",
+          "path": "wlc/Isa.xml",
+          "start": 519,
+          "end": 533,
+          "blob_sha": "b64ca328892a998d0540b5a6bf89ac6a19b574b0"
+        },
+        "token_ids": [
+          "23BG4",
+          "23YHH",
+          "23sHf",
+          "23iee",
+          "233eS",
+          "23ddd",
+          "23hxo",
+          "23TW6",
+          "23PVx",
+          "23PGK",
+          "23U4a",
+          "23dSQ",
+          "23Qbs",
+          "23ndZ"
+        ]
+      },
+      {
+        "reference": "Isa.1.16",
+        "parent_archive_path": "AtonementStructure/Atonement-OSHB.xml",
+        "parent_sha256": "a133609289d89dc15b9e7f634242ebbffa73f15bc6fd157133c55c2bd2b64748",
+        "original_source_locator": {
+          "ref": "Isa.1.16",
+          "path": "wlc/Isa.xml",
+          "start": 534,
+          "end": 544,
+          "blob_sha": "b64ca328892a998d0540b5a6bf89ac6a19b574b0"
+        },
+        "token_ids": [
+          "23Xa1",
+          "233yJ",
+          "23B6c",
+          "23bju",
+          "23cn3",
+          "237mS",
+          "23dJe",
+          "23WvG",
+          "23RXg"
+        ]
+      },
+      {
+        "reference": "Isa.1.17",
+        "parent_archive_path": "AtonementStructure/Atonement-OSHB.xml",
+        "parent_sha256": "a133609289d89dc15b9e7f634242ebbffa73f15bc6fd157133c55c2bd2b64748",
+        "original_source_locator": {
+          "ref": "Isa.1.17",
+          "path": "wlc/Isa.xml",
+          "start": 545,
+          "end": 557,
+          "blob_sha": "b64ca328892a998d0540b5a6bf89ac6a19b574b0"
+        },
+        "token_ids": [
+          "23pqY",
+          "23n9v",
+          "23gYe",
+          "23eXj",
+          "238ro",
+          "23v5z",
+          "23bCC",
+          "236By",
+          "23CZB",
+          "23VTb"
+        ]
+      },
+      {
+        "reference": "Isa.52.13",
+        "parent_archive_path": "AtonementStructure/Atonement-OSHB.xml",
+        "parent_sha256": "a133609289d89dc15b9e7f634242ebbffa73f15bc6fd157133c55c2bd2b64748",
+        "original_source_locator": {
+          "ref": "Isa.52.13",
+          "path": "wlc/Isa.xml",
+          "start": 14987,
+          "end": 14995,
+          "blob_sha": "b64ca328892a998d0540b5a6bf89ac6a19b574b0"
+        },
+        "token_ids": [
+          "23P7d",
+          "23kAs",
+          "23Fsp",
+          "238eB",
+          "23rzb",
+          "23zyM",
+          "23ReG"
+        ]
+      },
+      {
+        "reference": "Isa.52.14",
+        "parent_archive_path": "AtonementStructure/Atonement-OSHB.xml",
+        "parent_sha256": "a133609289d89dc15b9e7f634242ebbffa73f15bc6fd157133c55c2bd2b64748",
+        "original_source_locator": {
+          "ref": "Isa.52.14",
+          "path": "wlc/Isa.xml",
+          "start": 14996,
+          "end": 15007,
+          "blob_sha": "b64ca328892a998d0540b5a6bf89ac6a19b574b0"
+        },
+        "token_ids": [
+          "23fwY",
+          "23SRg",
+          "23cko",
+          "23fcp",
+          "23ZBs",
+          "236Z7",
+          "239vP",
+          "23SoK",
+          "23BZe",
+          "23nkd",
+          "232g5"
+        ]
+      },
+      {
+        "reference": "Isa.52.15",
+        "parent_archive_path": "AtonementStructure/Atonement-OSHB.xml",
+        "parent_sha256": "a133609289d89dc15b9e7f634242ebbffa73f15bc6fd157133c55c2bd2b64748",
+        "original_source_locator": {
+          "ref": "Isa.52.15",
+          "path": "wlc/Isa.xml",
+          "start": 15008,
+          "end": 15025,
+          "blob_sha": "b64ca328892a998d0540b5a6bf89ac6a19b574b0"
+        },
+        "token_ids": [
+          "23222",
+          "23pom",
+          "23gQa",
+          "23FPt",
+          "23si5",
+          "23ehc",
+          "23QET",
+          "23wtK",
+          "23WWz",
+          "23K8N",
+          "23JnB",
+          "23sSb",
+          "23C3r",
+          "23Uet",
+          "23QiC",
+          "23HGx",
+          "23z2e",
+          "236Mg"
+        ]
+      },
+      {
+        "reference": "Isa.53.1",
+        "parent_archive_path": "AtonementStructure/Atonement-OSHB.xml",
+        "parent_sha256": "a133609289d89dc15b9e7f634242ebbffa73f15bc6fd157133c55c2bd2b64748",
+        "original_source_locator": {
+          "ref": "Isa.53.1",
+          "path": "wlc/Isa.xml",
+          "start": 15028,
+          "end": 15036,
+          "blob_sha": "b64ca328892a998d0540b5a6bf89ac6a19b574b0"
+        },
+        "token_ids": [
+          "23FGy",
+          "23nAJ",
+          "23uD2",
+          "23Mza",
+          "23Nnd",
+          "23fC6",
+          "23Cxm",
+          "23F22"
+        ]
+      },
+      {
+        "reference": "Isa.53.10",
+        "parent_archive_path": "AtonementStructure/Atonement-OSHB.xml",
+        "parent_sha256": "a133609289d89dc15b9e7f634242ebbffa73f15bc6fd157133c55c2bd2b64748",
+        "original_source_locator": {
+          "ref": "Isa.53.10",
+          "path": "wlc/Isa.xml",
+          "start": 15153,
+          "end": 15169,
+          "blob_sha": "b64ca328892a998d0540b5a6bf89ac6a19b574b0"
+        },
+        "token_ids": [
+          "237E1",
+          "23uQs",
+          "23DVy",
+          "239ax",
+          "238xQ",
+          "23xax",
+          "23UrJ",
+          "23QfD",
+          "239bG",
+          "23UNy",
+          "23UXz",
+          "23xKb",
+          "23MJ2",
+          "23dj6",
+          "235ca",
+          "2367J"
+        ]
+      },
+      {
+        "reference": "Isa.53.11",
+        "parent_archive_path": "AtonementStructure/Atonement-OSHB.xml",
+        "parent_sha256": "a133609289d89dc15b9e7f634242ebbffa73f15bc6fd157133c55c2bd2b64748",
+        "original_source_locator": {
+          "ref": "Isa.53.11",
+          "path": "wlc/Isa.xml",
+          "start": 15170,
+          "end": 15183,
+          "blob_sha": "b64ca328892a998d0540b5a6bf89ac6a19b574b0"
+        },
+        "token_ids": [
+          "23qvy",
+          "23HKr",
+          "23EFM",
+          "23Z82",
+          "23g8w",
+          "23GY8",
+          "23Xad",
+          "23FkD",
+          "233kN",
+          "23CVF",
+          "23YFH",
+          "23A6X"
+        ]
+      },
+      {
+        "reference": "Isa.53.12",
+        "parent_archive_path": "AtonementStructure/Atonement-OSHB.xml",
+        "parent_sha256": "a133609289d89dc15b9e7f634242ebbffa73f15bc6fd157133c55c2bd2b64748",
+        "original_source_locator": {
+          "ref": "Isa.53.12",
+          "path": "wlc/Isa.xml",
+          "start": 15184,
+          "end": 15204,
+          "blob_sha": "b64ca328892a998d0540b5a6bf89ac6a19b574b0"
+        },
+        "token_ids": [
+          "23csc",
+          "23HGd",
+          "23YoL",
+          "23hoh",
+          "23knm",
+          "23gaY",
+          "23kaH",
+          "2387n",
+          "23FHv",
+          "23Lq6",
+          "23Qc3",
+          "23uUM",
+          "23F2x",
+          "23D4g",
+          "23aDm",
+          "233Qd",
+          "23N9M",
+          "23pMP",
+          "23FoR",
+          "23zFx",
+          "23LSR",
+          "23H6c"
+        ]
+      },
+      {
+        "reference": "Isa.53.2",
+        "parent_archive_path": "AtonementStructure/Atonement-OSHB.xml",
+        "parent_sha256": "a133609289d89dc15b9e7f634242ebbffa73f15bc6fd157133c55c2bd2b64748",
+        "original_source_locator": {
+          "ref": "Isa.53.2",
+          "path": "wlc/Isa.xml",
+          "start": 15037,
+          "end": 15051,
+          "blob_sha": "b64ca328892a998d0540b5a6bf89ac6a19b574b0"
+        },
+        "token_ids": [
+          "23LpP",
+          "23tUL",
+          "23k7V",
+          "236uY",
+          "23H6H",
+          "23fj8",
+          "23V5L",
+          "23L6Q",
+          "23R5T",
+          "23smN",
+          "23USM",
+          "2391S",
+          "23kEf",
+          "23em7",
+          "23B4o"
+        ]
+      },
+      {
+        "reference": "Isa.53.3",
+        "parent_archive_path": "AtonementStructure/Atonement-OSHB.xml",
+        "parent_sha256": "a133609289d89dc15b9e7f634242ebbffa73f15bc6fd157133c55c2bd2b64748",
+        "original_source_locator": {
+          "ref": "Isa.53.3",
+          "path": "wlc/Isa.xml",
+          "start": 15052,
+          "end": 15066,
+          "blob_sha": "b64ca328892a998d0540b5a6bf89ac6a19b574b0"
+        },
+        "token_ids": [
+          "23JhZ",
+          "23bga",
+          "237bY",
+          "23QB6",
+          "239Lx",
+          "23ccD",
+          "23m7G",
+          "23otq",
+          "23QYy",
+          "23hX1",
+          "23Zc5",
+          "23Wpy",
+          "23BVC"
+        ]
+      },
+      {
+        "reference": "Isa.53.4",
+        "parent_archive_path": "AtonementStructure/Atonement-OSHB.xml",
+        "parent_sha256": "a133609289d89dc15b9e7f634242ebbffa73f15bc6fd157133c55c2bd2b64748",
+        "original_source_locator": {
+          "ref": "Isa.53.4",
+          "path": "wlc/Isa.xml",
+          "start": 15067,
+          "end": 15080,
+          "blob_sha": "b64ca328892a998d0540b5a6bf89ac6a19b574b0"
+        },
+        "token_ids": [
+          "23N7c",
+          "23imt",
+          "23cV5",
+          "23DKm",
+          "23PYg",
+          "2314c",
+          "233L3",
+          "23NP1",
+          "23tLg",
+          "23j2P",
+          "23t81",
+          "23h5A"
+        ]
+      },
+      {
+        "reference": "Isa.53.5",
+        "parent_archive_path": "AtonementStructure/Atonement-OSHB.xml",
+        "parent_sha256": "a133609289d89dc15b9e7f634242ebbffa73f15bc6fd157133c55c2bd2b64748",
+        "original_source_locator": {
+          "ref": "Isa.53.5",
+          "path": "wlc/Isa.xml",
+          "start": 15081,
+          "end": 15092,
+          "blob_sha": "b64ca328892a998d0540b5a6bf89ac6a19b574b0"
+        },
+        "token_ids": [
+          "23NAd",
+          "23VQE",
+          "23Nrc",
+          "23vYR",
+          "23L7e",
+          "23xhJ",
+          "23bvt",
+          "231xx",
+          "236eW",
+          "23uxf",
+          "23vLL"
+        ]
+      },
+      {
+        "reference": "Isa.53.6",
+        "parent_archive_path": "AtonementStructure/Atonement-OSHB.xml",
+        "parent_sha256": "a133609289d89dc15b9e7f634242ebbffa73f15bc6fd157133c55c2bd2b64748",
+        "original_source_locator": {
+          "ref": "Isa.53.6",
+          "path": "wlc/Isa.xml",
+          "start": 15093,
+          "end": 15106,
+          "blob_sha": "b64ca328892a998d0540b5a6bf89ac6a19b574b0"
+        },
+        "token_ids": [
+          "23Wnx",
+          "23eyp",
+          "23Rqu",
+          "23aSL",
+          "23UeV",
+          "23BBV",
+          "239Jv",
+          "23hEG",
+          "23GnM",
+          "2399c",
+          "23S7P",
+          "23ZdL"
+        ]
+      },
+      {
+        "reference": "Isa.53.7",
+        "parent_archive_path": "AtonementStructure/Atonement-OSHB.xml",
+        "parent_sha256": "a133609289d89dc15b9e7f634242ebbffa73f15bc6fd157133c55c2bd2b64748",
+        "original_source_locator": {
+          "ref": "Isa.53.7",
+          "path": "wlc/Isa.xml",
+          "start": 15107,
+          "end": 15123,
+          "blob_sha": "b64ca328892a998d0540b5a6bf89ac6a19b574b0"
+        },
+        "token_ids": [
+          "23Dd6",
+          "2314S",
+          "23Hms",
+          "23Ynh",
+          "23Y5R",
+          "231iU",
+          "23jhs",
+          "23hfC",
+          "23UAk",
+          "231wT",
+          "23eqw",
+          "23MGT",
+          "236JN",
+          "23yuX",
+          "231Nj",
+          "23ELE"
+        ]
+      },
+      {
+        "reference": "Isa.53.8",
+        "parent_archive_path": "AtonementStructure/Atonement-OSHB.xml",
+        "parent_sha256": "a133609289d89dc15b9e7f634242ebbffa73f15bc6fd157133c55c2bd2b64748",
+        "original_source_locator": {
+          "ref": "Isa.53.8",
+          "path": "wlc/Isa.xml",
+          "start": 15124,
+          "end": 15139,
+          "blob_sha": "b64ca328892a998d0540b5a6bf89ac6a19b574b0"
+        },
+        "token_ids": [
+          "233X1",
+          "23NtW",
+          "235Ta",
+          "23Uy8",
+          "23Vfn",
+          "23yG4",
+          "23bpG",
+          "23QVv",
+          "23kHb",
+          "23pss",
+          "23y6V",
+          "238TT",
+          "23gt7",
+          "23dR3",
+          "23pmS"
+        ]
+      },
+      {
+        "reference": "Isa.53.9",
+        "parent_archive_path": "AtonementStructure/Atonement-OSHB.xml",
+        "parent_sha256": "a133609289d89dc15b9e7f634242ebbffa73f15bc6fd157133c55c2bd2b64748",
+        "original_source_locator": {
+          "ref": "Isa.53.9",
+          "path": "wlc/Isa.xml",
+          "start": 15140,
+          "end": 15152,
+          "blob_sha": "b64ca328892a998d0540b5a6bf89ac6a19b574b0"
+        },
+        "token_ids": [
+          "23rdU",
+          "23XHX",
+          "23HZ4",
+          "23phf",
+          "23thj",
+          "23Fgu",
+          "23s59",
+          "23mJ4",
+          "23mq1",
+          "235wY",
+          "23dRa",
+          "235ba",
+          "23Kez",
+          "23QFW"
+        ]
+      },
+      {
+        "reference": "Lev.1.4",
+        "parent_archive_path": "AtonementStructure/Atonement-OSHB.xml",
+        "parent_sha256": "a133609289d89dc15b9e7f634242ebbffa73f15bc6fd157133c55c2bd2b64748",
+        "original_source_locator": {
+          "ref": "Lev.1.4",
+          "path": "wlc/Lev.xml",
+          "start": 364,
+          "end": 374,
+          "blob_sha": "71dca6003694912dd283b5d4f7e98d0790a123f6"
+        },
+        "token_ids": [
+          "03NQN",
+          "03uLf",
+          "03kA7",
+          "033TS",
+          "03NFp",
+          "037am",
+          "03hh7",
+          "03BsK",
+          "03fsu"
+        ]
+      },
+      {
+        "reference": "Lev.12.6",
+        "parent_archive_path": "AtonementStructure/Atonement-OSHB.xml",
+        "parent_sha256": "a133609289d89dc15b9e7f634242ebbffa73f15bc6fd157133c55c2bd2b64748",
+        "original_source_locator": {
+          "ref": "Lev.12.6",
+          "path": "wlc/Lev.xml",
+          "start": 4650,
+          "end": 4668,
+          "blob_sha": "71dca6003694912dd283b5d4f7e98d0790a123f6"
+        },
+        "token_ids": [
+          "03BYB",
+          "03fDj",
+          "03UXN",
+          "03wXa",
+          "03CmE",
+          "03bdC",
+          "03gUj",
+          "03kJL",
+          "03SLq",
+          "03W3H",
+          "03qJ4",
+          "03aVp",
+          "03JGF",
+          "039aY",
+          "039pt",
+          "0324k",
+          "031M6",
+          "039Dg",
+          "03RHw",
+          "03J9s",
+          "03t9t",
+          "03ZqP"
+        ]
+      },
+      {
+        "reference": "Lev.12.7",
+        "parent_archive_path": "AtonementStructure/Atonement-OSHB.xml",
+        "parent_sha256": "a133609289d89dc15b9e7f634242ebbffa73f15bc6fd157133c55c2bd2b64748",
+        "original_source_locator": {
+          "ref": "Lev.12.7",
+          "path": "wlc/Lev.xml",
+          "start": 4669,
+          "end": 4684,
+          "blob_sha": "71dca6003694912dd283b5d4f7e98d0790a123f6"
+        },
+        "token_ids": [
+          "038Fu",
+          "03JNs",
+          "03xmF",
+          "03vVj",
+          "03pPj",
+          "03n48",
+          "03LQQ",
+          "03nFs",
+          "03zKb",
+          "03M2G",
+          "03p7o",
+          "03cvy",
+          "03uTh",
+          "0362r"
+        ]
+      },
+      {
+        "reference": "Lev.12.8",
+        "parent_archive_path": "AtonementStructure/Atonement-OSHB.xml",
+        "parent_sha256": "a133609289d89dc15b9e7f634242ebbffa73f15bc6fd157133c55c2bd2b64748",
+        "original_source_locator": {
+          "ref": "Lev.12.8",
+          "path": "wlc/Lev.xml",
+          "start": 4685,
+          "end": 4706,
+          "blob_sha": "71dca6003694912dd283b5d4f7e98d0790a123f6"
+        },
+        "token_ids": [
+          "03XAc",
+          "03XMh",
+          "03Pm6",
+          "03Exh",
+          "03Mhm",
+          "03k8r",
+          "03U2q",
+          "03f9x",
+          "03F3B",
+          "03u6M",
+          "03ttW",
+          "03Not",
+          "03QoS",
+          "03MfC",
+          "03KoV",
+          "03592",
+          "03Vfx",
+          "03QkU",
+          "036L9",
+          "03cpC",
+          "032Ki"
+        ]
+      },
+      {
+        "reference": "Lev.15.19",
+        "parent_archive_path": "AtonementStructure/Atonement-OSHB.xml",
+        "parent_sha256": "a133609289d89dc15b9e7f634242ebbffa73f15bc6fd157133c55c2bd2b64748",
+        "original_source_locator": {
+          "ref": "Lev.15.19",
+          "path": "wlc/Lev.xml",
+          "start": 6641,
+          "end": 6657,
+          "blob_sha": "71dca6003694912dd283b5d4f7e98d0790a123f6"
+        },
+        "token_ids": [
+          "03Fkn",
+          "03bpn",
+          "03ywD",
+          "03hBi",
+          "039jd",
+          "03NGN",
+          "0331w",
+          "03nHz",
+          "03yym",
+          "03yHv",
+          "03D9G",
+          "03ZkS",
+          "037eY",
+          "035KS",
+          "03QMc",
+          "03vNk",
+          "03Rs6",
+          "03aq4"
+        ]
+      },
+      {
+        "reference": "Lev.15.20",
+        "parent_archive_path": "AtonementStructure/Atonement-OSHB.xml",
+        "parent_sha256": "a133609289d89dc15b9e7f634242ebbffa73f15bc6fd157133c55c2bd2b64748",
+        "original_source_locator": {
+          "ref": "Lev.15.20",
+          "path": "wlc/Lev.xml",
+          "start": 6658,
+          "end": 6669,
+          "blob_sha": "71dca6003694912dd283b5d4f7e98d0790a123f6"
+        },
+        "token_ids": [
+          "03yyt",
+          "03J2d",
+          "03CqT",
+          "03MTY",
+          "03VoC",
+          "03Vpi",
+          "03PBT",
+          "03HGR",
+          "036sk",
+          "03k8E",
+          "032HU"
+        ]
+      },
+      {
+        "reference": "Lev.15.21",
+        "parent_archive_path": "AtonementStructure/Atonement-OSHB.xml",
+        "parent_sha256": "a133609289d89dc15b9e7f634242ebbffa73f15bc6fd157133c55c2bd2b64748",
+        "original_source_locator": {
+          "ref": "Lev.15.21",
+          "path": "wlc/Lev.xml",
+          "start": 6670,
+          "end": 6679,
+          "blob_sha": "71dca6003694912dd283b5d4f7e98d0790a123f6"
+        },
+        "token_ids": [
+          "03ULv",
+          "03eXZ",
+          "03pUs",
+          "0392R",
+          "03M7V",
+          "03N33",
+          "03wN2",
+          "0368n",
+          "03GAD",
+          "031ee"
+        ]
+      },
+      {
+        "reference": "Lev.15.22",
+        "parent_archive_path": "AtonementStructure/Atonement-OSHB.xml",
+        "parent_sha256": "a133609289d89dc15b9e7f634242ebbffa73f15bc6fd157133c55c2bd2b64748",
+        "original_source_locator": {
+          "ref": "Lev.15.22",
+          "path": "wlc/Lev.xml",
+          "start": 6680,
+          "end": 6691,
+          "blob_sha": "71dca6003694912dd283b5d4f7e98d0790a123f6"
+        },
+        "token_ids": [
+          "03dZh",
+          "03cKU",
+          "03bSE",
+          "03EWA",
+          "03zWo",
+          "03djv",
+          "03Ukr",
+          "03UM1",
+          "03Ubd",
+          "03oqY",
+          "03HYy",
+          "03dH2",
+          "03SSn",
+          "039WF"
+        ]
+      },
+      {
+        "reference": "Lev.15.23",
+        "parent_archive_path": "AtonementStructure/Atonement-OSHB.xml",
+        "parent_sha256": "a133609289d89dc15b9e7f634242ebbffa73f15bc6fd157133c55c2bd2b64748",
+        "original_source_locator": {
+          "ref": "Lev.15.23",
+          "path": "wlc/Lev.xml",
+          "start": 6692,
+          "end": 6703,
+          "blob_sha": "71dca6003694912dd283b5d4f7e98d0790a123f6"
+        },
+        "token_ids": [
+          "03Ddt",
+          "03xK2",
+          "03DPi",
+          "03D8e",
+          "03Sx9",
+          "03im8",
+          "03Enx",
+          "033mF",
+          "03Lmj",
+          "03Wuy",
+          "03SLZ",
+          "03ooD",
+          "03wcw",
+          "03c32",
+          "03Xsg",
+          "03sZv"
+        ]
+      },
+      {
+        "reference": "Lev.15.24",
+        "parent_archive_path": "AtonementStructure/Atonement-OSHB.xml",
+        "parent_sha256": "a133609289d89dc15b9e7f634242ebbffa73f15bc6fd157133c55c2bd2b64748",
+        "original_source_locator": {
+          "ref": "Lev.15.24",
+          "path": "wlc/Lev.xml",
+          "start": 6704,
+          "end": 6721,
+          "blob_sha": "71dca6003694912dd283b5d4f7e98d0790a123f6"
+        },
+        "token_ids": [
+          "03S9x",
+          "03CfQ",
+          "03ZGT",
+          "03zLW",
+          "03tDQ",
+          "03oNh",
+          "03S1Y",
+          "03DG9",
+          "03BDe",
+          "03D2q",
+          "03qAx",
+          "03axC",
+          "03o6W",
+          "03x5r",
+          "038x6",
+          "03LnD",
+          "03iU5"
+        ]
+      },
+      {
+        "reference": "Lev.15.28",
+        "parent_archive_path": "AtonementStructure/Atonement-OSHB.xml",
+        "parent_sha256": "a133609289d89dc15b9e7f634242ebbffa73f15bc6fd157133c55c2bd2b64748",
+        "original_source_locator": {
+          "ref": "Lev.15.28",
+          "path": "wlc/Lev.xml",
+          "start": 6772,
+          "end": 6781,
+          "blob_sha": "71dca6003694912dd283b5d4f7e98d0790a123f6"
+        },
+        "token_ids": [
+          "038ES",
+          "03Qv8",
+          "039rU",
+          "03bak",
+          "039uw",
+          "03M4p",
+          "038MU",
+          "03PGb",
+          "03VUp"
+        ]
+      },
+      {
+        "reference": "Lev.15.29",
+        "parent_archive_path": "AtonementStructure/Atonement-OSHB.xml",
+        "parent_sha256": "a133609289d89dc15b9e7f634242ebbffa73f15bc6fd157133c55c2bd2b64748",
+        "original_source_locator": {
+          "ref": "Lev.15.29",
+          "path": "wlc/Lev.xml",
+          "start": 6782,
+          "end": 6798,
+          "blob_sha": "71dca6003694912dd283b5d4f7e98d0790a123f6"
+        },
+        "token_ids": [
+          "03E1n",
+          "03Y2Y",
+          "035sD",
+          "03mZV",
+          "03XL9",
+          "03dgp",
+          "03P1D",
+          "03Voq",
+          "03cuR",
+          "03nKb",
+          "03zRe",
+          "03cp8",
+          "03ubs",
+          "03TwC",
+          "03Eio",
+          "03tLC",
+          "037Pm",
+          "03CaG"
+        ]
+      },
+      {
+        "reference": "Lev.15.30",
+        "parent_archive_path": "AtonementStructure/Atonement-OSHB.xml",
+        "parent_sha256": "a133609289d89dc15b9e7f634242ebbffa73f15bc6fd157133c55c2bd2b64748",
+        "original_source_locator": {
+          "ref": "Lev.15.30",
+          "path": "wlc/Lev.xml",
+          "start": 6799,
+          "end": 6813,
+          "blob_sha": "71dca6003694912dd283b5d4f7e98d0790a123f6"
+        },
+        "token_ids": [
+          "031Ux",
+          "03uTK",
+          "03RC9",
+          "03chV",
+          "03p9U",
+          "03hWs",
+          "03SiP",
+          "03kzz",
+          "03G6H",
+          "03e1Q",
+          "03wM8",
+          "03xaJ",
+          "03M8s",
+          "03TuB",
+          "03h4J"
+        ]
+      },
+      {
+        "reference": "Lev.15.31",
+        "parent_archive_path": "AtonementStructure/Atonement-OSHB.xml",
+        "parent_sha256": "a133609289d89dc15b9e7f634242ebbffa73f15bc6fd157133c55c2bd2b64748",
+        "original_source_locator": {
+          "ref": "Lev.15.31",
+          "path": "wlc/Lev.xml",
+          "start": 6814,
+          "end": 6825,
+          "blob_sha": "71dca6003694912dd283b5d4f7e98d0790a123f6"
+        },
+        "token_ids": [
+          "03MMi",
+          "03g3H",
+          "03fBm",
+          "03uR2",
+          "03Z42",
+          "03feu",
+          "03SCB",
+          "032V8",
+          "03QjH",
+          "036H5",
+          "03pdZ",
+          "03UsU",
+          "03AAw"
+        ]
+      },
+      {
+        "reference": "Lev.16.10",
+        "parent_archive_path": "AtonementStructure/Atonement-OSHB.xml",
+        "parent_sha256": "a133609289d89dc15b9e7f634242ebbffa73f15bc6fd157133c55c2bd2b64748",
+        "original_source_locator": {
+          "ref": "Lev.16.10",
+          "path": "wlc/Lev.xml",
+          "start": 6979,
+          "end": 6995,
+          "blob_sha": "71dca6003694912dd283b5d4f7e98d0790a123f6"
+        },
+        "token_ids": [
+          "03kxg",
+          "03H7a",
+          "03fjj",
+          "03KgW",
+          "03kLe",
+          "03uDV",
+          "03pK1",
+          "0364b",
+          "03QEA",
+          "03Wni",
+          "03GKY",
+          "036E7",
+          "03TuK",
+          "03i6E",
+          "03awb",
+          "03h2S"
+        ]
+      },
+      {
+        "reference": "Lev.16.15",
+        "parent_archive_path": "AtonementStructure/Atonement-OSHB.xml",
+        "parent_sha256": "a133609289d89dc15b9e7f634242ebbffa73f15bc6fd157133c55c2bd2b64748",
+        "original_source_locator": {
+          "ref": "Lev.16.15",
+          "path": "wlc/Lev.xml",
+          "start": 7060,
+          "end": 7081,
+          "blob_sha": "71dca6003694912dd283b5d4f7e98d0790a123f6"
+        },
+        "token_ids": [
+          "03Jem",
+          "03wE2",
+          "03S6s",
+          "03Cn1",
+          "03KtS",
+          "03E8Y",
+          "03ugs",
+          "03GYh",
+          "03ftp",
+          "0391N",
+          "03tsr",
+          "031N3",
+          "03LSS",
+          "03Vya",
+          "03h6D",
+          "03na2",
+          "03YS9",
+          "03X37",
+          "03eaF",
+          "0313E",
+          "03jXA",
+          "034KF",
+          "03MSd",
+          "03J4L",
+          "03Qq5"
+        ]
+      },
+      {
+        "reference": "Lev.16.16",
+        "parent_archive_path": "AtonementStructure/Atonement-OSHB.xml",
+        "parent_sha256": "a133609289d89dc15b9e7f634242ebbffa73f15bc6fd157133c55c2bd2b64748",
+        "original_source_locator": {
+          "ref": "Lev.16.16",
+          "path": "wlc/Lev.xml",
+          "start": 7082,
+          "end": 7098,
+          "blob_sha": "71dca6003694912dd283b5d4f7e98d0790a123f6"
+        },
+        "token_ids": [
+          "03sC8",
+          "03nHM",
+          "03Cyg",
+          "03tYe",
+          "03uk3",
+          "03DWE",
+          "03xSK",
+          "032gY",
+          "03c69",
+          "03yGC",
+          "03qSK",
+          "03afN",
+          "03URv",
+          "037xX",
+          "03oAZ",
+          "03Fof",
+          "03sYs"
+        ]
+      },
+      {
+        "reference": "Lev.16.17",
+        "parent_archive_path": "AtonementStructure/Atonement-OSHB.xml",
+        "parent_sha256": "a133609289d89dc15b9e7f634242ebbffa73f15bc6fd157133c55c2bd2b64748",
+        "original_source_locator": {
+          "ref": "Lev.16.17",
+          "path": "wlc/Lev.xml",
+          "start": 7099,
+          "end": 7116,
+          "blob_sha": "71dca6003694912dd283b5d4f7e98d0790a123f6"
+        },
+        "token_ids": [
+          "03kHd",
+          "03uF9",
+          "03omp",
+          "03N5F",
+          "03Zmp",
+          "03FFZ",
+          "03zfi",
+          "03eh8",
+          "03Ded",
+          "03nTB",
+          "03Njh",
+          "03F1o",
+          "03SBw",
+          "03imY",
+          "03EFd",
+          "03anA",
+          "03rk4",
+          "03iG5",
+          "036id"
+        ]
+      },
+      {
+        "reference": "Lev.16.18",
+        "parent_archive_path": "AtonementStructure/Atonement-OSHB.xml",
+        "parent_sha256": "a133609289d89dc15b9e7f634242ebbffa73f15bc6fd157133c55c2bd2b64748",
+        "original_source_locator": {
+          "ref": "Lev.16.18",
+          "path": "wlc/Lev.xml",
+          "start": 7117,
+          "end": 7133,
+          "blob_sha": "71dca6003694912dd283b5d4f7e98d0790a123f6"
+        },
+        "token_ids": [
+          "03Nbz",
+          "03Dh7",
+          "03M6f",
+          "03rpM",
+          "03GYX",
+          "03mHQ",
+          "03Q6S",
+          "032UC",
+          "03jkK",
+          "03Xn7",
+          "032xh",
+          "03CSf",
+          "03vz3",
+          "03uJ5",
+          "03DkJ",
+          "03tHJ",
+          "03bUa",
+          "03L1P"
+        ]
+      },
+      {
+        "reference": "Lev.16.19",
+        "parent_archive_path": "AtonementStructure/Atonement-OSHB.xml",
+        "parent_sha256": "a133609289d89dc15b9e7f634242ebbffa73f15bc6fd157133c55c2bd2b64748",
+        "original_source_locator": {
+          "ref": "Lev.16.19",
+          "path": "wlc/Lev.xml",
+          "start": 7134,
+          "end": 7146,
+          "blob_sha": "71dca6003694912dd283b5d4f7e98d0790a123f6"
+        },
+        "token_ids": [
+          "03fz2",
+          "03cSL",
+          "03NCu",
+          "03Jty",
+          "03VA7",
+          "03zaC",
+          "03cd3",
+          "03L4J",
+          "032q5",
+          "03UVp",
+          "03SeE",
+          "0353z"
+        ]
+      },
+      {
+        "reference": "Lev.16.20",
+        "parent_archive_path": "AtonementStructure/Atonement-OSHB.xml",
+        "parent_sha256": "a133609289d89dc15b9e7f634242ebbffa73f15bc6fd157133c55c2bd2b64748",
+        "original_source_locator": {
+          "ref": "Lev.16.20",
+          "path": "wlc/Lev.xml",
+          "start": 7147,
+          "end": 7157,
+          "blob_sha": "71dca6003694912dd283b5d4f7e98d0790a123f6"
+        },
+        "token_ids": [
+          "03uUZ",
+          "035WT",
+          "036vQ",
+          "03GZQ",
+          "03T81",
+          "036mf",
+          "03mfQ",
+          "03DE4",
+          "03GHd",
+          "03CbA",
+          "03KAe",
+          "03Qvc",
+          "03sjF"
+        ]
+      },
+      {
+        "reference": "Lev.16.21",
+        "parent_archive_path": "AtonementStructure/Atonement-OSHB.xml",
+        "parent_sha256": "a133609289d89dc15b9e7f634242ebbffa73f15bc6fd157133c55c2bd2b64748",
+        "original_source_locator": {
+          "ref": "Lev.16.21",
+          "path": "wlc/Lev.xml",
+          "start": 7158,
+          "end": 7182,
+          "blob_sha": "71dca6003694912dd283b5d4f7e98d0790a123f6"
+        },
+        "token_ids": [
+          "03rmr",
+          "03Psc",
+          "03Ab6",
+          "031TR",
+          "03u5H",
+          "03MQc",
+          "03Wfn",
+          "03d4o",
+          "03ATh",
+          "03iSY",
+          "03DkE",
+          "03nMZ",
+          "034iz",
+          "03qd4",
+          "03nru",
+          "03Pxa",
+          "03bkq",
+          "03HHt",
+          "03q1a",
+          "03o7T",
+          "038B7",
+          "03e4G",
+          "03UMb",
+          "03sBg",
+          "03mtF",
+          "03saW",
+          "03s5y",
+          "03Ccr",
+          "03Q6y",
+          "03F3m",
+          "03Qnx",
+          "034CQ"
+        ]
+      },
+      {
+        "reference": "Lev.16.22",
+        "parent_archive_path": "AtonementStructure/Atonement-OSHB.xml",
+        "parent_sha256": "a133609289d89dc15b9e7f634242ebbffa73f15bc6fd157133c55c2bd2b64748",
+        "original_source_locator": {
+          "ref": "Lev.16.22",
+          "path": "wlc/Lev.xml",
+          "start": 7183,
+          "end": 7193,
+          "blob_sha": "71dca6003694912dd283b5d4f7e98d0790a123f6"
+        },
+        "token_ids": [
+          "03BgX",
+          "03i2o",
+          "03oyG",
+          "032nn",
+          "03nqZ",
+          "03xBh",
+          "036MB",
+          "03fQv",
+          "03Dvr",
+          "03tYy",
+          "03Zje",
+          "034VK",
+          "03M3S"
+        ]
+      },
+      {
+        "reference": "Lev.16.29",
+        "parent_archive_path": "AtonementStructure/Atonement-OSHB.xml",
+        "parent_sha256": "a133609289d89dc15b9e7f634242ebbffa73f15bc6fd157133c55c2bd2b64748",
+        "original_source_locator": {
+          "ref": "Lev.16.29",
+          "path": "wlc/Lev.xml",
+          "start": 7281,
+          "end": 7299,
+          "blob_sha": "71dca6003694912dd283b5d4f7e98d0790a123f6"
+        },
+        "token_ids": [
+          "036XT",
+          "03cNh",
+          "03tUA",
+          "03EwY",
+          "03yE6",
+          "03bJR",
+          "036kx",
+          "03jXc",
+          "03YZS",
+          "03v51",
+          "032Q9",
+          "035Zv",
+          "032n8",
+          "03XMf",
+          "03vjy",
+          "0376d",
+          "035wy",
+          "03Sfp",
+          "03w2M"
+        ]
+      },
+      {
+        "reference": "Lev.16.30",
+        "parent_archive_path": "AtonementStructure/Atonement-OSHB.xml",
+        "parent_sha256": "a133609289d89dc15b9e7f634242ebbffa73f15bc6fd157133c55c2bd2b64748",
+        "original_source_locator": {
+          "ref": "Lev.16.30",
+          "path": "wlc/Lev.xml",
+          "start": 7300,
+          "end": 7312,
+          "blob_sha": "71dca6003694912dd283b5d4f7e98d0790a123f6"
+        },
+        "token_ids": [
+          "03N4i",
+          "0319Y",
+          "039mG",
+          "03a7q",
+          "03cvq",
+          "03rxp",
+          "03wPK",
+          "03fvj",
+          "03w3p",
+          "03Wk4",
+          "03Axf",
+          "03puY"
+        ]
+      },
+      {
+        "reference": "Lev.16.31",
+        "parent_archive_path": "AtonementStructure/Atonement-OSHB.xml",
+        "parent_sha256": "a133609289d89dc15b9e7f634242ebbffa73f15bc6fd157133c55c2bd2b64748",
+        "original_source_locator": {
+          "ref": "Lev.16.31",
+          "path": "wlc/Lev.xml",
+          "start": 7313,
+          "end": 7322,
+          "blob_sha": "71dca6003694912dd283b5d4f7e98d0790a123f6"
+        },
+        "token_ids": [
+          "033Fa",
+          "03PGg",
+          "03fPg",
+          "03PNH",
+          "03u5F",
+          "03czP",
+          "03ktp",
+          "03zBm",
+          "03DPD"
+        ]
+      },
+      {
+        "reference": "Lev.16.32",
+        "parent_archive_path": "AtonementStructure/Atonement-OSHB.xml",
+        "parent_sha256": "a133609289d89dc15b9e7f634242ebbffa73f15bc6fd157133c55c2bd2b64748",
+        "original_source_locator": {
+          "ref": "Lev.16.32",
+          "path": "wlc/Lev.xml",
+          "start": 7323,
+          "end": 7339,
+          "blob_sha": "71dca6003694912dd283b5d4f7e98d0790a123f6"
+        },
+        "token_ids": [
+          "03KfD",
+          "034D8",
+          "03h9p",
+          "03ofC",
+          "03qYG",
+          "03k3C",
+          "0344D",
+          "03JuG",
+          "03Std",
+          "03V7p",
+          "03sEg",
+          "03qYw",
+          "03gBf",
+          "03Uoj",
+          "03LLg",
+          "03pyP",
+          "03Eyr",
+          "03g2a"
+        ]
+      },
+      {
+        "reference": "Lev.16.33",
+        "parent_archive_path": "AtonementStructure/Atonement-OSHB.xml",
+        "parent_sha256": "a133609289d89dc15b9e7f634242ebbffa73f15bc6fd157133c55c2bd2b64748",
+        "original_source_locator": {
+          "ref": "Lev.16.33",
+          "path": "wlc/Lev.xml",
+          "start": 7340,
+          "end": 7353,
+          "blob_sha": "71dca6003694912dd283b5d4f7e98d0790a123f6"
+        },
+        "token_ids": [
+          "033Lw",
+          "03YMk",
+          "03wTg",
+          "03csp",
+          "03573",
+          "03xK6",
+          "03YnE",
+          "03HbH",
+          "03eZp",
+          "03ZC6",
+          "03bR3",
+          "03sVc",
+          "033cA",
+          "03SNK",
+          "03cHp",
+          "03uat",
+          "03oHU"
+        ]
+      },
+      {
+        "reference": "Lev.16.34",
+        "parent_archive_path": "AtonementStructure/Atonement-OSHB.xml",
+        "parent_sha256": "a133609289d89dc15b9e7f634242ebbffa73f15bc6fd157133c55c2bd2b64748",
+        "original_source_locator": {
+          "ref": "Lev.16.34",
+          "path": "wlc/Lev.xml",
+          "start": 7354,
+          "end": 7371,
+          "blob_sha": "71dca6003694912dd283b5d4f7e98d0790a123f6"
+        },
+        "token_ids": [
+          "038Rs",
+          "03H3i",
+          "036TM",
+          "03hob",
+          "03BWa",
+          "03kxc",
+          "035bN",
+          "03Djm",
+          "03Qy5",
+          "039mQ",
+          "03Lyh",
+          "03jPZ",
+          "03gKU",
+          "03ErM",
+          "03p8S",
+          "03sub",
+          "03nQZ",
+          "03iuA",
+          "038or"
+        ]
+      },
+      {
+        "reference": "Lev.16.6",
+        "parent_archive_path": "AtonementStructure/Atonement-OSHB.xml",
+        "parent_sha256": "a133609289d89dc15b9e7f634242ebbffa73f15bc6fd157133c55c2bd2b64748",
+        "original_source_locator": {
+          "ref": "Lev.16.6",
+          "path": "wlc/Lev.xml",
+          "start": 6931,
+          "end": 6941,
+          "blob_sha": "71dca6003694912dd283b5d4f7e98d0790a123f6"
+        },
+        "token_ids": [
+          "03vQR",
+          "03cab",
+          "03A5y",
+          "03BKA",
+          "03B6D",
+          "03bx9",
+          "03kw8",
+          "03ugJ",
+          "03oT3",
+          "037n5",
+          "03zjF"
+        ]
+      },
+      {
+        "reference": "Lev.16.7",
+        "parent_archive_path": "AtonementStructure/Atonement-OSHB.xml",
+        "parent_sha256": "a133609289d89dc15b9e7f634242ebbffa73f15bc6fd157133c55c2bd2b64748",
+        "original_source_locator": {
+          "ref": "Lev.16.7",
+          "path": "wlc/Lev.xml",
+          "start": 6942,
+          "end": 6953,
+          "blob_sha": "71dca6003694912dd283b5d4f7e98d0790a123f6"
+        },
+        "token_ids": [
+          "032wq",
+          "03TKy",
+          "03Zvg",
+          "03Xdn",
+          "03ewY",
+          "03wyg",
+          "03V4B",
+          "03Noa",
+          "03gYC",
+          "03QQa",
+          "03q6Z"
+        ]
+      },
+      {
+        "reference": "Lev.16.8",
+        "parent_archive_path": "AtonementStructure/Atonement-OSHB.xml",
+        "parent_sha256": "a133609289d89dc15b9e7f634242ebbffa73f15bc6fd157133c55c2bd2b64748",
+        "original_source_locator": {
+          "ref": "Lev.16.8",
+          "path": "wlc/Lev.xml",
+          "start": 6954,
+          "end": 6966,
+          "blob_sha": "71dca6003694912dd283b5d4f7e98d0790a123f6"
+        },
+        "token_ids": [
+          "03ZLy",
+          "03BzT",
+          "03TJK",
+          "039kM",
+          "03ZPK",
+          "03Gh3",
+          "03SCi",
+          "038NS",
+          "03MPG",
+          "03SXf",
+          "03cJc",
+          "033Fn"
+        ]
+      },
+      {
+        "reference": "Lev.16.9",
+        "parent_archive_path": "AtonementStructure/Atonement-OSHB.xml",
+        "parent_sha256": "a133609289d89dc15b9e7f634242ebbffa73f15bc6fd157133c55c2bd2b64748",
+        "original_source_locator": {
+          "ref": "Lev.16.9",
+          "path": "wlc/Lev.xml",
+          "start": 6967,
+          "end": 6978,
+          "blob_sha": "71dca6003694912dd283b5d4f7e98d0790a123f6"
+        },
+        "token_ids": [
+          "03eQR",
+          "03RFU",
+          "03bpA",
+          "03PmA",
+          "03nc7",
+          "038xD",
+          "03QjA",
+          "03Wov",
+          "03p1C",
+          "034eP",
+          "03dDU"
+        ]
+      },
+      {
+        "reference": "Lev.17.10",
+        "parent_archive_path": "AtonementStructure/Atonement-OSHB.xml",
+        "parent_sha256": "a133609289d89dc15b9e7f634242ebbffa73f15bc6fd157133c55c2bd2b64748",
+        "original_source_locator": {
+          "ref": "Lev.17.10",
+          "path": "wlc/Lev.xml",
+          "start": 7518,
+          "end": 7538,
+          "blob_sha": "71dca6003694912dd283b5d4f7e98d0790a123f6"
+        },
+        "token_ids": [
+          "03ZRV",
+          "0385A",
+          "03NbA",
+          "03XRR",
+          "03cYP",
+          "03gVU",
+          "03r2X",
+          "03Zzp",
+          "03qoq",
+          "03w9K",
+          "03dir",
+          "03E6H",
+          "039ov",
+          "03BYz",
+          "03HXB",
+          "03TmX",
+          "03LiC",
+          "038kj",
+          "03mCW",
+          "03gqX",
+          "03Df6",
+          "03oMA"
+        ]
+      },
+      {
+        "reference": "Lev.17.11",
+        "parent_archive_path": "AtonementStructure/Atonement-OSHB.xml",
+        "parent_sha256": "a133609289d89dc15b9e7f634242ebbffa73f15bc6fd157133c55c2bd2b64748",
+        "original_source_locator": {
+          "ref": "Lev.17.11",
+          "path": "wlc/Lev.xml",
+          "start": 7539,
+          "end": 7555,
+          "blob_sha": "71dca6003694912dd283b5d4f7e98d0790a123f6"
+        },
+        "token_ids": [
+          "03Mcf",
+          "03uXp",
+          "038qn",
+          "03DX6",
+          "03A18",
+          "03iSv",
+          "03qx9",
+          "03qBT",
+          "03jYZ",
+          "03Az7",
+          "03d3f",
+          "03byp",
+          "03pWc",
+          "03GcR",
+          "03NKo",
+          "03qzH",
+          "03ADc",
+          "03p3z"
+        ]
+      },
+      {
+        "reference": "Lev.17.12",
+        "parent_archive_path": "AtonementStructure/Atonement-OSHB.xml",
+        "parent_sha256": "a133609289d89dc15b9e7f634242ebbffa73f15bc6fd157133c55c2bd2b64748",
+        "original_source_locator": {
+          "ref": "Lev.17.12",
+          "path": "wlc/Lev.xml",
+          "start": 7556,
+          "end": 7571,
+          "blob_sha": "71dca6003694912dd283b5d4f7e98d0790a123f6"
+        },
+        "token_ids": [
+          "038BY",
+          "03g6B",
+          "034LX",
+          "03kze",
+          "03CJA",
+          "03FmZ",
+          "03nZ5",
+          "03q5L",
+          "03htW",
+          "03YCR",
+          "03Tng",
+          "03AG9",
+          "03veU",
+          "03CoA",
+          "03rKD",
+          "037RJ",
+          "0357Q"
+        ]
+      },
+      {
+        "reference": "Lev.17.13",
+        "parent_archive_path": "AtonementStructure/Atonement-OSHB.xml",
+        "parent_sha256": "a133609289d89dc15b9e7f634242ebbffa73f15bc6fd157133c55c2bd2b64748",
+        "original_source_locator": {
+          "ref": "Lev.17.13",
+          "path": "wlc/Lev.xml",
+          "start": 7572,
+          "end": 7591,
+          "blob_sha": "71dca6003694912dd283b5d4f7e98d0790a123f6"
+        },
+        "token_ids": [
+          "03SqN",
+          "03AMy",
+          "03U3z",
+          "03SGK",
+          "03Qtc",
+          "03MiW",
+          "03LQC",
+          "033df",
+          "0361t",
+          "03g9U",
+          "03J78",
+          "03Mf9",
+          "03ARq",
+          "03W24",
+          "03Sau",
+          "03sbY",
+          "03oxz",
+          "03ZpB",
+          "031bx",
+          "03xRA",
+          "03CvE"
+        ]
+      },
+      {
+        "reference": "Lev.17.14",
+        "parent_archive_path": "AtonementStructure/Atonement-OSHB.xml",
+        "parent_sha256": "a133609289d89dc15b9e7f634242ebbffa73f15bc6fd157133c55c2bd2b64748",
+        "original_source_locator": {
+          "ref": "Lev.17.14",
+          "path": "wlc/Lev.xml",
+          "start": 7592,
+          "end": 7612,
+          "blob_sha": "71dca6003694912dd283b5d4f7e98d0790a123f6"
+        },
+        "token_ids": [
+          "03Naj",
+          "03mc7",
+          "03HDd",
+          "036Lu",
+          "03Bre",
+          "03wyD",
+          "039v5",
+          "03uBa",
+          "036e3",
+          "03Gmz",
+          "034Zj",
+          "035jS",
+          "032oN",
+          "03xTt",
+          "039sn",
+          "03Hwe",
+          "03pQs",
+          "036DP",
+          "03t2h",
+          "032HK",
+          "03Ews",
+          "03PUW",
+          "03zuK",
+          "03JQu"
+        ]
+      },
+      {
+        "reference": "Lev.19.2",
+        "parent_archive_path": "AtonementStructure/Atonement-OSHB.xml",
+        "parent_sha256": "a133609289d89dc15b9e7f634242ebbffa73f15bc6fd157133c55c2bd2b64748",
+        "original_source_locator": {
+          "ref": "Lev.19.2",
+          "path": "wlc/Lev.xml",
+          "start": 8016,
+          "end": 8029,
+          "blob_sha": "71dca6003694912dd283b5d4f7e98d0790a123f6"
+        },
+        "token_ids": [
+          "03FZr",
+          "03upQ",
+          "03VzQ",
+          "03Ym9",
+          "03xhV",
+          "03rLw",
+          "03tc3",
+          "03Asj",
+          "03ZFJ",
+          "03G2v",
+          "03pGd",
+          "03S8b",
+          "03QfR",
+          "03a9L",
+          "0387i"
+        ]
+      },
+      {
+        "reference": "Lev.20.7",
+        "parent_archive_path": "AtonementStructure/Atonement-OSHB.xml",
+        "parent_sha256": "a133609289d89dc15b9e7f634242ebbffa73f15bc6fd157133c55c2bd2b64748",
+        "original_source_locator": {
+          "ref": "Lev.20.7",
+          "path": "wlc/Lev.xml",
+          "start": 8567,
+          "end": 8575,
+          "blob_sha": "71dca6003694912dd283b5d4f7e98d0790a123f6"
+        },
+        "token_ids": [
+          "03Pwu",
+          "03oJA",
+          "03RZU",
+          "03APK",
+          "036iD",
+          "033AW",
+          "03WiP"
+        ]
+      },
+      {
+        "reference": "Lev.20.8",
+        "parent_archive_path": "AtonementStructure/Atonement-OSHB.xml",
+        "parent_sha256": "a133609289d89dc15b9e7f634242ebbffa73f15bc6fd157133c55c2bd2b64748",
+        "original_source_locator": {
+          "ref": "Lev.20.8",
+          "path": "wlc/Lev.xml",
+          "start": 8576,
+          "end": 8584,
+          "blob_sha": "71dca6003694912dd283b5d4f7e98d0790a123f6"
+        },
+        "token_ids": [
+          "03RPe",
+          "031Rt",
+          "037PY",
+          "03gp2",
+          "03kRK",
+          "03z8t",
+          "03DXo",
+          "03kTz"
+        ]
+      },
+      {
+        "reference": "Lev.4.18",
+        "parent_archive_path": "AtonementStructure/Atonement-OSHB.xml",
+        "parent_sha256": "a133609289d89dc15b9e7f634242ebbffa73f15bc6fd157133c55c2bd2b64748",
+        "original_source_locator": {
+          "ref": "Lev.4.18",
+          "path": "wlc/Lev.xml",
+          "start": 1262,
+          "end": 1283,
+          "blob_sha": "71dca6003694912dd283b5d4f7e98d0790a123f6"
+        },
+        "token_ids": [
+          "03kbc",
+          "03baF",
+          "03ZNU",
+          "03KqQ",
+          "03gLV",
+          "03KTp",
+          "03rzR",
+          "03bh3",
+          "03duZ",
+          "03YHi",
+          "03GV7",
+          "03A76",
+          "03eHZ",
+          "03ycY",
+          "03ejK",
+          "03Jb3",
+          "03XXt",
+          "03rKT",
+          "03Q8c",
+          "03rHh",
+          "03mUo",
+          "03Hfj",
+          "03ACV",
+          "03ioH"
+        ]
+      },
+      {
+        "reference": "Lev.4.19",
+        "parent_archive_path": "AtonementStructure/Atonement-OSHB.xml",
+        "parent_sha256": "a133609289d89dc15b9e7f634242ebbffa73f15bc6fd157133c55c2bd2b64748",
+        "original_source_locator": {
+          "ref": "Lev.4.19",
+          "path": "wlc/Lev.xml",
+          "start": 1284,
+          "end": 1291,
+          "blob_sha": "71dca6003694912dd283b5d4f7e98d0790a123f6"
+        },
+        "token_ids": [
+          "03FCG",
+          "037Jo",
+          "03wKF",
+          "03YU5",
+          "03xmV",
+          "03ZvX",
+          "037Ch"
+        ]
+      },
+      {
+        "reference": "Lev.4.20",
+        "parent_archive_path": "AtonementStructure/Atonement-OSHB.xml",
+        "parent_sha256": "a133609289d89dc15b9e7f634242ebbffa73f15bc6fd157133c55c2bd2b64748",
+        "original_source_locator": {
+          "ref": "Lev.4.20",
+          "path": "wlc/Lev.xml",
+          "start": 1292,
+          "end": 1306,
+          "blob_sha": "71dca6003694912dd283b5d4f7e98d0790a123f6"
+        },
+        "token_ids": [
+          "03S67",
+          "03Hmd",
+          "034Yz",
+          "03zbA",
+          "03koP",
+          "03Mdv",
+          "03TXv",
+          "03pbV",
+          "03MSY",
+          "03GXC",
+          "03Y6k",
+          "03ctR",
+          "03Qq3",
+          "03GdR"
+        ]
+      },
+      {
+        "reference": "Lev.4.26",
+        "parent_archive_path": "AtonementStructure/Atonement-OSHB.xml",
+        "parent_sha256": "a133609289d89dc15b9e7f634242ebbffa73f15bc6fd157133c55c2bd2b64748",
+        "original_source_locator": {
+          "ref": "Lev.4.26",
+          "path": "wlc/Lev.xml",
+          "start": 1383,
+          "end": 1397,
+          "blob_sha": "71dca6003694912dd283b5d4f7e98d0790a123f6"
+        },
+        "token_ids": [
+          "03RqC",
+          "03ESM",
+          "03mCp",
+          "03DCR",
+          "039jq",
+          "03uFy",
+          "03rnW",
+          "03to2",
+          "03XrY",
+          "034De",
+          "03dPn",
+          "03Qve",
+          "033dz",
+          "03vcq"
+        ]
+      },
+      {
+        "reference": "Lev.5.1",
+        "parent_archive_path": "AtonementStructure/Atonement-OSHB.xml",
+        "parent_sha256": "a133609289d89dc15b9e7f634242ebbffa73f15bc6fd157133c55c2bd2b64748",
+        "original_source_locator": {
+          "ref": "Lev.5.1",
+          "path": "wlc/Lev.xml",
+          "start": 1541,
+          "end": 1557,
+          "blob_sha": "71dca6003694912dd283b5d4f7e98d0790a123f6"
+        },
+        "token_ids": [
+          "037YZ",
+          "03DLP",
+          "03Wgd",
+          "03tA5",
+          "03FQu",
+          "03rxc",
+          "03185",
+          "03ssA",
+          "03un2",
+          "034Ei",
+          "03wp8",
+          "03fZr",
+          "03qsm",
+          "03Yvd",
+          "03qo8",
+          "03Rvz",
+          "03UiP"
+        ]
+      },
+      {
+        "reference": "Lev.5.10",
+        "parent_archive_path": "AtonementStructure/Atonement-OSHB.xml",
+        "parent_sha256": "a133609289d89dc15b9e7f634242ebbffa73f15bc6fd157133c55c2bd2b64748",
+        "original_source_locator": {
+          "ref": "Lev.5.10",
+          "path": "wlc/Lev.xml",
+          "start": 1703,
+          "end": 1716,
+          "blob_sha": "71dca6003694912dd283b5d4f7e98d0790a123f6"
+        },
+        "token_ids": [
+          "03KGa",
+          "03jzU",
+          "033ws",
+          "03nkE",
+          "03UeK",
+          "03CYD",
+          "039gs",
+          "03GTQ",
+          "03gKo",
+          "03oZb",
+          "03KCy",
+          "03juz",
+          "03DH2"
+        ]
+      },
+      {
+        "reference": "Lev.5.11",
+        "parent_archive_path": "AtonementStructure/Atonement-OSHB.xml",
+        "parent_sha256": "a133609289d89dc15b9e7f634242ebbffa73f15bc6fd157133c55c2bd2b64748",
+        "original_source_locator": {
+          "ref": "Lev.5.11",
+          "path": "wlc/Lev.xml",
+          "start": 1717,
+          "end": 1743,
+          "blob_sha": "71dca6003694912dd283b5d4f7e98d0790a123f6"
+        },
+        "token_ids": [
+          "034VF",
+          "0372H",
+          "0325j",
+          "03Vo3",
+          "03dhD",
+          "036uw",
+          "03zjv",
+          "031Mn",
+          "036qW",
+          "03Zjx",
+          "03aoZ",
+          "03EJP",
+          "034HM",
+          "03EjA",
+          "03E1f",
+          "03Hwq",
+          "03MWU",
+          "03vD2",
+          "03ygZ",
+          "036YP",
+          "03UhH",
+          "03MSM",
+          "03TYN",
+          "03cMr",
+          "034Up",
+          "03pa1",
+          "03GDg",
+          "03ZxK",
+          "03KpZ",
+          "03nwq"
+        ]
+      },
+      {
+        "reference": "Lev.5.12",
+        "parent_archive_path": "AtonementStructure/Atonement-OSHB.xml",
+        "parent_sha256": "a133609289d89dc15b9e7f634242ebbffa73f15bc6fd157133c55c2bd2b64748",
+        "original_source_locator": {
+          "ref": "Lev.5.12",
+          "path": "wlc/Lev.xml",
+          "start": 1744,
+          "end": 1761,
+          "blob_sha": "71dca6003694912dd283b5d4f7e98d0790a123f6"
+        },
+        "token_ids": [
+          "03Lgy",
+          "035AY",
+          "03HUX",
+          "03RYU",
+          "033Q1",
+          "03ikx",
+          "035Xt",
+          "038jj",
+          "033v4",
+          "03hFh",
+          "033it",
+          "03pf7",
+          "03Dne",
+          "03fqZ",
+          "037ev",
+          "03eWV",
+          "03DUZ"
+        ]
+      },
+      {
+        "reference": "Lev.5.13",
+        "parent_archive_path": "AtonementStructure/Atonement-OSHB.xml",
+        "parent_sha256": "a133609289d89dc15b9e7f634242ebbffa73f15bc6fd157133c55c2bd2b64748",
+        "original_source_locator": {
+          "ref": "Lev.5.13",
+          "path": "wlc/Lev.xml",
+          "start": 1762,
+          "end": 1776,
+          "blob_sha": "71dca6003694912dd283b5d4f7e98d0790a123f6"
+        },
+        "token_ids": [
+          "03abv",
+          "039XH",
+          "03tui",
+          "035mW",
+          "039p4",
+          "031AP",
+          "03Dh6",
+          "03q22",
+          "03Z1p",
+          "034mF",
+          "03PJU",
+          "03eKG",
+          "03Anx",
+          "03kWB"
+        ]
+      },
+      {
+        "reference": "Lev.5.14",
+        "parent_archive_path": "AtonementStructure/Atonement-OSHB.xml",
+        "parent_sha256": "a133609289d89dc15b9e7f634242ebbffa73f15bc6fd157133c55c2bd2b64748",
+        "original_source_locator": {
+          "ref": "Lev.5.14",
+          "path": "wlc/Lev.xml",
+          "start": 1777,
+          "end": 1782,
+          "blob_sha": "71dca6003694912dd283b5d4f7e98d0790a123f6"
+        },
+        "token_ids": [
+          "0326j",
+          "03ZiN",
+          "03NAb",
+          "03NJS",
+          "03S4e"
+        ]
+      },
+      {
+        "reference": "Lev.5.15",
+        "parent_archive_path": "AtonementStructure/Atonement-OSHB.xml",
+        "parent_sha256": "a133609289d89dc15b9e7f634242ebbffa73f15bc6fd157133c55c2bd2b64748",
+        "original_source_locator": {
+          "ref": "Lev.5.15",
+          "path": "wlc/Lev.xml",
+          "start": 1783,
+          "end": 1801,
+          "blob_sha": "71dca6003694912dd283b5d4f7e98d0790a123f6"
+        },
+        "token_ids": [
+          "03cZG",
+          "03Nqf",
+          "03tKV",
+          "03hpd",
+          "03CAC",
+          "03MBs",
+          "03uCk",
+          "03KHf",
+          "03bcM",
+          "03mry",
+          "03e4r",
+          "03rFe",
+          "03bu5",
+          "03nfi",
+          "03kkD",
+          "03EPr",
+          "03KoZ",
+          "03A4n",
+          "03Eq3",
+          "034c8",
+          "03Npb",
+          "03ETF"
+        ]
+      },
+      {
+        "reference": "Lev.5.16",
+        "parent_archive_path": "AtonementStructure/Atonement-OSHB.xml",
+        "parent_sha256": "a133609289d89dc15b9e7f634242ebbffa73f15bc6fd157133c55c2bd2b64748",
+        "original_source_locator": {
+          "ref": "Lev.5.16",
+          "path": "wlc/Lev.xml",
+          "start": 1802,
+          "end": 1822,
+          "blob_sha": "71dca6003694912dd283b5d4f7e98d0790a123f6"
+        },
+        "token_ids": [
+          "03TmV",
+          "03tBT",
+          "03BBm",
+          "03qKL",
+          "03qip",
+          "03p4D",
+          "03G5R",
+          "03GXr",
+          "03XSa",
+          "03bsA",
+          "03nnJ",
+          "03b2r",
+          "03Tzx",
+          "03fTQ",
+          "03nCu",
+          "03Gds",
+          "039cC",
+          "03Y4b",
+          "03RWu",
+          "03MLc"
+        ]
+      },
+      {
+        "reference": "Lev.5.2",
+        "parent_archive_path": "AtonementStructure/Atonement-OSHB.xml",
+        "parent_sha256": "a133609289d89dc15b9e7f634242ebbffa73f15bc6fd157133c55c2bd2b64748",
+        "original_source_locator": {
+          "ref": "Lev.5.2",
+          "path": "wlc/Lev.xml",
+          "start": 1558,
+          "end": 1583,
+          "blob_sha": "71dca6003694912dd283b5d4f7e98d0790a123f6"
+        },
+        "token_ids": [
+          "03zc2",
+          "03jWU",
+          "03WRL",
+          "03MEe",
+          "03Lz7",
+          "03C5b",
+          "03KGK",
+          "03V8j",
+          "03PaR",
+          "03Env",
+          "038Dt",
+          "03iSw",
+          "03cX6",
+          "03nM3",
+          "037Xe",
+          "03noN",
+          "03hHR",
+          "03CoS",
+          "03KXg",
+          "03Gq2",
+          "03sk8",
+          "03Vfr",
+          "03tkY",
+          "03r5i"
+        ]
+      },
+      {
+        "reference": "Lev.5.3",
+        "parent_archive_path": "AtonementStructure/Atonement-OSHB.xml",
+        "parent_sha256": "a133609289d89dc15b9e7f634242ebbffa73f15bc6fd157133c55c2bd2b64748",
+        "original_source_locator": {
+          "ref": "Lev.5.3",
+          "path": "wlc/Lev.xml",
+          "start": 1584,
+          "end": 1600,
+          "blob_sha": "71dca6003694912dd283b5d4f7e98d0790a123f6"
+        },
+        "token_ids": [
+          "032bH",
+          "03wCy",
+          "032ee",
+          "03b7E",
+          "0345a",
+          "03Gby",
+          "03t6e",
+          "034wi",
+          "03LNA",
+          "03bU4",
+          "03R6Q",
+          "03LiE",
+          "03uCS",
+          "03taS",
+          "03Erp"
+        ]
+      },
+      {
+        "reference": "Lev.5.4",
+        "parent_archive_path": "AtonementStructure/Atonement-OSHB.xml",
+        "parent_sha256": "a133609289d89dc15b9e7f634242ebbffa73f15bc6fd157133c55c2bd2b64748",
+        "original_source_locator": {
+          "ref": "Lev.5.4",
+          "path": "wlc/Lev.xml",
+          "start": 1601,
+          "end": 1623,
+          "blob_sha": "71dca6003694912dd283b5d4f7e98d0790a123f6"
+        },
+        "token_ids": [
+          "03azc",
+          "03HpH",
+          "03wcd",
+          "03DR2",
+          "038MF",
+          "035wJ",
+          "03AuA",
+          "03pa7",
+          "031Q7",
+          "03147",
+          "03qpX",
+          "03eEg",
+          "03FHa",
+          "03ExS",
+          "0316M",
+          "03nj6",
+          "037hm",
+          "03yrZ",
+          "03cpd",
+          "03QR7",
+          "03388"
+        ]
+      },
+      {
+        "reference": "Lev.5.5",
+        "parent_archive_path": "AtonementStructure/Atonement-OSHB.xml",
+        "parent_sha256": "a133609289d89dc15b9e7f634242ebbffa73f15bc6fd157133c55c2bd2b64748",
+        "original_source_locator": {
+          "ref": "Lev.5.5",
+          "path": "wlc/Lev.xml",
+          "start": 1624,
+          "end": 1633,
+          "blob_sha": "71dca6003694912dd283b5d4f7e98d0790a123f6"
+        },
+        "token_ids": [
+          "03D9B",
+          "03KQr",
+          "03bRM",
+          "03TPs",
+          "03Mef",
+          "03UeD",
+          "03Ddz",
+          "03VYG",
+          "03zd1"
+        ]
+      },
+      {
+        "reference": "Lev.5.6",
+        "parent_archive_path": "AtonementStructure/Atonement-OSHB.xml",
+        "parent_sha256": "a133609289d89dc15b9e7f634242ebbffa73f15bc6fd157133c55c2bd2b64748",
+        "original_source_locator": {
+          "ref": "Lev.5.6",
+          "path": "wlc/Lev.xml",
+          "start": 1634,
+          "end": 1652,
+          "blob_sha": "71dca6003694912dd283b5d4f7e98d0790a123f6"
+        },
+        "token_ids": [
+          "03mw6",
+          "034AV",
+          "03RJM",
+          "03ZPm",
+          "03aZX",
+          "03QJg",
+          "03P5E",
+          "03yrH",
+          "03sud",
+          "03id4",
+          "03rbK",
+          "03fQG",
+          "03HAz",
+          "03J4B",
+          "03cc4",
+          "03oRq",
+          "03cUw",
+          "03MVU",
+          "03CE4",
+          "03Li4"
+        ]
+      },
+      {
+        "reference": "Lev.5.7",
+        "parent_archive_path": "AtonementStructure/Atonement-OSHB.xml",
+        "parent_sha256": "a133609289d89dc15b9e7f634242ebbffa73f15bc6fd157133c55c2bd2b64748",
+        "original_source_locator": {
+          "ref": "Lev.5.7",
+          "path": "wlc/Lev.xml",
+          "start": 1653,
+          "end": 1673,
+          "blob_sha": "71dca6003694912dd283b5d4f7e98d0790a123f6"
+        },
+        "token_ids": [
+          "03L6s",
+          "03g5n",
+          "03jmB",
+          "03kmE",
+          "03hyH",
+          "03DMx",
+          "03D1c",
+          "03sgn",
+          "03cLA",
+          "03Jrt",
+          "03jwP",
+          "03XZe",
+          "03dip",
+          "03f7v",
+          "035hr",
+          "03RDs",
+          "03Tvm",
+          "031vy",
+          "03JzC",
+          "03Pv9",
+          "03u6Y",
+          "03iTM"
+        ]
+      },
+      {
+        "reference": "Lev.5.8",
+        "parent_archive_path": "AtonementStructure/Atonement-OSHB.xml",
+        "parent_sha256": "a133609289d89dc15b9e7f634242ebbffa73f15bc6fd157133c55c2bd2b64748",
+        "original_source_locator": {
+          "ref": "Lev.5.8",
+          "path": "wlc/Lev.xml",
+          "start": 1674,
+          "end": 1688,
+          "blob_sha": "71dca6003694912dd283b5d4f7e98d0790a123f6"
+        },
+        "token_ids": [
+          "03jDe",
+          "03uHz",
+          "032iJ",
+          "03evD",
+          "03vKo",
+          "03mvJ",
+          "03pDQ",
+          "03deG",
+          "03Nvj",
+          "03Gye",
+          "03qCo",
+          "03h3K",
+          "03USJ",
+          "03rMp",
+          "03sd2",
+          "03Ssu"
+        ]
+      },
+      {
+        "reference": "Lev.5.9",
+        "parent_archive_path": "AtonementStructure/Atonement-OSHB.xml",
+        "parent_sha256": "a133609289d89dc15b9e7f634242ebbffa73f15bc6fd157133c55c2bd2b64748",
+        "original_source_locator": {
+          "ref": "Lev.5.9",
+          "path": "wlc/Lev.xml",
+          "start": 1689,
+          "end": 1702,
+          "blob_sha": "71dca6003694912dd283b5d4f7e98d0790a123f6"
+        },
+        "token_ids": [
+          "03x1x",
+          "03w5T",
+          "03FrL",
+          "03q3X",
+          "03YjW",
+          "034i9",
+          "03Afw",
+          "03Vcq",
+          "03eF7",
+          "03wPX",
+          "03tUi",
+          "03S6i",
+          "03KNH",
+          "03XUc"
+        ]
+      },
+      {
+        "reference": "Mic.6.6",
+        "parent_archive_path": "AtonementStructure/Atonement-OSHB.xml",
+        "parent_sha256": "a133609289d89dc15b9e7f634242ebbffa73f15bc6fd157133c55c2bd2b64748",
+        "original_source_locator": {
+          "ref": "Mic.6.6",
+          "path": "wlc/Mic.xml",
+          "start": 1424,
+          "end": 1436,
+          "blob_sha": "91f1eb9525085bdf34d5554d93e38943ea350452"
+        },
+        "token_ids": [
+          "33c7o",
+          "332Ss",
+          "33JyU",
+          "33uF7",
+          "33fbk",
+          "33RxS",
+          "33PTT",
+          "331bY",
+          "33GMz",
+          "33uCN",
+          "33Wmn"
+        ]
+      },
+      {
+        "reference": "Mic.6.7",
+        "parent_archive_path": "AtonementStructure/Atonement-OSHB.xml",
+        "parent_sha256": "a133609289d89dc15b9e7f634242ebbffa73f15bc6fd157133c55c2bd2b64748",
+        "original_source_locator": {
+          "ref": "Mic.6.7",
+          "path": "wlc/Mic.xml",
+          "start": 1437,
+          "end": 1451,
+          "blob_sha": "91f1eb9525085bdf34d5554d93e38943ea350452"
+        },
+        "token_ids": [
+          "33Lri",
+          "33ymB",
+          "33fac",
+          "33X2q",
+          "339d7",
+          "33bj4",
+          "33ZRD",
+          "33iFV",
+          "33JzQ",
+          "33qbn",
+          "33WeU",
+          "33TMW",
+          "33KvW",
+          "33wz5"
+        ]
+      },
+      {
+        "reference": "Mic.6.8",
+        "parent_archive_path": "AtonementStructure/Atonement-OSHB.xml",
+        "parent_sha256": "a133609289d89dc15b9e7f634242ebbffa73f15bc6fd157133c55c2bd2b64748",
+        "original_source_locator": {
+          "ref": "Mic.6.8",
+          "path": "wlc/Mic.xml",
+          "start": 1452,
+          "end": 1469,
+          "blob_sha": "91f1eb9525085bdf34d5554d93e38943ea350452"
+        },
+        "token_ids": [
+          "33g5b",
+          "336Cg",
+          "33cqw",
+          "3376C",
+          "33t1W",
+          "33vfm",
+          "33pjd",
+          "33Atm",
+          "33vFb",
+          "33sFr",
+          "33Q98",
+          "33e6Q",
+          "33Zzk",
+          "33Ynf",
+          "335pP",
+          "33Xxj",
+          "33eNB",
+          "33r8g",
+          "33sJk"
+        ]
+      },
+      {
+        "reference": "Num.17.11",
+        "parent_archive_path": "AtonementStructure/Atonement-OSHB.xml",
+        "parent_sha256": "a133609289d89dc15b9e7f634242ebbffa73f15bc6fd157133c55c2bd2b64748",
+        "original_source_locator": {
+          "ref": "Num.17.11",
+          "path": "wlc/Num.xml",
+          "start": 8749,
+          "end": 8773,
+          "blob_sha": "15339e5a99c7900cf37810f8d6d7f18c59ad0aa0"
+        },
+        "token_ids": [
+          "04HEQ",
+          "04Zrg",
+          "04Jb7",
+          "04gGi",
+          "04ETT",
+          "04uax",
+          "04gN6",
+          "04Jyu",
+          "04RyA",
+          "04UFq",
+          "04LyZ",
+          "04E3h",
+          "0463g",
+          "04ST5",
+          "04tJf",
+          "048fM",
+          "04QTt",
+          "042C1",
+          "04o84",
+          "04f8Y",
+          "04Nun",
+          "049u1",
+          "04xHm",
+          "04otK",
+          "04syA",
+          "04dfy",
+          "04Wm4"
+        ]
+      },
+      {
+        "reference": "Num.17.12",
+        "parent_archive_path": "AtonementStructure/Atonement-OSHB.xml",
+        "parent_sha256": "a133609289d89dc15b9e7f634242ebbffa73f15bc6fd157133c55c2bd2b64748",
+        "original_source_locator": {
+          "ref": "Num.17.12",
+          "path": "wlc/Num.xml",
+          "start": 8774,
+          "end": 8794,
+          "blob_sha": "15339e5a99c7900cf37810f8d6d7f18c59ad0aa0"
+        },
+        "token_ids": [
+          "04g9f",
+          "04f8Q",
+          "04fFA",
+          "042XW",
+          "04QWt",
+          "04Qzv",
+          "04buk",
+          "04qeo",
+          "04ZHC",
+          "04fDd",
+          "04318",
+          "04jLb",
+          "04nNQ",
+          "04BXH",
+          "04ZqU",
+          "04nj3",
+          "04FvS",
+          "04xim",
+          "04akA"
+        ]
+      },
+      {
+        "reference": "Num.17.13",
+        "parent_archive_path": "AtonementStructure/Atonement-OSHB.xml",
+        "parent_sha256": "a133609289d89dc15b9e7f634242ebbffa73f15bc6fd157133c55c2bd2b64748",
+        "original_source_locator": {
+          "ref": "Num.17.13",
+          "path": "wlc/Num.xml",
+          "start": 8795,
+          "end": 8803,
+          "blob_sha": "15339e5a99c7900cf37810f8d6d7f18c59ad0aa0"
+        },
+        "token_ids": [
+          "04gKu",
+          "04TzQ",
+          "041UE",
+          "04kxv",
+          "04UMS",
+          "047xb",
+          "04sKH"
+        ]
+      },
+      {
+        "reference": "Ps.40.7",
+        "parent_archive_path": "AtonementStructure/Atonement-OSHB.xml",
+        "parent_sha256": "a133609289d89dc15b9e7f634242ebbffa73f15bc6fd157133c55c2bd2b64748",
+        "original_source_locator": {
+          "ref": "Ps.40.7",
+          "path": "wlc/Ps.xml",
+          "start": 6508,
+          "end": 6521,
+          "blob_sha": "5ab5d784cfbc879daac0587ceb350da3690526f6"
+        },
+        "token_ids": [
+          "19As7",
+          "195kf",
+          "19nnm",
+          "19Skh",
+          "19hML",
+          "19brS",
+          "19wJM",
+          "19H8d",
+          "1948z",
+          "19M8d",
+          "19WKe"
+        ]
+      },
+      {
+        "reference": "Ps.40.8",
+        "parent_archive_path": "AtonementStructure/Atonement-OSHB.xml",
+        "parent_sha256": "a133609289d89dc15b9e7f634242ebbffa73f15bc6fd157133c55c2bd2b64748",
+        "original_source_locator": {
+          "ref": "Ps.40.8",
+          "path": "wlc/Ps.xml",
+          "start": 6522,
+          "end": 6530,
+          "blob_sha": "5ab5d784cfbc879daac0587ceb350da3690526f6"
+        },
+        "token_ids": [
+          "192KH",
+          "19HGY",
+          "19NxF",
+          "1962X",
+          "19hQZ",
+          "191B3",
+          "19imA",
+          "19eZb"
+        ]
+      },
+      {
+        "reference": "Ps.40.9",
+        "parent_archive_path": "AtonementStructure/Atonement-OSHB.xml",
+        "parent_sha256": "a133609289d89dc15b9e7f634242ebbffa73f15bc6fd157133c55c2bd2b64748",
+        "original_source_locator": {
+          "ref": "Ps.40.9",
+          "path": "wlc/Ps.xml",
+          "start": 6531,
+          "end": 6540,
+          "blob_sha": "5ab5d784cfbc879daac0587ceb350da3690526f6"
+        },
+        "token_ids": [
+          "19Kg3",
+          "19L37",
+          "19Dbh",
+          "19GXn",
+          "19mmj",
+          "19vT5",
+          "19ia1"
+        ]
+      },
+      {
+        "reference": "Ps.51.18",
+        "parent_archive_path": "AtonementStructure/Atonement-OSHB.xml",
+        "parent_sha256": "a133609289d89dc15b9e7f634242ebbffa73f15bc6fd157133c55c2bd2b64748",
+        "original_source_locator": {
+          "ref": "Ps.51.18",
+          "path": "wlc/Ps.xml",
+          "start": 8454,
+          "end": 8464,
+          "blob_sha": "5ab5d784cfbc879daac0587ceb350da3690526f6"
+        },
+        "token_ids": [
+          "19sWn",
+          "19diL",
+          "19MzP",
+          "19soR",
+          "19oJs",
+          "19P7Z",
+          "19UMk",
+          "19yqU"
+        ]
+      },
+      {
+        "reference": "Ps.51.19",
+        "parent_archive_path": "AtonementStructure/Atonement-OSHB.xml",
+        "parent_sha256": "a133609289d89dc15b9e7f634242ebbffa73f15bc6fd157133c55c2bd2b64748",
+        "original_source_locator": {
+          "ref": "Ps.51.19",
+          "path": "wlc/Ps.xml",
+          "start": 8465,
+          "end": 8476,
+          "blob_sha": "5ab5d784cfbc879daac0587ceb350da3690526f6"
+        },
+        "token_ids": [
+          "19zhi",
+          "19HwR",
+          "19vo1",
+          "19jQT",
+          "19hL8",
+          "19PSr",
+          "19A7A",
+          "19Yn7",
+          "19LGS",
+          "197gX"
+        ]
+      },
+      {
+        "reference": "Ps.51.20",
+        "parent_archive_path": "AtonementStructure/Atonement-OSHB.xml",
+        "parent_sha256": "a133609289d89dc15b9e7f634242ebbffa73f15bc6fd157133c55c2bd2b64748",
+        "original_source_locator": {
+          "ref": "Ps.51.20",
+          "path": "wlc/Ps.xml",
+          "start": 8477,
+          "end": 8485,
+          "blob_sha": "5ab5d784cfbc879daac0587ceb350da3690526f6"
+        },
+        "token_ids": [
+          "19uwj",
+          "19jLM",
+          "19kdj",
+          "19adQ",
+          "194iK",
+          "19bj1",
+          "19MWz"
+        ]
+      },
+      {
+        "reference": "Ps.51.21",
+        "parent_archive_path": "AtonementStructure/Atonement-OSHB.xml",
+        "parent_sha256": "a133609289d89dc15b9e7f634242ebbffa73f15bc6fd157133c55c2bd2b64748",
+        "original_source_locator": {
+          "ref": "Ps.51.21",
+          "path": "wlc/Ps.xml",
+          "start": 8486,
+          "end": 8497,
+          "blob_sha": "5ab5d784cfbc879daac0587ceb350da3690526f6"
+        },
+        "token_ids": [
+          "19TaW",
+          "19KZY",
+          "19moJ",
+          "19TJS",
+          "19A6D",
+          "19hwz",
+          "19ZqD",
+          "19p4s",
+          "19a92",
+          "19hmo",
+          "19wap"
+        ]
+      },
+      {
+        "reference": "Exod.12.12",
+        "parent_archive_path": "Corpus/ExodusFoundation/Exodus.oshb.xml",
+        "parent_sha256": "04868367cdacb6ccdc61488e923e20f918172042e6437842a0621f63ac5b847f",
+        "original_source_locator": {
+          "ref": "Exod.12.12",
+          "path": "wlc/Exod.xml",
+          "blob_sha": "9397e001f25d14353793a3924d4e9c605cecfc6c"
+        },
+        "token_ids": [
+          "02qJ4",
+          "02aVp",
+          "02JGF",
+          "029aY",
+          "029pt",
+          "0224k",
+          "021M6",
+          "029Dg",
+          "02RHw",
+          "02J9s",
+          "02t9t",
+          "02ZqP",
+          "028Fu",
+          "02JNs",
+          "02xmF",
+          "02vVj",
+          "02pPj",
+          "02n48",
+          "02LQQ",
+          "02nFs"
+        ]
+      },
+      {
+        "reference": "Exod.12.13",
+        "parent_archive_path": "Corpus/ExodusFoundation/Exodus.oshb.xml",
+        "parent_sha256": "04868367cdacb6ccdc61488e923e20f918172042e6437842a0621f63ac5b847f",
+        "original_source_locator": {
+          "ref": "Exod.12.13",
+          "path": "wlc/Exod.xml",
+          "blob_sha": "9397e001f25d14353793a3924d4e9c605cecfc6c"
+        },
+        "token_ids": [
+          "02zKb",
+          "02M2G",
+          "02p7o",
+          "02cvy",
+          "02uTh",
+          "0262r",
+          "02XAc",
+          "02XMh",
+          "02Pm6",
+          "02Exh",
+          "02Mhm",
+          "02k8r",
+          "02U2q",
+          "02f9x",
+          "02F3B",
+          "02u6M",
+          "02ttW",
+          "02Not",
+          "02QoS",
+          "02MfC",
+          "02KoV",
+          "02592"
+        ]
+      },
+      {
+        "reference": "Exod.12.14",
+        "parent_archive_path": "Corpus/ExodusFoundation/Exodus.oshb.xml",
+        "parent_sha256": "04868367cdacb6ccdc61488e923e20f918172042e6437842a0621f63ac5b847f",
+        "original_source_locator": {
+          "ref": "Exod.12.14",
+          "path": "wlc/Exod.xml",
+          "blob_sha": "9397e001f25d14353793a3924d4e9c605cecfc6c"
+        },
+        "token_ids": [
+          "02Vfx",
+          "02QkU",
+          "026L9",
+          "02cpC",
+          "022Ki",
+          "02XhP",
+          "02yML",
+          "02Kk2",
+          "02XAP",
+          "02DJo",
+          "02iXN",
+          "02czB",
+          "02QBD"
+        ]
+      },
+      {
+        "reference": "Exod.24.3",
+        "parent_archive_path": "Corpus/ExodusFoundation/Exodus.oshb.xml",
+        "parent_sha256": "04868367cdacb6ccdc61488e923e20f918172042e6437842a0621f63ac5b847f",
+        "original_source_locator": {
+          "ref": "Exod.24.3",
+          "path": "wlc/Exod.xml",
+          "blob_sha": "9397e001f25d14353793a3924d4e9c605cecfc6c"
+        },
+        "token_ids": [
+          "02MGb",
+          "02BsP",
+          "02x9n",
+          "02e4W",
+          "02ukG",
+          "02P19",
+          "02YBg",
+          "02tJt",
+          "02T3b",
+          "02zpd",
+          "02fo4",
+          "02JcQ",
+          "02nsG",
+          "02gsU",
+          "027qg",
+          "02e5s",
+          "02W55",
+          "02M2X",
+          "02n34",
+          "02mvp",
+          "02sxM",
+          "02DwN",
+          "02geR"
+        ]
+      },
+      {
+        "reference": "Exod.24.4",
+        "parent_archive_path": "Corpus/ExodusFoundation/Exodus.oshb.xml",
+        "parent_sha256": "04868367cdacb6ccdc61488e923e20f918172042e6437842a0621f63ac5b847f",
+        "original_source_locator": {
+          "ref": "Exod.24.4",
+          "path": "wlc/Exod.xml",
+          "blob_sha": "9397e001f25d14353793a3924d4e9c605cecfc6c"
+        },
+        "token_ids": [
+          "02XSs",
+          "02gF9",
+          "02jPg",
+          "02fmE",
+          "028Jb",
+          "02ow7",
+          "02FpJ",
+          "02oHD",
+          "02Gyh",
+          "02uZa",
+          "02Y9V",
+          "02n71",
+          "02qj9",
+          "02Yip",
+          "02Bjm",
+          "02LJT",
+          "027Tg",
+          "02owQ",
+          "02G3J"
+        ]
+      },
+      {
+        "reference": "Exod.24.5",
+        "parent_archive_path": "Corpus/ExodusFoundation/Exodus.oshb.xml",
+        "parent_sha256": "04868367cdacb6ccdc61488e923e20f918172042e6437842a0621f63ac5b847f",
+        "original_source_locator": {
+          "ref": "Exod.24.5",
+          "path": "wlc/Exod.xml",
+          "blob_sha": "9397e001f25d14353793a3924d4e9c605cecfc6c"
+        },
+        "token_ids": [
+          "02WoZ",
+          "02W2r",
+          "02KPR",
+          "02cee",
+          "02tND",
+          "02eZx",
+          "02nbw",
+          "02Ucv",
+          "021j8",
+          "02Vh8",
+          "02eFt",
+          "02Mgt"
+        ]
+      },
+      {
+        "reference": "Exod.24.6",
+        "parent_archive_path": "Corpus/ExodusFoundation/Exodus.oshb.xml",
+        "parent_sha256": "04868367cdacb6ccdc61488e923e20f918172042e6437842a0621f63ac5b847f",
+        "original_source_locator": {
+          "ref": "Exod.24.6",
+          "path": "wlc/Exod.xml",
+          "blob_sha": "9397e001f25d14353793a3924d4e9c605cecfc6c"
+        },
+        "token_ids": [
+          "02tCS",
+          "02PrL",
+          "02q8X",
+          "02VGa",
+          "02bMM",
+          "02GSx",
+          "029dP",
+          "02dvk",
+          "02uUS",
+          "02EjV",
+          "02Sps"
+        ]
+      },
+      {
+        "reference": "Exod.24.7",
+        "parent_archive_path": "Corpus/ExodusFoundation/Exodus.oshb.xml",
+        "parent_sha256": "04868367cdacb6ccdc61488e923e20f918172042e6437842a0621f63ac5b847f",
+        "original_source_locator": {
+          "ref": "Exod.24.7",
+          "path": "wlc/Exod.xml",
+          "blob_sha": "9397e001f25d14353793a3924d4e9c605cecfc6c"
+        },
+        "token_ids": [
+          "02keq",
+          "02BSE",
+          "02JVW",
+          "02u6J",
+          "023Hq",
+          "02Unp",
+          "02oNu",
+          "022ZC",
+          "022Pn",
+          "02Jw6",
+          "02qYt",
+          "02BnB",
+          "02Vap"
+        ]
+      },
+      {
+        "reference": "Exod.24.8",
+        "parent_archive_path": "Corpus/ExodusFoundation/Exodus.oshb.xml",
+        "parent_sha256": "04868367cdacb6ccdc61488e923e20f918172042e6437842a0621f63ac5b847f",
+        "original_source_locator": {
+          "ref": "Exod.24.8",
+          "path": "wlc/Exod.xml",
+          "blob_sha": "9397e001f25d14353793a3924d4e9c605cecfc6c"
+        },
+        "token_ids": [
+          "02tB6",
+          "02oC1",
+          "02bst",
+          "025iT",
+          "02Jmq",
+          "02z9m",
+          "02XNh",
+          "02Xxb",
+          "02j3N",
+          "02KhX",
+          "02WPh",
+          "02K6n",
+          "0278e",
+          "02Xdw",
+          "02EPY",
+          "02FRd",
+          "02k4p",
+          "02ZJp",
+          "02TTa"
+        ]
+      },
+      {
+        "reference": "Exod.30.11",
+        "parent_archive_path": "Corpus/ExodusFoundation/Exodus.oshb.xml",
+        "parent_sha256": "04868367cdacb6ccdc61488e923e20f918172042e6437842a0621f63ac5b847f",
+        "original_source_locator": {
+          "ref": "Exod.30.11",
+          "path": "wlc/Exod.xml",
+          "blob_sha": "9397e001f25d14353793a3924d4e9c605cecfc6c"
+        },
+        "token_ids": [
+          "02oFg",
+          "02YFY",
+          "02rmc",
+          "02nx9",
+          "02hDq"
+        ]
+      },
+      {
+        "reference": "Exod.30.12",
+        "parent_archive_path": "Corpus/ExodusFoundation/Exodus.oshb.xml",
+        "parent_sha256": "04868367cdacb6ccdc61488e923e20f918172042e6437842a0621f63ac5b847f",
+        "original_source_locator": {
+          "ref": "Exod.30.12",
+          "path": "wlc/Exod.xml",
+          "blob_sha": "9397e001f25d14353793a3924d4e9c605cecfc6c"
+        },
+        "token_ids": [
+          "025sa",
+          "02XfJ",
+          "02Vtx",
+          "02EZc",
+          "02X68",
+          "02b7J",
+          "028ii",
+          "02WYG",
+          "023FB",
+          "02nqa",
+          "02MbE",
+          "02j4K",
+          "02sQH",
+          "02FMR",
+          "02oST",
+          "02FS3",
+          "02oHM",
+          "02Fz7",
+          "02MNm",
+          "025qX"
+        ]
+      },
+      {
+        "reference": "Exod.30.13",
+        "parent_archive_path": "Corpus/ExodusFoundation/Exodus.oshb.xml",
+        "parent_sha256": "04868367cdacb6ccdc61488e923e20f918172042e6437842a0621f63ac5b847f",
+        "original_source_locator": {
+          "ref": "Exod.30.13",
+          "path": "wlc/Exod.xml",
+          "blob_sha": "9397e001f25d14353793a3924d4e9c605cecfc6c"
+        },
+        "token_ids": [
+          "02zFj",
+          "02JGy",
+          "02Bbt",
+          "02Cqk",
+          "02Mu8",
+          "02kJu",
+          "023VV",
+          "02yH2",
+          "02xfs",
+          "02TB9",
+          "02iDc",
+          "02rFV",
+          "02CXE",
+          "02F4V",
+          "02SnB",
+          "02oJi",
+          "02UDf"
+        ]
+      },
+      {
+        "reference": "Exod.30.14",
+        "parent_archive_path": "Corpus/ExodusFoundation/Exodus.oshb.xml",
+        "parent_sha256": "04868367cdacb6ccdc61488e923e20f918172042e6437842a0621f63ac5b847f",
+        "original_source_locator": {
+          "ref": "Exod.30.14",
+          "path": "wlc/Exod.xml",
+          "blob_sha": "9397e001f25d14353793a3924d4e9c605cecfc6c"
+        },
+        "token_ids": [
+          "02UT7",
+          "02UDV",
+          "02q6B",
+          "027HP",
+          "02e3Z",
+          "02YGM",
+          "023K7",
+          "02oMc",
+          "027Dh",
+          "02fbz",
+          "02taF"
+        ]
+      },
+      {
+        "reference": "Exod.30.15",
+        "parent_archive_path": "Corpus/ExodusFoundation/Exodus.oshb.xml",
+        "parent_sha256": "04868367cdacb6ccdc61488e923e20f918172042e6437842a0621f63ac5b847f",
+        "original_source_locator": {
+          "ref": "Exod.30.15",
+          "path": "wlc/Exod.xml",
+          "blob_sha": "9397e001f25d14353793a3924d4e9c605cecfc6c"
+        },
+        "token_ids": [
+          "02agf",
+          "02asz",
+          "02FT9",
+          "02Ajr",
+          "02F41",
+          "02cHK",
+          "02grS",
+          "02WmE",
+          "02Vaw",
+          "02rJk",
+          "02sQu",
+          "026BN",
+          "02q5f",
+          "02WjT",
+          "02EJ4"
+        ]
+      },
+      {
+        "reference": "Exod.30.16",
+        "parent_archive_path": "Corpus/ExodusFoundation/Exodus.oshb.xml",
+        "parent_sha256": "04868367cdacb6ccdc61488e923e20f918172042e6437842a0621f63ac5b847f",
+        "original_source_locator": {
+          "ref": "Exod.30.16",
+          "path": "wlc/Exod.xml",
+          "blob_sha": "9397e001f25d14353793a3924d4e9c605cecfc6c"
+        },
+        "token_ids": [
+          "02rQk",
+          "02Uia",
+          "02a3z",
+          "02r2a",
+          "02cS2",
+          "022UF",
+          "02eVH",
+          "02gdC",
+          "02Lmc",
+          "02kwR",
+          "02SY7",
+          "02CQq",
+          "02Aca",
+          "02GfN",
+          "02iQ1",
+          "02GfH",
+          "02Lkk",
+          "02tUT",
+          "0266F",
+          "02izu",
+          "023d8",
+          "02zsu"
+        ]
+      },
+      {
+        "reference": "Ezek.36.25",
+        "parent_archive_path": "PeopleStructure/CovenantPeople-OSHB.xml",
+        "parent_sha256": "1f6f0e53d5919590531969db75eb94a75096e3eb84746abfa03f2f771a78eafb",
+        "original_source_locator": {
+          "ref": "Ezek.36.25",
+          "start": 14126,
+          "end": 14137,
+          "blob_sha": "2b9cdaab9f434201f69d5a0d747d8a567f4b9432"
+        },
+        "token_ids": [
+          "26AkW",
+          "26uiE",
+          "26PYM",
+          "26STV",
+          "26ws2",
+          "26DSK",
+          "26CPR",
+          "26X1u",
+          "26EBz",
+          "268r7",
+          "26Dgw"
+        ]
+      },
+      {
+        "reference": "Ezek.36.26",
+        "parent_archive_path": "PeopleStructure/CovenantPeople-OSHB.xml",
+        "parent_sha256": "1f6f0e53d5919590531969db75eb94a75096e3eb84746abfa03f2f771a78eafb",
+        "original_source_locator": {
+          "ref": "Ezek.36.26",
+          "start": 14138,
+          "end": 14155,
+          "blob_sha": "2b9cdaab9f434201f69d5a0d747d8a567f4b9432"
+        },
+        "token_ids": [
+          "2677t",
+          "266DN",
+          "26Au6",
+          "26AdW",
+          "26URP",
+          "26KcE",
+          "26fck",
+          "26KWZ",
+          "26GxF",
+          "26heY",
+          "26Qp8",
+          "26i3M",
+          "26CHY",
+          "264Nf",
+          "265L5",
+          "26enK",
+          "26K5U"
+        ]
+      },
+      {
+        "reference": "Ezek.36.27",
+        "parent_archive_path": "PeopleStructure/CovenantPeople-OSHB.xml",
+        "parent_sha256": "1f6f0e53d5919590531969db75eb94a75096e3eb84746abfa03f2f771a78eafb",
+        "original_source_locator": {
+          "ref": "Ezek.36.27",
+          "start": 14156,
+          "end": 14167,
+          "blob_sha": "2b9cdaab9f434201f69d5a0d747d8a567f4b9432"
+        },
+        "token_ids": [
+          "26efE",
+          "26KYn",
+          "26BXC",
+          "26rjU",
+          "26J3e",
+          "261sE",
+          "26kg7",
+          "26AFg",
+          "26bvx",
+          "26GfB",
+          "264je",
+          "26i7S"
+        ]
+      },
+      {
+        "reference": "Ezek.36.28",
+        "parent_archive_path": "PeopleStructure/CovenantPeople-OSHB.xml",
+        "parent_sha256": "1f6f0e53d5919590531969db75eb94a75096e3eb84746abfa03f2f771a78eafb",
+        "original_source_locator": {
+          "ref": "Ezek.36.28",
+          "start": 14168,
+          "end": 14181,
+          "blob_sha": "2b9cdaab9f434201f69d5a0d747d8a567f4b9432"
+        },
+        "token_ids": [
+          "26aow",
+          "269bQ",
+          "26Yq9",
+          "26uGN",
+          "26FAy",
+          "26BG9",
+          "26x4e",
+          "26Yqj",
+          "26NTm",
+          "26hm4",
+          "26xHs",
+          "26P9p"
+        ]
+      },
+      {
+        "reference": "Jer.31.31",
+        "parent_archive_path": "PeopleStructure/CovenantPeople-OSHB.xml",
+        "parent_sha256": "1f6f0e53d5919590531969db75eb94a75096e3eb84746abfa03f2f771a78eafb",
+        "original_source_locator": {
+          "ref": "Jer.31.31",
+          "start": 12433,
+          "end": 12445,
+          "blob_sha": "de440367b576a694094ab7c6e6a861481c8c7f0d"
+        },
+        "token_ids": [
+          "24kwR",
+          "24SY7",
+          "24CQq",
+          "24Aca",
+          "24GfN",
+          "24iQ1",
+          "24GfH",
+          "24Lkk",
+          "24tUT",
+          "2466F",
+          "24izu",
+          "243d8",
+          "24zsu",
+          "246wr"
+        ]
+      },
+      {
+        "reference": "Jer.31.32",
+        "parent_archive_path": "PeopleStructure/CovenantPeople-OSHB.xml",
+        "parent_sha256": "1f6f0e53d5919590531969db75eb94a75096e3eb84746abfa03f2f771a78eafb",
+        "original_source_locator": {
+          "ref": "Jer.31.32",
+          "start": 12446,
+          "end": 12465,
+          "blob_sha": "de440367b576a694094ab7c6e6a861481c8c7f0d"
+        },
+        "token_ids": [
+          "246sU",
+          "24DrQ",
+          "24ndU",
+          "24D7Y",
+          "24M8q",
+          "24mZR",
+          "24Jun",
+          "24z7m",
+          "24Ppi",
+          "24yF3",
+          "24q7b",
+          "24owm",
+          "24JYv",
+          "24aZR",
+          "24xTd",
+          "24b5v",
+          "24d7c",
+          "24rju",
+          "24Cvg",
+          "249pa",
+          "24CUn",
+          "241uG"
+        ]
+      },
+      {
+        "reference": "Jer.31.33",
+        "parent_archive_path": "PeopleStructure/CovenantPeople-OSHB.xml",
+        "parent_sha256": "1f6f0e53d5919590531969db75eb94a75096e3eb84746abfa03f2f771a78eafb",
+        "original_source_locator": {
+          "ref": "Jer.31.33",
+          "start": 12466,
+          "end": 12489,
+          "blob_sha": "de440367b576a694094ab7c6e6a861481c8c7f0d"
+        },
+        "token_ids": [
+          "24nWR",
+          "24WA2",
+          "24tjr",
+          "24udL",
+          "24JZ1",
+          "24RgC",
+          "24YoY",
+          "2444W",
+          "24Yjc",
+          "24YjH",
+          "24jvf",
+          "24vTo",
+          "24QBc",
+          "24q8j",
+          "24c5F",
+          "24SZx",
+          "24fqE",
+          "24TKJ",
+          "24HyN",
+          "24aRD",
+          "24Rht",
+          "24Qkk",
+          "24eDa",
+          "24pwz",
+          "248LL",
+          "24bnA",
+          "24sBT"
+        ]
+      },
+      {
+        "reference": "Jer.31.34",
+        "parent_archive_path": "PeopleStructure/CovenantPeople-OSHB.xml",
+        "parent_sha256": "1f6f0e53d5919590531969db75eb94a75096e3eb84746abfa03f2f771a78eafb",
+        "original_source_locator": {
+          "ref": "Jer.31.34",
+          "start": 12490,
+          "end": 12514,
+          "blob_sha": "de440367b576a694094ab7c6e6a861481c8c7f0d"
+        },
+        "token_ids": [
+          "24Vtp",
+          "24a1F",
+          "24wCL",
+          "24QUD",
+          "24Gn2",
+          "24sxE",
+          "24veK",
+          "24XJ1",
+          "24tnd",
+          "242qd",
+          "24KfG",
+          "24bU5",
+          "24dE1",
+          "242Tn",
+          "249xc",
+          "24AoS",
+          "24BBD",
+          "24oSD",
+          "24ANC",
+          "24yxK",
+          "24KXV",
+          "24MHJ",
+          "248v1",
+          "24H6Y",
+          "24pYJ",
+          "242Vc",
+          "24sqH",
+          "24aSb",
+          "24MJu"
+        ]
+      },
+      {
+        "reference": "Deut.24.16",
+        "parent_archive_path": "FaithStructure/Faith-OSHB.xml",
+        "parent_sha256": "480b9545ace3a089e803aaa92fc9bb2af15107734d109a873b7192abecae7de4",
+        "original_source_locator": {
+          "ref": "Deut.24.16",
+          "path": "wlc/Deut.xml",
+          "start": 10460,
+          "end": 10474,
+          "blob_sha": "6966deedd88043fbef5a124d50e346711f652efa"
+        },
+        "token_ids": [
+          "05jYh",
+          "05jtu",
+          "05EBN",
+          "05PYi",
+          "05KSQ",
+          "05yN8",
+          "05AVR",
+          "05fjn",
+          "05CTb",
+          "05k9N",
+          "051M5",
+          "05Mcv",
+          "05Jkx"
+        ]
+      }
+    ],
+    "projection_sha256": "dce43684372eb7d0dda07531965dc83010459b0a61aa4e44d24c6a0400f843ae"
+  },
+  "greek": {
+    "repository": "jtauber/gnt-texts",
+    "revision": "f4f29f0b04dab49b5e60dab1661911ce4707c8a7",
+    "blob_sha": "7d8c4fb1ec10a23e6d5bdc2f7fd14f680dd6379a",
+    "path": "nestle1904.txt",
+    "edition": "Nestle 1904 (public domain)",
+    "selection": [
+      "01.26.26",
+      "01.26.27",
+      "01.26.28",
+      "01.26.29",
+      "04.01.29",
+      "06.03.21",
+      "06.03.22",
+      "06.03.23",
+      "06.03.24",
+      "06.03.25",
+      "06.03.26",
+      "06.04.23",
+      "06.04.24",
+      "06.04.25",
+      "06.05.06",
+      "06.05.07",
+      "06.05.08",
+      "06.05.09",
+      "06.05.10",
+      "06.05.11",
+      "06.06.01",
+      "06.06.02",
+      "06.06.03",
+      "06.06.04",
+      "06.06.05",
+      "06.06.06",
+      "06.06.07",
+      "06.06.08",
+      "06.06.09",
+      "06.06.10",
+      "06.06.11",
+      "06.06.12",
+      "06.06.13",
+      "06.06.14",
+      "06.06.20",
+      "06.06.21",
+      "06.06.22",
+      "06.06.23",
+      "06.08.01",
+      "06.08.02",
+      "06.08.03",
+      "06.08.04",
+      "07.05.06",
+      "07.05.07",
+      "07.05.08",
+      "07.15.12",
+      "07.15.13",
+      "07.15.14",
+      "07.15.15",
+      "07.15.16",
+      "07.15.17",
+      "07.15.18",
+      "07.15.19",
+      "07.15.20",
+      "07.15.21",
+      "07.15.22",
+      "08.05.14",
+      "08.05.15",
+      "08.05.16",
+      "08.05.17",
+      "08.05.18",
+      "08.05.19",
+      "08.05.20",
+      "08.05.21",
+      "09.03.10",
+      "09.03.11",
+      "09.03.12",
+      "09.03.13",
+      "09.03.14",
+      "10.02.11",
+      "10.02.12",
+      "10.02.13",
+      "10.02.14",
+      "10.02.15",
+      "10.02.16",
+      "10.02.17",
+      "10.02.18",
+      "10.02.19",
+      "10.02.20",
+      "10.02.21",
+      "10.02.22",
+      "12.01.19",
+      "12.01.20",
+      "12.01.21",
+      "12.01.22",
+      "12.01.23",
+      "19.02.10",
+      "19.02.11",
+      "19.02.12",
+      "19.02.13",
+      "19.02.14",
+      "19.02.15",
+      "19.02.16",
+      "19.02.17",
+      "19.02.18",
+      "19.04.14",
+      "19.04.15",
+      "19.04.16",
+      "19.05.07",
+      "19.05.08",
+      "19.05.09",
+      "19.05.10",
+      "19.07.23",
+      "19.07.24",
+      "19.07.25",
+      "19.07.26",
+      "19.07.27",
+      "19.07.28",
+      "19.08.06",
+      "19.08.07",
+      "19.08.08",
+      "19.08.09",
+      "19.08.10",
+      "19.08.11",
+      "19.08.12",
+      "19.08.13",
+      "19.09.01",
+      "19.09.02",
+      "19.09.03",
+      "19.09.04",
+      "19.09.05",
+      "19.09.06",
+      "19.09.07",
+      "19.09.08",
+      "19.09.09",
+      "19.09.10",
+      "19.09.11",
+      "19.09.12",
+      "19.09.13",
+      "19.09.14",
+      "19.09.15",
+      "19.09.16",
+      "19.09.17",
+      "19.09.18",
+      "19.09.19",
+      "19.09.20",
+      "19.09.21",
+      "19.09.22",
+      "19.09.23",
+      "19.09.24",
+      "19.09.25",
+      "19.09.26",
+      "19.09.27",
+      "19.09.28",
+      "19.10.01",
+      "19.10.02",
+      "19.10.03",
+      "19.10.04",
+      "19.10.05",
+      "19.10.06",
+      "19.10.07",
+      "19.10.08",
+      "19.10.09",
+      "19.10.10",
+      "19.10.11",
+      "19.10.12",
+      "19.10.13",
+      "19.10.14",
+      "19.10.15",
+      "19.10.16",
+      "19.10.17",
+      "19.10.18",
+      "19.10.19",
+      "19.10.20",
+      "19.10.21",
+      "19.10.22",
+      "19.10.23",
+      "19.10.24",
+      "19.10.25",
+      "19.11.04",
+      "19.11.17",
+      "19.11.18",
+      "19.11.19",
+      "19.13.10",
+      "19.13.11",
+      "19.13.12",
+      "19.13.13",
+      "19.13.14",
+      "19.13.15",
+      "19.13.16",
+      "21.01.18",
+      "21.01.19",
+      "21.01.20",
+      "21.01.21",
+      "21.02.21",
+      "21.02.22",
+      "21.02.23",
+      "21.02.24",
+      "21.02.25",
+      "21.03.18",
+      "23.01.05",
+      "23.01.06",
+      "23.01.07",
+      "23.01.08",
+      "23.01.09",
+      "23.01.10",
+      "23.02.01",
+      "23.02.02",
+      "23.04.09",
+      "23.04.10",
+      "23.04.11",
+      "27.05.09",
+      "27.05.10"
+    ],
+    "projection_sha256": "43d91538cc22c1bdb1e3e150e632678b916ad9d92347e588dbded32db6f4d67b",
+    "retrieval": "Full pinned connector response selected; upstream connector reports blob SHA; full upstream not archived."
+  },
+  "old_greek": {
+    "repository": "openlxx/openlxx.org",
+    "revision": "3cdcb910b1574976428fc24c1914f42267411c47",
+    "edition": "Swete printed Old Greek",
+    "parent_sha256": "c911838f95ea4c506610f4b256903dca80690601274a5b66b02f22bb0accd1d2",
+    "parent_archive_path": "AtonementStructure/Atonement-Swete.tsv",
+    "selection": [
+      {
+        "file": "data/sources/swete/03-lev.tsv",
+        "line": 97,
+        "chapter": 5,
+        "verse": 11,
+        "blob_sha": "e44ada2230422efd04c07bbbd626dfe2ec1e888a"
+      },
+      {
+        "file": "data/sources/swete/03-lev.tsv",
+        "line": 98,
+        "chapter": 5,
+        "verse": 12,
+        "blob_sha": "e44ada2230422efd04c07bbbd626dfe2ec1e888a"
+      },
+      {
+        "file": "data/sources/swete/03-lev.tsv",
+        "line": 99,
+        "chapter": 5,
+        "verse": 13,
+        "blob_sha": "e44ada2230422efd04c07bbbd626dfe2ec1e888a"
+      },
+      {
+        "file": "data/sources/swete/03-lev.tsv",
+        "line": 100,
+        "chapter": 5,
+        "verse": 14,
+        "blob_sha": "e44ada2230422efd04c07bbbd626dfe2ec1e888a"
+      },
+      {
+        "file": "data/sources/swete/03-lev.tsv",
+        "line": 101,
+        "chapter": 5,
+        "verse": 15,
+        "blob_sha": "e44ada2230422efd04c07bbbd626dfe2ec1e888a"
+      },
+      {
+        "file": "data/sources/swete/03-lev.tsv",
+        "line": 102,
+        "chapter": 5,
+        "verse": 16,
+        "blob_sha": "e44ada2230422efd04c07bbbd626dfe2ec1e888a"
+      },
+      {
+        "file": "data/sources/swete/03-lev.tsv",
+        "line": 473,
+        "chapter": 16,
+        "verse": 15,
+        "blob_sha": "e44ada2230422efd04c07bbbd626dfe2ec1e888a"
+      },
+      {
+        "file": "data/sources/swete/03-lev.tsv",
+        "line": 474,
+        "chapter": 16,
+        "verse": 16,
+        "blob_sha": "e44ada2230422efd04c07bbbd626dfe2ec1e888a"
+      },
+      {
+        "file": "data/sources/swete/03-lev.tsv",
+        "line": 475,
+        "chapter": 16,
+        "verse": 17,
+        "blob_sha": "e44ada2230422efd04c07bbbd626dfe2ec1e888a"
+      },
+      {
+        "file": "data/sources/swete/03-lev.tsv",
+        "line": 476,
+        "chapter": 16,
+        "verse": 18,
+        "blob_sha": "e44ada2230422efd04c07bbbd626dfe2ec1e888a"
+      },
+      {
+        "file": "data/sources/swete/03-lev.tsv",
+        "line": 477,
+        "chapter": 16,
+        "verse": 19,
+        "blob_sha": "e44ada2230422efd04c07bbbd626dfe2ec1e888a"
+      },
+      {
+        "file": "data/sources/swete/03-lev.tsv",
+        "line": 478,
+        "chapter": 16,
+        "verse": 20,
+        "blob_sha": "e44ada2230422efd04c07bbbd626dfe2ec1e888a"
+      },
+      {
+        "file": "data/sources/swete/03-lev.tsv",
+        "line": 479,
+        "chapter": 16,
+        "verse": 21,
+        "blob_sha": "e44ada2230422efd04c07bbbd626dfe2ec1e888a"
+      },
+      {
+        "file": "data/sources/swete/03-lev.tsv",
+        "line": 480,
+        "chapter": 16,
+        "verse": 22,
+        "blob_sha": "e44ada2230422efd04c07bbbd626dfe2ec1e888a"
+      },
+      {
+        "file": "data/sources/swete/03-lev.tsv",
+        "line": 488,
+        "chapter": 16,
+        "verse": 30,
+        "blob_sha": "e44ada2230422efd04c07bbbd626dfe2ec1e888a"
+      },
+      {
+        "file": "data/sources/swete/03-lev.tsv",
+        "line": 503,
+        "chapter": 17,
+        "verse": 11,
+        "blob_sha": "e44ada2230422efd04c07bbbd626dfe2ec1e888a"
+      },
+      {
+        "file": "data/sources/swete/25-ps.tsv",
+        "line": 613,
+        "chapter": 39,
+        "verse": 7,
+        "blob_sha": "b5574be0db996635a6f19da3d42390feec7dc8cf"
+      },
+      {
+        "file": "data/sources/swete/25-ps.tsv",
+        "line": 614,
+        "chapter": 39,
+        "verse": 8,
+        "blob_sha": "b5574be0db996635a6f19da3d42390feec7dc8cf"
+      },
+      {
+        "file": "data/sources/swete/25-ps.tsv",
+        "line": 615,
+        "chapter": 39,
+        "verse": 9,
+        "blob_sha": "b5574be0db996635a6f19da3d42390feec7dc8cf"
+      },
+      {
+        "file": "data/sources/swete/47-isa.tsv",
+        "line": 1060,
+        "chapter": 53,
+        "verse": 4,
+        "blob_sha": "84c668c8c8dddda3051ad7254d61d37c0bdf7a06"
+      },
+      {
+        "file": "data/sources/swete/47-isa.tsv",
+        "line": 1061,
+        "chapter": 53,
+        "verse": 5,
+        "blob_sha": "84c668c8c8dddda3051ad7254d61d37c0bdf7a06"
+      },
+      {
+        "file": "data/sources/swete/47-isa.tsv",
+        "line": 1066,
+        "chapter": 53,
+        "verse": 10,
+        "blob_sha": "84c668c8c8dddda3051ad7254d61d37c0bdf7a06"
+      },
+      {
+        "file": "data/sources/swete/47-isa.tsv",
+        "line": 1067,
+        "chapter": 53,
+        "verse": 11,
+        "blob_sha": "84c668c8c8dddda3051ad7254d61d37c0bdf7a06"
+      },
+      {
+        "file": "data/sources/swete/47-isa.tsv",
+        "line": 1068,
+        "chapter": 53,
+        "verse": 12,
+        "blob_sha": "84c668c8c8dddda3051ad7254d61d37c0bdf7a06"
+      }
+    ],
+    "projection_sha256": "b688d28e194b1837f6e6283cc48dad3bfcae48528f37fd19c55fdd79cd2b82bd"
+  },
+  "prior_archive_verification": "Replayed AtonementStructure/verify_atonement.py: 118 ordered projections, 9 Greek matched portions, whole Leviticus 859 verses. Selected source excerpts also preserve original token IDs and source parents; their parent archive checksums are retained."
+}

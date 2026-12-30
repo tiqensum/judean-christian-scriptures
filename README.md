@@ -133,3 +133,20 @@ All Genesis drafts and prior overlay remain unchanged; no release approval.
 python3 tools/accountability_judgment.py
 python3 -m unittest discover -s tests -v
 ```
+
+## Checkpoint 033 — sacrifice, atonement, reconciliation and holiness
+
+The [atonement reconciliation report](docs/ATONEMENT_RECONCILIATION.md) and
+[source ledger](evidence/atonement-reconciliation.json) examine 406 distinct
+references in 13 groups (497 witness uses, 71 unique diagnostic phrases).
+121 selected Hebrew, 203 Greek NT and 24 Swete Old Greek rows retain source
+identities. Conditional models distinguish local ritual remission from a wider
+blood economy, bearing sins from personal moral guilt, death from risen life,
+provision from application, and present sanctification from final immortality.
+26 matched proof obligations test these relations, not prior theological systems.
+Prior Genesis drafts, reconciliation overlay and release blocks are unchanged.
+
+```sh
+python3 tools/atonement_reconciliation.py
+python3 -m unittest discover -s tests -v
+```

@@ -1,0 +1,135 @@
+{
+  "scope": "Scoped named constraint obligations; bridge interpretation and source validity not automatic.",
+  "pairs": [
+    {
+      "lean": "ScriptureLean.AtonementReconciliation.rite_trial_count",
+      "isabelle": "Atonement_Reconciliation.rite_trial_count",
+      "source_case": "local_remission_and_blood"
+    },
+    {
+      "lean": "ScriptureLean.AtonementReconciliation.local_blood_requirement_conflict",
+      "isabelle": "Atonement_Reconciliation.local_blood_requirement_conflict",
+      "source_case": "local_remission_and_blood"
+    },
+    {
+      "lean": "ScriptureLean.AtonementReconciliation.economy_blood_requirement_consistent",
+      "isabelle": "Atonement_Reconciliation.economy_blood_requirement_consistent",
+      "source_case": "local_remission_and_blood"
+    },
+    {
+      "lean": "ScriptureLean.AtonementReconciliation.economy_does_not_force_final_removal",
+      "isabelle": "Atonement_Reconciliation.economy_does_not_force_final_removal",
+      "source_case": "local_remission_and_blood"
+    },
+    {
+      "lean": "ScriptureLean.AtonementReconciliation.local_forgiveness_not_final_removal",
+      "isabelle": "Atonement_Reconciliation.local_forgiveness_not_final_removal",
+      "source_case": "local_remission_and_blood"
+    },
+    {
+      "lean": "ScriptureLean.AtonementReconciliation.no_local_blood_necessity",
+      "isabelle": "Atonement_Reconciliation.no_local_blood_necessity",
+      "source_case": "local_remission_and_blood"
+    },
+    {
+      "lean": "ScriptureLean.AtonementReconciliation.bearing_trial_count",
+      "isabelle": "Atonement_Reconciliation.bearing_trial_count",
+      "source_case": "servant_bears_others_sins"
+    },
+    {
+      "lean": "ScriptureLean.AtonementReconciliation.personal_guilt_identity_conflict",
+      "isabelle": "Atonement_Reconciliation.personal_guilt_identity_conflict",
+      "source_case": "servant_bears_others_sins"
+    },
+    {
+      "lean": "ScriptureLean.AtonementReconciliation.burden_and_liability_underdetermined",
+      "isabelle": "Atonement_Reconciliation.burden_and_liability_underdetermined",
+      "source_case": "servant_bears_others_sins"
+    },
+    {
+      "lean": "ScriptureLean.AtonementReconciliation.bearing_with_adverse_burden_no_personal_guilt",
+      "isabelle": "Atonement_Reconciliation.bearing_with_adverse_burden_no_personal_guilt",
+      "source_case": "servant_bears_others_sins"
+    },
+    {
+      "lean": "ScriptureLean.AtonementReconciliation.bearing_without_legal_transfer",
+      "isabelle": "Atonement_Reconciliation.bearing_without_legal_transfer",
+      "source_case": "servant_bears_others_sins"
+    },
+    {
+      "lean": "ScriptureLean.AtonementReconciliation.death_counterfactual_consistent",
+      "isabelle": "Atonement_Reconciliation.death_counterfactual_consistent",
+      "source_case": "death_and_living_mediator"
+    },
+    {
+      "lean": "ScriptureLean.AtonementReconciliation.death_alone_conflict",
+      "isabelle": "Atonement_Reconciliation.death_alone_conflict",
+      "source_case": "death_and_living_mediator"
+    },
+    {
+      "lean": "ScriptureLean.AtonementReconciliation.death_and_risen_life_compatible",
+      "isabelle": "Atonement_Reconciliation.death_and_risen_life_compatible",
+      "source_case": "death_and_living_mediator"
+    },
+    {
+      "lean": "ScriptureLean.AtonementReconciliation.resurrection_not_automatic_application",
+      "isabelle": "Atonement_Reconciliation.resurrection_not_automatic_application",
+      "source_case": "death_and_living_mediator"
+    },
+    {
+      "lean": "ScriptureLean.AtonementReconciliation.death_alone_conflicts_paul",
+      "isabelle": "Atonement_Reconciliation.death_alone_conflicts_paul",
+      "source_case": "death_and_living_mediator"
+    },
+    {
+      "lean": "ScriptureLean.AtonementReconciliation.app_bridge_count",
+      "isabelle": "Atonement_Reconciliation.app_bridge_count",
+      "source_case": "provision_application_and_inheritance"
+    },
+    {
+      "lean": "ScriptureLean.AtonementReconciliation.app_trial_count",
+      "isabelle": "Atonement_Reconciliation.app_trial_count",
+      "source_case": "provision_application_and_inheritance"
+    },
+    {
+      "lean": "ScriptureLean.AtonementReconciliation.application_dependency",
+      "isabelle": "Atonement_Reconciliation.application_dependency",
+      "source_case": "provision_application_and_inheritance"
+    },
+    {
+      "lean": "ScriptureLean.AtonementReconciliation.all_application_bridges_consistent",
+      "isabelle": "Atonement_Reconciliation.all_application_bridges_consistent",
+      "source_case": "provision_application_and_inheritance"
+    },
+    {
+      "lean": "ScriptureLean.AtonementReconciliation.provision_not_automatic_receipt",
+      "isabelle": "Atonement_Reconciliation.provision_not_automatic_receipt",
+      "source_case": "provision_application_and_inheritance"
+    },
+    {
+      "lean": "ScriptureLean.AtonementReconciliation.receipt_not_automatic_continuance",
+      "isabelle": "Atonement_Reconciliation.receipt_not_automatic_continuance",
+      "source_case": "provision_application_and_inheritance"
+    },
+    {
+      "lean": "ScriptureLean.AtonementReconciliation.no_completion_bridge_countermodel",
+      "isabelle": "Atonement_Reconciliation.no_completion_bridge_countermodel",
+      "source_case": "provision_application_and_inheritance"
+    },
+    {
+      "lean": "ScriptureLean.AtonementReconciliation.completion_requires_bridges",
+      "isabelle": "Atonement_Reconciliation.completion_requires_bridges",
+      "source_case": "provision_application_and_inheritance"
+    },
+    {
+      "lean": "ScriptureLean.AtonementReconciliation.perfected_sanctifying_not_necessarily_incorruptible",
+      "isabelle": "Atonement_Reconciliation.perfected_sanctifying_not_necessarily_incorruptible",
+      "source_case": "forgiveness_and_final_removal"
+    },
+    {
+      "lean": "ScriptureLean.AtonementReconciliation.perfected_sanctifying_compatible_with_incorruptible",
+      "isabelle": "Atonement_Reconciliation.perfected_sanctifying_compatible_with_incorruptible",
+      "source_case": "forgiveness_and_final_removal"
+    }
+  ]
+}
