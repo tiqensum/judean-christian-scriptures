@@ -150,3 +150,19 @@ Prior Genesis drafts, reconciliation overlay and release blocks are unchanged.
 python3 tools/atonement_reconciliation.py
 python3 -m unittest discover -s tests -v
 ```
+
+## Checkpoint 034 — Messiah convergence
+
+The [convergence report](docs/MESSIAH_CONVERGENCE.md) and
+[edition-preserving source ledger](evidence/messiah-convergence.json) reconcile
+670 distinct references in 13 groups (723 witness uses). The 30 paired named
+obligations distinguish personal origin, divine designation, numerical identity,
+nature, temporal mortality, received authority, priesthood and completed receipt.
+The 64 origin and 256 mediation evaluations expose dependence on explicit bridges;
+no interpretation is a kernel axiom. Strong adverse witnesses are retained.
+Genesis drafts and eight-patch overlay remain unchanged; release blocked.
+
+```sh
+python3 tools/messiah_convergence.py
+python3 -m unittest discover -s tests -v
+```

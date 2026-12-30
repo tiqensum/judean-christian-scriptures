@@ -1,0 +1,125 @@
+{
+  "scope": "matched theorem names; not a global equivalence proof",
+  "pairs": [
+    {
+      "lean": "ScriptureLean.MessiahConvergence.origin_bridge_count",
+      "isabelle": "Messiah_Convergence.origin_bridge_count"
+    },
+    {
+      "lean": "ScriptureLean.MessiahConvergence.origin_trial_count",
+      "isabelle": "Messiah_Convergence.origin_trial_count"
+    },
+    {
+      "lean": "ScriptureLean.MessiahConvergence.exact_origin_conflict",
+      "isabelle": "Messiah_Convergence.exact_origin_conflict"
+    },
+    {
+      "lean": "ScriptureLean.MessiahConvergence.nonoriginal_domain_countermodel",
+      "isabelle": "Messiah_Convergence.nonoriginal_domain_countermodel"
+    },
+    {
+      "lean": "ScriptureLean.MessiahConvergence.nonpersonal_agency_countermodel",
+      "isabelle": "Messiah_Convergence.nonpersonal_agency_countermodel"
+    },
+    {
+      "lean": "ScriptureLean.MessiahConvergence.no_existence_bridge_countermodel",
+      "isabelle": "Messiah_Convergence.no_existence_bridge_countermodel"
+    },
+    {
+      "lean": "ScriptureLean.MessiahConvergence.personal_preexistence_countermodel",
+      "isabelle": "Messiah_Convergence.personal_preexistence_countermodel"
+    },
+    {
+      "lean": "ScriptureLean.MessiahConvergence.original_personal_agency_implies_early_existence",
+      "isabelle": "Messiah_Convergence.original_personal_agency_implies_early_existence"
+    },
+    {
+      "lean": "ScriptureLean.MessiahConvergence.actual_glory_requires_early_subject",
+      "isabelle": "Messiah_Convergence.actual_glory_requires_early_subject"
+    },
+    {
+      "lean": "ScriptureLean.MessiahConvergence.prospective_glory_countermodel",
+      "isabelle": "Messiah_Convergence.prospective_glory_countermodel"
+    },
+    {
+      "lean": "ScriptureLean.MessiahConvergence.actual_prior_glory_countermodel",
+      "isabelle": "Messiah_Convergence.actual_prior_glory_countermodel"
+    },
+    {
+      "lean": "ScriptureLean.MessiahConvergence.agency_designations_not_person_identity",
+      "isabelle": "Messiah_Convergence.agency_designations_not_person_identity"
+    },
+    {
+      "lean": "ScriptureLean.MessiahConvergence.distinct_persons_compatible_shared_nature",
+      "isabelle": "Messiah_Convergence.distinct_persons_compatible_shared_nature"
+    },
+    {
+      "lean": "ScriptureLean.MessiahConvergence.distinct_persons_compatible_unshared_nature",
+      "isabelle": "Messiah_Convergence.distinct_persons_compatible_unshared_nature"
+    },
+    {
+      "lean": "ScriptureLean.MessiahConvergence.irreflexive_sending_distinguishes_agents",
+      "isabelle": "Messiah_Convergence.irreflexive_sending_distinguishes_agents"
+    },
+    {
+      "lean": "ScriptureLean.MessiahConvergence.actual_death_and_later_deathlessness",
+      "isabelle": "Messiah_Convergence.actual_death_and_later_deathlessness"
+    },
+    {
+      "lean": "ScriptureLean.MessiahConvergence.same_respect_deathlessness_conflict",
+      "isabelle": "Messiah_Convergence.same_respect_deathlessness_conflict"
+    },
+    {
+      "lean": "ScriptureLean.MessiahConvergence.distinct_respect_model_not_excluded",
+      "isabelle": "Messiah_Convergence.distinct_respect_model_not_excluded"
+    },
+    {
+      "lean": "ScriptureLean.MessiahConvergence.deathlessness_same_respect_excludes_death",
+      "isabelle": "Messiah_Convergence.deathlessness_same_respect_excludes_death"
+    },
+    {
+      "lean": "ScriptureLean.MessiahConvergence.grant_compatible_prior_authority",
+      "isabelle": "Messiah_Convergence.grant_compatible_prior_authority"
+    },
+    {
+      "lean": "ScriptureLean.MessiahConvergence.grant_compatible_new_authority",
+      "isabelle": "Messiah_Convergence.grant_compatible_new_authority"
+    },
+    {
+      "lean": "ScriptureLean.MessiahConvergence.convergence_bridge_count",
+      "isabelle": "Messiah_Convergence.convergence_bridge_count"
+    },
+    {
+      "lean": "ScriptureLean.MessiahConvergence.convergence_trial_count",
+      "isabelle": "Messiah_Convergence.convergence_trial_count"
+    },
+    {
+      "lean": "ScriptureLean.MessiahConvergence.all_convergence_combinations_consistent",
+      "isabelle": "Messiah_Convergence.all_convergence_combinations_consistent"
+    },
+    {
+      "lean": "ScriptureLean.MessiahConvergence.exact_convergence_dependency",
+      "isabelle": "Messiah_Convergence.exact_convergence_dependency"
+    },
+    {
+      "lean": "ScriptureLean.MessiahConvergence.no_deathlessness_bridge_countermodel",
+      "isabelle": "Messiah_Convergence.no_deathlessness_bridge_countermodel"
+    },
+    {
+      "lean": "ScriptureLean.MessiahConvergence.no_priesthood_bridge_countermodel",
+      "isabelle": "Messiah_Convergence.no_priesthood_bridge_countermodel"
+    },
+    {
+      "lean": "ScriptureLean.MessiahConvergence.no_intercession_bridge_countermodel",
+      "isabelle": "Messiah_Convergence.no_intercession_bridge_countermodel"
+    },
+    {
+      "lean": "ScriptureLean.MessiahConvergence.no_receipt_bridge_countermodel",
+      "isabelle": "Messiah_Convergence.no_receipt_bridge_countermodel"
+    },
+    {
+      "lean": "ScriptureLean.MessiahConvergence.living_mediator_and_personal_inheritance",
+      "isabelle": "Messiah_Convergence.living_mediator_and_personal_inheritance"
+    }
+  ]
+}
