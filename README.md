@@ -233,22 +233,26 @@ verses remain release-blocked. See formal correspondence for actual kernel statu
 
 [Reconciliation review](docs/NOAH_SACRIFICE_BLOOD_COVENANT.md) · [Genesis candidate](translation/genesis-noah-covenant-candidate.md) · [Evidence ledger](evidence/noah-covenant.json) · [Lean/Isabelle correspondence](formal/noah-covenant-correspondence.json).
 
-27 decisions, three revisions (9:4–6), 219 diagnostic witnesses. Eleven Hebrew books (13,013 verses) and pinned Greek source scanned; 260 Hebrew and 108 Greek rows retained. Distinguish judgment from preservation, human inclination from each moral act, life/blood from all nephesh senses, covenant scope from individual redemption. Thirteen paired proof obligations prepared; kernel replay pending device availability. Reproduce with `python tools/noah_covenant.py`.
+27 decisions, three revisions (9:4–6), 219 diagnostic witnesses. Eleven Hebrew books (13,013 verses) and pinned Greek source scanned; 260 Hebrew and 108 Greek rows retained. Distinguish judgment from preservation, human inclination from each moral act, life/blood from all nephesh senses, covenant scope from individual redemption. Thirteen paired focused kernel checks passed on 2026-12-30. Reproduce with `python tools/noah_covenant.py`.
 
 ### Checkpoint 042 — Noah's household, nations, Babel and Abrahamic election
 
 [Reconciliation review](docs/BABEL_NATIONS_ABRAHAMIC_ELECTION.md) · [Genesis candidate](translation/genesis-babel-nations-candidate.md) · [Evidence ledger](evidence/babel-nations.json) · [Lean/Isabelle correspondence](formal/babel-nations-correspondence.json).
 
-41 decisions, one revision (11:6), 13 bounded alternatives. Named scope of Noah's curse; edition-specific genealogies; Babel's conditions of coordination and self-made name contrasted with Abram's bestowed name, blessing scope, Zephaniah's pure lip and multilingual comprehension in Acts 2. Twelve matched formal obligations prepared; kernel replay pending device availability. Reproduce with `python tools/babel_nations.py`.
+41 decisions, one revision (11:6), 13 bounded alternatives. Named scope of Noah's curse; edition-specific genealogies; Babel's conditions of coordination and self-made name contrasted with Abram's bestowed name, blessing scope, Zephaniah's pure lip and multilingual comprehension in Acts 2. Twelve paired focused kernel checks passed on 2026-12-30. Reproduce with `python tools/babel_nations.py`.
 
 ### Checkpoint 043 — Abrahamic inheritance, priesthood and covenant
 
 [Reconciliation review](docs/ABRAHAM_INHERITANCE_PRIESTHOOD_COVENANT.md) · [Genesis candidate](translation/genesis-abraham-inheritance-priesthood-candidate.md) · [Evidence ledger](evidence/abraham-inheritance-priesthood.json) · [Lean/Isabelle correspondence](formal/abraham-inheritance-priesthood-correspondence.json).
 
-50 decisions, one revision (14:20, explicitly Abram as tenth-giver from Heb 7:2,4), eight bounded alternatives; 428 edition-specific diagnostic witnesses. Distinguish grant, collective reception and personal inheritance; heavenly origin and destination; Melchizedek likeness and identity, oath-based enduring priesthood, faith and confirmation. Twelve paired obligations prepared, kernel replay pending device availability. Reproduce with `python tools/abraham_inheritance_priesthood.py`.
+50 decisions, one revision (14:20, explicitly Abram as tenth-giver from Heb 7:2,4), eight bounded alternatives; 428 edition-specific diagnostic witnesses. Distinguish grant, collective reception and personal inheritance; heavenly origin and destination; Melchizedek likeness and identity, oath-based enduring priesthood, faith and confirmation. Twelve paired focused kernel checks passed on 2026-12-30. Reproduce with `python tools/abraham_inheritance_priesthood.py`.
 
 ### Checkpoint 044 — Hagar, divine messenger agency and covenant election
 
 [Reconciliation review](docs/HAGAR_MESSENGER_AGENCY_ELECTION.md) · [Genesis candidate](translation/genesis-hagar-agency-election-candidate.md) · [Evidence ledger](evidence/hagar-agency-election.json) · [Lean/Isabelle correspondence](formal/hagar-agency-election-correspondence.json).
 
-49 decisions, two revisions (16:14 place-name gloss and 17:19 “Indeed”), six bounded alternatives; 495 diagnostic witnesses. Haggai 1:13's exact messenger title with divine first-person commission, sender/agent attribution, Hagar's hearing/seeing motifs, Ishmael's blessing and circumcision distinct from Isaac's named covenant continuation, physical sign and heart response. Twelve paired obligations prepared; kernel replay pending device availability. Reproduce with `python tools/hagar_agency_election.py`.
+49 decisions, two revisions (16:14 place-name gloss and 17:19 “Indeed”), six bounded alternatives; 495 diagnostic witnesses. Haggai 1:13's exact messenger title with divine first-person commission, sender/agent attribution, Hagar's hearing/seeing motifs, Ishmael's blessing and circumcision distinct from Isaac's named covenant continuation, physical sign and heart response. Twelve paired focused kernel checks passed on 2026-12-30. Reproduce with `python tools/hagar_agency_election.py`.
+
+### Checkpoints 041–044 — focused replay completed
+
+[Dual-kernel replay and source hash receipt](formal/checkpoint-041-044-kernel-replay.md). All 49 paired obligations passed Lean 4.36.0 and Isabelle2026 (quick_and_dirty=false). Three Isabelle theories repaired for keyword/parser and closed record type scope matching Lean; no translation changes. Full cumulative rebuild and human review remain outstanding; translation release remains BLOCKED.

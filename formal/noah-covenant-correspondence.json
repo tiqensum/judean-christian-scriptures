@@ -2,81 +2,84 @@
   "lean": {
     "path": "formal/NoahCovenant.lean",
     "sha256": "d00390aede430d9bb7bba9ae9d2ff71a36e72fe04a7fea8c2370346014b24385",
-    "status": "PENDING_RUNTIME_OFFLINE",
+    "status": "FOCUSED_PASS",
     "kernel": "Lean 4.36.0 -E hasSorry"
   },
   "isabelle": {
     "path": "formal/Noah_Covenant.thy",
-    "sha256": "2894c61f4b09962d5c95c1efe8f76aba4a016c856fc858fe4b60509d1ba60fc1",
-    "status": "PENDING_RUNTIME_OFFLINE",
-    "kernel": "Isabelle2026 quick_and_dirty=false"
+    "sha256": "34e90d7ec8b2be966cd432eaf425ff3a326de0d75fe4a15c1e293b4ec688780b",
+    "status": "FOCUSED_PASS",
+    "kernel": "Isabelle2026 quick_and_dirty=false",
+    "original_sha256": "2894c61f4b09962d5c95c1efe8f76aba4a016c856fc858fe4b60509d1ba60fc1"
   },
   "obligations": [
     {
       "lean": "later_judgment_consistent",
       "isabelle": "later_judgment_consistent",
-      "status": "PENDING_KERNEL_REPLAY"
+      "status": "FOCUSED_BOTH_PASS"
     },
     {
       "lean": "repeated_flood_conflicts",
       "isabelle": "repeated_flood_conflicts",
-      "status": "PENDING_KERNEL_REPLAY"
+      "status": "FOCUSED_BOTH_PASS"
     },
     {
       "lean": "no_flood_not_no_judgment",
       "isabelle": "no_flood_not_no_judgment",
-      "status": "PENDING_KERNEL_REPLAY"
+      "status": "FOCUSED_BOTH_PASS"
     },
     {
       "lean": "scope_does_not_distribute_redemption",
       "isabelle": "scope_does_not_distribute_redemption",
-      "status": "PENDING_KERNEL_REPLAY"
+      "status": "FOCUSED_BOTH_PASS"
     },
     {
       "lean": "sign_not_sufficient_for_redemption",
       "isabelle": "sign_not_sufficient_for_redemption",
-      "status": "PENDING_KERNEL_REPLAY"
+      "status": "FOCUSED_BOTH_PASS"
     },
     {
       "lean": "qualified_food_grant",
       "isabelle": "qualified_food_grant",
-      "status": "PENDING_KERNEL_REPLAY"
+      "status": "FOCUSED_BOTH_PASS"
     },
     {
       "lean": "blood_exception_not_overridden",
       "isabelle": "blood_exception_not_overridden",
-      "status": "PENDING_KERNEL_REPLAY"
+      "status": "FOCUSED_BOTH_PASS"
     },
     {
       "lean": "eligibility_not_unqualified_permission",
       "isabelle": "eligibility_not_unqualified_permission",
-      "status": "PENDING_KERNEL_REPLAY"
+      "status": "FOCUSED_BOTH_PASS"
     },
     {
       "lean": "offering_and_inclination_compatible",
       "isabelle": "offering_and_inclination_compatible",
-      "status": "PENDING_KERNEL_REPLAY"
+      "status": "FOCUSED_BOTH_PASS"
     },
     {
       "lean": "image_and_inclination_compatible",
       "isabelle": "image_and_inclination_compatible",
-      "status": "PENDING_KERNEL_REPLAY"
+      "status": "FOCUSED_BOTH_PASS"
     },
     {
       "lean": "preservation_not_immortality",
       "isabelle": "preservation_not_immortality",
-      "status": "PENDING_KERNEL_REPLAY"
+      "status": "FOCUSED_BOTH_PASS"
     },
     {
       "lean": "acceptance_not_eradication",
       "isabelle": "acceptance_not_eradication",
-      "status": "PENDING_KERNEL_REPLAY"
+      "status": "FOCUSED_BOTH_PASS"
     },
     {
       "lean": "accountability_not_private_permission",
       "isabelle": "accountability_not_private_permission",
-      "status": "PENDING_KERNEL_REPLAY"
+      "status": "FOCUSED_BOTH_PASS"
     }
   ],
-  "runtime_attempt": "L-Tunnell offline; no local kernels available."
+  "runtime_attempt": "First postponed because runtime offline; focused replay completed 2026-12-30T21:42:26Z.",
+  "replay_receipt": "formal/checkpoint-041-044-kernel-replay.md",
+  "cumulative_rebuild": "NOT_RUN"
 }

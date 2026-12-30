@@ -33,8 +33,12 @@ record genealogy =
 definition undocumented :: genealogy where "undocumented = \<lparr>recorded = False, parentsExist = True\<rparr>"
 lemma unrecorded_parentage_compatible: "\<not> recorded undocumented \<and> parentsExist undocumented"
   by (simp add: undocumented_def)
-lemma no_record_not_no_parents: "\<not> (\<forall> g. \<not> recorded g \<longrightarrow> \<not> parentsExist g)"
-  using unrecorded_parentage_compatible by blast
+lemma no_record_not_no_parents: "\<not> (\<forall> g :: genealogy. \<not> recorded g \<longrightarrow> \<not> parentsExist g)"
+proof
+  assume h: "\<forall> g :: genealogy. \<not> recorded g \<longrightarrow> \<not> parentsExist g"
+  have inst: "\<not> recorded undocumented \<longrightarrow> \<not> parentsExist undocumented" using h by (rule spec)
+  with unrecorded_parentage_compatible show False by blast
+qed
 datatype appointment = Lineage | Oath
 record service =
   appointment :: appointment

@@ -2,76 +2,79 @@
   "lean": {
     "path": "formal/AbrahamInheritancePriesthood.lean",
     "sha256": "4daf8fd9bfffa2bc44055c50eecad40a72b4c5c39eee062b8b54176d9d124d3c",
-    "status": "PENDING_RUNTIME_OFFLINE",
+    "status": "FOCUSED_PASS",
     "kernel": "Lean 4.36.0 -E hasSorry"
   },
   "isabelle": {
     "path": "formal/Abraham_Inheritance_Priesthood.thy",
-    "sha256": "98809bdc7ee3845b82686797eabbf4ece14cceb7ee32063bfc2322100861fe17",
-    "status": "PENDING_RUNTIME_OFFLINE",
-    "kernel": "Isabelle2026 quick_and_dirty=false"
+    "sha256": "30b8137c179b8f24be114c11ccdfed4570b51a3a9b7be60ac833ee36140a4c22",
+    "status": "FOCUSED_PASS",
+    "kernel": "Isabelle2026 quick_and_dirty=false",
+    "original_sha256": "98809bdc7ee3845b82686797eabbf4ece14cceb7ee32063bfc2322100861fe17"
   },
   "obligations": [
     {
       "lean": "joint_grant_historical_partial_receipt",
       "isabelle": "joint_grant_historical_partial_receipt",
-      "status": "PENDING_KERNEL_REPLAY"
+      "status": "FOCUSED_BOTH_PASS"
     },
     {
       "lean": "collective_receipt_not_personal_receipt",
       "isabelle": "collective_receipt_not_personal_receipt",
-      "status": "PENDING_KERNEL_REPLAY"
+      "status": "FOCUSED_BOTH_PASS"
     },
     {
       "lean": "purchase_not_promised_inheritance",
       "isabelle": "purchase_not_promised_inheritance",
-      "status": "PENDING_KERNEL_REPLAY"
+      "status": "FOCUSED_BOTH_PASS"
     },
     {
       "lean": "heavenly_origin_earthly_destination",
       "isabelle": "heavenly_origin_earthly_destination",
-      "status": "PENDING_KERNEL_REPLAY"
+      "status": "FOCUSED_BOTH_PASS"
     },
     {
       "lean": "tithe_roles_distinct",
       "isabelle": "tithe_roles_distinct",
-      "status": "PENDING_KERNEL_REPLAY"
+      "status": "FOCUSED_BOTH_PASS"
     },
     {
       "lean": "similarity_not_numerical_identity",
       "isabelle": "similarity_not_numerical_identity",
-      "status": "PENDING_KERNEL_REPLAY"
+      "status": "FOCUSED_BOTH_PASS"
     },
     {
       "lean": "unrecorded_parentage_compatible",
       "isabelle": "unrecorded_parentage_compatible",
-      "status": "PENDING_KERNEL_REPLAY"
+      "status": "FOCUSED_BOTH_PASS"
     },
     {
       "lean": "no_record_not_no_parents",
       "isabelle": "no_record_not_no_parents",
-      "status": "PENDING_KERNEL_REPLAY"
+      "status": "FOCUSED_BOTH_PASS"
     },
     {
       "lean": "enduring_service_coherent",
       "isabelle": "enduring_service_coherent",
-      "status": "PENDING_KERNEL_REPLAY"
+      "status": "FOCUSED_BOTH_PASS"
     },
     {
       "lean": "death_interrupts_service",
       "isabelle": "death_interrupts_service",
-      "status": "PENDING_KERNEL_REPLAY"
+      "status": "FOCUSED_BOTH_PASS"
     },
     {
       "lean": "oath_service_not_lineage_appointment",
       "isabelle": "oath_service_not_lineage_appointment",
-      "status": "PENDING_KERNEL_REPLAY"
+      "status": "FOCUSED_BOTH_PASS"
     },
     {
       "lean": "distinct_passage_and_response",
       "isabelle": "distinct_passage_and_response",
-      "status": "PENDING_KERNEL_REPLAY"
+      "status": "FOCUSED_BOTH_PASS"
     }
   ],
-  "runtime_attempt": "L-Tunnell offline; no local kernels available."
+  "runtime_attempt": "First postponed because runtime offline; focused replay completed 2026-12-30T21:42:26Z.",
+  "replay_receipt": "formal/checkpoint-041-044-kernel-replay.md",
+  "cumulative_rebuild": "NOT_RUN"
 }

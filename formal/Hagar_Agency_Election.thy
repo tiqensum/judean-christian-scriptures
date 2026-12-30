@@ -37,8 +37,12 @@ lemma faith_before_sign: "priorFaith beforeSign \<and> \<not> sign beforeSign"
   by (simp add: beforeSign_def)
 lemma outward_sign_not_heart: "sign outwardOnly \<and> \<not> heart outwardOnly"
   by (simp add: outwardOnly_def)
-lemma sign_does_not_entail_heart: "\<not> (\<forall> r. sign r \<longrightarrow> heart r)"
-  using outward_sign_not_heart by blast
+lemma sign_does_not_entail_heart: "\<not> (\<forall> r :: response. sign r \<longrightarrow> heart r)"
+proof
+  assume h: "\<forall> r :: response. sign r \<longrightarrow> heart r"
+  have inst: "sign outwardOnly \<longrightarrow> heart outwardOnly" using h by (rule spec)
+  with outward_sign_not_heart show False by blast
+qed
 record incident =
   returnCommand :: bool
   afflictionReported :: bool
