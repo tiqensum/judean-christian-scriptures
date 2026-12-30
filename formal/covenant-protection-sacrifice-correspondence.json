@@ -109,8 +109,12 @@
     }
   ],
   "scope": "Finite logical discriminators; naming correspondence, not mechanized cross-kernel equivalence or theological validation.",
-  "cumulative_status": "PENDING",
+  "cumulative_status": "PASS_COMPOSITIONAL",
   "regression_tests": 190,
   "regression_status": "PASS",
-  "release": "BLOCKED"
+  "release": "BLOCKED",
+  "cumulative_lean": "PASS",
+  "cumulative_isabelle_theories": 54,
+  "cumulative_receipt": "formal/cumulative-reconciliation-045-047.json",
+  "cumulative_scope": "Exact 43-theory archived full build + independent Main-only extension replay; monolithic OOM retained."
 }

@@ -1,0 +1,153 @@
+{
+  "lean": {
+    "path": "formal/CovenantElectionBethel.lean",
+    "sha256": "de35fcbdd798dc86eec2ebfa849db78d90ad83946fd1f21180cc442f07bcabd5",
+    "status": "FOCUSED_PASS",
+    "kernel": "Lean 4.36.0 -E hasSorry"
+  },
+  "isabelle": {
+    "path": "formal/Covenant_Election_Bethel.thy",
+    "sha256": "5f661d822968ba498b082d3a741d010e2edf29da7ad8f946560527b26207f1e4",
+    "status": "FOCUSED_PASS",
+    "kernel": "Isabelle2026 quick_and_dirty=false"
+  },
+  "obligations": [
+    {
+      "lean": "pre_sinai_obedience_not_sinai_identity",
+      "isabelle": "pre_sinai_obedience_not_sinai_identity",
+      "status": "FOCUSED_BOTH_PASS"
+    },
+    {
+      "lean": "particular_prosperity_not_universal_rule",
+      "isabelle": "particular_prosperity_not_universal_rule",
+      "status": "FOCUSED_BOTH_PASS"
+    },
+    {
+      "lean": "fear_not_actual_attack",
+      "isabelle": "fear_not_actual_attack",
+      "status": "FOCUSED_BOTH_PASS"
+    },
+    {
+      "lean": "potential_guilt_not_completed_act",
+      "isabelle": "potential_guilt_not_completed_act",
+      "status": "FOCUSED_BOTH_PASS"
+    },
+    {
+      "lean": "recognized_presence_not_prior_fairness",
+      "isabelle": "recognized_presence_not_prior_fairness",
+      "status": "FOCUSED_BOTH_PASS"
+    },
+    {
+      "lean": "election_not_every_act_approved",
+      "isabelle": "election_not_every_act_approved",
+      "status": "FOCUSED_BOTH_PASS"
+    },
+    {
+      "lean": "birthright_not_paternal_blessing",
+      "isabelle": "birthright_not_paternal_blessing",
+      "status": "FOCUSED_BOTH_PASS"
+    },
+    {
+      "lean": "deceptive_claim_not_actual_identity",
+      "isabelle": "deceptive_claim_not_actual_identity",
+      "status": "FOCUSED_BOTH_PASS"
+    },
+    {
+      "lean": "invoked_divine_name_not_divine_authorization",
+      "isabelle": "invoked_divine_name_not_divine_authorization",
+      "status": "FOCUSED_BOTH_PASS"
+    },
+    {
+      "lean": "matching_touch_not_identity",
+      "isabelle": "matching_touch_not_identity",
+      "status": "FOCUSED_BOTH_PASS"
+    },
+    {
+      "lean": "grief_not_final_verdict",
+      "isabelle": "grief_not_final_verdict",
+      "status": "FOCUSED_BOTH_PASS"
+    },
+    {
+      "lean": "intended_harm_not_completed_harm",
+      "isabelle": "intended_harm_not_completed_harm",
+      "status": "FOCUSED_BOTH_PASS"
+    },
+    {
+      "lean": "reported_intent_not_confirmed_outcome",
+      "isabelle": "reported_intent_not_confirmed_outcome",
+      "status": "FOCUSED_BOTH_PASS"
+    },
+    {
+      "lean": "vow_not_universal_law",
+      "isabelle": "vow_not_universal_law",
+      "status": "FOCUSED_BOTH_PASS"
+    },
+    {
+      "lean": "dream_image_not_physical_structure",
+      "isabelle": "dream_image_not_physical_structure",
+      "status": "FOCUSED_BOTH_PASS"
+    },
+    {
+      "lean": "presence_here_not_exclusive_location",
+      "isabelle": "presence_here_not_exclusive_location",
+      "status": "FOCUSED_BOTH_PASS"
+    },
+    {
+      "lean": "fulfillment_until_not_subsequent_abandonment",
+      "isabelle": "fulfillment_until_not_subsequent_abandonment",
+      "status": "FOCUSED_BOTH_PASS"
+    },
+    {
+      "lean": "shared_imagery_not_numerical_identity",
+      "isabelle": "shared_imagery_not_numerical_identity",
+      "status": "FOCUSED_BOTH_PASS"
+    },
+    {
+      "lean": "intended_recipient_distinct_from_actual",
+      "isabelle": "intended_recipient_distinct_from_actual",
+      "status": "FOCUSED_BOTH_PASS"
+    },
+    {
+      "lean": "knowing_covenant_blessing_distinct",
+      "isabelle": "knowing_covenant_blessing_distinct",
+      "status": "FOCUSED_BOTH_PASS"
+    },
+    {
+      "lean": "recipient_same_not_event_same",
+      "isabelle": "recipient_same_not_event_same",
+      "status": "FOCUSED_BOTH_PASS"
+    },
+    {
+      "lean": "service_and_later_release_compatible",
+      "isabelle": "service_and_later_release_compatible",
+      "status": "FOCUSED_BOTH_PASS"
+    },
+    {
+      "lean": "vow_does_not_reverse_promise_order",
+      "isabelle": "vow_does_not_reverse_promise_order",
+      "status": "FOCUSED_BOTH_PASS"
+    }
+  ],
+  "scope": "Finite logical discriminators and naming correspondence, not mechanized cross-kernel equivalence or theological validation.",
+  "cumulative_status": "PASS_COMPOSITIONAL",
+  "cumulative_lean": {
+    "version": "v0.66.0",
+    "build_jobs": 710,
+    "regression_files": 110,
+    "audited_declarations": 40376,
+    "status": "PASS",
+    "logs": {
+      "lean-048-cumulative.log": "ad40843e7cd02c750c135968c8f7956f7136c2a83544462b2a4546b6cb2cff30",
+      "lean-048-regression.log": "b79ff5f5da3f4de2c804f6619a96f973015e9a6590a555be90d7a426b5a47d88",
+      "lean-048-audit.log": "9e17e0545df85bb15295b4a03017293de8524730492a25c603a886f9feee46f7"
+    }
+  },
+  "cumulative_isabelle": {
+    "status": "PASS_COMPOSITIONAL",
+    "theories": 56,
+    "receipt": "formal/cumulative-048-isabelle-receipt.json"
+  },
+  "regression_tests": 204,
+  "regression_status": "PASS",
+  "release": "BLOCKED"
+}

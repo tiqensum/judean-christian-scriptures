@@ -268,3 +268,7 @@ Provisional covenant protection, inheritance and sacrifice overlay: 76 reviewed,
 ### Checkpoint 047 — Genesis 23–25
 
 Provisional land, selection, succession and birthright overlay: 121 verses reviewed, three revisions, 17 bounded open decisions, 23 paired focused obligations (both kernels pass), 197 Python regressions pass. Cumulative kernel integration remains a separate gate. All 1,533 Genesis candidates remain blocked from release. [Semantic review](docs/LAND_SELECTION_SUCCESSION_BIRTHRIGHT.md), [correspondence](formal/land-selection-birthright-correspondence.json), [ledger](evidence/land-selection-birthright.json), [candidate](translation/genesis-land-selection-birthright-candidate.md).
+
+### Checkpoint 048 — Genesis 26–28
+
+103 verses reviewed, three provisional revisions, 13 bounded open decisions, 23 paired focused obligations (both kernels pass), 204 Python regressions pass. Lean v0.66.0 cumulative PASS (710 jobs, 110 regressions, 40376 audited declarations); Isabelle v0.38.0 PASS_COMPOSITIONAL (56 theories: verified 43-theory archived full build + independent additions). Earlier monolithic 045 failed due to resource exhaustion; no monolithic 53–56-theory success claimed. All 1,533 candidates are release-blocked. [Semantic review](docs/COVENANT_ELECTION_BETHEL.md), [correspondence](formal/covenant-election-bethel-correspondence.json), [ledger](evidence/covenant-election-bethel.json), [candidate](translation/genesis-covenant-election-bethel-candidate.md). [Checkpoints 045–047 reconciliation](formal/cumulative-reconciliation-045-047.json).

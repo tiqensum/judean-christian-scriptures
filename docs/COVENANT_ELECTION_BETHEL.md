@@ -1,0 +1,19 @@
+# Checkpoint 048 — Genesis 26–28: covenant renewal, election, deception and Bethel
+
+## Textual scope
+103 target verses; 350 Hebrew selected verse elements from 11 books, 44 Nestle 1904 NT verses, pinned Swete Genesis comparison. 662 diagnostic witness entries, 13 previous Greek overlaps, no missing native Swete labels. 13 bounded open decisions. All 1,533 Genesis draft readings remain in the candidate, with 3 changed readings here and no release authorization.
+
+## Distinctions
+- Genesis 26:3–5,24 renews the oath and promise to Isaac explicitly on account of Abraham. Abraham's obedience to God's voice, charge, commandments, statutes and instructions precedes Sinai. Compare Genesis 17:1–8; 22:15–18, Romans 4:13–17 and Galatians 3:16–18. Keep the pre-Sinai obedience vocabulary without identifying every instruction with the later Mosaic covenant. Particular blessing and prosperity (26:12) coexist with expulsion and well disputes. Abimelech reports divine presence (26:28), while his account of his own conduct (26:29) is compared with Isaac's complaint (26:27).
+- Genesis 25:23 records the prenatal oracle. 25:33 records the birthright sale. 27:19–24 records Jacob's explicit false identity statements and invocation of YHWH as an explanation. The narrator distinguishes voice and touch and Isaac fails to recognize him. Isaac explicitly names deceit (27:35); Esau's complaint at 27:36 must be read alongside the earlier sworn sale. The blessing is reaffirmed after discovery (27:33); the Swete imperative and Hebrew future/result construction remain distinct. In 28:1–4 Isaac knowingly calls, blesses and commissions Jacob and explicitly transmits the Abrahamic blessing. These are three separate events, and the oracle does not authorize every action taken to secure its outcome. Compare Rom 9:10–13 and Heb 11:20;12:16–17. Do not derive a final individual moral verdict from election alone.
+- Gen 27:39 Hebrew min can have source/partitive or separative force. The more neutral "from" is provisional; record both positive and privative readings. Swete apo does not itself settle the interpretation. 27:40 distinguishes service and subsequent breaking of yoke; tarid is bounded open. The intent to harm in 27:41–42 is not a completed act. Later reconciliation (33:1–17) and extended service (31:38–41) contextualize the threatened flight.
+- Gen 27:4,19,25,31 nephesh as personal self in blessing speech; cf. Gen 2:7 and 26:35 ruach in bitterness of spirit. Do not import a separable soul ontology into these usages. Gen 26:19 living water in a newly dug well denotes flowing/fresh water; retain literal idiom as alternate.
+- Gen 28:12 sullam, rare in Hebrew, and Greek klimax permit stairway/ladder; divine messengers' movement parallels John 1:51 but does not by itself prove identity of the dream image and Messiah. In 28:13 Hebrew alav could refer to Jacob or stairway, while Swete's feminine pronoun selects the stairway; retain both. Distinguish the dream, the place, Jacob's newly acquired knowledge and the physical pillar. Compare Gen 35:1–15, Hos 12:4–6 and Acts 7:48–50.
+- God's promise precedes Jacob's conditional vow (28:15,20–22). Preserve the syntax ambiguity over "and YHWH shall be my God"; the personal tithe vow does not alone establish universal law. No new premise is imported from a theological system.
+
+## Three provisional revisions
+- 26:19 "well of flowing water" for "well of living water"; literal idiom remains in alternatives.
+- 27:39 "from" replaces explicit "away from" in both clauses; positive and separative readings remain open.
+- 28:21 "and YHWH shall be my God" rather than "then"; conditional boundary retained as open.
+
+Proof obligations use finite countermodels and conditional relations to flag invalid inferences; they do not establish historical claims or global semantic equivalence between kernels. Translation review and edition-variant adjudication remain separate release gates.
