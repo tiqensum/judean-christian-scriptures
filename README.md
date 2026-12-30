@@ -216,3 +216,9 @@ verses remain release-blocked. See formal correspondence for actual kernel statu
 - [Ledger](evidence/divine-sonship.json) and [selected Nestle 1904 source register](sources/divine-sonship/registry.json): 7,943 source rows scanned, 1,186 retained, 357 exact overlaps checked against checkpoint 037; 670 distinct diagnostic verse/edition witnesses. No independent manuscript claim.
 - [Lean/Isabelle correspondence](formal/divine-sonship-correspondence.json): 17 matched conditional discriminators passed focused checks in both kernels, not a cumulative project rebuild. No promoted theological axioms.
 - Reproduce: `python tools/divine_sonship.py`; run `python -m unittest discover -s tests -v`.
+
+### Checkpoint 039 — offspring, spirit, faith and blessing
+
+[Reconciliation review](docs/SEED_SPIRIT_FAITH_CONVERGENCE.md) · [Genesis candidate](translation/genesis-seed-spirit-faith-candidate.md) · [Evidence ledger](evidence/seed-spirit-faith.json) · [Lean/Isabelle correspondence](formal/seed-spirit-faith-correspondence.json).
+
+19 verse decisions, two English revisions (6:3 and 15:6); 39 Hebrew/Aramaic books scanned, four focused groups, 202 diagnostic witnesses, 14 paired focused kernel checks passed. Distinguish the Niphal blessing forms (12:3,18:18,28:14) and Hitpael forms (22:18,26:4); correct prior overbroad grouping of Gen 28:14. Reproduce with `python tools/seed_spirit_faith.py`.

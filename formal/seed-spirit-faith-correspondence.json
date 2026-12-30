@@ -1,0 +1,87 @@
+{
+  "lean": {
+    "path": "formal/SeedSpiritFaith.lean",
+    "sha256": "71e5765197410069421d84186ed0e5b4b117b8dd4f0fd65391039e5fecbf541f",
+    "status": "FOCUSED_PASS",
+    "kernel": "Lean 4.36.0 -E hasSorry"
+  },
+  "isabelle": {
+    "path": "formal/Seed_Spirit_Faith.thy",
+    "sha256": "0baaf735ebd3cee33146c14995b3cea2ef383100a20b06af5c0523fd3bbfa733",
+    "status": "FOCUSED_PASS",
+    "kernel": "Isabelle2026 quick_and_dirty=false"
+  },
+  "obligations": [
+    {
+      "lean": "representative_and_collective",
+      "isabelle": "representative_and_collective",
+      "status": "FOCUSED_BOTH_PASS"
+    },
+    {
+      "lean": "representative_only_conflict",
+      "isabelle": "representative_only_conflict",
+      "status": "FOCUSED_BOTH_PASS"
+    },
+    {
+      "lean": "same_verb_distinct_effects",
+      "isabelle": "same_verb_distinct_effects",
+      "status": "FOCUSED_BOTH_PASS"
+    },
+    {
+      "lean": "forced_same_effect_conflict",
+      "isabelle": "forced_same_effect_conflict",
+      "status": "FOCUSED_BOTH_PASS"
+    },
+    {
+      "lean": "countdown_at_flood_implies_announcement_age",
+      "isabelle": "countdown_at_flood_implies_announcement_age",
+      "status": "FOCUSED_BOTH_PASS"
+    },
+    {
+      "lean": "countdown_after_genealogy_age_conflict",
+      "isabelle": "countdown_after_genealogy_age_conflict",
+      "status": "FOCUSED_BOTH_PASS"
+    },
+    {
+      "lean": "noah_after_flood_exceeds_cap",
+      "isabelle": "noah_after_flood_exceeds_cap",
+      "status": "FOCUSED_BOTH_PASS"
+    },
+    {
+      "lean": "shem_after_flood_exceeds_cap",
+      "isabelle": "shem_after_flood_exceeds_cap",
+      "status": "FOCUSED_BOTH_PASS"
+    },
+    {
+      "lean": "invocation_and_received_blessing_compatible",
+      "isabelle": "invocation_and_received_blessing_compatible",
+      "status": "FOCUSED_BOTH_PASS"
+    },
+    {
+      "lean": "invocation_does_not_entail_bestowal",
+      "isabelle": "invocation_does_not_entail_bestowal",
+      "status": "FOCUSED_BOTH_PASS"
+    },
+    {
+      "lean": "bestowed_without_invocation_possible",
+      "isabelle": "bestowed_without_invocation_possible",
+      "status": "FOCUSED_BOTH_PASS"
+    },
+    {
+      "lean": "earlier_credit_later_obedience",
+      "isabelle": "earlier_credit_later_obedience",
+      "status": "FOCUSED_BOTH_PASS"
+    },
+    {
+      "lean": "earlier_credit_ritual_prerequisite_conflict",
+      "isabelle": "earlier_credit_ritual_prerequisite_conflict",
+      "status": "FOCUSED_BOTH_PASS"
+    },
+    {
+      "lean": "impossible_prior_requirement",
+      "isabelle": "impossible_prior_requirement",
+      "status": "FOCUSED_BOTH_PASS"
+    }
+  ],
+  "cumulative_rebuild": "NOT_RUN"
+}

@@ -1,0 +1,1065 @@
+{
+  "hebrew": {
+    "repository": "openscriptures/morphhb",
+    "revision": "db6c5c9b46b8f39346f10915ddb1a70dcd429901",
+    "books": [
+      {
+        "book": "Gen",
+        "sha": "09ac9cab0a47c5fae8d747c2868f1cf50d6d1131",
+        "scanned": 1533,
+        "selected": 186,
+        "hits": [
+          "Gen.3.8",
+          "Gen.3.10",
+          "Gen.3.15",
+          "Gen.3.17",
+          "Gen.4.23",
+          "Gen.6.3",
+          "Gen.12.3",
+          "Gen.15.6",
+          "Gen.15.14",
+          "Gen.16.2",
+          "Gen.18.18",
+          "Gen.21.12",
+          "Gen.21.17",
+          "Gen.22.18",
+          "Gen.26.4",
+          "Gen.26.5",
+          "Gen.27.8",
+          "Gen.27.13",
+          "Gen.27.43",
+          "Gen.28.14",
+          "Gen.30.6",
+          "Gen.39.15",
+          "Gen.45.2",
+          "Gen.45.16",
+          "Gen.45.26",
+          "Gen.49.16"
+        ]
+      },
+      {
+        "book": "Exod",
+        "sha": "9397e001f25d14353793a3924d4e9c605cecfc6c",
+        "scanned": 1213,
+        "selected": 30,
+        "hits": [
+          "Exod.3.18",
+          "Exod.4.1",
+          "Exod.4.5",
+          "Exod.4.8",
+          "Exod.4.9",
+          "Exod.4.31",
+          "Exod.5.2",
+          "Exod.14.31",
+          "Exod.15.26",
+          "Exod.18.19",
+          "Exod.18.24",
+          "Exod.19.5",
+          "Exod.19.9",
+          "Exod.23.21",
+          "Exod.23.22",
+          "Exod.28.35",
+          "Exod.32.17",
+          "Exod.32.18"
+        ]
+      },
+      {
+        "book": "Lev",
+        "sha": "71dca6003694912dd283b5d4f7e98d0790a123f6",
+        "scanned": 859,
+        "selected": 2,
+        "hits": [
+          "Lev.5.1",
+          "Lev.7.18"
+        ]
+      },
+      {
+        "book": "Num",
+        "sha": "15339e5a99c7900cf37810f8d6d7f18c59ad0aa0",
+        "scanned": 1289,
+        "selected": 26,
+        "hits": [
+          "Num.7.89",
+          "Num.14.11",
+          "Num.14.22",
+          "Num.20.12",
+          "Num.20.16",
+          "Num.21.3",
+          "Num.35.21",
+          "Num.35.22"
+        ]
+      },
+      {
+        "book": "Deut",
+        "sha": "6966deedd88043fbef5a124d50e346711f652efa",
+        "scanned": 959,
+        "selected": 64,
+        "hits": [
+          "Deut.1.32",
+          "Deut.1.34",
+          "Deut.1.45",
+          "Deut.4.12",
+          "Deut.4.30",
+          "Deut.4.33",
+          "Deut.4.36",
+          "Deut.5.23",
+          "Deut.5.24",
+          "Deut.5.25",
+          "Deut.5.26",
+          "Deut.5.28",
+          "Deut.8.20",
+          "Deut.9.23",
+          "Deut.13.5",
+          "Deut.13.19",
+          "Deut.15.5",
+          "Deut.18.16",
+          "Deut.21.18",
+          "Deut.21.20",
+          "Deut.26.7",
+          "Deut.26.14",
+          "Deut.26.17",
+          "Deut.27.10",
+          "Deut.28.1",
+          "Deut.28.2",
+          "Deut.28.15",
+          "Deut.28.45",
+          "Deut.28.62",
+          "Deut.28.66",
+          "Deut.29.18",
+          "Deut.30.2",
+          "Deut.30.8",
+          "Deut.30.10",
+          "Deut.30.20",
+          "Deut.32.36",
+          "Deut.33.7"
+        ]
+      },
+      {
+        "book": "Josh",
+        "sha": "8530c301a0211e8c7cb19ee868ca07bdac3aa2ab",
+        "scanned": 658,
+        "selected": 7,
+        "hits": [
+          "Josh.5.6",
+          "Josh.6.5",
+          "Josh.6.10",
+          "Josh.6.20",
+          "Josh.10.14",
+          "Josh.22.2",
+          "Josh.24.24"
+        ]
+      },
+      {
+        "book": "Judg",
+        "sha": "51062fc90a87e1cc2abedc78d8ec299cd154bbdf",
+        "scanned": 618,
+        "selected": 8,
+        "hits": [
+          "Judg.2.2",
+          "Judg.2.20",
+          "Judg.6.10",
+          "Judg.9.7",
+          "Judg.11.20",
+          "Judg.13.9",
+          "Judg.18.25",
+          "Judg.20.13"
+        ]
+      },
+      {
+        "book": "Ruth",
+        "sha": "1f4a59a804900a13ace95054f60f854f15a53bb1",
+        "scanned": 85,
+        "selected": 0,
+        "hits": []
+      },
+      {
+        "book": "1Sam",
+        "sha": "a098d99be40bc22a77a2abe646410b6f717fc788",
+        "scanned": 811,
+        "selected": 25,
+        "hits": [
+          "1Sam.1.13",
+          "1Sam.2.10",
+          "1Sam.2.25",
+          "1Sam.4.6",
+          "1Sam.4.14",
+          "1Sam.8.7",
+          "1Sam.8.9",
+          "1Sam.8.19",
+          "1Sam.8.22",
+          "1Sam.12.1",
+          "1Sam.12.14",
+          "1Sam.12.15",
+          "1Sam.15.1",
+          "1Sam.15.14",
+          "1Sam.15.19",
+          "1Sam.15.20",
+          "1Sam.15.22",
+          "1Sam.15.24",
+          "1Sam.19.6",
+          "1Sam.25.35",
+          "1Sam.27.12",
+          "1Sam.28.18",
+          "1Sam.28.21",
+          "1Sam.28.22",
+          "1Sam.28.23"
+        ]
+      },
+      {
+        "book": "2Sam",
+        "sha": "ae33a1ca6871cbf2ce849b5bebb8056c26e3b495",
+        "scanned": 695,
+        "selected": 8,
+        "hits": [
+          "2Sam.5.24",
+          "2Sam.12.18",
+          "2Sam.13.14",
+          "2Sam.15.10",
+          "2Sam.19.10",
+          "2Sam.19.20",
+          "2Sam.19.36",
+          "2Sam.22.7"
+        ]
+      },
+      {
+        "book": "1Kgs",
+        "sha": "f28c90fa0604154a92629d578da88c1cddae0263",
+        "scanned": 817,
+        "selected": 8,
+        "hits": [
+          "1Kgs.1.41",
+          "1Kgs.1.45",
+          "1Kgs.10.7",
+          "1Kgs.14.6",
+          "1Kgs.17.22",
+          "1Kgs.19.13",
+          "1Kgs.20.25",
+          "1Kgs.20.36"
+        ]
+      },
+      {
+        "book": "2Kgs",
+        "sha": "2a7134748a7292c858c4ee913f6d5bfeb59d33fd",
+        "scanned": 719,
+        "selected": 6,
+        "hits": [
+          "2Kgs.7.6",
+          "2Kgs.10.6",
+          "2Kgs.11.13",
+          "2Kgs.17.14",
+          "2Kgs.18.12",
+          "2Kgs.18.28"
+        ]
+      },
+      {
+        "book": "1Chr",
+        "sha": "614ceb107774d9ed4010d3ecf33e46d189768a83",
+        "scanned": 943,
+        "selected": 3,
+        "hits": [
+          "1Chr.14.15",
+          "1Chr.15.16",
+          "1Chr.15.28"
+        ]
+      },
+      {
+        "book": "2Chr",
+        "sha": "52ff350ffcffaaa35ab22940d8f1f0d996746345",
+        "scanned": 822,
+        "selected": 6,
+        "hits": [
+          "2Chr.5.13",
+          "2Chr.9.6",
+          "2Chr.20.20",
+          "2Chr.23.12",
+          "2Chr.30.27",
+          "2Chr.32.15"
+        ]
+      },
+      {
+        "book": "Ezra",
+        "sha": "86c6763390817450141661d48ef3c177dcb97ee8",
+        "scanned": 280,
+        "selected": 1,
+        "hits": [
+          "Ezra.3.13"
+        ]
+      },
+      {
+        "book": "Neh",
+        "sha": "24319052ec0326b6ddaedb42f8607c2c21eb5b16",
+        "scanned": 405,
+        "selected": 3,
+        "hits": [
+          "Neh.4.14",
+          "Neh.8.15",
+          "Neh.13.13"
+        ]
+      },
+      {
+        "book": "Esth",
+        "sha": "a644e4aedc0bcde6f609aff48bb17e3efa5d6fc1",
+        "scanned": 167,
+        "selected": 0,
+        "hits": []
+      },
+      {
+        "book": "Job",
+        "sha": "7145ccffb4bfe624c428acc90ecf3adf58974eab",
+        "scanned": 1070,
+        "selected": 26,
+        "hits": [
+          "Job.3.18",
+          "Job.4.16",
+          "Job.4.18",
+          "Job.9.16",
+          "Job.9.17",
+          "Job.15.15",
+          "Job.15.22",
+          "Job.15.31",
+          "Job.24.22",
+          "Job.29.24",
+          "Job.33.8",
+          "Job.34.16",
+          "Job.36.31",
+          "Job.37.2",
+          "Job.37.4",
+          "Job.39.12",
+          "Job.39.24"
+        ]
+      },
+      {
+        "book": "Ps",
+        "sha": "5ab5d784cfbc879daac0587ceb350da3690526f6",
+        "scanned": 2527,
+        "selected": 69,
+        "hits": [
+          "Ps.5.4",
+          "Ps.6.9",
+          "Ps.7.9",
+          "Ps.9.9",
+          "Ps.18.7",
+          "Ps.19.4",
+          "Ps.26.7",
+          "Ps.27.7",
+          "Ps.27.13",
+          "Ps.28.2",
+          "Ps.28.6",
+          "Ps.31.23",
+          "Ps.32.2",
+          "Ps.50.4",
+          "Ps.54.3",
+          "Ps.55.18",
+          "Ps.58.6",
+          "Ps.64.2",
+          "Ps.66.8",
+          "Ps.66.19",
+          "Ps.72.2",
+          "Ps.72.17",
+          "Ps.78.22",
+          "Ps.78.32",
+          "Ps.81.12",
+          "Ps.95.7",
+          "Ps.96.10",
+          "Ps.103.20",
+          "Ps.106.12",
+          "Ps.106.24",
+          "Ps.106.25",
+          "Ps.106.31",
+          "Ps.110.6",
+          "Ps.116.1",
+          "Ps.116.10",
+          "Ps.119.66",
+          "Ps.119.149",
+          "Ps.130.2",
+          "Ps.135.14",
+          "Ps.139.11"
+        ]
+      },
+      {
+        "book": "Prov",
+        "sha": "c999b67fd1b44bb9474ee9a2b2d66c2453ffdd90",
+        "scanned": 915,
+        "selected": 4,
+        "hits": [
+          "Prov.5.13",
+          "Prov.14.15",
+          "Prov.26.25",
+          "Prov.31.9"
+        ]
+      },
+      {
+        "book": "Eccl",
+        "sha": "8e071f175b233629e75b227da78e407f8fdb2d69",
+        "scanned": 222,
+        "selected": 1,
+        "hits": [
+          "Eccl.6.10"
+        ]
+      },
+      {
+        "book": "Song",
+        "sha": "1feee17dd05ab7e51e5f6b684d092ef70e9aa0bc",
+        "scanned": 117,
+        "selected": 3,
+        "hits": [
+          "Song.2.12",
+          "Song.2.14",
+          "Song.8.13"
+        ]
+      },
+      {
+        "book": "Isa",
+        "sha": "b64ca328892a998d0540b5a6bf89ac6a19b574b0",
+        "scanned": 1291,
+        "selected": 37,
+        "hits": [
+          "Isa.3.13",
+          "Isa.6.8",
+          "Isa.7.9",
+          "Isa.15.4",
+          "Isa.28.16",
+          "Isa.28.23",
+          "Isa.30.19",
+          "Isa.30.30",
+          "Isa.32.9",
+          "Isa.36.13",
+          "Isa.42.2",
+          "Isa.43.10",
+          "Isa.48.20",
+          "Isa.50.10",
+          "Isa.53.1",
+          "Isa.58.4",
+          "Isa.65.16",
+          "Isa.65.19"
+        ]
+      },
+      {
+        "book": "Jer",
+        "sha": "de440367b576a694094ab7c6e6a861481c8c7f0d",
+        "scanned": 1364,
+        "selected": 46,
+        "hits": [
+          "Jer.3.13",
+          "Jer.3.21",
+          "Jer.3.25",
+          "Jer.4.2",
+          "Jer.4.15",
+          "Jer.4.16",
+          "Jer.4.19",
+          "Jer.4.21",
+          "Jer.4.31",
+          "Jer.5.28",
+          "Jer.7.23",
+          "Jer.7.28",
+          "Jer.8.16",
+          "Jer.9.9",
+          "Jer.9.12",
+          "Jer.9.18",
+          "Jer.11.4",
+          "Jer.11.7",
+          "Jer.12.6",
+          "Jer.18.10",
+          "Jer.18.19",
+          "Jer.21.12",
+          "Jer.22.16",
+          "Jer.22.21",
+          "Jer.26.13",
+          "Jer.30.5",
+          "Jer.30.13",
+          "Jer.31.15",
+          "Jer.32.23",
+          "Jer.35.8",
+          "Jer.36.3",
+          "Jer.38.20",
+          "Jer.40.3",
+          "Jer.40.14",
+          "Jer.42.6",
+          "Jer.42.13",
+          "Jer.42.14",
+          "Jer.42.21",
+          "Jer.43.4",
+          "Jer.43.7",
+          "Jer.44.23",
+          "Jer.49.21",
+          "Jer.50.46"
+        ]
+      },
+      {
+        "book": "Lam",
+        "sha": "c971eb03fbe9562c19e206e013bf657cfba948e8",
+        "scanned": 154,
+        "selected": 2,
+        "hits": [
+          "Lam.3.56",
+          "Lam.4.12"
+        ]
+      },
+      {
+        "book": "Ezek",
+        "sha": "2b9cdaab9f434201f69d5a0d747d8a567f4b9432",
+        "scanned": 1273,
+        "selected": 44,
+        "hits": [
+          "Ezek.1.24",
+          "Ezek.1.28",
+          "Ezek.3.12",
+          "Ezek.8.18",
+          "Ezek.10.5",
+          "Ezek.19.9",
+          "Ezek.25.15",
+          "Ezek.26.13",
+          "Ezek.27.30",
+          "Ezek.33.4",
+          "Ezek.33.5",
+          "Ezek.33.32",
+          "Ezek.35.5"
+        ]
+      },
+      {
+        "book": "Dan",
+        "sha": "2d3ede0464a1f313152276f8d4e97a0cf9e2d356",
+        "scanned": 357,
+        "selected": 5,
+        "hits": [
+          "Dan.8.16",
+          "Dan.9.10",
+          "Dan.9.11",
+          "Dan.9.14",
+          "Dan.10.9"
+        ]
+      },
+      {
+        "book": "Hos",
+        "sha": "4e737ff7ae7bdf9f21a9c85eaa6e023005ed51cd",
+        "scanned": 197,
+        "selected": 0,
+        "hits": []
+      },
+      {
+        "book": "Joel",
+        "sha": "d1a160746190931dccd91014499558fae735586a",
+        "scanned": 73,
+        "selected": 0,
+        "hits": []
+      },
+      {
+        "book": "Amos",
+        "sha": "686510536da8691f7015ade8e472c17f8c50683f",
+        "scanned": 146,
+        "selected": 0,
+        "hits": []
+      },
+      {
+        "book": "Obad",
+        "sha": "17496d001587f142484239a7337380c68a30e77e",
+        "scanned": 21,
+        "selected": 0,
+        "hits": []
+      },
+      {
+        "book": "Jonah",
+        "sha": "158c18ecbf3026fa845105d34b8766d89bcd039e",
+        "scanned": 48,
+        "selected": 2,
+        "hits": [
+          "Jonah.2.3",
+          "Jonah.3.5"
+        ]
+      },
+      {
+        "book": "Mic",
+        "sha": "91f1eb9525085bdf34d5554d93e38943ea350452",
+        "scanned": 105,
+        "selected": 3,
+        "hits": [
+          "Mic.6.1",
+          "Mic.6.9",
+          "Mic.7.5"
+        ]
+      },
+      {
+        "book": "Nah",
+        "sha": "dc0341e8b053449e92daae8197cd28240fd57d00",
+        "scanned": 47,
+        "selected": 1,
+        "hits": [
+          "Nah.2.14"
+        ]
+      },
+      {
+        "book": "Hab",
+        "sha": "f64d893d18e79842e85b6457ea643008a81a8f9c",
+        "scanned": 56,
+        "selected": 6,
+        "hits": [
+          "Hab.1.5",
+          "Hab.3.16"
+        ]
+      },
+      {
+        "book": "Zeph",
+        "sha": "db77292abc38d6c4655c892f080246883b8180a3",
+        "scanned": 53,
+        "selected": 1,
+        "hits": [
+          "Zeph.3.2"
+        ]
+      },
+      {
+        "book": "Hag",
+        "sha": "f2334fa92e2229a8da8b68d3386335e9836a18ac",
+        "scanned": 38,
+        "selected": 1,
+        "hits": [
+          "Hag.1.12"
+        ]
+      },
+      {
+        "book": "Zech",
+        "sha": "d2b0328e0611559396df3c1acbe9d8abe7238199",
+        "scanned": 211,
+        "selected": 6,
+        "hits": [
+          "Zech.3.7",
+          "Zech.6.15"
+        ]
+      },
+      {
+        "book": "Mal",
+        "sha": "cbc6a0ee566e2911b2c8c4a229d8ee4af82b587b",
+        "scanned": 55,
+        "selected": 0,
+        "hits": []
+      }
+    ],
+    "ranges": {
+      "Gen": [
+        [
+          3,
+          1,
+          24
+        ],
+        [
+          5,
+          1,
+          32
+        ],
+        [
+          6,
+          1,
+          22
+        ],
+        [
+          7,
+          6,
+          6
+        ],
+        [
+          9,
+          28,
+          29
+        ],
+        [
+          11,
+          10,
+          32
+        ],
+        [
+          12,
+          1,
+          3
+        ],
+        [
+          15,
+          1,
+          6
+        ],
+        [
+          17,
+          1,
+          21
+        ],
+        [
+          18,
+          17,
+          19
+        ],
+        [
+          21,
+          9,
+          13
+        ],
+        [
+          22,
+          1,
+          19
+        ],
+        [
+          26,
+          2,
+          5
+        ],
+        [
+          28,
+          10,
+          15
+        ],
+        [
+          49,
+          16,
+          18
+        ]
+      ],
+      "Exod": [
+        [
+          4,
+          1,
+          9
+        ],
+        [
+          14,
+          29,
+          31
+        ],
+        [
+          19,
+          3,
+          8
+        ]
+      ],
+      "Num": [
+        [
+          14,
+          6,
+          12
+        ],
+        [
+          20,
+          7,
+          13
+        ],
+        [
+          21,
+          4,
+          9
+        ]
+      ],
+      "Deut": [
+        [
+          8,
+          1,
+          5
+        ],
+        [
+          9,
+          23,
+          24
+        ],
+        [
+          18,
+          15,
+          19
+        ],
+        [
+          30,
+          11,
+          20
+        ],
+        [
+          32,
+          35,
+          43
+        ]
+      ],
+      "Job": [
+        [
+          9,
+          13,
+          20
+        ],
+        [
+          33,
+          4,
+          4
+        ],
+        [
+          34,
+          14,
+          15
+        ]
+      ],
+      "Ps": [
+        [
+          32,
+          1,
+          5
+        ],
+        [
+          72,
+          1,
+          4
+        ],
+        [
+          72,
+          17,
+          19
+        ],
+        [
+          91,
+          9,
+          16
+        ],
+        [
+          106,
+          28,
+          31
+        ],
+        [
+          139,
+          7,
+          12
+        ],
+        [
+          104,
+          27,
+          30
+        ]
+      ],
+      "Isa": [
+        [
+          7,
+          9,
+          9
+        ],
+        [
+          55,
+          1,
+          11
+        ],
+        [
+          65,
+          16,
+          25
+        ]
+      ],
+      "Jer": [
+        [
+          4,
+          1,
+          2
+        ],
+        [
+          9,
+          23,
+          24
+        ]
+      ],
+      "Ezek": [
+        [
+          18,
+          20,
+          32
+        ],
+        [
+          36,
+          25,
+          28
+        ],
+        [
+          37,
+          1,
+          14
+        ]
+      ],
+      "Hab": [
+        [
+          2,
+          1,
+          4
+        ]
+      ],
+      "Zech": [
+        [
+          3,
+          6,
+          10
+        ]
+      ]
+    },
+    "selection": "Tagged roots 7779,1777,342; 1288 Niphal/Hitpael; 539 Hiphil; 2803 adjacent in verse to listed moral terms; 8085 and 6963 in same verse; selected whole verse contexts. Direct tagged token audit distinguishes embedded notes."
+  },
+  "greek": {
+    "repository": "jtauber/gnt-texts",
+    "revision": "f4f29f0b04dab49b5e60dab1661911ce4707c8a7",
+    "source_blob": "7d8c4fb1ec10a23e6d5bdc2f7fd14f680dd6379a",
+    "rows_scanned": 7943,
+    "ranges": [
+      [
+        1,
+        3,
+        7,
+        10
+      ],
+      [
+        1,
+        23,
+        29,
+        36
+      ],
+      [
+        4,
+        3,
+        1,
+        21
+      ],
+      [
+        4,
+        6,
+        60,
+        65
+      ],
+      [
+        4,
+        8,
+        31,
+        47
+      ],
+      [
+        5,
+        3,
+        17,
+        26
+      ],
+      [
+        5,
+        7,
+        1,
+        8
+      ],
+      [
+        6,
+        4,
+        1,
+        25
+      ],
+      [
+        6,
+        8,
+        1,
+        17
+      ],
+      [
+        6,
+        9,
+        6,
+        13
+      ],
+      [
+        6,
+        16,
+        17,
+        20
+      ],
+      [
+        7,
+        15,
+        20,
+        28
+      ],
+      [
+        7,
+        15,
+        42,
+        58
+      ],
+      [
+        9,
+        3,
+        1,
+        29
+      ],
+      [
+        9,
+        4,
+        21,
+        31
+      ],
+      [
+        19,
+        2,
+        10,
+        18
+      ],
+      [
+        19,
+        6,
+        13,
+        20
+      ],
+      [
+        19,
+        11,
+        1,
+        19
+      ],
+      [
+        20,
+        2,
+        14,
+        26
+      ],
+      [
+        21,
+        3,
+        18,
+        22
+      ],
+      [
+        22,
+        2,
+        4,
+        9
+      ],
+      [
+        22,
+        3,
+        3,
+        13
+      ],
+      [
+        23,
+        3,
+        4,
+        15
+      ],
+      [
+        27,
+        12,
+        1,
+        17
+      ],
+      [
+        27,
+        20,
+        1,
+        10
+      ]
+    ],
+    "selected": 304
+  },
+  "swete": {
+    "source": "sources/translation-closure/Swete-Genesis.tsv",
+    "edition": "Swete Genesis, OpenLXX CC0 transcription; inherited pinned text"
+  },
+  "cross_checks": [
+    "https://classic.net.bible.org/passage.php?passage=Gen+6%3A3%2C12",
+    "https://classic.net.bible.org/passage.php/xml/passage.php?passage=Gen+22%3A18%3B26%3A4",
+    "https://www.sbl-site.org/wp-content/uploads/2025/01/BiblicalHebrew_PutnamHB_SPP.pdf#page=180"
+  ],
+  "file_sha256": {
+    "hebrew-selected.xml": "8eb6a5cca9d803becc4ecbd9ebd75e3c879580b927e19e1354cbe098a8c2c4fd",
+    "greek-selected.txt": "ec4753ef5d0ea27e4ef47451a0c1d13f0ffa59104b3f34c37b637cc3e65fed4c",
+    "decisions.tsv": "e65ae0d2f924f031195b420d95fab5399707095761e06a997ae6b3acd1aec056"
+  }
+}
