@@ -264,3 +264,7 @@ Provisional visitation, righteousness, justice and judgment overlay: 71 reviewed
 ### Checkpoint 046 — Genesis 20–22
 
 Provisional covenant protection, inheritance and sacrifice overlay: 76 reviewed, three changes, 15 bounded open decisions, 19 paired focused obligations (both kernels pass), 190 Python regressions pass. Cumulative kernel integration remains a separate gate. All 1,533 Genesis candidates remain blocked from release. [Semantic review](docs/COVENANT_PROTECTION_INHERITANCE_SACRIFICE.md), [correspondence](formal/covenant-protection-sacrifice-correspondence.json), [ledger](evidence/covenant-protection-sacrifice.json), [candidate](translation/genesis-covenant-protection-sacrifice-candidate.md).
+
+### Checkpoint 047 — Genesis 23–25
+
+Provisional land, selection, succession and birthright overlay: 121 verses reviewed, three revisions, 17 bounded open decisions, 23 paired focused obligations (both kernels pass), 197 Python regressions pass. Cumulative kernel integration remains a separate gate. All 1,533 Genesis candidates remain blocked from release. [Semantic review](docs/LAND_SELECTION_SUCCESSION_BIRTHRIGHT.md), [correspondence](formal/land-selection-birthright-correspondence.json), [ledger](evidence/land-selection-birthright.json), [candidate](translation/genesis-land-selection-birthright-candidate.md).

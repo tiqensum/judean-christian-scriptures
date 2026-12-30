@@ -1,0 +1,136 @@
+{
+  "lean": {
+    "path": "formal/LandSelectionBirthright.lean",
+    "sha256": "399068814fe354d802849aeb3c333dc6300d344f5f91fb7a360c7070c75911b2",
+    "status": "FOCUSED_PASS",
+    "kernel": "Lean 4.36.0 -E hasSorry"
+  },
+  "isabelle": {
+    "path": "formal/Land_Selection_Birthright.thy",
+    "sha256": "070700ed7e24ccfe2c3c02f6a4a27afd5c48922a5f720dd87ba1267fb224f7f8",
+    "status": "FOCUSED_PASS",
+    "kernel": "Isabelle2026 quick_and_dirty=false"
+  },
+  "obligations": [
+    {
+      "lean": "burial_purchase_not_entire_land",
+      "isabelle": "burial_purchase_not_entire_land",
+      "status": "FOCUSED_BOTH_PASS"
+    },
+    {
+      "lean": "promise_not_present_title",
+      "isabelle": "promise_not_present_title",
+      "status": "FOCUSED_BOTH_PASS"
+    },
+    {
+      "lean": "permission_not_purchase",
+      "isabelle": "permission_not_purchase",
+      "status": "FOCUSED_BOTH_PASS"
+    },
+    {
+      "lean": "transfer_and_public_witness_compatible",
+      "isabelle": "transfer_and_public_witness_compatible",
+      "status": "FOCUSED_BOTH_PASS"
+    },
+    {
+      "lean": "distinct_burial_locations",
+      "isabelle": "distinct_burial_locations",
+      "status": "FOCUSED_BOTH_PASS"
+    },
+    {
+      "lean": "refusal_releases_oath",
+      "isabelle": "refusal_releases_oath",
+      "status": "FOCUSED_BOTH_PASS"
+    },
+    {
+      "lean": "refusal_does_not_allow_return",
+      "isabelle": "refusal_does_not_allow_return",
+      "status": "FOCUSED_BOTH_PASS"
+    },
+    {
+      "lean": "observed_sign_not_full_confirmation",
+      "isabelle": "observed_sign_not_full_confirmation",
+      "status": "FOCUSED_BOTH_PASS"
+    },
+    {
+      "lean": "family_assent_not_personal_assent",
+      "isabelle": "family_assent_not_personal_assent",
+      "status": "FOCUSED_BOTH_PASS"
+    },
+    {
+      "lean": "guidance_and_personal_assent_compatible",
+      "isabelle": "guidance_and_personal_assent_compatible",
+      "status": "FOCUSED_BOTH_PASS"
+    },
+    {
+      "lean": "role_not_unique_identity",
+      "isabelle": "role_not_unique_identity",
+      "status": "FOCUSED_BOTH_PASS"
+    },
+    {
+      "lean": "report_not_required_identical_sequence",
+      "isabelle": "report_not_required_identical_sequence",
+      "status": "FOCUSED_BOTH_PASS"
+    },
+    {
+      "lean": "residue_and_separate_gifts_compatible",
+      "isabelle": "residue_and_separate_gifts_compatible",
+      "status": "FOCUSED_BOTH_PASS"
+    },
+    {
+      "lean": "gathering_not_same_event_as_burial_report",
+      "isabelle": "gathering_not_same_event_as_burial_report",
+      "status": "FOCUSED_BOTH_PASS"
+    },
+    {
+      "lean": "idiom_underdetermines_postmortem_consciousness",
+      "isabelle": "idiom_underdetermines_postmortem_consciousness",
+      "status": "FOCUSED_BOTH_PASS"
+    },
+    {
+      "lean": "twelve_princes_count",
+      "isabelle": "twelve_princes_count",
+      "status": "FOCUSED_BOTH_PASS"
+    },
+    {
+      "lean": "interval_between_marriage_and_birth",
+      "isabelle": "interval_between_marriage_and_birth",
+      "status": "FOCUSED_BOTH_PASS"
+    },
+    {
+      "lean": "prior_oracle_compatible_with_later_transfer",
+      "isabelle": "prior_oracle_compatible_with_later_transfer",
+      "status": "FOCUSED_BOTH_PASS"
+    },
+    {
+      "lean": "birth_order_distinct_from_transferred_right",
+      "isabelle": "birth_order_distinct_from_transferred_right",
+      "status": "FOCUSED_BOTH_PASS"
+    },
+    {
+      "lean": "birthright_transfer_not_automatically_blessing",
+      "isabelle": "birthright_transfer_not_automatically_blessing",
+      "status": "FOCUSED_BOTH_PASS"
+    },
+    {
+      "lean": "exhaustion_not_proof_of_imminent_death",
+      "isabelle": "exhaustion_not_proof_of_imminent_death",
+      "status": "FOCUSED_BOTH_PASS"
+    },
+    {
+      "lean": "disapproval_of_one_not_approval_of_other",
+      "isabelle": "disapproval_of_one_not_approval_of_other",
+      "status": "FOCUSED_BOTH_PASS"
+    },
+    {
+      "lean": "national_oracle_not_total_individual_verdict",
+      "isabelle": "national_oracle_not_total_individual_verdict",
+      "status": "FOCUSED_BOTH_PASS"
+    }
+  ],
+  "scope": "Finite logical discriminators and naming correspondence, not mechanized cross-kernel equivalence or theological validation.",
+  "cumulative_status": "PENDING",
+  "regression_tests": 197,
+  "regression_status": "PASS",
+  "release": "BLOCKED"
+}
