@@ -1,0 +1,116 @@
+{
+  "lean": {
+    "path": "formal/CovenantProtectionSacrifice.lean",
+    "sha256": "796fd5586132c39f6462f751ccafe61e52e9d3f646268d2642bfd39f4f2f7111",
+    "status": "FOCUSED_PASS",
+    "kernel": "Lean 4.36.0 -E hasSorry"
+  },
+  "isabelle": {
+    "path": "formal/Covenant_Protection_Sacrifice.thy",
+    "sha256": "6c39f20c759407c0c5a0558c1dd1703b7f3c965e4944cd76993f8f72f0c0348f",
+    "status": "FOCUSED_PASS",
+    "kernel": "Isabelle2026 quick_and_dirty=false"
+  },
+  "obligations": [
+    {
+      "lean": "integrity_and_restoration_compatible",
+      "isabelle": "integrity_and_restoration_compatible",
+      "status": "FOCUSED_BOTH_PASS"
+    },
+    {
+      "lean": "prevention_and_noncompletion_compatible",
+      "isabelle": "prevention_and_noncompletion_compatible",
+      "status": "FOCUSED_BOTH_PASS"
+    },
+    {
+      "lean": "accurate_fragment_not_full_disclosure",
+      "isabelle": "accurate_fragment_not_full_disclosure",
+      "status": "FOCUSED_BOTH_PASS"
+    },
+    {
+      "lean": "prophet_role_not_act_approval",
+      "isabelle": "prophet_role_not_act_approval",
+      "status": "FOCUSED_BOTH_PASS"
+    },
+    {
+      "lean": "restoration_and_life_condition",
+      "isabelle": "restoration_and_life_condition",
+      "status": "FOCUSED_BOTH_PASS"
+    },
+    {
+      "lean": "both_descent_distinct_inheritance",
+      "isabelle": "both_descent_distinct_inheritance",
+      "status": "FOCUSED_BOTH_PASS"
+    },
+    {
+      "lean": "separate_promise_and_presence_compatible",
+      "isabelle": "separate_promise_and_presence_compatible",
+      "status": "FOCUSED_BOTH_PASS"
+    },
+    {
+      "lean": "witnessed_action_not_determined_motive",
+      "isabelle": "witnessed_action_not_determined_motive",
+      "status": "FOCUSED_BOTH_PASS"
+    },
+    {
+      "lean": "newly_seen_not_necessarily_newly_created",
+      "isabelle": "newly_seen_not_necessarily_newly_created",
+      "status": "FOCUSED_BOTH_PASS"
+    },
+    {
+      "lean": "limited_witness_not_land_transfer",
+      "isabelle": "limited_witness_not_land_transfer",
+      "status": "FOCUSED_BOTH_PASS"
+    },
+    {
+      "lean": "test_not_necessitates_evil_solicitation",
+      "isabelle": "test_not_necessitates_evil_solicitation",
+      "status": "FOCUSED_BOTH_PASS"
+    },
+    {
+      "lean": "unique_role_not_only_descendant",
+      "isabelle": "unique_role_not_only_descendant",
+      "status": "FOCUSED_BOTH_PASS"
+    },
+    {
+      "lean": "projected_return_not_known_mechanism",
+      "isabelle": "projected_return_not_known_mechanism",
+      "status": "FOCUSED_BOTH_PASS"
+    },
+    {
+      "lean": "preparation_not_completion",
+      "isabelle": "preparation_not_completion",
+      "status": "FOCUSED_BOTH_PASS"
+    },
+    {
+      "lean": "prohibition_and_substitute_compatible",
+      "isabelle": "prohibition_and_substitute_compatible",
+      "status": "FOCUSED_BOTH_PASS"
+    },
+    {
+      "lean": "local_substitution_not_general_mechanism",
+      "isabelle": "local_substitution_not_general_mechanism",
+      "status": "FOCUSED_BOTH_PASS"
+    },
+    {
+      "lean": "demonstrated_action_not_global_ignorance",
+      "isabelle": "demonstrated_action_not_global_ignorance",
+      "status": "FOCUSED_BOTH_PASS"
+    },
+    {
+      "lean": "omission_not_absence",
+      "isabelle": "omission_not_absence",
+      "status": "FOCUSED_BOTH_PASS"
+    },
+    {
+      "lean": "prior_promise_later_obedience_compatible",
+      "isabelle": "prior_promise_later_obedience_compatible",
+      "status": "FOCUSED_BOTH_PASS"
+    }
+  ],
+  "scope": "Finite logical discriminators; naming correspondence, not mechanized cross-kernel equivalence or theological validation.",
+  "cumulative_status": "PENDING",
+  "regression_tests": 190,
+  "regression_status": "PASS",
+  "release": "BLOCKED"
+}

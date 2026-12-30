@@ -260,3 +260,7 @@ verses remain release-blocked. See formal correspondence for actual kernel statu
 ### Checkpoint 045 — Genesis 18–19
 
 Provisional visitation, righteousness, justice and judgment overlay: 71 reviewed, three changes, 13 bounded open decisions, 16 paired focused obligations (Lean 4.36.0 and Isabelle2026 pass), 183 Python regressions pass. Cumulative kernel integration is a separate gate. All 1,533 Genesis candidates remain blocked from release. See [semantic review](docs/VISITATION_RIGHTEOUSNESS_JUSTICE_JUDGMENT.md), [correspondence](formal/visitation-justice-judgment-correspondence.json), [ledger](evidence/visitation-justice-judgment.json), and [candidate](translation/genesis-visitation-justice-judgment-candidate.md).
+
+### Checkpoint 046 — Genesis 20–22
+
+Provisional covenant protection, inheritance and sacrifice overlay: 76 reviewed, three changes, 15 bounded open decisions, 19 paired focused obligations (both kernels pass), 190 Python regressions pass. Cumulative kernel integration remains a separate gate. All 1,533 Genesis candidates remain blocked from release. [Semantic review](docs/COVENANT_PROTECTION_INHERITANCE_SACRIFICE.md), [correspondence](formal/covenant-protection-sacrifice-correspondence.json), [ledger](evidence/covenant-protection-sacrifice.json), [candidate](translation/genesis-covenant-protection-sacrifice-candidate.md).
