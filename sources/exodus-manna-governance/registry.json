@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "checkpoint": "061",
+  "sources": [
+    {
+      "path": "sources/exodus-manna-governance/OSHB-Exodus-16-18.tsv",
+      "edition": "Westminster Leningrad Codex via Open Scriptures Hebrew Bible",
+      "parent_checkpoint": "ScriptureLean v0.78.0",
+      "parent_path": "Corpus/ExodusFoundation/Exodus.oshb.tsv",
+      "parent_sha256": "cca3ef13466355e96dd684d0c71165d4d801318b7b5cd7bb1f829859d8130acd",
+      "selection_sha256": "e07004a5ff128cd418f2916ed383a57bbf1b28f0563ec21726e290a4a39b92e6",
+      "selection": "native Exodus 16–18",
+      "role": "local corpus projection, not independent upstream collation"
+    },
+    {
+      "path": "sources/exodus-manna-governance/Swete-Exodus-16-18.tsv",
+      "edition": "H. B. Swete, The Old Testament in Greek",
+      "parent_checkpoint": "ScriptureLean v0.78.0",
+      "parent_path": "Corpus/ExodusFoundation/Swete-Exodus.tsv",
+      "parent_sha256": "6d76a78336a14cd7097173013f1445ca7aa900a4675b8a8d89e878ae6af7dbc9",
+      "selection_sha256": "2257caa8f3607c6061be16022fd26b743e733e0d7fceddb0696eb3c6f8b02685",
+      "selection": "native Exodus 16–18",
+      "role": "local corpus projection, not independent upstream collation"
+    },
+    {
+      "path": "sources/exodus-manna-governance/Nestle1904-ExodusManna.tsv",
+      "edition": "Nestle 1904 Greek New Testament",
+      "parent_checkpoint": "ScriptureLean v0.78.0",
+      "parent_path": "Corpus/ExodusFoundation/Nestle1904-ExodusManna.tsv",
+      "parent_sha256": "83c7bf66d8f69996bd5b955d075d51cf69d72b68885a76ed8947d99c7127b0c0",
+      "selection_sha256": "83c7bf66d8f69996bd5b955d075d51cf69d72b68885a76ed8947d99c7127b0c0",
+      "selection": "all 11 retained rows",
+      "role": "local corpus projection, not independent upstream collation"
+    }
+  ],
+  "attribution": "Hebrew: original work of the Open Scriptures Hebrew Bible, https://github.com/openscriptures/morphhb; Hebrew transcription public domain; annotations CC BY 4.0, see ../oshb/LICENSE.md. Swete and Nestle 1904 editions public domain."
+}

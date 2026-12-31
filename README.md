@@ -7,7 +7,7 @@ This is an inquiry, not a creed or a conclusion. No religious institution, denom
 ## Current state — v0.16 working branch
 - Complete Genesis source: 50 chapters, 1,533 verses, Westminster Leningrad Codex via Open Scriptures Hebrew Bible (OSHB).
 - Original Genesis source bytes and morphology preserved; Git blob and SHA-256 checks verified.
-- Exodus 1–15: 415 Hebrew-primary draft verses, 414 Hebrew/Swete paired rows and one explicitly absent Swete label (4:26); 32 shifted native labels in Exodus 7–9 explicitly mapped. Total draft coverage: 1,948 verses (Genesis 1–50 + Exodus 1–15).
+- Exodus 1–18: 494 Hebrew-primary draft verses, 493 Hebrew/Swete paired rows and one explicitly absent Swete label (4:26); 32 shifted native labels in Exodus 7–9 explicitly mapped. Total draft coverage: 2,027 verses (Genesis 1–50 + Exodus 1–18).
 - Genesis 1–50 (all 1,533 verses): preliminary English candidates, verse-level source anchors, and selected ambiguity records. No verse is human approved. This is full-book draft coverage, not a finished translation.
 - A SILO-inspired evidence-governance adapter implements an inspectable model → probe → repair → verify loop. It is a project-specific implementation, not a release of the SILO core.
 - 13 reproducible Genesis-wide lexical probes establish exact occurrence locators, not semantic conclusions.
@@ -324,3 +324,8 @@ Provisional land, selection, succession and birthright overlay: 121 verses revie
 ### Checkpoint 060 — Exodus 13–15
 
 80 new draft verses and explicit source-linked decisions; 26 bounded open readings; 27 Lean theorem declarations PASS. Lean v0.78.0 cumulative PASS (734 jobs, 110 regression files, 45,523 audited declarations); 313 Python regressions PASS. 39 exact source controls, ten Hebrew/Swete Psalm reception pairs, 30 NT rows (six reused). Firstborn dispositions, route risk, hardening attribution, sea crossing agency/entrant scope, ruach and poetic variants, and belief versus later response retained. Isabelle maintained separately; no changes. [Semantic review](docs/EXODUS_SEA_CONSECRATION_AGENCY.md), [Lean receipt](formal/exodus-sea-lean-receipt.json), [ledger](evidence/exodus-sea.json), [candidate](translation/exodus-13-15-candidate.md). Next: Exodus 16–18.
+
+
+### Checkpoint 061 — Exodus 16–18
+
+79 new draft verses and explicit source-linked decisions; 16 bounded open readings; 33 Lean theorem declarations PASS. Lean v0.79.0 cumulative PASS (736 jobs, 110 regression files, 45,834 audited declarations); 327 Python regressions PASS. 51 exact source controls and 11 selected NT witnesses. Day-indexed manna and Sabbath provision, distinct direction of testing, physical steadfastness and support, and qualified delegated adjudication with teaching and escalation; Hebrew/Swete differences preserved. Isabelle maintained separately; no changes. [Semantic review](docs/EXODUS_MANNA_GOVERNANCE.md), [Lean receipt](formal/exodus-manna-governance-lean-receipt.json), [ledger](evidence/exodus-manna-governance.json), [candidate](translation/exodus-16-18-candidate.md). Next: Exodus 19–21.

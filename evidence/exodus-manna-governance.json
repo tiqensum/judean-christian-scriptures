@@ -1,0 +1,2695 @@
+{
+  "schema_version": 1,
+  "checkpoint": "061",
+  "base_checkpoint": "060",
+  "book": "Exodus",
+  "source_registry": "sources/exodus-manna-governance/registry.json",
+  "source_sha256": {
+    "OSHB-Exodus-16-18.tsv": "e07004a5ff128cd418f2916ed383a57bbf1b28f0563ec21726e290a4a39b92e6",
+    "Swete-Exodus-16-18.tsv": "2257caa8f3607c6061be16022fd26b743e733e0d7fceddb0696eb3c6f8b02685",
+    "Nestle1904-ExodusManna.tsv": "83c7bf66d8f69996bd5b955d075d51cf69d72b68885a76ed8947d99c7127b0c0",
+    "decisions.tsv": "6784b034b196a77764c758bc6e88201ffa5dde02722e7994e1859f3b7dc6dd28"
+  },
+  "alignment": "79 same native Exodus chapter/verse labels",
+  "metrics": {
+    "draft_verses": 79,
+    "reviewed": 79,
+    "bounded_open": 16,
+    "hebrew_rows": 79,
+    "greek_rows": 79,
+    "source_controls": 51,
+    "nt_reception_rows": 11,
+    "formal_theorems": 33
+  },
+  "release": "BLOCKED",
+  "human_approved": 0,
+  "prior_evidence_reuse": [
+    "ScriptureLean.Studies.Exodus.Manna",
+    "ScriptureLean.Studies.Exodus.MannaModels",
+    "ScriptureLean.Studies.Exodus.MannaData"
+  ],
+  "source_controls": [
+    {
+      "reference": "Exod.16.4",
+      "claim": "directed_test",
+      "hebrew_clause_unpointed": "למען אנסנו הילך בתורתי אם לא",
+      "swete_phrase": "ὅπως πειράσω αὐτοὺς",
+      "hebrew_witness_sha256": "d715224d0993be86e9f48bb5b19f79a7b298ba9b97b7f4f58bd149510800fceb",
+      "swete_witness_sha256": "e873e5c5132b80d0331283712ce4c1f967338f375fdacfaca658969394105fc8"
+    },
+    {
+      "reference": "Exod.16.4",
+      "claim": "daily_portion",
+      "hebrew_clause_unpointed": "דבר יום ביומו",
+      "swete_phrase": "τὸ τῆς ἡμέρας εἰς ἡμέραν",
+      "hebrew_witness_sha256": "d715224d0993be86e9f48bb5b19f79a7b298ba9b97b7f4f58bd149510800fceb",
+      "swete_witness_sha256": "e873e5c5132b80d0331283712ce4c1f967338f375fdacfaca658969394105fc8"
+    },
+    {
+      "reference": "Exod.16.5",
+      "claim": "sixth_double",
+      "hebrew_clause_unpointed": "ביום הששי",
+      "swete_phrase": "διπλοῦν",
+      "hebrew_witness_sha256": "7f61a53d922aee3a2bd1bb1171fed55d65cbe4f51f82b84927284b163b194fc8",
+      "swete_witness_sha256": "0d844aa54f765367a92e25fa6a10603afc6bc3bbf0b4e4785384163e43853f36"
+    },
+    {
+      "reference": "Exod.16.14",
+      "claim": "rare_texture",
+      "hebrew_clause_unpointed": "דק מחספס",
+      "swete_phrase": "κόριον λευκὸν",
+      "hebrew_witness_sha256": "ad152749465d88d5561d6b721715d6ebfb87af15bb77e6b7e4551f666911eed4",
+      "swete_witness_sha256": "b6b1759bb9eaa204af4f299c5e57ef031945b0efcb8e335ca7a9fd20fd788dea"
+    },
+    {
+      "reference": "Exod.16.15",
+      "claim": "question_and_name",
+      "hebrew_clause_unpointed": "מן הוא כי לא ידעו מה הוא",
+      "swete_phrase": "Τί ἐστιν τοῦτο",
+      "hebrew_witness_sha256": "520a86728f88c39513848d603da5aaee1e385864f3405e66811969adc1cfd90c",
+      "swete_witness_sha256": "92664f242bee10786a21cb11dad26efa7721e23d442d9af65a453f006b21cb06"
+    },
+    {
+      "reference": "Exod.16.16",
+      "claim": "per_person_nephesh",
+      "hebrew_clause_unpointed": "עמר לגלגלת מספר נפשתיכם",
+      "swete_phrase": "γόμορ κατὰ κεφαλὴν κατὰ ἀριθμὸν ψυχῶν",
+      "hebrew_witness_sha256": "f616d1aeb90266ffe7689cfa5799bd7fed28ac230ece52d4e838fa56ad844e78",
+      "swete_witness_sha256": "87f2fc859eae7349119f6b9db2fc49e3f028e2f9c4fa0f23f8a2ebdc81e231bd"
+    },
+    {
+      "reference": "Exod.16.17",
+      "claim": "different_collection",
+      "hebrew_clause_unpointed": "המרבה והממעיט",
+      "swete_phrase": "ὁ τὸ πολὺ καὶ ὁ τὸ ἔλαττον",
+      "hebrew_witness_sha256": "1649ca93e30df0de5174f19bcce820ccd797188312a6e4465cc8b186a55eac13",
+      "swete_witness_sha256": "9208454e9a074942adf1cd9e5c24fb62f7cc777f3e493c3b9f2beee118f6802a"
+    },
+    {
+      "reference": "Exod.16.18",
+      "claim": "measurement_sufficiency",
+      "hebrew_clause_unpointed": "ולא העדיף המרבה והממעיט לא החסיר",
+      "swete_phrase": "οὐκ ἐπλεόνασεν",
+      "hebrew_witness_sha256": "d9a4ace5db0689ce7864f9e4ee322e33e8412e4f7da5058b03ee8a0e7dd8bb57",
+      "swete_witness_sha256": "60a0c703fb60466daf09e6c6fdd8569146d689113f42163f6f3e51b5c09339c3"
+    },
+    {
+      "reference": "Exod.16.19",
+      "claim": "ordinary_keeping_prohibition",
+      "hebrew_clause_unpointed": "איש אל יותר ממנו עד בקר",
+      "swete_phrase": "Μηδεὶς καταλιπέτω",
+      "hebrew_witness_sha256": "fcead4adf299dea51570a6dd624c02552b3012388b9b3f4055883256fd0b534e",
+      "swete_witness_sha256": "b9452caeed36ad9df4d6eac9429bb3785eaf9374c1818d024a8aceab85fe92dd"
+    },
+    {
+      "reference": "Exod.16.20",
+      "claim": "ordinary_spoilage",
+      "hebrew_clause_unpointed": "וירם תולעים ויבאש",
+      "swete_phrase": "ἐξέζεσεν σκώληκας καὶ ἐπώζεσεν",
+      "hebrew_witness_sha256": "7326855596c2c1757c893ec7f0e29a5dee5061443eba9489d912fbf8d530bd81",
+      "swete_witness_sha256": "87f5265ec3ffc85f4bf86be513866fa6d49a2a8dc83bd22eb12947e22ffea38f"
+    },
+    {
+      "reference": "Exod.16.22",
+      "claim": "two_omers",
+      "hebrew_clause_unpointed": "שני העמר לאחד",
+      "swete_phrase": "δύο γόμορ τῷ ἑνί",
+      "hebrew_witness_sha256": "b5046cd8c9a58baca822d9f2c0b62f46bdd4d22c31c504f08957d8a90b9609b3",
+      "swete_witness_sha256": "f9a4fa4bb9824a5a685104f9de6e3472721a8c8eba9fe92fc992ad059228cac8"
+    },
+    {
+      "reference": "Exod.16.23",
+      "claim": "cessation",
+      "hebrew_clause_unpointed": "שבתון שבת קדש ליהוה מחר",
+      "swete_phrase": "σάββατα ἀνάπαυσις ἁγία",
+      "hebrew_witness_sha256": "86e9c4aa27ce228cee1238ea41196e23a3c895959491de6848750e9bd693095d",
+      "swete_witness_sha256": "9fb2136820aa1247dd6f47d5ee693528e796d76a74d53277475daf39aee0a6ad"
+    },
+    {
+      "reference": "Exod.16.23",
+      "claim": "sixth_keeping_command",
+      "hebrew_clause_unpointed": "למשמרת עד הבקר",
+      "swete_phrase": "εἰς ἀποθήκην εἰς τὸ πρωί",
+      "hebrew_witness_sha256": "86e9c4aa27ce228cee1238ea41196e23a3c895959491de6848750e9bd693095d",
+      "swete_witness_sha256": "9fb2136820aa1247dd6f47d5ee693528e796d76a74d53277475daf39aee0a6ad"
+    },
+    {
+      "reference": "Exod.16.24",
+      "claim": "sixth_preservation",
+      "hebrew_clause_unpointed": "ולא הבאיש ורמה לא היתה בו",
+      "swete_phrase": "οὐκ ἐπώζεσεν",
+      "hebrew_witness_sha256": "9843af2c899e8137981c8b4c53497f62c5084c9fcd3ca5a9b32ae8db5744e41e",
+      "swete_witness_sha256": "712c4761b6f049cd24628a1c6e066a6e7c09f7d541f067d999d38874c33ec8cc"
+    },
+    {
+      "reference": "Exod.16.26",
+      "claim": "no_seventh_field",
+      "hebrew_clause_unpointed": "שבת לא יהיה בו",
+      "swete_phrase": "οὐκ ἔσται ἐν αὐτῇ",
+      "hebrew_witness_sha256": "d8502e29b602ec149f8b626554c4b1d5b35fb7d33deb2555648a63d56a18610d",
+      "swete_witness_sha256": "044b02c83235f82c7d8521a89482cefdbc1ed18a135cb036d9b2d947c16564da"
+    },
+    {
+      "reference": "Exod.16.27",
+      "claim": "observed_failed_collection",
+      "hebrew_clause_unpointed": "ללקט ולא מצאו",
+      "swete_phrase": "συλλέξαι, καὶ οὐχ εὗρον",
+      "hebrew_witness_sha256": "7b406b2d3b442a6203067dfc77be86c3a6556786fc365a62cc861543468a00d1",
+      "swete_witness_sha256": "6eb3574caf163e5fcd032399054407baf0c851e33ae01c8f3d29e404a022cd59"
+    },
+    {
+      "reference": "Exod.16.29",
+      "claim": "sabbath_given",
+      "hebrew_clause_unpointed": "יהוה נתן לכם השבת",
+      "swete_phrase": "ἔδωκεν ὑμῖν τὴν ἡμέραν ταύτην",
+      "hebrew_witness_sha256": "46b5f80c60290dfd217b36dbd545b3cea8268742dae798ee2a86c53e45d1dbd6",
+      "swete_witness_sha256": "4526bf208677ea258f39e991927f446a41b12e8b59a7d6000031ae31b08860eb"
+    },
+    {
+      "reference": "Exod.16.29",
+      "claim": "two_days_supply",
+      "hebrew_clause_unpointed": "לחם יומים",
+      "swete_phrase": "ἄρτους δύο ἡμερῶν",
+      "hebrew_witness_sha256": "46b5f80c60290dfd217b36dbd545b3cea8268742dae798ee2a86c53e45d1dbd6",
+      "swete_witness_sha256": "4526bf208677ea258f39e991927f446a41b12e8b59a7d6000031ae31b08860eb"
+    },
+    {
+      "reference": "Exod.16.30",
+      "claim": "cessation_observed",
+      "hebrew_clause_unpointed": "וישבתו העם ביום השבעי",
+      "swete_phrase": "ἐσαββάτισεν ὁ λαὸς",
+      "hebrew_witness_sha256": "7a34e1ef5dffd6b8a6fb93edf6ef0a754bc085bc5017e1e928636c017094e58a",
+      "swete_witness_sha256": "fed3d77fa196ec9173678d36059c49f74f423bdfd8c15a4e6377cc026f7ba1ec"
+    },
+    {
+      "reference": "Exod.16.32",
+      "claim": "memorial_audience",
+      "hebrew_clause_unpointed": "למשמרת לדרתיכם",
+      "swete_phrase": "εἰς τὰς γενεὰς ὑμῶν",
+      "hebrew_witness_sha256": "e14b710e6dd49cf82ef4f78ffcbb692c8f41a59f712ccd84666058affa6d2a50",
+      "swete_witness_sha256": "d345f7371e93e107b5eccf54f5fc235dcc8c1bdadef022aec76344bd824332e8"
+    },
+    {
+      "reference": "Exod.16.33",
+      "claim": "jar_variant",
+      "hebrew_clause_unpointed": "קח צנצנת אחת",
+      "swete_phrase": "στάμνον χρυσοῦν",
+      "hebrew_witness_sha256": "b364b8d5cf85ad14256d98f6c308dead8516fcf64545af1e45790cf821056646",
+      "swete_witness_sha256": "119d8a2afc3e39c30b2e690c6442a3f14fb3b1cafb64dea560ae588e645db2ea"
+    },
+    {
+      "reference": "Exod.16.34",
+      "claim": "testimony_variant",
+      "hebrew_clause_unpointed": "לפני העדת",
+      "swete_phrase": "ἐναντίον τοῦ θεοῦ",
+      "hebrew_witness_sha256": "fbb5ef09a62a07fe5eb1f9c2f40f5dfcef721a36b7a69e90019f7571912224a3",
+      "swete_witness_sha256": "fad195cf6c5c0dbcb59803200645a97af30b61b2ee0202ac80f696dc907bad8e"
+    },
+    {
+      "reference": "Exod.16.35",
+      "claim": "duration",
+      "hebrew_clause_unpointed": "ארבעים שנה",
+      "swete_phrase": "ἔτη τεσσεράκοντα",
+      "hebrew_witness_sha256": "df9b499e15b8c8a1adcf7a92e6bfc5e3bd277c9cc084519df841b1b8226c1f83",
+      "swete_witness_sha256": "ab3b2dc12b2e97b170a3194df5d89d2144269d5470cf5d81d01a48f05ccedfc4"
+    },
+    {
+      "reference": "Exod.16.36",
+      "claim": "unit_relation",
+      "hebrew_clause_unpointed": "עשרית האיפה",
+      "swete_phrase": "τὸ δέκατον",
+      "hebrew_witness_sha256": "62da8edd4782ee60ad67e326fce419addbc4e6cda8c4ec3ee41637be6d5d35f1",
+      "swete_witness_sha256": "278acf6da4a2c61bebfe5412fb9c24ad67e2bd1d95a2be04d7939c7de725a768"
+    },
+    {
+      "reference": "Exod.17.2",
+      "claim": "people_test_yhwh",
+      "hebrew_clause_unpointed": "מה תנסון את יהוה",
+      "swete_phrase": "τί πειράζετε Κύριον",
+      "hebrew_witness_sha256": "66a1700f1bb3dc2b91b78691a1169fd55b278cf94a77dc92e2dc9bc2f2e7b33c",
+      "swete_witness_sha256": "518f99dfd5a8d72a640f32b4afa70c0045259b5140f984e850c9497f4ba5a19d"
+    },
+    {
+      "reference": "Exod.17.6",
+      "claim": "witness_variant",
+      "hebrew_clause_unpointed": "לעיני זקני ישראל",
+      "swete_phrase": "ἐναντίον τῶν υἱῶν Ἰσραήλ",
+      "hebrew_witness_sha256": "fc11d340f85386ecf6e23882c33fedb718754b910fe65888d0a9640250844a4c",
+      "swete_witness_sha256": "26318478cc427a15e733e331348be876463a9b82f0aaf18133dbd169ed64946a"
+    },
+    {
+      "reference": "Exod.17.7",
+      "claim": "presence_question",
+      "hebrew_clause_unpointed": "היש יהוה בקרבנו אם אין",
+      "swete_phrase": "Εἰ ἔστιν Κύριος ἐν ἡμῖν ἢ οὔ",
+      "hebrew_witness_sha256": "f6f0615ca13c3bd3008664b079246c8845411948b851a7f5e39d629290dc32b1",
+      "swete_witness_sha256": "73a14498499be34b7af8b749edad5e6ec53b7c0a4fe91d76d642e44c58d45388"
+    },
+    {
+      "reference": "Exod.17.11",
+      "claim": "raised_correlation",
+      "hebrew_clause_unpointed": "ירים משה ידו וגבר ישראל",
+      "swete_phrase": "ἐπῆρεν Μωυσῆς τὰς χεῖρας",
+      "hebrew_witness_sha256": "e49d51c21a81cfd5dbd74a61fce897604387636c6f664290dd8a22d4f92ddac0",
+      "swete_witness_sha256": "9914f9604fb973aec549aa2320681e4defa44fde4bb4aba6f85820a43746e942"
+    },
+    {
+      "reference": "Exod.17.11",
+      "claim": "lowered_correlation",
+      "hebrew_clause_unpointed": "יניח ידו וגבר עמלק",
+      "swete_phrase": "καθῆκεν τὰς χεῖρας",
+      "hebrew_witness_sha256": "e49d51c21a81cfd5dbd74a61fce897604387636c6f664290dd8a22d4f92ddac0",
+      "swete_witness_sha256": "9914f9604fb973aec549aa2320681e4defa44fde4bb4aba6f85820a43746e942"
+    },
+    {
+      "reference": "Exod.17.12",
+      "claim": "shared_support",
+      "hebrew_clause_unpointed": "ואהרן וחור תמכו בידיו",
+      "swete_phrase": "Ἀαρὼν καὶ Ὣρ ἐστήριζον",
+      "hebrew_witness_sha256": "fd1a29d220b0dce548e0a7b5ae063a6f4efc8951e1f46c8f5637ed44a1c4986d",
+      "swete_witness_sha256": "12d9bb089f3aeb824c26837d9cd075b8ca6ffc97c4e5ab291e419d051061d664"
+    },
+    {
+      "reference": "Exod.17.12",
+      "claim": "emunah_steady",
+      "hebrew_clause_unpointed": "ידיו אמונה",
+      "swete_phrase": "ἐστηριγμέναι",
+      "hebrew_witness_sha256": "fd1a29d220b0dce548e0a7b5ae063a6f4efc8951e1f46c8f5637ed44a1c4986d",
+      "swete_witness_sha256": "12d9bb089f3aeb824c26837d9cd075b8ca6ffc97c4e5ab291e419d051061d664"
+    },
+    {
+      "reference": "Exod.17.14",
+      "claim": "written_memorial",
+      "hebrew_clause_unpointed": "כתב זאת זכרון בספר",
+      "swete_phrase": "Κατάγραψον τοῦτο εἰς μνημόσυνον",
+      "hebrew_witness_sha256": "3bfbc98d04f5436cb5de3027ffab3033901b48d719ff64514fc88000a08b40d8",
+      "swete_witness_sha256": "594e4f0a0465ecabae03178b9fbecb2f659e71e77376dcac4403e44b22fa5c3b"
+    },
+    {
+      "reference": "Exod.17.15",
+      "claim": "banner_refuge",
+      "hebrew_clause_unpointed": "יהוה נסי",
+      "swete_phrase": "Κύριος καταφυγή μου",
+      "hebrew_witness_sha256": "8cff1efda4412867f21315ca8d994611651b747239dc52fa60ed6eb688d8c5e9",
+      "swete_witness_sha256": "74231c7ac6ac94e7a6106eb236eb8c98a14464db9297145cc449669e10327b22"
+    },
+    {
+      "reference": "Exod.17.16",
+      "claim": "throne_hidden_hand",
+      "hebrew_clause_unpointed": "יד על כס יה",
+      "swete_phrase": "ἐν χειρὶ κρυφαίᾳ",
+      "hebrew_witness_sha256": "f1c069d5c5c454c10d44a30151e3065d87258c0fa8dfde5ab3668e319b734064",
+      "swete_witness_sha256": "ea862cc126a8d0b749d4980e43e5a5dba9e406a74024d90c6eb34020d9aa8861"
+    },
+    {
+      "reference": "Exod.18.11",
+      "claim": "comparative_confession",
+      "hebrew_clause_unpointed": "גדול יהוה מכל האלהים",
+      "swete_phrase": "μέγας Κύριος παρὰ πάντας τοὺς θεούς",
+      "hebrew_witness_sha256": "d8ff776167cd579fc2cbf99430d12d274c6ac5d80a82b47523686355efe1bb06",
+      "swete_witness_sha256": "9e3cb90e9479fbd5198cef499d531dbb2576d04b5020536af9a9f6afe88c3aeb"
+    },
+    {
+      "reference": "Exod.18.12",
+      "claim": "communal_meal",
+      "hebrew_clause_unpointed": "לאכל לחם",
+      "swete_phrase": "συνφαγεῖν ἄρτον",
+      "hebrew_witness_sha256": "e5721f77b2baaac725e51a977b479c77e9f4d9ac267bec5605fbc1a7a3b6032b",
+      "swete_witness_sha256": "c4db69407c5570b1be35c724ecaeed4e204ef5d6d5160717fe34bd1dbf866a67"
+    },
+    {
+      "reference": "Exod.18.14",
+      "claim": "solo_load",
+      "hebrew_clause_unpointed": "אתה יושב לבדך",
+      "swete_phrase": "σὺ κάθησαι μόνος",
+      "hebrew_witness_sha256": "f3ceb2209e6c0c7d53ae250832b6f32ebffbb2570b8af65652827835accddcb2",
+      "swete_witness_sha256": "c3b1c67de337b95b2d5cda87492767321961bafd1bb1bdd5bd8ac519e3ba8d2d"
+    },
+    {
+      "reference": "Exod.18.15",
+      "claim": "inquire",
+      "hebrew_clause_unpointed": "לדרש אלהים",
+      "swete_phrase": "ἐκζητῆσαι κρίσιν παρὰ τοῦ θεοῦ",
+      "hebrew_witness_sha256": "0ffca60f82e013a227fcc38e93b089a89ad3015fcc06e752ac2163b0cc0fe3e4",
+      "swete_witness_sha256": "190107757c6c1ee247bbb96b06414f4d23ca9bd0112786fdce40c139f75ea6ed"
+    },
+    {
+      "reference": "Exod.18.16",
+      "claim": "teach_statutes",
+      "hebrew_clause_unpointed": "והודעתי את חקי האלהים ואת תורתיו",
+      "swete_phrase": "τὰ προστάγματα τοῦ θεοῦ",
+      "hebrew_witness_sha256": "044f9f38d2fdb9e01a18349b0ebabf4879fe58fa51baadeae19b92b0666285a0",
+      "swete_witness_sha256": "5b46b268e5e91174cb14796918c566b35e6d572ef51bd934b2e86ac88184c10c"
+    },
+    {
+      "reference": "Exod.18.18",
+      "claim": "cannot_alone",
+      "hebrew_clause_unpointed": "לא תוכל עשהו לבדך",
+      "swete_phrase": "οὐ δυνήσῃ ποιεῖν μόνος",
+      "hebrew_witness_sha256": "f976a31011f21880d0fc405c96142ce9a5a2abb0a64fa04d538b137c173cab1e",
+      "swete_witness_sha256": "3e176510dc874b97adac4d7bc0409b55aee3cdd52cfbdd8c7cfaa646adcdab67"
+    },
+    {
+      "reference": "Exod.18.19",
+      "claim": "counsel",
+      "hebrew_clause_unpointed": "איעצך",
+      "swete_phrase": "συμβουλεύσω σοι",
+      "hebrew_witness_sha256": "cfc418e491eea3b72caffe98bd6509345ff01af023f3491d38106d9c0c2e2f76",
+      "swete_witness_sha256": "159729a24282684214cf04c05f56080b80f69cd123960720f160fb62889d8a25"
+    },
+    {
+      "reference": "Exod.18.20",
+      "claim": "teaching",
+      "hebrew_clause_unpointed": "והזהרתה אתהם את החקים ואת התורת",
+      "swete_phrase": "διαμαρτυρῇ",
+      "hebrew_witness_sha256": "be45e26bbc83cac6beb5072a5962e3b7c3fa8665c763daf2da22cd58e5a8b4c3",
+      "swete_witness_sha256": "577c2ade31c0ff4f60e59e8d40235c07cf520a006d7c26f6a04e7142e8aa497b"
+    },
+    {
+      "reference": "Exod.18.21",
+      "claim": "qualification_variant",
+      "hebrew_clause_unpointed": "אנשי חיל יראי אלהים אנשי אמת שנאי בצע",
+      "swete_phrase": "ἄνδρας δικαίους, μισοῦντας ὑπερηφανίαν",
+      "hebrew_witness_sha256": "d17b558ff5d48d3a339b7e55005b4c4f0ad64eae2ec2ab1689214176cd315e1d",
+      "swete_witness_sha256": "6b7290d0afaac434ee9f08425c087ce545e046a118a388acc22c875e7b6bf885"
+    },
+    {
+      "reference": "Exod.18.22",
+      "claim": "great_escalation",
+      "hebrew_clause_unpointed": "כל הדבר הגדל יביאו אליך",
+      "swete_phrase": "ῥῆμα τὸ ὑπέρογκον",
+      "hebrew_witness_sha256": "de9934c5a04c1e4170c8ba6e00be5269c719367ef358c12f54daf2f0c30015f5",
+      "swete_witness_sha256": "8d68a2aa2d64c3209a408405571e7735effd406a81932649f3abf24e392f75e1"
+    },
+    {
+      "reference": "Exod.18.22",
+      "claim": "small_local",
+      "hebrew_clause_unpointed": "כל הדבר הקטן ישפטו הם",
+      "swete_phrase": "κρινοῦσιν αὐτοί",
+      "hebrew_witness_sha256": "de9934c5a04c1e4170c8ba6e00be5269c719367ef358c12f54daf2f0c30015f5",
+      "swete_witness_sha256": "8d68a2aa2d64c3209a408405571e7735effd406a81932649f3abf24e392f75e1"
+    },
+    {
+      "reference": "Exod.18.22",
+      "claim": "shared_burden",
+      "hebrew_clause_unpointed": "ונשאו אתך",
+      "swete_phrase": "συναντιλήμψονταί σοι",
+      "hebrew_witness_sha256": "de9934c5a04c1e4170c8ba6e00be5269c719367ef358c12f54daf2f0c30015f5",
+      "swete_witness_sha256": "8d68a2aa2d64c3209a408405571e7735effd406a81932649f3abf24e392f75e1"
+    },
+    {
+      "reference": "Exod.18.23",
+      "claim": "divine_condition_variant",
+      "hebrew_clause_unpointed": "וצוך אלהים",
+      "swete_phrase": "κατισχύσει σε ὁ θεὸς",
+      "hebrew_witness_sha256": "f57196dd372f606fa393a25f374b24c1f2a683d5d0f32cb2dffa6543d3a309c5",
+      "swete_witness_sha256": "612699f64b5c11418ae91c864f271dff38b2151a630d4b205532a3efad69f10e"
+    },
+    {
+      "reference": "Exod.18.24",
+      "claim": "counsel_adopted",
+      "hebrew_clause_unpointed": "וישמע משה לקול חתנו",
+      "swete_phrase": "ἤκουσεν δὲ Μωυσῆς",
+      "hebrew_witness_sha256": "e61bd4e8ce6ec3e2c8e240abf81d4d99840a1ede8cb768fdf2ace61daf714c97",
+      "swete_witness_sha256": "223b569ac6f635f3d9c79e51b9051066e59650becda978377c17dbbb47892af2"
+    },
+    {
+      "reference": "Exod.18.25",
+      "claim": "selection",
+      "hebrew_clause_unpointed": "ויבחר משה אנשי חיל",
+      "swete_phrase": "ἐπέλεξεν Μωσῆς ἄνδρας δυνατοὺς",
+      "hebrew_witness_sha256": "776f03e13805a33f979705ff3366adb1ef3d73f0d1153e0e2846e2a5bf766ec3",
+      "swete_witness_sha256": "e49c7a8241cb85aa00f2b245a66549e80678a0502f76d6e0b765efeb199c2923"
+    },
+    {
+      "reference": "Exod.18.26",
+      "claim": "hard_escalation",
+      "hebrew_clause_unpointed": "הדבר הקשה יביאון אל משה",
+      "swete_phrase": "πᾶν δὲ ῥῆμα ὑπέρογκον",
+      "hebrew_witness_sha256": "0a218b000e573b9c2ca391d35a74bd8818df3aadd9a9b5b7a3caa4f038bdc5a8",
+      "swete_witness_sha256": "f713f7a710bfc66d57acff08f3c568bdac94c5a20e112a696ec657f004093e16"
+    },
+    {
+      "reference": "Exod.18.26",
+      "claim": "small_local_implemented",
+      "hebrew_clause_unpointed": "כל הדבר הקטן ישפוטו הם",
+      "swete_phrase": "ῥῆμα ἐλαφρὸν",
+      "hebrew_witness_sha256": "0a218b000e573b9c2ca391d35a74bd8818df3aadd9a9b5b7a3caa4f038bdc5a8",
+      "swete_witness_sha256": "f713f7a710bfc66d57acff08f3c568bdac94c5a20e112a696ec657f004093e16"
+    }
+  ],
+  "reception_edges": [
+    {
+      "source": "Exod.16.15",
+      "target": "John.6.31",
+      "relation": "manna and bread from heaven",
+      "scope": "Reported quotation uses scriptural bread language; possible Psalm 78:24 mediation; not exact single-verse quotation claim."
+    },
+    {
+      "source": "Exod.16.4",
+      "target": "John.6.32",
+      "relation": "explicit reception",
+      "scope": "Jesus distinguishes Moses from Father as giver; Exodus 16:4 already attributes provision to YHWH."
+    },
+    {
+      "source": "Exod.16.15",
+      "target": "John.6.35",
+      "relation": "typological development",
+      "scope": "Bread of life claim in John; do not insert it into Exodus candidate."
+    },
+    {
+      "source": "Exod.16.18",
+      "target": "2Cor.8.15",
+      "relation": "explicit quotation",
+      "scope": "No excess/no shortage; 2Cor 8:12–14 applies it to present surplus and deficiency, not a claim about how manna was redistributed."
+    },
+    {
+      "source": "Exod.16.33",
+      "target": "Heb.9.4",
+      "relation": "memorial jar reception",
+      "scope": "Golden jar matches Swete detail; Hebrew material unspecified; distinguish testimony wording and later ark reference."
+    }
+  ],
+  "formal_mapping": [
+    {
+      "theorem": "ordinary_daily",
+      "source_references": [
+        "Exod.16.4"
+      ],
+      "scope": "defined model; source witnesses do not prove model assumptions",
+      "witnesses": [
+        {
+          "reference": "16.4",
+          "hebrew_sha256": "d715224d0993be86e9f48bb5b19f79a7b298ba9b97b7f4f58bd149510800fceb",
+          "swete_sha256": "e873e5c5132b80d0331283712ce4c1f967338f375fdacfaca658969394105fc8"
+        }
+      ]
+    },
+    {
+      "theorem": "sixth_double",
+      "source_references": [
+        "Exod.16.5",
+        "Exod.16.22"
+      ],
+      "scope": "defined model; source witnesses do not prove model assumptions",
+      "witnesses": [
+        {
+          "reference": "16.5",
+          "hebrew_sha256": "7f61a53d922aee3a2bd1bb1171fed55d65cbe4f51f82b84927284b163b194fc8",
+          "swete_sha256": "0d844aa54f765367a92e25fa6a10603afc6bc3bbf0b4e4785384163e43853f36"
+        },
+        {
+          "reference": "16.22",
+          "hebrew_sha256": "b5046cd8c9a58baca822d9f2c0b62f46bdd4d22c31c504f08957d8a90b9609b3",
+          "swete_sha256": "f9a4fa4bb9824a5a685104f9de6e3472721a8c8eba9fe92fc992ad059228cac8"
+        }
+      ]
+    },
+    {
+      "theorem": "seventh_no_field",
+      "source_references": [
+        "Exod.16.25",
+        "Exod.16.26"
+      ],
+      "scope": "defined model; source witnesses do not prove model assumptions",
+      "witnesses": [
+        {
+          "reference": "16.25",
+          "hebrew_sha256": "ba80d7344b7fb763e16544c95f6e5131f898a70245f66fd465a8b312f2ddc850",
+          "swete_sha256": "2d2e14c8566f3ab6b14736cffd2c4cb9cabfe72e9d95a6f4e1669cf32bf48237"
+        },
+        {
+          "reference": "16.26",
+          "hebrew_sha256": "d8502e29b602ec149f8b626554c4b1d5b35fb7d33deb2555648a63d56a18610d",
+          "swete_sha256": "044b02c83235f82c7d8521a89482cefdbc1ed18a135cb036d9b2d947c16564da"
+        }
+      ]
+    },
+    {
+      "theorem": "sixth_and_seventh_supply",
+      "source_references": [
+        "Exod.16.22",
+        "Exod.16.29"
+      ],
+      "scope": "defined model; source witnesses do not prove model assumptions",
+      "witnesses": [
+        {
+          "reference": "16.22",
+          "hebrew_sha256": "b5046cd8c9a58baca822d9f2c0b62f46bdd4d22c31c504f08957d8a90b9609b3",
+          "swete_sha256": "f9a4fa4bb9824a5a685104f9de6e3472721a8c8eba9fe92fc992ad059228cac8"
+        },
+        {
+          "reference": "16.29",
+          "hebrew_sha256": "46b5f80c60290dfd217b36dbd545b3cea8268742dae798ee2a86c53e45d1dbd6",
+          "swete_sha256": "4526bf208677ea258f39e991927f446a41b12e8b59a7d6000031ae31b08860eb"
+        }
+      ]
+    },
+    {
+      "theorem": "sixth_carry_per_person",
+      "source_references": [
+        "Exod.16.22",
+        "Exod.16.23"
+      ],
+      "scope": "defined model; source witnesses do not prove model assumptions",
+      "witnesses": [
+        {
+          "reference": "16.22",
+          "hebrew_sha256": "b5046cd8c9a58baca822d9f2c0b62f46bdd4d22c31c504f08957d8a90b9609b3",
+          "swete_sha256": "f9a4fa4bb9824a5a685104f9de6e3472721a8c8eba9fe92fc992ad059228cac8"
+        },
+        {
+          "reference": "16.23",
+          "hebrew_sha256": "86e9c4aa27ce228cee1238ea41196e23a3c895959491de6848750e9bd693095d",
+          "swete_sha256": "9fb2136820aa1247dd6f47d5ee693528e796d76a74d53277475daf39aee0a6ad"
+        }
+      ]
+    },
+    {
+      "theorem": "daily_no_carry",
+      "source_references": [
+        "Exod.16.19"
+      ],
+      "scope": "defined model; source witnesses do not prove model assumptions",
+      "witnesses": [
+        {
+          "reference": "16.19",
+          "hebrew_sha256": "fcead4adf299dea51570a6dd624c02552b3012388b9b3f4055883256fd0b534e",
+          "swete_sha256": "b9452caeed36ad9df4d6eac9429bb3785eaf9374c1818d024a8aceab85fe92dd"
+        }
+      ]
+    },
+    {
+      "theorem": "seventh_no_carry",
+      "source_references": [
+        "Exod.16.25",
+        "Exod.16.26"
+      ],
+      "scope": "defined model; source witnesses do not prove model assumptions",
+      "witnesses": [
+        {
+          "reference": "16.25",
+          "hebrew_sha256": "ba80d7344b7fb763e16544c95f6e5131f898a70245f66fd465a8b312f2ddc850",
+          "swete_sha256": "2d2e14c8566f3ab6b14736cffd2c4cb9cabfe72e9d95a6f4e1669cf32bf48237"
+        },
+        {
+          "reference": "16.26",
+          "hebrew_sha256": "d8502e29b602ec149f8b626554c4b1d5b35fb7d33deb2555648a63d56a18610d",
+          "swete_sha256": "044b02c83235f82c7d8521a89482cefdbc1ed18a135cb036d9b2d947c16564da"
+        }
+      ]
+    },
+    {
+      "theorem": "allocation_additive",
+      "source_references": [
+        "Exod.16.16"
+      ],
+      "scope": "defined model; source witnesses do not prove model assumptions",
+      "witnesses": [
+        {
+          "reference": "16.16",
+          "hebrew_sha256": "f616d1aeb90266ffe7689cfa5799bd7fed28ac230ece52d4e838fa56ad844e78",
+          "swete_sha256": "87f2fc859eae7349119f6b9db2fc49e3f028e2f9c4fa0f23f8a2ebdc81e231bd"
+        }
+      ]
+    },
+    {
+      "theorem": "ordinary_spoiled",
+      "source_references": [
+        "Exod.16.20"
+      ],
+      "scope": "defined model; source witnesses do not prove model assumptions",
+      "witnesses": [
+        {
+          "reference": "16.20",
+          "hebrew_sha256": "7326855596c2c1757c893ec7f0e29a5dee5061443eba9489d912fbf8d530bd81",
+          "swete_sha256": "87f5265ec3ffc85f4bf86be513866fa6d49a2a8dc83bd22eb12947e22ffea38f"
+        }
+      ]
+    },
+    {
+      "theorem": "sixth_preserved",
+      "source_references": [
+        "Exod.16.24"
+      ],
+      "scope": "defined model; source witnesses do not prove model assumptions",
+      "witnesses": [
+        {
+          "reference": "16.24",
+          "hebrew_sha256": "9843af2c899e8137981c8b4c53497f62c5084c9fcd3ca5a9b32ae8db5744e41e",
+          "swete_sha256": "712c4761b6f049cd24628a1c6e066a6e7c09f7d541f067d999d38874c33ec8cc"
+        }
+      ]
+    },
+    {
+      "theorem": "memorial_separate",
+      "source_references": [
+        "Exod.16.32",
+        "Exod.16.33",
+        "Exod.16.34"
+      ],
+      "scope": "defined model; source witnesses do not prove model assumptions",
+      "witnesses": [
+        {
+          "reference": "16.32",
+          "hebrew_sha256": "e14b710e6dd49cf82ef4f78ffcbb692c8f41a59f712ccd84666058affa6d2a50",
+          "swete_sha256": "d345f7371e93e107b5eccf54f5fc235dcc8c1bdadef022aec76344bd824332e8"
+        },
+        {
+          "reference": "16.33",
+          "hebrew_sha256": "b364b8d5cf85ad14256d98f6c308dead8516fcf64545af1e45790cf821056646",
+          "swete_sha256": "119d8a2afc3e39c30b2e690c6442a3f14fb3b1cafb64dea560ae588e645db2ea"
+        },
+        {
+          "reference": "16.34",
+          "hebrew_sha256": "fbb5ef09a62a07fe5eb1f9c2f40f5dfcef721a36b7a69e90019f7571912224a3",
+          "swete_sha256": "fad195cf6c5c0dbcb59803200645a97af30b61b2ee0202ac80f696dc907bad8e"
+        }
+      ]
+    },
+    {
+      "theorem": "directed_tests_distinct",
+      "source_references": [
+        "Exod.16.4",
+        "Exod.17.2",
+        "Exod.17.7"
+      ],
+      "scope": "defined model; source witnesses do not prove model assumptions",
+      "witnesses": [
+        {
+          "reference": "16.4",
+          "hebrew_sha256": "d715224d0993be86e9f48bb5b19f79a7b298ba9b97b7f4f58bd149510800fceb",
+          "swete_sha256": "e873e5c5132b80d0331283712ce4c1f967338f375fdacfaca658969394105fc8"
+        },
+        {
+          "reference": "17.2",
+          "hebrew_sha256": "66a1700f1bb3dc2b91b78691a1169fd55b278cf94a77dc92e2dc9bc2f2e7b33c",
+          "swete_sha256": "518f99dfd5a8d72a640f32b4afa70c0045259b5140f984e850c9497f4ba5a19d"
+        },
+        {
+          "reference": "17.7",
+          "hebrew_sha256": "f6f0615ca13c3bd3008664b079246c8845411948b851a7f5e39d629290dc32b1",
+          "swete_sha256": "73a14498499be34b7af8b749edad5e6ec53b7c0a4fe91d76d642e44c58d45388"
+        }
+      ]
+    },
+    {
+      "theorem": "tester_reverses",
+      "source_references": [
+        "Exod.16.4",
+        "Exod.17.2"
+      ],
+      "scope": "defined model; source witnesses do not prove model assumptions",
+      "witnesses": [
+        {
+          "reference": "16.4",
+          "hebrew_sha256": "d715224d0993be86e9f48bb5b19f79a7b298ba9b97b7f4f58bd149510800fceb",
+          "swete_sha256": "e873e5c5132b80d0331283712ce4c1f967338f375fdacfaca658969394105fc8"
+        },
+        {
+          "reference": "17.2",
+          "hebrew_sha256": "66a1700f1bb3dc2b91b78691a1169fd55b278cf94a77dc92e2dc9bc2f2e7b33c",
+          "swete_sha256": "518f99dfd5a8d72a640f32b4afa70c0045259b5140f984e850c9497f4ba5a19d"
+        }
+      ]
+    },
+    {
+      "theorem": "tested_reverses",
+      "source_references": [
+        "Exod.16.4",
+        "Exod.17.7"
+      ],
+      "scope": "defined model; source witnesses do not prove model assumptions",
+      "witnesses": [
+        {
+          "reference": "16.4",
+          "hebrew_sha256": "d715224d0993be86e9f48bb5b19f79a7b298ba9b97b7f4f58bd149510800fceb",
+          "swete_sha256": "e873e5c5132b80d0331283712ce4c1f967338f375fdacfaca658969394105fc8"
+        },
+        {
+          "reference": "17.7",
+          "hebrew_sha256": "f6f0615ca13c3bd3008664b079246c8845411948b851a7f5e39d629290dc32b1",
+          "swete_sha256": "73a14498499be34b7af8b749edad5e6ec53b7c0a4fe91d76d642e44c58d45388"
+        }
+      ]
+    },
+    {
+      "theorem": "raised_observation",
+      "source_references": [
+        "Exod.17.11"
+      ],
+      "scope": "defined model; source witnesses do not prove model assumptions",
+      "witnesses": [
+        {
+          "reference": "17.11",
+          "hebrew_sha256": "e49d51c21a81cfd5dbd74a61fce897604387636c6f664290dd8a22d4f92ddac0",
+          "swete_sha256": "9914f9604fb973aec549aa2320681e4defa44fde4bb4aba6f85820a43746e942"
+        }
+      ]
+    },
+    {
+      "theorem": "lowered_observation",
+      "source_references": [
+        "Exod.17.11"
+      ],
+      "scope": "defined model; source witnesses do not prove model assumptions",
+      "witnesses": [
+        {
+          "reference": "17.11",
+          "hebrew_sha256": "e49d51c21a81cfd5dbd74a61fce897604387636c6f664290dd8a22d4f92ddac0",
+          "swete_sha256": "9914f9604fb973aec549aa2320681e4defa44fde4bb4aba6f85820a43746e942"
+        }
+      ]
+    },
+    {
+      "theorem": "both_support",
+      "source_references": [
+        "Exod.17.12"
+      ],
+      "scope": "defined model; source witnesses do not prove model assumptions",
+      "witnesses": [
+        {
+          "reference": "17.12",
+          "hebrew_sha256": "fd1a29d220b0dce548e0a7b5ae063a6f4efc8951e1f46c8f5637ed44a1c4986d",
+          "swete_sha256": "12d9bb089f3aeb824c26837d9cd075b8ca6ffc97c4e5ab291e419d051061d664"
+        }
+      ]
+    },
+    {
+      "theorem": "one_support_not_both",
+      "source_references": [
+        "Exod.17.12"
+      ],
+      "scope": "defined model; source witnesses do not prove model assumptions",
+      "witnesses": [
+        {
+          "reference": "17.12",
+          "hebrew_sha256": "fd1a29d220b0dce548e0a7b5ae063a6f4efc8951e1f46c8f5637ed44a1c4986d",
+          "swete_sha256": "12d9bb089f3aeb824c26837d9cd075b8ca6ffc97c4e5ab291e419d051061d664"
+        }
+      ]
+    },
+    {
+      "theorem": "all_qualifications",
+      "source_references": [
+        "Exod.18.21"
+      ],
+      "scope": "defined model; source witnesses do not prove model assumptions",
+      "witnesses": [
+        {
+          "reference": "18.21",
+          "hebrew_sha256": "d17b558ff5d48d3a339b7e55005b4c4f0ad64eae2ec2ab1689214176cd315e1d",
+          "swete_sha256": "6b7290d0afaac434ee9f08425c087ce545e046a118a388acc22c875e7b6bf885"
+        }
+      ]
+    },
+    {
+      "theorem": "capability_alone_insufficient",
+      "source_references": [
+        "Exod.18.21"
+      ],
+      "scope": "defined model; source witnesses do not prove model assumptions",
+      "witnesses": [
+        {
+          "reference": "18.21",
+          "hebrew_sha256": "d17b558ff5d48d3a339b7e55005b4c4f0ad64eae2ec2ab1689214176cd315e1d",
+          "swete_sha256": "6b7290d0afaac434ee9f08425c087ce545e046a118a388acc22c875e7b6bf885"
+        }
+      ]
+    },
+    {
+      "theorem": "truth_without_integrity_insufficient",
+      "source_references": [
+        "Exod.18.21"
+      ],
+      "scope": "defined model; source witnesses do not prove model assumptions",
+      "witnesses": [
+        {
+          "reference": "18.21",
+          "hebrew_sha256": "d17b558ff5d48d3a339b7e55005b4c4f0ad64eae2ec2ab1689214176cd315e1d",
+          "swete_sha256": "6b7290d0afaac434ee9f08425c087ce545e046a118a388acc22c875e7b6bf885"
+        }
+      ]
+    },
+    {
+      "theorem": "appointment_requires_teaching",
+      "source_references": [
+        "Exod.18.20",
+        "Exod.18.21"
+      ],
+      "scope": "defined model; source witnesses do not prove model assumptions",
+      "witnesses": [
+        {
+          "reference": "18.20",
+          "hebrew_sha256": "be45e26bbc83cac6beb5072a5962e3b7c3fa8665c763daf2da22cd58e5a8b4c3",
+          "swete_sha256": "577c2ade31c0ff4f60e59e8d40235c07cf520a006d7c26f6a04e7142e8aa497b"
+        },
+        {
+          "reference": "18.21",
+          "hebrew_sha256": "d17b558ff5d48d3a339b7e55005b4c4f0ad64eae2ec2ab1689214176cd315e1d",
+          "swete_sha256": "6b7290d0afaac434ee9f08425c087ce545e046a118a388acc22c875e7b6bf885"
+        }
+      ]
+    },
+    {
+      "theorem": "appointment_requires_condition",
+      "source_references": [
+        "Exod.18.23"
+      ],
+      "scope": "defined model; source witnesses do not prove model assumptions",
+      "witnesses": [
+        {
+          "reference": "18.23",
+          "hebrew_sha256": "f57196dd372f606fa393a25f374b24c1f2a683d5d0f32cb2dffa6543d3a309c5",
+          "swete_sha256": "612699f64b5c11418ae91c864f271dff38b2151a630d4b205532a3efad69f10e"
+        }
+      ]
+    },
+    {
+      "theorem": "appointment_requires_qualification",
+      "source_references": [
+        "Exod.18.21"
+      ],
+      "scope": "defined model; source witnesses do not prove model assumptions",
+      "witnesses": [
+        {
+          "reference": "18.21",
+          "hebrew_sha256": "d17b558ff5d48d3a339b7e55005b4c4f0ad64eae2ec2ab1689214176cd315e1d",
+          "swete_sha256": "6b7290d0afaac434ee9f08425c087ce545e046a118a388acc22c875e7b6bf885"
+        }
+      ]
+    },
+    {
+      "theorem": "small_local",
+      "source_references": [
+        "Exod.18.22",
+        "Exod.18.26"
+      ],
+      "scope": "defined model; source witnesses do not prove model assumptions",
+      "witnesses": [
+        {
+          "reference": "18.22",
+          "hebrew_sha256": "de9934c5a04c1e4170c8ba6e00be5269c719367ef358c12f54daf2f0c30015f5",
+          "swete_sha256": "8d68a2aa2d64c3209a408405571e7735effd406a81932649f3abf24e392f75e1"
+        },
+        {
+          "reference": "18.26",
+          "hebrew_sha256": "0a218b000e573b9c2ca391d35a74bd8818df3aadd9a9b5b7a3caa4f038bdc5a8",
+          "swete_sha256": "f713f7a710bfc66d57acff08f3c568bdac94c5a20e112a696ec657f004093e16"
+        }
+      ]
+    },
+    {
+      "theorem": "great_counsel_escalates",
+      "source_references": [
+        "Exod.18.22"
+      ],
+      "scope": "defined model; source witnesses do not prove model assumptions",
+      "witnesses": [
+        {
+          "reference": "18.22",
+          "hebrew_sha256": "de9934c5a04c1e4170c8ba6e00be5269c719367ef358c12f54daf2f0c30015f5",
+          "swete_sha256": "8d68a2aa2d64c3209a408405571e7735effd406a81932649f3abf24e392f75e1"
+        }
+      ]
+    },
+    {
+      "theorem": "hard_implementation_escalates",
+      "source_references": [
+        "Exod.18.26"
+      ],
+      "scope": "defined model; source witnesses do not prove model assumptions",
+      "witnesses": [
+        {
+          "reference": "18.26",
+          "hebrew_sha256": "0a218b000e573b9c2ca391d35a74bd8818df3aadd9a9b5b7a3caa4f038bdc5a8",
+          "swete_sha256": "f713f7a710bfc66d57acff08f3c568bdac94c5a20e112a696ec657f004093e16"
+        }
+      ]
+    },
+    {
+      "theorem": "great_hard_distinct",
+      "source_references": [
+        "Exod.18.22",
+        "Exod.18.26"
+      ],
+      "scope": "defined model; source witnesses do not prove model assumptions",
+      "witnesses": [
+        {
+          "reference": "18.22",
+          "hebrew_sha256": "de9934c5a04c1e4170c8ba6e00be5269c719367ef358c12f54daf2f0c30015f5",
+          "swete_sha256": "8d68a2aa2d64c3209a408405571e7735effd406a81932649f3abf24e392f75e1"
+        },
+        {
+          "reference": "18.26",
+          "hebrew_sha256": "0a218b000e573b9c2ca391d35a74bd8818df3aadd9a9b5b7a3caa4f038bdc5a8",
+          "swete_sha256": "f713f7a710bfc66d57acff08f3c568bdac94c5a20e112a696ec657f004093e16"
+        }
+      ]
+    },
+    {
+      "theorem": "unresolved_escalates",
+      "source_references": [
+        "Exod.18.22",
+        "Exod.18.26"
+      ],
+      "scope": "defined model; source witnesses do not prove model assumptions",
+      "witnesses": [
+        {
+          "reference": "18.22",
+          "hebrew_sha256": "de9934c5a04c1e4170c8ba6e00be5269c719367ef358c12f54daf2f0c30015f5",
+          "swete_sha256": "8d68a2aa2d64c3209a408405571e7735effd406a81932649f3abf24e392f75e1"
+        },
+        {
+          "reference": "18.26",
+          "hebrew_sha256": "0a218b000e573b9c2ca391d35a74bd8818df3aadd9a9b5b7a3caa4f038bdc5a8",
+          "swete_sha256": "f713f7a710bfc66d57acff08f3c568bdac94c5a20e112a696ec657f004093e16"
+        }
+      ]
+    },
+    {
+      "theorem": "delegation_never_increases",
+      "source_references": [
+        "Exod.18.18",
+        "Exod.18.22"
+      ],
+      "scope": "defined model; source witnesses do not prove model assumptions",
+      "witnesses": [
+        {
+          "reference": "18.18",
+          "hebrew_sha256": "f976a31011f21880d0fc405c96142ce9a5a2abb0a64fa04d538b137c173cab1e",
+          "swete_sha256": "3e176510dc874b97adac4d7bc0409b55aee3cdd52cfbdd8c7cfaa646adcdab67"
+        },
+        {
+          "reference": "18.22",
+          "hebrew_sha256": "de9934c5a04c1e4170c8ba6e00be5269c719367ef358c12f54daf2f0c30015f5",
+          "swete_sha256": "8d68a2aa2d64c3209a408405571e7735effd406a81932649f3abf24e392f75e1"
+        }
+      ]
+    },
+    {
+      "theorem": "delegation_strict_with_local",
+      "source_references": [
+        "Exod.18.18",
+        "Exod.18.22"
+      ],
+      "scope": "defined model; source witnesses do not prove model assumptions",
+      "witnesses": [
+        {
+          "reference": "18.18",
+          "hebrew_sha256": "f976a31011f21880d0fc405c96142ce9a5a2abb0a64fa04d538b137c173cab1e",
+          "swete_sha256": "3e176510dc874b97adac4d7bc0409b55aee3cdd52cfbdd8c7cfaa646adcdab67"
+        },
+        {
+          "reference": "18.22",
+          "hebrew_sha256": "de9934c5a04c1e4170c8ba6e00be5269c719367ef358c12f54daf2f0c30015f5",
+          "swete_sha256": "8d68a2aa2d64c3209a408405571e7735effd406a81932649f3abf24e392f75e1"
+        }
+      ]
+    },
+    {
+      "theorem": "hard_cases_retained",
+      "source_references": [
+        "Exod.18.26"
+      ],
+      "scope": "defined model; source witnesses do not prove model assumptions",
+      "witnesses": [
+        {
+          "reference": "18.26",
+          "hebrew_sha256": "0a218b000e573b9c2ca391d35a74bd8818df3aadd9a9b5b7a3caa4f038bdc5a8",
+          "swete_sha256": "f713f7a710bfc66d57acff08f3c568bdac94c5a20e112a696ec657f004093e16"
+        }
+      ]
+    },
+    {
+      "theorem": "capacity_restored",
+      "source_references": [
+        "Exod.18.18",
+        "Exod.18.23"
+      ],
+      "scope": "defined model; source witnesses do not prove model assumptions",
+      "witnesses": [
+        {
+          "reference": "18.18",
+          "hebrew_sha256": "f976a31011f21880d0fc405c96142ce9a5a2abb0a64fa04d538b137c173cab1e",
+          "swete_sha256": "3e176510dc874b97adac4d7bc0409b55aee3cdd52cfbdd8c7cfaa646adcdab67"
+        },
+        {
+          "reference": "18.23",
+          "hebrew_sha256": "f57196dd372f606fa393a25f374b24c1f2a683d5d0f32cb2dffa6543d3a309c5",
+          "swete_sha256": "612699f64b5c11418ae91c864f271dff38b2151a630d4b205532a3efad69f10e"
+        }
+      ]
+    }
+  ],
+  "decisions": [
+    {
+      "reference": "Exod.16.1",
+      "status": "P",
+      "candidate": "They journeyed from Elim, and the whole assembly of the children of Israel came to the wilderness of Sin, which is between Elim and Sinai, on the fifteenth day of the second month after their departure from the land of Egypt.",
+      "basis_and_alternatives": "Distinct place names Sin and Sinai; dated from departure.",
+      "hebrew": {
+        "native_reference": "16.1",
+        "text": "וַיִּסְעוּ֙ מֵֽאֵילִ֔ם וַיָּבֹ֜אוּ כָּל־עֲדַ֤ת בְּנֵֽי־יִשְׂרָאֵל֙ אֶל־מִדְבַּר־סִ֔ין אֲשֶׁ֥ר בֵּין־אֵילִ֖ם וּבֵ֣ין סִינָ֑י בַּחֲמִשָּׁ֨ה עָשָׂ֥ר יוֹם֙ לַחֹ֣דֶשׁ הַשֵּׁנִ֔י לְצֵאתָ֖ם מֵאֶ֥רֶץ מִצְרָֽיִם׃",
+        "sha256": "3f630476e1c681261813ad916021f7a309898de15a38e0fc071d39cac3bad8e9",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "16.1",
+        "text": "ἀπῆραν δὲ ἐξ Αἰλείμ, καὶ ἤλθοσαν πᾶσα συναγωγὴ υἱῶν Ἰσραὴλ εἰς τὴν ἔρημον Σείν, ὅ ἐστιν ἀνὰ μέσον Αἰλεὶμ καὶ ἀνὰ μέσον Σεινά. τῇ δὲ πεντεκαιδεκάτῃ ἡμέρᾳ τῷ μηνὶ τῷ δευτέρῳ ἐξεληλυθότων αὐτῶν ἐκ γῆς Αἰγύπτου",
+        "sha256": "a766d85d4fc212160d16400fbf940056bb37cef5e5fd498288741c0561e8ee1b",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "f60dcc042336055cbb51414b40b2a3fa74aebcd4b9c1fb391aa6477d50408984",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.16.2",
+      "status": "P",
+      "candidate": "The whole assembly of the children of Israel murmured against Moses and against Aaron in the wilderness.",
+      "basis_and_alternatives": "Verb from lun; collective complaint.",
+      "hebrew": {
+        "native_reference": "16.2",
+        "text": "וילינוכָּל־עֲדַ֧ת בְּנֵי־יִשְׂרָאֵ֛ל עַל־מֹשֶׁ֥ה וְעַֽל־אַהֲרֹ֖ן בַּמִּדְבָּֽר׃",
+        "sha256": "aa834ae44f67a45ce0b20589e9012f0820e4325d31fdaca710aa32acfcd0829c",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "16.2",
+        "text": "διεγόγγυζεν πᾶσα συναγωγὴ υἱῶν Ἰσραὴλ ἐπὶ Μωυσῆν καὶ Ἀαρών·",
+        "sha256": "e30b3cf6b612e453951b885c41d8151a347210ad898f299bcec0c17935c63c4e",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "350eb283bcd4ab36261a2b2fe37205c3582104b06bef3b16d47ee74823d7aa11",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.16.3",
+      "status": "P",
+      "candidate": "The children of Israel said to them, 'If only we had died by the hand of YHWH in the land of Egypt, when we sat by the meat pot and ate bread to satisfaction! For you have brought us out into this wilderness to kill this whole congregation with hunger.'",
+      "basis_and_alternatives": "Wish and accusation are reported speech, not narrator's explanation.",
+      "hebrew": {
+        "native_reference": "16.3",
+        "text": "וַיֹּאמְר֨וּ אֲלֵהֶ֜ם בְּנֵ֣י יִשְׂרָאֵ֗ל מִֽי־יִתֵּ֨ן מוּתֵ֤נוּ בְיַד־יְהוָה֙ בְּאֶ֣רֶץ מִצְרַ֔יִם בְּשִׁבְתֵּ֨נוּ֙ עַל־סִ֣יר הַבָּשָׂ֔ר בְּאָכְלֵ֥נוּ לֶ֖חֶם לָשֹׂ֑בַע כִּֽי־הוֹצֵאתֶ֤ם אֹתָ֨נוּ֙ אֶל־הַמִּדְבָּ֣ר הַזֶּ֔ה לְהָמִ֛ית אֶת־כָּל־הַקָּהָ֥ל הַזֶּ֖ה בָּרָעָֽב׃ ס",
+        "sha256": "69507314e21fab3c354cd6bce0e94c387a2db452257b609e6e3f8f9fc3699aed",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "16.3",
+        "text": "καὶ εἶπαν πρὸς αὐτοὺς οἱ υἱοὶ Ἰσραήλ Ὄφελον ἀπεθάνομεν πληγέντες ὑπὸ Κυρίου ἐν γῇ Αἰγύπτῳ, ὅταν ἐκαθίσαμεν ἐπὶ τῶν λεβήτων τῶν κρεῶν καὶ ἠσθίομεν ἄρτους εἰς πλησμονήν· ὅτι ἐξηγάγετε ἡμᾶς εἰς τὴν ἔρημον ταύτην, ἀποκτεῖναι πᾶσαν τὴν συναγωγὴν ταύτην ἐν λιμῷ.",
+        "sha256": "38663c60d448ca3b63a298e4f5ff8d93c4e59a738c1f39e555dd068a1aee3c48",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "1d7d047ec2dd898f7307e6b7f1c50493cf54f87d9f97f3b2c1549f1c288f02b1",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.16.4",
+      "status": "P",
+      "candidate": "YHWH said to Moses, 'Look, I am raining bread from the heavens for you. The people shall go out and gather a day's portion each day, so that I may test them, whether they will walk in my instruction or not.'",
+      "basis_and_alternatives": "Torah as instruction; n-s-h test with YHWH as tester, people as tested; before Sinai narrative.",
+      "hebrew": {
+        "native_reference": "16.4",
+        "text": "וַיֹּ֤אמֶר יְהוָה֙ אֶל־מֹשֶׁ֔ה הִנְנִ֨י מַמְטִ֥יר לָכֶ֛ם לֶ֖חֶם מִן־הַשָּׁמָ֑יִם וְיָצָ֨א הָעָ֤ם וְלָֽקְטוּ֙ דְּבַר־י֣וֹם בְּיוֹמ֔וֹ לְמַ֧עַן אֲנַסֶּ֛נּוּ הֲיֵלֵ֥ךְ בְּתוֹרָתִ֖י אִם־לֹֽא׃",
+        "sha256": "d715224d0993be86e9f48bb5b19f79a7b298ba9b97b7f4f58bd149510800fceb",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "16.4",
+        "text": "εἶπεν δὲ Κύριος πρὸς Μωυσῆν Ἰδοὺ ἐγὼ ὕω ὑμῖν ἄρτους ἐκ τοῦ οὐρανοῦ, καὶ ἐξελεύσεται ὁ λαὸς καὶ συλλέξουσιν τὸ τῆς ἡμέρας εἰς ἡμέραν, ὅπως πειράσω αὐτοὺς εἰ πορεύσονται τῷ νόμῳ μου ἢ οὔ·",
+        "sha256": "e873e5c5132b80d0331283712ce4c1f967338f375fdacfaca658969394105fc8",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "1df86149e1e09e07ad5a7f250bb3028300d215cbb1b4c4db837bd465dc802a11",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.16.5",
+      "status": "P",
+      "candidate": "On the sixth day they shall prepare what they bring in, and it shall be double what they gather day by day.",
+      "basis_and_alternatives": "Mishneh double; specific day.",
+      "hebrew": {
+        "native_reference": "16.5",
+        "text": "וְהָיָה֙ בַּיּ֣וֹם הַשִּׁשִּׁ֔י וְהֵכִ֖ינוּ אֵ֣ת אֲשֶׁר־יָבִ֑יאוּ וְהָיָ֣ה מִשְׁנֶ֔ה עַ֥ל אֲשֶֽׁר־יִלְקְט֖וּ י֥וֹם ׀ יֽוֹם׃ ס",
+        "sha256": "7f61a53d922aee3a2bd1bb1171fed55d65cbe4f51f82b84927284b163b194fc8",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "16.5",
+        "text": "καὶ ἔσται τῇ ἡμέρᾳ τῇ ἕκτῃ καὶ ἑτοιμάσουσιν ὃ ἐὰν εἰσενέγκωσιν, καὶ ἔσται διπλοῦν ὃ ἐὰν συναγάγωσιν τὸ καθ᾽ ἡμέραν εἰς ἡμέραν.",
+        "sha256": "0d844aa54f765367a92e25fa6a10603afc6bc3bbf0b4e4785384163e43853f36",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "1f3bba0a787322bff65115405d820a6a75ba082f22a7a446b28619090848651e",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.16.6",
+      "status": "P",
+      "candidate": "Moses and Aaron said to all the children of Israel, 'At evening you will know that YHWH brought you out of the land of Egypt.",
+      "basis_and_alternatives": "Knowledge explicitly directed to YHWH's agency.",
+      "hebrew": {
+        "native_reference": "16.6",
+        "text": "וַיֹּ֤אמֶר מֹשֶׁה֙ וְאַהֲרֹ֔ן אֶֽל־כָּל־בְּנֵ֖י יִשְׂרָאֵ֑ל עֶ֕רֶב וִֽידַעְתֶּ֕ם כִּ֧י יְהוָ֛ה הוֹצִ֥יא אֶתְכֶ֖ם מֵאֶ֥רֶץ מִצְרָֽיִם׃",
+        "sha256": "efaddf41a7e25a329046d4667193b24b73809d047bc32630a956a78b6c206086",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "16.6",
+        "text": "καὶ εἶπεν Μωυσῆς καὶ Ἀαρὼν πρὸς πᾶσαν συναγωγὴν υἱῶν Ἰσραήλ Ἑσπέρας γνώσεσθε ὅτι Κύριος ἐξήγαγεν ὑμᾶς ἐκ γῆς Αἰγύπτου,",
+        "sha256": "cac75ddcabdf281b0ebc1ae5d58c4ca77ea1afa73911bdf30b81e36c0c03cfce",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "4b5a2e132f58b2a746d4ed1bd278f98b2355c30dd7d73999512a1daaf6f803e9",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.16.7",
+      "status": "P",
+      "candidate": "In the morning you will see the glory of YHWH, because he has heard your murmurings against YHWH. What are we, that you murmur against us?'",
+      "basis_and_alternatives": "Distinguishes visible messengers and ultimate target.",
+      "hebrew": {
+        "native_reference": "16.7",
+        "text": "וּבֹ֗קֶר וּרְאִיתֶם֙ אֶת־כְּב֣וֹד יְהוָ֔ה בְּשָׁמְע֥וֹ אֶת־תְּלֻנֹּתֵיכֶ֖ם עַל־יְהוָ֑ה וְנַ֣חְנוּ מָ֔ה כִּ֥י תלונועָלֵֽינוּ׃",
+        "sha256": "70d546e1a734f9ef2795f02e558caa8ee4a592896d0a9fcb78d35e68c84ed2ce",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "16.7",
+        "text": "καὶ πρωὶ ὄψεσθε τὴν δόξαν Κυρίου ἐν τῷ εἰσακοῦσαι τὸν γογγυσμὸν ὑμῶν ἐπὶ τῷ θεῷ· ἡμεῖς δὲ τί ἐσμεν ὅτι διαγογγύζετε καθ᾽ ἡμῶν;",
+        "sha256": "c4580faca05a7459c1ad57195d9cf8635dc3eb34ca336d5eb57cd49c3926b116",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "4d4d27a3df144b9871f49eafa31f5f4343d5fc3d209b90006e134d40220769db",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.16.8",
+      "status": "O",
+      "candidate": "Moses said, 'When YHWH gives you meat to eat in the evening and bread to satisfaction in the morning, because YHWH hears your murmurings that you murmur against him — what are we? Your murmurings are not against us, but against YHWH.'",
+      "basis_and_alternatives": "Hebrew initial temporal clause lacks explicit main verb; Swete specifies complaints against us in middle clause; keep syntax open.",
+      "hebrew": {
+        "native_reference": "16.8",
+        "text": "וַיֹּ֣אמֶר מֹשֶׁ֗ה בְּתֵ֣ת יְהוָה֩ לָכֶ֨ם בָּעֶ֜רֶב בָּשָׂ֣ר לֶאֱכֹ֗ל וְלֶ֤חֶם בַּבֹּ֨קֶר֙ לִשְׂבֹּ֔עַ בִּשְׁמֹ֤עַ יְהוָה֙ אֶת־תְּלֻנֹּ֣תֵיכֶ֔ם אֲשֶׁר־אַתֶּ֥ם מַלִּינִ֖ם עָלָ֑יו וְנַ֣חְנוּ מָ֔ה לֹא־עָלֵ֥ינוּ תְלֻנֹּתֵיכֶ֖ם כִּ֥י עַל־יְהוָֽה׃",
+        "sha256": "bd60840a2edee8ca26db22f68c7ef4acd860886f6483bbf1c61035d7ce3e2651",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "16.8",
+        "text": "καὶ εἶπεν Μωυσῆς Ἐν τῷ διδόναι Κύριον ὑμῖν ἑσπέρας κρέα φαγεῖν καὶ ἄρτους τὸ πρωὶ εἰς πλησμονήν, διὰ τὸ εἰσακοῦσαι Κύριον τὸν γογγυσμὸν ὑμῶν ὃν ὑμεῖς διαγογγύζετε καθ᾽ ἡμῶν· ἡμεῖς δὲ τί ἐσμεν; οὐ γὰρ καθ᾽ ἡμῶν ἐστὶν ὁ γογγυσμὸς ὑμῶν, ἀλλ᾽ ἢ κατὰ τοῦ θεοῦ.",
+        "sha256": "d2674b035a4fbfc57c2d7a58005b0075a4ed3826f895782d16eead748fb83d09",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "e42378b98c22cbe04ca2da2961df116cd92acea762f6fe2eef90980e8c650f32",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.16.9",
+      "status": "P",
+      "candidate": "Moses said to Aaron, 'Say to the whole assembly of the children of Israel, Draw near before YHWH, for he has heard your murmurings.'",
+      "basis_and_alternatives": "Before YHWH; Greek before God.",
+      "hebrew": {
+        "native_reference": "16.9",
+        "text": "וַיֹּ֤אמֶר מֹשֶׁה֙ אֶֽל־אַהֲרֹ֔ן אֱמֹ֗ר אֶֽל־כָּל־עֲדַת֙ בְּנֵ֣י יִשְׂרָאֵ֔ל קִרְב֖וּ לִפְנֵ֣י יְהוָ֑ה כִּ֣י שָׁמַ֔ע אֵ֖ת תְּלֻנֹּתֵיכֶֽם׃",
+        "sha256": "ac58087a969ba4f785d9d666cefc92480fb6f650db190fa4cb387a4c0ab9b51c",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "16.9",
+        "text": "εἶπεν δὲ Μωυσῆς πρὸς Ἀαρών Εἰπὸν πάσῃ συναγωγῇ υἱῶν Ἰσραήλ Προσέλθατε ἐναντίον τοῦ θεοῦ· εἰσακήκοεν γὰρ ὑμῶν τὸν γογγυσμόν.",
+        "sha256": "764970917aba646a4092357b65772c075a82bc1329899d6e8cef6a5d9561e8c4",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "4bffa3dd8ac585ec2f13c20187645d031321bb075649f32f4e1ef4aed7d45184",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.16.10",
+      "status": "P",
+      "candidate": "As Aaron was speaking to the whole assembly of the children of Israel, they turned toward the wilderness, and look, the glory of YHWH appeared in the cloud.",
+      "basis_and_alternatives": "Appearance in cloud; no claim about divine embodiment.",
+      "hebrew": {
+        "native_reference": "16.10",
+        "text": "וַיְהִ֗י כְּדַבֵּ֤ר אַהֲרֹן֙ אֶל־כָּל־עֲדַ֣ת בְּנֵֽי־יִשְׂרָאֵ֔ל וַיִּפְנ֖וּ אֶל־הַמִּדְבָּ֑ר וְהִנֵּה֙ כְּב֣וֹד יְהוָ֔ה נִרְאָ֖ה בֶּעָנָֽן׃ פ",
+        "sha256": "bab3a67414d0f3d2569d8a5fcbf9ac348dc156235df9476438ad250cb31153dd",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "16.10",
+        "text": "ἡνίκα δὲ ἐλάλει Ἀαρὼν πάσῃ συναγωγῇ υἱῶν Ἰσραήλ, καὶ ἐπεστράφησαν εἰς τὴν ἔρημον, καὶ ἡ δόξα Κυρίου ὤφθη ἐν νεφέλῃ.",
+        "sha256": "82967f0206ccdd57ddf4741b3f1fc51ff687f28122b3d9b35d92ee86774ff6a5",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "5d1b75ee14b320918174cba0a382870e58aa7fcd86061fccf33ff9ef964e3073",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.16.11",
+      "status": "P",
+      "candidate": "YHWH spoke to Moses, saying,",
+      "basis_and_alternatives": "Speech introduction.",
+      "hebrew": {
+        "native_reference": "16.11",
+        "text": "וַיְדַבֵּ֥ר יְהוָ֖ה אֶל־מֹשֶׁ֥ה לֵּאמֹֽר׃",
+        "sha256": "dabaafd19339de911964c7e4206002d833da5960fc65032ed458b9bafd9dd873",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "16.11",
+        "text": "καὶ ἐλάλησεν Κύριος πρὸς Μωυσῆν λέγων",
+        "sha256": "5a854bf4fdcfd5a79619ea24208c53c774ad3924e1c585ea1c8a6f560bf677ed",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "ccada8fd6fd6c80481629f7c96c3637057490bdfccc9e74e8b0869d226bef620",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.16.12",
+      "status": "P",
+      "candidate": "'I have heard the murmurings of the children of Israel. Speak to them, saying, Between the evenings you shall eat meat, and in the morning you shall be satisfied with bread; and you shall know that I am YHWH your God.'",
+      "basis_and_alternatives": "Preserve between the evenings, compare 12:6.",
+      "hebrew": {
+        "native_reference": "16.12",
+        "text": "שָׁמַ֗עְתִּי אֶת־תְּלוּנֹּת֮ בְּנֵ֣י יִשְׂרָאֵל֒ דַּבֵּ֨ר אֲלֵהֶ֜ם לֵאמֹ֗ר בֵּ֤ין הָֽעַרְבַּ֨יִם֙ תֹּאכְל֣וּ בָשָׂ֔ר וּבַבֹּ֖קֶר תִּשְׂבְּעוּ־לָ֑חֶם וִֽידַעְתֶּ֕ם כִּ֛י אֲנִ֥י יְהוָ֖ה אֱלֹהֵיכֶֽם׃",
+        "sha256": "5c4eb08938acb7ae91d164ab781d0053cf2acbb80b1348111995bb356bae0b5f",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "16.12",
+        "text": "Εἰσακήκοα τὸν γογγυσμὸν τῶν υἱῶν Ἰσραήλ· λάλησον πρὸς αὐτοὺς λέγων Τὸ πρὸς ἑσπέραν ἔδεσθε κρέα, καὶ τὸ πρωὶ πλησθήσεσθε ἄρτων· καὶ γνώσεσθε ὅτι ἐγὼ Κύριος ὁ θεὸς ὑμῶν.",
+        "sha256": "0174d0f2d49dedeaef0288a9aaffeab78b003639e999b8d648ec8401fe74e953",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "1ea5155ddcbae821312f2e5d2cafd01b3d01abd8e10ee4dfe39e0d283fb134d2",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.16.13",
+      "status": "P",
+      "candidate": "At evening the quail came up and covered the camp, and in the morning a layer of dew was around the camp.",
+      "basis_and_alternatives": "Collective quail; layer of dew.",
+      "hebrew": {
+        "native_reference": "16.13",
+        "text": "וַיְהִ֣י בָעֶ֔רֶב וַתַּ֣עַל הַשְּׂלָ֔ו וַתְּכַ֖ס אֶת־הַֽמַּחֲנֶ֑ה וּבַבֹּ֗קֶר הָֽיְתָה֙ שִׁכְבַ֣ת הַטַּ֔ל סָבִ֖יב לַֽמַּחֲנֶֽה׃",
+        "sha256": "ee8a5b4241ea91eec15efeefc745c6a63b70139ec4b579eb0785e46dc9c74dcd",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "16.13",
+        "text": "ἐγένετο δὲ ἑσπέρα, καὶ ἀνέβη ὀρτυγομήτρα καὶ ἐκάλυψεν τὴν παρεμβολήν· τὸ πρωὶ ἐγένετο καταπαυομένης τῆς δρόσου κύκλῳ τῆς παρεμβολῆς,",
+        "sha256": "322d556effb2f06498473251fe96b72a2d06a6c9e3400b30cc4d31f89ccc0136",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "ae4fe92e9760f2dd8b3d4fe26d5cb604b045a59b9e220d059a5a7ba7b2a83021",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.16.14",
+      "status": "O",
+      "candidate": "The layer of dew went up, and look, on the surface of the wilderness was something fine and flaky, fine like frost upon the ground.",
+      "basis_and_alternatives": "Rare mechuspas uncertain; Swete adds white like coriander, compare 16:31.",
+      "hebrew": {
+        "native_reference": "16.14",
+        "text": "וַתַּ֖עַל שִׁכְבַ֣ת הַטָּ֑ל וְהִנֵּ֞ה עַל־פְּנֵ֤י הַמִּדְבָּר֙ דַּ֣ק מְחֻסְפָּ֔ס דַּ֥ק כַּכְּפֹ֖ר עַל־הָאָֽרֶץ׃",
+        "sha256": "ad152749465d88d5561d6b721715d6ebfb87af15bb77e6b7e4551f666911eed4",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "16.14",
+        "text": "καὶ ἰδοὺ ἐπὶ πρόσωπον τῆς ἐρήμου λεπτὸν ὡσεὶ κόριον λευκὸν ὡσεὶ πάγος ἐπὶ τῆς γῆς.",
+        "sha256": "b6b1759bb9eaa204af4f299c5e57ef031945b0efcb8e335ca7a9fd20fd788dea",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "bd1e8a63e337774c2a5fb2c8a39f735948adeda8bccbce9090ffeff526c50956",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.16.15",
+      "status": "O",
+      "candidate": "When the children of Israel saw it, they said to one another, 'What is it?' For they did not know what it was. Moses said to them, 'It is the bread that YHWH has given you to eat.'",
+      "basis_and_alternatives": "Man hu and mah hu; Swete Ti estin touto; preserve naming wordplay without asserted etymology.",
+      "hebrew": {
+        "native_reference": "16.15",
+        "text": "וַיִּרְא֣וּ בְנֵֽי־יִשְׂרָאֵ֗ל וַיֹּ֨אמְר֜וּ אִ֤ישׁ אֶל־אָחִיו֙ מָ֣ן ה֔וּא כִּ֛י לֹ֥א יָדְע֖וּ מַה־ה֑וּא וַיֹּ֤אמֶר מֹשֶׁה֙ אֲלֵהֶ֔ם ה֣וּא הַלֶּ֔חֶם אֲשֶׁ֨ר נָתַ֧ן יְהוָ֛ה לָכֶ֖ם לְאָכְלָֽה׃",
+        "sha256": "520a86728f88c39513848d603da5aaee1e385864f3405e66811969adc1cfd90c",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "16.15",
+        "text": "ἰδόντες δὲ αὐτὸ οἱ υἱοὶ Ἰσραὴλ εἶπαν ἕτερος τῷ ἑτέρῳ Τί ἐστιν τοῦτο; οὐ γὰρ ᾔδεισαν τί ἦν. εἶπεν δὲ Μωυσῆς αὐτοῖς Οὗτος ὁ ἄρτος ὃν ἔδωκεν Κύριος ὑμῖν φαγεῖν.",
+        "sha256": "92664f242bee10786a21cb11dad26efa7721e23d442d9af65a453f006b21cb06",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "b080f352334ef6c4fe75f12634333d48f3462e6843af53e51a00252f116d76aa",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.16.16",
+      "status": "P",
+      "candidate": "This is the thing that YHWH commanded: gather from it, each according to what he eats, an omer per head according to the number of your persons; each shall take for those in his tent.",
+      "basis_and_alternatives": "Nephesh counted persons, per head; household allocation, not identical household totals.",
+      "hebrew": {
+        "native_reference": "16.16",
+        "text": "זֶ֤ה הַדָּבָר֙ אֲשֶׁ֣ר צִוָּ֣ה יְהוָ֔ה לִקְט֣וּ מִמֶּ֔נּוּ אִ֖ישׁ לְפִ֣י אָכְל֑וֹ עֹ֣מֶר לַגֻּלְגֹּ֗לֶת מִסְפַּר֙ נַפְשֹׁ֣תֵיכֶ֔ם אִ֛ישׁ לַאֲשֶׁ֥ר בְּאָהֳל֖וֹ תִּקָּֽחוּ׃",
+        "sha256": "f616d1aeb90266ffe7689cfa5799bd7fed28ac230ece52d4e838fa56ad844e78",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "16.16",
+        "text": "τοῦτο τὸ ῥῆμα ὃ συνέταξεν Κύριος Συναγάγετε ἀπ᾽ αὐτοῦ ἕκαστος εἰς τοὺς καθήκοντας. γόμορ κατὰ κεφαλὴν κατὰ ἀριθμὸν ψυχῶν ὑμῶν ἕκαστος σὺν τοῖς συσκηνίοις ὑμῶν συλλέξατε.",
+        "sha256": "87f2fc859eae7349119f6b9db2fc49e3f028e2f9c4fa0f23f8a2ebdc81e231bd",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "e5d3b236b95bc13bd893b0fc328f5c089d0a668608cf4bf1c222d0071f933775",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.16.17",
+      "status": "P",
+      "candidate": "The children of Israel did so and gathered, some much and some little.",
+      "basis_and_alternatives": "Different amounts gathered explicitly.",
+      "hebrew": {
+        "native_reference": "16.17",
+        "text": "וַיַּעֲשׂוּ־כֵ֖ן בְּנֵ֣י יִשְׂרָאֵ֑ל וַֽיִּלְקְט֔וּ הַמַּרְבֶּ֖ה וְהַמַּמְעִֽיט׃",
+        "sha256": "1649ca93e30df0de5174f19bcce820ccd797188312a6e4465cc8b186a55eac13",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "16.17",
+        "text": "ἐποίησαν δὲ οὕτως οἱ υἱοὶ Ἰσραήλ, καὶ συνέλεξαν ὁ τὸ πολὺ καὶ ὁ τὸ ἔλαττον.",
+        "sha256": "9208454e9a074942adf1cd9e5c24fb62f7cc777f3e493c3b9f2beee118f6802a",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "bb4e33b2cb63cab3b4b95da595f507424dcfb942295b39e6b9d858e91a4d00fb",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.16.18",
+      "status": "P",
+      "candidate": "They measured with the omer, and the one who gathered much had no surplus, and the one who gathered little had no shortage; each gathered according to what he ate.",
+      "basis_and_alternatives": "Measurement outcome; mechanism not specified; compare 2Cor 8:15 explicit quote.",
+      "hebrew": {
+        "native_reference": "16.18",
+        "text": "וַיָּמֹ֣דּוּ בָעֹ֔מֶר וְלֹ֤א הֶעְדִּיף֙ הַמַּרְבֶּ֔ה וְהַמַּמְעִ֖יט לֹ֣א הֶחְסִ֑יר אִ֥ישׁ לְפִֽי־אָכְל֖וֹ לָקָֽטוּ׃",
+        "sha256": "d9a4ace5db0689ce7864f9e4ee322e33e8412e4f7da5058b03ee8a0e7dd8bb57",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "16.18",
+        "text": "καὶ μετρήσαντες τῷ γόμορ, οὐκ ἐπλεόνασεν ὁ τὸ πολύ, καὶ ὁ τὸ ἔλαττον οὐκ ἠλαττόνησεν· ἕκαστος εἰς τοὺς καθήκοντας παρ᾽ ἑαυτῷ συνέλεξαν.",
+        "sha256": "60a0c703fb60466daf09e6c6fdd8569146d689113f42163f6f3e51b5c09339c3",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "6ca99acdac4004bc166c7af4c79cdc767de6f2be9829ef1d811aa8944dc967aa",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.16.19",
+      "status": "P",
+      "candidate": "Moses said to them, 'Let no one leave any of it until morning.'",
+      "basis_and_alternatives": "Ordinary-day direction in context, distinguished from sixth-day exception.",
+      "hebrew": {
+        "native_reference": "16.19",
+        "text": "וַיֹּ֥אמֶר מֹשֶׁ֖ה אֲלֵהֶ֑ם אִ֕ישׁ אַל־יוֹתֵ֥ר מִמֶּ֖נּוּ עַד־בֹּֽקֶר׃",
+        "sha256": "fcead4adf299dea51570a6dd624c02552b3012388b9b3f4055883256fd0b534e",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "16.19",
+        "text": "εἶπεν δὲ Μωυσῆς πρὸς αὐτούς Μηδεὶς καταλιπέτω ἀπ᾽ αὐτοῦ εἰς τὸ πρωί.",
+        "sha256": "b9452caeed36ad9df4d6eac9429bb3785eaf9374c1818d024a8aceab85fe92dd",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "1036f566c10f2f45708ce9e70d1df42f5d14584dbd86df64e7a10846fa87b6f3",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.16.20",
+      "status": "P",
+      "candidate": "They did not listen to Moses, and some people left some of it until morning; it bred worms and stank. Moses was angry with them.",
+      "basis_and_alternatives": "Reported outcome, not universal physical law.",
+      "hebrew": {
+        "native_reference": "16.20",
+        "text": "וְלֹא־שָׁמְע֣וּ אֶל־מֹשֶׁ֗ה וַיּוֹתִ֨רוּ אֲנָשִׁ֤ים מִמֶּ֨נּוּ֙ עַד־בֹּ֔קֶר וַיָּ֥רֻם תּוֹלָעִ֖ים וַיִּבְאַ֑שׁ וַיִּקְצֹ֥ף עֲלֵהֶ֖ם מֹשֶֽׁה׃",
+        "sha256": "7326855596c2c1757c893ec7f0e29a5dee5061443eba9489d912fbf8d530bd81",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "16.20",
+        "text": "καὶ οὐκ εἰσήκουσαν Μωυσῆ, ἀλλὰ κατέλιπόν τινες ἀπ᾽ αὐτοῦ εἰς τὸ πρωί· καὶ ἐξέζεσεν σκώληκας καὶ ἐπώζεσεν· καὶ ἐπικράνθη ἐπ᾽ αὐτοῖς Μωυσῆς.",
+        "sha256": "87f5265ec3ffc85f4bf86be513866fa6d49a2a8dc83bd22eb12947e22ffea38f",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "a0f39b1a2a44ef1cbb6da5f9a2da5244bd36849a0314bdff24084fdc620e70cf",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.16.21",
+      "status": "P",
+      "candidate": "They gathered it morning by morning, each according to what he ate, and when the sun grew hot it melted.",
+      "basis_and_alternatives": "Consecutive mornings; Swete omits per-person clause here.",
+      "hebrew": {
+        "native_reference": "16.21",
+        "text": "וַיִּלְקְט֤וּ אֹתוֹ֙ בַּבֹּ֣קֶר בַּבֹּ֔קֶר אִ֖ישׁ כְּפִ֣י אָכְל֑וֹ וְחַ֥ם הַשֶּׁ֖מֶשׁ וְנָמָֽס׃",
+        "sha256": "b56ff591ecf3dc43cedd869c2264f775e8e7f2abb7617d6f75d77b18e767532e",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "16.21",
+        "text": "καὶ συνέλεξαν αὐτὸ πρωί· ἡνίκα δὲ διεθέρμαινεν ὁ ἥλιος, ἐτήκετο.",
+        "sha256": "53b43b6ace2907200759bc8104dfc3505f3bc9a78fd625ebe99d318c9a55bb2e",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "bf2fad69c844cf2e79acc939b1e19ce15820b4dc43a8bb4e14b86b922a364fe8",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.16.22",
+      "status": "P",
+      "candidate": "On the sixth day they gathered double bread, two omers for each one. All the leaders of the assembly came and reported it to Moses.",
+      "basis_and_alternatives": "Two omers per person, not total.",
+      "hebrew": {
+        "native_reference": "16.22",
+        "text": "וַיְהִ֣י ׀ בַּיּ֣וֹם הַשִּׁשִּׁ֗י לָֽקְט֥וּ לֶ֨חֶם֙ מִשְׁנֶ֔ה שְׁנֵ֥י הָעֹ֖מֶר לָאֶחָ֑ד וַיָּבֹ֨אוּ֙ כָּל־נְשִׂיאֵ֣י הָֽעֵדָ֔ה וַיַּגִּ֖ידוּ לְמֹשֶֽׁה׃",
+        "sha256": "b5046cd8c9a58baca822d9f2c0b62f46bdd4d22c31c504f08957d8a90b9609b3",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "16.22",
+        "text": "ἐγένετο δὲ τῇ ἡμέρᾳ τῇ ἕκτῃ συνέλεξαν τὰ δέοντα διπλᾶ, δύο γόμορ τῷ ἑνί· εἰσήλθοσαν δὲ πάντες οἱ ἄρχοντες τῆς συναγωγῆς καὶ ἀνήγγειλαν Μωσεῖ.",
+        "sha256": "f9a4fa4bb9824a5a685104f9de6e3472721a8c8eba9fe92fc992ad059228cac8",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "4b6b2e70158c9df78cfabf521384093149977abe50f9e602494f9bb6f47068e4",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.16.23",
+      "status": "O",
+      "candidate": "He said to them, 'This is what YHWH spoke: tomorrow is a complete cessation, a holy Sabbath to YHWH. Bake what you will bake, and boil what you will boil; set aside all the surplus for yourselves, to be kept until morning.'",
+      "basis_and_alternatives": "Shabbaton shabbat; Hebrew antecedent Moses vs Swete explicitly Lord as speaker; preserve Hebrew.",
+      "hebrew": {
+        "native_reference": "16.23",
+        "text": "וַיֹּ֣אמֶר אֲלֵהֶ֗ם ה֚וּא אֲשֶׁ֣ר דִּבֶּ֣ר יְהוָ֔ה שַׁבָּת֧וֹן שַׁבַּת־קֹ֛דֶשׁ לַֽיהוָ֖ה מָחָ֑ר אֵ֣ת אֲשֶׁר־תֹּאפ֞וּ אֵפ֗וּ וְאֵ֤ת אֲשֶֽׁר־תְּבַשְּׁלוּ֙ בַּשֵּׁ֔לוּ וְאֵת֙ כָּל־הָ֣עֹדֵ֔ף הַנִּ֧יחוּ לָכֶ֛ם לְמִשְׁמֶ֖רֶת עַד־הַבֹּֽקֶר׃",
+        "sha256": "86e9c4aa27ce228cee1238ea41196e23a3c895959491de6848750e9bd693095d",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "16.23",
+        "text": "εἶπεν δὲ Κύριος πρὸς αὐτούς Οὐ τοῦτό ἐστιν τὸ ῥῆμα ὃ ἐλάλησεν Κύριος; σάββατα ἀνάπαυσις ἁγία τῷ κυρίῳ αὔριον· ὅσα ἐὰν πέσσητε πέσσετε, καὶ ὅσα ἐὰν ἕψητε ἕψετε· καὶ πᾶν τὸ πλεονάζον καταλίπετε αὐτὸ εἰς ἀποθήκην εἰς τὸ πρωί.",
+        "sha256": "9fb2136820aa1247dd6f47d5ee693528e796d76a74d53277475daf39aee0a6ad",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "c7ca9dfc885837aaea2e4d27de2decbc3a0033031762fd098c187ea86be1874b",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.16.24",
+      "status": "P",
+      "candidate": "They set it aside until morning, just as Moses had commanded, and it did not stink, nor were there worms in it.",
+      "basis_and_alternatives": "Contrasts 16:20; keeping commanded in this context.",
+      "hebrew": {
+        "native_reference": "16.24",
+        "text": "וַיַּנִּ֤יחוּ אֹתוֹ֙ עַד־הַבֹּ֔קֶר כַּאֲשֶׁ֖ר צִוָּ֣ה מֹשֶׁ֑ה וְלֹ֣א הִבְאִ֔ישׁ וְרִמָּ֖ה לֹא־הָ֥יְתָה בּֽוֹ׃",
+        "sha256": "9843af2c899e8137981c8b4c53497f62c5084c9fcd3ca5a9b32ae8db5744e41e",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "16.24",
+        "text": "καὶ κατελίποσαν ἀπ᾽ αὐτοῦ εἰς τὸ πρωί, καθὼς συνέταξεν αὐτοῖς Μωυσῆς· καὶ οὐκ ἐπώζεσεν, οὐδὲ σκώληξ ἐγένετο ἐν αὐτοῖς.",
+        "sha256": "712c4761b6f049cd24628a1c6e066a6e7c09f7d541f067d999d38874c33ec8cc",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "6a2ca120917a5c0822134e6935fa76bb2ca70838f5a5b8375b98de63011339b2",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.16.25",
+      "status": "P",
+      "candidate": "Moses said, 'Eat it today, for today is a Sabbath to YHWH; today you will not find it in the field.",
+      "basis_and_alternatives": "Eating permitted; no field provision.",
+      "hebrew": {
+        "native_reference": "16.25",
+        "text": "וַיֹּ֤אמֶר מֹשֶׁה֙ אִכְלֻ֣הוּ הַיּ֔וֹם כִּֽי־שַׁבָּ֥ת הַיּ֖וֹם לַיהוָ֑ה הַיּ֕וֹם לֹ֥א תִמְצָאֻ֖הוּ בַּשָּׂדֶֽה׃",
+        "sha256": "ba80d7344b7fb763e16544c95f6e5131f898a70245f66fd465a8b312f2ddc850",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "16.25",
+        "text": "εἶπεν δὲ Μωυσῆς Φάγετε σήμερον· ἔστιν γὰρ σάββατα σήμερον τῷ κυρίῳ· οὐχ εὑρεθήσεται ἐν τῷ πεδίῳ.",
+        "sha256": "2d2e14c8566f3ab6b14736cffd2c4cb9cabfe72e9d95a6f4e1669cf32bf48237",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "b836ebb3b2cb43a5d0b8c0e6c0a3d5e06ccd4abccb1dc73288ef9e02bd44b699",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.16.26",
+      "status": "P",
+      "candidate": "Six days you shall gather it, but on the seventh day is a Sabbath; there will be none on it.'",
+      "basis_and_alternatives": "No manna in field on seventh day as in 16:25.",
+      "hebrew": {
+        "native_reference": "16.26",
+        "text": "שֵׁ֥שֶׁת יָמִ֖ים תִּלְקְטֻ֑הוּ וּבַיּ֧וֹם הַשְּׁבִיעִ֛י שַׁבָּ֖ת לֹ֥א יִֽהְיֶה־בּֽוֹ׃",
+        "sha256": "d8502e29b602ec149f8b626554c4b1d5b35fb7d33deb2555648a63d56a18610d",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "16.26",
+        "text": "ἓξ ἡμέρας συλλέξετε· τῇ δὲ ἡμέρᾳ τῇ ἑβδόμῃ σάββατα, ὅτι οὐκ ἔσται ἐν αὐτῇ.",
+        "sha256": "044b02c83235f82c7d8521a89482cefdbc1ed18a135cb036d9b2d947c16564da",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "9ee3c63cf2bad1fd11fe0d0c7455c673929c4819bd89116fd32345e8bea618a7",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.16.27",
+      "status": "P",
+      "candidate": "On the seventh day some of the people went out to gather, but they found none.",
+      "basis_and_alternatives": "Some, not all; observed failure.",
+      "hebrew": {
+        "native_reference": "16.27",
+        "text": "וַֽיְהִי֙ בַּיּ֣וֹם הַשְּׁבִיעִ֔י יָצְא֥וּ מִן־הָעָ֖ם לִלְקֹ֑ט וְלֹ֖א מָצָֽאוּ׃ ס",
+        "sha256": "7b406b2d3b442a6203067dfc77be86c3a6556786fc365a62cc861543468a00d1",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "16.27",
+        "text": "ἐγένετο δὲ ἐν τῇ ἡμέρᾳ τῇ ἑβδόμῃ ἐξήλθοσάν τινες ἐκ τοῦ λαοῦ συλλέξαι, καὶ οὐχ εὗρον.",
+        "sha256": "6eb3574caf163e5fcd032399054407baf0c851e33ae01c8f3d29e404a022cd59",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "3cbbd4432c00763146fcc252da64b1af4fd5a83245d31b0811b01053837db119",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.16.28",
+      "status": "P",
+      "candidate": "YHWH said to Moses, 'How long will you all refuse to keep my commandments and my instructions?",
+      "basis_and_alternatives": "Second person plural; addressed through Moses.",
+      "hebrew": {
+        "native_reference": "16.28",
+        "text": "וַיֹּ֥אמֶר יְהוָ֖ה אֶל־מֹשֶׁ֑ה עַד־אָ֨נָה֙ מֵֽאַנְתֶּ֔ם לִשְׁמֹ֥ר מִצְוֺתַ֖י וְתוֹרֹתָֽי׃",
+        "sha256": "a6d3009f5aef9e4385f208cd77958338f50baa7b59e64cac916117cddf00fb4b",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "16.28",
+        "text": "εἶπεν δὲ Κύριος πρὸς Μωυσῆν Ἕως τίνος οὐ βούλεσθε εἰσακούειν τὰς ἐντολάς μου καὶ τὸν νόμον μου;",
+        "sha256": "f9b60fb18c6381ed9a0810a804119d43cfcb81e25250aedf5e82c3cb0d71858c",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "3fd33c7b9d903c140da51feca3dd6f349b5145fa8d22d4af2adeeaade9eb1552",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.16.29",
+      "status": "P",
+      "candidate": "See, YHWH has given you the Sabbath. Therefore on the sixth day he gives you bread for two days. Let each remain where he is; let no one go out from his place on the seventh day.'",
+      "basis_and_alternatives": "Gift and supplied provision precede rest; scope immediate episode; Swete this day and houses.",
+      "hebrew": {
+        "native_reference": "16.29",
+        "text": "רְא֗וּ כִּֽי־יְהוָה֮ נָתַ֣ן לָכֶ֣ם הַשַּׁבָּת֒ עַל־כֵּ֠ן ה֣וּא נֹתֵ֥ן לָכֶ֛ם בַּיּ֥וֹם הַשִּׁשִּׁ֖י לֶ֣חֶם יוֹמָ֑יִם שְׁב֣וּ ׀ אִ֣ישׁ תַּחְתָּ֗יו אַל־יֵ֥צֵא אִ֛ישׁ מִמְּקֹמ֖וֹ בַּיּ֥וֹם הַשְּׁבִיעִֽי׃",
+        "sha256": "46b5f80c60290dfd217b36dbd545b3cea8268742dae798ee2a86c53e45d1dbd6",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "16.29",
+        "text": "ἴδετε, ὁ γὰρ κύριος ἔδωκεν ὑμῖν τὴν ἡμέραν ταύτην· διὰ τοῦτο αὐτὸς ἔδωκεν ὑμῖν τῇ ἡμέρᾳ τῇ ἕκτῃ ἄρτους δύο ἡμερῶν· καθήσεσθε ἕκαστος εἰς τοὺς οἴκους ὑμῶν, μηδεὶς ἐκπορευέσθω ἐκ τοῦ τόπου αὐτοῦ τῇ ἡμέρᾳ τῇ ἑβδόμῃ.",
+        "sha256": "4526bf208677ea258f39e991927f446a41b12e8b59a7d6000031ae31b08860eb",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "f2ecf4d866908b847027f6c3bb846d4c245315fe8e82b3906ae500f4fdbc8242",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.16.30",
+      "status": "P",
+      "candidate": "So the people ceased on the seventh day.",
+      "basis_and_alternatives": "Shavat ceased/rested; narrative outcome.",
+      "hebrew": {
+        "native_reference": "16.30",
+        "text": "וַיִּשְׁבְּת֥וּ הָעָ֖ם בַּיּ֥וֹם הַשְּׁבִעִֽי׃",
+        "sha256": "7a34e1ef5dffd6b8a6fb93edf6ef0a754bc085bc5017e1e928636c017094e58a",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "16.30",
+        "text": "καὶ ἐσαββάτισεν ὁ λαὸς τῇ ἡμέρᾳ τῇ ἑβδόμῃ.",
+        "sha256": "fed3d77fa196ec9173678d36059c49f74f423bdfd8c15a4e6377cc026f7ba1ec",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "6e4dc74b9a7e0bc6cf049fc2771f95bda4634be4b351ffbafdbddfb091c555c3",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.16.31",
+      "status": "O",
+      "candidate": "The house of Israel called its name manna. It was like coriander seed, white, and its taste was like a wafer with honey.",
+      "basis_and_alternatives": "Man; rare tsappichit wafer/cake; wordplay 16:15.",
+      "hebrew": {
+        "native_reference": "16.31",
+        "text": "וַיִּקְרְא֧וּ בֵֽית־יִשְׂרָאֵ֛ל אֶת־שְׁמ֖וֹ מָ֑ן וְה֗וּא כְּזֶ֤רַע גַּד֙ לָבָ֔ן וְטַעְמ֖וֹ כְּצַפִּיחִ֥ת בִּדְבָֽשׁ׃",
+        "sha256": "97f2e40b3bc29eb18267ef15af7d77acf8f8f7fa06855fb497a582e5124e0081",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "16.31",
+        "text": "καὶ ἐπωνόμασαν αὐτὸ οἱ υἱοὶ Ἰσραὴλ τὸ ὄνομα αὐτοῦ μάν· ἦν δὲ ὡς σπέρμα κορίου λευκόν, τὸ δὲ γεῦμα αὐτοῦ ὡς ἐνκρὶς ἐν μέλιτι.",
+        "sha256": "77708018502c2e272d4c081ad2fb5301b035d215ce1933870d69786fe7c6d8a6",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "9345a9dc567004864337e3b87f3a268b964bb5e82861b10634bd5b0fe3d8ae1a",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.16.32",
+      "status": "P",
+      "candidate": "Moses said, 'This is the thing that YHWH commanded: an omer full of it shall be kept for your generations, so that they may see the bread I fed you in the wilderness when I brought you out of the land of Egypt.'",
+      "basis_and_alternatives": "Memorial audience future generations; embedded divine first person.",
+      "hebrew": {
+        "native_reference": "16.32",
+        "text": "וַיֹּ֣אמֶר מֹשֶׁ֗ה זֶ֤ה הַדָּבָר֙ אֲשֶׁ֣ר צִוָּ֣ה יְהוָ֔ה מְלֹ֤א הָעֹ֨מֶר֙ מִמֶּ֔נּוּ לְמִשְׁמֶ֖רֶת לְדֹרֹתֵיכֶ֑ם לְמַ֣עַן ׀ יִרְא֣וּ אֶת־הַלֶּ֗חֶם אֲשֶׁ֨ר הֶאֱכַ֤לְתִּי אֶתְכֶם֙ בַּמִּדְבָּ֔ר בְּהוֹצִיאִ֥י אֶתְכֶ֖ם מֵאֶ֥רֶץ מִצְרָֽיִם׃",
+        "sha256": "e14b710e6dd49cf82ef4f78ffcbb692c8f41a59f712ccd84666058affa6d2a50",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "16.32",
+        "text": "εἶπεν δὲ Μωυσῆς Τοῦτο τὸ ῥῆμα ὃ συνέταξεν Κύριος Πλήσατε τὸ γόμορ τοῦ μὰν εἰς ἀποθήκην εἰς τὰς γενεὰς ὑμῶν, ἵνα ἴδωσιν τὸν ἄρτον ὃν ἐφάγετε ὑμεῖς ἐν τῇ ἐρήμῳ ὡς ἐξήγαγεν ὑμᾶς Κύριος ἐκ γῆς Αἰγύπτου.",
+        "sha256": "d345f7371e93e107b5eccf54f5fc235dcc8c1bdadef022aec76344bd824332e8",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "f4f8723a2072314518abbe55ec24731d50eff92f49599b70470da8df95edce20",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.16.33",
+      "status": "O",
+      "candidate": "Moses said to Aaron, 'Take one jar, put an omer full of manna in it, and set it before YHWH to be kept for your generations.'",
+      "basis_and_alternatives": "Hebrew jar unspecified material; Swete golden jar, compare Heb 9:4; retain separate readings.",
+      "hebrew": {
+        "native_reference": "16.33",
+        "text": "וַיֹּ֨אמֶר מֹשֶׁ֜ה אֶֽל־אַהֲרֹ֗ן קַ֚ח צִנְצֶ֣נֶת אַחַ֔ת וְתֶן־שָׁ֥מָּה מְלֹֽא־הָעֹ֖מֶר מָ֑ן וְהַנַּ֤ח אֹתוֹ֙ לִפְנֵ֣י יְהוָ֔ה לְמִשְׁמֶ֖רֶת לְדֹרֹתֵיכֶֽם׃",
+        "sha256": "b364b8d5cf85ad14256d98f6c308dead8516fcf64545af1e45790cf821056646",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "16.33",
+        "text": "καὶ εἶπεν Μωσῆς πρὸς Ἀαρών Λάβε στάμνον χρυσοῦν ἕνα καὶ ἐμβάλετε εἰς αὐτὸν πλῆρες τὸ γόμορ μάν, καὶ ἀποθήσεις αὐτὸ ἐναντίον τοῦ θεοῦ εἰς διατήρησιν εἰς τὰς γενεὰς ὑμῶν,",
+        "sha256": "119d8a2afc3e39c30b2e690c6442a3f14fb3b1cafb64dea560ae588e645db2ea",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "61a1d32083fc0e562d375aa3f76080f4a3531ed9f153ca43fd2ca888271a5dd7",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.16.34",
+      "status": "O",
+      "candidate": "As YHWH commanded Moses, Aaron set it before the testimony for safekeeping.",
+      "basis_and_alternatives": "Hebrew testimony vs Greek before God; narrative anticipation; no inferred location or chronology beyond text.",
+      "hebrew": {
+        "native_reference": "16.34",
+        "text": "כַּאֲשֶׁ֛ר צִוָּ֥ה יְהוָ֖ה אֶל־מֹשֶׁ֑ה וַיַּנִּיחֵ֧הוּ אַהֲרֹ֛ן לִפְנֵ֥י הָעֵדֻ֖ת לְמִשְׁמָֽרֶת׃",
+        "sha256": "fbb5ef09a62a07fe5eb1f9c2f40f5dfcef721a36b7a69e90019f7571912224a3",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "16.34",
+        "text": "ὃν τρόπον συνέταξεν Κύριος τῷ Μωυσῇ. καὶ ἀπέθηκεν Ἀαρὼν ἐναντίον τοῦ θεοῦ εἰς διατήρησιν.",
+        "sha256": "fad195cf6c5c0dbcb59803200645a97af30b61b2ee0202ac80f696dc907bad8e",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "b5e2e3cff8dd188550950311d9d964e0160e6cb855e0966b8737bb4e98b10a6c",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.16.35",
+      "status": "P",
+      "candidate": "The children of Israel ate the manna for forty years, until they came to an inhabited land. They ate the manna until they came to the border of the land of Canaan.",
+      "basis_and_alternatives": "Retrospective duration; Greek Phoenicia corresponding geographic label.",
+      "hebrew": {
+        "native_reference": "16.35",
+        "text": "וּבְנֵ֣י יִשְׂרָאֵ֗ל אָֽכְל֤וּ אֶת־הַמָּן֙ אַרְבָּעִ֣ים שָׁנָ֔ה עַד־בֹּאָ֖ם אֶל־אֶ֣רֶץ נוֹשָׁ֑בֶת אֶת־הַמָּן֙ אָֽכְל֔וּ עַד־בֹּאָ֕ם אֶל־קְצֵ֖ה אֶ֥רֶץ כְּנָֽעַן׃",
+        "sha256": "df9b499e15b8c8a1adcf7a92e6bfc5e3bd277c9cc084519df841b1b8226c1f83",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "16.35",
+        "text": "οἱ δὲ υἱοὶ Ἰσραὴλ ἔφαγον τὸ μὰν ἔτη τεσσεράκοντα, ἕως ἦλθον εἰς τὴν οἰκουμένην. ἐφάγοσαν τὸ μὰν ἕως παρεγένοντο εἰς μέρος τῆς Φοινίκης.",
+        "sha256": "ab3b2dc12b2e97b170a3194df5d89d2144269d5470cf5d81d01a48f05ccedfc4",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "a6ca260d4c985dce62ec285b6a606d133fad47dcb2e49ae35d9500e9f05deaa2",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.16.36",
+      "status": "P",
+      "candidate": "The omer is a tenth of the ephah.",
+      "basis_and_alternatives": "Relative unit; no exact modern volume; Greek tenth of three measures.",
+      "hebrew": {
+        "native_reference": "16.36",
+        "text": "וְהָעֹ֕מֶר עֲשִׂרִ֥ית הָאֵיפָ֖ה הֽוּא׃ פ",
+        "sha256": "62da8edd4782ee60ad67e326fce419addbc4e6cda8c4ec3ee41637be6d5d35f1",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "16.36",
+        "text": "τὸ δὲ γόμορ τὸ δέκατον τῶν τριῶν μέτρων ἦν.",
+        "sha256": "278acf6da4a2c61bebfe5412fb9c24ad67e2bd1d95a2be04d7939c7de725a768",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "f145f1910e4725e1d159e710a711a787975491c7d19572d70c95d782d44e1cbc",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.17.1",
+      "status": "P",
+      "candidate": "The whole assembly of the children of Israel journeyed from the wilderness of Sin by their stages, at the command of YHWH, and camped at Rephidim. There was no water for the people to drink.",
+      "basis_and_alternatives": "Journey in accordance with divine command; lack of water still occurs.",
+      "hebrew": {
+        "native_reference": "17.1",
+        "text": "וַ֠יִּסְעוּ כָּל־עֲדַ֨ת בְּנֵֽי־יִשְׂרָאֵ֧ל מִמִּדְבַּר־סִ֛ין לְמַסְעֵיהֶ֖ם עַל־פִּ֣י יְהוָ֑ה וַֽיַּחֲנוּ֙ בִּרְפִידִ֔ים וְאֵ֥ין מַ֖יִם לִשְׁתֹּ֥ת הָעָֽם׃",
+        "sha256": "5139dec4fca0bd2fa87ece6be009d3be0de42071943cc1b491531279024dbdd1",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "17.1",
+        "text": "Καὶ ἀπῆρεν πᾶσα συναγωγὴ υἱῶν Ἰσραὴλ ἐκ τῆς ἐρήμου Σεὶν κατὰ παρεμβολὰς αὐτῶν διὰ ῥήματος Κυρίου, καὶ παρενεβάλοσαν ἐν Ῥαφιδείν· οὐκ ἦν δὲ ὕδωρ τῷ λαῷ πιεῖν.",
+        "sha256": "36a610151e7fca2e3a7a33156b6589731083d9c95975aab7e4c1dd4a34ba2f1c",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "b23388fe5c66fd1c9b2a693ed4720f2424e80089ef4ee31fa778ffd65571303a",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.17.2",
+      "status": "P",
+      "candidate": "The people contended with Moses and said, 'Give us water, that we may drink.' Moses said to them, 'Why do you contend with me? Why do you test YHWH?'",
+      "basis_and_alternatives": "Riv contention and n-s-h test; people as tester, YHWH tested.",
+      "hebrew": {
+        "native_reference": "17.2",
+        "text": "וַיָּ֤רֶב הָעָם֙ עִם־מֹשֶׁ֔ה וַיֹּ֣אמְר֔וּ תְּנוּ־לָ֥נוּ מַ֖יִם וְנִשְׁתֶּ֑ה וַיֹּ֤אמֶר לָהֶם֙ מֹשֶׁ֔ה מַה־תְּרִיבוּן֙ עִמָּדִ֔י מַה־תְּנַסּ֖וּן אֶת־יְהוָֽה׃",
+        "sha256": "66a1700f1bb3dc2b91b78691a1169fd55b278cf94a77dc92e2dc9bc2f2e7b33c",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "17.2",
+        "text": "καὶ ἐλοιδορεῖτο ὁ λαὸς πρὸς Μωυσῆν λέγοντες Δὸς ἡμῖν ὕδωρ ἵνα πίωμεν. καὶ εἶπεν αὐτοῖς Μωυσῆς Τί λοιδορεῖσθέ μοι, καὶ τί πειράζετε Κύριον;",
+        "sha256": "518f99dfd5a8d72a640f32b4afa70c0045259b5140f984e850c9497f4ba5a19d",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "cf0754dbe135496ab575ecf2fdd993a862881ffb7bf790ef017aac60f13e987c",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.17.3",
+      "status": "P",
+      "candidate": "The people thirsted there for water, and the people murmured against Moses and said, 'Why did you bring us up from Egypt to kill me, my children and my livestock with thirst?'",
+      "basis_and_alternatives": "Collective speaker switches to singular Hebrew; Greek plural.",
+      "hebrew": {
+        "native_reference": "17.3",
+        "text": "וַיִּצְמָ֨א שָׁ֤ם הָעָם֙ לַמַּ֔יִם וַיָּ֥לֶן הָעָ֖ם עַל־מֹשֶׁ֑ה וַיֹּ֗אמֶר לָ֤מָּה זֶּה֙ הֶעֱלִיתָ֣נוּ מִמִּצְרַ֔יִם לְהָמִ֥ית אֹתִ֛י וְאֶת־בָּנַ֥י וְאֶת־מִקְנַ֖י בַּצָּמָֽא׃",
+        "sha256": "2d32d14eeb50ab369052dc410a824444f0fa3c15c594a9f0beda91d27c43eb8b",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "17.3",
+        "text": "ἐδίψησεν δὲ ἐκεῖ ὁ λαὸς ὕδατι, καὶ ἐγόγγυζεν ἐκεῖ ὁ λαὸς πρὸς Μωυσῆν λέγοντες Ἵνα τί τοῦτο ἀνεβίβασας ἡμᾶς ἐξ Αἰγύπτου, ἀποκτεῖναι ἡμᾶς καὶ τὰ τέκνα ἡμῶν καὶ τὰ κτήνη τῷ δίψει;",
+        "sha256": "c04a307125b5cfcab0b4902ecdac5b479bbdbfb2c2e6fa4fdc84abd8d3598608",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "62ad53414aca79e23d8e9d1b8a54800910deba62093f8a10113b2dffcbc9c275",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.17.4",
+      "status": "P",
+      "candidate": "Moses cried out to YHWH, saying, 'What shall I do with this people? A little more and they will stone me.'",
+      "basis_and_alternatives": "Moses requests direction; reported threat.",
+      "hebrew": {
+        "native_reference": "17.4",
+        "text": "וַיִּצְעַ֤ק מֹשֶׁה֙ אֶל־יְהוָ֣ה לֵאמֹ֔ר מָ֥ה אֶעֱשֶׂ֖ה לָעָ֣ם הַזֶּ֑ה ע֥וֹד מְעַ֖ט וּסְקָלֻֽנִי׃",
+        "sha256": "e5cb971fba8996eb0dcd84c0f6736b053aa371cecbc29a0f38387d72fd38da27",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "17.4",
+        "text": "ἐβόησεν δὲ Μωυσῆς πρὸς Κύριον λέγων Τί ποιήσω τῷ λαῷ τούτῳ; ἔτι μικρὸν καὶ καταλιθοβολήσουσίν με.",
+        "sha256": "7ac26fd826a975f0f7e97ac06c719a890334cd1b29149908492d53b4eddae606",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "fed1655f383d99c070e306c12d7066a9321d326b131e8aea9a936f8af438a6b2",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.17.5",
+      "status": "P",
+      "candidate": "YHWH said to Moses, 'Pass before the people and take with you some of the elders of Israel. Take in your hand your staff with which you struck the Nile, and go.",
+      "basis_and_alternatives": "Staff continuity and elders as witnesses.",
+      "hebrew": {
+        "native_reference": "17.5",
+        "text": "וַיֹּ֨אמֶר יְהוָ֜ה אֶל־מֹשֶׁ֗ה עֲבֹר֙ לִפְנֵ֣י הָעָ֔ם וְקַ֥ח אִתְּךָ֖ מִזִּקְנֵ֣י יִשְׂרָאֵ֑ל וּמַטְּךָ֗ אֲשֶׁ֨ר הִכִּ֤יתָ בּוֹ֙ אֶת־הַיְאֹ֔ר קַ֥ח בְּיָדְךָ֖ וְהָלָֽכְתָּ׃",
+        "sha256": "cc5bd7941e642ced315acfea5f43107b9a8739fd4b898a30e40d44a3858d0bde",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "17.5",
+        "text": "καὶ εἶπεν Κύριος πρὸς Μωυσῆν Προπορεύου τοῦ λαοῦ τούτου, λάβε δὲ σεαυτῷ ἀπὸ τῶν πρεσβυτέρων τοῦ λαοῦ· καὶ τὴν ῥάβδον, ἐν ᾗ ἐπάταξας τὸν ποταμόν, λάβε ἐν τῇ χειρί σου καὶ πορεύσῃ.",
+        "sha256": "98f74625a9ca52a98ab90b15b68966ba41ae9862a372bebd846a4440fc0722cc",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "bfc0f5e6b60f5b253a43bef6edff1990fd0f9e6afc0ed63aa37d45bf4523699f",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.17.6",
+      "status": "O",
+      "candidate": "Look, I will stand before you there on the rock at Horeb. You shall strike the rock, and water will come out of it, and the people shall drink.' Moses did so before the eyes of the elders of Israel.",
+      "basis_and_alternatives": "Hebrew elders witnessing; Swete children of Israel and my people; stand before you spatial expression.",
+      "hebrew": {
+        "native_reference": "17.6",
+        "text": "הִנְנִ֣י עֹמֵד֩ לְפָנֶ֨יךָ שָּׁ֥ם ׀ עַֽל־הַצּוּר֮ בְּחֹרֵב֒ וְהִכִּ֣יתָ בַצּ֗וּר וְיָצְא֥וּ מִמֶּ֛נּוּ מַ֖יִם וְשָׁתָ֣ה הָעָ֑ם וַיַּ֤עַשׂ כֵּן֙ מֹשֶׁ֔ה לְעֵינֵ֖י זִקְנֵ֥י יִשְׂרָאֵֽל׃",
+        "sha256": "fc11d340f85386ecf6e23882c33fedb718754b910fe65888d0a9640250844a4c",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "17.6",
+        "text": "ὅδε ἐγὼ ἕστηκα ἐκεῖ πρὸ τοῦ σὲ ἐπὶ τῆς πέτρας ἐν Χωρήβ· καὶ πατάξεις τὴν πέτραν, καὶ ἐξελεύσεται ἐξ αὐτῆς ὕδωρ, καὶ πίεται ὁ λαός μου. ἐποίησεν δὲ Μωυσῆς οὕτως ἐναντίον τῶν υἱῶν Ἰσραήλ.",
+        "sha256": "26318478cc427a15e733e331348be876463a9b82f0aaf18133dbd169ed64946a",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "a991a7b325b696d9aa061d5625e932179dea6cb255be3a6e8defa30990807540",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.17.7",
+      "status": "P",
+      "candidate": "He called the name of the place Massah and Meribah, because of the contention of the children of Israel and because they tested YHWH, saying, 'Is YHWH in our midst or not?'",
+      "basis_and_alternatives": "Place names test and contention; question as quoted test, not proof of absence.",
+      "hebrew": {
+        "native_reference": "17.7",
+        "text": "וַיִּקְרָא֙ שֵׁ֣ם הַמָּק֔וֹם מַסָּ֖ה וּמְרִיבָ֑ה עַל־רִ֣יב ׀ בְּנֵ֣י יִשְׂרָאֵ֗ל וְעַ֨ל נַסֹּתָ֤ם אֶת־יְהוָה֙ לֵאמֹ֔ר הֲיֵ֧שׁ יְהוָ֛ה בְּקִרְבֵּ֖נוּ אִם־אָֽיִן׃ פ",
+        "sha256": "f6f0615ca13c3bd3008664b079246c8845411948b851a7f5e39d629290dc32b1",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "17.7",
+        "text": "καὶ ἐπωνόμασεν τὸ ὄνομα τοῦ τόπου ἐκείνου Πειρασμός, καὶ Λοιδόρησις, διὰ τὴν λοιδορίαν τῶν υἱῶν Ἰσραὴλ καὶ διὰ τὸ πειράζειν Κύριον λέγοντας Εἰ ἔστιν Κύριος ἐν ἡμῖν ἢ οὔ;",
+        "sha256": "73a14498499be34b7af8b749edad5e6ec53b7c0a4fe91d76d642e44c58d45388",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "9ac3d117b89ffc2729ca43853c94012f01d93e7962a8a5c65b00434338436b46",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.17.8",
+      "status": "P",
+      "candidate": "Amalek came and fought against Israel at Rephidim.",
+      "basis_and_alternatives": "Narrative transition.",
+      "hebrew": {
+        "native_reference": "17.8",
+        "text": "וַיָּבֹ֖א עֲמָלֵ֑ק וַיִּלָּ֥חֶם עִם־יִשְׂרָאֵ֖ל בִּרְפִידִֽם׃",
+        "sha256": "11a03cc94c8f5be00b1c473b9d87d10302f53a5e6c96a9ec306e0949a6de8f26",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "17.8",
+        "text": "Ἦλθεν δὲ Ἀμαλὴκ καὶ ἐπολέμει Ἰσραὴλ ἐν Ῥαφιδείν.",
+        "sha256": "b5518bd863f8c7f800e66dd49f43547ec55b154557b75baf16e199949fa04a1a",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "ff31aff6e8f5d7c3997e7ec5b7cca8551a4018472442a7908055c95e76721444",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.17.9",
+      "status": "P",
+      "candidate": "Moses said to Joshua, 'Choose men for us and go out to fight Amalek. Tomorrow I will stand on the top of the hill with the staff of God in my hand.'",
+      "basis_and_alternatives": "Joshua and Moses assigned distinct roles; Greek capable men for yourself.",
+      "hebrew": {
+        "native_reference": "17.9",
+        "text": "וַיֹּ֨אמֶר מֹשֶׁ֤ה אֶל־יְהוֹשֻׁ֨עַ֙ בְּחַר־לָ֣נוּ אֲנָשִׁ֔ים וְצֵ֖א הִלָּחֵ֣ם בַּעֲמָלֵ֑ק מָחָ֗ר אָנֹכִ֤י נִצָּב֙ עַל־רֹ֣אשׁ הַגִּבְעָ֔ה וּמַטֵּ֥ה הָאֱלֹהִ֖ים בְּיָדִֽי׃",
+        "sha256": "8c67159665d9e29c3825f36f9b6b1c76a230a143b72a4479512617be0882e655",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "17.9",
+        "text": "εἶπεν δὲ Μωυσῆς τῷ Ἰησοῦ Ἐπίλεξον σεαυτῷ ἄνδρας δυνατούς, καὶ ἐξελθὼν παράταξαι τῷ Ἀμαλὴκ αὔριον· καὶ ἰδοὺ ἐγὼ ἕστηκα ἐπὶ τῆς κορυφῆς τοῦ βουνοῦ, καὶ ἡ ῥάβδος τοῦ θεοῦ ἐν τῇ χειρί μου.",
+        "sha256": "1023ce4968d7a4471061b783ddc9cc274c760d681ae1f729cb8f3dc33065ff39",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "81806ad3e32559d6ec7cbeefdcd6935ff927c8764bda992494b09c6be57287b2",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.17.10",
+      "status": "P",
+      "candidate": "Joshua did as Moses had told him, to fight Amalek. Moses, Aaron and Hur went up to the top of the hill.",
+      "basis_and_alternatives": "Joint participation.",
+      "hebrew": {
+        "native_reference": "17.10",
+        "text": "וַיַּ֣עַשׂ יְהוֹשֻׁ֗עַ כַּאֲשֶׁ֤ר אָֽמַר־לוֹ֙ מֹשֶׁ֔ה לְהִלָּחֵ֖ם בַּעֲמָלֵ֑ק וּמֹשֶׁה֙ אַהֲרֹ֣ן וְח֔וּר עָל֖וּ רֹ֥אשׁ הַגִּבְעָֽה׃",
+        "sha256": "688c52f5cf6074f16f6b7198a0bccb88d61806f38123e0a5995648b9693272c2",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "17.10",
+        "text": "καὶ ἐποίησεν Ἰησοῦς καθάπερ εἶπεν αὐτῷ Μωυσῆς, καὶ ἐξελθὼν παρετάξατο τῷ Ἀμαλήκ· καὶ Μωυσῆς καὶ Ἀαρὼν καὶ Ὣρ ἀνέβησαν ἐπὶ τὴν κορυφὴν τοῦ βουνοῦ.",
+        "sha256": "003bc0de689808aab8b639f6221f30fea17611427de7125999e01eb7ffede3dc",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "5aad2ff6809ef4f95d122c0ca760e03a3c4a5ef360692007e668b6e9f5fa4142",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.17.11",
+      "status": "P",
+      "candidate": "Whenever Moses raised his hand, Israel prevailed; whenever he let his hand rest, Amalek prevailed.",
+      "basis_and_alternatives": "Observed association; Hebrew singular hand, Greek plural; no generic causal rule.",
+      "hebrew": {
+        "native_reference": "17.11",
+        "text": "וְהָיָ֗ה כַּאֲשֶׁ֨ר יָרִ֥ים מֹשֶׁ֛ה יָד֖וֹ וְגָבַ֣ר יִשְׂרָאֵ֑ל וְכַאֲשֶׁ֥ר יָנִ֛יחַ יָד֖וֹ וְגָבַ֥ר עֲמָלֵֽק׃",
+        "sha256": "e49d51c21a81cfd5dbd74a61fce897604387636c6f664290dd8a22d4f92ddac0",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "17.11",
+        "text": "καὶ ἐγίνετο ὅταν ἐπῆρεν Μωυσῆς τὰς χεῖρας, κατίσχυεν Ἰσραήλ· ὅταν δὲ καθῆκεν τὰς χεῖρας, κατίσχυεν Ἀμαλήκ.",
+        "sha256": "9914f9604fb973aec549aa2320681e4defa44fde4bb4aba6f85820a43746e942",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "09ae32b7479821e0373db55a1c2cbd320712096abde17c2f037ecceb8caa89c6",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.17.12",
+      "status": "P",
+      "candidate": "Moses' hands were heavy, so they took a stone and put it under him, and he sat on it. Aaron and Hur supported his hands, one on this side and one on that side, and his hands remained steady until sunset.",
+      "basis_and_alternatives": "Emunah physical steadiness in context; Greek supported; distributed support.",
+      "hebrew": {
+        "native_reference": "17.12",
+        "text": "וִידֵ֤י מֹשֶׁה֙ כְּבֵדִ֔ים וַיִּקְחוּ־אֶ֛בֶן וַיָּשִׂ֥ימוּ תַחְתָּ֖יו וַיֵּ֣שֶׁב עָלֶ֑יהָ וְאַהֲרֹ֨ן וְח֜וּר תָּֽמְכ֣וּ בְיָדָ֗יו מִזֶּ֤ה אֶחָד֙ וּמִזֶּ֣ה אֶחָ֔ד וַיְהִ֥י יָדָ֛יו אֱמוּנָ֖ה עַד־בֹּ֥א הַשָּֽׁמֶשׁ׃",
+        "sha256": "fd1a29d220b0dce548e0a7b5ae063a6f4efc8951e1f46c8f5637ed44a1c4986d",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "17.12",
+        "text": "αἱ δὲ χεῖρες Μωυσῆ βαρεῖαι· καὶ λαβόντες λίθον ὑπέθηκαν ἐπ᾽ αὐτόν, καὶ ἐκάθητο ἐπ᾽ αὐτοῦ· καὶ Ἀαρὼν καὶ Ὣρ ἐστήριζον τὰς χεῖρας αὐτοῦ, ἐντεῦθεν εἷς καὶ ἐντεῦθεν εἷς· καὶ ἐγένοντο αἱ χεῖρες Μωυσῆ ἐστηριγμέναι ἕως δυσμῶν ἡλίου.",
+        "sha256": "12d9bb089f3aeb824c26837d9cd075b8ca6ffc97c4e5ab291e419d051061d664",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "8b423924b58b5a97cf1919154304d310a5debbe85c7ede03b47c962459ea6de4",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.17.13",
+      "status": "P",
+      "candidate": "Joshua weakened Amalek and his people with the edge of the sword.",
+      "basis_and_alternatives": "Chalash weaken; Greek routed; no assertion total annihilation.",
+      "hebrew": {
+        "native_reference": "17.13",
+        "text": "וַיַּחֲלֹ֧שׁ יְהוֹשֻׁ֛עַ אֶת־עֲמָלֵ֥ק וְאֶת־עַמּ֖וֹ לְפִי־חָֽרֶב׃ פ",
+        "sha256": "48a08d3cdf270970da1474396c23647a57d92eceef1c46e5d2119137a8ffb853",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "17.13",
+        "text": "καὶ ἐτρέψατο Ἰησοῦς τὸν Ἀμαλὴκ καὶ πάντα τὸν λαὸν αὐτοῦ ἐν φόνῳ μαχαίρας.",
+        "sha256": "2160f719a70f627080edeef914c988f66fb1fffa09163cb9de9956735eb2427a",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "ab0b796b8a7eea2c4f81ed58488f0573b32e32cad7cef7f7eb0a1cc3902c79b2",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.17.14",
+      "status": "P",
+      "candidate": "YHWH said to Moses, 'Write this as a memorial in the scroll, and place it in the ears of Joshua, for I will surely blot out the memory of Amalek from under the heavens.'",
+      "basis_and_alternatives": "Record and oral transmission; emphatic infinitive absolute.",
+      "hebrew": {
+        "native_reference": "17.14",
+        "text": "וַיֹּ֨אמֶר יְהוָ֜ה אֶל־מֹשֶׁ֗ה כְּתֹ֨ב זֹ֤את זִכָּרוֹן֙ בַּסֵּ֔פֶר וְשִׂ֖ים בְּאָזְנֵ֣י יְהוֹשֻׁ֑עַ כִּֽי־מָחֹ֤ה אֶמְחֶה֙ אֶת־זֵ֣כֶר עֲמָלֵ֔ק מִתַּ֖חַת הַשָּׁמָֽיִם׃",
+        "sha256": "3bfbc98d04f5436cb5de3027ffab3033901b48d719ff64514fc88000a08b40d8",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "17.14",
+        "text": "Εἶπεν δὲ Κύριος πρὸς Μωυσῆν Κατάγραψον τοῦτο εἰς μνημόσυνον εἰς βιβλίον, καὶ δὸς εἰς τὰ ὦτα Ἰησοῖ, ὅτι ἀλοιφῇ ἐξαλείψω τὸ μνημόσυνον Ἀμαλὴκ ἐκ τῆς ὑπὸ τὸν οὐρανόν.",
+        "sha256": "594e4f0a0465ecabae03178b9fbecb2f659e71e77376dcac4403e44b22fa5c3b",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "24ae505b47b3f5676b69780808c36b2ebae803efa0633d113ec39fd70b56ccb7",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.17.15",
+      "status": "O",
+      "candidate": "Moses built an altar and called its name YHWH-nissi, 'YHWH is my banner.'",
+      "basis_and_alternatives": "Nes banner/standard; Swete Lord my refuge.",
+      "hebrew": {
+        "native_reference": "17.15",
+        "text": "וַיִּ֥בֶן מֹשֶׁ֖ה מִזְבֵּ֑חַ וַיִּקְרָ֥א שְׁמ֖וֹ יְהוָ֥ה ׀ נִסִּֽי׃",
+        "sha256": "8cff1efda4412867f21315ca8d994611651b747239dc52fa60ed6eb688d8c5e9",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "17.15",
+        "text": "καὶ ᾠκοδόμησεν Μωσῆς θυσιαστήριον Κυρίῳ, καὶ ἐπωνόμασεν τὸ ὄνομα αὐτοῦ Κύριος καταφυγή μου·",
+        "sha256": "74231c7ac6ac94e7a6106eb236eb8c98a14464db9297145cc449669e10327b22",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "41ca88ef1ef4a7709d2dc14385ad109b7016b09c93a699a0ae098064e21529ad",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.17.16",
+      "status": "O",
+      "candidate": "He said, 'For a hand is upon the throne of Yah; YHWH has war with Amalek from generation to generation.'",
+      "basis_and_alternatives": "Rare kes, possible oath or banner reading; subject of hand unresolved; Greek with a hidden hand; do not resolve.",
+      "hebrew": {
+        "native_reference": "17.16",
+        "text": "וַיֹּ֗אמֶר כִּֽי־יָד֙ עַל־כֵּ֣ס יָ֔הּ מִלְחָמָ֥ה לַיהוָ֖ה בַּֽעֲמָלֵ֑ק מִדֹּ֖ר דֹּֽר׃ פ",
+        "sha256": "f1c069d5c5c454c10d44a30151e3065d87258c0fa8dfde5ab3668e319b734064",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "17.16",
+        "text": "ὅτι ἐν χειρὶ κρυφαίᾳ πολεμεῖ Κύριος ἐπὶ Ἀμαλὴκ ἀπὸ γενεῶν εἰς γενεάς.",
+        "sha256": "ea862cc126a8d0b749d4980e43e5a5dba9e406a74024d90c6eb34020d9aa8861",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "0a511a2cb9c1024ec8327e37cc49fe6e08bec4bcbe4ef3204e6e2dc51e95acd1",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.18.1",
+      "status": "P",
+      "candidate": "Jethro, priest of Midian, Moses' father-in-law, heard all that God had done for Moses and for Israel his people, how YHWH had brought Israel out of Egypt.",
+      "basis_and_alternatives": "Hebrew both Moses and Israel; Greek Lord Israel his people.",
+      "hebrew": {
+        "native_reference": "18.1",
+        "text": "וַיִּשְׁמַ֞ע יִתְר֨וֹ כֹהֵ֤ן מִדְיָן֙ חֹתֵ֣ן מֹשֶׁ֔ה אֵת֩ כָּל־אֲשֶׁ֨ר עָשָׂ֤ה אֱלֹהִים֙ לְמֹשֶׁ֔ה וּלְיִשְׂרָאֵ֖ל עַמּ֑וֹ כִּֽי־הוֹצִ֧יא יְהוָ֛ה אֶת־יִשְׂרָאֵ֖ל מִמִּצְרָֽיִם׃",
+        "sha256": "a680c9e3c7fbf68a61def53a08bf299d3ad55fcde0db0a9376174d543d65e0da",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "18.1",
+        "text": "Ἤκουσεν δὲ Ἰοθὸρ ὁ ἱερεὺς Μαδιὰμ ὁ γαμβρὸς Μωυσῆ πάντα ὅσα ἐποίησεν Κύριος Ἰσραὴλ τῷ ἑαυτοῦ λαῷ· ἐξήγαγεν γὰρ Κύριος τὸν Ἰσραὴλ ἐξ Αἰγύπτου.",
+        "sha256": "ba39d17dea0ae1377a9e2e83e9e5aff971755862adfa64bd5b922796ff3fa8a0",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "3af4acfea68012b32486b8c68e409dfa0b7d01712fa74bcc4e0b1b633bc70d1e",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.18.2",
+      "status": "O",
+      "candidate": "Jethro, Moses' father-in-law, took Zipporah, Moses' wife, after her sending away,",
+      "basis_and_alternatives": "Shilluchim may mean sending away or dismissal; no conclusion about divorce or timing.",
+      "hebrew": {
+        "native_reference": "18.2",
+        "text": "וַיִּקַּ֗ח יִתְרוֹ֙ חֹתֵ֣ן מֹשֶׁ֔ה אֶת־צִפֹּרָ֖ה אֵ֣שֶׁת מֹשֶׁ֑ה אַחַ֖ר שִׁלּוּחֶֽיהָ׃",
+        "sha256": "7381e15f63512200af1b6829dab4d3009ee3cf81f64911dcc1eb42a511a81eb1",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "18.2",
+        "text": "ἔλαβεν δὲ Ἰοθὸρ ὁ γαμβρὸς Μωυσῆ Σεπφώραν τὴν γυναῖκα Μωυσῆ, μετὰ τὴν ἄφεσιν αὐτῆς,",
+        "sha256": "7288d262dae4beee771ee362428965fd205a3fa8789bc1ad446cca2da2df6cce",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "9d6fb628331162c74609ef1ed73524b69593a4f8a19e6d07bb8946372c46b6c6",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.18.3",
+      "status": "P",
+      "candidate": "and her two sons. The name of the one was Gershom, for he said, 'I was a sojourner in a foreign land.'",
+      "basis_and_alternatives": "Ger naming association.",
+      "hebrew": {
+        "native_reference": "18.3",
+        "text": "וְאֵ֖ת שְׁנֵ֣י בָנֶ֑יהָ אֲשֶׁ֨ר שֵׁ֤ם הָֽאֶחָד֙ גֵּֽרְשֹׁ֔ם כִּ֣י אָמַ֔ר גֵּ֣ר הָיִ֔יתִי בְּאֶ֖רֶץ נָכְרִיָּֽה׃",
+        "sha256": "89826958c220dfb010cb7fcd629a93c6be554859cc212aa4a4979299640bc239",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "18.3",
+        "text": "καὶ τοὺς δύο υἱοὺς αὐτῆς· ὄνομα τῷ ἑνὶ αὐτῶν Γηρσάμ, λέγων Πάροικος ἤμην ἐν γῇ ἀλλοτρίᾳ·",
+        "sha256": "e7e728fe274e7c17f244e32565342b6d4f93f70f8bbc6c61871ad1e99948c730",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "bf868c1709463913c72f927ff1e72ef2173456020c6ff6298c53a15e391ee7f3",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.18.4",
+      "status": "P",
+      "candidate": "The name of the other was Eliezer, for 'the God of my father was my help and delivered me from Pharaoh's sword.'",
+      "basis_and_alternatives": "Eliezer name association; Greek hand rather than sword.",
+      "hebrew": {
+        "native_reference": "18.4",
+        "text": "וְשֵׁ֥ם הָאֶחָ֖ד אֱלִיעֶ֑זֶר כִּֽי־אֱלֹהֵ֤י אָבִי֙ בְּעֶזְרִ֔י וַיַּצִּלֵ֖נִי מֵחֶ֥רֶב פַּרְעֹֽה׃",
+        "sha256": "5025711818f240e12b98cdd7ba42b377cc206f711c127148a3f52e740b36c106",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "18.4",
+        "text": "καὶ τὸ ὄνομα τοῦ δευτέρου Ἐλιέζερ, λέγων Ὁ γὰρ θεὸς τοῦ πατρός μου βοηθός μου, καὶ ἐξείλατό με ἐκ χειρὸς Φαραώ.",
+        "sha256": "475f93de8dc91776fd96d8b2054db52e1453b92b1c9ea379e8e596e8a1d8b4d5",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "7cc549d7856ba7fb67d41bc8a9ea55292e9558b72e7a48d0e428ecbc82b4ebbf",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.18.5",
+      "status": "P",
+      "candidate": "Jethro, Moses' father-in-law, came with his sons and his wife to Moses, to the wilderness where he was camped, at the mountain of God.",
+      "basis_and_alternatives": "Possessives understood as Moses' family from 18:2–6.",
+      "hebrew": {
+        "native_reference": "18.5",
+        "text": "וַיָּבֹ֞א יִתְר֨וֹ חֹתֵ֥ן מֹשֶׁ֛ה וּבָנָ֥יו וְאִשְׁתּ֖וֹ אֶל־מֹשֶׁ֑ה אֶל־הַמִּדְבָּ֗ר אֲשֶׁר־ה֛וּא חֹנֶ֥ה שָׁ֖ם הַ֥ר הָאֱלֹהִֽים׃",
+        "sha256": "abeff16f26f9d0802a267d036bc4bb6653207085f280a62076eac6b04092b112",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "18.5",
+        "text": "καὶ ἐξῆλθεν Ἰοθὸρ ὁ γαμβρὸς Μωυσῆ καὶ οἱ υἱοὶ καὶ ἡ γυνὴ πρὸς Μωυσῆν εἰς τὴν ἔρημον, οὗ παρενέβαλεν ἐπ᾽ ὄρους τοῦ θεοῦ.",
+        "sha256": "308ca9a9dbfd5fea0d340867be9fb76b0771d245365a615dfebd44d6fe9c5c45",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "7bfd4c9fe96f492ca8046d79b47a4a31ac54d34a8339a0e72363398525c8a9bf",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.18.6",
+      "status": "O",
+      "candidate": "He said to Moses, 'I, your father-in-law Jethro, am coming to you, with your wife and her two sons with her.'",
+      "basis_and_alternatives": "Hebrew first person direct message; Swete reported third person.",
+      "hebrew": {
+        "native_reference": "18.6",
+        "text": "וַיֹּ֨אמֶר֙ אֶל־מֹשֶׁ֔ה אֲנִ֛י חֹתֶנְךָ֥ יִתְר֖וֹ בָּ֣א אֵלֶ֑יךָ וְאִ֨שְׁתְּךָ֔ וּשְׁנֵ֥י בָנֶ֖יהָ עִמָּֽהּ׃",
+        "sha256": "3853171c2497c3284aa621e0f51b2551d258b10ef94d9a26cf8dd4f45f250861",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "18.6",
+        "text": "ἀνηγγέλη δὲ Μωυσεῖ λέγοντες Ἰδοὺ ὁ γαμβρός σου Ἰοθὸρ παραγίνεται πρὸς σέ, καὶ ἡ γυνὴ καὶ οἱ δύο υἱοί σου μετ᾽ αὐτοῦ.",
+        "sha256": "08672a779065aacc45b376d68de2c295e975f3f65caa8193fcb12daf0571108e",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "f106774b21ea9d4a7e7dde4750253bc16207651c649f1c61af63054a432e88b3",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.18.7",
+      "status": "P",
+      "candidate": "Moses went out to meet his father-in-law, bowed down and kissed him. Each asked the other about his welfare, and they entered the tent.",
+      "basis_and_alternatives": "Shalom welfare; human greeting context of bowing.",
+      "hebrew": {
+        "native_reference": "18.7",
+        "text": "וַיֵּצֵ֨א מֹשֶׁ֜ה לִקְרַ֣את חֹֽתְנ֗וֹ וַיִּשְׁתַּ֨חוּ֙ וַיִּשַּׁק־ל֔וֹ וַיִּשְׁאֲל֥וּ אִישׁ־לְרֵעֵ֖הוּ לְשָׁל֑וֹם וַיָּבֹ֖אוּ הָאֹֽהֱלָה׃",
+        "sha256": "d54b88842e7839f87338d5cd46579fd68824e137b967b83d5f8e04ca2faedf6d",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "18.7",
+        "text": "ἐξῆλθεν δὲ Μωυσῆς εἰς συνάντησιν τῷ γαμβρῷ, καὶ προσεκύνησεν αὐτῷ καὶ ἐφίλησεν αὐτόν, καὶ ἠσπάσαντο ἀλλήλους· καὶ εἰσήγαγεν αὐτὸν εἰς τὴν σκηνήν.",
+        "sha256": "39340a6017f97db42675ee47127a5a9e77e1b64a081504abc859553c7070f5e2",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "b1b96a34c6239bdfe785a52d3624f65422e1e05ff284bdd73241cd0a5a4abb09",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.18.8",
+      "status": "P",
+      "candidate": "Moses recounted to his father-in-law all that YHWH had done to Pharaoh and Egypt on account of Israel, all the hardship that had met them on the way, and how YHWH delivered them.",
+      "basis_and_alternatives": "Testimony through narrated acts; Greek expands deliverance from Pharaoh and Egypt.",
+      "hebrew": {
+        "native_reference": "18.8",
+        "text": "וַיְסַפֵּ֤ר מֹשֶׁה֙ לְחֹ֣תְנ֔וֹ אֵת֩ כָּל־אֲשֶׁ֨ר עָשָׂ֤ה יְהוָה֙ לְפַרְעֹ֣ה וּלְמִצְרַ֔יִם עַ֖ל אוֹדֹ֣ת יִשְׂרָאֵ֑ל אֵ֤ת כָּל־הַתְּלָאָה֙ אֲשֶׁ֣ר מְצָאָ֣תַם בַּדֶּ֔רֶךְ וַיַּצִּלֵ֖ם יְהוָֽה׃",
+        "sha256": "8c97b28f5a1607b8ac9e5ed72a3a7daf6c9a2d00fa8cab0b5314b537976cf0ad",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "18.8",
+        "text": "καὶ διηγήσατο Μωσῆς τῷ γαμβρῷ πάντα ὅσα ἐποίησεν Κύριος τῷ Φαραὼ καὶ πᾶσι τοῖς Αἰγυπτίοις ἕνεκεν τοῦ Ἰσραήλ, καὶ πάντα τὸν μόχθον τὸν γενόμενον αὐτοῖς ἐν τῇ ὁδῷ, καὶ ὅτι ἐξείλατο αὐτοὺς Κύριος ἐκ χειρὸς Φαραὼ καὶ ἐκ χειρὸς τῶν Αἰγυπτίων.",
+        "sha256": "c09d1ef770e1b190edc2d84ec57101dcabee38869b2bf135a732a85aae81663d",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "7d531b539ebccd5971135ae515abd132d6d97659d9b4a82e344d58b9d8285363",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.18.9",
+      "status": "O",
+      "candidate": "Jethro rejoiced over all the good YHWH had done for Israel, whom he had delivered from the hand of Egypt.",
+      "basis_and_alternatives": "Rare wayyichad, rejoiced; Greek astonished; retain affect variation.",
+      "hebrew": {
+        "native_reference": "18.9",
+        "text": "וַיִּ֣חַדְּ יִתְר֔וֹ עַ֚ל כָּל־הַטּוֹבָ֔ה אֲשֶׁר־עָשָׂ֥ה יְהוָ֖ה לְיִשְׂרָאֵ֑ל אֲשֶׁ֥ר הִצִּיל֖וֹ מִיַּ֥ד מִצְרָֽיִם׃",
+        "sha256": "419b7aaac35610e438ecc0b4f11436ff0b0933c0dfe1454600fb4545dfab2747",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "18.9",
+        "text": "ἐξέστη δὲ Ἰοθὸρ ἐπὶ πᾶσι τοῖς ἀγαθοῖς οἷς ἐποίησεν αὐτοῖς Κύριος, ὅτι ἐξείλατο αὐτοὺς ἐκ χειρὸς Αἰγυπτίων καὶ ἐκ χειρὸς Φαραώ.",
+        "sha256": "ac4eab052bcaf53b917280a27d4ac0f495aa094ca4f8c045a112eadfc8263a17",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "f83e42840cba860c77d5650965f2d8e86d48b557a97bf7d90828654b1363eec6",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.18.10",
+      "status": "P",
+      "candidate": "Jethro said, 'Blessed be YHWH, who delivered you from the hand of Egypt and from the hand of Pharaoh, who delivered the people from under the hand of Egypt.",
+      "basis_and_alternatives": "Hebrew repeated deliverance clause; Swete shorter.",
+      "hebrew": {
+        "native_reference": "18.10",
+        "text": "וַיֹּאמֶר֮ יִתְרוֹ֒ בָּר֣וּךְ יְהוָ֔ה אֲשֶׁ֨ר הִצִּ֥יל אֶתְכֶ֛ם מִיַּ֥ד מִצְרַ֖יִם וּמִיַּ֣ד פַּרְעֹ֑ה אֲשֶׁ֤ר הִצִּיל֙ אֶת־הָעָ֔ם מִתַּ֖חַת יַד־מִצְרָֽיִם׃",
+        "sha256": "895551be60e87324fef2cea54635faf8db72b1dd4ba82c78327c7a115c3803cb",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "18.10",
+        "text": "καὶ εἶπεν Ἰοθόρ Εὐλογητὸς Κύριος, ὅτι ἐξείλατο αὐτοὺς ἐκ χειρὸς Αἰγυπτίων καὶ ἐκ χειρὸς Φαραώ·",
+        "sha256": "122411b56b7f1fc953259b58616a6a66b36a6b2fccbc1e702e9d1435a72ef79e",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "48421518b5a0dd0c9e46465e8f970c82bf748180603cc434248d988f2af1fcb0",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.18.11",
+      "status": "O",
+      "candidate": "Now I know that YHWH is greater than all the gods, for in the very matter in which they acted arrogantly against them.'",
+      "basis_and_alternatives": "Elliptical last clause; Greek because they attacked them; comparative confession does not determine ontology of other gods.",
+      "hebrew": {
+        "native_reference": "18.11",
+        "text": "עַתָּ֣ה יָדַ֔עְתִּי כִּֽי־גָד֥וֹל יְהוָ֖ה מִכָּל־הָאֱלֹהִ֑ים כִּ֣י בַדָּבָ֔ר אֲשֶׁ֥ר זָד֖וּ עֲלֵיהֶֽם׃",
+        "sha256": "d8ff776167cd579fc2cbf99430d12d274c6ac5d80a82b47523686355efe1bb06",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "18.11",
+        "text": "νῦν ἔγνων ὅτι μέγας Κύριος παρὰ πάντας τοὺς θεούς, ἕνεκεν τούτου ὅτι ἐπέθεντο αὐτοῖς.",
+        "sha256": "9e3cb90e9479fbd5198cef499d531dbb2576d04b5020536af9a9f6afe88c3aeb",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "bc61af79fdb85c312694446f59261be0f74ebabce4950eae76282ed681564a26",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.18.12",
+      "status": "P",
+      "candidate": "Jethro, Moses' father-in-law, took a burnt offering and sacrifices for God. Aaron and all the elders of Israel came to eat bread with Moses' father-in-law before God.",
+      "basis_and_alternatives": "Jethro priest of Midian; sacrifice and meal before God narrated; no priestly institutional inference.",
+      "hebrew": {
+        "native_reference": "18.12",
+        "text": "וַיִּקַּ֞ח יִתְר֨וֹ חֹתֵ֥ן מֹשֶׁ֛ה עֹלָ֥ה וּזְבָחִ֖ים לֵֽאלֹהִ֑ים וַיָּבֹ֨א אַהֲרֹ֜ן וְכֹ֣ל ׀ זִקְנֵ֣י יִשְׂרָאֵ֗ל לֶאֱכָל־לֶ֛חֶם עִם־חֹתֵ֥ן מֹשֶׁ֖ה לִפְנֵ֥י הָאֱלֹהִֽים׃",
+        "sha256": "e5721f77b2baaac725e51a977b479c77e9f4d9ac267bec5605fbc1a7a3b6032b",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "18.12",
+        "text": "καὶ ἔλαβεν Ἰοθὸρ ὁ γαμβρὸς Μωυσῆ ὁλοκαυτώματα καὶ θυσίας τῷ θεῷ· παρεγένετο δὲ Ἀαρὼν καὶ πάντες οἱ πρεσβύτεροι Ἰσραὴλ συνφαγεῖν ἄρτον μετὰ τοῦ γαμβροῦ Μωυσῆ ἐναντίον τοῦ θεοῦ.",
+        "sha256": "c4db69407c5570b1be35c724ecaeed4e204ef5d6d5160717fe34bd1dbf866a67",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "fd5e0d3711a4282904dafadfca77741db4c71770d0d603ec259e48d7e00ef992",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.18.13",
+      "status": "P",
+      "candidate": "On the next day Moses sat to judge the people, and the people stood before Moses from morning until evening.",
+      "basis_and_alternatives": "Reported workload.",
+      "hebrew": {
+        "native_reference": "18.13",
+        "text": "וַיְהִי֙ מִֽמָּחֳרָ֔ת וַיֵּ֥שֶׁב מֹשֶׁ֖ה לִשְׁפֹּ֣ט אֶת־הָעָ֑ם וַיַּעֲמֹ֤ד הָעָם֙ עַל־מֹשֶׁ֔ה מִן־הַבֹּ֖קֶר עַד־הָעָֽרֶב׃",
+        "sha256": "b5f6ede7c87909b552ef7478af7de7881ea8c35cd30f90ee449e7e1ff77bdbfa",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "18.13",
+        "text": "Καὶ ἐγένετο μετὰ τὴν ἐπαύριον· συνεκάθισεν Μωυσῆς κρίνειν τὸν λαόν· παριστήκει δὲ πᾶς ὁ λαὸς Μωυσεῖ ἀπὸ πρωίθεν ἕως δείλης.",
+        "sha256": "e19359cb040240aecd130807a641df81b778fa6adf962bba41bebc142446aebb",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "d25d259765a4279cd3bf3ab0430b953501a5ab8b7b204ad98e5f2af74119c47d",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.18.14",
+      "status": "P",
+      "candidate": "Moses' father-in-law saw all that he was doing for the people and said, 'What is this thing you are doing for the people? Why do you sit alone, with all the people standing before you from morning until evening?'",
+      "basis_and_alternatives": "Observation followed by question.",
+      "hebrew": {
+        "native_reference": "18.14",
+        "text": "וַיַּרְא֙ חֹתֵ֣ן מֹשֶׁ֔ה אֵ֛ת כָּל־אֲשֶׁר־ה֥וּא עֹשֶׂ֖ה לָעָ֑ם וַיֹּ֗אמֶר מָֽה־הַדָּבָ֤ר הַזֶּה֙ אֲשֶׁ֨ר אַתָּ֤ה עֹשֶׂה֙ לָעָ֔ם מַדּ֗וּעַ אַתָּ֤ה יוֹשֵׁב֙ לְבַדֶּ֔ךָ וְכָל־הָעָ֛ם נִצָּ֥ב עָלֶ֖יךָ מִן־בֹּ֥קֶר עַד־עָֽרֶב׃",
+        "sha256": "f3ceb2209e6c0c7d53ae250832b6f32ebffbb2570b8af65652827835accddcb2",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "18.14",
+        "text": "καὶ ἰδὼν Ἰοθὸρ πάντα ὅσα ποιεῖ τῷ λαῷ λέγει Τί τοῦτο ὃ σὺ ποιεῖς τῷ λαῷ; διὰ τί σὺ κάθησαι μόνος, πᾶς δὲ ὁ λαὸς παρέστηκέν σοι ἀπὸ πρωίθεν ἕως δείλης;",
+        "sha256": "c3b1c67de337b95b2d5cda87492767321961bafd1bb1bdd5bd8ac519e3ba8d2d",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "a9fa261c11248f82634a17b17c6742579296528b247816090b0b6f35fb592764",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.18.15",
+      "status": "P",
+      "candidate": "Moses said to his father-in-law, 'Because the people come to me to inquire of God.",
+      "basis_and_alternatives": "Darash inquire; Swete explicitly seek judgment from God.",
+      "hebrew": {
+        "native_reference": "18.15",
+        "text": "וַיֹּ֥אמֶר מֹשֶׁ֖ה לְחֹתְנ֑וֹ כִּֽי־יָבֹ֥א אֵלַ֛י הָעָ֖ם לִדְרֹ֥שׁ אֱלֹהִֽים׃",
+        "sha256": "0ffca60f82e013a227fcc38e93b089a89ad3015fcc06e752ac2163b0cc0fe3e4",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "18.15",
+        "text": "καὶ λέγει Μωυσῆς τῷ γαμβρῷ Ὅτι παραγίνεται πρὸς μὲ ὁ λαὸς ἐκζητῆσαι κρίσιν παρὰ τοῦ θεοῦ·",
+        "sha256": "190107757c6c1ee247bbb96b06414f4d23ca9bd0112786fdce40c139f75ea6ed",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "318edbda4fa2f23f45745a1b75aee730bceb33e257d781b844a46dad4501a5db",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.18.16",
+      "status": "P",
+      "candidate": "When they have a matter, it comes to me, and I judge between a man and his neighbor, and make known God's statutes and his instructions.'",
+      "basis_and_alternatives": "Judgment and instruction explicit distinct responsibilities.",
+      "hebrew": {
+        "native_reference": "18.16",
+        "text": "כִּֽי־יִהְיֶ֨ה לָהֶ֤ם דָּבָר֙ בָּ֣א אֵלַ֔י וְשָׁ֣פַטְתִּ֔י בֵּ֥ין אִ֖ישׁ וּבֵ֣ין רֵעֵ֑הוּ וְהוֹדַעְתִּ֛י אֶת־חֻקֵּ֥י הָאֱלֹהִ֖ים וְאֶת־תּוֹרֹתָֽיו׃",
+        "sha256": "044f9f38d2fdb9e01a18349b0ebabf4879fe58fa51baadeae19b92b0666285a0",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "18.16",
+        "text": "ὅταν γὰρ γένηται αὐτοῖς ἀντιλογία καὶ ἔλθωσι πρὸς μέ, διακρίνω ἕκαστον, καὶ συμβιβάζω αὐτοὺς τὰ προστάγματα τοῦ θεοῦ καὶ τὸν νόμον αὐτοῦ.",
+        "sha256": "5b46b268e5e91174cb14796918c566b35e6d572ef51bd934b2e86ac88184c10c",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "859458f52b47916bc7b07cca887d541a49be75f67e570d4ed6cb74d000e77936",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.18.17",
+      "status": "P",
+      "candidate": "Moses' father-in-law said to him, 'The thing you are doing is not good.",
+      "basis_and_alternatives": "Human evaluation reported as Jethro's.",
+      "hebrew": {
+        "native_reference": "18.17",
+        "text": "וַיֹּ֛אמֶר חֹתֵ֥ן מֹשֶׁ֖ה אֵלָ֑יו לֹא־טוֹב֙ הַדָּבָ֔ר אֲשֶׁ֥ר אַתָּ֖ה עֹשֶֽׂה׃",
+        "sha256": "f50bae06daa3966b82c2db40aec88e92d82e4b63cbd325aac4919d769e0416ce",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "18.17",
+        "text": "εἶπεν δὲ ὁ γαμβρὸς Μωυσῆ πρὸς αὐτόν Οὐκ ὀρθῶς σὺ ποιεῖς τὸ ῥῆμα τοῦτο·",
+        "sha256": "e6708428b22368a80f968574961494b6bd89802db98ed0555363f02beb6bff3f",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "19126e096ae9946bcea4051c47b98ed5eca7a62d3d9c555cd8e984c7b7e35edc",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.18.18",
+      "status": "P",
+      "candidate": "You will surely wear yourself out, both you and this people who are with you, for the matter is too heavy for you; you cannot do it alone.",
+      "basis_and_alternatives": "Emphatic verbal construction; both leader and people affected.",
+      "hebrew": {
+        "native_reference": "18.18",
+        "text": "נָבֹ֣ל תִּבֹּ֔ל גַּם־אַתָּ֕ה גַּם־הָעָ֥ם הַזֶּ֖ה אֲשֶׁ֣ר עִמָּ֑ךְ כִּֽי־כָבֵ֤ד מִמְּךָ֙ הַדָּבָ֔ר לֹא־תוּכַ֥ל עֲשֹׂ֖הוּ לְבַדֶּֽךָ׃",
+        "sha256": "f976a31011f21880d0fc405c96142ce9a5a2abb0a64fa04d538b137c173cab1e",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "18.18",
+        "text": "φθορᾷ καταφθαρήσῃ ἀνυπομονήτῳ καὶ σὺ καὶ πᾶς ὁ λαὸς ὅς ἐστιν μετὰ σοῦ· βαρύ σοι τὸ ῥῆμα τοῦτο, οὐ δυνήσῃ ποιεῖν μόνος.",
+        "sha256": "3e176510dc874b97adac4d7bc0409b55aee3cdd52cfbdd8c7cfaa646adcdab67",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "687f871fd7ebdbfc28c950e1e5f0763d32db591680f7e55719ce5b99ef061213",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.18.19",
+      "status": "P",
+      "candidate": "Now listen to my voice; I will advise you, and may God be with you. You be for the people before God, and you shall bring the matters to God.",
+      "basis_and_alternatives": "Counsel; optative divine presence; mediation retained.",
+      "hebrew": {
+        "native_reference": "18.19",
+        "text": "עַתָּ֞ה שְׁמַ֤ע בְּקֹלִי֙ אִיעָ֣צְךָ֔ וִיהִ֥י אֱלֹהִ֖ים עִמָּ֑ךְ הֱיֵ֧ה אַתָּ֣ה לָעָ֗ם מ֚וּל הָֽאֱלֹהִ֔ים וְהֵבֵאתָ֥ אַתָּ֛ה אֶת־הַדְּבָרִ֖ים אֶל־הָאֱלֹהִֽים׃",
+        "sha256": "cfc418e491eea3b72caffe98bd6509345ff01af023f3491d38106d9c0c2e2f76",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "18.19",
+        "text": "νῦν οὖν ἄκουσόν μου, καὶ συμβουλεύσω σοι, καὶ ἔσται ὁ θεὸς μετὰ σοῦ. γίνου σὺ τῷ λαῷ τὰ πρὸς τὸν θεόν, καὶ ἀνοίσεις τοὺς λόγους αὐτῶν πρὸς τὸν θεόν·",
+        "sha256": "159729a24282684214cf04c05f56080b80f69cd123960720f160fb62889d8a25",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "bfb2d1d94556d33871355317e717ad5315e5bdf09ac82bc58f2a5abf99404742",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.18.20",
+      "status": "P",
+      "candidate": "You shall instruct them in the statutes and the instructions, and make known to them the way they should walk and the work they should do.",
+      "basis_and_alternatives": "Hizhir warn/instruct; governance includes teaching required conduct.",
+      "hebrew": {
+        "native_reference": "18.20",
+        "text": "וְהִזְהַרְתָּ֣ה אֶתְהֶ֔ם אֶת־הַחֻקִּ֖ים וְאֶת־הַתּוֹרֹ֑ת וְהוֹדַעְתָּ֣ לָהֶ֗ם אֶת־הַדֶּ֨רֶךְ֙ יֵ֣לְכוּ בָ֔הּ וְאֶת־הַֽמַּעֲשֶׂ֖ה אֲשֶׁ֥ר יַעֲשֽׂוּן׃",
+        "sha256": "be45e26bbc83cac6beb5072a5962e3b7c3fa8665c763daf2da22cd58e5a8b4c3",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "18.20",
+        "text": "καὶ διαμαρτυρῇ αὐτοῖς τὰ προστάγματα τοῦ θεοῦ καὶ τὸν νόμον αὐτοῦ, καὶ σημανεῖς αὐτοῖς τὰς ὁδοὺς ἐν αἷς πορεύσονται ἐν αὐταῖς, καὶ τὰ ἔργα ἃ ποιήσουσιν.",
+        "sha256": "577c2ade31c0ff4f60e59e8d40235c07cf520a006d7c26f6a04e7142e8aa497b",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "a7830cc9fc4b1a1ed536ddba1035ebda41815e8ae49965ea043827e8c4001e98",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.18.21",
+      "status": "O",
+      "candidate": "You shall look out from all the people capable men, those who fear God, men of truth, those who hate illicit gain, and set over them rulers of thousands, rulers of hundreds, rulers of fifties and rulers of tens.",
+      "basis_and_alternatives": "Chayil capacity; emet truth/reliability; betsa gain/profit often illicit; Swete righteous and hating arrogance, distinct qualifications.",
+      "hebrew": {
+        "native_reference": "18.21",
+        "text": "וְאַתָּ֣ה תֶחֱזֶ֣ה מִכָּל־הָ֠עָם אַנְשֵׁי־חַ֜יִל יִרְאֵ֧י אֱלֹהִ֛ים אַנְשֵׁ֥י אֱמֶ֖ת שֹׂ֣נְאֵי בָ֑צַע וְשַׂמְתָּ֣ עֲלֵהֶ֗ם שָׂרֵ֤י אֲלָפִים֙ שָׂרֵ֣י מֵא֔וֹת שָׂרֵ֥י חֲמִשִּׁ֖ים וְשָׂרֵ֥י עֲשָׂרֹֽת׃",
+        "sha256": "d17b558ff5d48d3a339b7e55005b4c4f0ad64eae2ec2ab1689214176cd315e1d",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "18.21",
+        "text": "καὶ σὺ σεαυτῷ σκέψαι ἀπὸ παντὸς τοῦ λαοῦ ἄνδρας δυνατούς, θεοσεβεῖς, ἄνδρας δικαίους, μισοῦντας ὑπερηφανίαν, καὶ καταστήσεις ἐπ᾽ αὐτῶν χιλιάρχους καὶ ἑκατοντάρχους καὶ πεντηκοντάρχους καὶ δεκαδάρχους,",
+        "sha256": "6b7290d0afaac434ee9f08425c087ce545e046a118a388acc22c875e7b6bf885",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "8e76b5a7307535c8e14082fd812c95e51e02947c7d7999e74683d15e898b6ecf",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.18.22",
+      "status": "P",
+      "candidate": "Let them judge the people at all times. Every great matter they shall bring to you, and every small matter they shall judge themselves. Make it lighter for yourself, and let them bear it with you.",
+      "basis_and_alternatives": "Gadol great, qaton small; shared burden; no imposed numeric case threshold.",
+      "hebrew": {
+        "native_reference": "18.22",
+        "text": "וְשָׁפְט֣וּ אֶת־הָעָם֮ בְּכָל־עֵת֒ וְהָיָ֞ה כָּל־הַדָּבָ֤ר הַגָּדֹל֙ יָבִ֣יאוּ אֵלֶ֔יךָ וְכָל־הַדָּבָ֥ר הַקָּטֹ֖ן יִשְׁפְּטוּ־הֵ֑ם וְהָקֵל֙ מֵֽעָלֶ֔יךָ וְנָשְׂא֖וּ אִתָּֽךְ׃",
+        "sha256": "de9934c5a04c1e4170c8ba6e00be5269c719367ef358c12f54daf2f0c30015f5",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "18.22",
+        "text": "καὶ κρινοῦσιν τὸν λαὸν πᾶσαν ὥραν· τὸ δὲ ῥῆμα τὸ ὑπέρογκον ἀνοίσουσιν ἐπὶ σέ, τὰ δὲ βραχέα τῶν κριμάτων κρινοῦσιν αὐτοί, καὶ κουφιοῦσιν ἀπὸ σοῦ καὶ συναντιλήμψονταί σοι.",
+        "sha256": "8d68a2aa2d64c3209a408405571e7735effd406a81932649f3abf24e392f75e1",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "94ae12f3e41d5d7c86de2067a8dfb6423521c8f545424a2fb24a54df6851aa01",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.18.23",
+      "status": "O",
+      "candidate": "If you do this thing, and God commands you, then you will be able to stand, and all this people will also come to their place in peace.'",
+      "basis_and_alternatives": "Hebrew divine command condition; Swete God will strengthen you; conditional counsel not recorded independent divine command.",
+      "hebrew": {
+        "native_reference": "18.23",
+        "text": "אִ֣ם אֶת־הַדָּבָ֤ר הַזֶּה֙ תַּעֲשֶׂ֔ה וְצִוְּךָ֣ אֱלֹהִ֔ים וְיָֽכָלְתָּ֖ עֲמֹ֑ד וְגַם֙ כָּל־הָעָ֣ם הַזֶּ֔ה עַל־מְקֹמ֖וֹ יָבֹ֥א בְשָׁלֽוֹם׃",
+        "sha256": "f57196dd372f606fa393a25f374b24c1f2a683d5d0f32cb2dffa6543d3a309c5",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "18.23",
+        "text": "ἐὰν τὸ ῥῆμα τοῦτο ποιήσῃς, κατισχύσει σε ὁ θεὸς καὶ δυνήσῃ παραστῆναι, καὶ πᾶς ὁ λαὸς οὗτος εἰς τὸν ἑαυτοῦ τόπον μετ᾽ εἰρήνης ἥξει.",
+        "sha256": "612699f64b5c11418ae91c864f271dff38b2151a630d4b205532a3efad69f10e",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "8c66ec4eaee48970eb494fce52f673fa8df076396e99111e29c9d076bd658bb7",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.18.24",
+      "status": "P",
+      "candidate": "Moses listened to the voice of his father-in-law and did all that he said.",
+      "basis_and_alternatives": "Narrated adoption; no separate oracle stated.",
+      "hebrew": {
+        "native_reference": "18.24",
+        "text": "וַיִּשְׁמַ֥ע מֹשֶׁ֖ה לְק֣וֹל חֹתְנ֑וֹ וַיַּ֕עַשׂ כֹּ֖ל אֲשֶׁ֥ר אָמָֽר׃",
+        "sha256": "e61bd4e8ce6ec3e2c8e240abf81d4d99840a1ede8cb768fdf2ace61daf714c97",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "18.24",
+        "text": "ἤκουσεν δὲ Μωυσῆς τῆς φωνῆς τοῦ γαμβροῦ, καὶ ἐποίησεν ὅσα αὐτῷ εἶπεν.",
+        "sha256": "223b569ac6f635f3d9c79e51b9051066e59650becda978377c17dbbb47892af2",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "336bd28208fe24bb00b9f2d99de7d2b5a4f7c2f102462b0847a2bbe539f41750",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.18.25",
+      "status": "P",
+      "candidate": "Moses chose capable men from all Israel and made them heads over the people, rulers of thousands, rulers of hundreds, rulers of fifties and rulers of tens.",
+      "basis_and_alternatives": "Narrative repeats capable; do not infer explicit audit of all traits.",
+      "hebrew": {
+        "native_reference": "18.25",
+        "text": "וַיִּבְחַ֨ר מֹשֶׁ֤ה אַנְשֵׁי־חַ֨יִל֙ מִכָּל־יִשְׂרָאֵ֔ל וַיִּתֵּ֥ן אֹתָ֛ם רָאשִׁ֖ים עַל־הָעָ֑ם שָׂרֵ֤י אֲלָפִים֙ שָׂרֵ֣י מֵא֔וֹת שָׂרֵ֥י חֲמִשִּׁ֖ים וְשָׂרֵ֥י עֲשָׂרֹֽת׃",
+        "sha256": "776f03e13805a33f979705ff3366adb1ef3d73f0d1153e0e2846e2a5bf766ec3",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "18.25",
+        "text": "καὶ ἐπέλεξεν Μωσῆς ἄνδρας δυνατοὺς ἀπὸ παντὸς Ἰσραήλ, καὶ ἐποίησεν αὐτοὺς ἐπ᾽ αὐτῶν χιλιάρχους καὶ ἑκατοντάρχους καὶ πεντηκοντάρχους καὶ δεκαδάρχους,",
+        "sha256": "e49c7a8241cb85aa00f2b245a66549e80678a0502f76d6e0b765efeb199c2923",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "de3d7af5e52c44dcb719f8ad8afe9346662773a3ad5fce26dc9b8a25548a5c03",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.18.26",
+      "status": "P",
+      "candidate": "They judged the people at all times. The hard matter they brought to Moses, and every small matter they judged themselves.",
+      "basis_and_alternatives": "Qasheh hard/difficult versus gadol great in 18:22; Greek same oversized term in both.",
+      "hebrew": {
+        "native_reference": "18.26",
+        "text": "וְשָׁפְט֥וּ אֶת־הָעָ֖ם בְּכָל־עֵ֑ת אֶת־הַדָּבָ֤ר הַקָּשֶׁה֙ יְבִיא֣וּן אֶל־מֹשֶׁ֔ה וְכָל־הַדָּבָ֥ר הַקָּטֹ֖ן יִשְׁפּוּט֥וּ הֵֽם׃",
+        "sha256": "0a218b000e573b9c2ca391d35a74bd8818df3aadd9a9b5b7a3caa4f038bdc5a8",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "18.26",
+        "text": "καὶ ἐκρίνοσαν τὸν λαὸν πᾶσαν ὥραν· πᾶν δὲ ῥῆμα ὑπέρογκον· ἀνεφέροσαν ἐπὶ Μωυσῆν, πᾶν δὲ ῥῆμα ἐλαφρὸν ἐκρίνοσαν αὐτοί.",
+        "sha256": "f713f7a710bfc66d57acff08f3c568bdac94c5a20e112a696ec657f004093e16",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "a00010ab9b67c021021c48ed41bed8ef8791adcf0f11e7a85377f6047480d50a",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.18.27",
+      "status": "P",
+      "candidate": "Moses sent his father-in-law away, and he went to his own land.",
+      "basis_and_alternatives": "Departure closes episode.",
+      "hebrew": {
+        "native_reference": "18.27",
+        "text": "וַיְשַׁלַּ֥ח מֹשֶׁ֖ה אֶת־חֹתְנ֑וֹ וַיֵּ֥לֶךְ ל֖וֹ אֶל־אַרְצֽוֹ׃ פ",
+        "sha256": "e04f7e73b7df80454d22b3ba5fdbdbf40ce8364f161458f42bed9b0ccf7f93d6",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "18.27",
+        "text": "ἐξαπέστειλεν δὲ Μωυσῆς τὸν ἑαυτοῦ γαμβρόν, καὶ ἀπῆλθεν εἰς τὴν γῆν αὐτοῦ.",
+        "sha256": "b8cd1c6d19f1578313e8cdfed72a9ab2f4722d4dc0e5277287102a55335bfff6",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "2ee4aef4e64d8bf31c370e5ba8436818f0855757e305df937b9619568c2ff7c5",
+      "release": "BLOCKED"
+    }
+  ],
+  "nt_reception_witnesses": [
+    {
+      "native_reference": "John.6.30",
+      "text": "εἶπον οὖν αὐτῷ Τί οὖν ποιεῖς σὺ σημεῖον, ἵνα ἴδωμεν καὶ πιστεύσωμέν σοι; τί ἐργάζῃ;",
+      "sha256": "66b402b561339c5726b72deaf66d517f73196bc730a1f234b0bed332d3187730",
+      "status": "PRESENT"
+    },
+    {
+      "native_reference": "John.6.31",
+      "text": "οἱ πατέρες ἡμῶν τὸ μάννα ἔφαγον ἐν τῇ ἐρήμῳ, καθώς ἐστιν γεγραμμένον Ἄρτον ἐκ τοῦ οὐρανοῦ ἔδωκεν αὐτοῖς φαγεῖν.",
+      "sha256": "041510478725b83f9a0944db7c28e70ac99dcabc50c36849292dcbb0864b73df",
+      "status": "PRESENT"
+    },
+    {
+      "native_reference": "John.6.32",
+      "text": "εἶπεν οὖν αὐτοῖς ὁ Ἰησοῦς Ἀμὴν ἀμὴν λέγω ὑμῖν, οὐ Μωϋσῆς δέδωκεν ὑμῖν τὸν ἄρτον ἐκ τοῦ οὐρανοῦ, ἀλλ’ ὁ Πατήρ μου δίδωσιν ὑμῖν τὸν ἄρτον ἐκ τοῦ οὐρανοῦ τὸν ἀληθινόν·",
+      "sha256": "350a5838eddd17e71742f4c3b46de6d2f51d3c615b23d6805e42ef8eeaa53e37",
+      "status": "PRESENT"
+    },
+    {
+      "native_reference": "John.6.33",
+      "text": "ὁ γὰρ ἄρτος τοῦ Θεοῦ ἐστιν ὁ καταβαίνων ἐκ τοῦ οὐρανοῦ καὶ ζωὴν διδοὺς τῷ κόσμῳ.",
+      "sha256": "09be34a49aea8d83d896b1f3d9aa382090fab84c8191a19778c191e7e1de9fc5",
+      "status": "PRESENT"
+    },
+    {
+      "native_reference": "John.6.34",
+      "text": "εἶπον οὖν πρὸς αὐτόν Κύριε, πάντοτε δὸς ἡμῖν τὸν ἄρτον τοῦτον.",
+      "sha256": "4b19d82db1e59345755199252ccbf1bb6dfe90690563f33505c075ec49dc42ec",
+      "status": "PRESENT"
+    },
+    {
+      "native_reference": "John.6.35",
+      "text": "εἶπεν αὐτοῖς ὁ Ἰησοῦς Ἐγώ εἰμι ὁ ἄρτος τῆς ζωῆς· ὁ ἐρχόμενος πρὸς ἐμὲ οὐ μὴ πεινάσῃ, καὶ ὁ πιστεύων εἰς ἐμὲ οὐ μὴ διψήσει πώποτε.",
+      "sha256": "b686471b09eb04a10689944ac93dabda3620b27bab9ff875fe703e1225165327",
+      "status": "PRESENT"
+    },
+    {
+      "native_reference": "2Cor.8.12",
+      "text": "εἰ γὰρ ἡ προθυμία πρόκειται, καθὸ ἐὰν ἔχῃ εὐπρόσδεκτος, οὐ καθὸ οὐκ ἔχει.",
+      "sha256": "6f9fff74bde9dcc3ff136124ac718047f51a45ab42b7e4c4d5e3372ec704c2dc",
+      "status": "PRESENT"
+    },
+    {
+      "native_reference": "2Cor.8.13",
+      "text": "οὐ γὰρ ἵνα ἄλλοις ἄνεσις, ὑμῖν θλῖψις· ἀλλ’ ἐξ ἰσότητος",
+      "sha256": "61e0a62de6a1ee59580e9b1ad75c239cf17ccc4d351f7db4c03d05fba3d7e66a",
+      "status": "PRESENT"
+    },
+    {
+      "native_reference": "2Cor.8.14",
+      "text": "ἐν τῷ νῦν καιρῷ τὸ ὑμῶν περίσσευμα εἰς τὸ ἐκείνων ὑστέρημα, ἵνα καὶ τὸ ἐκείνων περίσσευμα γένηται εἰς τὸ ὑμῶν ὑστέρημα, ὅπως γένηται ἰσότης,",
+      "sha256": "ad63bd617aaace670520e824f5d41da9d4bbc5cf7fa71dbd26a2ead4ec944358",
+      "status": "PRESENT"
+    },
+    {
+      "native_reference": "2Cor.8.15",
+      "text": "καθὼς γέγραπται Ὁ τὸ πολὺ οὐκ ἐπλεόνασεν, καὶ ὁ τὸ ὀλίγον οὐκ ἠλαττόνησεν.",
+      "sha256": "c7207dd416aaffe677e8666bcc94853aa449e2d1c9a37c422c108d9960c7a6e1",
+      "status": "PRESENT"
+    },
+    {
+      "native_reference": "Heb.9.4",
+      "text": "χρυσοῦν ἔχουσα θυμιατήριον καὶ τὴν κιβωτὸν τῆς διαθήκης περικεκαλυμμένην πάντοθεν χρυσίῳ, ἐν ᾗ στάμνος χρυσῆ ἔχουσα τὸ μάννα καὶ ἡ ῥάβδος Ἀαρὼν ἡ βλαστήσασα καὶ αἱ πλάκες τῆς διαθήκης,",
+      "sha256": "653597e54dd219d0f55800f445ed954b286f238280c52bb7bd856cf19c4c26bd",
+      "status": "PRESENT"
+    }
+  ]
+}
