@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "checkpoint": "060",
+  "sources": [
+    {
+      "path": "sources/exodus-sea/OSHB-Exodus-13-15.tsv",
+      "edition": "Westminster Leningrad Codex via Open Scriptures Hebrew Bible",
+      "parent_checkpoint": "ScriptureLean v0.77.0",
+      "parent_path": "Corpus/ExodusFoundation/Exodus.oshb.tsv",
+      "parent_sha256": "cca3ef13466355e96dd684d0c71165d4d801318b7b5cd7bb1f829859d8130acd",
+      "selection_sha256": "c19acbd08f3102847195e23b4c88d366792238e72ac8e91fa03aa0cda89ec9cd",
+      "selection": "native Exodus 13–15",
+      "role": "local corpus projection, not independent upstream collation"
+    },
+    {
+      "path": "sources/exodus-sea/Swete-Exodus-13-15.tsv",
+      "edition": "H. B. Swete, The Old Testament in Greek",
+      "parent_checkpoint": "ScriptureLean v0.77.0",
+      "parent_path": "Corpus/ExodusFoundation/Swete-Exodus.tsv",
+      "parent_sha256": "6d76a78336a14cd7097173013f1445ca7aa900a4675b8a8d89e878ae6af7dbc9",
+      "selection_sha256": "5431dddbfeaa755ebe3c3d639d6ea10da0f7f4f4b1f858e162c62fd2adcc9fb2",
+      "selection": "native Exodus 13–15",
+      "role": "local corpus projection, not independent upstream collation"
+    },
+    {
+      "path": "sources/exodus-sea/Nestle1904-ExodusSea.tsv",
+      "edition": "Nestle 1904 Greek New Testament",
+      "parent_checkpoint": "ScriptureLean v0.77.0",
+      "parent_path": "Corpus/ExodusFoundation/Nestle1904-ExodusSea.tsv",
+      "parent_sha256": "7e02efaee28bc65d56cf87dbb9f82ee0915515b6774dbeb182b9d0dab73e1eb5",
+      "selection_sha256": "3f0c9ba9d20df803caf444b23478f20f7bc072409a9c7a82c669bb333e9e6aec",
+      "selection": "30 retained rows in Luke, 1 Corinthians, Hebrews and Revelation; six rows reused from 059",
+      "role": "local corpus projection, not independent upstream collation"
+    },
+    {
+      "path": "sources/exodus-sea/OSHB-Psalm106.tsv",
+      "edition": "Westminster Leningrad Codex via Open Scriptures Hebrew Bible",
+      "parent_checkpoint": "ScriptureLean v0.77.0",
+      "parent_path": "Corpus/ExodusFoundation/OSHB-SeaControls.tsv",
+      "parent_sha256": "57cd9d407f080c6cf322674b3fb8fd65bd33455917e1abe80957fa7511b98952",
+      "selection_sha256": "0b29361121d17b03c417e416158a2cd6c337e0ab41eef20004742123a283b289",
+      "selection": "Psalm 106:6–15",
+      "role": "local corpus projection, not independent upstream collation"
+    },
+    {
+      "path": "sources/exodus-sea/Swete-Psalm105.tsv",
+      "edition": "H. B. Swete, The Old Testament in Greek",
+      "parent_checkpoint": "ScriptureLean v0.77.0",
+      "parent_path": "Corpus/ExodusFoundation/Swete-SeaControls.tsv",
+      "parent_sha256": "55b039920cb2a9910f1b347435e323092fc14d40415863a9bc3b5561f70cbf1d",
+      "selection_sha256": "e9652efa73b907740b3514557327f5107317847c9e1d5587d4cd50ea36e9959e",
+      "selection": "Psalm 105:6–15, corresponds to Hebrew Psalm 106:6–15",
+      "role": "local corpus projection, not independent upstream collation"
+    }
+  ],
+  "attribution": "Hebrew: original work of the Open Scriptures Hebrew Bible, https://github.com/openscriptures/morphhb; Hebrew transcription public domain; annotations CC BY 4.0, see ../oshb/LICENSE.md. Swete and Nestle 1904 editions public domain."
+}

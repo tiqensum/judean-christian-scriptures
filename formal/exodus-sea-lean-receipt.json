@@ -1,0 +1,322 @@
+{
+  "checkpoint": 60,
+  "lean": {
+    "path": "formal/SeaConsecrationAgency.lean",
+    "sha256": "69428ae6455829543e45075ce7b53023e909c44bd320c05d2ef31aa0b76721bc",
+    "version": "v0.78.0",
+    "kernel": "Lean 4.36.0",
+    "cumulative_status": "PASS",
+    "module_status": "PASS",
+    "candidate_path": "ScriptureLean/Studies/Exodus/SeaConsecrationAgency.lean",
+    "build_jobs": 734,
+    "regression_files": 110,
+    "audited_declarations": 45523,
+    "existing_reused_modules": [
+      {
+        "path": "ScriptureLean/Studies/Exodus/PassoverDeliverance.lean",
+        "sha256": "6932f88b0ec1930bea196188a478cbf5f393a30b24cf8ec47e492800a587d94b"
+      },
+      {
+        "path": "ScriptureLean/Studies/Exodus/SeaHebrew.lean",
+        "sha256": "b059e45d668d028a34b2bb6cf085c059ec1f7c880869c689d1f52c269f7db6ee"
+      },
+      {
+        "path": "ScriptureLean/Studies/Exodus/SeaReception.lean",
+        "sha256": "0f1ab294b86607d6ea37aa631181afc918b7eb1cef21235204cfca83c3425bbf"
+      },
+      {
+        "path": "ScriptureLean/Studies/Exodus/LoveAndWitness.lean",
+        "sha256": "33735c16655dd1fdf87905287986e27089f923dfe35875ab8ec45d70fc4de6e6"
+      }
+    ],
+    "logs": {
+      "build060.log": "e1efa2e36f47050740b58cd230c1f754a9b517fbf34cebcfda67c5f86b4d9023",
+      "audit060.log": "dbc3b09fad25e73b0cc619c93b7d163f81997a8756e7fb0136aec22a59823a77",
+      "regression060.log": "79238c8d64a5fe88ed7519ff0d1b7667ff9a0b1597315e5d51a455b5588c4ed2"
+    }
+  },
+  "obligations": [
+    {
+      "lean": "son_must_be_redeemed",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Exod.13.13",
+        "Exod.13.15"
+      ],
+      "scope": "bounded firstborn disposition model",
+      "isabelle_status": "OUT_OF_SCOPE_SEPARATE_MODULARIZATION_THREAD"
+    },
+    {
+      "lean": "human_sacrifice_not_admitted",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Exod.13.13",
+        "Exod.13.15"
+      ],
+      "scope": "bounded firstborn disposition model",
+      "isabelle_status": "OUT_OF_SCOPE_SEPARATE_MODULARIZATION_THREAD"
+    },
+    {
+      "lean": "donkey_alternatives",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Exod.13.13"
+      ],
+      "scope": "bounded firstborn disposition model",
+      "isabelle_status": "OUT_OF_SCOPE_SEPARATE_MODULARIZATION_THREAD"
+    },
+    {
+      "lean": "donkey_not_direct_sacrifice",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Exod.13.13"
+      ],
+      "scope": "bounded firstborn disposition model",
+      "isabelle_status": "OUT_OF_SCOPE_SEPARATE_MODULARIZATION_THREAD"
+    },
+    {
+      "lean": "sacrifice_distinct_from_redemption",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Exod.13.13",
+        "Exod.13.15"
+      ],
+      "scope": "bounded firstborn disposition model",
+      "isabelle_status": "OUT_OF_SCOPE_SEPARATE_MODULARIZATION_THREAD"
+    },
+    {
+      "lean": "pharaoh_qashah_retrospective",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Exod.13.15",
+        "Exod.7.3"
+      ],
+      "scope": "finite attribution/discourse query",
+      "isabelle_status": "OUT_OF_SCOPE_SEPARATE_MODULARIZATION_THREAD"
+    },
+    {
+      "lean": "divine_chazaq_narration",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Exod.14.8"
+      ],
+      "scope": "finite attribution/discourse query",
+      "isabelle_status": "OUT_OF_SCOPE_SEPARATE_MODULARIZATION_THREAD"
+    },
+    {
+      "lean": "heart_change_distinct_root",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Exod.14.5"
+      ],
+      "scope": "finite attribution/discourse query",
+      "isabelle_status": "OUT_OF_SCOPE_SEPARATE_MODULARIZATION_THREAD"
+    },
+    {
+      "lean": "expanded_egypt_scope",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Exod.14.17"
+      ],
+      "scope": "finite attribution/discourse query",
+      "isabelle_status": "OUT_OF_SCOPE_SEPARATE_MODULARIZATION_THREAD"
+    },
+    {
+      "lean": "announced_not_narrated",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Exod.14.17"
+      ],
+      "scope": "finite attribution/discourse query",
+      "isabelle_status": "OUT_OF_SCOPE_SEPARATE_MODULARIZATION_THREAD"
+    },
+    {
+      "lean": "glory_not_heart_attribution",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Exod.14.4",
+        "Exod.14.17",
+        "Exod.14.18"
+      ],
+      "scope": "finite attribution/discourse query",
+      "isabelle_status": "OUT_OF_SCOPE_SEPARATE_MODULARIZATION_THREAD"
+    },
+    {
+      "lean": "prediction_change_narration_order",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Exod.14.4",
+        "Exod.14.5",
+        "Exod.14.8"
+      ],
+      "scope": "finite attribution/discourse query",
+      "isabelle_status": "OUT_OF_SCOPE_SEPARATE_MODULARIZATION_THREAD"
+    },
+    {
+      "lean": "shorter_route_need_not_be_admissible",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Exod.13.17",
+        "Exod.13.18"
+      ],
+      "scope": "route risk countermodel",
+      "isabelle_status": "OUT_OF_SCOPE_SEPARATE_MODULARIZATION_THREAD"
+    },
+    {
+      "lean": "stand_then_advance",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Exod.14.13",
+        "Exod.14.15"
+      ],
+      "scope": "instruction stage",
+      "isabelle_status": "OUT_OF_SCOPE_SEPARATE_MODULARIZATION_THREAD"
+    },
+    {
+      "lean": "different_stages_not_same_command",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Exod.14.13",
+        "Exod.14.15"
+      ],
+      "scope": "instruction stage",
+      "isabelle_status": "OUT_OF_SCOPE_SEPARATE_MODULARIZATION_THREAD"
+    },
+    {
+      "lean": "messenger_and_pillar_same_position",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Exod.14.19"
+      ],
+      "scope": "typed role/position or trust query",
+      "isabelle_status": "OUT_OF_SCOPE_SEPARATE_MODULARIZATION_THREAD"
+    },
+    {
+      "lean": "shared_position_not_role_identity",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Exod.14.19"
+      ],
+      "scope": "typed role/position or trust query",
+      "isabelle_status": "OUT_OF_SCOPE_SEPARATE_MODULARIZATION_THREAD"
+    },
+    {
+      "lean": "trusted_roles_distinct",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Exod.14.31",
+        "Heb.3.5",
+        "Heb.3.6"
+      ],
+      "scope": "typed role/position or trust query",
+      "isabelle_status": "OUT_OF_SCOPE_SEPARATE_MODULARIZATION_THREAD"
+    },
+    {
+      "lean": "entrant_not_survivor",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Exod.14.28"
+      ],
+      "scope": "bounded entrant outcome",
+      "isabelle_status": "OUT_OF_SCOPE_SEPARATE_MODULARIZATION_THREAD"
+    },
+    {
+      "lean": "nonentrant_result_underdetermined",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Exod.14.28"
+      ],
+      "scope": "bounded entrant outcome",
+      "isabelle_status": "OUT_OF_SCOPE_SEPARATE_MODULARIZATION_THREAD"
+    },
+    {
+      "lean": "salvation_then_witness",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Exod.14.30",
+        "Exod.14.31"
+      ],
+      "scope": "narrative order",
+      "isabelle_status": "OUT_OF_SCOPE_SEPARATE_MODULARIZATION_THREAD"
+    },
+    {
+      "lean": "belief_then_murmuring",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Exod.14.31",
+        "Exod.15.24",
+        "Ps.106.12",
+        "Ps.106.13"
+      ],
+      "scope": "narrative order",
+      "isabelle_status": "OUT_OF_SCOPE_SEPARATE_MODULARIZATION_THREAD"
+    },
+    {
+      "lean": "shared_crossing",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Exod.1Cor.10.1",
+        "Exod.1Cor.10.2"
+      ],
+      "scope": "shared participation/approval countermodel",
+      "isabelle_status": "OUT_OF_SCOPE_SEPARATE_MODULARIZATION_THREAD"
+    },
+    {
+      "lean": "shared_crossing_not_universal_approval",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Exod.1Cor.10.1",
+        "Exod.1Cor.10.5"
+      ],
+      "scope": "shared participation/approval countermodel",
+      "isabelle_status": "OUT_OF_SCOPE_SEPARATE_MODULARIZATION_THREAD"
+    },
+    {
+      "lean": "named_promise",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Exod.15.26"
+      ],
+      "scope": "bounded promise implication or countermodel",
+      "isabelle_status": "OUT_OF_SCOPE_SEPARATE_MODULARIZATION_THREAD"
+    },
+    {
+      "lean": "no_converse_from_absence",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Exod.15.26"
+      ],
+      "scope": "bounded promise implication or countermodel",
+      "isabelle_status": "OUT_OF_SCOPE_SEPARATE_MODULARIZATION_THREAD"
+    },
+    {
+      "lean": "other_disease_not_in_promise",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Exod.15.26"
+      ],
+      "scope": "bounded promise implication or countermodel",
+      "isabelle_status": "OUT_OF_SCOPE_SEPARATE_MODULARIZATION_THREAD"
+    }
+  ],
+  "jcs": {
+    "source_projection_match": "PASS",
+    "regression_tests": 313,
+    "regression_status": "PASS",
+    "regression_log_sha256": "9da91a4925e3e986b5614d0982abde75cee8694828405e555de0312890b4ede4",
+    "evidence_sha256": "2452295f1eb9f78d33a33a499a14b5e02ebed396d4b46ad3a166bbb6b6f57ebb",
+    "translation_sha256": "9d2d6df4cf2cb7e9077d7f12f44776e08c35ad5fed644a54f4c799d47e210a58",
+    "registry_sha256": "2bdc02983cbbf7ecfc9c3575f52fa92935ebe7c4f358bb1c5c877b537d2f5d17",
+    "draft_verses": 80,
+    "open_decisions": 26,
+    "source_controls": 39,
+    "psalm_pairs": 10,
+    "reception_rows": 30,
+    "reused_nt_rows": 6,
+    "release": "BLOCKED"
+  },
+  "isabelle": {
+    "status": "OUT_OF_SCOPE_SEPARATE_MODULARIZATION_THREAD"
+  },
+  "interpretation": "Models distinguish explicit disposition, attribution, route, command stages, role, entrant scope, participation and bounded promise. Hebrew/Swete variants and NT reception are retained separately. Modeled counterexamples are logical constraints, not historical reconstructions."
+}

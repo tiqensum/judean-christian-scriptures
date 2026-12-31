@@ -1,0 +1,2441 @@
+{
+  "schema_version": 1,
+  "checkpoint": "060",
+  "base_checkpoint": "059",
+  "book": "Exodus",
+  "source_registry": "sources/exodus-sea/registry.json",
+  "source_sha256": {
+    "OSHB-Exodus-13-15.tsv": "c19acbd08f3102847195e23b4c88d366792238e72ac8e91fa03aa0cda89ec9cd",
+    "Swete-Exodus-13-15.tsv": "5431dddbfeaa755ebe3c3d639d6ea10da0f7f4f4b1f858e162c62fd2adcc9fb2",
+    "Nestle1904-ExodusSea.tsv": "3f0c9ba9d20df803caf444b23478f20f7bc072409a9c7a82c669bb333e9e6aec",
+    "OSHB-Psalm106.tsv": "0b29361121d17b03c417e416158a2cd6c337e0ab41eef20004742123a283b289",
+    "Swete-Psalm105.tsv": "e9652efa73b907740b3514557327f5107317847c9e1d5587d4cd50ea36e9959e",
+    "decisions.tsv": "65ab77e0f51f4fd049ad3298b517434fa2ae5582ee9b1e12830ce96fc03c5e93"
+  },
+  "alignment": "80 same native Exodus chapter/verse labels; Psalm Hebrew 106 to Swete 105",
+  "metrics": {
+    "draft_verses": 80,
+    "reviewed": 80,
+    "bounded_open": 26,
+    "hebrew_rows": 80,
+    "greek_rows": 80,
+    "hardening_attributions": 5,
+    "source_controls": 39,
+    "psalm_pairs": 10,
+    "nt_reception_rows": 30,
+    "nt_exact_reuse": 6
+  },
+  "release": "BLOCKED",
+  "human_approved": 0,
+  "prior_evidence_reuse": [
+    "evidence/exodus-passover.json",
+    "ScriptureLean.Studies.Exodus.SeaHebrew",
+    "ScriptureLean.Studies.Exodus.SeaReception",
+    "ScriptureLean.Studies.Exodus.LoveAndWitness"
+  ],
+  "hardening_attributions": [
+    {
+      "reference": "Exod.13.15",
+      "hebrew_root": "qashah",
+      "grammatical_subject": "pharaoh",
+      "mode": "retrospective",
+      "scope": "refusal",
+      "hebrew_clause_unpointed": "הקשה פרעה לשלחנו",
+      "greek_phrase": "ἐσκλήρυνεν Φαραὼ",
+      "hebrew_witness_sha256": "b5ac8ddedb9390da5930eda2d42ede2d187be9c1b21f63e03a103015f587b0be",
+      "swete_witness_sha256": "0e17dfe9d2fa33ee5617ba08652377381339d674743f969eb24d02a9b24ce5b2"
+    },
+    {
+      "reference": "Exod.14.4",
+      "hebrew_root": "chazaq",
+      "grammatical_subject": "yhwh",
+      "mode": "prediction",
+      "scope": "pharaohHeart",
+      "hebrew_clause_unpointed": "וחזקתי את לב פרעה",
+      "greek_phrase": "σκληρυνῶ τὴν καρδίαν Φαραώ",
+      "hebrew_witness_sha256": "7871c47c5ab21770d39089b04f4ae2219ecf7de58e3d776a0020c2f7e191b7ff",
+      "swete_witness_sha256": "52a2306af5233b16a820c94862f2ed073ed934279daae6f750dcfb1e787ba7b8"
+    },
+    {
+      "reference": "Exod.14.5",
+      "hebrew_root": "haphak",
+      "grammatical_subject": "heart",
+      "mode": "narration",
+      "scope": "pharaohServantsHeart",
+      "hebrew_clause_unpointed": "ויהפך לבב פרעה ועבדיו",
+      "greek_phrase": null,
+      "hebrew_witness_sha256": "6732309679f65bbb45b07a311b1f735460b868bc2134555f6bf2696a17d74d9e",
+      "swete_witness_sha256": "4ca076075a1ee2d71077d808e347f2048083195ca44c7f52b6125695467d32a1"
+    },
+    {
+      "reference": "Exod.14.8",
+      "hebrew_root": "chazaq",
+      "grammatical_subject": "yhwh",
+      "mode": "narration",
+      "scope": "pharaohHeart",
+      "hebrew_clause_unpointed": "ויחזק יהוה את לב פרעה",
+      "greek_phrase": "ἐσκλήρυνεν Κύριος",
+      "hebrew_witness_sha256": "079c773b671247a23565f196ba1099837fdc13b2fe2dddaa19d19e98dd8a087c",
+      "swete_witness_sha256": "17c4f2c919774bc8c7c368af55a6c8d6b8011e1625569feca0ae74583aa64e72"
+    },
+    {
+      "reference": "Exod.14.17",
+      "hebrew_root": "chazaq",
+      "grammatical_subject": "yhwh",
+      "mode": "announced",
+      "scope": "egyptHeart",
+      "hebrew_clause_unpointed": "ואני הנני מחזק את לב מצרים",
+      "greek_phrase": "σκληρυνῶ τὴν καρδίαν Φαραὼ καὶ τῶν Αἰγυπτίων",
+      "hebrew_witness_sha256": "43f7a30d99af51d2a2b73c31671918e2fd8e30c73acaf68c60b3f31e8680a1a5",
+      "swete_witness_sha256": "2144c13eb32e71d678e89700d78956796a349244c7859ffd9d380ec50d7ef7b2"
+    }
+  ],
+  "source_controls": [
+    {
+      "reference": "Exod.13.2",
+      "claim": "consecration_ownership",
+      "hebrew_clause_unpointed": "קדש לי כל בכור",
+      "swete_phrase": "Ἁγίασόν μοι πᾶν πρωτότοκον",
+      "hebrew_witness_sha256": "c97e50a3beec3af3e748f8bb90d9a7d31a21572ee01076543b742597ef38f24c",
+      "swete_witness_sha256": "293a8335509283688046b8e163a3527e4816b2ef7d0c65706a3e18b4c080671c"
+    },
+    {
+      "reference": "Exod.13.2",
+      "claim": "belongs_to_yhwh",
+      "hebrew_clause_unpointed": "לי הוא",
+      "swete_phrase": "ἐμοί ἐστιν",
+      "hebrew_witness_sha256": "c97e50a3beec3af3e748f8bb90d9a7d31a21572ee01076543b742597ef38f24c",
+      "swete_witness_sha256": "293a8335509283688046b8e163a3527e4816b2ef7d0c65706a3e18b4c080671c"
+    },
+    {
+      "reference": "Exod.13.9",
+      "claim": "sign_and_memory",
+      "hebrew_clause_unpointed": "לאות על ידך ולזכרון בין עיניך",
+      "swete_phrase": "σημεῖον",
+      "hebrew_witness_sha256": "58285d4d7fec954ec1086a319a2698b8272e52e5281ff285c8935fde1692f7d2",
+      "swete_witness_sha256": "4ea11d900cbb1a3d0b971c1828b9bf28a8d259b53c5cadb0cafb8f670d431b0e"
+    },
+    {
+      "reference": "Exod.13.12",
+      "claim": "male_first_issue",
+      "hebrew_clause_unpointed": "הזכרים ליהוה",
+      "swete_phrase": "τὰ ἀρσενικὰ",
+      "hebrew_witness_sha256": "512b8b81880fdf257936ec60f7956e3bad50120c73b396455ec13b24b1b1496b",
+      "swete_witness_sha256": "e34fc8b5e1197f4132d0cb0be5e5161e2f6ece998c4aa2484b1d602ba4eee203"
+    },
+    {
+      "reference": "Exod.13.13",
+      "claim": "donkey_substitution",
+      "hebrew_clause_unpointed": "כל פטר חמר תפדה בשה",
+      "swete_phrase": "ὄνου ἀλλάξεις προβάτῳ",
+      "hebrew_witness_sha256": "c944a9098898108919c55a5c60c844e6270d995822bf217cacbc2c5d311ce8fe",
+      "swete_witness_sha256": "b8b6f1e4bce483a3bb797f8b5152500f347c40c8bbef54fdd4414f6a461b8301"
+    },
+    {
+      "reference": "Exod.13.13",
+      "claim": "donkey_variant",
+      "hebrew_clause_unpointed": "ואם לא תפדה וערפתו",
+      "swete_phrase": "ἐὰν δὲ μὴ ἀλλάξῃς, λυτρώσῃ αὐτό",
+      "hebrew_witness_sha256": "c944a9098898108919c55a5c60c844e6270d995822bf217cacbc2c5d311ce8fe",
+      "swete_witness_sha256": "b8b6f1e4bce483a3bb797f8b5152500f347c40c8bbef54fdd4414f6a461b8301"
+    },
+    {
+      "reference": "Exod.13.13",
+      "claim": "human_redemption",
+      "hebrew_clause_unpointed": "וכל בכור אדם בבניך תפדה",
+      "swete_phrase": "ἀνθρώπου τῶν υἱῶν σου λυτρώσῃ",
+      "hebrew_witness_sha256": "c944a9098898108919c55a5c60c844e6270d995822bf217cacbc2c5d311ce8fe",
+      "swete_witness_sha256": "b8b6f1e4bce483a3bb797f8b5152500f347c40c8bbef54fdd4414f6a461b8301"
+    },
+    {
+      "reference": "Exod.13.15",
+      "claim": "sacrifice_and_redemption",
+      "hebrew_clause_unpointed": "וכל בכור בני אפדה",
+      "swete_phrase": "λυτρώσομαι",
+      "hebrew_witness_sha256": "b5ac8ddedb9390da5930eda2d42ede2d187be9c1b21f63e03a103015f587b0be",
+      "swete_witness_sha256": "0e17dfe9d2fa33ee5617ba08652377381339d674743f969eb24d02a9b24ce5b2"
+    },
+    {
+      "reference": "Exod.13.17",
+      "claim": "short_route_return_risk",
+      "hebrew_clause_unpointed": "פן ינחם העם בראתם מלחמה ושבו מצרימה",
+      "swete_phrase": "μεταμελήσῃ",
+      "hebrew_witness_sha256": "a8c2941a67ab8090ad13193a1ea8cf51c42e782f5abce42b838e706bce29c0cb",
+      "swete_witness_sha256": "661306a0588bae709332e95b9917d8f6521bd4044141d7c9a6acdf74d94f2d05"
+    },
+    {
+      "reference": "Exod.13.18",
+      "claim": "equipped_vs_generation",
+      "hebrew_clause_unpointed": "וחמשים עלו בני ישראל",
+      "swete_phrase": "πέμπτῃ δὲ γενεᾷ",
+      "hebrew_witness_sha256": "f4c7071cf4245da8e7f5986fa8f840c5f8f2bce6625e80700562145d2e7c0819",
+      "swete_witness_sha256": "1a0af8c0e37d037b7dd75c2b8ea636e70f29a116449e6d83ffdfcdbef259f325"
+    },
+    {
+      "reference": "Exod.13.19",
+      "claim": "bones_and_oath",
+      "hebrew_clause_unpointed": "ויקח משה את עצמות יוסף עמו",
+      "swete_phrase": "τὰ ὀστᾶ Ἰωσὴφ",
+      "hebrew_witness_sha256": "9dc2516b18e6651c17a88210f64b0cb0477ad98ddea745499a5e458f902929c6",
+      "swete_witness_sha256": "6426de5688b3703af765422b3eb1867a109e07b52856d71b34dddf7771d8e793"
+    },
+    {
+      "reference": "Exod.13.21",
+      "claim": "divine_guidance",
+      "hebrew_clause_unpointed": "ויהוה הלך לפניהם יומם בעמוד ענן",
+      "swete_phrase": "ὁ δὲ θεὸς ἡγεῖτο",
+      "hebrew_witness_sha256": "697123475240bdb4db9e798749d0fdba0636851fd7d27037913c2d06f4b842e0",
+      "swete_witness_sha256": "25b098f4cb04106c8a9a516ddd8957b0798acbdcd78a2273f5c4754802c50a84"
+    },
+    {
+      "reference": "Exod.14.4",
+      "claim": "honor_not_hardening",
+      "hebrew_clause_unpointed": "ואכבדה בפרעה ובכל חילו",
+      "swete_phrase": "ἐνδοξασθήσομαι",
+      "hebrew_witness_sha256": "7871c47c5ab21770d39089b04f4ae2219ecf7de58e3d776a0020c2f7e191b7ff",
+      "swete_witness_sha256": "52a2306af5233b16a820c94862f2ed073ed934279daae6f750dcfb1e787ba7b8"
+    },
+    {
+      "reference": "Exod.14.5",
+      "claim": "regret_service",
+      "hebrew_clause_unpointed": "כי שלחנו את ישראל מעבדנו",
+      "swete_phrase": null,
+      "hebrew_witness_sha256": "6732309679f65bbb45b07a311b1f735460b868bc2134555f6bf2696a17d74d9e",
+      "swete_witness_sha256": "4ca076075a1ee2d71077d808e347f2048083195ca44c7f52b6125695467d32a1"
+    },
+    {
+      "reference": "Exod.14.8",
+      "claim": "greek_servants_added",
+      "hebrew_clause_unpointed": "את לב פרעה מלך מצרים",
+      "swete_phrase": "καὶ τῶν θεραπόντων αὐτοῦ",
+      "hebrew_witness_sha256": "079c773b671247a23565f196ba1099837fdc13b2fe2dddaa19d19e98dd8a087c",
+      "swete_witness_sha256": "17c4f2c919774bc8c7c368af55a6c8d6b8011e1625569feca0ae74583aa64e72"
+    },
+    {
+      "reference": "Exod.14.13",
+      "claim": "stand_and_see",
+      "hebrew_clause_unpointed": "התיצבו וראו את ישועת יהוה",
+      "swete_phrase": "στῆτε καὶ ὁρᾶτε",
+      "hebrew_witness_sha256": "cd92c083eda6468c443e3ab615cd44c1c07210e4243be95938599d32cb4e31ad",
+      "swete_witness_sha256": "ef8ebce0ed99f25531e356dbd74d74a8f0d1e24777e73d37d79dc73498f82456"
+    },
+    {
+      "reference": "Exod.14.14",
+      "claim": "divine_fight",
+      "hebrew_clause_unpointed": "יהוה ילחם לכם",
+      "swete_phrase": null,
+      "hebrew_witness_sha256": "d2e4aaa4a98503b669a9ca6ad7536230dde95d058553c8606dd7e6721b1fa03a",
+      "swete_witness_sha256": "d96e43a516b8ae5007c90b2b82b1512751617a29ae69674cb83ce2df7bdb0edd"
+    },
+    {
+      "reference": "Exod.14.15",
+      "claim": "go_forward",
+      "hebrew_clause_unpointed": "דבר אל בני ישראל ויסעו",
+      "swete_phrase": "ἀναζευξάτωσαν",
+      "hebrew_witness_sha256": "7e5e743183758035757771fbd191ce91ed6ff023866e741b67975cbcb5adf9c7",
+      "swete_witness_sha256": "95a9aaaf891b0afce8a7aee631b374ad45cf5ad2c414fae0ea241e1924356a7c"
+    },
+    {
+      "reference": "Exod.14.19",
+      "claim": "messenger_relocation",
+      "hebrew_clause_unpointed": "מלאך האלהים ההלך לפני מחנה ישראל וילך מאחריהם",
+      "swete_phrase": "ὁ ἄγγελος τοῦ θεοῦ",
+      "hebrew_witness_sha256": "e44c2e07510a4b47485f4d509ab34bafda0c31777aa614bd5da84513418665e5",
+      "swete_witness_sha256": "45b181fae21800f0881f9d7ef1a59c2c4a1c0e6a2c6a43640f7bd51ee334a059"
+    },
+    {
+      "reference": "Exod.14.19",
+      "claim": "pillar_relocation",
+      "hebrew_clause_unpointed": "ויסע עמוד הענן מפניהם ויעמד מאחריהם",
+      "swete_phrase": "ὁ στύλος τῆς νεφέλης",
+      "hebrew_witness_sha256": "e44c2e07510a4b47485f4d509ab34bafda0c31777aa614bd5da84513418665e5",
+      "swete_witness_sha256": "45b181fae21800f0881f9d7ef1a59c2c4a1c0e6a2c6a43640f7bd51ee334a059"
+    },
+    {
+      "reference": "Exod.14.20",
+      "claim": "light_darkness_variant",
+      "hebrew_clause_unpointed": "ויהי הענן והחשך ויאר את הלילה",
+      "swete_phrase": "σκότος καὶ γνόφος",
+      "hebrew_witness_sha256": "6d430d8ea234fb1611e403ebfa599689a7dadd77832387e8ebf1de8bf86f3c1d",
+      "swete_witness_sha256": "06cdd5fa2f719ac90cf74ff976fe1e73172e65a164bc5b05a15c91a38885d0ec"
+    },
+    {
+      "reference": "Exod.14.21",
+      "claim": "wind_direction",
+      "hebrew_clause_unpointed": "ברוח קדים עזה",
+      "swete_phrase": "ἐν ἀνέμῳ νότῳ βιαίῳ",
+      "hebrew_witness_sha256": "5615e92e6c1b59f274e5f517c2155ae0e457f0c7fc28ff26186855f6029b6a18",
+      "swete_witness_sha256": "d9ffadd88ef33c65ef74072012eeb3ceb917ab7fc42c90e0efb3930b3d4dd2be"
+    },
+    {
+      "reference": "Exod.14.22",
+      "claim": "dry_ground",
+      "hebrew_clause_unpointed": "בתוך הים ביבשה",
+      "swete_phrase": null,
+      "hebrew_witness_sha256": "b15a30ab34c39d45d2cdd4b93546613c4e93f4cfc062f0a62d62763da3e2aec6",
+      "swete_witness_sha256": "9d65c24a1d140294621547c1223000dfc866c365b23120b54029b532188101a0"
+    },
+    {
+      "reference": "Exod.14.25",
+      "claim": "wheel_variant",
+      "hebrew_clause_unpointed": "ויסר את אפן מרכבתיו",
+      "swete_phrase": "συνέδησεν τοὺς ἄξονας",
+      "hebrew_witness_sha256": "2cb978d607b4435625e9a7d1b2d297585b8ff842547234a8076a7f7522642199",
+      "swete_witness_sha256": "aaa068a183f9d4a4e810531ae2241b53bccd803f48fe3c2a5e2250c7497d210e"
+    },
+    {
+      "reference": "Exod.14.28",
+      "claim": "entrant_scope",
+      "hebrew_clause_unpointed": "לכל חיל פרעה הבאים אחריהם בים לא נשאר בהם עד אחד",
+      "swete_phrase": "οὐ κατελείφθη ἐξ αὐτῶν οὐδὲ εἷς",
+      "hebrew_witness_sha256": "8946d22394dd91ca00721572c189377b703608c89894aa2abf6848a145bdd0e0",
+      "swete_witness_sha256": "e5af13c47cb800a5f9d4851f504b88fc369402c5ab26c502efd7db2309f73b8e"
+    },
+    {
+      "reference": "Exod.14.30",
+      "claim": "deliverance",
+      "hebrew_clause_unpointed": "ויושע יהוה ביום ההוא את ישראל",
+      "swete_phrase": "ἐρρύσατο Κύριος",
+      "hebrew_witness_sha256": "20ff518052589e490b91267733b3419e1cec62afefe1c9f9c88eff0a774748fc",
+      "swete_witness_sha256": "9a66f2b8b562532073ec678a0b5f44268c43d134fd6add0e9068845ccbf4436a"
+    },
+    {
+      "reference": "Exod.14.31",
+      "claim": "trust_and_servant",
+      "hebrew_clause_unpointed": "ויאמינו ביהוה ובמשה עבדו",
+      "swete_phrase": "ἐπίστευσαν τῷ θεῷ καὶ Μωυσῇ τῷ θεράποντι αὐτοῦ",
+      "hebrew_witness_sha256": "b04e774ac4cbe463b11d79d5a707933dc5f32fa905746390510428d3d823cd88",
+      "swete_witness_sha256": "114aea47e57b6018e66fd516f38734ba1728307d823a63f16f555c1d953bf1e2"
+    },
+    {
+      "reference": "Exod.15.2",
+      "claim": "yah_and_deliverance",
+      "hebrew_clause_unpointed": "עזי וזמרת יה ויהי לי לישועה",
+      "swete_phrase": "βοηθὸς καὶ σκεπαστὴς",
+      "hebrew_witness_sha256": "7f496689e691a9560af6b8e027ff780f7208104db455d0606aeb0923ac5be2d4",
+      "swete_witness_sha256": "1bf34dcdd08bfb23f8ce52711dab692d9d8194b7522e948b825c9efe819c54a7"
+    },
+    {
+      "reference": "Exod.15.3",
+      "claim": "warrior_idiom",
+      "hebrew_clause_unpointed": "יהוה איש מלחמה יהוה שמו",
+      "swete_phrase": "Κύριος συντρίβων πολέμους",
+      "hebrew_witness_sha256": "9b57849353eaa34a6aa895ba7d11aeb5651d9a04cb68b5c8685cb76d1efe4f78",
+      "swete_witness_sha256": "d4df79c2fbec35df7f7a27451d3f3bebc34a57508d20c0f35adf9c0e006e4beb"
+    },
+    {
+      "reference": "Exod.15.8",
+      "claim": "breath_of_nostrils",
+      "hebrew_clause_unpointed": "וברוח אפיך נערמו מים",
+      "swete_phrase": "διὰ πνεύματος τοῦ θυμοῦ σου",
+      "hebrew_witness_sha256": "0ca02a912d2e935149762b3bde76c10009ff1eaa36dbef52abd3981ca1205aad",
+      "swete_witness_sha256": "30a45359918d6316255a53531e5fe16360295a7227a49e50552c5a9aae85f31d"
+    },
+    {
+      "reference": "Exod.15.9",
+      "claim": "nephesh_appetite",
+      "hebrew_clause_unpointed": "תמלאמו נפשי",
+      "swete_phrase": null,
+      "hebrew_witness_sha256": "feeeab6a9c2cc157d11e358efc71d1f0c91f1840b42b89f3a4b6b61281687c43",
+      "swete_witness_sha256": "77305235d2dea64cf92ecdad208d73582348c710025528729ab888da69024a6f"
+    },
+    {
+      "reference": "Exod.15.10",
+      "claim": "breath_and_blowing",
+      "hebrew_clause_unpointed": "נשפת ברוחך כסמו ים",
+      "swete_phrase": "ἀπέστειλας τὸ πνεῦμά σου",
+      "hebrew_witness_sha256": "a4b40580ce65ad634a2824ba492107141177bf206ad86ddb856dd72baabfaee8",
+      "swete_witness_sha256": "1f5a81b1244f992af60978c9de78870514c7175d5a1e0df0183879ca203d7bff"
+    },
+    {
+      "reference": "Exod.15.11",
+      "claim": "incomparability",
+      "hebrew_clause_unpointed": "מי כמכה באלם יהוה",
+      "swete_phrase": "ἐν θεοῖς",
+      "hebrew_witness_sha256": "b498243d41e53ddeedd21417355febf2ee04db10093cac2b876b2bad8dc31605",
+      "swete_witness_sha256": "40e65d330d1d311ab6fa7b6dce1a516f926e58ac6facb8a8572d746f5adde379"
+    },
+    {
+      "reference": "Exod.15.13",
+      "claim": "chesed_variant",
+      "hebrew_clause_unpointed": "נחית בחסדך עם זו גאלת",
+      "swete_phrase": "τῇ δικαιοσύνῃ σου",
+      "hebrew_witness_sha256": "0c48ab17cda7410297ea164314b972758d1b3f3e77a06458c1154ec46fb822a0",
+      "swete_witness_sha256": "4d33b36efeaf51a8f940562f57e4a103a59d75858092db3b1af49613ab0f980e"
+    },
+    {
+      "reference": "Exod.15.16",
+      "claim": "acquired_people",
+      "hebrew_clause_unpointed": "עם זו קנית",
+      "swete_phrase": "ὃν ἐκτήσω",
+      "hebrew_witness_sha256": "869c64a722a6cecacb4b67314c16146f67dbf81b776e5a9ec9249052fd791277",
+      "swete_witness_sha256": "0713e10fc6eb9152dc83d098378879ea1b34355e0a2960eae0ae7ada431e3675"
+    },
+    {
+      "reference": "Exod.15.17",
+      "claim": "future_planting",
+      "hebrew_clause_unpointed": "תבאמו ותטעמו בהר נחלתך",
+      "swete_phrase": "καταφύτευσον",
+      "hebrew_witness_sha256": "7ca187ee39a54402187107d5cf59b01e9de2cf9bcc6a1264ff83c0265dbb6e45",
+      "swete_witness_sha256": "6fc4de970cbc4f706ff2faa44375f81d79239cc65504da55838be96e91cb4b38"
+    },
+    {
+      "reference": "Exod.15.20",
+      "claim": "miriam_prophetess",
+      "hebrew_clause_unpointed": "מרים הנביאה אחות אהרן",
+      "swete_phrase": null,
+      "hebrew_witness_sha256": "a02bca3da757c4736423b9ef52e84b38c8ac978bc22a0619487b6beb68ae0f90",
+      "swete_witness_sha256": "ad703e97543914a77c918a00113cfbfcca085e2717c0c34b211b64a57df5c624"
+    },
+    {
+      "reference": "Exod.15.24",
+      "claim": "later_murmuring",
+      "hebrew_clause_unpointed": "וילנו העם על משה",
+      "swete_phrase": null,
+      "hebrew_witness_sha256": "de1a3e61445904590b83a2043f0751cf189e951f7faad12ee436673430d49849",
+      "swete_witness_sha256": "28325bc9a4a88a30a4a7a88ba1354f589f33a1e3f02661a94026d2e28f641dbf"
+    },
+    {
+      "reference": "Exod.15.26",
+      "claim": "named_disease_scope",
+      "hebrew_clause_unpointed": "כל המחלה אשר שמתי במצרים לא אשים עליך",
+      "swete_phrase": "πᾶσαν νόσον ἣν ἐπήγαγον τοῖς Αἰγυπτίοις",
+      "hebrew_witness_sha256": "58b4477249abdff95897f5cca6b75b5d2bff478f103cc06e0b3edc0dda4fdc49",
+      "swete_witness_sha256": "0d2a81ff8ac78594c02c6fdafd3f70a610a1485874396ddfdd8561b6e42edaa6"
+    }
+  ],
+  "psalm_reception_witnesses": [
+    {
+      "reference": "Ps.106.6",
+      "hebrew": {
+        "native_reference": "106.6",
+        "text": "חָטָ֥אנוּ עִם־אֲבוֹתֵ֗ינוּ הֶעֱוִ֥ינוּ הִרְשָֽׁעְנוּ׃",
+        "sha256": "0e74c02aec65238fa2128c80950670076d823473489fc111d9f88c768e7e0101",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "105.6",
+        "text": "ἡμάρτομεν μετὰ τῶν πατέρων ἡμῶν, ἠνομήσαμεν, ἠδικήσαμεν·",
+        "sha256": "3b334016551a756d52a05209b562d5ca80bc6056a76f8d94569a5a6315d94776",
+        "status": "PRESENT"
+      }
+    },
+    {
+      "reference": "Ps.106.7",
+      "hebrew": {
+        "native_reference": "106.7",
+        "text": "אֲב֘וֹתֵ֤ינוּ בְמִצְרַ֨יִם ׀ לֹא־הִשְׂכִּ֬ילוּ נִפְלְאוֹתֶ֗יךָ לֹ֣א זָ֭כְרוּ אֶת־רֹ֣ב חֲסָדֶ֑יךָ וַיַּמְר֖וּ עַל־יָ֣ם בְּיַם־סֽוּף׃",
+        "sha256": "082b36cac4bd2c3bdd3ea1bf27264fa9398cd19a2d71d977848896776be2615b",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "105.7",
+        "text": "οἱ πατέρες ἡμῶν ἐν Αἰγύπτῳ οὐ συνῆκαν τὰ θαυμάσιά σου, καὶ οὐκ ἐμνήσθησαν τοῦ πλήθους τοῦ ἐλέους σου, καὶ παρεπίκραναν ἀναβαίνοντες ἐν τῇ ἐρυθρᾷ θαλάσσῃ.",
+        "sha256": "e21a905f7c132aa8bc29795065ad7e91490afa9767166de77543d14200c5b088",
+        "status": "PRESENT"
+      }
+    },
+    {
+      "reference": "Ps.106.8",
+      "hebrew": {
+        "native_reference": "106.8",
+        "text": "וַֽ֭יּוֹשִׁיעֵם לְמַ֣עַן שְׁמ֑וֹ לְ֝הוֹדִ֗יעַ אֶת־גְּבוּרָתֽוֹ׃",
+        "sha256": "377c0ebcbf0cd86f86cd2b722d8bb750fe52a02f70b9920bfa7289cfb5998342",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "105.8",
+        "text": "καὶ ἔσωσεν αὐτοὺς ἕνεκεν τοῦ ὀνόματος αὐτοῦ, τοῦ γνωρίσαι τὴν δυναστείαν αὐτοῦ·",
+        "sha256": "f3e6c4d72ee3479d3d0138e609323d2438b31060978ed0f9790be5d574a4d88b",
+        "status": "PRESENT"
+      }
+    },
+    {
+      "reference": "Ps.106.9",
+      "hebrew": {
+        "native_reference": "106.9",
+        "text": "וַיִּגְעַ֣ר בְּיַם־ס֭וּף וַֽיֶּחֱרָ֑ב וַיּוֹלִיכֵ֥ם בַּ֝תְּהֹמ֗וֹת כַּמִּדְבָּֽר׃",
+        "sha256": "eb67145e67ed87d59327a2ec9fe97380397f5a7f00716b06d3cd18b43a25ab73",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "105.9",
+        "text": "καὶ ἐπετίμησεν τῇ ἐρυθρᾷ θαλάσσῃ καὶ ἐξηράνθη, καὶ ὡδήγησεν αὐτοὺς ἐν ἀβύσσῳ ὡς ἐν ἐρήμῳ·",
+        "sha256": "330bf0436ba9557cdfea01635abda3545574cf754418495de6141a0beb261dd9",
+        "status": "PRESENT"
+      }
+    },
+    {
+      "reference": "Ps.106.10",
+      "hebrew": {
+        "native_reference": "106.10",
+        "text": "וַֽ֭יּוֹשִׁיעֵם מִיַּ֣ד שׂוֹנֵ֑א וַ֝יִּגְאָלֵ֗ם מִיַּ֥ד אוֹיֵֽב׃",
+        "sha256": "1a1de038b1a284a12d849ffcce816d3f8b563ce2a3a16edacad286af162f0ec3",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "105.10",
+        "text": "καὶ ἔσωσεν αὐτοὺς ἐκ χειρῶν μισούντων, καὶ ἐλυτρώσατο αὐτοὺς ἐκ χειρὸς ἐχθροῦ·",
+        "sha256": "ccedfe0c24f12da704fbb2d77c28bdd3df9ad2468ded7e6d6dfb9b5f7b25595d",
+        "status": "PRESENT"
+      }
+    },
+    {
+      "reference": "Ps.106.11",
+      "hebrew": {
+        "native_reference": "106.11",
+        "text": "וַיְכַסּוּ־מַ֥יִם צָרֵיהֶ֑ם אֶחָ֥ד מֵ֝הֶ֗ם לֹ֣א נוֹתָֽר׃",
+        "sha256": "674447583e524d4981eedc7502bc4fbd25fe80c3996872a5cca7571117a4a352",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "105.11",
+        "text": "καὶ ἐκάλυψεν ὕδωρ τοὺς θλίβοντας αὐτούς, εἷς ἐξ αὐτῶν οὐχ ὑπελείφθη.",
+        "sha256": "04381054b8f0008883b0585e7f9b81cecfedd084f36e409e35ca59dab42780b0",
+        "status": "PRESENT"
+      }
+    },
+    {
+      "reference": "Ps.106.12",
+      "hebrew": {
+        "native_reference": "106.12",
+        "text": "וַיַּאֲמִ֥ינוּ בִדְבָרָ֑יו יָ֝שִׁ֗ירוּ תְּהִלָּתֽוֹ׃",
+        "sha256": "bd5a6ce6d4de44d71acfb226d7172732efeb283108b8524fff16f1f20bced8d6",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "105.12",
+        "text": "καὶ ἐπίστευσαν ἐν τοῖς λόγοις αὐτοῦ, καὶ ᾔνεσαν τὴν αἴνεσιν αὐτοῦ.",
+        "sha256": "d06a5f9e77eb9064e0a3ec34d3f1047a196d179e2b3f9206f434d0d8ef8b013e",
+        "status": "PRESENT"
+      }
+    },
+    {
+      "reference": "Ps.106.13",
+      "hebrew": {
+        "native_reference": "106.13",
+        "text": "מִֽ֭הֲרוּ שָׁכְח֣וּ מַעֲשָׂ֑יו לֹֽא־חִ֝כּ֗וּ לַעֲצָתֽוֹ׃",
+        "sha256": "96064311e04cec41cd73de8b45da05360e94fb1a7fba06fecf1ade148e8bb092",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "105.13",
+        "text": "ἐτάχυναν, ἐπελάθοντο τῶν ἔργων αὐτοῦ, οὐχ ὑπέμειναν τὴν βουλὴν αὐτοῦ·",
+        "sha256": "fd16b40dd1dddde76402f23f5738b68052cf821346813bd350a160a67ab67995",
+        "status": "PRESENT"
+      }
+    },
+    {
+      "reference": "Ps.106.14",
+      "hebrew": {
+        "native_reference": "106.14",
+        "text": "וַיִּתְאַוּ֣וּ תַ֭אֲוָה בַּמִּדְבָּ֑ר וַיְנַסּוּ־אֵ֝֗ל בִּֽישִׁימֽוֹן׃",
+        "sha256": "5b0783d20fd0446aea002e0703f981ee1ed17a6e18322c2a7632da08db2ea081",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "105.14",
+        "text": "καὶ ἐπεθύμησαν ἐπιθυμίαν ἐν τῇ ἐρήμῳ, καὶ ἐπείρασαν τὸν θεὸν ἐν ἀνύδρῳ.",
+        "sha256": "3613d95e066454eb00a1a693ef64812dcd870b3fca8c790df5b091268e497e6d",
+        "status": "PRESENT"
+      }
+    },
+    {
+      "reference": "Ps.106.15",
+      "hebrew": {
+        "native_reference": "106.15",
+        "text": "וַיִּתֵּ֣ן לָ֭הֶם שֶׁאֱלָתָ֑ם וַיְשַׁלַּ֖ח רָז֣וֹן בְּנַפְשָֽׁם׃",
+        "sha256": "3cd47d024f2a596a052253bed2ce369d2c5c00d76fd48f77a16ee6e1f8744f1c",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "105.15",
+        "text": "καὶ ἔδωκεν αὐτοῖς τὸ αἴτημα αὐτῶν, καὶ ἐξαπέστειλεν πλησμονὴν εἰς τὴν ψυχὴν αὐτῶν.",
+        "sha256": "0b301c35ee87cb1a4bcb807b83a12d745a1b5671b48c5d34f4aa4aeaceed5bad",
+        "status": "PRESENT"
+      }
+    }
+  ],
+  "reception_edges": [
+    {
+      "source": "Exod.13.2",
+      "target": "Luke.2.23",
+      "relation": "dedication formula correspondence",
+      "scope": "firstborn opener of womb; compare 13:12; no sacrifice of human firstborn implied"
+    },
+    {
+      "source": "Exod.13.19",
+      "target": "Heb.11.22",
+      "relation": "oath and bones reception",
+      "scope": "Genesis 50:25 oath and Exodus fulfillment stage"
+    },
+    {
+      "source": "Exod.14.22",
+      "target": "Heb.11.29",
+      "relation": "explicit historical narrative reception",
+      "scope": "faith and differing outcomes"
+    },
+    {
+      "source": "Exod.13.21",
+      "target": "1Cor.10.1",
+      "relation": "cloud narrative and typology",
+      "scope": "common experience"
+    },
+    {
+      "source": "Exod.14.22",
+      "target": "1Cor.10.2",
+      "relation": "explicit typological application",
+      "scope": "baptism into Moses; do not rewrite Exodus as physical immersion"
+    },
+    {
+      "source": "Exod.14.31",
+      "target": "Heb.3.5",
+      "relation": "servant role comparison",
+      "scope": "Moses servant in both; Christ as son in 3:6"
+    },
+    {
+      "source": "Exod.14.31",
+      "target": "Ps.106.12",
+      "relation": "belief and song reception",
+      "scope": "Hebrew 106:12 / Swete 105:12"
+    },
+    {
+      "source": "Exod.15.24",
+      "target": "Ps.106.13",
+      "relation": "belief then forgetting/complaint contextual comparison",
+      "scope": "recapitulation not precise new episode identification"
+    },
+    {
+      "source": "Exod.14.28",
+      "target": "Ps.106.11",
+      "relation": "narrative recapitulation",
+      "scope": "covered adversaries; no individual Pharaoh death inference"
+    },
+    {
+      "source": "Exod.15.1",
+      "target": "Rev.15.3",
+      "relation": "explicit song of Moses reception",
+      "scope": "also song of Lamb; no claim same lyrics or chronology"
+    },
+    {
+      "source": "Exod.15.24",
+      "target": "1Cor.10.5",
+      "relation": "contextual warning comparison",
+      "scope": "common deliverance and subsequent variable response; later examples in 10:6–10"
+    }
+  ],
+  "decisions": [
+    {
+      "reference": "Exod.13.1",
+      "status": "P",
+      "candidate": "YHWH spoke to Moses, saying,",
+      "basis_and_alternatives": "Speech introduction.",
+      "hebrew": {
+        "native_reference": "13.1",
+        "text": "וַיְדַבֵּ֥ר יְהוָ֖ה אֶל־מֹשֶׁ֥ה לֵּאמֹֽר׃",
+        "sha256": "dabaafd19339de911964c7e4206002d833da5960fc65032ed458b9bafd9dd873",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "13.1",
+        "text": "Εἶπεν δὲ Κύριος πρὸς Μωυσῆν λέγων",
+        "sha256": "1b497f58d4f196d18bac748a6b5c60717260f25a954e87549a8dc49ea9c30960",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "ccada8fd6fd6c80481629f7c96c3637057490bdfccc9e74e8b0869d226bef620",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.13.2",
+      "status": "P",
+      "candidate": "“Set apart for me every firstborn, every opener of the womb among the children of Israel, among humans and livestock. It is mine.”",
+      "basis_and_alternatives": "Qadash consecrate/set apart; ownership statement; dispositions distinguished in 13:12–15.",
+      "hebrew": {
+        "native_reference": "13.2",
+        "text": "קַדֶּשׁ־לִ֨י כָל־בְּכ֜וֹר פֶּ֤טֶר כָּל־רֶ֨חֶם֙ בִּבְנֵ֣י יִשְׂרָאֵ֔ל בָּאָדָ֖ם וּבַבְּהֵמָ֑ה לִ֖י הֽוּא׃",
+        "sha256": "c97e50a3beec3af3e748f8bb90d9a7d31a21572ee01076543b742597ef38f24c",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "13.2",
+        "text": "Ἁγίασόν μοι πᾶν πρωτότοκον πρωτογενὲς διανοῖγον πᾶσαν μήτραν ἐν τοῖς υἱοῖς Ἰσραὴλ ἀπὸ ἀνθρώπου ἕως κτήνους· ἐμοί ἐστιν.",
+        "sha256": "293a8335509283688046b8e163a3527e4816b2ef7d0c65706a3e18b4c080671c",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "87c4f96901f6cc60eb60a2ffb3df10d0c0935bcf9ab2239d35ddfdffc8aab952",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.13.3",
+      "status": "P",
+      "candidate": "Moses said to the people, “Remember this day when you went out from Egypt, from the house of slavery, for by strength of hand YHWH brought you out from here. No leavened thing shall be eaten.",
+      "basis_and_alternatives": "Memorial and divine deliverance.",
+      "hebrew": {
+        "native_reference": "13.3",
+        "text": "וַיֹּ֨אמֶר מֹשֶׁ֜ה אֶל־הָעָ֗ם זָכ֞וֹר אֶת־הַיּ֤וֹם הַזֶּה֙ אֲשֶׁ֨ר יְצָאתֶ֤ם מִמִּצְרַ֨יִם֙ מִבֵּ֣ית עֲבָדִ֔ים כִּ֚י בְּחֹ֣זֶק יָ֔ד הוֹצִ֧יא יְהֹוָ֛ה אֶתְכֶ֖ם מִזֶּ֑ה וְלֹ֥א יֵאָכֵ֖ל חָמֵֽץ׃",
+        "sha256": "e38ceecdb18b714eb3de3a755bba31d77ac64170f53fd68ae84537452666962f",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "13.3",
+        "text": "Εἶπεν δὲ Μωυσῆς πρὸς τὸν λαόν Μνημονεύετε τὴν ἡμέραν ταύτην ἐν ᾗ ἐξήλθατε ἐκ γῆς Αἰγύπτου, ἐξ οἴκου δουλίας· ἐν γὰρ χειρὶ κραταιᾷ ἐξήγαγεν ὑμᾶς Κύριος ἐντεῦθεν· καὶ οὐ βρωθήσεται ζύμη.",
+        "sha256": "70fc46487a4f10adadbbafaf06772a9a52325dff48aba83bdf1670f3d57e7442",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "c0540b2ce56e4f76590b099e3cdbfa7b1509ba0c1ec592bc23daa7fa99cb9086",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.13.4",
+      "status": "P",
+      "candidate": "Today you are going out, in the month of Aviv.",
+      "basis_and_alternatives": "Aviv retained month name, associated with ripening grain.",
+      "hebrew": {
+        "native_reference": "13.4",
+        "text": "הַיּ֖וֹם אַתֶּ֣ם יֹצְאִ֑ים בְּחֹ֖דֶשׁ הָאָבִֽיב׃",
+        "sha256": "8768d11c2cfde6c66f95ce961a0430328e46aec205c0d972280272afa0e104f2",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "13.4",
+        "text": "ἐν γὰρ τῇ σήμερον ὑμεῖς ἐκπορεύεσθε ἐν μηνὶ τῶν νέων.",
+        "sha256": "f77bfaa921713f01decb5c4772b015b8ea8deca7e2f1984c18fc9a96e5042f15",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "a25721335559c2f84aa013a7297011528774355e1fe0307d411418ab391df8b3",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.13.5",
+      "status": "P",
+      "candidate": "When YHWH brings you into the land of the Canaanite, the Hittite, the Amorite, the Hivite and the Jebusite, which he swore to your fathers to give you, a land flowing with milk and honey, you shall perform this service in this month.",
+      "basis_and_alternatives": "Land grant and future ritual obligation distinguished from departure.",
+      "hebrew": {
+        "native_reference": "13.5",
+        "text": "וְהָיָ֣ה כִֽי־יְבִֽיאֲךָ֣ יְהוָ֡ה אֶל־אֶ֣רֶץ הַֽ֠כְּנַעֲנִי וְהַחִתִּ֨י וְהָאֱמֹרִ֜י וְהַחִוִּ֣י וְהַיְבוּסִ֗י אֲשֶׁ֨ר נִשְׁבַּ֤ע לַאֲבֹתֶ֨יךָ֙ לָ֣תֶת לָ֔ךְ אֶ֛רֶץ זָבַ֥ת חָלָ֖ב וּדְבָ֑שׁ וְעָבַדְתָּ֛ אֶת־הָעֲבֹדָ֥ה הַזֹּ֖את בַּחֹ֥דֶשׁ הַזֶּֽה׃",
+        "sha256": "8cb58c423a2381f352ad590568eb0e1457fd4a2cb7c14c2ec6c5119956092a57",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "13.5",
+        "text": "καὶ ἔσται ἡνίκα ἐὰν εἰσαγάγῃ σε Κύριος ὁ θεός σου εἰς τὴν γῆν τῶν Χαναναίων καὶ Χετταίων καὶ Εὑαίων καὶ Γεργεσαίων καὶ Ἀμορραίων καὶ Φερεζαίων καὶ Ἰεβουσαίων, ἣν ὤμοσεν τοῖς πατράσιν σου δοῦναί σοι, γῆν ῥέουσαν γάλα καὶ μέλι, καὶ ποιήσεις τὴν λατρίαν ταύτην ἐν τῷ μηνὶ τούτῳ.",
+        "sha256": "1c1e644aecea8d2f4d9623dc6caed9cf5419f664172c0d5b8421f7a496c711ee",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "1742b49bd2c964ef8b7b7ac3dfdb52a7e1303965d6c319ccb53d127cf1906319",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.13.6",
+      "status": "P",
+      "candidate": "Seven days you shall eat unleavened bread, and on the seventh day there shall be a feast to YHWH.",
+      "basis_and_alternatives": "Specified feast day.",
+      "hebrew": {
+        "native_reference": "13.6",
+        "text": "שִׁבְעַ֥ת יָמִ֖ים תֹּאכַ֣ל מַצֹּ֑ת וּבַיּוֹם֙ הַשְּׁבִיעִ֔י חַ֖ג לַיהוָֽה׃",
+        "sha256": "c1fb777ef5eba25b2f70a5752faa35638ee763db14aa2609de2b69aaa5ea8bef",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "13.6",
+        "text": "ἓξ ἡμέρας ἔδεσθε ἄζυμα, τῇ δὲ ἡμέρᾳ τῇ ἑβδόμῃ ἑορτὴ Κυρίου·",
+        "sha256": "b1b2b38f47e8c900ca7b9f4f9005bc686023633ef3b902fc0558a81fe965e5c2",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "e4086d4da8248c65b31b6388c8a38fac73939bb75fce88643d7baeb1f697ce4a",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.13.7",
+      "status": "P",
+      "candidate": "Unleavened bread shall be eaten throughout the seven days. Nothing leavened shall be seen with you, and no leaven shall be seen with you anywhere within your territory.",
+      "basis_and_alternatives": "Chametz leavened food, seor starter/leaven.",
+      "hebrew": {
+        "native_reference": "13.7",
+        "text": "מַצּוֹת֙ יֵֽאָכֵ֔ל אֵ֖ת שִׁבְעַ֣ת הַיָּמִ֑ים וְלֹֽא־יֵרָאֶ֨ה לְךָ֜ חָמֵ֗ץ וְלֹֽא־יֵרָאֶ֥ה לְךָ֛ שְׂאֹ֖ר בְּכָל־גְּבֻלֶֽךָ׃",
+        "sha256": "c9da6b62d24f350f756e286580419a33bc0416e6df8ff63b407e2c40ab44d9d9",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "13.7",
+        "text": "ἄζυμα ἔδεσθε ἑπτὰ ἡμέρας, οὐκ ὀφθήσεταί σοι ζυμωτὸν οὐδὲ ἔσται σοι ζύμη ἐν πᾶσιν τοῖς ὁρίοις σου.",
+        "sha256": "c7a3631b966ac6817ecad8f871f0504d28c16c4c0619773f0d5a6d37cee59cd3",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "0020a6864d467c68c0d6406557cae105bc76f8d1e479e79e0e6264cfa2f3949e",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.13.8",
+      "status": "O",
+      "candidate": "You shall tell your son on that day, saying, ‘It is because of this that YHWH acted for me when I went out from Egypt.’",
+      "basis_and_alternatives": "Baavur zeh causal/deictic relation; possible ritual response formula; first-person intergenerational narration.",
+      "hebrew": {
+        "native_reference": "13.8",
+        "text": "וְהִגַּדְתָּ֣ לְבִנְךָ֔ בַּיּ֥וֹם הַה֖וּא לֵאמֹ֑ר בַּעֲב֣וּר זֶ֗ה עָשָׂ֤ה יְהוָה֙ לִ֔י בְּצֵאתִ֖י מִמִּצְרָֽיִם׃",
+        "sha256": "8764d8e311c47a4d5927545c5d16f855b6311e84ee90ed235d6cccb3b17e5b31",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "13.8",
+        "text": "καὶ ἀναγγελεῖς τῷ υἱῷ σου ἐν τῇ ἡμέρᾳ ἐκείνῃ λέγων Διὰ τοῦτο ἐποίησεν Κύριος ὁ θεός μοι, ὡς ἐξεπορευόμην ἐξ Αἰγύπτου.",
+        "sha256": "e92662c2ba0eec5c148946745765908cba40e0d5e1dad0aabb5cf40551089533",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "99ea04bc0f86834b581b6743edf2a3c86e66147555b732be444c0e194241032d",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.13.9",
+      "status": "O",
+      "candidate": "It shall be for you a sign on your hand and a memorial between your eyes, so that YHWH's instruction may be in your mouth, for by a strong hand YHWH brought you out from Egypt.",
+      "basis_and_alternatives": "Hand/eyes/mouth sign and memory; physical versus metaphorical application remains open; Swete adds God.",
+      "hebrew": {
+        "native_reference": "13.9",
+        "text": "וְהָיָה֩ לְךָ֨ לְא֜וֹת עַל־יָדְךָ֗ וּלְזִכָּרוֹן֙ בֵּ֣ין עֵינֶ֔יךָ לְמַ֗עַן תִּהְיֶ֛ה תּוֹרַ֥ת יְהוָ֖ה בְּפִ֑יךָ כִּ֚י בְּיָ֣ד חֲזָקָ֔ה הוֹצִֽאֲךָ֥ יְהֹוָ֖ה מִמִּצְרָֽיִם׃",
+        "sha256": "58285d4d7fec954ec1086a319a2698b8272e52e5281ff285c8935fde1692f7d2",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "13.9",
+        "text": "καὶ ἔσται σοι σημεῖον ἐπὶ τῆς χειρός σου καὶ μνημόσυνον πρὸ ὀφθαλμῶν σου, ὅπως ἂν γένηται ὁ νόμος Κυρίου ἐν τῷ στόματί σου· ἐν γὰρ χειρὶ κραταιᾷ ἐξήγαγέν σε Κύριος ὁ θεὸς ἐξ Αἰγύπτου.",
+        "sha256": "4ea11d900cbb1a3d0b971c1828b9bf28a8d259b53c5cadb0cafb8f670d431b0e",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "e329d6986702ab18542a34cf91cdc1b43c01e9f18c15b149b13f61c338ec9610",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.13.10",
+      "status": "P",
+      "candidate": "You shall keep this statute at its appointed time from year to year.",
+      "basis_and_alternatives": "Idiomatic miyamim yamimah.",
+      "hebrew": {
+        "native_reference": "13.10",
+        "text": "וְשָׁמַרְתָּ֛ אֶת־הַחֻקָּ֥ה הַזֹּ֖את לְמוֹעֲדָ֑הּ מִיָּמִ֖ים יָמִֽימָה׃ ס",
+        "sha256": "944cfd74d31dc244e5f5b13e520cdc1f6d32e9acbae0fae7b4fedcaa8194018c",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "13.10",
+        "text": "καὶ φυλάξεσθε τὸν νόμον τοῦτον ἀφ᾽ ἡμερῶν εἰς ἡμέρας.",
+        "sha256": "13bc20135a145e584249f54042f664a7fe1136493e1727184bdc6a3c9b2c8e3d",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "a72dd4c0dffa959b230b065cd19809ad1824cdc095673d5ad1e4b9b904ded1cb",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.13.11",
+      "status": "P",
+      "candidate": "When YHWH brings you into the land of the Canaanite, as he swore to you and to your fathers, and gives it to you,",
+      "basis_and_alternatives": "Promise condition.",
+      "hebrew": {
+        "native_reference": "13.11",
+        "text": "וְהָיָ֞ה כִּֽי־יְבִֽאֲךָ֤ יְהוָה֙ אֶל־אֶ֣רֶץ הַֽכְּנַעֲנִ֔י כַּאֲשֶׁ֛ר נִשְׁבַּ֥ע לְךָ֖ וְלַֽאֲבֹתֶ֑יךָ וּנְתָנָ֖הּ לָֽךְ׃",
+        "sha256": "11a9bb5d3de695752d933ca93d78071c140d5e460ceae0e22313cfe6de40b1c0",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "13.11",
+        "text": "Καὶ ἔσται ὡς ἂν εἰσαγάγῃ σε Κύριος ὁ θεός σου εἰς τὴν γῆν τῶν Χαναναίων, ὃν τρόπον ὤμοσεν τοῖς πατράσιν σου, καὶ δώσει σοι αὐτήν,",
+        "sha256": "7a1a5b867f99cb3b09694ad2e87e6215e6a3390051885ab5a1ea61a8d3c0042c",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "be022f1f81ce7629c9091e3ce0a7d7d065faea1e1f774cf7d38b0e70e64eaac2",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.13.12",
+      "status": "O",
+      "candidate": "you shall transfer every opener of the womb to YHWH, and every first issue of livestock that belongs to you—the males belong to YHWH.",
+      "basis_and_alternatives": "Avar Hiphil transfer/set apart; sheger rare offspring; male scope and specific exceptions.",
+      "hebrew": {
+        "native_reference": "13.12",
+        "text": "וְהַעֲבַרְתָּ֥ כָל־פֶּֽטֶר־רֶ֖חֶם לַֽיהֹוָ֑ה וְכָל־פֶּ֣טֶר ׀ שֶׁ֣גֶר בְּהֵמָ֗ה אֲשֶׁ֨ר יִהְיֶ֥ה לְךָ֛ הַזְּכָרִ֖ים לַיהוָֽה׃",
+        "sha256": "512b8b81880fdf257936ec60f7956e3bad50120c73b396455ec13b24b1b1496b",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "13.12",
+        "text": "καὶ ἀφελεῖς πᾶν διανοῖγον μήτραν, τὰ ἀρσενικά, τῷ κυρίῳ· πᾶν διανοῖγον μήτραν ἐκ τῶν βουκολίων ἢ ἐν τοῖς κτήνεσίν σου ὅσα ἐὰν γένηταί σοι, τὰ ἀρσενικὰ ἁγιάσεις τῷ κυρίῳ.",
+        "sha256": "e34fc8b5e1197f4132d0cb0be5e5161e2f6ece998c4aa2484b1d602ba4eee203",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "4f346087d6f64dc6b0d20928357b2c5a89d926bf2acc91d5a6147f1e39b14c21",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.13.13",
+      "status": "O",
+      "candidate": "Every first issue of a donkey you shall redeem with a young flock animal. If you do not redeem it, you shall break its neck. Every human firstborn among your sons you shall redeem.",
+      "basis_and_alternatives": "Padah redeem; seh sheep/goat; araph break neck, retained Swete instead lytrōsē redeem. Do not harmonize. Human redemption distinct.",
+      "hebrew": {
+        "native_reference": "13.13",
+        "text": "וְכָל־פֶּ֤טֶר חֲמֹר֙ תִּפְדֶּ֣ה בְשֶׂ֔ה וְאִם־לֹ֥א תִפְדֶּ֖ה וַעֲרַפְתּ֑וֹ וְכֹ֨ל בְּכ֥וֹר אָדָ֛ם בְּבָנֶ֖יךָ תִּפְדֶּֽה׃",
+        "sha256": "c944a9098898108919c55a5c60c844e6270d995822bf217cacbc2c5d311ce8fe",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "13.13",
+        "text": "πᾶν διανοῖγον μήτραν ὄνου ἀλλάξεις προβάτῳ· ἐὰν δὲ μὴ ἀλλάξῃς, λυτρώσῃ αὐτό· πᾶν πρωτότοκον ἀνθρώπου τῶν υἱῶν σου λυτρώσῃ.",
+        "sha256": "b8b6f1e4bce483a3bb797f8b5152500f347c40c8bbef54fdd4414f6a461b8301",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "35cec714a5215a4a82a1976dbc3f94431f61b67afad280564e7cb39aa8712d72",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.13.14",
+      "status": "P",
+      "candidate": "When your son asks you in time to come, saying, ‘What is this?’ you shall say to him, ‘By strength of hand YHWH brought us out from Egypt, from the house of slavery.",
+      "basis_and_alternatives": "Machar tomorrow/in time to come; generational explanation.",
+      "hebrew": {
+        "native_reference": "13.14",
+        "text": "וְהָיָ֞ה כִּֽי־יִשְׁאָלְךָ֥ בִנְךָ֛ מָחָ֖ר לֵאמֹ֣ר מַה־זֹּ֑את וְאָמַרְתָּ֣ אֵלָ֔יו בְּחֹ֣זֶק יָ֗ד הוֹצִיאָ֧נוּ יְהוָ֛ה מִמִּצְרַ֖יִם מִבֵּ֥ית עֲבָדִֽים׃",
+        "sha256": "7ad4a5e21bba53d32ea25b252491a89eb14681a775b38b482647a092cc121e31",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "13.14",
+        "text": "ἐὰν δὲ ἐρωτήσῃ σε ὁ υἱός σου μετὰ ταῦτα λέγων Τί τοῦτο; καὶ ἐρεῖς αὐτῷ ὅτι Ἐν χειρὶ κραταιᾷ ἐξήγαγεν Κύριος ἡμᾶς ἐκ γῆς Αἰγύπτου, ἐξ οἴκου δουλίας·",
+        "sha256": "94601f2478b31a1a1b51de6be841e6bb0b2bf191978228ce2dc0002b9fe6d986",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "7d8587908740758608440515adb5e980dc4ef574d8bcc99bcb0f53d7f59b7a0d",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.13.15",
+      "status": "O",
+      "candidate": "When Pharaoh stubbornly refused to send us away, YHWH killed every firstborn in the land of Egypt, from human firstborn to livestock firstborn. Therefore I sacrifice to YHWH every male opener of the womb, and every firstborn of my sons I redeem.’",
+      "basis_and_alternatives": "Qashah Hiphil Pharaoh subject in retrospective refusal; contrast divine qashah 7:3. Distinguish sacrifice and redemption; 13:13 donkey exception. Swete lacks explicit YHWH subject in killing clause.",
+      "hebrew": {
+        "native_reference": "13.15",
+        "text": "וַיְהִ֗י כִּֽי־הִקְשָׁ֣ה פַרְעֹה֮ לְשַׁלְּחֵנוּ֒ וַיַּהֲרֹ֨ג יְהֹוָ֤ה כָּל־בְּכוֹר֙ בְּאֶ֣רֶץ מִצְרַ֔יִם מִבְּכֹ֥ר אָדָ֖ם וְעַד־בְּכ֣וֹר בְּהֵמָ֑ה עַל־כֵּן֩ אֲנִ֨י זֹבֵ֜חַ לַֽיהוָ֗ה כָּל־פֶּ֤טֶר רֶ֨חֶם֙ הַזְּכָרִ֔ים וְכָל־בְּכ֥וֹר בָּנַ֖י אֶפְדֶּֽה׃",
+        "sha256": "b5ac8ddedb9390da5930eda2d42ede2d187be9c1b21f63e03a103015f587b0be",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "13.15",
+        "text": "ἡνίκα δὲ ἐσκλήρυνεν Φαραὼ ἐξαποστεῖλαι ἡμᾶς, ἀπέκτεινεν πᾶν πρωτότοκον ἐν γῇ Αἰγύπτῳ ἀπὸ πρωτοτόκων ἀνθρώπων ἕως πρωτοτόκων κτηνῶν· διὰ τοῦτο ἐγὼ θύω πᾶν πρωτότοκον τῷ κυρίῳ, πᾶν διανοῖγον μήτραν, τὰ ἀρσενικά, καὶ πᾶν πρωτότοκον τῶν υἱῶν μου λυτρώσομαι.",
+        "sha256": "0e17dfe9d2fa33ee5617ba08652377381339d674743f969eb24d02a9b24ce5b2",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "4b186a9236958ae4c537bd7a73559a6e9970f4ba333ff43a8ea145c72e22740e",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.13.16",
+      "status": "O",
+      "candidate": "It shall be for a sign on your hand and for a frontlet between your eyes, for by strength of hand YHWH brought us out from Egypt.”",
+      "basis_and_alternatives": "Totafot rare, frontlets/bands; precise form and application open.",
+      "hebrew": {
+        "native_reference": "13.16",
+        "text": "וְהָיָ֤ה לְאוֹת֙ עַל־יָ֣דְכָ֔ה וּלְטוֹטָפֹ֖ת בֵּ֣ין עֵינֶ֑יךָ כִּ֚י בְּחֹ֣זֶק יָ֔ד הוֹצִיאָ֥נוּ יְהוָ֖ה מִמִּצְרָֽיִם׃ ס",
+        "sha256": "151047dcf4824c378b56bd322b40612cc56a7bb436f2a7d7431be2ee5067bed8",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "13.16",
+        "text": "καὶ ἔσται εἰς σημεῖον ἐπὶ τῆς χειρός σου, καὶ ἀσάλευτον πρὸ ὀφθαλμῶν σου· ἐν γὰρ χειρὶ κραταιᾷ ἐξήγαγέν σε Κύριος ἐξ Αἰγύπτου.",
+        "sha256": "e927708747dd60737cbebc517add0b48c002e757c3990187f478a2052cb81690",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "c051298629b2644debafcc70ac721216fdea905de8292b90b7b9d994ea5e2f43",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.13.17",
+      "status": "P",
+      "candidate": "When Pharaoh sent the people away, God did not lead them by the way of the land of the Philistines, although it was near, for God said, “Lest the people change their minds when they see war and return to Egypt.”",
+      "basis_and_alternatives": "Route decision with explicit anticipated return risk; not shortest path only.",
+      "hebrew": {
+        "native_reference": "13.17",
+        "text": "וַיְהִ֗י בְּשַׁלַּ֣ח פַּרְעֹה֮ אֶת־הָעָם֒ וְלֹא־נָחָ֣ם אֱלֹהִ֗ים דֶּ֚רֶךְ אֶ֣רֶץ פְּלִשְׁתִּ֔ים כִּ֥י קָר֖וֹב ה֑וּא כִּ֣י ׀ אָמַ֣ר אֱלֹהִ֗ים פֶּֽן־יִנָּחֵ֥ם הָעָ֛ם בִּרְאֹתָ֥ם מִלְחָמָ֖ה וְשָׁ֥בוּ מִצְרָֽיְמָה׃",
+        "sha256": "a8c2941a67ab8090ad13193a1ea8cf51c42e782f5abce42b838e706bce29c0cb",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "13.17",
+        "text": "Ὡς δὲ ἐξαπέστειλεν Φαραὼ τὸν λαόν, οὐχ ὡδήγησεν αὐτοὺς ὁ θεὸς ὁδὸν γῆς Φυλιστιείμ, ὅτι ἐγγὺς ἦν· εἶπεν γὰρ ὁ θεός Μή ποτε μεταμελήσῃ τῷ λαῷ ἰδόντι πόλεμον, καὶ ἀποστρέψῃ εἰς Αἴγυπτον.",
+        "sha256": "661306a0588bae709332e95b9917d8f6521bd4044141d7c9a6acdf74d94f2d05",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "d438a294705a0c2bb7481c5ee5deab07c2e7c770570cdfe9ffcbb8c1fcae7816",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.13.18",
+      "status": "O",
+      "candidate": "God led the people around by the way of the wilderness toward the Sea of Reeds, and the children of Israel went up from the land of Egypt equipped.",
+      "basis_and_alternatives": "Chamushim equipped/armed, possibly formation; Swete fifth generation. Yam suph retained Sea of Reeds; Swete Red Sea; no geographic fix.",
+      "hebrew": {
+        "native_reference": "13.18",
+        "text": "וַיַּסֵּ֨ב אֱלֹהִ֧ים ׀ אֶת־הָעָ֛ם דֶּ֥רֶךְ הַמִּדְבָּ֖ר יַם־ס֑וּף וַחֲמֻשִׁ֛ים עָל֥וּ בְנֵי־יִשְׂרָאֵ֖ל מֵאֶ֥רֶץ מִצְרָֽיִם׃",
+        "sha256": "f4c7071cf4245da8e7f5986fa8f840c5f8f2bce6625e80700562145d2e7c0819",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "13.18",
+        "text": "καὶ ἐκύκλωσεν ὁ θεὸς τὸν λαὸν ὁδὸν τὴν εἰς τὴν ἔρημον, εἰς τὴν ἐρυθρὰν θάλασσαν· πέμπτῃ δὲ γενεᾷ ἀνέβησαν οἱ υἱοὶ Ἰσραὴλ ἐκ γῆς Αἰγύπτου.",
+        "sha256": "1a0af8c0e37d037b7dd75c2b8ea636e70f29a116449e6d83ffdfcdbef259f325",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "39d6be9a342e5d334838021176607a494ca40d87075a6249aa3c49d2c64b9859",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.13.19",
+      "status": "P",
+      "candidate": "Moses took Joseph's bones with him, for Joseph had solemnly made the children of Israel swear, saying, “God will surely attend to you, and you shall bring my bones up from here with you.”",
+      "basis_and_alternatives": "Paqad emphatic; Genesis 50:25 obligation, Hebrews 11:22 reception; bones carried, burial distinct.",
+      "hebrew": {
+        "native_reference": "13.19",
+        "text": "וַיִּקַּ֥ח מֹשֶׁ֛ה אֶת־עַצְמ֥וֹת יוֹסֵ֖ף עִמּ֑וֹ כִּי֩ הַשְׁבֵּ֨עַ הִשְׁבִּ֜יעַ אֶת־בְּנֵ֤י יִשְׂרָאֵל֙ לֵאמֹ֔ר פָּקֹ֨ד יִפְקֹ֤ד אֱלֹהִים֙ אֶתְכֶ֔ם וְהַעֲלִיתֶ֧ם אֶת־עַצְמֹתַ֛י מִזֶּ֖ה אִתְּכֶֽם׃",
+        "sha256": "9dc2516b18e6651c17a88210f64b0cb0477ad98ddea745499a5e458f902929c6",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "13.19",
+        "text": "Καὶ ἔλαβεν Μωυσῆς τὰ ὀστᾶ Ἰωσὴφ μεθ᾽ ἑαυτοῦ· ὅρκῳ γὰρ ὥρκισεν τοὺς υἱοὺς Ἰσραὴλ λέγων Ἐπισκοπῇ ἐπισκέψεται ὑμᾶς Κύριος, καὶ συνανοίσετέ μου τὰ ὀστᾶ ἐντεῦθεν μεθ᾽ ὑμῶν.",
+        "sha256": "6426de5688b3703af765422b3eb1867a109e07b52856d71b34dddf7771d8e793",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "941b59491b2653838807ffb49ed79c005ea4bdea38d17f25db34ab439d1d3980",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.13.20",
+      "status": "P",
+      "candidate": "They journeyed from Succoth and camped at Etham at the edge of the wilderness.",
+      "basis_and_alternatives": "Place names retained without coordinates.",
+      "hebrew": {
+        "native_reference": "13.20",
+        "text": "וַיִּסְע֖וּ מִסֻּכֹּ֑ת וַיַּחֲנ֣וּ בְאֵתָ֔ם בִּקְצֵ֖ה הַמִּדְבָּֽר׃",
+        "sha256": "c4d4c4d90180f14ce7c35213752a344278e099a701aafbe2059ebaacaa88a987",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "13.20",
+        "text": "Ἐξάραντες δὲ οἱ υἱοὶ Ἰσραὴλ ἐκ Σοκχὼθ ἐστρατοπέδευσαν ἐν Ὀθὸμ παρὰ τὴν ἔρημον.",
+        "sha256": "2948ebf817551b43791ccee8aa7842cfa6a954b24419acc685c0cfa86b2a6e0f",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "ca9bdd67b2485747937aa87e0f5135a9fc9fb156b33eeb58843f6fbb8842fa09",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.13.21",
+      "status": "O",
+      "candidate": "YHWH went ahead of them by day in a pillar of cloud to lead them along the way, and by night in a pillar of fire to give them light, so that they might travel by day and by night.",
+      "basis_and_alternatives": "Hebrew YHWH, Swete God; purpose clauses; compare messenger 14:19.",
+      "hebrew": {
+        "native_reference": "13.21",
+        "text": "וַֽיהוָ֡ה הֹלֵךְ֩ לִפְנֵיהֶ֨ם יוֹמָ֜ם בְּעַמּ֤וּד עָנָן֙ לַנְחֹתָ֣ם הַדֶּ֔רֶךְ וְלַ֛יְלָה בְּעַמּ֥וּד אֵ֖שׁ לְהָאִ֣יר לָהֶ֑ם לָלֶ֖כֶת יוֹמָ֥ם וָלָֽיְלָה׃",
+        "sha256": "697123475240bdb4db9e798749d0fdba0636851fd7d27037913c2d06f4b842e0",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "13.21",
+        "text": "ὁ δὲ θεὸς ἡγεῖτο αὐτῶν, ἡμέρας μὲν ἐν στύλῳ νεφέλης δεῖξαι αὐτοῖς τὴν ὁδόν, τὴν δὲ νύκτα ἐν στύλῳ πυρός·",
+        "sha256": "25b098f4cb04106c8a9a516ddd8957b0798acbdcd78a2273f5c4754802c50a84",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "fc142e518c223d714ef9299a0bf37011d11dbda3e682bb5315e366d287ebb928",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.13.22",
+      "status": "P",
+      "candidate": "The pillar of cloud by day and the pillar of fire by night did not depart from before the people.",
+      "basis_and_alternatives": "Continuity during guidance; 14:19 changes location, not necessarily cessation.",
+      "hebrew": {
+        "native_reference": "13.22",
+        "text": "לֹֽא־יָמִ֞ישׁ עַמּ֤וּד הֶֽעָנָן֙ יוֹמָ֔ם וְעַמּ֥וּד הָאֵ֖שׁ לָ֑יְלָה לִפְנֵ֖י הָעָֽם׃ פ",
+        "sha256": "52f0059a6745c6d4274eb1d93451103ad5d9118c22963e751d98b154c1dc0c73",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "13.22",
+        "text": "οὐκ ἐξέλιπεν δὲ ὁ στύλος τῆς νεφέλης ἡμέρας καὶ ὁ στύλος τοῦ πυρὸς νυκτὸς ἐναντίον τοῦ λαοῦ παντός.",
+        "sha256": "d9739e094a0e0de852108756ec76de459fc6c1ad4d43c08ce7ebfbb8063ba6ba",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "df4c30bed458b1fa5db31b2d00e799cd439e0c1f972d245b0f692bc5d185251e",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.14.1",
+      "status": "P",
+      "candidate": "YHWH spoke to Moses, saying,",
+      "basis_and_alternatives": "Speech introduction.",
+      "hebrew": {
+        "native_reference": "14.1",
+        "text": "וַיְדַבֵּ֥ר יְהֹוָ֖ה אֶל־מֹשֶׁ֥ה לֵּאמֹֽר׃",
+        "sha256": "5506518ddedf1da6afd95ac626e4e38dd609c5f88a17859c0d664ff89be59973",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "14.1",
+        "text": "Καὶ ἐλάλησεν Κύριος πρὸς Μωυσῆν λέγων",
+        "sha256": "2417e2e35d89955ad667aca9dfe200376e7b2c9bc011a114da96a007df9b8431",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "ccada8fd6fd6c80481629f7c96c3637057490bdfccc9e74e8b0869d226bef620",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.14.2",
+      "status": "P",
+      "candidate": "“Speak to the children of Israel, that they turn back and camp before Pi-hahiroth, between Migdol and the sea, before Baal-zephon. Opposite it you shall camp by the sea.",
+      "basis_and_alternatives": "Geographic relationships retained; precise site open.",
+      "hebrew": {
+        "native_reference": "14.2",
+        "text": "דַּבֵּר֮ אֶל־בְּנֵ֣י יִשְׂרָאֵל֒ וְיָשֻׁ֗בוּ וְיַחֲנוּ֙ לִפְנֵי֙ פִּ֣י הַחִירֹ֔ת בֵּ֥ין מִגְדֹּ֖ל וּבֵ֣ין הַיָּ֑ם לִפְנֵי֙ בַּ֣עַל צְפֹ֔ן נִכְח֥וֹ תַחֲנ֖וּ עַל־הַיָּֽם׃",
+        "sha256": "eea27bb0e44211d4d6819c09d4d7809fbc4ce877716b85162dc508770b6fb851",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "14.2",
+        "text": "Λάλησον τοῖς υἱοῖς Ἰσραήλ, καὶ ἀποστρέψαντες στρατοπεδευσάτωσαν ἀπέναντι τῆς ἐπαύλεως, ἀνὰ μέσον Μαγδώλου καὶ ἀνὰ μέσον τῆς θαλάσσης, ἐξ ἐναντίας Βεελσεπφών· ἐνώπιον αὐτῶν στρατοπεδεύσεις ἐπὶ τῆς θαλάσσης.",
+        "sha256": "3d4ec945e17d2f95c022e4e9845e8d3a35fb1271694ea8a5397398aa873a2d43",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "293bf70e363e05251a31fe55acf7ca1e406d5c0b58fdf9104e00e3b9989bd1dd",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.14.3",
+      "status": "O",
+      "candidate": "Pharaoh will say concerning the children of Israel, ‘They are bewildered in the land; the wilderness has shut them in.’",
+      "basis_and_alternatives": "Lamed concerning/to; navokh perplexed or entangled; prediction of speech.",
+      "hebrew": {
+        "native_reference": "14.3",
+        "text": "וְאָמַ֤ר פַּרְעֹה֙ לִבְנֵ֣י יִשְׂרָאֵ֔ל נְבֻכִ֥ים הֵ֖ם בָּאָ֑רֶץ סָגַ֥ר עֲלֵיהֶ֖ם הַמִּדְבָּֽר׃",
+        "sha256": "e8285c909e9ba8e942c03c11aeba637cb0733983e3fe1a450d161fbaef99e73b",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "14.3",
+        "text": "καὶ ἐρεῖ Φαραὼ τῷ λαῷ αὐτοῦ Οἱ υἱοὶ Ἰσραὴλ πλανῶνται οὗτοι ἐν τῇ γῇ· συνκέκλεικεν γὰρ αὐτοὺς ἡ ἔρημος.",
+        "sha256": "512c23587f9a6ba0f18a1d33c291b3e6fca223fb20f0b722c2a802c5f2eb2600",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "1aa82f27547b72342e4f918f69b8e9e13c4fc047e7a9259501dd877a32ab3b90",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.14.4",
+      "status": "P",
+      "candidate": "I will make Pharaoh's heart firm, and he will pursue them. I will gain honor through Pharaoh and through all his force, and the Egyptians will know that I am YHWH.” And they did so.",
+      "basis_and_alternatives": "Chazaq Piel prediction; kabed Niphal gain honor, not another heart-hardening clause.",
+      "hebrew": {
+        "native_reference": "14.4",
+        "text": "וְחִזַּקְתִּ֣י אֶת־לֵב־פַּרְעֹה֮ וְרָדַ֣ף אַחֲרֵיהֶם֒ וְאִכָּבְדָ֤ה בְּפַרְעֹה֙ וּבְכָל־חֵיל֔וֹ וְיָדְע֥וּ מִצְרַ֖יִם כִּֽי־אֲנִ֣י יְהוָ֑ה וַיַּֽעֲשׂוּ־כֵֽן׃",
+        "sha256": "7871c47c5ab21770d39089b04f4ae2219ecf7de58e3d776a0020c2f7e191b7ff",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "14.4",
+        "text": "ἐγὼ δὲ σκληρυνῶ τὴν καρδίαν Φαραώ, καὶ καταδιώξεται ὀπίσω αὐτῶν· καὶ ἐνδοξασθήσομαι ἐν Φαραὼ καὶ ἐν πάσῃ τῇ στρατιᾷ αὐτοῦ, καὶ γνώσονται πάντες οἱ Αἰγύπτιοι ὅτι ἐγώ εἰμι Κύριος. καὶ ἐποίησαν οὕτως.",
+        "sha256": "52a2306af5233b16a820c94862f2ed073ed934279daae6f750dcfb1e787ba7b8",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "51e0d1af4b71705c4879c41a1bf528f21ce4cc23b5bf0f4c03fa8c8acd8ec204",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.14.5",
+      "status": "P",
+      "candidate": "The king of Egypt was told that the people had fled, and the heart of Pharaoh and his servants was turned toward the people. They said, “What is this we have done, that we sent Israel away from serving us?”",
+      "basis_and_alternatives": "Haphak heart turned; grammar distinct from chazaq/kabed/qashah; stated regret.",
+      "hebrew": {
+        "native_reference": "14.5",
+        "text": "וַיֻּגַּד֙ לְמֶ֣לֶךְ מִצְרַ֔יִם כִּ֥י בָרַ֖ח הָעָ֑ם וַ֠יֵּהָפֵךְ לְבַ֨ב פַּרְעֹ֤ה וַעֲבָדָיו֙ אֶל־הָעָ֔ם וַיֹּֽאמרוּ֙ מַה־זֹּ֣את עָשִׂ֔ינוּ כִּֽי־שִׁלַּ֥חְנוּ אֶת־יִשְׂרָאֵ֖ל מֵעָבְדֵֽנוּ׃",
+        "sha256": "6732309679f65bbb45b07a311b1f735460b868bc2134555f6bf2696a17d74d9e",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "14.5",
+        "text": "καὶ ἀνηγγέλη τῷ βασιλεῖ τῶν Αἰγυπτίων ὅτι πέφευγεν ὁ λαός· καὶ μετεστράφη ἡ καρδία Φαραὼ καὶ ἡ καρδία τῶν θεραπόντων αὐτοῦ ἐπὶ τὸν λαόν, καὶ εἶπαν Τί τοῦτο ἐποιήσαμεν τοῦ ἐξαποστεῖλαι τοὺς υἱοὺς Ἰσραὴλ τοῦ μὴ δουλεύειν ἡμῖν;",
+        "sha256": "4ca076075a1ee2d71077d808e347f2048083195ca44c7f52b6125695467d32a1",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "943bbea7422241397e491e55a563770f59f9c3f4a7ef0f4c0a21b2b35284ce97",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.14.6",
+      "status": "P",
+      "candidate": "He harnessed his chariot and took his people with him.",
+      "basis_and_alternatives": "Narrative preparation.",
+      "hebrew": {
+        "native_reference": "14.6",
+        "text": "וַיֶּאְסֹ֖ר אֶת־רִכְבּ֑וֹ וְאֶת־עַמּ֖וֹ לָקַ֥ח עִמּֽוֹ׃",
+        "sha256": "18f15cb123e56a1fa86a8207c8c473a75f14dbd73239b7502a02fae79a066910",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "14.6",
+        "text": "ἔζευξεν οὖν Φαραὼ τὰ ἅρματα αὐτοῦ, καὶ πάντα τὸν λαὸν αὐτοῦ συναπήγαγεν μεθ᾽ ἑαυτοῦ,",
+        "sha256": "0eb4c6463b7b34e9efbfc4358a942d07dd61f44da172e70fb921fb4f9fae1c07",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "9870355c8b1edfb5bcd8b69d3b0a6516f98e98594824dff81d1454e05169fbcb",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.14.7",
+      "status": "O",
+      "candidate": "He took six hundred choice chariots and all the chariots of Egypt, with officers over them all.",
+      "basis_and_alternatives": "Shalishim officers/third men; role nuance open.",
+      "hebrew": {
+        "native_reference": "14.7",
+        "text": "וַיִּקַּ֗ח שֵׁשׁ־מֵא֥וֹת רֶ֨כֶב֙ בָּח֔וּר וְכֹ֖ל רֶ֣כֶב מִצְרָ֑יִם וְשָׁלִשִׁ֖ם עַל־כֻּלּֽוֹ׃",
+        "sha256": "e8828f3e333b999832213e7041e9f0ebed395425369b5bad3d46408aeee75265",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "14.7",
+        "text": "καὶ λαβὼν ἑξακόσια ἅρματα ἐκλεκτὰ καὶ πᾶσαν τὴν ἵππον τῶν Αἰγυπτίων καὶ τριστάτας ἐπὶ πάντων.",
+        "sha256": "1e0702cd0181480d50e8a1db1a0a818cf8c68247429cfbdcbec4d3d69f093b9f",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "d90b5b68a2d27adcd4501aadb6f1ca38b23f0f8ac385b7d2ff25ae01b0604ea1",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.14.8",
+      "status": "O",
+      "candidate": "YHWH made the heart of Pharaoh king of Egypt firm, and he pursued the children of Israel. The children of Israel were going out with a raised hand.",
+      "basis_and_alternatives": "Chazaq Piel narration; Swete explicitly adds servants' hearts; raised hand idiom defiance/boldness.",
+      "hebrew": {
+        "native_reference": "14.8",
+        "text": "וַיְחַזֵּ֣ק יְהֹוָ֗ה אֶת־לֵ֤ב פַּרְעֹה֙ מֶ֣לֶךְ מִצְרַ֔יִם וַיִּרְדֹּ֕ף אַחֲרֵ֖י בְּנֵ֣י יִשְׂרָאֵ֑ל וּבְנֵ֣י יִשְׂרָאֵ֔ל יֹצְאִ֖ים בְּיָ֥ד רָמָֽה׃",
+        "sha256": "079c773b671247a23565f196ba1099837fdc13b2fe2dddaa19d19e98dd8a087c",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "14.8",
+        "text": "καὶ ἐσκλήρυνεν Κύριος τὴν καρδίαν Φαραὼ βασιλέως Αἰγύπτου καὶ τῶν θεραπόντων αὐτοῦ, καὶ κατεδίωξεν ὀπίσω τῶν υἱῶν Ἰσραήλ· οἱ δὲ υἱοὶ Ἰσραὴλ ἐξεπορεύοντο ἐν χειρὶ ὑψηλῇ.",
+        "sha256": "17c4f2c919774bc8c7c368af55a6c8d6b8011e1625569feca0ae74583aa64e72",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "e4004429cb04029230eda03d05d59023b877a041f88001c2ff129607117f122e",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.14.9",
+      "status": "P",
+      "candidate": "The Egyptians pursued them and overtook them camped by the sea—all Pharaoh's chariot horses, his horsemen and his force—at Pi-hahiroth before Baal-zephon.",
+      "basis_and_alternatives": "Reported pursuit scope.",
+      "hebrew": {
+        "native_reference": "14.9",
+        "text": "וַיִּרְדְּפ֨וּ מִצְרַ֜יִם אַחֲרֵיהֶ֗ם וַיַּשִּׂ֤יגוּ אוֹתָם֙ חֹנִ֣ים עַל־הַיָּ֔ם כָּל־סוּס֙ רֶ֣כֶב פַּרְעֹ֔ה וּפָרָשָׁ֖יו וְחֵיל֑וֹ עַל־פִּי֙ הַֽחִירֹ֔ת לִפְנֵ֖י בַּ֥עַל צְפֹֽן׃",
+        "sha256": "24c1195cb032529a555919e28348951e3040854250dc5ba9cc591831e538544f",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "14.9",
+        "text": "καὶ κατεδίωξαν οἱ Αἰγύπτιοι ὀπίσω αὐτῶν, καὶ εὕροσαν αὐτοὺς παρεμβεβληκότας παρὰ τὴν θάλασσαν· καὶ πᾶσα ἡ ἵππος καὶ τὰ ἅρματα Φαραὼ καὶ οἱ ἱππεῖς καὶ ἡ στρατιὰ αὐτοῦ ἀπέναντι τῆς ἐπαύλεως, ἐξ ἐναντίας Βεελσεπφών.",
+        "sha256": "d2bac68ad1f95e7cbfcc78bb94f02e3511df099fc9c7372f0e2fe6325c753f09",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "7ef2c168fb7e0819b8c18d1944e9fa6092733d01f8d209be6d8326ed7c3938f2",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.14.10",
+      "status": "P",
+      "candidate": "Pharaoh drew near, and the children of Israel raised their eyes, and look, Egypt was advancing after them. They were very afraid, and the children of Israel cried out to YHWH.",
+      "basis_and_alternatives": "Fear and appeal.",
+      "hebrew": {
+        "native_reference": "14.10",
+        "text": "וּפַרְעֹ֖ה הִקְרִ֑יב וַיִּשְׂאוּ֩ בְנֵֽי־יִשְׂרָאֵ֨ל אֶת־עֵינֵיהֶ֜ם וְהִנֵּ֥ה מִצְרַ֣יִם ׀ נֹסֵ֣עַ אַחֲרֵיהֶ֗ם וַיִּֽירְאוּ֙ מְאֹ֔ד וַיִּצְעֲק֥וּ בְנֵֽי־יִשְׂרָאֵ֖ל אֶל־יְהוָֽה׃",
+        "sha256": "f653f2c603a5a851698a4a9293919a3b333b5a7307adcaeb0aa9b551bddeb392",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "14.10",
+        "text": "καὶ Φαραὼ προσῆγεν· καὶ ἀναβλέψαντες οἱ υἱοὶ Ἰσραὴλ τοῖς ὀφθαλμοῖς ὁρῶσιν, καὶ οἱ Αἰγύπτιοι ἐστρατοπέδευσαν ὀπίσω αὐτῶν, καὶ ἐφοβήθησαν σφόδρα. ἀνεβόησαν δὲ οἱ υἱοὶ Ἰσραὴλ πρὸς Κύριον·",
+        "sha256": "fe43df65fdc99dd5eb882acddda2f3601920ae5619d1f6d3bf169f37662c5c07",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "c11cf36bcda097e1e50a6bdaac8024233f2d68f20cc406d46fb741102d4a7bff",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.14.11",
+      "status": "P",
+      "candidate": "They said to Moses, “Was it for lack of graves in Egypt that you took us away to die in the wilderness? What is this you have done to us, bringing us out from Egypt?",
+      "basis_and_alternatives": "Rhetorical question, complaint.",
+      "hebrew": {
+        "native_reference": "14.11",
+        "text": "וַיֹּאמְרוּ֮ אֶל־מֹשֶׁה֒ הַֽמִבְּלִ֤י אֵין־קְבָרִים֙ בְּמִצְרַ֔יִם לְקַחְתָּ֖נוּ לָמ֣וּת בַּמִּדְבָּ֑ר מַה־זֹּאת֙ עָשִׂ֣יתָ לָּ֔נוּ לְהוֹצִיאָ֖נוּ מִמִּצְרָֽיִם׃",
+        "sha256": "e0c6114aa544160181f4adddfcf3cde60eebe699c0d4105880940f91cd6e8afb",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "14.11",
+        "text": "καὶ εἶπαν πρὸς Μωυσῆν Παρὰ τὸ μὴ ὑπάρχειν μνήματα ἐν γῇ Αἰγύπτῳ ἐξήγαγες ἡμᾶς θανατῶσαι ἐν τῇ ἐρήμῳ; τί τοῦτο ἐποίησας ἡμῖν, ἐξαγαγὼν ἐξ Αἰγύπτου;",
+        "sha256": "bc3ff3c97c9f4018bbaa9b7c85e841cb027c2033372be0938e5cfb7d506ac8a8",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "86433d1cd53a84290fdfc6530214c54a84b2cc180bb8a631cfa4a8b770e39cb8",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.14.12",
+      "status": "P",
+      "candidate": "Is this not the very thing we told you in Egypt, saying, Leave us alone that we may serve Egypt? For it is better for us to serve Egypt than to die in the wilderness.”",
+      "basis_and_alternatives": "Reported preference under fear; compare 13:17.",
+      "hebrew": {
+        "native_reference": "14.12",
+        "text": "הֲלֹא־זֶ֣ה הַדָּבָ֗ר אֲשֶׁר֩ דִּבַּ֨רְנוּ אֵלֶ֤יךָ בְמִצְרַ֨יִם֙ לֵאמֹ֔ר חֲדַ֥ל מִמֶּ֖נּוּ וְנַֽעַבְדָ֣ה אֶת־מִצְרָ֑יִם כִּ֣י ט֥וֹב לָ֨נוּ֙ עֲבֹ֣ד אֶת־מִצְרַ֔יִם מִמֻּתֵ֖נוּ בַּמִּדְבָּֽר׃",
+        "sha256": "d73ff6c1e2bfa0a3a3dbc3dec38b8c4e221d8a3a92aeaab8f33669d03c9ea70c",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "14.12",
+        "text": "οὐ τοῦτο ἦν τὸ ῥῆμα ὃ ἐλαλήσαμεν πρὸς σὲ ἐν Αἰγύπτῳ λέγοντες Πάρες ἡμᾶς ὅπως δουλεύσωμεν τοῖς Αἰγυπτίοις; κρεῖσσον γὰρ ἡμᾶς δουλεύειν τοῖς Αἰγυπτίοις ἢ ἀποθανεῖν ἐν τῇ ἐρήμῳ ταύτῃ.",
+        "sha256": "fa016e914c2adcdb2879fa61b6ee85ea5d8eec70d4f7ce77b98ac1acd2d6aef1",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "6a73f67c749338b92235f6d7103432e534812ffbea8283c0cff96478ac5b39b4",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.14.13",
+      "status": "P",
+      "candidate": "Moses said to the people, “Do not be afraid. Stand firm and see the deliverance of YHWH that he will perform for you today. For the Egyptians whom you have seen today, you shall never again see.",
+      "basis_and_alternatives": "Yeshuah deliverance in specific episode; olam here durable no-repeat wording; 14:15 subsequent advance command.",
+      "hebrew": {
+        "native_reference": "14.13",
+        "text": "וַיֹּ֨אמֶר מֹשֶׁ֣ה אֶל־הָעָם֮ אַל־תִּירָאוּ֒ הִֽתְיַצְב֗וּ וּרְאוּ֙ אֶת־יְשׁוּעַ֣ת יְהוָ֔ה אֲשֶׁר־יַעֲשֶׂ֥ה לָכֶ֖ם הַיּ֑וֹם כִּ֗י אֲשֶׁ֨ר רְאִיתֶ֤ם אֶת־מִצְרַ֨יִם֙ הַיּ֔וֹם לֹ֥א תֹסִ֛יפוּ לִרְאֹתָ֥ם ע֖וֹד עַד־עוֹלָֽם׃",
+        "sha256": "cd92c083eda6468c443e3ab615cd44c1c07210e4243be95938599d32cb4e31ad",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "14.13",
+        "text": "εἶπεν δὲ Μωυσῆς πρὸς τὸν λαόν Θαρσεῖτε· στῆτε καὶ ὁρᾶτε τὴν σωτηρίαν τὴν παρὰ τοῦ θεοῦ, ἣν ποιήσει ἡμῖν σήμερον· ὃν τρόπον γὰρ ἑωράκατε τοὺς Αἰγυπτίους σήμερον, οὐ προσθήσεσθε ἔτι ἰδεῖν αὐτοὺς εἰς τὸν αἰῶνα χρόνον·",
+        "sha256": "ef8ebce0ed99f25531e356dbd74d74a8f0d1e24777e73d37d79dc73498f82456",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "7bb522ba75c4adc10f87842db5e212f09d13d13052a78687411ae719854d9544",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.14.14",
+      "status": "P",
+      "candidate": "YHWH will fight for you, and you shall be silent.”",
+      "basis_and_alternatives": "Divine battle and human quietness; no general prohibition on action.",
+      "hebrew": {
+        "native_reference": "14.14",
+        "text": "יְהוָ֖ה יִלָּחֵ֣ם לָכֶ֑ם וְאַתֶּ֖ם תַּחֲרִישֽׁוּן׃ פ",
+        "sha256": "d2e4aaa4a98503b669a9ca6ad7536230dde95d058553c8606dd7e6721b1fa03a",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "14.14",
+        "text": "Κύριος πολεμήσει περὶ ὑμῶν, καὶ ὑμεῖς σιγήσετε.",
+        "sha256": "d96e43a516b8ae5007c90b2b82b1512751617a29ae69674cb83ce2df7bdb0edd",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "6f0f7337fef61e9864b797229deb9666bd269bb0969dcc79a03abe69e600e2c2",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.14.15",
+      "status": "P",
+      "candidate": "YHWH said to Moses, “Why do you cry out to me? Speak to the children of Israel, that they go forward.",
+      "basis_and_alternatives": "Distinct instruction after stand firm in 14:13.",
+      "hebrew": {
+        "native_reference": "14.15",
+        "text": "וַיֹּ֤אמֶר יְהוָה֙ אֶל־מֹשֶׁ֔ה מַה־תִּצְעַ֖ק אֵלָ֑י דַּבֵּ֥ר אֶל־בְּנֵי־יִשְׂרָאֵ֖ל וְיִסָּֽעוּ׃",
+        "sha256": "7e5e743183758035757771fbd191ce91ed6ff023866e741b67975cbcb5adf9c7",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "14.15",
+        "text": "Εἶπεν δὲ Κύριος πρὸς Μωυσῆν Τί βοᾷς πρὸς μέ; λάλησον τοῖς υἱοῖς Ἰσραὴλ καὶ ἀναζευξάτωσαν·",
+        "sha256": "95a9aaaf891b0afce8a7aee631b374ad45cf5ad2c414fae0ea241e1924356a7c",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "fbd09bb2f780fcb58b33339b030592165c86968bf114b73d746fbd0a892828a1",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.14.16",
+      "status": "P",
+      "candidate": "And you, raise your staff and stretch out your hand over the sea and split it, so that the children of Israel may enter into the midst of the sea on dry ground.",
+      "basis_and_alternatives": "Commanded representative action; fulfillment in 14:21–22.",
+      "hebrew": {
+        "native_reference": "14.16",
+        "text": "וְאַתָּ֞ה הָרֵ֣ם אֶֽת־מַטְּךָ֗ וּנְטֵ֧ה אֶת־יָדְךָ֛ עַל־הַיָּ֖ם וּבְקָעֵ֑הוּ וְיָבֹ֧אוּ בְנֵֽי־יִשְׂרָאֵ֛ל בְּת֥וֹךְ הַיָּ֖ם בַּיַּבָּשָֽׁה׃",
+        "sha256": "073d1420c83d67f0f032011053cd050af86b21a74d1963c1a9f2e116910dfb5c",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "14.16",
+        "text": "καὶ σὺ ἔπαρον τῇ ῥάβδῳ σου, καὶ ἔκτεινον τὴν χεῖρά σου ἐπὶ τὴν θάλασσαν καὶ ῥῆξον αὐτήν, καὶ εἰσελθάτωσαν οἱ υἱοὶ Ἰσραὴλ εἰς μέσον τῆς θαλάσσης κατὰ τὸ ξηρόν.",
+        "sha256": "78f7467dd6bd3c172fae712152f277c91a25089874f17fb9534963e64298d437",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "23afd8216e44b14ae4503fda2e81dde0584f74667f9808af5bd44ae287833a10",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.14.17",
+      "status": "O",
+      "candidate": "As for me, look, I am making the heart of Egypt firm, and they will come in after them. I will gain honor through Pharaoh and through all his force, through his chariotry and his horsemen.",
+      "basis_and_alternatives": "Chazaq Piel participle collective Egypt, Swete Pharaoh and all Egyptians explicit; kabed honor distinct.",
+      "hebrew": {
+        "native_reference": "14.17",
+        "text": "וַאֲנִ֗י הִנְנִ֤י מְחַזֵּק֙ אֶת־לֵ֣ב מִצְרַ֔יִם וְיָבֹ֖אוּ אַחֲרֵיהֶ֑ם וְאִכָּבְדָ֤ה בְּפַרְעֹה֙ וּבְכָל־חֵיל֔וֹ בְּרִכְבּ֖וֹ וּבְפָרָשָֽׁיו׃",
+        "sha256": "43f7a30d99af51d2a2b73c31671918e2fd8e30c73acaf68c60b3f31e8680a1a5",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "14.17",
+        "text": "καὶ ἰδοὺ ἐγὼ σκληρυνῶ τὴν καρδίαν Φαραὼ καὶ τῶν Αἰγυπτίων πάντων, καὶ εἰσελεύσονται ὀπίσω αὐτῶν· καὶ ἐνδοξασθήσομαι ἐν Φαραὼ καὶ ἐν πάσῃ τῇ στρατιᾷ αὐτοῦ καὶ ἐν τοῖς ἅρμασιν καὶ ἐν τοῖς ἵπποις αὐτοῦ.",
+        "sha256": "2144c13eb32e71d678e89700d78956796a349244c7859ffd9d380ec50d7ef7b2",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "001eca12f24c6fbed978000746c542349e5ee57e444ae65b42604bf887f96ebe",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.14.18",
+      "status": "P",
+      "candidate": "The Egyptians will know that I am YHWH when I gain honor through Pharaoh, through his chariotry and through his horsemen.”",
+      "basis_and_alternatives": "Knowledge purpose; honor root not heart hardening.",
+      "hebrew": {
+        "native_reference": "14.18",
+        "text": "וְיָדְע֥וּ מִצְרַ֖יִם כִּי־אֲנִ֣י יְהוָ֑ה בְּהִכָּבְדִ֣י בְּפַרְעֹ֔ה בְּרִכְבּ֖וֹ וּבְפָרָשָֽׁיו׃",
+        "sha256": "f0378cb822e27f14d8ee3156176ce5bbe53bf423faa4eccc66f75af43a39a91e",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "14.18",
+        "text": "καὶ γνώσονται πάντες οἱ Αἰγύπτιοι ὅτι ἐγώ εἰμι Κύριος, ἐνδοξαζομένου μου ἐν Φαραὼ καὶ ἐν τοῖς ἅρμασιν καὶ ἵπποις αὐτοῦ.",
+        "sha256": "3ccdafa8e39cb229976b12d6cd8bff9ae25ca2b4e90432bc1b993a2c850b3c68",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "c9131432480cabb73140f52d659d0ec67642bf41aa2c23f22c2b0d697d1832ba",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.14.19",
+      "status": "P",
+      "candidate": "The messenger of God who was going ahead of Israel's camp moved and went behind them. The pillar of cloud moved from before them and stood behind them.",
+      "basis_and_alternatives": "Malakh elohim and cloud separate grammatical subjects; coordinated position not identity proof.",
+      "hebrew": {
+        "native_reference": "14.19",
+        "text": "וַיִּסַּ֞ע מַלְאַ֣ךְ הָאֱלֹהִ֗ים הַהֹלֵךְ֙ לִפְנֵי֙ מַחֲנֵ֣ה יִשְׂרָאֵ֔ל וַיֵּ֖לֶךְ מֵאַחֲרֵיהֶ֑ם וַיִּסַּ֞ע עַמּ֤וּד הֶֽעָנָן֙ מִפְּנֵיהֶ֔ם וַיַּֽעֲמֹ֖ד מֵאַחֲרֵיהֶֽם׃",
+        "sha256": "e44c2e07510a4b47485f4d509ab34bafda0c31777aa614bd5da84513418665e5",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "14.19",
+        "text": "ἐξῆρεν δὲ ὁ ἄγγελος τοῦ θεοῦ ὁ προπορευόμενος τῆς παρεμβολῆς τῶν υἱῶν Ἰσραήλ, καὶ ἐπορεύθη ἐκ τῶν ὄπισθεν· ἐξῆρεν δὲ καὶ ὁ στύλος τῆς νεφέλης ἀπὸ προσώπου αὐτῶν, καὶ ἔστη ἐκ τῶν ὀπίσω αὐτῶν.",
+        "sha256": "45b181fae21800f0881f9d7ef1a59c2c4a1c0e6a2c6a43640f7bd51ee334a059",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "81abfbe8599b4029640db6a300055ff867b80d7a8a6bf8b454fa1a34ac5505fd",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.14.20",
+      "status": "O",
+      "candidate": "It came between the camp of Egypt and the camp of Israel. There were the cloud and the darkness, and it lit up the night, and neither drew near the other all the night.",
+      "basis_and_alternatives": "Subject of lighting implicit; Swete darkness and gloom, night passed; no invented division of illumination by camp.",
+      "hebrew": {
+        "native_reference": "14.20",
+        "text": "וַיָּבֹ֞א בֵּ֣ין ׀ מַחֲנֵ֣ה מִצְרַ֗יִם וּבֵין֙ מַחֲנֵ֣ה יִשְׂרָאֵ֔ל וַיְהִ֤י הֶֽעָנָן֙ וְהַחֹ֔שֶׁךְ וַיָּ֖אֶר אֶת־הַלָּ֑יְלָה וְלֹא־קָרַ֥ב זֶ֛ה אֶל־זֶ֖ה כָּל־הַלָּֽיְלָה׃",
+        "sha256": "6d430d8ea234fb1611e403ebfa599689a7dadd77832387e8ebf1de8bf86f3c1d",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "14.20",
+        "text": "καὶ εἰσῆλθεν ἀνὰ μέσον τῶν Αἰγυπτίων καὶ ἀνὰ μέσον τῆς παρεμβολῆς Ἰσραήλ, καὶ ἔστη· καὶ ἐγένετο σκότος καὶ γνόφος, καὶ διῆλθεν ἡ νύξ, καὶ οὐ συνέμιξαν ἀλλήλοις ὅλην τὴν νύκτα.",
+        "sha256": "06cdd5fa2f719ac90cf74ff976fe1e73172e65a164bc5b05a15c91a38885d0ec",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "42a8f91b042228e5031da75970fd67926e0e342dcbb32d93c16624dee64a6f45",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.14.21",
+      "status": "O",
+      "candidate": "Moses stretched out his hand over the sea, and YHWH drove the sea back by a strong east wind all night. He made the sea dry ground, and the waters split apart.",
+      "basis_and_alternatives": "Ruach qadim east wind, Swete south wind. Divine agency and instrumental wind, distinct from Moses gesture.",
+      "hebrew": {
+        "native_reference": "14.21",
+        "text": "וַיֵּ֨ט מֹשֶׁ֣ה אֶת־יָדוֹ֮ עַל־הַיָּם֒ וַיּ֣וֹלֶךְ יְהוָ֣ה ׀ אֶת־הַ֠יָּם בְּר֨וּחַ קָדִ֤ים עַזָּה֙ כָּל־הַלַּ֔יְלָה וַיָּ֥שֶׂם אֶת־הַיָּ֖ם לֶחָרָבָ֑ה וַיִּבָּקְע֖וּ הַמָּֽיִם׃",
+        "sha256": "5615e92e6c1b59f274e5f517c2155ae0e457f0c7fc28ff26186855f6029b6a18",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "14.21",
+        "text": "ἐξέτεινεν δὲ Μωυσῆς τὴν χεῖρα ἐπὶ τὴν θάλασσαν· καὶ ὑπήγαγεν Κύριος τὴν θάλασσαν ἐν ἀνέμῳ νότῳ βιαίῳ ὅλην τὴν νύκτα, καὶ ἐποίησεν τὴν θάλασσαν ξηράν, καὶ ἐσχίσθη τὸ ὕδωρ.",
+        "sha256": "d9ffadd88ef33c65ef74072012eeb3ceb917ab7fc42c90e0efb3930b3d4dd2be",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "a2333570293befc9baa5b2bd2d49bff8ca4b3516a5fef52aac23a5dd5a5ae630",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.14.22",
+      "status": "P",
+      "candidate": "The children of Israel entered into the midst of the sea on dry ground, and the waters were a wall for them on their right and on their left.",
+      "basis_and_alternatives": "Explicit dry ground and wall imagery.",
+      "hebrew": {
+        "native_reference": "14.22",
+        "text": "וַיָּבֹ֧אוּ בְנֵֽי־יִשְׂרָאֵ֛ל בְּת֥וֹךְ הַיָּ֖ם בַּיַּבָּשָׁ֑ה וְהַמַּ֤יִם לָהֶם֙ חֹמָ֔ה מִֽימִינָ֖ם וּמִשְּׂמֹאלָֽם׃",
+        "sha256": "b15a30ab34c39d45d2cdd4b93546613c4e93f4cfc062f0a62d62763da3e2aec6",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "14.22",
+        "text": "καὶ εἰσῆλθον οἱ υἱοὶ Ἰσραὴλ εἰς μέσον τῆς θαλάσσης κατὰ τὸ ξηρόν, καὶ τὸ ὕδωρ αὐτοῖς τεῖχος ἐκ δεξιῶν καὶ τεῖχος ἐξ εὐωνύμων·",
+        "sha256": "9d65c24a1d140294621547c1223000dfc866c365b23120b54029b532188101a0",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "bf52d489de354f20509c170a15484b875f982b283fbefbbffbd86ee14aeeeb20",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.14.23",
+      "status": "P",
+      "candidate": "The Egyptians pursued them and came after them—all Pharaoh's horses, his chariotry and his horsemen—into the midst of the sea.",
+      "basis_and_alternatives": "Collective pursuit; entrant scope.",
+      "hebrew": {
+        "native_reference": "14.23",
+        "text": "וַיִּרְדְּפ֤וּ מִצְרַ֨יִם֙ וַיָּבֹ֣אוּ אַחֲרֵיהֶ֔ם כֹּ֚ל ס֣וּס פַּרְעֹ֔ה רִכְבּ֖וֹ וּפָרָשָׁ֑יו אֶל־תּ֖וֹךְ הַיָּֽם׃",
+        "sha256": "0c6e8afbd9fa58d98c3e12cad5cf5aca8a34f072008ddd639ec3b2b823ff3195",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "14.23",
+        "text": "καὶ κατεδίωξαν οἱ Αἰγύπτιοι, καὶ εἰσῆλθον ὀπίσω αὐτῶν καὶ πᾶς ἵππος Φαραὼ καὶ τὰ ἅρματα καὶ οἱ ἀναβάται εἰς μέσον τῆς θαλάσσης.",
+        "sha256": "eab4dfdde50aba024ac26ce4f031aac1aab5df16661e5077901ec4b0be5e2c44",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "a1ca64f39b949bb0743cc304f4bc5aea9f862a6cc55a4b9a715d82eaa1e30a6d",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.14.24",
+      "status": "P",
+      "candidate": "At the morning watch YHWH looked down upon the camp of Egypt in a pillar of fire and cloud, and threw the camp of Egypt into confusion.",
+      "basis_and_alternatives": "Pillar fire and cloud; divine observation and action.",
+      "hebrew": {
+        "native_reference": "14.24",
+        "text": "וַֽיְהִי֙ בְּאַשְׁמֹ֣רֶת הַבֹּ֔קֶר וַיַּשְׁקֵ֤ף יְהוָה֙ אֶל־מַחֲנֵ֣ה מִצְרַ֔יִם בְּעַמּ֥וּד אֵ֖שׁ וְעָנָ֑ן וַיָּ֕הָם אֵ֖ת מַחֲנֵ֥ה מִצְרָֽיִם׃",
+        "sha256": "fd80abeaeccf27befa1018b970044ff3d0929057937e929b79cc80c94cdf47c7",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "14.24",
+        "text": "ἐγενήθη δὲ ἐν τῇ φυλακῇ τῇ ἑωθινῇ καὶ ἐπέβλεψεν Κύριος ἐπὶ τὴν παρεμβολὴν τῶν Αἰγυπτίων ἐν στύλῳ πυρὸς καὶ νεφέλης, καὶ συνετάραξεν τὴν παρεμβολὴν τῶν Αἰγυπτίων,",
+        "sha256": "21f292d798f1f4c12a5567a8ec9152083f2da28b8f1bc73e60224e2d008ea2a1",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "4fa9eee031d825f679a017454e231b8ea5187647df4e31e8aa520581b829ba8a",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.14.25",
+      "status": "O",
+      "candidate": "He removed the wheels of their chariots and made them drive with difficulty. Egypt said, “Let me flee from Israel, for YHWH is fighting for them against Egypt.”",
+      "basis_and_alternatives": "Hebrew removed wheel, Swete bound axles; singular collective speech; compare 14:14.",
+      "hebrew": {
+        "native_reference": "14.25",
+        "text": "וַיָּ֗סַר אֵ֚ת אֹפַ֣ן מַרְכְּבֹתָ֔יו וַֽיְנַהֲגֵ֖הוּ בִּכְבֵדֻ֑ת וַיֹּ֣אמֶר מִצְרַ֗יִם אָנ֨וּסָה֙ מִפְּנֵ֣י יִשְׂרָאֵ֔ל כִּ֣י יְהוָ֔ה נִלְחָ֥ם לָהֶ֖ם בְּמִצְרָֽיִם פ",
+        "sha256": "2cb978d607b4435625e9a7d1b2d297585b8ff842547234a8076a7f7522642199",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "14.25",
+        "text": "καὶ συνέδησεν τοὺς ἄξονας τῶν ἁρμάτων αὐτῶν, καὶ ἤγαγεν αὐτοὺς μετὰ βίας. καὶ εἶπαν οἱ Αἰγύπτιοι Φύγωμεν ἀπὸ προσώπου Ἰσραήλ· ὁ γὰρ κύριος πολεμεῖ περὶ αὐτῶν τοὺς Αἰγυπτίους.",
+        "sha256": "aaa068a183f9d4a4e810531ae2241b53bccd803f48fe3c2a5e2250c7497d210e",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "339ffe45565b17d444314b41bb8af0a10bdb5a5f1af11fd5d7c4c345237ebdb0",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.14.26",
+      "status": "P",
+      "candidate": "YHWH said to Moses, “Stretch out your hand over the sea so that the waters return upon Egypt, upon its chariotry and upon its horsemen.”",
+      "basis_and_alternatives": "Second commanded representative action.",
+      "hebrew": {
+        "native_reference": "14.26",
+        "text": "וַיֹּ֤אמֶר יְהוָה֙ אֶל־מֹשֶׁ֔ה נְטֵ֥ה אֶת־יָדְךָ֖ עַל־הַיָּ֑ם וְיָשֻׁ֤בוּ הַמַּ֨יִם֙ עַל־מִצְרַ֔יִם עַל־רִכְבּ֖וֹ וְעַל־פָּרָשָֽׁיו׃",
+        "sha256": "05131b9929d7d3614b38558a3c2f8f4e3a712323c00958247f1ec7aa857708a2",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "14.26",
+        "text": "Εἶπεν δὲ Κύριος πρὸς Μωυσῆν Ἔκτεινον τὴν χεῖρά σου ἐπὶ τὴν θάλασσαν, καὶ ἀποκαταστήτω τὸ ὕδωρ καὶ ἐπικαλυψάτω τοὺς Αἰγυπτίους, ἐπί τε τὰ ἅρματα καὶ τοὺς ἀναβάτας.",
+        "sha256": "b159ea8e14e27146c1ca150606677ebbd9074ed4a7031bc6ec07fdda57051087",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "4a18ca62272e1c431b5147877a12b76a94b3d0792b7dce86b72667f36d2c07ef",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.14.27",
+      "status": "O",
+      "candidate": "Moses stretched out his hand over the sea, and as morning approached the sea returned to its usual strength. Egypt was fleeing to meet it, and YHWH shook Egypt off into the midst of the sea.",
+      "basis_and_alternatives": "Etan usual/steady strength; naar shake off; Swete different action wording.",
+      "hebrew": {
+        "native_reference": "14.27",
+        "text": "וַיֵּט֩ מֹשֶׁ֨ה אֶת־יָד֜וֹ עַל־הַיָּ֗ם וַיָּ֨שָׁב הַיָּ֜ם לִפְנ֥וֹת בֹּ֨קֶר֙ לְאֵ֣יתָנ֔וֹ וּמִצְרַ֖יִם נָסִ֣ים לִקְרָאת֑וֹ וַיְנַעֵ֧ר יְהוָ֛ה אֶת־מִצְרַ֖יִם בְּת֥וֹךְ הַיָּֽם׃",
+        "sha256": "e42b1f9f0e0fdc083b1e2c417c3de7c06b15f97cedee39c6828291833ecdf403",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "14.27",
+        "text": "ἐξέτεινεν δὲ Μωυσῆς τὴν χεῖρα ἐπὶ τὴν θάλασσαν, καὶ ἀπεκατέστη τὸ ὕδωρ πρὸς ἡμέραν ἐπὶ χώρας· οἱ δὲ Αἰγύπτιοι ἔφυγον ὑπὸ τὸ ὕδωρ, καὶ ἐξετίναξεν Κύριος τοὺς Αἰγυπτίους μέσον τῆς θαλάσσης.",
+        "sha256": "1eddd82d7d9238b06658c395be82f696dc7b1272b1da717cb126e0ed33878835",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "0a516d8895260ebe60851b9eb4a2249c29c63a74c0da9d2252fa1c3a8e851ce5",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.14.28",
+      "status": "P",
+      "candidate": "The waters returned and covered the chariotry and the horsemen, all Pharaoh's force that had entered after them into the sea. Not even one of them remained.",
+      "basis_and_alternatives": "Explicit entrant restriction, not all inhabitants of Egypt; Pharaoh's individual entry/fate not stated separately here.",
+      "hebrew": {
+        "native_reference": "14.28",
+        "text": "וַיָּשֻׁ֣בוּ הַמַּ֗יִם וַיְכַסּ֤וּ אֶת־הָרֶ֨כֶב֙ וְאֶת־הַפָּ֣רָשִׁ֔ים לְכֹל֙ חֵ֣יל פַּרְעֹ֔ה הַבָּאִ֥ים אַחֲרֵיהֶ֖ם בַּיָּ֑ם לֹֽא־נִשְׁאַ֥ר בָּהֶ֖ם עַד־אֶחָֽד׃",
+        "sha256": "8946d22394dd91ca00721572c189377b703608c89894aa2abf6848a145bdd0e0",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "14.28",
+        "text": "καὶ ἐπαναστραφὲν τὸ ὕδωρ ἐκάλυψεν τὰ ἅρματα καὶ τοὺς ἀναβάτας καὶ πᾶσαν τὴν δύναμιν Φαραώ, τοὺς εἰσπεπορευμένους ὀπίσω αὐτῶν εἰς τὴν θάλασσαν· καὶ οὐ κατελείφθη ἐξ αὐτῶν οὐδὲ εἷς.",
+        "sha256": "e5af13c47cb800a5f9d4851f504b88fc369402c5ab26c502efd7db2309f73b8e",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "0308324354e836b4e2685a6a90d5326a9aeadbb9002499f8665895b71ddf60af",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.14.29",
+      "status": "P",
+      "candidate": "But the children of Israel had walked on dry ground in the midst of the sea, and the waters were a wall for them on their right and on their left.",
+      "basis_and_alternatives": "Contrast outcome; retrospective recapitulation.",
+      "hebrew": {
+        "native_reference": "14.29",
+        "text": "וּבְנֵ֧י יִשְׂרָאֵ֛ל הָלְכ֥וּ בַיַּבָּשָׁ֖ה בְּת֣וֹךְ הַיָּ֑ם וְהַמַּ֤יִם לָהֶם֙ חֹמָ֔ה מִֽימִינָ֖ם וּמִשְּׂמֹאלָֽם",
+        "sha256": "123eb78a53c5a5421a9719d7827acd6bb92bdc55f663603d38239ceb3eb7ed06",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "14.29",
+        "text": "οἱ δὲ υἱοὶ Ἰσραὴλ ἐπορεύθησαν διὰ ξηρᾶς ἐν μέσῳ τῆς θαλάσσης, τὸ δὲ ὕδωρ αὐτοῖς τεῖχος ἐκ δεξιῶν καὶ τεῖχος ἐξ εὐωνύμων.",
+        "sha256": "2cdd947a0a755eb115ff53f9fb6840c98eccdc8dced1fb8a0ae865993f34e2e5",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "253538f9425b1bc9e282483b1ce9f2174046ce24385d19a0191fc48e19d6298b",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.14.30",
+      "status": "P",
+      "candidate": "On that day YHWH delivered Israel from the hand of Egypt, and Israel saw Egypt dead on the shore of the sea.",
+      "basis_and_alternatives": "Yasha episode-specific deliverance; collective Egypt.",
+      "hebrew": {
+        "native_reference": "14.30",
+        "text": "וַיּ֨וֹשַׁע יְהוָ֜ה בַּיּ֥וֹם הַה֛וּא אֶת־יִשְׂרָאֵ֖ל מִיַּ֣ד מִצְרָ֑יִם וַיַּ֤רְא יִשְׂרָאֵל֙ אֶת־מִצְרַ֔יִם מֵ֖ת עַל־שְׂפַ֥ת הַיָּֽם׃",
+        "sha256": "20ff518052589e490b91267733b3419e1cec62afefe1c9f9c88eff0a774748fc",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "14.30",
+        "text": "καὶ ἐρρύσατο Κύριος τὸν Ἰσραὴλ ἐν τῇ ἡμέρᾳ ἐκείνῃ ἐκ χειρὸς τῶν Αἰγυπτίων· καὶ ἴδεν Ἰσραὴλ τοὺς Αἰγυπτίους τεθνηκότας παρὰ τὸ χεῖλος τῆς θαλάσσης.",
+        "sha256": "9a66f2b8b562532073ec678a0b5f44268c43d134fd6add0e9068845ccbf4436a",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "96a1ae77f01e96c2b99c9678e403f99c3dca8acf4b0c7ea717f59b4c608c0a3f",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.14.31",
+      "status": "P",
+      "candidate": "Israel saw the great hand that YHWH had exercised against Egypt, and the people feared YHWH and trusted in YHWH and in Moses his servant.",
+      "basis_and_alternatives": "Aman Hiphil both objects; servant role explicitly marked; trust not proof of identical referents.",
+      "hebrew": {
+        "native_reference": "14.31",
+        "text": "וַיַּ֨רְא יִשְׂרָאֵ֜ל אֶת־הַיָּ֣ד הַגְּדֹלָ֗ה אֲשֶׁ֨ר עָשָׂ֤ה יְהוָה֙ בְּמִצְרַ֔יִם וַיִּֽירְא֥וּ הָעָ֖ם אֶת־יְהוָ֑ה וַיַּֽאֲמִ֨ינוּ֙ בַּֽיהוָ֔ה וּבְמֹשֶׁ֖ה עַבְדּֽוֹ׃ פ",
+        "sha256": "b04e774ac4cbe463b11d79d5a707933dc5f32fa905746390510428d3d823cd88",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "14.31",
+        "text": "ἴδεν δὲ Ἰσραὴλ τὴν χεῖρα τὴν μεγάλην, ἃ ἐποίησεν Κύριος τοῖς Αἰγυπτίοις· ἐφοβήθη δὲ ὁ λαὸς τὸν κύριον, καὶ ἐπίστευσαν τῷ θεῷ καὶ Μωυσῇ τῷ θεράποντι αὐτοῦ.",
+        "sha256": "114aea47e57b6018e66fd516f38734ba1728307d823a63f16f555c1d953bf1e2",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "3fc52594b7cec32ae0ee94a65c0074eff0f5b0969e9c88754e6f570b4536a5d2",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.15.1",
+      "status": "P",
+      "candidate": "Then Moses and the children of Israel sang this song to YHWH, saying: “I will sing to YHWH, for he has triumphed gloriously; horse and its rider he has hurled into the sea.",
+      "basis_and_alternatives": "Gaah infinitive absolute intensifies; narrative song.",
+      "hebrew": {
+        "native_reference": "15.1",
+        "text": "אָ֣ז יָשִֽׁיר־מֹשֶׁה֩ וּבְנֵ֨י יִשְׂרָאֵ֜ל אֶת־הַשִּׁירָ֤ה הַזֹּאת֙ לַֽיהוָ֔ה וַיֹּאמְר֖וּ לֵאמֹ֑ר אָשִׁ֤ירָה לַֽיהוָה֙ כִּֽי־גָאֹ֣ה גָּאָ֔ה ס֥וּס וְרֹכְב֖וֹ רָמָ֥ה בַיָּֽם׃",
+        "sha256": "fc400ddbbc7b7e1e3771ca10c0bbfed2bb9a900c4fe65e96894aa5c7d82bda36",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "15.1",
+        "text": "Τότε ᾖσεν Μωυσῆς καὶ οἱ υἱοὶ Ἰσραὴλ τὴν ᾠδὴν ταύτην τῷ θεῷ, καὶ εἶπαν λέγοντες ᾌσωμεν τῷ κυρίῳ, ἐνδόξως γὰρ δεδόξασται· ἵππον καὶ ἀναβάτην ἔρριψεν εἰς θάλασσαν.",
+        "sha256": "e8822551312a8e72735547a87022faf15086dd4614bea55a0cdd566a9d9b4d6b",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "e76066a1b8c1a360a8a8bd9538047e449ed5219c26f199f45f63bb594f85d0ca",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.15.2",
+      "status": "O",
+      "candidate": "Yah is my strength and my song, and he has become my deliverance. This is my God, and I will praise him; my father's God, and I will exalt him.",
+      "basis_and_alternatives": "Yah distinct short divine name; zimrat song/strength nuance; anvehu praise/adorn/dwell. Swete helper and protector, no Yah in line.",
+      "hebrew": {
+        "native_reference": "15.2",
+        "text": "עָזִּ֤י וְזִמְרָת֙ יָ֔הּ וַֽיְהִי־לִ֖י לִֽישׁוּעָ֑ה זֶ֤ה אֵלִי֙ וְאַנְוֵ֔הוּ אֱלֹהֵ֥י אָבִ֖י וַאֲרֹמְמֶֽנְהוּ׃",
+        "sha256": "7f496689e691a9560af6b8e027ff780f7208104db455d0606aeb0923ac5be2d4",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "15.2",
+        "text": "βοηθὸς καὶ σκεπαστὴς ἐγένετό μοι εἰς σωτηρίαν· οὗτός μου θεός, καὶ δοξάσω αὐτόν, θεὸς τοῦ πατρός μου, καὶ ὑψώσω αὐτόν.",
+        "sha256": "1bf34dcdd08bfb23f8ce52711dab692d9d8194b7522e948b825c9efe819c54a7",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "7724385dd28827f1128215633083d6a2646932f026fae572dcb25ecceeedb9e5",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.15.3",
+      "status": "O",
+      "candidate": "YHWH is a man of war; YHWH is his name.",
+      "basis_and_alternatives": "Ish milchamah warrior idiom, not literal human embodiment; Swete Lord crushing wars.",
+      "hebrew": {
+        "native_reference": "15.3",
+        "text": "יְהוָ֖ה אִ֣ישׁ מִלְחָמָ֑ה יְהוָ֖ה שְׁמֽוֹ׃",
+        "sha256": "9b57849353eaa34a6aa895ba7d11aeb5651d9a04cb68b5c8685cb76d1efe4f78",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "15.3",
+        "text": "Κύριος συντρίβων πολέμους, Κύριος ὄνομα αὐτῷ.",
+        "sha256": "d4df79c2fbec35df7f7a27451d3f3bebc34a57508d20c0f35adf9c0e006e4beb",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "e1b61fb812a53213f696fedbf69b92b8a4ea16cf99e5fd96ba5b09e07641a2de",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.15.4",
+      "status": "P",
+      "candidate": "Pharaoh's chariots and his force he cast into the sea, and his chosen officers were sunk in the Sea of Reeds.",
+      "basis_and_alternatives": "Yam suph, officers as 14:7; no individual fate expansion.",
+      "hebrew": {
+        "native_reference": "15.4",
+        "text": "מַרְכְּבֹ֥ת פַּרְעֹ֛ה וְחֵיל֖וֹ יָרָ֣ה בַיָּ֑ם וּמִבְחַ֥ר שָֽׁלִשָׁ֖יו טֻבְּע֥וּ בְיַם־סֽוּף׃",
+        "sha256": "aa12bb0399bb27ecfbaf303e8efddcf4936a99598055b03cc2a796e32d11c8d4",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "15.4",
+        "text": "ἅρματα Φαραὼ καὶ τὴν δύναμιν αὐτοῦ ἔρριψεν εἰς θάλασσαν, ἐπιλέκτους ἀναβάτας τριστάτας· κατεπόθησαν ἐν ἐρυθρᾷ θαλάσσῃ.",
+        "sha256": "ec3f11d9b3c6537dad275133481da8ce38dbf74ef5f0b043506515d66623158d",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "550a5313ea7b0237649ec46935b7980759ed29f90bc410af6b98300e49ada951",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.15.5",
+      "status": "P",
+      "candidate": "The deeps covered them; they went down into the depths like a stone.",
+      "basis_and_alternatives": "Simile preserved.",
+      "hebrew": {
+        "native_reference": "15.5",
+        "text": "תְּהֹמֹ֖ת יְכַסְיֻ֑מוּ יָרְד֥וּ בִמְצוֹלֹ֖ת כְּמוֹ־אָֽבֶן׃",
+        "sha256": "a8bb13c46d45800cd2b0d264ed4868a7a9c9aef75bd6f20d130c621f3c0c5f97",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "15.5",
+        "text": "πόντῳ ἐκάλυψεν αὐτούς· κατέδυσαν εἰς βυθὸν ὡσεὶ λίθος.",
+        "sha256": "41d49697e09bfc60e4ccf5686e7442427d841ce81bd90341fede76d705d7a062",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "90f701555a4578a2353c6c0472186fb147874e795f8886aee89c06e43beb4eee",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.15.6",
+      "status": "P",
+      "candidate": "Your right hand, YHWH, is majestic in strength; your right hand, YHWH, shatters the enemy.",
+      "basis_and_alternatives": "Poetic parallel.",
+      "hebrew": {
+        "native_reference": "15.6",
+        "text": "יְמִֽינְךָ֣ יְהוָ֔ה נֶאְדָּרִ֖י בַּכֹּ֑חַ יְמִֽינְךָ֥ יְהוָ֖ה תִּרְעַ֥ץ אוֹיֵֽב׃",
+        "sha256": "b1c818df863b623afad2a3005cae9ab0267950f013e7dc425a20ed37c8760a77",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "15.6",
+        "text": "ἡ δεξιά σου, Κύριε, δεδόξασται ἐν ἰσχύι· ἡ δεξιά σου χείρ, Κύριε, ἔθραυσεν ἐχθρούς.",
+        "sha256": "4c376a7c19a20ea90d0829df121ee699c88bc18421cbd0d9d609c2ba54b4237b",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "082f67d93089841ffda8b758aa080af46069c66f77546d9736412eeb407e3c23",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.15.7",
+      "status": "P",
+      "candidate": "In the greatness of your majesty you overthrow those who rise against you; you send out your burning anger, and it consumes them like straw.",
+      "basis_and_alternatives": "Poetic metaphor.",
+      "hebrew": {
+        "native_reference": "15.7",
+        "text": "וּבְרֹ֥ב גְּאוֹנְךָ֖ תַּהֲרֹ֣ס קָמֶ֑יךָ תְּשַׁלַּח֙ חֲרֹ֣נְךָ֔ יֹאכְלֵ֖מוֹ כַּקַּֽשׁ׃",
+        "sha256": "6fa075a7bb9135085153a08d753b333d5dd80afc702ff39185b1b46ad8582f04",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "15.7",
+        "text": "καὶ τῷ πλήθει τῆς δόξης σου συνέτριψας τοὺς ὑπεναντίους· ἀπέστειλας τὴν ὀργήν σου, καὶ κατέφαγεν αὐτοὺς ὡς καλάμην.",
+        "sha256": "ca61453a0ad078d7668c85d2b2fa820e093528c57ecaf52b62b786b3a57e688d",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "6ab76d77be5e66fb17547edf697b7af608371a079b7ffd516d7e8c8c85d8220a",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.15.8",
+      "status": "O",
+      "candidate": "By the breath of your nostrils the waters piled up, the flowing waters stood like a heap, the deeps congealed in the heart of the sea.",
+      "basis_and_alternatives": "Ruach aph breath of nostrils, poetic agency; Swete pneuma of anger and wall imagery; narrative wind in 14:21, not a universal gloss.",
+      "hebrew": {
+        "native_reference": "15.8",
+        "text": "וּבְר֤וּחַ אַפֶּ֨יךָ֙ נֶ֣עֶרְמוּ מַ֔יִם נִצְּב֥וּ כְמוֹ־נֵ֖ד נֹזְלִ֑ים קָֽפְא֥וּ תְהֹמֹ֖ת בְּלֶב־יָֽם׃",
+        "sha256": "0ca02a912d2e935149762b3bde76c10009ff1eaa36dbef52abd3981ca1205aad",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "15.8",
+        "text": "καὶ διὰ πνεύματος τοῦ θυμοῦ σου διέστη τὸ ὕδωρ· ἐπάγη ὡσεὶ τεῖχος τὰ ὕδατα, ἐπάγη τὰ κύματα ἐν μέσῳ τῆς θαλάσσης.",
+        "sha256": "30a45359918d6316255a53531e5fe16360295a7227a49e50552c5a9aae85f31d",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "69bbe6aef7bff9f04ff9bd1766728c364d437063d6b89b105cf3e481a72e6917",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.15.9",
+      "status": "O",
+      "candidate": "The enemy said, ‘I will pursue, I will overtake, I will divide the spoil. My appetite will be satisfied with them; I will draw my sword; my hand will dispossess them.’",
+      "basis_and_alternatives": "Nephesh as appetite/desire or self; enemy speech; yarash Hiphil dispossess/destroy.",
+      "hebrew": {
+        "native_reference": "15.9",
+        "text": "אָמַ֥ר אוֹיֵ֛ב אֶרְדֹּ֥ף אַשִּׂ֖יג אֲחַלֵּ֣ק שָׁלָ֑ל תִּמְלָאֵ֣מוֹ נַפְשִׁ֔י אָרִ֣יק חַרְבִּ֔י תּוֹרִישֵׁ֖מוֹ יָדִֽי׃",
+        "sha256": "feeeab6a9c2cc157d11e358efc71d1f0c91f1840b42b89f3a4b6b61281687c43",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "15.9",
+        "text": "εἶπεν ὁ ἐχθρός Διώξας καταλήμψομαι· μεριῶ σκῦλα, ἐμπλήσω ψυχήν μου, ἀνελῶ τῇ μαχαίρῃ μου, κυριεύσει ἡ χείρ μου.",
+        "sha256": "77305235d2dea64cf92ecdad208d73582348c710025528729ab888da69024a6f",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "0edef1e5e5d6cd7c2ed01e7f324c2a1a5c39efd79cb8a5d6da0121b7636b886f",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.15.10",
+      "status": "O",
+      "candidate": "You blew with your breath; the sea covered them; they sank like lead in mighty waters.",
+      "basis_and_alternatives": "Nashaph blowing, ruach breath/wind; Swete sent your pneuma. Distinguish poetic description and literal referents.",
+      "hebrew": {
+        "native_reference": "15.10",
+        "text": "נָשַׁ֥פְתָּ בְרוּחֲךָ֖ כִּסָּ֣מוֹ יָ֑ם צָֽלֲלוּ֙ כַּֽעוֹפֶ֔רֶת בְּמַ֖יִם אַדִּירִֽים׃",
+        "sha256": "a4b40580ce65ad634a2824ba492107141177bf206ad86ddb856dd72baabfaee8",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "15.10",
+        "text": "ἀπέστειλας τὸ πνεῦμά σου, ἐκάλυψεν αὐτοὺς θάλασσα· ἔδυσαν ὡσεὶ μόλιβος ἐν ὕδατι σφοδρῷ.",
+        "sha256": "1f5a81b1244f992af60978c9de78870514c7175d5a1e0df0183879ca203d7bff",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "106754b5612f19850fd7063596ac8a52576771bc8f48e4d2059150e05ba8194d",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.15.11",
+      "status": "O",
+      "candidate": "Who is like you among the gods, YHWH? Who is like you, majestic in holiness, awesome in praises, doing wonders?",
+      "basis_and_alternatives": "Elim gods/mighty ones; rhetorical comparison, not complete ontological taxonomy; Greek among gods.",
+      "hebrew": {
+        "native_reference": "15.11",
+        "text": "מִֽי־כָמֹ֤כָה בָּֽאֵלִם֙ יְהוָ֔ה מִ֥י כָּמֹ֖כָה נֶאְדָּ֣ר בַּקֹּ֑דֶשׁ נוֹרָ֥א תְהִלֹּ֖ת עֹ֥שֵׂה פֶֽלֶא׃",
+        "sha256": "b498243d41e53ddeedd21417355febf2ee04db10093cac2b876b2bad8dc31605",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "15.11",
+        "text": "τίς ὅμοιός σοι ἐν θεοῖς, Κύριε; τίς ὅμοιός σοι; δεδοξασμένος ἐν ἁγίοις, θαυμαστὸς ἐν δόξαις, ποιῶν τέρατα.",
+        "sha256": "40e65d330d1d311ab6fa7b6dce1a516f926e58ac6facb8a8572d746f5adde379",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "cfb73825924c897eb2d8bb5903b9ba911b33a7e5575f3a026b7220e71455765b",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.15.12",
+      "status": "P",
+      "candidate": "You stretched out your right hand; the earth swallowed them.",
+      "basis_and_alternatives": "Poetic earth swallowing; not replacement of narrative waters.",
+      "hebrew": {
+        "native_reference": "15.12",
+        "text": "נָטִ֨יתָ֙ יְמִ֣ינְךָ֔ תִּבְלָעֵ֖מוֹ אָֽרֶץ׃",
+        "sha256": "4978bf82bea4b6717e05444b62a6efbec2287b0aa5ccbf3b0b31067b91512862",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "15.12",
+        "text": "ἐξέτεινας τὴν δεξιάν σου· κατέπιεν αὐτοὺς γῆ.",
+        "sha256": "52a179aafc96d76d6485c5c4acc492f04a9034ae5e066a6cd0d112c04be7a513",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "606928e6ee0223c293bde766190f338b080bd2dda3027b82bf6c99419062264a",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.15.13",
+      "status": "O",
+      "candidate": "In your steadfast love you guided this people whom you redeemed; in your strength you led them toward your holy dwelling.",
+      "basis_and_alternatives": "Chesed loyalty/steadfast love versus Swete righteousness; gaal redeem, distinct from padah 13:13; poetic completed language and anticipated arrival 15:17.",
+      "hebrew": {
+        "native_reference": "15.13",
+        "text": "נָחִ֥יתָ בְחַסְדְּךָ֖ עַם־ז֣וּ גָּאָ֑לְתָּ נֵהַ֥לְתָּ בְעָזְּךָ֖ אֶל־נְוֵ֥ה קָדְשֶֽׁךָ׃",
+        "sha256": "0c48ab17cda7410297ea164314b972758d1b3f3e77a06458c1154ec46fb822a0",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "15.13",
+        "text": "ὡδήγησας τῇ δικαιοσύνῃ σου τὸν λαόν σου τοῦτον ὃν ἐλυτρώσω, παρεκάλεσας τῇ ἰσχύι σου εἰς κατάλυμα ἅγιόν σου.",
+        "sha256": "4d33b36efeaf51a8f940562f57e4a103a59d75858092db3b1af49613ab0f980e",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "e0343ef24bcf2a38a09ab4bde15d8ae01f4f623391d451b0d8f02d6c5bdcd002",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.15.14",
+      "status": "P",
+      "candidate": "Peoples heard and trembled; anguish seized the inhabitants of Philistia.",
+      "basis_and_alternatives": "Poetic vision of impact.",
+      "hebrew": {
+        "native_reference": "15.14",
+        "text": "שָֽׁמְע֥וּ עַמִּ֖ים יִרְגָּז֑וּן חִ֣יל אָחַ֔ז יֹשְׁבֵ֖י פְּלָֽשֶׁת׃",
+        "sha256": "1f4f7b263f5c20b8d18b1b35b9ea7850757dffd16aa5017078e2639f4566bfae",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "15.14",
+        "text": "ἤκουσαν ἔθνη καὶ ὠργίσθησαν· ὠδῖνες ἔλαβον κατοικοῦντας Φυλιστιείμ.",
+        "sha256": "34b3b9c858e6dd6962a12ea5204b9fc17ba591fa3ea7717a618cc9bae5e4738a",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "79a1bd6c9ddcc2a2063467c20ea132923a8b8e2222e32250da08e9b2b428286e",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.15.15",
+      "status": "P",
+      "candidate": "Then the chiefs of Edom were dismayed; trembling seized the mighty ones of Moab; all the inhabitants of Canaan melted away.",
+      "basis_and_alternatives": "Poetic imagery; named peoples not evidence of contemporaneous independent reports.",
+      "hebrew": {
+        "native_reference": "15.15",
+        "text": "אָ֤ז נִבְהֲלוּ֙ אַלּוּפֵ֣י אֱד֔וֹם אֵילֵ֣י מוֹאָ֔ב יֹֽאחֲזֵ֖מוֹ רָ֑עַד נָמֹ֕גוּ כֹּ֖ל יֹשְׁבֵ֥י כְנָֽעַן׃",
+        "sha256": "383f075c1406ed1fd93ffc2be20fdc90e8a882f2d1747a24e747a35c1c37b21d",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "15.15",
+        "text": "τότε ἔσπευσαν ἡγεμόνες Ἐδώμ· καὶ ἄρχοντες Μωαβειτῶν, ἔλαβεν αὐτοὺς τρόμος· ἐτάκησαν πάντες οἱ κατοικοῦντες Χανάαν.",
+        "sha256": "d328efb1806689cea787d2a0b6c82be413b0efe13f1a4140718478dd00199c6a",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "e9d4394284380ccde86b1027f4c23abd4193df3ccb1a77745334daf8220c51ca",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.15.16",
+      "status": "O",
+      "candidate": "Terror and dread fall upon them; by the greatness of your arm they are still as stone, until your people pass over, YHWH, until this people whom you acquired pass over.",
+      "basis_and_alternatives": "Qanah acquire/possess, alternative create; yiqtol and poetic temporal force; Greek acquired.",
+      "hebrew": {
+        "native_reference": "15.16",
+        "text": "תִּפֹּ֨ל עֲלֵיהֶ֤ם אֵימָ֨תָה֙ וָפַ֔חַד בִּגְדֹ֥ל זְרוֹעֲךָ֖ יִדְּמ֣וּ כָּאָ֑בֶן עַד־יַעֲבֹ֤ר עַמְּךָ֙ יְהוָ֔ה עַֽד־יַעֲבֹ֖ר עַם־ז֥וּ קָנִֽיתָ׃",
+        "sha256": "869c64a722a6cecacb4b67314c16146f67dbf81b776e5a9ec9249052fd791277",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "15.16",
+        "text": "ἐπιπέσοι ἐπ᾽ αὐτοὺς τρόμος καὶ φόβος, μεγέθει βραχίονός σου ἀπολιθωθήτωσαν· ἕως ἂν παρέλθῃ ὁ λαός σου, Κύριε, ἕως ἂν παρέλθῃ ὁ λαός σου οὗτος ὃν ἐκτήσω.",
+        "sha256": "0713e10fc6eb9152dc83d098378879ea1b34355e0a2960eae0ae7ada431e3675",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "ea1c312793e02f0d823ecfaa79e5c8a747ce3c36fdde7d9ed7ca753242c0b9d4",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.15.17",
+      "status": "O",
+      "candidate": "You will bring them and plant them on the mountain of your inheritance, the place you made for your dwelling, YHWH, the sanctuary, Lord, which your hands established.",
+      "basis_and_alternatives": "Future bringing/planting and place already made in song; Swete imperative; sanctuary identity/location open.",
+      "hebrew": {
+        "native_reference": "15.17",
+        "text": "תְּבִאֵ֗מוֹ וְתִטָּעֵ֨מוֹ֙ בְּהַ֣ר נַחֲלָֽתְךָ֔ מָכ֧וֹן לְשִׁבְתְּךָ֛ פָּעַ֖לְתָּ יְהוָ֑ה מִקְּדָ֕שׁ אֲדֹנָ֖י כּוֹנְנ֥וּ יָדֶֽיךָ׃",
+        "sha256": "7ca187ee39a54402187107d5cf59b01e9de2cf9bcc6a1264ff83c0265dbb6e45",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "15.17",
+        "text": "εἰσαγαγὼν καταφύτευσον αὐτοὺς εἰς ὄρος κληρονομίας σου, εἰς ἕτοιμον κατοικητήριόν σου ὃ κατηρτίσω, Κύριε, ἁγίασμα, Κύριε, ὃ ἡτοίμασαν αἱ χεῖρές σου.",
+        "sha256": "6fc4de970cbc4f706ff2faa44375f81d79239cc65504da55838be96e91cb4b38",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "261565eba6d7cd33ad31cceb2677346338864792f0debaaa37daaa5f32dd5f3c",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.15.18",
+      "status": "P",
+      "candidate": "YHWH will reign for ever and ever.”",
+      "basis_and_alternatives": "Malk reign, olam vaed enduring formula.",
+      "hebrew": {
+        "native_reference": "15.18",
+        "text": "יְהוָ֥ה ׀ יִמְלֹ֖ךְ לְעֹלָ֥ם וָעֶֽד׃",
+        "sha256": "3fcfa495b9f2a5ff759d5e2687a2c87f6af91ee1d6848a6ce2fe34445f94dc9d",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "15.18",
+        "text": "Κύριος βασιλεύων τὸν αἰῶνα καὶ ἐπ᾽ αἰῶνα καὶ ἔτι.",
+        "sha256": "0d45be66a77f0a5eb187d2ea97ffcadd945f8bb74a2b25391e4f134526b83f5f",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "eefb65d153d46f9355529dc90987ab6058d4fa6563e2ac87aa1183fc2a40b73e",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.15.19",
+      "status": "P",
+      "candidate": "For Pharaoh's horses with his chariotry and his horsemen went into the sea, and YHWH returned the waters of the sea upon them, but the children of Israel walked on dry ground in the midst of the sea.",
+      "basis_and_alternatives": "Narrative explanation after song.",
+      "hebrew": {
+        "native_reference": "15.19",
+        "text": "כִּ֣י בָא֩ ס֨וּס פַּרְעֹ֜ה בְּרִכְבּ֤וֹ וּבְפָרָשָׁיו֙ בַּיָּ֔ם וַיָּ֧שֶׁב יְהוָ֛ה עֲלֵהֶ֖ם אֶת־מֵ֣י הַיָּ֑ם וּבְנֵ֧י יִשְׂרָאֵ֛ל הָלְכ֥וּ בַיַּבָּשָׁ֖ה בְּת֥וֹךְ הַיָּֽם׃ פ",
+        "sha256": "8a6ffba352d94e8e074d345138c09d2012a04e74febb6846276d88a20600b759",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "15.19",
+        "text": "Ὅτι εἰσῆλθεν ἵππος Φαραὼ σὺν ἅρμασιν καὶ ἀναβάταις εἰς θάλασσαν, καὶ ἐπήγαγεν ἐπ᾽ αὐτοὺς Κύριος τὸ ὕδωρ τῆς θαλάσσης· οἱ δὲ υἱοὶ Ἰσραὴλ ἐπορεύθησαν διὰ ξηρᾶς ἐν μέσῳ τῆς θαλάσσης.",
+        "sha256": "9a81e94d795c4a046a474948faf50c0ad8ad25fe5e508525c98c7c69bf014d6e",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "1bf31a35c18045fa45c39a24994c1b476644b628020ed4d01e1be8bd1931e186",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.15.20",
+      "status": "P",
+      "candidate": "Miriam the prophetess, Aaron's sister, took the frame drum in her hand, and all the women went out after her with frame drums and dances.",
+      "basis_and_alternatives": "Tof percussion; explicit prophetess title; women participation.",
+      "hebrew": {
+        "native_reference": "15.20",
+        "text": "וַתִּקַּח֩ מִרְיָ֨ם הַנְּבִיאָ֜ה אֲח֧וֹת אַהֲרֹ֛ן אֶת־הַתֹּ֖ף בְּיָדָ֑הּ וַתֵּצֶ֤אןָ כָֽל־הַנָּשִׁים֙ אַחֲרֶ֔יהָ בְּתֻפִּ֖ים וּבִמְחֹלֹֽת׃",
+        "sha256": "a02bca3da757c4736423b9ef52e84b38c8ac978bc22a0619487b6beb68ae0f90",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "15.20",
+        "text": "Λαβοῦσα δὲ Μαριὰμ ἡ προφῆτις ἡ ἀδελφὴ Ἀαρὼν τὸ τύμπανον ἐν τῇ χειρὶ αὐτῆς, καὶ ἐξήλθοσαν πᾶσαι αἱ γυναῖκες ὀπίσω αὐτῆς μετὰ τυμπάνων καὶ χορῶν.",
+        "sha256": "ad703e97543914a77c918a00113cfbfcca085e2717c0c34b211b64a57df5c624",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "45c9900db7e707b0d9931a13d2cdce20f12c2db897fc27454129731b681e9c34",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.15.21",
+      "status": "P",
+      "candidate": "Miriam answered them: “Sing to YHWH, for he has triumphed gloriously; horse and its rider he has hurled into the sea.”",
+      "basis_and_alternatives": "Responsive refrain, plural command.",
+      "hebrew": {
+        "native_reference": "15.21",
+        "text": "וַתַּ֥עַן לָהֶ֖ם מִרְיָ֑ם שִׁ֤ירוּ לַֽיהוָה֙ כִּֽי־גָאֹ֣ה גָּאָ֔ה ס֥וּס וְרֹכְב֖וֹ רָמָ֥ה בַיָּֽם׃ ס",
+        "sha256": "98a0be389ce6e847cab1242d1484f779daa807bbeacc172aab4c6b662e20ee43",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "15.21",
+        "text": "ἐξῆρχεν δὲ αὐτῶν Μαριὰμ λέγουσα ᾌσωμεν τῷ κυρίῳ, ἐνδόξως γὰρ δεδόξασται· ἵππον καὶ ἀναβάτην ἔρριψεν εἰς θάλασσαν.",
+        "sha256": "f4400cd618a9407bd674a320a180448ce711820c8b1aa379425300e530ea1f7e",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "1489cb6b8f42297c02ef711deff6bd10a30dfbabeb18c690c771154d45726383",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.15.22",
+      "status": "P",
+      "candidate": "Moses led Israel onward from the Sea of Reeds, and they went out to the wilderness of Shur. They walked three days in the wilderness and found no water.",
+      "basis_and_alternatives": "New episode after deliverance.",
+      "hebrew": {
+        "native_reference": "15.22",
+        "text": "וַיַּסַּ֨ע מֹשֶׁ֤ה אֶת־יִשְׂרָאֵל֙ מִיַּם־ס֔וּף וַיֵּצְא֖וּ אֶל־מִדְבַּר־שׁ֑וּר וַיֵּלְכ֧וּ שְׁלֹֽשֶׁת־יָמִ֛ים בַּמִּדְבָּ֖ר וְלֹא־מָ֥צְאוּ מָֽיִם׃",
+        "sha256": "c4b540759e0c10791f1c242581c010fcc87ec922ef43078ca7fd569dc1664da2",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "15.22",
+        "text": "Ἐξῆρεν δὲ Μωυσῆς τοὺς υἱοὺς Ἰσραὴλ ἀπὸ θαλάσσης ἐρυθρᾶς, καὶ ἤγαγεν αὐτοὺς εἰς τὴν ἔρημον Σούρ· καὶ ἐπορεύοντο τρεῖς ἡμέρας ἐν τῇ ἐρήμῳ καὶ οὐχ ηὕρισκον ὕδωρ ὥστε πιεῖν.",
+        "sha256": "163cdd42e43de6b5e8595f9f98d35bc30ee2d366709c3602a39f921b87dbaefe",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "1f2fecf2c3675526b0a25366bcd0a928b063e884d0d80f6d00dad7bf6ad49646",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.15.23",
+      "status": "P",
+      "candidate": "They came to Marah, but could not drink water from Marah because it was bitter. Therefore its name was called Marah.",
+      "basis_and_alternatives": "Hebrew bitter/marah wordplay.",
+      "hebrew": {
+        "native_reference": "15.23",
+        "text": "וַיָּבֹ֣אוּ מָרָ֔תָה וְלֹ֣א יָֽכְל֗וּ לִשְׁתֹּ֥ת מַ֨יִם֙ מִמָּרָ֔ה כִּ֥י מָרִ֖ים הֵ֑ם עַל־כֵּ֥ן קָרָֽא־שְׁמָ֖הּ מָרָֽה׃",
+        "sha256": "069d5a27c1d2bc3ec217ffc9b68d374aecab75854ae39f1817ec1861030d19f8",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "15.23",
+        "text": "Ἦλθον δὲ εἰς Μερρά, καὶ οὐκ ἠδύναντο πιεῖν ἐκ Μέρρας, πικρὸν γὰρ ἦν· διὰ τοῦτο ἐπωνόμασεν τὸ ὄνομα τοῦ τόπου ἐκείνου Πικρία.",
+        "sha256": "ee1cddfb1d759fb7b8e21dfd9da7267420fcac0bff684194869f07aea04758cc",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "60ea9540fafcb87c8f12120a7bb6f59ea665fc1a5dd8b8c0afe39f91cbd0c30e",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.15.24",
+      "status": "P",
+      "candidate": "The people murmured against Moses, saying, “What shall we drink?”",
+      "basis_and_alternatives": "Later complaint after 14:31 belief; compare Ps 106:12–13.",
+      "hebrew": {
+        "native_reference": "15.24",
+        "text": "וַיִּלֹּ֧נוּ הָעָ֛ם עַל־מֹשֶׁ֥ה לֵּאמֹ֖ר מַה־נִּשְׁתֶּֽה׃",
+        "sha256": "de1a3e61445904590b83a2043f0751cf189e951f7faad12ee436673430d49849",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "15.24",
+        "text": "καὶ διεγόγγυζεν ὁ λαὸς ἐπὶ Μωσῆν λέγοντες Τί πιόμεθα;",
+        "sha256": "28325bc9a4a88a30a4a7a88ba1354f589f33a1e3f02661a94026d2e28f641dbf",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "71b8e709d9ab48b25a8c7d160bee487827c1985bd4c32b88115ef371ee8ed659",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.15.25",
+      "status": "O",
+      "candidate": "He cried out to YHWH, and YHWH showed him a piece of wood. He threw it into the water, and the water became sweet. There he set for him a statute and an ordinance, and there he tested him.",
+      "basis_and_alternatives": "Etz tree/wood; pronoun referents and testing agency read in context; no natural mechanism inferred.",
+      "hebrew": {
+        "native_reference": "15.25",
+        "text": "וַיִּצְעַ֣ק אֶל־יְהוָ֗ה וַיּוֹרֵ֤הוּ יְהוָה֙ עֵ֔ץ וַיַּשְׁלֵךְ֙ אֶל־הַמַּ֔יִם וַֽיִּמְתְּק֖וּ הַמָּ֑יִם שָׁ֣ם שָׂ֥ם ל֛וֹ חֹ֥ק וּמִשְׁפָּ֖ט וְשָׁ֥ם נִסָּֽהוּ׃",
+        "sha256": "d8fb0e31be104edebeb4544bf1da3baf597b3d09ff6199f98227e57ca3232665",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "15.25",
+        "text": "ἐβόησεν δὲ Μωυσῆς πρὸς Κύριον· καὶ ἔδειξεν αὐτῷ Κύριος ξύλον, καὶ ἐνέβαλεν αὐτὸ εἰς τὸ ὕδωρ, καὶ ἐγλυκάνθη τὸ ὕδωρ. ἐκεῖ ἔθετο αὐτῷ δικαιώματα καὶ κρίσεις, καὶ ἐκεῖ ἐπείρασεν αὐτὸν",
+        "sha256": "d9a99f5369f0645c9ff0f3c490ceab21e55eb137af75721647bc0a6c61e51c7e",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "54e371d5cd899d6a48ab76a57e81105e469abe8fbadbe0cf7e2965c27a3d61ff",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.15.26",
+      "status": "P",
+      "candidate": "He said, “If you will truly listen to the voice of YHWH your God, do what is right in his eyes, give ear to his commandments and keep all his statutes, then none of the diseases I put upon Egypt will I put upon you, for I am YHWH who heals you.”",
+      "basis_and_alternatives": "Conjunctive conditions and particular named disease scope; no general converse or universal health guarantee.",
+      "hebrew": {
+        "native_reference": "15.26",
+        "text": "וַיֹּאמֶר֩ אִם־שָׁמ֨וֹעַ תִּשְׁמַ֜ע לְק֣וֹל ׀ יְהוָ֣ה אֱלֹהֶ֗יךָ וְהַיָּשָׁ֤ר בְּעֵינָיו֙ תַּעֲשֶׂ֔ה וְהַֽאֲזַנְתָּ֙ לְמִצְוֺתָ֔יו וְשָׁמַרְתָּ֖ כָּל־חֻקָּ֑יו כָּֽל־הַמַּֽחֲלָ֞ה אֲשֶׁר־שַׂ֤מְתִּי בְמִצְרַ֨יִם֙ לֹא־אָשִׂ֣ים עָלֶ֔יךָ כִּ֛י אֲנִ֥י יְהוָ֖ה רֹפְאֶֽךָ׃ ס",
+        "sha256": "58b4477249abdff95897f5cca6b75b5d2bff478f103cc06e0b3edc0dda4fdc49",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "15.26",
+        "text": "καὶ εἶπεν Ἐὰν ἀκοῇ ἀκούσῃς τῆς φωνῆς Κυρίου τοῦ θεοῦ σου, καὶ τὰ ἀρεστὰ ἐναντίον αὐτοῦ ποιήσῃς, καὶ ἐνωτίσῃ ταῖς ἐντολαῖς αὐτοῦ, καὶ φυλάξῃς πάντα τὰ δικαιώματα αὐτοῦ, πᾶσαν νόσον ἣν ἐπήγαγον τοῖς Αἰγυπτίοις οὐκ ἐπάξω ἐπὶ σέ· ἐγὼ γάρ εἰμι Κύριος ὁ θεός σου ὁ ἰώμενός σε.",
+        "sha256": "0d2a81ff8ac78594c02c6fdafd3f70a610a1485874396ddfdd8561b6e42edaa6",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "d463bd9d206172c07cdc1797ce0279f382733b2b42df4a5a3b27a1a47f83fc1f",
+      "release": "BLOCKED"
+    },
+    {
+      "reference": "Exod.15.27",
+      "status": "P",
+      "candidate": "They came to Elim, where there were twelve springs of water and seventy palm trees, and they camped there by the water.",
+      "basis_and_alternatives": "Preserve numbers and place name; no symbolic inference.",
+      "hebrew": {
+        "native_reference": "15.27",
+        "text": "וַיָּבֹ֣אוּ אֵילִ֔מָה וְשָׁ֗ם שְׁתֵּ֥ים עֶשְׂרֵ֛ה עֵינֹ֥ת מַ֖יִם וְשִׁבְעִ֣ים תְּמָרִ֑ים וַיַּחֲנוּ־שָׁ֖ם עַל־הַמָּֽיִם׃",
+        "sha256": "6134d6ee123b4a4ae994d56e181b8ec3be598e6d006595d9bf2a4b7304358d38",
+        "status": "PRESENT"
+      },
+      "swete": {
+        "native_reference": "15.27",
+        "text": "Καὶ ἤλθοσαν εἰς Αἰλείμ, καὶ ἦσαν ἐκεῖ ιβʹ πηγαὶ ὑδάτων καὶ ἑβδομήκοντα στελέχη φοινίκων· παρενέβαλον δὲ ἐκεῖ παρὰ τὰ ὕδατα.",
+        "sha256": "cb59504dd4e03bb2019c6c2430dbc96102571d50c63d66d829d2543dc5e25bce",
+        "status": "PRESENT"
+      },
+      "candidate_sha256": "8e8d2986818d34aed980050658243fe0e79676eaa1c73000f6fc9769ddb2ec7b",
+      "release": "BLOCKED"
+    }
+  ],
+  "nt_reception_witnesses": [
+    {
+      "reference": "Luke.2.22",
+      "text": "Καὶ ὅτε ἐπλήσθησαν αἱ ἡμέραι τοῦ καθαρισμοῦ αὐτῶν κατὰ τὸν νόμον Μωϋσέως, ἀνήγαγον αὐτὸν εἰς Ἱεροσόλυμα παραστῆσαι τῷ Κυρίῳ,",
+      "sha256": "06ed89ec2a211ee2c9ce6b268e3966102611b64c0d3c2f5578ddd8ac9a19b4c6",
+      "scope": "contextual/forward reception",
+      "prior_exact_overlap": true
+    },
+    {
+      "reference": "Luke.2.23",
+      "text": "καθὼς γέγραπται ἐν νόμῳ Κυρίου ὅτι Πᾶν ἄρσεν διανοῖγον μήτραν ἅγιον τῷ Κυρίῳ κληθήσεται,",
+      "sha256": "d771f902a96d790d869e61ab8fafaca8c6dffdbeade408bd480583cb375c9687",
+      "scope": "explicit dedication formula; Exodus 13:2,12 and related instruction",
+      "prior_exact_overlap": true
+    },
+    {
+      "reference": "Luke.2.24",
+      "text": "καὶ τοῦ δοῦναι θυσίαν κατὰ τὸ εἰρημένον ἐν τῷ νόμῳ Κυρίου, ζεῦγος τρυγόνων ἢ δύο νοσσοὺς περιστερῶν.",
+      "sha256": "d79c2f101d90adc8b703b28422d14d618a9ffd398f493126f589b5f293b32bd3",
+      "scope": "contextual/forward reception",
+      "prior_exact_overlap": true
+    },
+    {
+      "reference": "1Cor.5.7",
+      "text": "ἐκκαθάρατε τὴν παλαιὰν ζύμην, ἵνα ἦτε νέον φύραμα, καθώς ἐστε ἄζυμοι. καὶ γὰρ τὸ πάσχα ἡμῶν ἐτύθη Χριστός.",
+      "sha256": "9e4defde467c366ebdee9bfd8a0260b5d39658ec38e9362e64aab32dc1794396",
+      "scope": "contextual/forward reception",
+      "prior_exact_overlap": true
+    },
+    {
+      "reference": "1Cor.5.8",
+      "text": "ὥστε ἑορτάζωμεν, μὴ ἐν ζύμῃ παλαιᾷ μηδὲ ἐν ζύμῃ κακίας καὶ πονηρίας, ἀλλ’ ἐν ἀζύμοις εἰλικρινίας καὶ ἀληθείας.",
+      "sha256": "390fc1ef6a5fe9511abcd714971a2a4f0b1dc019345068e263c91e1201200995",
+      "scope": "contextual/forward reception",
+      "prior_exact_overlap": true
+    },
+    {
+      "reference": "1Cor.10.1",
+      "text": "Οὐ θέλω γὰρ ὑμᾶς ἀγνοεῖν, ἀδελφοί, ὅτι οἱ πατέρες ἡμῶν πάντες ὑπὸ τὴν νεφέλην ἦσαν καὶ πάντες διὰ τῆς θαλάσσης διῆλθον,",
+      "sha256": "2b0996b2feecfb190ebfea409d59ff7a8c8e738503450c38c209d068edf22b02",
+      "scope": "common cloud and sea experience",
+      "prior_exact_overlap": false
+    },
+    {
+      "reference": "1Cor.10.2",
+      "text": "καὶ πάντες εἰς τὸν Μωϋσῆν ἐβαπτίσαντο ἐν τῇ νεφέλῃ καὶ ἐν τῇ θαλάσσῃ,",
+      "sha256": "d3ec76a8df276c69a1fb6aee958f6d793b90d5fd0b8bba4aa6a31b5578cba7ea",
+      "scope": "baptism into Moses in cloud and sea",
+      "prior_exact_overlap": false
+    },
+    {
+      "reference": "1Cor.10.3",
+      "text": "καὶ πάντες τὸ αὐτὸ πνευματικὸν βρῶμα ἔφαγον,",
+      "sha256": "f111c14f652105ce657535d20deac3fb590a7cc95551357497265a44a2af43a9",
+      "scope": "contextual/forward reception",
+      "prior_exact_overlap": false
+    },
+    {
+      "reference": "1Cor.10.4",
+      "text": "καὶ πάντες τὸ αὐτὸ πνευματικὸν ἔπιον πόμα· ἔπινον γὰρ ἐκ πνευματικῆς ἀκολουθούσης πέτρας, ἡ πέτρα δὲ ἦν ὁ Χριστός,",
+      "sha256": "c5699f609b2ccc35c1c8c32f5a5baa1393b2d94b5832e8d49d1bd47a8ebfa0f9",
+      "scope": "contextual/forward reception",
+      "prior_exact_overlap": false
+    },
+    {
+      "reference": "1Cor.10.5",
+      "text": "ἀλλ’ οὐκ ἐν τοῖς πλείοσιν αὐτῶν εὐδόκησεν ὁ Θεός· κατεστρώθησαν γὰρ ἐν τῇ ἐρήμῳ.",
+      "sha256": "5abd9429cd1da649db6d451a48b2bb5df8a4696b3bfd8d8bc5f565eb2dcdc003",
+      "scope": "many not approved despite common participation",
+      "prior_exact_overlap": false
+    },
+    {
+      "reference": "1Cor.10.6",
+      "text": "Ταῦτα δὲ τύποι ἡμῶν ἐγενήθησαν, εἰς τὸ μὴ εἶναι ἡμᾶς ἐπιθυμητὰς κακῶν, καθὼς κἀκεῖνοι ἐπεθύμησαν.",
+      "sha256": "32b23f9568abf473a62a5350705eeb10cd51f0f0d23d6d80a9ca8e668566148b",
+      "scope": "contextual/forward reception",
+      "prior_exact_overlap": false
+    },
+    {
+      "reference": "1Cor.10.7",
+      "text": "μηδὲ εἰδωλολάτραι γίνεσθε, καθώς τινες αὐτῶν· ὥσπερ γέγραπται Ἐκάθισεν ὁ λαὸς φαγεῖν καὶ πεῖν, καὶ ἀνέστησαν παίζειν.",
+      "sha256": "f44ef4d3723861fb0d19531a44904d0cdc28854b7fbb32e6427b79e8316a7a79",
+      "scope": "contextual/forward reception",
+      "prior_exact_overlap": false
+    },
+    {
+      "reference": "1Cor.10.8",
+      "text": "μηδὲ πορνεύωμεν, καθώς τινες αὐτῶν ἐπόρνευσαν, καὶ ἔπεσαν μιᾷ ἡμέρᾳ εἰκοσιτρεῖς χιλιάδες.",
+      "sha256": "ac79b0db11a69829f61ca5a84235da2c51a11a8b636b625c73f19a6365f37bec",
+      "scope": "contextual/forward reception",
+      "prior_exact_overlap": false
+    },
+    {
+      "reference": "1Cor.10.9",
+      "text": "μηδὲ ἐκπειράζωμεν τὸν Κύριον, καθώς τινες αὐτῶν ἐπείρασαν καὶ ὑπὸ τῶν ὄφεων ἀπώλλυντο.",
+      "sha256": "74d1e97fee0c3c4ea791a8e072b0fa7e844d2d0b9338bdbbaf586580ab363c21",
+      "scope": "contextual/forward reception",
+      "prior_exact_overlap": false
+    },
+    {
+      "reference": "1Cor.10.10",
+      "text": "μηδὲ γογγύζετε, καθάπερ τινὲς αὐτῶν ἐγόγγυσαν, καὶ ἀπώλοντο ὑπὸ τοῦ ὀλοθρευτοῦ.",
+      "sha256": "f431ab3967f1e74269d094c182695c9dff6babdf742b6cf559d24586ad0036ef",
+      "scope": "contextual/forward reception",
+      "prior_exact_overlap": false
+    },
+    {
+      "reference": "1Cor.10.11",
+      "text": "ταῦτα δὲ τυπικῶς συνέβαινεν ἐκείνοις, ἐγράφη δὲ πρὸς νουθεσίαν ἡμῶν, εἰς οὓς τὰ τέλη τῶν αἰώνων κατήντηκεν.",
+      "sha256": "cb26119888c61bec3393d6b7a1f2af2b402ffb9ed1c36d4c63afb334c2a7d5cf",
+      "scope": "contextual/forward reception",
+      "prior_exact_overlap": false
+    },
+    {
+      "reference": "1Cor.10.12",
+      "text": "Ὥστε ὁ δοκῶν ἑστάναι βλεπέτω μὴ πέσῃ,",
+      "sha256": "e4ffa45b7b3d5ffab11ff36b8276f02db7fdada01e01079bfafc634706b79cda",
+      "scope": "contextual/forward reception",
+      "prior_exact_overlap": false
+    },
+    {
+      "reference": "1Cor.10.13",
+      "text": "πειρασμὸς ὑμᾶς οὐκ εἴληφεν εἰ μὴ ἀνθρώπινος· πιστὸς δὲ ὁ Θεός, ὃς οὐκ ἐάσει ὑμᾶς πειρασθῆναι ὑπὲρ ὃ δύνασθε, ἀλλὰ ποιήσει σὺν τῷ πειρασμῷ καὶ τὴν ἔκβασιν τοῦ δύνασθαι ὑπενεγκεῖν.",
+      "sha256": "8827ab4c5babf02c74d272f563fb933d0177119bfcc4735d56c294cd373bb8c8",
+      "scope": "contextual/forward reception",
+      "prior_exact_overlap": false
+    },
+    {
+      "reference": "Heb.3.1",
+      "text": "Ὅθεν, ἀδελφοὶ ἅγιοι, κλήσεως ἐπουρανίου μέτοχοι, κατανοήσατε τὸν Ἀπόστολον καὶ Ἀρχιερέα τῆς ὁμολογίας ἡμῶν Ἰησοῦν,",
+      "sha256": "03b5ee3a8a7589a5915a751e4c9fb0449c4381e65a0124fda038c05134e50178",
+      "scope": "contextual/forward reception",
+      "prior_exact_overlap": false
+    },
+    {
+      "reference": "Heb.3.2",
+      "text": "πιστὸν ὄντα τῷ ποιήσαντι αὐτὸν, ὡς καὶ Μωϋσῆς ἐν ὅλῳ τῷ οἴκῳ αὐτοῦ.",
+      "sha256": "acfce8ebd37ea7b138e40fa519bf045ae99a2e57249bf475f8fa6c5a3827a6da",
+      "scope": "contextual/forward reception",
+      "prior_exact_overlap": false
+    },
+    {
+      "reference": "Heb.3.3",
+      "text": "πλείονος γὰρ οὗτος δόξης παρὰ Μωϋσῆν ἠξίωται καθ’ ὅσον πλείονα τιμὴν ἔχει τοῦ οἴκου ὁ κατασκευάσας αὐτόν.",
+      "sha256": "f3ada759005116357a6d81b7aca45609f37660dda6ec51bbc19c03f9b1d159b1",
+      "scope": "contextual/forward reception",
+      "prior_exact_overlap": false
+    },
+    {
+      "reference": "Heb.3.4",
+      "text": "πᾶς γὰρ οἶκος κατασκευάζεται ὑπό τινος, ὁ δὲ πάντα κατασκευάσας Θεός.",
+      "sha256": "3951cd04b3af07a299e380ca8a7861d6e6068775f9b80a2982e49db214a54277",
+      "scope": "contextual/forward reception",
+      "prior_exact_overlap": false
+    },
+    {
+      "reference": "Heb.3.5",
+      "text": "καὶ Μωϋσῆς μὲν πιστὸς ἐν ὅλῳ τῷ οἴκῳ αὐτοῦ ὡς θεράπων εἰς μαρτύριον τῶν λαληθησομένων,",
+      "sha256": "269c21be2a07b1bfbd59df830677d24ec0d32bb49c268af3bd3e6e907e9e86b6",
+      "scope": "Moses servant role",
+      "prior_exact_overlap": false
+    },
+    {
+      "reference": "Heb.3.6",
+      "text": "Χριστὸς δὲ ὡς υἱὸς ἐπὶ τὸν οἶκον αὐτοῦ· οὗ οἶκός ἐσμεν ἡμεῖς, ἐὰν τὴν παρρησίαν καὶ τὸ καύχημα τῆς ἐλπίδος μέχρι τέλους βεβαίαν κατάσχωμεν.",
+      "sha256": "34a8adfd62b5ea67b3ab573f77737555187c38c82d736c3d10817f17ef31a858",
+      "scope": "Christ son role",
+      "prior_exact_overlap": false
+    },
+    {
+      "reference": "Heb.11.22",
+      "text": "Πίστει Ἰωσὴφ τελευτῶν περὶ τῆς ἐξόδου τῶν υἱῶν Ἰσραὴλ ἐμνημόνευσεν καὶ περὶ τῶν ὀστέων αὐτοῦ ἐνετείλατο.",
+      "sha256": "bf74822255ca4e15ab2c9377250a5ab64ae707cc5f5ed966db8a88f979a62272",
+      "scope": "Joseph's oath/bones; Genesis 50:25 and Exodus 13:19",
+      "prior_exact_overlap": false
+    },
+    {
+      "reference": "Heb.11.28",
+      "text": "Πίστει πεποίηκεν τὸ πάσχα καὶ τὴν πρόσχυσιν τοῦ αἵματος, ἵνα μὴ ὁ ὀλοθρεύων τὰ πρωτότοκα θίγῃ αὐτῶν.",
+      "sha256": "e8dd9cc47dd0fba59f0742721b52dc990f033aed5c2407a97cd0c1fe2a0ff5f8",
+      "scope": "contextual/forward reception",
+      "prior_exact_overlap": true
+    },
+    {
+      "reference": "Heb.11.29",
+      "text": "Πίστει διέβησαν τὴν Ἐρυθρὰν Θάλασσαν ὡς διὰ ξηρᾶς γῆς, ἧς πεῖραν λαβόντες οἱ Αἰγύπτιοι κατεπόθησαν.",
+      "sha256": "2839dbb4bac3920068dd96c41a3743e942358c1af1e92a08d1b8f15b63d742a7",
+      "scope": "sea crossing and contrasting Egyptian outcome",
+      "prior_exact_overlap": false
+    },
+    {
+      "reference": "Rev.15.2",
+      "text": "Καὶ εἶδον ὡς θάλασσαν ὑαλίνην μεμιγμένην πυρί, καὶ τοὺς νικῶντας ἐκ τοῦ θηρίου καὶ ἐκ τῆς εἰκόνος αὐτοῦ καὶ ἐκ τοῦ ἀριθμοῦ τοῦ ὀνόματος αὐτοῦ ἑστῶτας ἐπὶ τὴν θάλασσαν τὴν ὑαλίνην, ἔχοντας κιθάρας τοῦ Θεοῦ.",
+      "sha256": "caea2b13322a97c0a92273e7648382b412d81b11b98d6a08f087d79dd18fb7bc",
+      "scope": "contextual/forward reception",
+      "prior_exact_overlap": false
+    },
+    {
+      "reference": "Rev.15.3",
+      "text": "καὶ ᾄδουσιν τὴν ᾠδὴν Μωϋσέως τοῦ δούλου τοῦ Θεοῦ καὶ τὴν ᾠδὴν τοῦ Ἀρνίου, λέγοντες Μεγάλα καὶ θαυμαστὰ τὰ ἔργα σου, Κύριε ὁ Θεός ὁ Παντοκράτωρ· δίκαιαι καὶ ἀληθιναὶ αἱ ὁδοί σου, ὁ Βασιλεὺς τῶν ἐθνῶν·",
+      "sha256": "01533714e7226c041ece84555b660945757c647e958601109057d98add144280",
+      "scope": "song of Moses and song of Lamb; distinct reception wording",
+      "prior_exact_overlap": false
+    },
+    {
+      "reference": "Rev.15.4",
+      "text": "τίς οὐ μὴ φοβηθῇ, Κύριε, καὶ δοξάσει τὸ ὄνομά σου; ὅτι μόνος ὅσιος, ὅτι πάντα τὰ ἔθνη ἥξουσιν καὶ προσκυνήσουσιν ἐνώπιόν σου, ὅτι τὰ δικαιώματά σου ἐφανερώθησαν.",
+      "sha256": "1354aba02fa68ea18792654c4adc14241601b772c381f94639409db46ebd2149",
+      "scope": "contextual/forward reception",
+      "prior_exact_overlap": false
+    }
+  ]
+}
