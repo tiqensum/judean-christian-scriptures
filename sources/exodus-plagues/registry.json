@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "checkpoint": "058",
+  "sources": [
+    {
+      "path": "sources/exodus-plagues/OSHB-Exodus-07-09.tsv",
+      "edition": "Westminster Leningrad Codex via Open Scriptures Hebrew Bible",
+      "parent_checkpoint": "ScriptureLean v0.75.0",
+      "parent_path": "Corpus/ExodusFoundation/Exodus.oshb.tsv",
+      "parent_sha256": "cca3ef13466355e96dd684d0c71165d4d801318b7b5cd7bb1f829859d8130acd",
+      "selection_sha256": "f2e9270f42e52567d36081e2aa7e85e6a8dcf51f6422d2af4c5a83eb2720bfc7",
+      "selection": "native labels Exodus 7–9",
+      "role": "local corpus projection, not independent upstream collation"
+    },
+    {
+      "path": "sources/exodus-plagues/Swete-Exodus-07-09.tsv",
+      "edition": "H. B. Swete, The Old Testament in Greek",
+      "parent_checkpoint": "ScriptureLean v0.75.0",
+      "parent_path": "Corpus/ExodusFoundation/Swete-Exodus.tsv",
+      "parent_sha256": "6d76a78336a14cd7097173013f1445ca7aa900a4675b8a8d89e878ae6af7dbc9",
+      "selection_sha256": "8296ba2008ce3db69317e94664798927ea365514ac3168355d8f966ec6b3c8df",
+      "selection": "native labels Exodus 7–9",
+      "role": "local corpus projection, not independent upstream collation"
+    },
+    {
+      "path": "sources/exodus-plagues/Nestle1904-ExodusPlagues.tsv",
+      "edition": "Nestle 1904 Greek New Testament",
+      "parent_checkpoint": "ScriptureLean v0.75.0",
+      "parent_path": "Corpus/ExodusFoundation/Nestle1904-ExodusPlagues.tsv",
+      "parent_sha256": "32fd9e006f391d9ad43018bcc7b689c2e12a2148a0576782e398a2701dc13f3d",
+      "selection_sha256": "32fd9e006f391d9ad43018bcc7b689c2e12a2148a0576782e398a2701dc13f3d",
+      "selection": "complete retained plague reception selection",
+      "role": "local corpus projection, not independent upstream collation"
+    }
+  ],
+  "attribution": "Hebrew: original work of the Open Scriptures Hebrew Bible, https://github.com/openscriptures/morphhb; Hebrew transcription public domain; annotations CC BY 4.0, see ../oshb/LICENSE.md. Swete and Nestle 1904 editions public domain."
+}

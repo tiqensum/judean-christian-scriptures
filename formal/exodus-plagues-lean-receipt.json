@@ -1,0 +1,308 @@
+{
+  "checkpoint": 58,
+  "lean": {
+    "path": "formal/PlagueHardeningAgency.lean",
+    "sha256": "585ae71578e70ba07ccbf1cde7385a2f2f8c9a1cdebc6166efb14607361a9d07",
+    "version": "v0.76.0",
+    "kernel": "Lean 4.36.0",
+    "cumulative_status": "PASS",
+    "module_status": "PASS",
+    "candidate_path": "ScriptureLean/Studies/Exodus/PlagueHardeningAgency.lean",
+    "build_jobs": 730,
+    "regression_files": 110,
+    "audited_declarations": 44669,
+    "existing_reused_modules": [
+      {
+        "path": "ScriptureLean/Studies/Exodus/FirstAudienceHebrew.lean",
+        "sha256": "9aa3289ac9eebfd739c908e789ec6318915de73a32f9e3c2f0919b748b9c2bf4"
+      },
+      {
+        "path": "ScriptureLean/Studies/Exodus/FirstAudienceReception.lean",
+        "sha256": "64a8aa10e5fd808c0d2a71cd29bdd89d04a913b23ffdddc71e44d133b323f034"
+      },
+      {
+        "path": "ScriptureLean/Studies/Exodus/PlaguesHebrew.lean",
+        "sha256": "7fdfbe5e39800fbe439f4c2af73595d77da99f79a7b1f5555ae6298a59a581df"
+      },
+      {
+        "path": "ScriptureLean/Studies/Exodus/PlaguesReception.lean",
+        "sha256": "d131f24178783edee67aa0316c71775d3bc48df719aec09a66de0ad138d6a873"
+      }
+    ],
+    "logs": {
+      "build058.log": "6e34617b8bf15c4e4e43b5218c1623c7f29b79089eb92e717efe8c31087e43a1",
+      "audit058.log": "f38e7be9828cc7b5baf62818aee9f9bbed4a6fde5a8c03d816d00a4756bf9a11",
+      "regression058.log": "79238c8d64a5fe88ed7519ff0d1b7667ff9a0b1597315e5d51a455b5588c4ed2"
+    }
+  },
+  "obligations": [
+    {
+      "lean": "trace_count",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Exod.4.21",
+        "Exod.7.3",
+        "Exod.7.13",
+        "Exod.7.14",
+        "Exod.7.22",
+        "Exod.8.11",
+        "Exod.8.15",
+        "Exod.8.28",
+        "Exod.9.7",
+        "Exod.9.12",
+        "Exod.9.34",
+        "Exod.9.35"
+      ],
+      "scope": "finite trace query",
+      "isabelle_status": "OUT_OF_SCOPE_SEPARATE_MODULARIZATION_THREAD"
+    },
+    {
+      "lean": "roots_distinct",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Exod.4.21",
+        "Exod.7.3",
+        "Exod.7.13",
+        "Exod.7.14",
+        "Exod.7.22",
+        "Exod.8.11",
+        "Exod.8.15",
+        "Exod.8.28",
+        "Exod.9.7",
+        "Exod.9.12",
+        "Exod.9.34",
+        "Exod.9.35"
+      ],
+      "scope": "finite trace query",
+      "isabelle_status": "OUT_OF_SCOPE_SEPARATE_MODULARIZATION_THREAD"
+    },
+    {
+      "lean": "prediction_references",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Exod.4.21",
+        "Exod.7.3"
+      ],
+      "scope": "finite trace query",
+      "isabelle_status": "OUT_OF_SCOPE_SEPARATE_MODULARIZATION_THREAD"
+    },
+    {
+      "lean": "prediction_divine",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Exod.4.21",
+        "Exod.7.3"
+      ],
+      "scope": "finite trace query",
+      "isabelle_status": "OUT_OF_SCOPE_SEPARATE_MODULARIZATION_THREAD"
+    },
+    {
+      "lean": "divine_narration_references",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Exod.9.12"
+      ],
+      "scope": "finite trace query",
+      "isabelle_status": "OUT_OF_SCOPE_SEPARATE_MODULARIZATION_THREAD"
+    },
+    {
+      "lean": "first_divine_narration",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Exod.9.12"
+      ],
+      "scope": "finite trace query",
+      "isabelle_status": "OUT_OF_SCOPE_SEPARATE_MODULARIZATION_THREAD"
+    },
+    {
+      "lean": "pharaoh_narration_references",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Exod.8.11",
+        "Exod.8.28",
+        "Exod.9.34"
+      ],
+      "scope": "finite trace query",
+      "isabelle_status": "OUT_OF_SCOPE_SEPARATE_MODULARIZATION_THREAD"
+    },
+    {
+      "lean": "heart_narration_references",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Exod.7.13",
+        "Exod.7.22",
+        "Exod.8.15",
+        "Exod.9.7",
+        "Exod.9.35"
+      ],
+      "scope": "finite trace query",
+      "isabelle_status": "OUT_OF_SCOPE_SEPARATE_MODULARIZATION_THREAD"
+    },
+    {
+      "lean": "heart_state_reference",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Exod.7.14"
+      ],
+      "scope": "finite trace query",
+      "isabelle_status": "OUT_OF_SCOPE_SEPARATE_MODULARIZATION_THREAD"
+    },
+    {
+      "lean": "prior_self_hardening",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Exod.8.11",
+        "Exod.8.28",
+        "Exod.9.12"
+      ],
+      "scope": "finite trace query",
+      "isabelle_status": "OUT_OF_SCOPE_SEPARATE_MODULARIZATION_THREAD"
+    },
+    {
+      "lean": "subsequent_self_hardening",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Exod.9.12",
+        "Exod.9.34"
+      ],
+      "scope": "finite trace query",
+      "isabelle_status": "OUT_OF_SCOPE_SEPARATE_MODULARIZATION_THREAD"
+    },
+    {
+      "lean": "prior_voiced_refusal",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Exod.5.2",
+        "Exod.7.3",
+        "Exod.9.12"
+      ],
+      "scope": "finite trace query",
+      "isabelle_status": "OUT_OF_SCOPE_SEPARATE_MODULARIZATION_THREAD"
+    },
+    {
+      "lean": "chazaq_not_single_subject",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Exod.7.13",
+        "Exod.9.12"
+      ],
+      "scope": "finite trace query",
+      "isabelle_status": "OUT_OF_SCOPE_SEPARATE_MODULARIZATION_THREAD"
+    },
+    {
+      "lean": "kabed_not_single_subject",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Exod.8.11",
+        "Exod.9.7"
+      ],
+      "scope": "finite trace query",
+      "isabelle_status": "OUT_OF_SCOPE_SEPARATE_MODULARIZATION_THREAD"
+    },
+    {
+      "lean": "qashah_prediction_only",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Exod.7.3"
+      ],
+      "scope": "finite trace query",
+      "isabelle_status": "OUT_OF_SCOPE_SEPARATE_MODULARIZATION_THREAD"
+    },
+    {
+      "lean": "pharaoh_kabed_hiphil",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Exod.8.11",
+        "Exod.8.28",
+        "Exod.9.34"
+      ],
+      "scope": "finite trace query",
+      "isabelle_status": "OUT_OF_SCOPE_SEPARATE_MODULARIZATION_THREAD"
+    },
+    {
+      "lean": "heart_narration_qal",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Exod.7.13",
+        "Exod.9.7"
+      ],
+      "scope": "finite trace query",
+      "isabelle_status": "OUT_OF_SCOPE_SEPARATE_MODULARIZATION_THREAD"
+    },
+    {
+      "lean": "subject_does_not_determine_cause",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Exod.7.13"
+      ],
+      "scope": "linguistic nonidentification countermodel",
+      "isabelle_status": "OUT_OF_SCOPE_SEPARATE_MODULARIZATION_THREAD"
+    },
+    {
+      "lean": "sheltered_not_exposed",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Exod.9.19",
+        "Exod.9.20"
+      ],
+      "scope": "conditional exposure model",
+      "isabelle_status": "OUT_OF_SCOPE_SEPARATE_MODULARIZATION_THREAD"
+    },
+    {
+      "lean": "remaining_exposed",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Exod.9.19",
+        "Exod.9.21"
+      ],
+      "scope": "conditional exposure model",
+      "isabelle_status": "OUT_OF_SCOPE_SEPARATE_MODULARIZATION_THREAD"
+    },
+    {
+      "lean": "heterogeneous_response",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Exod.9.20",
+        "Exod.9.21"
+      ],
+      "scope": "conditional exposure model",
+      "isabelle_status": "OUT_OF_SCOPE_SEPARATE_MODULARIZATION_THREAD"
+    },
+    {
+      "lean": "confession_precedes_renewed_sin",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Exod.9.27",
+        "Exod.9.34"
+      ],
+      "scope": "finite trace query",
+      "isabelle_status": "OUT_OF_SCOPE_SEPARATE_MODULARIZATION_THREAD"
+    },
+    {
+      "lean": "renewed_sin_precedes_refusal",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Exod.9.34",
+        "Exod.9.35"
+      ],
+      "scope": "finite trace query",
+      "isabelle_status": "OUT_OF_SCOPE_SEPARATE_MODULARIZATION_THREAD"
+    }
+  ],
+  "jcs": {
+    "source_projection_match": "PASS",
+    "regression_tests": 288,
+    "regression_status": "PASS",
+    "regression_log_sha256": "3543fa72454b81d65310630ce133613219ccb9b45e024137e6803484ff557967",
+    "evidence_sha256": "4ca7f95e26e675a7bc741731a12b1a721eb93d3ce4db28bd04d46046e96992ab",
+    "translation_sha256": "ebff775e718188393ef4238ff0f229bb0c03268f60dd1b012dbc45b82d7c3641",
+    "registry_sha256": "df8d9f706139f08b2d93718eeda17e7afc3b1a24c3bf4b9a1c4f67229cd7e954",
+    "draft_verses": 92,
+    "open_decisions": 33,
+    "release": "BLOCKED"
+  },
+  "isabelle": {
+    "status": "OUT_OF_SCOPE_SEPARATE_MODULARIZATION_THREAD"
+  },
+  "interpretation": "The 12-event trace preserves root, stem, subject, modality and order, with exact Hebrew and Greek clause anchors and Lean-to-ledger correspondence. The models constrain interpretation without determining metaphysical causation or resolving all translation alternatives."
+}
