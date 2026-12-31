@@ -284,3 +284,7 @@ Provisional land, selection, succession and birthright overlay: 121 verses revie
 ### Checkpoint 051 — Genesis 35–37
 
 108 verses reviewed, three proposed wording refinements, 32 bounded open decisions, 27 new Lean obligations PASS, 225 Python regressions PASS. Lean v0.69.0 cumulative PASS (716 jobs, 110 regression files, 41496 audited declarations). Isabelle paused unchanged at checkpoint 048; 27 new checks deferred, 78 since pause. All 1,533 candidates release-blocked. [Semantic review](docs/BETHEL_SUCCESSION_JOSEPH.md), [Lean receipt](formal/bethel-succession-joseph-lean-receipt.json), [ledger](evidence/bethel-succession-joseph.json), [candidate](translation/genesis-bethel-succession-joseph-candidate.md).
+
+### Checkpoint 052 — Genesis 38–40
+
+76 verses reviewed, six proposed wording refinements, 27 bounded open decisions, 28 new Lean obligations PASS, 232 Python regressions PASS. Lean v0.70.0 cumulative PASS (718 jobs, 110 regression files, 41941 audited declarations). Isabelle paused unchanged at checkpoint 048; 28 new checks deferred, 106 since pause. All 1,533 candidates release-blocked. [Semantic review](docs/TAMAR_INTEGRITY_INTERPRETATION.md), [Lean receipt](formal/tamar-integrity-interpretation-lean-receipt.json), [ledger](evidence/tamar-integrity-interpretation.json), [candidate](translation/genesis-tamar-integrity-interpretation-candidate.md).
