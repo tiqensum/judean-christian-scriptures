@@ -1,0 +1,343 @@
+{
+  "checkpoint": 53,
+  "lean": {
+    "path": "formal/WisdomStewardshipTesting.lean",
+    "sha256": "6e5e577b857d6c6c33b4b056b46864e598a85dfff4fcfe36736d6412bd1be72c",
+    "version": "v0.71.0",
+    "kernel": "Lean 4.36.0 -E hasSorry",
+    "focused_status": "PASS",
+    "cumulative_status": "PASS",
+    "candidate_path": "ScriptureLean/Studies/Genesis/WisdomStewardshipTesting.lean",
+    "build_jobs": 720,
+    "regression_files": 110,
+    "audited_declarations": 42387,
+    "logs": {
+      "lean-053-focused.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "lean-053-cumulative.log": "6b787d1e0a6f6a462af7942f74d086edac947524c67ac36e47a02412ff35e586",
+      "lean-053-regression.log": "b79ff5f5da3f4de2c804f6619a96f973015e9a6590a555be90d7a426b5a47d88",
+      "lean-053-audit.log": "ebf7cdb600a7b8966bd4416d125b693e106289a76b5df81b96b20d73936b8afd"
+    }
+  },
+  "obligations": [
+    {
+      "lean": "nonidentification",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Gen.42.7",
+        "Gen.42.8",
+        "Gen.42.25",
+        "Gen.43.22"
+      ],
+      "isabelle_status": "DEFERRED_USER_PAUSE"
+    },
+    {
+      "lean": "correlated_repetition",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Gen.41.25",
+        "Gen.41.26",
+        "Gen.41.32"
+      ],
+      "isabelle_status": "DEFERRED_USER_PAUSE"
+    },
+    {
+      "lean": "abundance_symbols_correspond",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Gen.41.26"
+      ],
+      "isabelle_status": "DEFERRED_USER_PAUSE"
+    },
+    {
+      "lean": "famine_symbols_correspond",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Gen.41.27"
+      ],
+      "isabelle_status": "DEFERRED_USER_PAUSE"
+    },
+    {
+      "lean": "distinct_phases_same_duration",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Gen.41.26",
+        "Gen.41.27"
+      ],
+      "isabelle_status": "DEFERRED_USER_PAUSE"
+    },
+    {
+      "lean": "ordered_forecast_matches_report",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Gen.41.29",
+        "Gen.41.30",
+        "Gen.41.53",
+        "Gen.41.54"
+      ],
+      "isabelle_status": "DEFERRED_USER_PAUSE"
+    },
+    {
+      "lean": "fifth_of_exact_divisible_harvest",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Gen.41.34",
+        "Gen.47.24"
+      ],
+      "isabelle_status": "DEFERRED_USER_PAUSE"
+    },
+    {
+      "lean": "sufficient_stock_under_uniform_assumptions",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Gen.41.34",
+        "Gen.41.35",
+        "Gen.41.36"
+      ],
+      "isabelle_status": "DEFERRED_USER_PAUSE"
+    },
+    {
+      "lean": "levy_alone_does_not_guarantee_sufficiency",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Gen.41.34",
+        "Gen.41.36"
+      ],
+      "isabelle_status": "DEFERRED_USER_PAUSE"
+    },
+    {
+      "lean": "same_forecast_distinct_stock",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Gen.41.29",
+        "Gen.41.30",
+        "Gen.41.34",
+        "Gen.41.35"
+      ],
+      "isabelle_status": "DEFERRED_USER_PAUSE"
+    },
+    {
+      "lean": "stock_not_identification_of_access",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Gen.41.35",
+        "Gen.41.56",
+        "Gen.41.57"
+      ],
+      "isabelle_status": "DEFERRED_USER_PAUSE"
+    },
+    {
+      "lean": "delegated_administration_not_sovereignty",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Gen.41.40",
+        "Gen.41.44"
+      ],
+      "isabelle_status": "DEFERRED_USER_PAUSE"
+    },
+    {
+      "lean": "shared_lexeme_not_identification_of_possessor",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Gen.41.8",
+        "Gen.41.38",
+        "Exod.31.3",
+        "Num.27.18",
+        "Deut.34.9"
+      ],
+      "isabelle_status": "DEFERRED_USER_PAUSE"
+    },
+    {
+      "lean": "disclosure_and_administration_compatible",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Gen.41.38",
+        "Gen.41.39"
+      ],
+      "isabelle_status": "DEFERRED_USER_PAUSE"
+    },
+    {
+      "lean": "asymmetric_identification",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Gen.42.7",
+        "Gen.42.8"
+      ],
+      "isabelle_status": "DEFERRED_USER_PAUSE"
+    },
+    {
+      "lean": "identification_not_disclosure",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Gen.42.7",
+        "Gen.42.8"
+      ],
+      "isabelle_status": "DEFERRED_USER_PAUSE"
+    },
+    {
+      "lean": "relief_compatible_with_recollection",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Gen.41.51",
+        "Gen.42.9"
+      ],
+      "isabelle_status": "DEFERRED_USER_PAUSE"
+    },
+    {
+      "lean": "arrival_not_identification_of_kinship",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Gen.42.13",
+        "Gen.42.15",
+        "Gen.42.16",
+        "Gen.42.20"
+      ],
+      "isabelle_status": "DEFERRED_USER_PAUSE"
+    },
+    {
+      "lean": "arrival_not_identification_of_spying",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Gen.42.11",
+        "Gen.42.15",
+        "Gen.42.20"
+      ],
+      "isabelle_status": "DEFERRED_USER_PAUSE"
+    },
+    {
+      "lean": "arrival_not_identification_of_prior_guilt",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Gen.42.20",
+        "Gen.42.21",
+        "Gen.42.22"
+      ],
+      "isabelle_status": "DEFERRED_USER_PAUSE"
+    },
+    {
+      "lean": "amended_policy_increases_release",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Gen.42.16",
+        "Gen.42.19",
+        "Gen.42.20"
+      ],
+      "isabelle_status": "DEFERRED_USER_PAUSE"
+    },
+    {
+      "lean": "amended_policy_preserves_one_detainee",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Gen.42.19",
+        "Gen.42.24"
+      ],
+      "isabelle_status": "DEFERRED_USER_PAUSE"
+    },
+    {
+      "lean": "silver_not_identification_of_causal_provenance",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Gen.42.25",
+        "Gen.42.27",
+        "Gen.43.12",
+        "Gen.43.22"
+      ],
+      "isabelle_status": "DEFERRED_USER_PAUSE"
+    },
+    {
+      "lean": "silver_not_identification_of_recipient_guilt",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Gen.42.25",
+        "Gen.42.28",
+        "Gen.43.18",
+        "Gen.43.22"
+      ],
+      "isabelle_status": "DEFERRED_USER_PAUSE"
+    },
+    {
+      "lean": "restitution_and_new_purchase_distinct",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Gen.43.12",
+        "Gen.43.15"
+      ],
+      "isabelle_status": "DEFERRED_USER_PAUSE"
+    },
+    {
+      "lean": "fear_not_identification_of_host_intent",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Gen.43.16",
+        "Gen.43.18"
+      ],
+      "isabelle_status": "DEFERRED_USER_PAUSE"
+    },
+    {
+      "lean": "human_order_and_divine_attribution_compatible",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Gen.42.25",
+        "Gen.43.23"
+      ],
+      "isabelle_status": "DEFERRED_USER_PAUSE"
+    },
+    {
+      "lean": "pledge_and_surety_allocate_distinct_bearers",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Gen.42.37",
+        "Gen.43.9"
+      ],
+      "isabelle_status": "DEFERRED_USER_PAUSE"
+    },
+    {
+      "lean": "seniority_not_identification_of_inheritance",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Gen.43.33",
+        "Gen.49.3",
+        "Gen.49.4",
+        "1Chr.5.1",
+        "1Chr.5.2"
+      ],
+      "isabelle_status": "DEFERRED_USER_PAUSE"
+    },
+    {
+      "lean": "petition_and_compassion_compatible",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Gen.43.14",
+        "Gen.43.30"
+      ],
+      "isabelle_status": "DEFERRED_USER_PAUSE"
+    }
+  ],
+  "isabelle": {
+    "status": "PAUSED_UNCHANGED",
+    "last_checkpoint": 48,
+    "last_version": "v0.38.0",
+    "last_status": "PASS_COMPOSITIONAL",
+    "new_obligations_deferred": 30,
+    "total_deferred_since_pause": 136
+  },
+  "scope": "Finite logical abstractions and conditional inferences; source references identify intended interpretations, not formal proof of historical facts or theology. No same-session or paired Isabelle claim.",
+  "jcs": {
+    "regression_tests": 239,
+    "regression_status": "PASS",
+    "log_sha256": "97c5a7709122da9221d3e81f59e0f69163c7232b31dfdf512fdc7c3283384f77",
+    "ledger_sha256": "59dd08874b357da143003f74b0c179723449622d9325246e7a717e9f80fc2b10",
+    "metrics": {
+      "hebrew_books_scanned": 8,
+      "hebrew_verse_elements_scanned": 9680,
+      "hebrew_selected": 395,
+      "greek_selected": 41,
+      "previous_greek_overlap": 7,
+      "diagnostic_witnesses": 769,
+      "swete_missing_labels": 0,
+      "reviewed": 129,
+      "revised": 5,
+      "bounded_open": 39
+    }
+  },
+  "release": "BLOCKED"
+}
