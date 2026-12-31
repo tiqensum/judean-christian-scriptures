@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "checkpoint": "057",
+  "sources": [
+    {
+      "path": "sources/exodus-first-audience/OSHB-Exodus-04-06.tsv",
+      "edition": "Westminster Leningrad Codex via Open Scriptures Hebrew Bible",
+      "parent_checkpoint": "ScriptureLean v0.74.0",
+      "parent_path": "Corpus/ExodusFoundation/Exodus.oshb.tsv",
+      "parent_sha256": "cca3ef13466355e96dd684d0c71165d4d801318b7b5cd7bb1f829859d8130acd",
+      "selection_sha256": "0b39c066c5e85c22d8afb04f899c99be7e740bf48922b7385ae40e19c69fe8db",
+      "selection": "native labels Exodus 4–6",
+      "role": "local corpus projection, not an independent upstream collation"
+    },
+    {
+      "path": "sources/exodus-first-audience/Swete-Exodus-04-06.tsv",
+      "edition": "H. B. Swete, The Old Testament in Greek",
+      "parent_checkpoint": "ScriptureLean v0.74.0",
+      "parent_path": "Corpus/ExodusFoundation/Swete-Exodus.tsv",
+      "parent_sha256": "6d76a78336a14cd7097173013f1445ca7aa900a4675b8a8d89e878ae6af7dbc9",
+      "selection_sha256": "ad45cbd3fb837fbd314319aeb5d70b3ba78614be0057f5fd6ed4c779dc1cfb8d",
+      "selection": "native labels Exodus 4–6",
+      "role": "local corpus projection, not an independent upstream collation"
+    },
+    {
+      "path": "sources/exodus-first-audience/Nestle1904-ExodusFirstAudience.tsv",
+      "edition": "Nestle 1904 Greek New Testament",
+      "parent_checkpoint": "ScriptureLean v0.74.0",
+      "parent_path": "Corpus/ExodusFoundation/Nestle1904-ExodusFirstAudience.tsv",
+      "parent_sha256": "bafa1ba9f80392b6a5d8fc32bc6f7f83eab67d28f503bb8395274d3f59fdc66b",
+      "selection_sha256": "bafa1ba9f80392b6a5d8fc32bc6f7f83eab67d28f503bb8395274d3f59fdc66b",
+      "selection": "complete previously retained first-audience reception selection; later passages marked forward context",
+      "role": "local corpus projection, not an independent upstream collation"
+    }
+  ],
+  "attribution": "Hebrew: original work of the Open Scriptures Hebrew Bible, https://github.com/openscriptures/morphhb; Hebrew transcription public domain; annotations CC BY 4.0, see ../oshb/LICENSE.md. Swete and Nestle 1904 editions public domain."
+}

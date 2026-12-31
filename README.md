@@ -7,7 +7,7 @@ This is an inquiry, not a creed or a conclusion. No religious institution, denom
 ## Current state — v0.16 working branch
 - Complete Genesis source: 50 chapters, 1,533 verses, Westminster Leningrad Codex via Open Scriptures Hebrew Bible (OSHB).
 - Original Genesis source bytes and morphology preserved; Git blob and SHA-256 checks verified.
-- Exodus 1–3: 69 Hebrew-primary draft verses, 69 Hebrew/Swete paired rows and 36 retained Greek reception witnesses. Total draft coverage: 1,602 verses (Genesis 1–50 + Exodus 1–3).
+- Exodus 1–6: 153 Hebrew-primary draft verses, 152 Hebrew/Swete paired native-label rows and one explicitly absent Swete label (4:26); 55 retained Greek reception rows. Total draft coverage: 1,686 verses (Genesis 1–50 + Exodus 1–6).
 - Genesis 1–50 (all 1,533 verses): preliminary English candidates, verse-level source anchors, and selected ambiguity records. No verse is human approved. This is full-book draft coverage, not a finished translation.
 - A SILO-inspired evidence-governance adapter implements an inspectable model → probe → repair → verify loop. It is a project-specific implementation, not a release of the SILO core.
 - 13 reproducible Genesis-wide lexical probes establish exact occurrence locators, not semantic conclusions.
@@ -305,3 +305,7 @@ Provisional land, selection, succession and birthright overlay: 121 verses revie
 ### Checkpoint 056 — Exodus 1–3
 
 69 new draft verses and explicit verse decisions; 22 bounded open readings; 24 Lean theorem declarations (23 contextual constraints plus one generic lemma) PASS. Reused the existing ExodusOpeningReception source and alignment module. Lean v0.74.0 cumulative PASS (726 jobs, 110 regression files, 43,890 audited declarations); 265 Python regressions PASS. Isabelle remains paused at checkpoint 048. Genesis 055 unchanged: the 155 count is a late explicit-overlay index metric, not a count of untranslated verses or proof of absent earlier review. The Exodus translation preserves Hebrew-native numbering, witness-level divergences and scoped NT reception. [Semantic review](docs/EXODUS_OPENING_COVENANT_AGENCY.md), [Lean receipt](formal/exodus-opening-lean-receipt.json), [ledger](evidence/exodus-opening.json), [candidate](translation/exodus-01-03-candidate.md). Next: Exodus 4–6.
+
+### Checkpoint 057 — Exodus 4–6
+
+84 new draft verses and explicit source-linked decisions; 33 bounded open readings; 23 Lean theorem declarations PASS. Lean v0.75.0 cumulative PASS (728 jobs, 110 regression files, 44,404 audited declarations); 276 Python regressions PASS. Existing opening and first-audience Hebrew and reception modules retained. Conditional resource-budget model distinguishes unchanged output quotas from reduced inputs. Firstborn sonship, messenger/representative roles, anticipated hardening versus voiced refusal, ruach under oppression, and covenant name/knowledge distinctions preserved. Isabelle is maintained separately by the modularization thread; no changes here. [Semantic review](docs/EXODUS_FIRST_AUDIENCE_COVENANT.md), [Lean receipt](formal/exodus-first-audience-lean-receipt.json), [ledger](evidence/exodus-first-audience.json), [candidate](translation/exodus-04-06-candidate.md). Next: Exodus 7–9.

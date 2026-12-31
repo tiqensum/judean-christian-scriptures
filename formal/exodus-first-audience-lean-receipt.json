@@ -1,0 +1,302 @@
+{
+  "checkpoint": 57,
+  "lean": {
+    "path": "formal/FirstbornCovenantAgency.lean",
+    "sha256": "4929608968b881423d4025465f60380dece6b0fc7f59bfa84d3cc39208fdf5d8",
+    "version": "v0.75.0",
+    "kernel": "Lean 4.36.0",
+    "cumulative_status": "PASS",
+    "module_status": "PASS",
+    "candidate_path": "ScriptureLean/Studies/Exodus/FirstbornCovenantAgency.lean",
+    "build_jobs": 728,
+    "regression_files": 110,
+    "audited_declarations": 44404,
+    "existing_reused_modules": [
+      {
+        "path": "ScriptureLean/Studies/Exodus/OpeningHebrew.lean",
+        "sha256": "395fee7471d33b428cc9c0deae1abe999fb15e4e1eb2316d1522b73b65b631d1"
+      },
+      {
+        "path": "ScriptureLean/Studies/Exodus/FirstAudienceHebrew.lean",
+        "sha256": "9aa3289ac9eebfd739c908e789ec6318915de73a32f9e3c2f0919b748b9c2bf4"
+      },
+      {
+        "path": "ScriptureLean/Studies/Exodus/FirstAudienceReception.lean",
+        "sha256": "64a8aa10e5fd808c0d2a71cd29bdd89d04a913b23ffdddc71e44d133b323f034"
+      },
+      {
+        "path": "ScriptureLean/Studies/Exodus/ExodusOpeningReception.lean",
+        "sha256": "9cd3931c6105ca94a023c53e4758ce74e2a949686bed1dc416deee0a3e2a462d"
+      }
+    ],
+    "logs": {
+      "build057.log": "d459948c5c89eccccd1b9364624722713e26da4f42e6a5517fc22471b212c482",
+      "audit057.log": "38afca0d0dcd256c82f4659662eb0273ae7439ef99662a2fcdc53d5aac9dc47a",
+      "regression057.log": "79238c8d64a5fe88ed7519ff0d1b7667ff9a0b1597315e5d51a455b5588c4ed2"
+    }
+  },
+  "obligations": [
+    {
+      "lean": "distinct_sign_sequence",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Exod.4.3",
+        "Exod.4.6",
+        "Exod.4.9"
+      ],
+      "scope": "typed model or countermodel",
+      "isabelle_status": "OUT_OF_SCOPE_SEPARATE_MODULARIZATION_THREAD"
+    },
+    {
+      "lean": "responsive_signs_preserve_order",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Exod.4.8",
+        "Exod.4.9"
+      ],
+      "scope": "typed model or countermodel",
+      "isabelle_status": "OUT_OF_SCOPE_SEPARATE_MODULARIZATION_THREAD"
+    },
+    {
+      "lean": "rejected_first_two_allow_third",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Exod.4.8",
+        "Exod.4.9"
+      ],
+      "scope": "typed model or countermodel",
+      "isabelle_status": "OUT_OF_SCOPE_SEPARATE_MODULARIZATION_THREAD"
+    },
+    {
+      "lean": "heeding_first_does_not_require_third",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Exod.4.5",
+        "Exod.4.8",
+        "Exod.4.9"
+      ],
+      "scope": "typed model or countermodel",
+      "isabelle_status": "OUT_OF_SCOPE_SEPARATE_MODULARIZATION_THREAD"
+    },
+    {
+      "lean": "speech_relay_keeps_roles_distinct",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Exod.4.12",
+        "Exod.4.15",
+        "Exod.4.16",
+        "Exod.4.28",
+        "Exod.4.30"
+      ],
+      "scope": "typed model or countermodel",
+      "isabelle_status": "OUT_OF_SCOPE_SEPARATE_MODULARIZATION_THREAD"
+    },
+    {
+      "lean": "representative_authority_alone_leaves_identity_underdetermined",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Exod.4.15",
+        "Exod.4.16"
+      ],
+      "scope": "typed model or countermodel",
+      "isabelle_status": "OUT_OF_SCOPE_SEPARATE_MODULARIZATION_THREAD"
+    },
+    {
+      "lean": "firstborn_usage_has_distinct_referents",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Exod.4.22",
+        "Exod.4.23",
+        "Exod.6.14"
+      ],
+      "scope": "typed model or countermodel",
+      "isabelle_status": "OUT_OF_SCOPE_SEPARATE_MODULARIZATION_THREAD"
+    },
+    {
+      "lean": "lodge_action_and_cessation_do_not_select_target",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Exod.4.24",
+        "Exod.4.25",
+        "Exod.4.26"
+      ],
+      "scope": "typed model or countermodel",
+      "isabelle_status": "OUT_OF_SCOPE_SEPARATE_MODULARIZATION_THREAD"
+    },
+    {
+      "lean": "prediction_and_voiced_refusal_are_separate_records",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Exod.4.21",
+        "Exod.5.2"
+      ],
+      "scope": "typed model or countermodel",
+      "isabelle_status": "OUT_OF_SCOPE_SEPARATE_MODULARIZATION_THREAD"
+    },
+    {
+      "lean": "announcement_and_refusal_alone_leave_occurrence_timing_open",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Exod.4.21",
+        "Exod.5.2"
+      ],
+      "scope": "typed model or countermodel",
+      "isabelle_status": "OUT_OF_SCOPE_SEPARATE_MODULARIZATION_THREAD"
+    },
+    {
+      "lean": "quota_requires_gathering_plus_target_within_budget",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Exod.5.7",
+        "Exod.5.8",
+        "Exod.5.12",
+        "Exod.5.13"
+      ],
+      "scope": "conditional resource-budget constraint",
+      "isabelle_status": "OUT_OF_SCOPE_SEPARATE_MODULARIZATION_THREAD"
+    },
+    {
+      "lean": "insufficient_budget_excludes_quota",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Exod.5.7",
+        "Exod.5.8",
+        "Exod.5.14",
+        "Exod.5.18"
+      ],
+      "scope": "conditional resource-budget constraint",
+      "isabelle_status": "OUT_OF_SCOPE_SEPARATE_MODULARIZATION_THREAD"
+    },
+    {
+      "lean": "positive_gathering_erases_full_budget_quota",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Exod.5.7",
+        "Exod.5.8"
+      ],
+      "scope": "conditional resource-budget constraint",
+      "isabelle_status": "OUT_OF_SCOPE_SEPARATE_MODULARIZATION_THREAD"
+    },
+    {
+      "lean": "less_gathering_preserves_feasibility",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Exod.5.7",
+        "Exod.5.11"
+      ],
+      "scope": "conditional resource-budget constraint",
+      "isabelle_status": "OUT_OF_SCOPE_SEPARATE_MODULARIZATION_THREAD"
+    },
+    {
+      "lean": "quota_failure_possible_at_full_work",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Exod.5.8",
+        "Exod.5.14",
+        "Exod.5.17"
+      ],
+      "scope": "conditional resource-budget constraint",
+      "isabelle_status": "OUT_OF_SCOPE_SEPARATE_MODULARIZATION_THREAD"
+    },
+    {
+      "lean": "acceptance_and_later_nonhearing_are_consistent",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Exod.4.31",
+        "Exod.6.9"
+      ],
+      "scope": "typed model or countermodel",
+      "isabelle_status": "OUT_OF_SCOPE_SEPARATE_MODULARIZATION_THREAD"
+    },
+    {
+      "lean": "nonhearing_under_burden_does_not_identify_belief",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Exod.4.31",
+        "Exod.6.9"
+      ],
+      "scope": "typed model or countermodel",
+      "isabelle_status": "OUT_OF_SCOPE_SEPARATE_MODULARIZATION_THREAD"
+    },
+    {
+      "lean": "textual_attestation_compatible_with_distinct_experiential_knowledge",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Gen.12.8",
+        "Gen.15.7",
+        "Gen.17.1",
+        "Exod.6.3",
+        "Exod.6.7"
+      ],
+      "scope": "typed model or countermodel",
+      "isabelle_status": "OUT_OF_SCOPE_SEPARATE_MODULARIZATION_THREAD"
+    },
+    {
+      "lean": "covenant_promises_preserve_seven_distinct_clauses",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Exod.6.6",
+        "Exod.6.7",
+        "Exod.6.8"
+      ],
+      "scope": "typed model or countermodel",
+      "isabelle_status": "OUT_OF_SCOPE_SEPARATE_MODULARIZATION_THREAD"
+    },
+    {
+      "lean": "land_gift_is_not_collapsed_into_emancipation",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Exod.6.6",
+        "Exod.6.8"
+      ],
+      "scope": "typed model or countermodel",
+      "isabelle_status": "OUT_OF_SCOPE_SEPARATE_MODULARIZATION_THREAD"
+    },
+    {
+      "lean": "initial_rescue_prefix_does_not_contain_land_gift",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Exod.6.6",
+        "Exod.6.8"
+      ],
+      "scope": "typed model or countermodel",
+      "isabelle_status": "OUT_OF_SCOPE_SEPARATE_MODULARIZATION_THREAD"
+    },
+    {
+      "lean": "genealogical_age_witnesses_remain_distinct",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Exod.6.18",
+        "Exod.6.20"
+      ],
+      "scope": "typed model or countermodel",
+      "isabelle_status": "OUT_OF_SCOPE_SEPARATE_MODULARIZATION_THREAD"
+    },
+    {
+      "lean": "lifespans_alone_do_not_determine_generation_interval",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Exod.6.16",
+        "Exod.6.18",
+        "Exod.6.20"
+      ],
+      "scope": "typed model or countermodel",
+      "isabelle_status": "OUT_OF_SCOPE_SEPARATE_MODULARIZATION_THREAD"
+    }
+  ],
+  "jcs": {
+    "source_projection_match": "PASS",
+    "regression_tests": 276,
+    "regression_status": "PASS",
+    "regression_log_sha256": "2a433e3b0247e9a621f2a3443a5803805ea2f24c210e6d4912947bb28f479247",
+    "evidence_sha256": "15aea413ef411d5024c362c9d5ca6cbaf3f8bb98bb27809b360e066d87aa7834",
+    "translation_sha256": "f5d1ef27b579b00e057f2c6afe8e7cfdd11744097097f7016a8b48227bb43880",
+    "draft_verses": 84,
+    "open_decisions": 33,
+    "release": "BLOCKED"
+  },
+  "isabelle": {
+    "status": "OUT_OF_SCOPE_SEPARATE_MODULARIZATION_THREAD"
+  },
+  "interpretation": "New compiled model constraints are conditional on represented observations or assumptions; existing Hebrew and Greek source guards are reused, not repeated. The name notice, hardening mechanism, and lodging-event pronouns remain bounded open."
+}
