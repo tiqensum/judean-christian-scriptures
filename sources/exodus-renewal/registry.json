@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "checkpoint": "067",
+  "sources": [
+    {
+      "path": "sources/exodus-renewal/OSHB-Exodus-34-36.tsv",
+      "edition": "Westminster Leningrad Codex via Open Scriptures Hebrew Bible",
+      "parent_path": "Corpus/ExodusFoundation/Exodus.oshb.tsv",
+      "parent_sha256": "cca3ef13466355e96dd684d0c71165d4d801318b7b5cd7bb1f829859d8130acd",
+      "parent_checkpoint": "Lean 0.84.0",
+      "selection": "native Exodus 34–36",
+      "selection_sha256": "3ac415bef79e27bd8668f757c3daa192cc0e39562e16dd1fa55971715622e9b4",
+      "role": "exact local corpus projection; retained NT and plan references not new independent manuscripts"
+    },
+    {
+      "path": "sources/exodus-renewal/Swete-Exodus-34-36.tsv",
+      "edition": "H. B. Swete, The Old Testament in Greek",
+      "parent_path": "Corpus/ExodusFoundation/Swete-Exodus.tsv",
+      "parent_sha256": "6d76a78336a14cd7097173013f1445ca7aa900a4675b8a8d89e878ae6af7dbc9",
+      "parent_checkpoint": "Lean 0.84.0",
+      "selection": "native Exodus 34–36 all rows in source order",
+      "selection_sha256": "44b1715c51e616252cf08bba274f8ba12651226d142513c403b169f0f0c9ccdf",
+      "role": "exact local corpus projection; retained NT and plan references not new independent manuscripts"
+    },
+    {
+      "path": "sources/exodus-renewal/Greek-2Cor3-14-18.txt",
+      "edition": "Nestle 1904 Greek New Testament verse witness",
+      "parent_path": "sources/divine-sonship/greek-selected.txt",
+      "parent_sha256": "9462520a2a1bf25c5b11f91e30d2a14afc1203d4246b6eab0bc584196b29407e",
+      "parent_checkpoint": "JCS 038 via 066",
+      "selection": "2 Cor 3:14–18; exact retained verse lines; parent full edition blob 7d8c4fb1ec10a23e6d5bdc2f7fd14f680dd6379a",
+      "selection_sha256": "0eace56ffce8bf0a0b5876f1fb07fa2434666cbc589aacfbd7237ca14d802f40",
+      "role": "exact local corpus projection; retained NT and plan references not new independent manuscripts"
+    },
+    {
+      "path": "sources/exodus-renewal/OSHB-Exodus-26-plan.tsv",
+      "edition": "Westminster Leningrad Codex via OSHB",
+      "parent_path": "sources/exodus-sanctuary/OSHB-Exodus-25-27.tsv",
+      "parent_sha256": "6593704cb23bf015dfb35b0a50dcdc0b21616b0a25648d060c594bb44acfb655",
+      "parent_checkpoint": "JCS 064 via 066",
+      "selection": "Exodus 26 instructions",
+      "selection_sha256": "1d97f93a8729f50b9ac469028d1fe070be829ff95b15f3185f4d0ca08245ae18",
+      "role": "exact local corpus projection; retained NT and plan references not new independent manuscripts"
+    }
+  ],
+  "attribution": "Hebrew: Open Scriptures Hebrew Bible, https://github.com/openscriptures/morphhb; Hebrew transcription public domain; annotations CC BY 4.0, see ../oshb/LICENSE.md. Swete and Nestle 1904 editions public domain."
+}

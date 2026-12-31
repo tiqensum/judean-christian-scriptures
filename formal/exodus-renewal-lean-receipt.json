@@ -1,0 +1,1159 @@
+{
+  "checkpoint": "067",
+  "base_checkpoint": "066",
+  "date": "2026-12-31",
+  "runtime": "L-Tunnell WSL",
+  "lean_version": "4.36.0",
+  "project_version": "0.85.0",
+  "proof_status": "PASS",
+  "scope": "Cumulative Lake build, compiled release audit, all existing Tests/*.lean",
+  "build_jobs": 748,
+  "audited_declarations": 48623,
+  "regression_files_passed": 110,
+  "new_theorem_declarations": 53,
+  "formal_mapping": [
+    {
+      "theorem": "compassion_proclaimed",
+      "source_references": [
+        "Exod.34.6"
+      ],
+      "scope": "scoped named predicate, conditional, sequence, or count model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "34.6",
+          "hebrew_sha256": "143afff31dbb5e34290ec3d1cfeca90bce2017ed628cddd9d19d8e4c3216b21c",
+          "swete_native_reference": "34.6",
+          "swete_sha256": "fca2a2d69337889e4e1faa8286275d768d41f415ea431827f77997a8e417c986"
+        }
+      ]
+    },
+    {
+      "theorem": "graciousness_proclaimed",
+      "source_references": [
+        "Exod.34.6"
+      ],
+      "scope": "scoped named predicate, conditional, sequence, or count model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "34.6",
+          "hebrew_sha256": "143afff31dbb5e34290ec3d1cfeca90bce2017ed628cddd9d19d8e4c3216b21c",
+          "swete_native_reference": "34.6",
+          "swete_sha256": "fca2a2d69337889e4e1faa8286275d768d41f415ea431827f77997a8e417c986"
+        }
+      ]
+    },
+    {
+      "theorem": "slow_anger_proclaimed",
+      "source_references": [
+        "Exod.34.6"
+      ],
+      "scope": "scoped named predicate, conditional, sequence, or count model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "34.6",
+          "hebrew_sha256": "143afff31dbb5e34290ec3d1cfeca90bce2017ed628cddd9d19d8e4c3216b21c",
+          "swete_native_reference": "34.6",
+          "swete_sha256": "fca2a2d69337889e4e1faa8286275d768d41f415ea431827f77997a8e417c986"
+        }
+      ]
+    },
+    {
+      "theorem": "steadfast_love_proclaimed",
+      "source_references": [
+        "Exod.34.6"
+      ],
+      "scope": "scoped named predicate, conditional, sequence, or count model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "34.6",
+          "hebrew_sha256": "143afff31dbb5e34290ec3d1cfeca90bce2017ed628cddd9d19d8e4c3216b21c",
+          "swete_native_reference": "34.6",
+          "swete_sha256": "fca2a2d69337889e4e1faa8286275d768d41f415ea431827f77997a8e417c986"
+        }
+      ]
+    },
+    {
+      "theorem": "faithfulness_proclaimed",
+      "source_references": [
+        "Exod.34.6"
+      ],
+      "scope": "scoped named predicate, conditional, sequence, or count model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "34.6",
+          "hebrew_sha256": "143afff31dbb5e34290ec3d1cfeca90bce2017ed628cddd9d19d8e4c3216b21c",
+          "swete_native_reference": "34.6",
+          "swete_sha256": "fca2a2d69337889e4e1faa8286275d768d41f415ea431827f77997a8e417c986"
+        }
+      ]
+    },
+    {
+      "theorem": "bearing_and_non_clearance_named",
+      "source_references": [
+        "Exod.34.7"
+      ],
+      "scope": "scoped named predicate, conditional, sequence, or count model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "34.7",
+          "hebrew_sha256": "00d09ea3d31ebdf5aeb9757854c7a1cc5db3d33dd10286fbb7319962064e208d",
+          "swete_native_reference": "34.7",
+          "swete_sha256": "191ffe5f1df14dffb64500601093cbe06e6b9ec6296e45f31f12c8168b9876da"
+        }
+      ]
+    },
+    {
+      "theorem": "all_three_offense_terms_named",
+      "source_references": [
+        "Exod.34.7"
+      ],
+      "scope": "scoped named predicate, conditional, sequence, or count model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "34.7",
+          "hebrew_sha256": "00d09ea3d31ebdf5aeb9757854c7a1cc5db3d33dd10286fbb7319962064e208d",
+          "swete_native_reference": "34.7",
+          "swete_sha256": "191ffe5f1df14dffb64500601093cbe06e6b9ec6296e45f31f12c8168b9876da"
+        }
+      ]
+    },
+    {
+      "theorem": "visitation_distinct",
+      "source_references": [
+        "Exod.34.7"
+      ],
+      "scope": "scoped named predicate, conditional, sequence, or count model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "34.7",
+          "hebrew_sha256": "00d09ea3d31ebdf5aeb9757854c7a1cc5db3d33dd10286fbb7319962064e208d",
+          "swete_native_reference": "34.7",
+          "swete_sha256": "191ffe5f1df14dffb64500601093cbe06e6b9ec6296e45f31f12c8168b9876da"
+        }
+      ]
+    },
+    {
+      "theorem": "both_sets_stone",
+      "source_references": [
+        "Exod.34.1",
+        "Exod.34.4"
+      ],
+      "scope": "scoped named predicate, conditional, sequence, or count model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "34.1",
+          "hebrew_sha256": "622fbe370bd904579b74d8c136ce90111ccbc38321790d476ab10f9e6c24ffaf",
+          "swete_native_reference": "34.1",
+          "swete_sha256": "c014d12b5a6129fe6bac7d947c8942c31223cb08fa6c8045a5a2e81f855a2979"
+        },
+        {
+          "reference": "34.4",
+          "hebrew_sha256": "cfc5f3079bc258acb940a7c7c2ed9778afde693f5b4e39e492bb2bd574655ddb",
+          "swete_native_reference": "34.4",
+          "swete_sha256": "376d0da3abe1be20cb3f18703507c1100d25bc8b79216aed5049c066aa2d7b05"
+        }
+      ]
+    },
+    {
+      "theorem": "replacement_two",
+      "source_references": [
+        "Exod.34.1",
+        "Exod.34.4"
+      ],
+      "scope": "scoped named predicate, conditional, sequence, or count model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "34.1",
+          "hebrew_sha256": "622fbe370bd904579b74d8c136ce90111ccbc38321790d476ab10f9e6c24ffaf",
+          "swete_native_reference": "34.1",
+          "swete_sha256": "c014d12b5a6129fe6bac7d947c8942c31223cb08fa6c8045a5a2e81f855a2979"
+        },
+        {
+          "reference": "34.4",
+          "hebrew_sha256": "cfc5f3079bc258acb940a7c7c2ed9778afde693f5b4e39e492bb2bd574655ddb",
+          "swete_native_reference": "34.4",
+          "swete_sha256": "376d0da3abe1be20cb3f18703507c1100d25bc8b79216aed5049c066aa2d7b05"
+        }
+      ]
+    },
+    {
+      "theorem": "replacement_not_first",
+      "source_references": [
+        "Exod.34.1",
+        "Exod.34.4"
+      ],
+      "scope": "scoped named predicate, conditional, sequence, or count model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "34.1",
+          "hebrew_sha256": "622fbe370bd904579b74d8c136ce90111ccbc38321790d476ab10f9e6c24ffaf",
+          "swete_native_reference": "34.1",
+          "swete_sha256": "c014d12b5a6129fe6bac7d947c8942c31223cb08fa6c8045a5a2e81f855a2979"
+        },
+        {
+          "reference": "34.4",
+          "hebrew_sha256": "cfc5f3079bc258acb940a7c7c2ed9778afde693f5b4e39e492bb2bd574655ddb",
+          "swete_native_reference": "34.4",
+          "swete_sha256": "376d0da3abe1be20cb3f18703507c1100d25bc8b79216aed5049c066aa2d7b05"
+        }
+      ]
+    },
+    {
+      "theorem": "first_broken",
+      "source_references": [
+        "Exod.34.1",
+        "Exod.34.4"
+      ],
+      "scope": "scoped named predicate, conditional, sequence, or count model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "34.1",
+          "hebrew_sha256": "622fbe370bd904579b74d8c136ce90111ccbc38321790d476ab10f9e6c24ffaf",
+          "swete_native_reference": "34.1",
+          "swete_sha256": "c014d12b5a6129fe6bac7d947c8942c31223cb08fa6c8045a5a2e81f855a2979"
+        },
+        {
+          "reference": "34.4",
+          "hebrew_sha256": "cfc5f3079bc258acb940a7c7c2ed9778afde693f5b4e39e492bb2bd574655ddb",
+          "swete_native_reference": "34.4",
+          "swete_sha256": "376d0da3abe1be20cb3f18703507c1100d25bc8b79216aed5049c066aa2d7b05"
+        }
+      ]
+    },
+    {
+      "theorem": "writing_promise_distinct_from_command",
+      "source_references": [
+        "Exod.34.1",
+        "Exod.34.27",
+        "Exod.34.28"
+      ],
+      "scope": "scoped named predicate, conditional, sequence, or count model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "34.1",
+          "hebrew_sha256": "622fbe370bd904579b74d8c136ce90111ccbc38321790d476ab10f9e6c24ffaf",
+          "swete_native_reference": "34.1",
+          "swete_sha256": "c014d12b5a6129fe6bac7d947c8942c31223cb08fa6c8045a5a2e81f855a2979"
+        },
+        {
+          "reference": "34.27",
+          "hebrew_sha256": "15dd27ca26f0e58be34ca2d8978f39cccda3e33620d4911c4bbcc52b162e9a8e",
+          "swete_native_reference": "34.27",
+          "swete_sha256": "ad233fbce031df90dd021c6707a5c25118b790e1a02d4d9e371cf71c366193ba"
+        },
+        {
+          "reference": "34.28",
+          "hebrew_sha256": "88368f5c34fcdcbe1d712d75dd9e77c05aa42129c0cff903d1d00703435a9646",
+          "swete_native_reference": "34.28",
+          "swete_sha256": "96f34e521e12fe927dc16efc99753f574852dd36eca3e6cb2c60524ccedcd1e6"
+        }
+      ]
+    },
+    {
+      "theorem": "covenant_warning_named",
+      "source_references": [
+        "Exod.34.12",
+        "Exod.34.15"
+      ],
+      "scope": "scoped named predicate, conditional, sequence, or count model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "34.12",
+          "hebrew_sha256": "8168681b3d5629f98706085d5ad3b0db749c179afb47ec76f16f28be67729acb",
+          "swete_native_reference": "34.12",
+          "swete_sha256": "de875e6c2efd793dd3b8dd7ebb73065c5e562366c95e5fc48fea0d63067f531f"
+        },
+        {
+          "reference": "34.15",
+          "hebrew_sha256": "e1ddaed05e17703e363f93d39100bb177285478f8d31370249d58a867d0ba589",
+          "swete_native_reference": "34.15",
+          "swete_sha256": "5370633297869932230a76b6821e29c14897e6edb1709d48ca0569165157c2da"
+        }
+      ]
+    },
+    {
+      "theorem": "worship_warning_named",
+      "source_references": [
+        "Exod.34.14",
+        "Exod.34.15"
+      ],
+      "scope": "scoped named predicate, conditional, sequence, or count model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "34.14",
+          "hebrew_sha256": "e49f230d5b42aadd6ff426ca6dc11cd6e58efeeb7de0be58a4e39fbb0accfa41",
+          "swete_native_reference": "34.14",
+          "swete_sha256": "df74facf530753dc5fd84588ba67fddad8fb47adb71b50dce7eec7495648e8d8"
+        },
+        {
+          "reference": "34.15",
+          "hebrew_sha256": "e1ddaed05e17703e363f93d39100bb177285478f8d31370249d58a867d0ba589",
+          "swete_native_reference": "34.15",
+          "swete_sha256": "5370633297869932230a76b6821e29c14897e6edb1709d48ca0569165157c2da"
+        }
+      ]
+    },
+    {
+      "theorem": "sacrifice_warning_named",
+      "source_references": [
+        "Exod.34.15"
+      ],
+      "scope": "scoped named predicate, conditional, sequence, or count model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "34.15",
+          "hebrew_sha256": "e1ddaed05e17703e363f93d39100bb177285478f8d31370249d58a867d0ba589",
+          "swete_native_reference": "34.15",
+          "swete_sha256": "5370633297869932230a76b6821e29c14897e6edb1709d48ca0569165157c2da"
+        }
+      ]
+    },
+    {
+      "theorem": "marriage_warning_named",
+      "source_references": [
+        "Exod.34.16"
+      ],
+      "scope": "scoped named predicate, conditional, sequence, or count model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "34.16",
+          "hebrew_sha256": "404af44116a6b5fcfc14494216eb35931b2e9d34cbd670ffd61b4f47749eb7ee",
+          "swete_native_reference": "34.16",
+          "swete_sha256": "3046df79c1980a1ef42104428c585c368e4b652b651af68a13a05f7cd582634f"
+        }
+      ]
+    },
+    {
+      "theorem": "enticement_warning_named",
+      "source_references": [
+        "Exod.34.16"
+      ],
+      "scope": "scoped named predicate, conditional, sequence, or count model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "34.16",
+          "hebrew_sha256": "404af44116a6b5fcfc14494216eb35931b2e9d34cbd670ffd61b4f47749eb7ee",
+          "swete_native_reference": "34.16",
+          "swete_sha256": "3046df79c1980a1ef42104428c585c368e4b652b651af68a13a05f7cd582634f"
+        }
+      ]
+    },
+    {
+      "theorem": "plowing_not_seventh",
+      "source_references": [
+        "Exod.34.21"
+      ],
+      "scope": "scoped named predicate, conditional, sequence, or count model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "34.21",
+          "hebrew_sha256": "f99fcf002abf89deb761f7fbcf2901d83275b098f6a0827d49d88b03090d8b34",
+          "swete_native_reference": "34.21",
+          "swete_sha256": "2f878717129bb2c1a4e2c15fab10a2023bfbe3b94e6810e338369917f72d5d02"
+        }
+      ]
+    },
+    {
+      "theorem": "harvest_not_seventh",
+      "source_references": [
+        "Exod.34.21"
+      ],
+      "scope": "scoped named predicate, conditional, sequence, or count model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "34.21",
+          "hebrew_sha256": "f99fcf002abf89deb761f7fbcf2901d83275b098f6a0827d49d88b03090d8b34",
+          "swete_native_reference": "34.21",
+          "swete_sha256": "2f878717129bb2c1a4e2c15fab10a2023bfbe3b94e6810e338369917f72d5d02"
+        }
+      ]
+    },
+    {
+      "theorem": "sanctuary_not_seventh",
+      "source_references": [
+        "Exod.35.2",
+        "Exod.35.10"
+      ],
+      "scope": "scoped named predicate, conditional, sequence, or count model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "35.2",
+          "hebrew_sha256": "e53cd1f0e6493ea44cb097dbf237baa0e639f6d9966054d66cb7e5977e027f46",
+          "swete_native_reference": "35.2",
+          "swete_sha256": "d6429259d0feabe7791bba4ac716775dd5a6e1210c4e37bf1e7be10154da0164"
+        },
+        {
+          "reference": "35.10",
+          "hebrew_sha256": "aa923efdab41a8d230135ef01a6537e3ab29ac3bc300fafc0b170fe7b791164f",
+          "swete_native_reference": "35.10",
+          "swete_sha256": "bb1a457881ddf12be0570a5ebfac82c9edfe9b6da69d0a5d42048c0908496eb9"
+        }
+      ]
+    },
+    {
+      "theorem": "named_work_same_day_guard",
+      "source_references": [
+        "Exod.34.21",
+        "Exod.35.2",
+        "Exod.35.10"
+      ],
+      "scope": "scoped named predicate, conditional, sequence, or count model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "34.21",
+          "hebrew_sha256": "f99fcf002abf89deb761f7fbcf2901d83275b098f6a0827d49d88b03090d8b34",
+          "swete_native_reference": "34.21",
+          "swete_sha256": "2f878717129bb2c1a4e2c15fab10a2023bfbe3b94e6810e338369917f72d5d02"
+        },
+        {
+          "reference": "35.2",
+          "hebrew_sha256": "e53cd1f0e6493ea44cb097dbf237baa0e639f6d9966054d66cb7e5977e027f46",
+          "swete_native_reference": "35.2",
+          "swete_sha256": "d6429259d0feabe7791bba4ac716775dd5a6e1210c4e37bf1e7be10154da0164"
+        },
+        {
+          "reference": "35.10",
+          "hebrew_sha256": "aa923efdab41a8d230135ef01a6537e3ab29ac3bc300fafc0b170fe7b791164f",
+          "swete_native_reference": "35.10",
+          "swete_sha256": "bb1a457881ddf12be0570a5ebfac82c9edfe9b6da69d0a5d42048c0908496eb9"
+        }
+      ]
+    },
+    {
+      "theorem": "three_appearances",
+      "source_references": [
+        "Exod.34.23",
+        "Exod.34.24"
+      ],
+      "scope": "scoped named predicate, conditional, sequence, or count model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "34.23",
+          "hebrew_sha256": "ce8f834bd69c48b27c451850d1e5cc695b146edb810ff4cd712dae87f129a609",
+          "swete_native_reference": "34.23",
+          "swete_sha256": "224d984a879b9166b16989e75e0bc24c092e9b46769a1ed8d3099648d0eed699"
+        },
+        {
+          "reference": "34.24",
+          "hebrew_sha256": "13a516eaac7a15e1b4699d53c0e050fe8847b5b089411a7b595f7e8521cb9eb7",
+          "swete_native_reference": "34.24",
+          "swete_sha256": "816d61b9be772a402606eee3d76f1f1f4a6279c506821e5f4bc1fdac1c466727"
+        }
+      ]
+    },
+    {
+      "theorem": "veil_removed_before_yhwh",
+      "source_references": [
+        "Exod.34.34"
+      ],
+      "scope": "scoped named predicate, conditional, sequence, or count model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "34.34",
+          "hebrew_sha256": "59610044d5975254faab2da994292e6989aeea069a6a7cefe1aa5a9abaed362d",
+          "swete_native_reference": "34.34",
+          "swete_sha256": "46003d1164865afe72d242868d352ecfff79cac718565218c0270f8f7271e8e8"
+        }
+      ]
+    },
+    {
+      "theorem": "speech_precedes_veil",
+      "source_references": [
+        "Exod.34.33",
+        "Exod.34.34",
+        "Exod.34.35"
+      ],
+      "scope": "scoped named predicate, conditional, sequence, or count model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "34.33",
+          "hebrew_sha256": "145e779c6660ea2b896a7fd45c2ea53add6e2450ac08613115a37faa87c565c4",
+          "swete_native_reference": "34.33",
+          "swete_sha256": "ae9ddcb90b9b347c2d9639d52496ade4e1f87b66c5b743e160eed99affa6b018"
+        },
+        {
+          "reference": "34.34",
+          "hebrew_sha256": "59610044d5975254faab2da994292e6989aeea069a6a7cefe1aa5a9abaed362d",
+          "swete_native_reference": "34.34",
+          "swete_sha256": "46003d1164865afe72d242868d352ecfff79cac718565218c0270f8f7271e8e8"
+        },
+        {
+          "reference": "34.35",
+          "hebrew_sha256": "02a265ec1eb48b790a324435158209dc3aba34ba5c96c4e544a7a7e46cd5d132",
+          "swete_native_reference": "34.35",
+          "swete_sha256": "328b36f0e74b0a0e288fea6b1727596643fe356a71fd31673973dda7bb836401"
+        }
+      ]
+    },
+    {
+      "theorem": "veil_after_speech",
+      "source_references": [
+        "Exod.34.33",
+        "Exod.34.34",
+        "Exod.34.35"
+      ],
+      "scope": "scoped named predicate, conditional, sequence, or count model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "34.33",
+          "hebrew_sha256": "145e779c6660ea2b896a7fd45c2ea53add6e2450ac08613115a37faa87c565c4",
+          "swete_native_reference": "34.33",
+          "swete_sha256": "ae9ddcb90b9b347c2d9639d52496ade4e1f87b66c5b743e160eed99affa6b018"
+        },
+        {
+          "reference": "34.34",
+          "hebrew_sha256": "59610044d5975254faab2da994292e6989aeea069a6a7cefe1aa5a9abaed362d",
+          "swete_native_reference": "34.34",
+          "swete_sha256": "46003d1164865afe72d242868d352ecfff79cac718565218c0270f8f7271e8e8"
+        },
+        {
+          "reference": "34.35",
+          "hebrew_sha256": "02a265ec1eb48b790a324435158209dc3aba34ba5c96c4e544a7a7e46cd5d132",
+          "swete_native_reference": "34.35",
+          "swete_sha256": "328b36f0e74b0a0e288fea6b1727596643fe356a71fd31673973dda7bb836401"
+        }
+      ]
+    },
+    {
+      "theorem": "visibility_then_cover",
+      "source_references": [
+        "Exod.34.33",
+        "Exod.34.34",
+        "Exod.34.35"
+      ],
+      "scope": "scoped named predicate, conditional, sequence, or count model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "34.33",
+          "hebrew_sha256": "145e779c6660ea2b896a7fd45c2ea53add6e2450ac08613115a37faa87c565c4",
+          "swete_native_reference": "34.33",
+          "swete_sha256": "ae9ddcb90b9b347c2d9639d52496ade4e1f87b66c5b743e160eed99affa6b018"
+        },
+        {
+          "reference": "34.34",
+          "hebrew_sha256": "59610044d5975254faab2da994292e6989aeea069a6a7cefe1aa5a9abaed362d",
+          "swete_native_reference": "34.34",
+          "swete_sha256": "46003d1164865afe72d242868d352ecfff79cac718565218c0270f8f7271e8e8"
+        },
+        {
+          "reference": "34.35",
+          "hebrew_sha256": "02a265ec1eb48b790a324435158209dc3aba34ba5c96c4e544a7a7e46cd5d132",
+          "swete_native_reference": "34.35",
+          "swete_sha256": "328b36f0e74b0a0e288fea6b1727596643fe356a71fd31673973dda7bb836401"
+        }
+      ]
+    },
+    {
+      "theorem": "shining_face_moses",
+      "source_references": [
+        "Exod.34.29",
+        "Exod.34.30",
+        "Exod.34.35"
+      ],
+      "scope": "scoped named predicate, conditional, sequence, or count model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "34.29",
+          "hebrew_sha256": "c60b53878b4c70b68461b5900fd33c7c3ff1dbdea9b2f1a273f973118e6bbdce",
+          "swete_native_reference": "34.29",
+          "swete_sha256": "d53169137c85b868edf43522228510882dcfdcfa95bcf3d4dbe885cb017c1c45"
+        },
+        {
+          "reference": "34.30",
+          "hebrew_sha256": "db3abc38987b67882ff8bd1496d6725cf7a0fb60289256b19e04ba52852163a5",
+          "swete_native_reference": "34.30",
+          "swete_sha256": "3970da33471c6515a47851e2368bc09590db298f807036f31a5ffb73c0c03651"
+        },
+        {
+          "reference": "34.35",
+          "hebrew_sha256": "02a265ec1eb48b790a324435158209dc3aba34ba5c96c4e544a7a7e46cd5d132",
+          "swete_native_reference": "34.35",
+          "swete_sha256": "328b36f0e74b0a0e288fea6b1727596643fe356a71fd31673973dda7bb836401"
+        }
+      ]
+    },
+    {
+      "theorem": "shining_face_not_yhwh",
+      "source_references": [
+        "Exod.34.29",
+        "Exod.34.30",
+        "Exod.34.35"
+      ],
+      "scope": "scoped named predicate, conditional, sequence, or count model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "34.29",
+          "hebrew_sha256": "c60b53878b4c70b68461b5900fd33c7c3ff1dbdea9b2f1a273f973118e6bbdce",
+          "swete_native_reference": "34.29",
+          "swete_sha256": "d53169137c85b868edf43522228510882dcfdcfa95bcf3d4dbe885cb017c1c45"
+        },
+        {
+          "reference": "34.30",
+          "hebrew_sha256": "db3abc38987b67882ff8bd1496d6725cf7a0fb60289256b19e04ba52852163a5",
+          "swete_native_reference": "34.30",
+          "swete_sha256": "3970da33471c6515a47851e2368bc09590db298f807036f31a5ffb73c0c03651"
+        },
+        {
+          "reference": "34.35",
+          "hebrew_sha256": "02a265ec1eb48b790a324435158209dc3aba34ba5c96c4e544a7a7e46cd5d132",
+          "swete_native_reference": "34.35",
+          "swete_sha256": "328b36f0e74b0a0e288fea6b1727596643fe356a71fd31673973dda7bb836401"
+        }
+      ]
+    },
+    {
+      "theorem": "radiance_before_self_awareness",
+      "source_references": [
+        "Exod.34.29"
+      ],
+      "scope": "scoped named predicate, conditional, sequence, or count model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "34.29",
+          "hebrew_sha256": "c60b53878b4c70b68461b5900fd33c7c3ff1dbdea9b2f1a273f973118e6bbdce",
+          "swete_native_reference": "34.29",
+          "swete_sha256": "d53169137c85b868edf43522228510882dcfdcfa95bcf3d4dbe885cb017c1c45"
+        }
+      ]
+    },
+    {
+      "theorem": "others_observed",
+      "source_references": [
+        "Exod.34.30"
+      ],
+      "scope": "scoped named predicate, conditional, sequence, or count model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "34.30",
+          "hebrew_sha256": "db3abc38987b67882ff8bd1496d6725cf7a0fb60289256b19e04ba52852163a5",
+          "swete_native_reference": "34.30",
+          "swete_sha256": "3970da33471c6515a47851e2368bc09590db298f807036f31a5ffb73c0c03651"
+        }
+      ]
+    },
+    {
+      "theorem": "self_report_not_required_for_observation",
+      "source_references": [
+        "Exod.34.29",
+        "Exod.34.30"
+      ],
+      "scope": "scoped named predicate, conditional, sequence, or count model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "34.29",
+          "hebrew_sha256": "c60b53878b4c70b68461b5900fd33c7c3ff1dbdea9b2f1a273f973118e6bbdce",
+          "swete_native_reference": "34.29",
+          "swete_sha256": "d53169137c85b868edf43522228510882dcfdcfa95bcf3d4dbe885cb017c1c45"
+        },
+        {
+          "reference": "34.30",
+          "hebrew_sha256": "db3abc38987b67882ff8bd1496d6725cf7a0fb60289256b19e04ba52852163a5",
+          "swete_native_reference": "34.30",
+          "swete_sha256": "3970da33471c6515a47851e2368bc09590db298f807036f31a5ffb73c0c03651"
+        }
+      ]
+    },
+    {
+      "theorem": "willing_donor_without_skill_possible",
+      "source_references": [
+        "Exod.35.5",
+        "Exod.35.21",
+        "Exod.35.29",
+        "Exod.36.2"
+      ],
+      "scope": "scoped named predicate, conditional, sequence, or count model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "35.5",
+          "hebrew_sha256": "c739f5a1185d80814dac72a16156095a57105cd29b417313c4494b1759b36220",
+          "swete_native_reference": "35.5",
+          "swete_sha256": "767c0cbee7a7a294a99f09cb6ffcf40b12da29b28a91a3abd4c2ca60cb310668"
+        },
+        {
+          "reference": "35.21",
+          "hebrew_sha256": "aa1b8bd83c3e5e0a6e1543cace792c2c0f6b6201fba28fce1a41458826971822",
+          "swete_native_reference": "35.21",
+          "swete_sha256": "c9a510c18b6ab4c61b545866fadb99efd28b977f35b4e1cad8daccf9d8eaa8b8"
+        },
+        {
+          "reference": "35.29",
+          "hebrew_sha256": "93d0b90e8bef050bce659e34e69b53c66b3f547173837865fcb6494100b6c179",
+          "swete_native_reference": "35.29",
+          "swete_sha256": "1450292f45633e831a1575437e1efc0488f7c51dacc6f9dbe036eeeb430483e5"
+        },
+        {
+          "reference": "36.2",
+          "hebrew_sha256": "80f38012b718de0ad91bd2b86e106a279aad27c7f10a1461785593666a559fed",
+          "swete_native_reference": "36.2",
+          "swete_sha256": "253c94c5de3d2ecde6a4fce41461a2f0cd3156793c5449b93137c89ff3dfdb74"
+        }
+      ]
+    },
+    {
+      "theorem": "artisan_guard_implies_willing",
+      "source_references": [
+        "Exod.36.2"
+      ],
+      "scope": "scoped named predicate, conditional, sequence, or count model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "36.2",
+          "hebrew_sha256": "80f38012b718de0ad91bd2b86e106a279aad27c7f10a1461785593666a559fed",
+          "swete_native_reference": "36.2",
+          "swete_sha256": "253c94c5de3d2ecde6a4fce41461a2f0cd3156793c5449b93137c89ff3dfdb74"
+        }
+      ]
+    },
+    {
+      "theorem": "artisan_guard_implies_skill",
+      "source_references": [
+        "Exod.36.2"
+      ],
+      "scope": "scoped named predicate, conditional, sequence, or count model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "36.2",
+          "hebrew_sha256": "80f38012b718de0ad91bd2b86e106a279aad27c7f10a1461785593666a559fed",
+          "swete_native_reference": "36.2",
+          "swete_sha256": "253c94c5de3d2ecde6a4fce41461a2f0cd3156793c5449b93137c89ff3dfdb74"
+        }
+      ]
+    },
+    {
+      "theorem": "bezalel_named_teacher",
+      "source_references": [
+        "Exod.35.34"
+      ],
+      "scope": "scoped named predicate, conditional, sequence, or count model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "35.34",
+          "hebrew_sha256": "288a8fd03d4ea21601073241a9fd2017224a4eb044332e790ac42f36f0d496b2",
+          "swete_native_reference": "35.34",
+          "swete_sha256": "0502c9cca2a796030a2392daf4acba47e14ff420243cd22bb871314a3b2fbe88"
+        }
+      ]
+    },
+    {
+      "theorem": "oholiab_named_teacher",
+      "source_references": [
+        "Exod.35.34"
+      ],
+      "scope": "scoped named predicate, conditional, sequence, or count model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "35.34",
+          "hebrew_sha256": "288a8fd03d4ea21601073241a9fd2017224a4eb044332e790ac42f36f0d496b2",
+          "swete_native_reference": "35.34",
+          "swete_sha256": "0502c9cca2a796030a2392daf4acba47e14ff420243cd22bb871314a3b2fbe88"
+        }
+      ]
+    },
+    {
+      "theorem": "both_named_teachers",
+      "source_references": [
+        "Exod.35.34"
+      ],
+      "scope": "scoped named predicate, conditional, sequence, or count model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "35.34",
+          "hebrew_sha256": "288a8fd03d4ea21601073241a9fd2017224a4eb044332e790ac42f36f0d496b2",
+          "swete_native_reference": "35.34",
+          "swete_sha256": "0502c9cca2a796030a2392daf4acba47e14ff420243cd22bb871314a3b2fbe88"
+        }
+      ]
+    },
+    {
+      "theorem": "excess_implies_sufficiency",
+      "source_references": [
+        "Exod.36.5",
+        "Exod.36.7"
+      ],
+      "scope": "scoped named predicate, conditional, sequence, or count model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "36.5",
+          "hebrew_sha256": "37bc85b5e41263eae41aa4c62910e15299da31f08834054c58b50776a941f8b1",
+          "swete_native_reference": "36.5",
+          "swete_sha256": "fb1d10495afa266ea232380ed99cc320af641dadd96cf319b5c7c66f1cb2e8d4"
+        },
+        {
+          "reference": "36.7",
+          "hebrew_sha256": "2a65a270c216b5cf6af4991de77c5a8f8428bb4bf6c836224d6fd126a25e8fe3",
+          "swete_native_reference": "36.7",
+          "swete_sha256": "1bde884f0c87d8e3c201deb605548bd4dfc5c699edd1c542f831427e3774579c"
+        }
+      ]
+    },
+    {
+      "theorem": "no_request_at_sufficiency",
+      "source_references": [
+        "Exod.36.5",
+        "Exod.36.6",
+        "Exod.36.7"
+      ],
+      "scope": "scoped named predicate, conditional, sequence, or count model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "36.5",
+          "hebrew_sha256": "37bc85b5e41263eae41aa4c62910e15299da31f08834054c58b50776a941f8b1",
+          "swete_native_reference": "36.5",
+          "swete_sha256": "fb1d10495afa266ea232380ed99cc320af641dadd96cf319b5c7c66f1cb2e8d4"
+        },
+        {
+          "reference": "36.6",
+          "hebrew_sha256": "cc69a3ad39a84f9a8cab5ab80ad98731b90adf9d60db1e0099746ab0be43c18d",
+          "swete_native_reference": "36.6",
+          "swete_sha256": "c5807be5c4f2fb01d0185b5a0b1c389c36e09c9d147e0b9a3761a9ebc78fbf50"
+        },
+        {
+          "reference": "36.7",
+          "hebrew_sha256": "2a65a270c216b5cf6af4991de77c5a8f8428bb4bf6c836224d6fd126a25e8fe3",
+          "swete_native_reference": "36.7",
+          "swete_sha256": "1bde884f0c87d8e3c201deb605548bd4dfc5c699edd1c542f831427e3774579c"
+        }
+      ]
+    },
+    {
+      "theorem": "request_when_short",
+      "source_references": [
+        "Exod.36.5",
+        "Exod.36.7"
+      ],
+      "scope": "scoped named predicate, conditional, sequence, or count model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "36.5",
+          "hebrew_sha256": "37bc85b5e41263eae41aa4c62910e15299da31f08834054c58b50776a941f8b1",
+          "swete_native_reference": "36.5",
+          "swete_sha256": "fb1d10495afa266ea232380ed99cc320af641dadd96cf319b5c7c66f1cb2e8d4"
+        },
+        {
+          "reference": "36.7",
+          "hebrew_sha256": "2a65a270c216b5cf6af4991de77c5a8f8428bb4bf6c836224d6fd126a25e8fe3",
+          "swete_native_reference": "36.7",
+          "swete_sha256": "1bde884f0c87d8e3c201deb605548bd4dfc5c699edd1c542f831427e3774579c"
+        }
+      ]
+    },
+    {
+      "theorem": "surplus_possible",
+      "source_references": [
+        "Exod.36.5",
+        "Exod.36.7"
+      ],
+      "scope": "scoped named predicate, conditional, sequence, or count model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "36.5",
+          "hebrew_sha256": "37bc85b5e41263eae41aa4c62910e15299da31f08834054c58b50776a941f8b1",
+          "swete_native_reference": "36.5",
+          "swete_sha256": "fb1d10495afa266ea232380ed99cc320af641dadd96cf319b5c7c66f1cb2e8d4"
+        },
+        {
+          "reference": "36.7",
+          "hebrew_sha256": "2a65a270c216b5cf6af4991de77c5a8f8428bb4bf6c836224d6fd126a25e8fe3",
+          "swete_native_reference": "36.7",
+          "swete_sha256": "1bde884f0c87d8e3c201deb605548bd4dfc5c699edd1c542f831427e3774579c"
+        }
+      ]
+    },
+    {
+      "theorem": "inner_curtains_ten",
+      "source_references": [
+        "Exod.36.8",
+        "Exod.36.10"
+      ],
+      "scope": "scoped named predicate, conditional, sequence, or count model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "36.8",
+          "hebrew_sha256": "01f2f27714584cba40574510d6df64b853d5145579bf15b2c7b6d4a185adb3e8",
+          "swete_native_reference": "36.8",
+          "swete_sha256": "ea68cf2a7b07661d0f37a13c39e8660b1da4658daa04fb6af461702cc09ce97b"
+        },
+        {
+          "reference": "36.10",
+          "hebrew_sha256": "c1d04e761005ae1c9274eef2fb9a6857448f3327c848c883edf750272c79fca7",
+          "swete_native_reference": null,
+          "swete_sha256": null
+        }
+      ]
+    },
+    {
+      "theorem": "goat_curtains_eleven",
+      "source_references": [
+        "Exod.36.14",
+        "Exod.36.16"
+      ],
+      "scope": "scoped named predicate, conditional, sequence, or count model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "36.14",
+          "hebrew_sha256": "3a29ae7305b2f0e2910f9aaa4a287e139d5036dfdfc0a45582df039bc5e8c555",
+          "swete_native_reference": null,
+          "swete_sha256": null
+        },
+        {
+          "reference": "36.16",
+          "hebrew_sha256": "f43c8a2921db3896ad62f6f6cc3757629a9940d14e72bd993fdb1eba24077caf",
+          "swete_native_reference": null,
+          "swete_sha256": null
+        }
+      ]
+    },
+    {
+      "theorem": "outer_longer",
+      "source_references": [
+        "Exod.36.9",
+        "Exod.36.15"
+      ],
+      "scope": "scoped named predicate, conditional, sequence, or count model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "36.9",
+          "hebrew_sha256": "d9bc234eb5db87b80fef5b163977891c5e5c4b2e771737c1d176e993ceb47287",
+          "swete_native_reference": "36.9",
+          "swete_sha256": "a388cd550ba783e0858b75e12d11028f56c786335104344178fcc302e596aa7b"
+        },
+        {
+          "reference": "36.15",
+          "hebrew_sha256": "48f1846b10833be58c7fc23b64a678972f1ea9dd2b7103a8f94b66f92fe1d4ea",
+          "swete_native_reference": null,
+          "swete_sha256": null
+        }
+      ]
+    },
+    {
+      "theorem": "width_four",
+      "source_references": [
+        "Exod.36.9",
+        "Exod.36.15"
+      ],
+      "scope": "scoped named predicate, conditional, sequence, or count model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "36.9",
+          "hebrew_sha256": "d9bc234eb5db87b80fef5b163977891c5e5c4b2e771737c1d176e993ceb47287",
+          "swete_native_reference": "36.9",
+          "swete_sha256": "a388cd550ba783e0858b75e12d11028f56c786335104344178fcc302e596aa7b"
+        },
+        {
+          "reference": "36.15",
+          "hebrew_sha256": "48f1846b10833be58c7fc23b64a678972f1ea9dd2b7103a8f94b66f92fe1d4ea",
+          "swete_native_reference": null,
+          "swete_sha256": null
+        }
+      ]
+    },
+    {
+      "theorem": "both_clasp_counts_fifty",
+      "source_references": [
+        "Exod.36.13",
+        "Exod.36.18"
+      ],
+      "scope": "scoped named predicate, conditional, sequence, or count model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "36.13",
+          "hebrew_sha256": "d051d579db1cdf92583b6343da12df177f100fa205c0518d9f85be209928e17d",
+          "swete_native_reference": null,
+          "swete_sha256": null
+        },
+        {
+          "reference": "36.18",
+          "hebrew_sha256": "c4faca1ce32f79c9d710f6312ea6114eb27403ad062cb2f34829e017f3b220e2",
+          "swete_native_reference": null,
+          "swete_sha256": null
+        }
+      ]
+    },
+    {
+      "theorem": "side_sockets_forty",
+      "source_references": [
+        "Exod.36.23",
+        "Exod.36.24",
+        "Exod.36.25",
+        "Exod.36.26"
+      ],
+      "scope": "scoped named predicate, conditional, sequence, or count model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "36.23",
+          "hebrew_sha256": "b909ff889dc79d38003fc2e20a3e8e95774e230c21e9cbc6dbd635f230d0428e",
+          "swete_native_reference": null,
+          "swete_sha256": null
+        },
+        {
+          "reference": "36.24",
+          "hebrew_sha256": "1c70800cbc741a0de922123da1554ab14e27b2e9332b5bffbad173e8e532d2a2",
+          "swete_native_reference": null,
+          "swete_sha256": null
+        },
+        {
+          "reference": "36.25",
+          "hebrew_sha256": "0167f7e86c347a59c7ca2ab9ebcb0b06b15bff99a7056d3e51d1c7de0f5626d3",
+          "swete_native_reference": null,
+          "swete_sha256": null
+        },
+        {
+          "reference": "36.26",
+          "hebrew_sha256": "21ba7a742e3c78f3b1ae1075ad14d4b3b9ff54a1d4180dd281eb183e13ebb23b",
+          "swete_native_reference": null,
+          "swete_sha256": null
+        }
+      ]
+    },
+    {
+      "theorem": "rear_boards_eight",
+      "source_references": [
+        "Exod.36.27",
+        "Exod.36.28",
+        "Exod.36.30"
+      ],
+      "scope": "scoped named predicate, conditional, sequence, or count model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "36.27",
+          "hebrew_sha256": "647cfb03a13a472759f40fdf8fe7eea5c7ae0705ffb8b165c58b7da418f4e5eb",
+          "swete_native_reference": null,
+          "swete_sha256": null
+        },
+        {
+          "reference": "36.28",
+          "hebrew_sha256": "b1560ea5c8acf04f7faca4a34ba8ea6f7d3534647911a57b5d0e444c01afc350",
+          "swete_native_reference": null,
+          "swete_sha256": null
+        },
+        {
+          "reference": "36.30",
+          "hebrew_sha256": "3cc0eb83bf0067a2281cba3c03303ea603b05d812df6599917cf0dda4ed9ce2b",
+          "swete_native_reference": null,
+          "swete_sha256": null
+        }
+      ]
+    },
+    {
+      "theorem": "rear_sockets_sixteen",
+      "source_references": [
+        "Exod.36.27",
+        "Exod.36.28",
+        "Exod.36.30"
+      ],
+      "scope": "scoped named predicate, conditional, sequence, or count model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "36.27",
+          "hebrew_sha256": "647cfb03a13a472759f40fdf8fe7eea5c7ae0705ffb8b165c58b7da418f4e5eb",
+          "swete_native_reference": null,
+          "swete_sha256": null
+        },
+        {
+          "reference": "36.28",
+          "hebrew_sha256": "b1560ea5c8acf04f7faca4a34ba8ea6f7d3534647911a57b5d0e444c01afc350",
+          "swete_native_reference": null,
+          "swete_sha256": null
+        },
+        {
+          "reference": "36.30",
+          "hebrew_sha256": "3cc0eb83bf0067a2281cba3c03303ea603b05d812df6599917cf0dda4ed9ce2b",
+          "swete_native_reference": null,
+          "swete_sha256": null
+        }
+      ]
+    },
+    {
+      "theorem": "veil_four_supports",
+      "source_references": [
+        "Exod.36.36"
+      ],
+      "scope": "scoped named predicate, conditional, sequence, or count model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "36.36",
+          "hebrew_sha256": "53151f05e249085fdf36be28f46ad5a0c585d700398598f2dc619a788684dbb5",
+          "swete_native_reference": "36.36a",
+          "swete_sha256": "fe2a55c320195a56c1b63665cead50636a8649b1a721ebc858384bcf9eefbab1"
+        }
+      ]
+    },
+    {
+      "theorem": "entrance_five_supports",
+      "source_references": [
+        "Exod.36.38"
+      ],
+      "scope": "scoped named predicate, conditional, sequence, or count model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "36.38",
+          "hebrew_sha256": "b896aab05890779c30d3e32b544de2b3ccfc99238a7b7f15de66fce0fdd97849",
+          "swete_native_reference": "36.38",
+          "swete_sha256": "8bee9de863cf87a0aec5f7844e9ac528c5961f75afd1b953867cf38f19924786"
+        }
+      ]
+    },
+    {
+      "theorem": "partition_socket_materials_distinct",
+      "source_references": [
+        "Exod.36.36",
+        "Exod.36.38"
+      ],
+      "scope": "scoped named predicate, conditional, sequence, or count model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "36.36",
+          "hebrew_sha256": "53151f05e249085fdf36be28f46ad5a0c585d700398598f2dc619a788684dbb5",
+          "swete_native_reference": "36.36a",
+          "swete_sha256": "fe2a55c320195a56c1b63665cead50636a8649b1a721ebc858384bcf9eefbab1"
+        },
+        {
+          "reference": "36.38",
+          "hebrew_sha256": "b896aab05890779c30d3e32b544de2b3ccfc99238a7b7f15de66fce0fdd97849",
+          "swete_native_reference": "36.38",
+          "swete_sha256": "8bee9de863cf87a0aec5f7844e9ac528c5961f75afd1b953867cf38f19924786"
+        }
+      ]
+    }
+  ],
+  "formal_source": {
+    "path": "formal/CovenantRenewalMercyConstruction.lean",
+    "sha256": "059ae6ca67c28d68224ff391486cc20486a6f093ed3d016506373a04958f5c7d"
+  },
+  "logs": {
+    "build067": "a4f044df720f7d3a9859acb038e0e19d16a0bed84501e435b86e69be07df8ba6",
+    "audit067": "8ada84e0cb6a54dc83901bddf993bdaae097291bd1c4132bffaefa8ef49e643b",
+    "regression067": "79238c8d64a5fe88ed7519ff0d1b7667ff9a0b1597315e5d51a455b5588c4ed2",
+    "initial_failed_build": "7e1ee321bba858c22bd9d23b0d9922feca4663c6bc9c1ef3cac0e20d3069ba4a",
+    "test067": "399660b912f2b8a32b99a0fba04a1e43d2754adccc7a2893d27e43beadb53a08"
+  },
+  "jcs": {
+    "status": "PASS",
+    "tests": 464,
+    "new_tests": 30,
+    "exact_parent_projections": 4,
+    "ledger_sha256": "c901103a84e8abb17499eeb0e9ac4c3355cb99410bb37b98c9f191832c56e76a",
+    "translation_sha256": "1b5c571a452a6d04efcee6932791b8409877063e06fd0152bfa79183c5bff66c",
+    "registry_sha256": "a14bd9b276cb5eccd4da182ae9d61abec6485dcd94308a67e84c106d8d3936ff",
+    "metrics": {
+      "draft_verses": 108,
+      "reviewed": 108,
+      "bounded_open": 68,
+      "hebrew_rows": 108,
+      "greek_rows": 82,
+      "paired_rows": 82,
+      "absent_primary": 26,
+      "reordered_groups": 2,
+      "group_alignments": 3,
+      "supplemental_rows": 0,
+      "source_controls": 95,
+      "nt_reception_verses": 5,
+      "plan_execution_pairs": 31,
+      "plan_instruction_only": 6,
+      "formal_theorems": 53
+    },
+    "human_approved": 0
+  },
+  "isabelle": "out of scope; separate thread",
+  "model_notes": "Scoped proclamation predicates, speech-act distinction, weekly guard, physical veil episode, ability/willingness predicates, scalar donation sufficiency and Hebrew geometry. Initial build failed from reserved word 'given'; renamed to 'received' and cumulative rebuild, audit and regressions passed. No universal doctrine of culpability or identical material accounting inferred. Retained reception is 2 Cor 3:14–18; 7–13 exact witness outstanding."
+}
