@@ -1,0 +1,423 @@
+{
+  "checkpoint": 55,
+  "lean": {
+    "path": "formal/InheritanceBlessingReturn.lean",
+    "sha256": "29eb060723c5ddac6636ca5bff9529c320ae3f92b4a7bb498fc38a8cece7913b",
+    "version": "v0.73.0",
+    "kernel": "Lean 4.36.0 -E hasSorry",
+    "focused_status": "PASS",
+    "cumulative_status": "PASS",
+    "candidate_path": "ScriptureLean/Studies/Genesis/InheritanceBlessingReturn.lean",
+    "build_jobs": 724,
+    "regression_files": 110,
+    "audited_declarations": 43359,
+    "logs": {
+      "lean-055-focused.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "lean-055-cumulative.log": "3b949c8025717527c24c7723bd57b432ccf6a0db6a4c7db2ee592dfc62ccae9b",
+      "lean-055-regression.log": "b79ff5f5da3f4de2c804f6619a96f973015e9a6590a555be90d7a426b5a47d88",
+      "lean-055-audit.log": "65e2279fa71de816e16239c8c68a3ffb02672c42329131da045497bdfa2ab472"
+    }
+  },
+  "obligations": [
+    {
+      "lean": "nonidentification",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Gen.47.21",
+        "Gen.48.14",
+        "Gen.50.16"
+      ],
+      "isabelle_status": "DEFERRED_USER_PAUSE"
+    },
+    {
+      "lean": "kinship_not_identification_of_capability",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Gen.47.6"
+      ],
+      "isabelle_status": "DEFERRED_USER_PAUSE"
+    },
+    {
+      "lean": "sojourn_compatible_with_distinct_inheritance",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Gen.47.4",
+        "Gen.48.4",
+        "Gen.48.21"
+      ],
+      "isabelle_status": "DEFERRED_USER_PAUSE"
+    },
+    {
+      "lean": "exchange_media_distinct",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Gen.47.14",
+        "Gen.47.17",
+        "Gen.47.19"
+      ],
+      "isabelle_status": "DEFERRED_USER_PAUSE"
+    },
+    {
+      "lean": "sequence_preserves_stages",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Gen.47.14",
+        "Gen.47.17",
+        "Gen.47.19",
+        "Gen.47.20"
+      ],
+      "isabelle_status": "DEFERRED_USER_PAUSE"
+    },
+    {
+      "lean": "survival_compatible_with_loss_of_land",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Gen.47.19",
+        "Gen.47.20",
+        "Gen.47.25"
+      ],
+      "isabelle_status": "DEFERRED_USER_PAUSE"
+    },
+    {
+      "lean": "survival_not_identification_of_unconstrained_consent",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Gen.47.18",
+        "Gen.47.19",
+        "Gen.47.25"
+      ],
+      "isabelle_status": "DEFERRED_USER_PAUSE"
+    },
+    {
+      "lean": "exemption_distinct_from_general_transfer",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Gen.47.20",
+        "Gen.47.22",
+        "Gen.47.26"
+      ],
+      "isabelle_status": "DEFERRED_USER_PAUSE"
+    },
+    {
+      "lean": "fifth_allocation_conserves_harvest",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Gen.47.23",
+        "Gen.47.24"
+      ],
+      "isabelle_status": "DEFERRED_USER_PAUSE"
+    },
+    {
+      "lean": "retained_share_sufficient_under_need_bound",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Gen.47.24"
+      ],
+      "isabelle_status": "DEFERRED_USER_PAUSE"
+    },
+    {
+      "lean": "retained_fraction_not_guaranteed_sufficiency",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Gen.47.13",
+        "Gen.47.24"
+      ],
+      "isabelle_status": "DEFERRED_USER_PAUSE"
+    },
+    {
+      "lean": "lifespan_arithmetic",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Gen.47.9",
+        "Gen.47.28"
+      ],
+      "isabelle_status": "DEFERRED_USER_PAUSE"
+    },
+    {
+      "lean": "bed_staff_witness_distinct",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Gen.47.31",
+        "19.11.21",
+        "Swete:01-gen.tsv.47.31"
+      ],
+      "isabelle_status": "DEFERRED_USER_PAUSE"
+    },
+    {
+      "lean": "oath_not_identification_of_performance",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Gen.47.31",
+        "Gen.50.12",
+        "Gen.50.13"
+      ],
+      "isabelle_status": "DEFERRED_USER_PAUSE"
+    },
+    {
+      "lean": "firstborn_distinct_from_blessing_priority",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Gen.48.14",
+        "Gen.48.18",
+        "Gen.48.19",
+        "Gen.48.20"
+      ],
+      "isabelle_status": "DEFERRED_USER_PAUSE"
+    },
+    {
+      "lean": "priority_compatible_with_blessing_both",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Gen.48.19",
+        "Gen.48.20"
+      ],
+      "isabelle_status": "DEFERRED_USER_PAUSE"
+    },
+    {
+      "lean": "allocation_compatible_with_biological_descent",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Gen.48.5",
+        "Gen.48.6"
+      ],
+      "isabelle_status": "DEFERRED_USER_PAUSE"
+    },
+    {
+      "lean": "biological_descent_not_identification_of_allocation",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Gen.48.5",
+        "Gen.48.6"
+      ],
+      "isabelle_status": "DEFERRED_USER_PAUSE"
+    },
+    {
+      "lean": "impaired_sight_compatible_with_intentional_choice",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Gen.48.10",
+        "Gen.48.14",
+        "Gen.48.19"
+      ],
+      "isabelle_status": "DEFERRED_USER_PAUSE"
+    },
+    {
+      "lean": "firstborn_birthright_ruler_distinct",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Gen.49.3",
+        "Gen.49.4",
+        "Gen.49.8",
+        "Gen.49.10",
+        "Gen.48.5",
+        "1Chr.5.1",
+        "1Chr.5.2"
+      ],
+      "isabelle_status": "DEFERRED_USER_PAUSE"
+    },
+    {
+      "lean": "birth_status_not_identification_of_preeminence",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Gen.49.3",
+        "Gen.49.4",
+        "1Chr.5.1"
+      ],
+      "isabelle_status": "DEFERRED_USER_PAUSE"
+    },
+    {
+      "lean": "messenger_role_not_identification_of_ontology",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Gen.48.15",
+        "Gen.48.16",
+        "Gen.31.11",
+        "Gen.31.13",
+        "Swete:01-gen.tsv.48.15",
+        "Swete:01-gen.tsv.48.16",
+        "Swete:01-gen.tsv.31.11",
+        "Swete:01-gen.tsv.31.13"
+      ],
+      "isabelle_status": "DEFERRED_USER_PAUSE"
+    },
+    {
+      "lean": "distinct_renderings_not_interchangeable",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Gen.49.10",
+        "Swete:01-gen.tsv.49.10"
+      ],
+      "isabelle_status": "DEFERRED_USER_PAUSE"
+    },
+    {
+      "lean": "lineage_constraint_not_unique_person_identification",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Gen.49.8",
+        "Gen.49.10",
+        "19.07.14",
+        "27.05.05",
+        "01.01.02"
+      ],
+      "isabelle_status": "DEFERRED_USER_PAUSE"
+    },
+    {
+      "lean": "blessing_collection_compatible_with_rebuke",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Gen.49.5",
+        "Gen.49.6",
+        "Gen.49.7",
+        "Gen.49.28"
+      ],
+      "isabelle_status": "DEFERRED_USER_PAUSE"
+    },
+    {
+      "lean": "gathered_before_burial_in_model",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Gen.49.33",
+        "Gen.50.2",
+        "Gen.50.13"
+      ],
+      "isabelle_status": "DEFERRED_USER_PAUSE"
+    },
+    {
+      "lean": "gathered_not_identification_of_burial_completion",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Gen.49.29",
+        "Gen.49.33",
+        "Gen.50.13"
+      ],
+      "isabelle_status": "DEFERRED_USER_PAUSE"
+    },
+    {
+      "lean": "reported_instruction_not_identification_of_authenticity",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Gen.50.16",
+        "Gen.50.17",
+        "Swete:01-gen.tsv.50.16",
+        "Swete:01-gen.tsv.50.17"
+      ],
+      "isabelle_status": "DEFERRED_USER_PAUSE"
+    },
+    {
+      "lean": "acknowledged_wrong_compatible_with_nonretaliation",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Gen.50.17",
+        "Gen.50.19",
+        "Gen.50.20",
+        "Gen.50.21"
+      ],
+      "isabelle_status": "DEFERRED_USER_PAUSE"
+    },
+    {
+      "lean": "nonretaliation_compatible_with_positive_provision",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Gen.50.19",
+        "Gen.50.21"
+      ],
+      "isabelle_status": "DEFERRED_USER_PAUSE"
+    },
+    {
+      "lean": "opposed_intents_compatible_with_preservation",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Gen.45.5",
+        "Gen.50.20"
+      ],
+      "isabelle_status": "DEFERRED_USER_PAUSE"
+    },
+    {
+      "lean": "outcome_not_identification_of_human_intent",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Gen.50.20"
+      ],
+      "isabelle_status": "DEFERRED_USER_PAUSE"
+    },
+    {
+      "lean": "burial_return_compatible_with_family_still_in_egypt",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Gen.50.13",
+        "Gen.50.14"
+      ],
+      "isabelle_status": "DEFERRED_USER_PAUSE"
+    },
+    {
+      "lean": "burial_return_not_identification_of_collective_return",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Gen.50.13",
+        "Gen.50.14",
+        "Gen.50.24"
+      ],
+      "isabelle_status": "DEFERRED_USER_PAUSE"
+    },
+    {
+      "lean": "death_compatible_with_unfulfilled_oath",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Gen.50.24",
+        "Gen.50.25",
+        "Gen.50.26",
+        "Exod.13.19"
+      ],
+      "isabelle_status": "DEFERRED_USER_PAUSE"
+    },
+    {
+      "lean": "oath_not_identification_of_bones_already_carried",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Gen.50.25",
+        "Gen.50.26",
+        "Exod.13.19",
+        "Josh.24.32",
+        "19.11.22"
+      ],
+      "isabelle_status": "DEFERRED_USER_PAUSE"
+    }
+  ],
+  "isabelle": {
+    "status": "PAUSED_UNCHANGED",
+    "last_checkpoint": 48,
+    "last_version": "v0.38.0",
+    "last_status": "PASS_COMPOSITIONAL",
+    "new_obligations_deferred": 36,
+    "total_deferred_since_pause": 203
+  },
+  "scope": "Finite logical abstractions and conditional inferences; source references identify intended interpretations, not formal proof of historical facts or theology. No same-session or paired Isabelle claim.",
+  "jcs": {
+    "regression_tests": 256,
+    "regression_status": "PASS",
+    "log_sha256": "95d9854a680cc499ddb1967f7cab1f7fe81bca057413798ad8d9c6042c3b9943",
+    "ledger_sha256": "18a2c7df932aef24cf0611f0e5b48d576b456733dcf85fc5bfcad78e0f6caa7a",
+    "metrics": {
+      "hebrew_books_scanned": 10,
+      "hebrew_verse_elements_scanned": 12545,
+      "hebrew_selected": 437,
+      "greek_selected": 33,
+      "previous_greek_overlap": 15,
+      "diagnostic_witnesses": 821,
+      "swete_missing_labels": 0,
+      "reviewed": 112,
+      "revised": 5,
+      "bounded_open": 53
+    }
+  },
+  "release": "BLOCKED",
+  "coverage": {
+    "draft_verses": 1533,
+    "distinct_verse_decisions": 1378,
+    "verses_without_explicit_overlay_decision": 155,
+    "overlay_decision_rows": 1707,
+    "distinct_verses_with_any_open_decision": 368,
+    "path": "evidence/genesis-coverage-055.json",
+    "sha256": "b0b37e9029fa465c72e308b04ccf054ae8a9016237ba82de2753e7f90ef64f07"
+  }
+}

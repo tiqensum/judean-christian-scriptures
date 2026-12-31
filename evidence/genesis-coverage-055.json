@@ -1,0 +1,686 @@
+{
+  "schema_version": 1,
+  "checkpoint": 55,
+  "scope": "Candidate coverage across all 50 chapters and explicit verse-level decisions in the 21 listed semantic/translation overlays. An open row in any overlay is retained as review history; it is not asserted still unresolved after subsequent review. Primary chapter ledgers are distinct from overlays.",
+  "draft_verses": 1533,
+  "chapters": [
+    {
+      "chapter": 1,
+      "draft_verses": 31,
+      "distinct_verse_decisions": 15,
+      "no_explicit_overlay_decision": [
+        "Gen.1.4",
+        "Gen.1.7",
+        "Gen.1.9",
+        "Gen.1.11",
+        "Gen.1.12",
+        "Gen.1.13",
+        "Gen.1.15",
+        "Gen.1.16",
+        "Gen.1.17",
+        "Gen.1.18",
+        "Gen.1.19",
+        "Gen.1.22",
+        "Gen.1.23",
+        "Gen.1.25",
+        "Gen.1.28",
+        "Gen.1.31"
+      ],
+      "with_any_open_decision": 3
+    },
+    {
+      "chapter": 2,
+      "draft_verses": 25,
+      "distinct_verse_decisions": 24,
+      "no_explicit_overlay_decision": [
+        "Gen.2.13"
+      ],
+      "with_any_open_decision": 8
+    },
+    {
+      "chapter": 3,
+      "draft_verses": 24,
+      "distinct_verse_decisions": 18,
+      "no_explicit_overlay_decision": [
+        "Gen.3.2",
+        "Gen.3.9",
+        "Gen.3.11",
+        "Gen.3.12",
+        "Gen.3.18",
+        "Gen.3.23"
+      ],
+      "with_any_open_decision": 5
+    },
+    {
+      "chapter": 4,
+      "draft_verses": 26,
+      "distinct_verse_decisions": 23,
+      "no_explicit_overlay_decision": [
+        "Gen.4.17",
+        "Gen.4.18",
+        "Gen.4.19"
+      ],
+      "with_any_open_decision": 7
+    },
+    {
+      "chapter": 5,
+      "draft_verses": 32,
+      "distinct_verse_decisions": 5,
+      "no_explicit_overlay_decision": [
+        "Gen.5.4",
+        "Gen.5.5",
+        "Gen.5.6",
+        "Gen.5.7",
+        "Gen.5.8",
+        "Gen.5.9",
+        "Gen.5.10",
+        "Gen.5.11",
+        "Gen.5.12",
+        "Gen.5.13",
+        "Gen.5.14",
+        "Gen.5.15",
+        "Gen.5.16",
+        "Gen.5.17",
+        "Gen.5.18",
+        "Gen.5.19",
+        "Gen.5.20",
+        "Gen.5.21",
+        "Gen.5.22",
+        "Gen.5.23",
+        "Gen.5.25",
+        "Gen.5.26",
+        "Gen.5.27",
+        "Gen.5.28",
+        "Gen.5.30",
+        "Gen.5.31",
+        "Gen.5.32"
+      ],
+      "with_any_open_decision": 0
+    },
+    {
+      "chapter": 6,
+      "draft_verses": 22,
+      "distinct_verse_decisions": 15,
+      "no_explicit_overlay_decision": [
+        "Gen.6.7",
+        "Gen.6.10",
+        "Gen.6.15",
+        "Gen.6.19",
+        "Gen.6.20",
+        "Gen.6.21",
+        "Gen.6.22"
+      ],
+      "with_any_open_decision": 5
+    },
+    {
+      "chapter": 7,
+      "draft_verses": 24,
+      "distinct_verse_decisions": 6,
+      "no_explicit_overlay_decision": [
+        "Gen.7.1",
+        "Gen.7.4",
+        "Gen.7.5",
+        "Gen.7.6",
+        "Gen.7.7",
+        "Gen.7.8",
+        "Gen.7.9",
+        "Gen.7.10",
+        "Gen.7.12",
+        "Gen.7.13",
+        "Gen.7.14",
+        "Gen.7.16",
+        "Gen.7.17",
+        "Gen.7.18",
+        "Gen.7.19",
+        "Gen.7.21",
+        "Gen.7.23",
+        "Gen.7.24"
+      ],
+      "with_any_open_decision": 4
+    },
+    {
+      "chapter": 8,
+      "draft_verses": 22,
+      "distinct_verse_decisions": 5,
+      "no_explicit_overlay_decision": [
+        "Gen.8.2",
+        "Gen.8.3",
+        "Gen.8.4",
+        "Gen.8.5",
+        "Gen.8.6",
+        "Gen.8.7",
+        "Gen.8.8",
+        "Gen.8.9",
+        "Gen.8.10",
+        "Gen.8.12",
+        "Gen.8.13",
+        "Gen.8.14",
+        "Gen.8.15",
+        "Gen.8.16",
+        "Gen.8.17",
+        "Gen.8.18",
+        "Gen.8.19"
+      ],
+      "with_any_open_decision": 1
+    },
+    {
+      "chapter": 9,
+      "draft_verses": 29,
+      "distinct_verse_decisions": 29,
+      "no_explicit_overlay_decision": [],
+      "with_any_open_decision": 6
+    },
+    {
+      "chapter": 10,
+      "draft_verses": 32,
+      "distinct_verse_decisions": 19,
+      "no_explicit_overlay_decision": [
+        "Gen.10.2",
+        "Gen.10.3",
+        "Gen.10.7",
+        "Gen.10.13",
+        "Gen.10.14",
+        "Gen.10.16",
+        "Gen.10.17",
+        "Gen.10.22",
+        "Gen.10.23",
+        "Gen.10.26",
+        "Gen.10.27",
+        "Gen.10.28",
+        "Gen.10.29"
+      ],
+      "with_any_open_decision": 7
+    },
+    {
+      "chapter": 11,
+      "draft_verses": 32,
+      "distinct_verse_decisions": 13,
+      "no_explicit_overlay_decision": [
+        "Gen.11.10",
+        "Gen.11.13",
+        "Gen.11.14",
+        "Gen.11.15",
+        "Gen.11.16",
+        "Gen.11.17",
+        "Gen.11.18",
+        "Gen.11.19",
+        "Gen.11.20",
+        "Gen.11.21",
+        "Gen.11.22",
+        "Gen.11.23",
+        "Gen.11.24",
+        "Gen.11.25",
+        "Gen.11.26",
+        "Gen.11.27",
+        "Gen.11.29",
+        "Gen.11.30",
+        "Gen.11.32"
+      ],
+      "with_any_open_decision": 3
+    },
+    {
+      "chapter": 12,
+      "draft_verses": 20,
+      "distinct_verse_decisions": 13,
+      "no_explicit_overlay_decision": [
+        "Gen.12.11",
+        "Gen.12.12",
+        "Gen.12.14",
+        "Gen.12.15",
+        "Gen.12.18",
+        "Gen.12.19",
+        "Gen.12.20"
+      ],
+      "with_any_open_decision": 1
+    },
+    {
+      "chapter": 13,
+      "draft_verses": 18,
+      "distinct_verse_decisions": 12,
+      "no_explicit_overlay_decision": [
+        "Gen.13.1",
+        "Gen.13.3",
+        "Gen.13.4",
+        "Gen.13.5",
+        "Gen.13.7",
+        "Gen.13.13"
+      ],
+      "with_any_open_decision": 1
+    },
+    {
+      "chapter": 14,
+      "draft_verses": 24,
+      "distinct_verse_decisions": 13,
+      "no_explicit_overlay_decision": [
+        "Gen.14.2",
+        "Gen.14.3",
+        "Gen.14.4",
+        "Gen.14.5",
+        "Gen.14.7",
+        "Gen.14.8",
+        "Gen.14.9",
+        "Gen.14.10",
+        "Gen.14.11",
+        "Gen.14.12",
+        "Gen.14.17"
+      ],
+      "with_any_open_decision": 3
+    },
+    {
+      "chapter": 15,
+      "draft_verses": 21,
+      "distinct_verse_decisions": 17,
+      "no_explicit_overlay_decision": [
+        "Gen.15.11",
+        "Gen.15.19",
+        "Gen.15.20",
+        "Gen.15.21"
+      ],
+      "with_any_open_decision": 7
+    },
+    {
+      "chapter": 16,
+      "draft_verses": 16,
+      "distinct_verse_decisions": 16,
+      "no_explicit_overlay_decision": [],
+      "with_any_open_decision": 3
+    },
+    {
+      "chapter": 17,
+      "draft_verses": 27,
+      "distinct_verse_decisions": 27,
+      "no_explicit_overlay_decision": [],
+      "with_any_open_decision": 2
+    },
+    {
+      "chapter": 18,
+      "draft_verses": 33,
+      "distinct_verse_decisions": 33,
+      "no_explicit_overlay_decision": [],
+      "with_any_open_decision": 7
+    },
+    {
+      "chapter": 19,
+      "draft_verses": 38,
+      "distinct_verse_decisions": 38,
+      "no_explicit_overlay_decision": [],
+      "with_any_open_decision": 8
+    },
+    {
+      "chapter": 20,
+      "draft_verses": 18,
+      "distinct_verse_decisions": 18,
+      "no_explicit_overlay_decision": [],
+      "with_any_open_decision": 3
+    },
+    {
+      "chapter": 21,
+      "draft_verses": 34,
+      "distinct_verse_decisions": 34,
+      "no_explicit_overlay_decision": [],
+      "with_any_open_decision": 4
+    },
+    {
+      "chapter": 22,
+      "draft_verses": 24,
+      "distinct_verse_decisions": 24,
+      "no_explicit_overlay_decision": [],
+      "with_any_open_decision": 8
+    },
+    {
+      "chapter": 23,
+      "draft_verses": 20,
+      "distinct_verse_decisions": 20,
+      "no_explicit_overlay_decision": [],
+      "with_any_open_decision": 1
+    },
+    {
+      "chapter": 24,
+      "draft_verses": 67,
+      "distinct_verse_decisions": 67,
+      "no_explicit_overlay_decision": [],
+      "with_any_open_decision": 8
+    },
+    {
+      "chapter": 25,
+      "draft_verses": 34,
+      "distinct_verse_decisions": 34,
+      "no_explicit_overlay_decision": [],
+      "with_any_open_decision": 8
+    },
+    {
+      "chapter": 26,
+      "draft_verses": 35,
+      "distinct_verse_decisions": 35,
+      "no_explicit_overlay_decision": [],
+      "with_any_open_decision": 4
+    },
+    {
+      "chapter": 27,
+      "draft_verses": 46,
+      "distinct_verse_decisions": 46,
+      "no_explicit_overlay_decision": [],
+      "with_any_open_decision": 5
+    },
+    {
+      "chapter": 28,
+      "draft_verses": 22,
+      "distinct_verse_decisions": 22,
+      "no_explicit_overlay_decision": [],
+      "with_any_open_decision": 5
+    },
+    {
+      "chapter": 29,
+      "draft_verses": 35,
+      "distinct_verse_decisions": 35,
+      "no_explicit_overlay_decision": [],
+      "with_any_open_decision": 3
+    },
+    {
+      "chapter": 30,
+      "draft_verses": 43,
+      "distinct_verse_decisions": 43,
+      "no_explicit_overlay_decision": [],
+      "with_any_open_decision": 12
+    },
+    {
+      "chapter": 31,
+      "draft_verses": 54,
+      "distinct_verse_decisions": 54,
+      "no_explicit_overlay_decision": [],
+      "with_any_open_decision": 14
+    },
+    {
+      "chapter": 32,
+      "draft_verses": 33,
+      "distinct_verse_decisions": 33,
+      "no_explicit_overlay_decision": [],
+      "with_any_open_decision": 8
+    },
+    {
+      "chapter": 33,
+      "draft_verses": 20,
+      "distinct_verse_decisions": 20,
+      "no_explicit_overlay_decision": [],
+      "with_any_open_decision": 5
+    },
+    {
+      "chapter": 34,
+      "draft_verses": 31,
+      "distinct_verse_decisions": 31,
+      "no_explicit_overlay_decision": [],
+      "with_any_open_decision": 5
+    },
+    {
+      "chapter": 35,
+      "draft_verses": 29,
+      "distinct_verse_decisions": 29,
+      "no_explicit_overlay_decision": [],
+      "with_any_open_decision": 10
+    },
+    {
+      "chapter": 36,
+      "draft_verses": 43,
+      "distinct_verse_decisions": 43,
+      "no_explicit_overlay_decision": [],
+      "with_any_open_decision": 10
+    },
+    {
+      "chapter": 37,
+      "draft_verses": 36,
+      "distinct_verse_decisions": 36,
+      "no_explicit_overlay_decision": [],
+      "with_any_open_decision": 13
+    },
+    {
+      "chapter": 38,
+      "draft_verses": 30,
+      "distinct_verse_decisions": 30,
+      "no_explicit_overlay_decision": [],
+      "with_any_open_decision": 11
+    },
+    {
+      "chapter": 39,
+      "draft_verses": 23,
+      "distinct_verse_decisions": 23,
+      "no_explicit_overlay_decision": [],
+      "with_any_open_decision": 7
+    },
+    {
+      "chapter": 40,
+      "draft_verses": 23,
+      "distinct_verse_decisions": 23,
+      "no_explicit_overlay_decision": [],
+      "with_any_open_decision": 9
+    },
+    {
+      "chapter": 41,
+      "draft_verses": 57,
+      "distinct_verse_decisions": 57,
+      "no_explicit_overlay_decision": [],
+      "with_any_open_decision": 16
+    },
+    {
+      "chapter": 42,
+      "draft_verses": 38,
+      "distinct_verse_decisions": 38,
+      "no_explicit_overlay_decision": [],
+      "with_any_open_decision": 12
+    },
+    {
+      "chapter": 43,
+      "draft_verses": 34,
+      "distinct_verse_decisions": 34,
+      "no_explicit_overlay_decision": [],
+      "with_any_open_decision": 11
+    },
+    {
+      "chapter": 44,
+      "draft_verses": 34,
+      "distinct_verse_decisions": 34,
+      "no_explicit_overlay_decision": [],
+      "with_any_open_decision": 13
+    },
+    {
+      "chapter": 45,
+      "draft_verses": 28,
+      "distinct_verse_decisions": 28,
+      "no_explicit_overlay_decision": [],
+      "with_any_open_decision": 12
+    },
+    {
+      "chapter": 46,
+      "draft_verses": 34,
+      "distinct_verse_decisions": 34,
+      "no_explicit_overlay_decision": [],
+      "with_any_open_decision": 17
+    },
+    {
+      "chapter": 47,
+      "draft_verses": 31,
+      "distinct_verse_decisions": 31,
+      "no_explicit_overlay_decision": [],
+      "with_any_open_decision": 11
+    },
+    {
+      "chapter": 48,
+      "draft_verses": 22,
+      "distinct_verse_decisions": 22,
+      "no_explicit_overlay_decision": [],
+      "with_any_open_decision": 12
+    },
+    {
+      "chapter": 49,
+      "draft_verses": 33,
+      "distinct_verse_decisions": 33,
+      "no_explicit_overlay_decision": [],
+      "with_any_open_decision": 17
+    },
+    {
+      "chapter": 50,
+      "draft_verses": 26,
+      "distinct_verse_decisions": 26,
+      "no_explicit_overlay_decision": [],
+      "with_any_open_decision": 13
+    }
+  ],
+  "candidate_changed_from_base": 124,
+  "overlay_decision_rows": 1707,
+  "distinct_verse_decisions": 1378,
+  "verses_without_explicit_overlay_decision": 155,
+  "distinct_verses_with_any_open_decision": 368,
+  "open_decision_rows": 479,
+  "source_ledgers": {
+    "genesis-translation-closure": {
+      "path": "evidence/genesis-translation-closure.json",
+      "sha256": "8e3abfc90955a03e8754602b559601c103b2b9494337c784d344390a24256912",
+      "decisions": 309,
+      "open_rows": 123
+    },
+    "sonship-adversary": {
+      "path": "evidence/sonship-adversary.json",
+      "sha256": "5fd0ff6cf946419ded0970522c8a16905bb18f9daf6716dc7fcdb9eb7a975766",
+      "decisions": 23,
+      "open_rows": 6
+    },
+    "divine-sonship": {
+      "path": "evidence/divine-sonship.json",
+      "sha256": "8a6d0093f4a9503424df43f1b53ca1d323c21642951a56f22ca8a6edac9bbd0c",
+      "decisions": 27,
+      "open_rows": 9
+    },
+    "seed-spirit-faith": {
+      "path": "evidence/seed-spirit-faith.json",
+      "sha256": "fc879eb099663114090987cb165dbef30cb7bc00a454708aaadbae714ffb83f7",
+      "decisions": 19,
+      "open_rows": 2
+    },
+    "creation-agency": {
+      "path": "evidence/creation-agency.json",
+      "sha256": "b418bd5cc5f0261ce6c2e75e62a2f8dc63c916dffaa7c753a13917a24295ca9c",
+      "decisions": 36,
+      "open_rows": 9
+    },
+    "cain-abel": {
+      "path": "evidence/cain-abel.json",
+      "sha256": "a5f6ae7c0b7a0fb97ea28cc316272ea875bf89f2b632109d90cce89b0e64d3fa",
+      "decisions": 18,
+      "open_rows": 2
+    },
+    "noah-covenant": {
+      "path": "evidence/noah-covenant.json",
+      "sha256": "5e9b0a8bf5c886b36bef03c5541a4b2a6e918d6581b1c8b9c815a71bfb3df27d",
+      "decisions": 27,
+      "open_rows": 3
+    },
+    "babel-nations": {
+      "path": "evidence/babel-nations.json",
+      "sha256": "e53cc28bf9fbd80845d0f721b7d606c75afcce0516fe99bac5df7500c8f49636",
+      "decisions": 41,
+      "open_rows": 13
+    },
+    "abraham-inheritance-priesthood": {
+      "path": "evidence/abraham-inheritance-priesthood.json",
+      "sha256": "4b4546446e8f34dd5e7b37caec2b70f0b7b5c94507b40518bdb71244938aa713",
+      "decisions": 50,
+      "open_rows": 8
+    },
+    "hagar-agency-election": {
+      "path": "evidence/hagar-agency-election.json",
+      "sha256": "c9ac7a7adc4d26d4df08770f1a7af869d5a2336ab29c41b54de6edf2f90f34a5",
+      "decisions": 49,
+      "open_rows": 6
+    },
+    "visitation-justice-judgment": {
+      "path": "evidence/visitation-justice-judgment.json",
+      "sha256": "938527444ec41fd629f510799193b08c8fdc7587bea4c9cd09e986ac3408adfc",
+      "decisions": 71,
+      "open_rows": 13
+    },
+    "covenant-protection-sacrifice": {
+      "path": "evidence/covenant-protection-sacrifice.json",
+      "sha256": "11550404d909dbda94fb004823a5a5887bca4bc61d8b23f277f67bb15bd4c5ad",
+      "decisions": 76,
+      "open_rows": 15
+    },
+    "land-selection-birthright": {
+      "path": "evidence/land-selection-birthright.json",
+      "sha256": "3837fbd2422b63cd486cf530c96c6e1d0c430f514041d7e2a725bc3b933f9f3e",
+      "decisions": 121,
+      "open_rows": 17
+    },
+    "covenant-election-bethel": {
+      "path": "evidence/covenant-election-bethel.json",
+      "sha256": "8c103edc58c8d0b349321a4aab7976352012a80c31bbcfdaecb886031e451cce",
+      "decisions": 103,
+      "open_rows": 13
+    },
+    "household-providence-covenant": {
+      "path": "evidence/household-providence-covenant.json",
+      "sha256": "78f3bdc4e4523633b34ca469df943029dcb36934a187536400b44f09a082e16f",
+      "decisions": 132,
+      "open_rows": 29
+    },
+    "wrestling-reconciliation-justice": {
+      "path": "evidence/wrestling-reconciliation-justice.json",
+      "sha256": "713b20a1752fe1edc34486aaa4ba4539d498003cffdfc36ed5dd31e92b210693",
+      "decisions": 84,
+      "open_rows": 18
+    },
+    "bethel-succession-joseph": {
+      "path": "evidence/bethel-succession-joseph.json",
+      "sha256": "936c747c98aa30dc37af827656edf41ca9dc2b45c6f55b23383eb16b5698c0b1",
+      "decisions": 108,
+      "open_rows": 32
+    },
+    "tamar-integrity-interpretation": {
+      "path": "evidence/tamar-integrity-interpretation.json",
+      "sha256": "875b4fec49089517a3154b0b44fcce876e71fa2b106abae28c4f3f58d24c9727",
+      "decisions": 76,
+      "open_rows": 27
+    },
+    "wisdom-stewardship-testing": {
+      "path": "evidence/wisdom-stewardship-testing.json",
+      "sha256": "59dd08874b357da143003f74b0c179723449622d9325246e7a717e9f80fc2b10",
+      "decisions": 129,
+      "open_rows": 39
+    },
+    "surety-reconciliation-migration": {
+      "path": "evidence/surety-reconciliation-migration.json",
+      "sha256": "0f53009894dc3d70ba2747ee62b2bde842a20d6b573cd440e60e50d16eae1ab5",
+      "decisions": 96,
+      "open_rows": 42
+    },
+    "inheritance-blessing-return": {
+      "path": "evidence/inheritance-blessing-return.json",
+      "sha256": "18a2c7df932aef24cf0611f0e5b48d576b456733dcf85fc5bfcad78e0f6caa7a",
+      "decisions": 112,
+      "open_rows": 53
+    }
+  },
+  "pinned_predecessors": {
+    "sonship-adversary": "creation-agency",
+    "divine-sonship": "sonship-adversary",
+    "seed-spirit-faith": "divine-sonship",
+    "cain-abel": "seed-spirit-faith",
+    "noah-covenant": "cain-abel",
+    "babel-nations": "noah-covenant",
+    "abraham-inheritance-priesthood": "babel-nations",
+    "hagar-agency-election": "abraham-inheritance-priesthood",
+    "visitation-justice-judgment": "hagar-agency-election",
+    "covenant-protection-sacrifice": "visitation-justice-judgment",
+    "land-selection-birthright": "covenant-protection-sacrifice",
+    "covenant-election-bethel": "land-selection-birthright",
+    "household-providence-covenant": "covenant-election-bethel",
+    "wrestling-reconciliation-justice": "household-providence-covenant",
+    "bethel-succession-joseph": "wrestling-reconciliation-justice",
+    "tamar-integrity-interpretation": "bethel-succession-joseph",
+    "wisdom-stewardship-testing": "tamar-integrity-interpretation",
+    "surety-reconciliation-migration": "wisdom-stewardship-testing",
+    "inheritance-blessing-return": "surety-reconciliation-migration"
+  },
+  "latest_candidate_sha256": "ad21b873eb0515ee050ed8c10720ba1e9f5ed869ddf6216e47e6bf84f03179df",
+  "latest_ledger_sha256": "18a2c7df932aef24cf0611f0e5b48d576b456733dcf85fc5bfcad78e0f6caa7a",
+  "human_approved": 0,
+  "release": "BLOCKED"
+}

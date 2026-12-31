@@ -296,3 +296,7 @@ Provisional land, selection, succession and birthright overlay: 121 verses revie
 ### Checkpoint 054 — Genesis 44–46
 
 96 verses reviewed, four proposed wording refinements, 42 bounded open decisions, 31 new Lean obligations PASS, 247 Python regressions PASS. Lean v0.72.0 cumulative PASS (722 jobs, 110 regression files, 42775 audited declarations). Isabelle paused unchanged at checkpoint 048; 31 new checks deferred, 167 since pause. All 1,533 candidates release-blocked. [Semantic review](docs/SURETY_RECONCILIATION_MIGRATION.md), [Lean receipt](formal/surety-reconciliation-migration-lean-receipt.json), [ledger](evidence/surety-reconciliation-migration.json), [candidate](translation/genesis-surety-reconciliation-migration-candidate.md).
+
+### Checkpoint 055 — Genesis 47–50
+
+112 verses reviewed, five proposed wording refinements, 53 bounded open decisions, 36 new Lean obligations PASS, 256 Python regressions PASS. Lean v0.73.0 cumulative PASS (724 jobs, 110 regression files, 43359 audited declarations). Isabelle paused unchanged at checkpoint 048; 36 new checks deferred, 203 since pause. All 1,533 candidates release-blocked. [Semantic review](docs/INHERITANCE_BLESSING_RETURN.md), [Lean receipt](formal/inheritance-blessing-return-lean-receipt.json), [ledger](evidence/inheritance-blessing-return.json), [candidate](translation/genesis-inheritance-blessing-return-candidate.md). [Coverage audit](evidence/genesis-coverage-055.json): 1,533 draft verses, 1,378 distinct verse decisions, 155 remaining explicit overlay gaps in Genesis 1–15.
