@@ -1,0 +1,754 @@
+{
+  "checkpoint": "062",
+  "base_checkpoint": "061",
+  "date": "2026-12-31",
+  "runtime": "L-Tunnell WSL",
+  "lean_version": "4.36.0",
+  "project_version": "0.80.0",
+  "proof_status": "PASS",
+  "scope": "Cumulative incremental Lake build after correcting free-variable tactic, compiled release audit, all existing Tests/*.lean",
+  "build_jobs": 738,
+  "audited_declarations": 46195,
+  "regression_files_passed": 110,
+  "new_theorem_declarations": 38,
+  "formal_mapping": [
+    {
+      "theorem": "condition_requires_both",
+      "source_references": [
+        "Exod.19.5"
+      ],
+      "scope": "defined scoped model; not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "19.5",
+          "hebrew_sha256": "8867191dcc8e345cab6694816140ee213a2f14fea97705c1eff200489a26d20e",
+          "swete_native_reference": "19.5",
+          "swete_sha256": "02fc7d869816eafaeb8cb358c45be15a833e52eb9cec44433eb90d2a054759e1"
+        }
+      ]
+    },
+    {
+      "theorem": "prior_deliverance_not_sufficient",
+      "source_references": [
+        "Exod.19.4",
+        "Exod.19.5"
+      ],
+      "scope": "defined scoped model; not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "19.4",
+          "hebrew_sha256": "ef29001995483e7b726514f044ce6d6b2c75684960a9a35a417e857fed193fa6",
+          "swete_native_reference": "19.4",
+          "swete_sha256": "e418ab024ae912406f3b482b26e7db8f64bec98850bc7d33d1f36c1363df9c4e"
+        },
+        {
+          "reference": "19.5",
+          "hebrew_sha256": "8867191dcc8e345cab6694816140ee213a2f14fea97705c1eff200489a26d20e",
+          "swete_native_reference": "19.5",
+          "swete_sha256": "02fc7d869816eafaeb8cb358c45be15a833e52eb9cec44433eb90d2a054759e1"
+        }
+      ]
+    },
+    {
+      "theorem": "pledge_not_performance",
+      "source_references": [
+        "Exod.19.5",
+        "Exod.19.8"
+      ],
+      "scope": "defined scoped model; not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "19.5",
+          "hebrew_sha256": "8867191dcc8e345cab6694816140ee213a2f14fea97705c1eff200489a26d20e",
+          "swete_native_reference": "19.5",
+          "swete_sha256": "02fc7d869816eafaeb8cb358c45be15a833e52eb9cec44433eb90d2a054759e1"
+        },
+        {
+          "reference": "19.8",
+          "hebrew_sha256": "59396af1f8dbb9d358accaca059d26420d79e3108a92cd0ababad38e42832fc2",
+          "swete_native_reference": "19.8",
+          "swete_sha256": "d36122d71a92b5f30c27f7478016e3dd9d34f8f935a9be5749102e8283463c02"
+        }
+      ]
+    },
+    {
+      "theorem": "same_pledge_different_truth",
+      "source_references": [
+        "Exod.19.5",
+        "Exod.19.8"
+      ],
+      "scope": "defined scoped model; not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "19.5",
+          "hebrew_sha256": "8867191dcc8e345cab6694816140ee213a2f14fea97705c1eff200489a26d20e",
+          "swete_native_reference": "19.5",
+          "swete_sha256": "02fc7d869816eafaeb8cb358c45be15a833e52eb9cec44433eb90d2a054759e1"
+        },
+        {
+          "reference": "19.8",
+          "hebrew_sha256": "59396af1f8dbb9d358accaca059d26420d79e3108a92cd0ababad38e42832fc2",
+          "swete_native_reference": "19.8",
+          "swete_sha256": "d36122d71a92b5f30c27f7478016e3dd9d34f8f935a9be5749102e8283463c02"
+        }
+      ]
+    },
+    {
+      "theorem": "possession_both",
+      "source_references": [
+        "Exod.19.5"
+      ],
+      "scope": "defined scoped model; not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "19.5",
+          "hebrew_sha256": "8867191dcc8e345cab6694816140ee213a2f14fea97705c1eff200489a26d20e",
+          "swete_native_reference": "19.5",
+          "swete_sha256": "02fc7d869816eafaeb8cb358c45be15a833e52eb9cec44433eb90d2a054759e1"
+        }
+      ]
+    },
+    {
+      "theorem": "distinct_address",
+      "source_references": [
+        "Exod.19.5",
+        "Exod.19.6"
+      ],
+      "scope": "defined scoped model; not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "19.5",
+          "hebrew_sha256": "8867191dcc8e345cab6694816140ee213a2f14fea97705c1eff200489a26d20e",
+          "swete_native_reference": "19.5",
+          "swete_sha256": "02fc7d869816eafaeb8cb358c45be15a833e52eb9cec44433eb90d2a054759e1"
+        },
+        {
+          "reference": "19.6",
+          "hebrew_sha256": "4526d3036bcf928bd5709262fd98a6cf01bbd6ec77d8ff91470f8fa41f5f4851",
+          "swete_native_reference": "19.6",
+          "swete_sha256": "1fb2968220d0d643d1928692631feab5a3f3306656d6e33a9ed995662dcb0b20"
+        }
+      ]
+    },
+    {
+      "theorem": "role_with_universal_possession",
+      "source_references": [
+        "Exod.19.5",
+        "Exod.19.6"
+      ],
+      "scope": "defined scoped model; not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "19.5",
+          "hebrew_sha256": "8867191dcc8e345cab6694816140ee213a2f14fea97705c1eff200489a26d20e",
+          "swete_native_reference": "19.5",
+          "swete_sha256": "02fc7d869816eafaeb8cb358c45be15a833e52eb9cec44433eb90d2a054759e1"
+        },
+        {
+          "reference": "19.6",
+          "hebrew_sha256": "4526d3036bcf928bd5709262fd98a6cf01bbd6ec77d8ff91470f8fa41f5f4851",
+          "swete_native_reference": "19.6",
+          "swete_sha256": "1fb2968220d0d643d1928692631feab5a3f3306656d6e33a9ed995662dcb0b20"
+        }
+      ]
+    },
+    {
+      "theorem": "moses_summoned",
+      "source_references": [
+        "Exod.19.20",
+        "Exod.19.24"
+      ],
+      "scope": "defined scoped model; not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "19.20",
+          "hebrew_sha256": "cb8c3cbbbd21299460b7fb6ad6f66db4b0876ec22c531666170fb073bd171b71",
+          "swete_native_reference": "19.20",
+          "swete_sha256": "263c5fa8ec937f3e378e8e7b5645a13871185f8e17aaa5571edc3b8767be4aca"
+        },
+        {
+          "reference": "19.24",
+          "hebrew_sha256": "2eff50ab9b33b3d9b4a9eee8e267408da18d39757d815d4a41384526d65f6593",
+          "swete_native_reference": "19.24",
+          "swete_sha256": "06e255aa85194f842effe8793c9a5753e2fb8d58b6bc8802e8196e57f0765d6f"
+        }
+      ]
+    },
+    {
+      "theorem": "aaron_summoned",
+      "source_references": [
+        "Exod.19.24"
+      ],
+      "scope": "defined scoped model; not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "19.24",
+          "hebrew_sha256": "2eff50ab9b33b3d9b4a9eee8e267408da18d39757d815d4a41384526d65f6593",
+          "swete_native_reference": "19.24",
+          "swete_sha256": "06e255aa85194f842effe8793c9a5753e2fb8d58b6bc8802e8196e57f0765d6f"
+        }
+      ]
+    },
+    {
+      "theorem": "priests_not_permitted_to_break_through",
+      "source_references": [
+        "Exod.19.24"
+      ],
+      "scope": "defined scoped model; not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "19.24",
+          "hebrew_sha256": "2eff50ab9b33b3d9b4a9eee8e267408da18d39757d815d4a41384526d65f6593",
+          "swete_native_reference": "19.24",
+          "swete_sha256": "06e255aa85194f842effe8793c9a5753e2fb8d58b6bc8802e8196e57f0765d6f"
+        }
+      ]
+    },
+    {
+      "theorem": "people_not_permitted_to_break_through",
+      "source_references": [
+        "Exod.19.24"
+      ],
+      "scope": "defined scoped model; not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "19.24",
+          "hebrew_sha256": "2eff50ab9b33b3d9b4a9eee8e267408da18d39757d815d4a41384526d65f6593",
+          "swete_native_reference": "19.24",
+          "swete_sha256": "06e255aa85194f842effe8793c9a5753e2fb8d58b6bc8802e8196e57f0765d6f"
+        }
+      ]
+    },
+    {
+      "theorem": "priest_sanctification_not_identical_to_access",
+      "source_references": [
+        "Exod.19.22",
+        "Exod.19.24"
+      ],
+      "scope": "defined scoped model; not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "19.22",
+          "hebrew_sha256": "bb0e700b045bb2a1623333972c6ca047c668fb01efa49c90eb4d45e97f25243c",
+          "swete_native_reference": "19.22",
+          "swete_sha256": "d6122e4c30733593cef27cda5da6a8c84d38b545c81043523bd9b2796885ace7"
+        },
+        {
+          "reference": "19.24",
+          "hebrew_sha256": "2eff50ab9b33b3d9b4a9eee8e267408da18d39757d815d4a41384526d65f6593",
+          "swete_native_reference": "19.24",
+          "swete_sha256": "06e255aa85194f842effe8793c9a5753e2fb8d58b6bc8802e8196e57f0765d6f"
+        }
+      ]
+    },
+    {
+      "theorem": "reassurance_context",
+      "source_references": [
+        "Exod.20.19",
+        "Exod.20.20"
+      ],
+      "scope": "defined scoped model; not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "20.19",
+          "hebrew_sha256": "e25271d8ea7ea82d3601eb12f6da34f375adc5876150d70a6eee483e1797c844",
+          "swete_native_reference": "20.19",
+          "swete_sha256": "b44501b778f9bd9d9e9bfa0055987f58b6e8955affc93cd5cb39cafb3a3a871f"
+        },
+        {
+          "reference": "20.20",
+          "hebrew_sha256": "9103d1862a548471661b6b1b3346ccc0351c015e67b3705a0ca2136ee443e75c",
+          "swete_native_reference": "20.20",
+          "swete_sha256": "84644a2e8522328900de3e3d4972354aecccffd36f2daee57fcd98dedea70517"
+        }
+      ]
+    },
+    {
+      "theorem": "deterrence_context",
+      "source_references": [
+        "Exod.20.20"
+      ],
+      "scope": "defined scoped model; not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "20.20",
+          "hebrew_sha256": "9103d1862a548471661b6b1b3346ccc0351c015e67b3705a0ca2136ee443e75c",
+          "swete_native_reference": "20.20",
+          "swete_sha256": "84644a2e8522328900de3e3d4972354aecccffd36f2daee57fcd98dedea70517"
+        }
+      ]
+    },
+    {
+      "theorem": "objectives_distinct",
+      "source_references": [
+        "Exod.20.19",
+        "Exod.20.20"
+      ],
+      "scope": "defined scoped model; not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "20.19",
+          "hebrew_sha256": "e25271d8ea7ea82d3601eb12f6da34f375adc5876150d70a6eee483e1797c844",
+          "swete_native_reference": "20.19",
+          "swete_sha256": "b44501b778f9bd9d9e9bfa0055987f58b6e8955affc93cd5cb39cafb3a3a871f"
+        },
+        {
+          "reference": "20.20",
+          "hebrew_sha256": "9103d1862a548471661b6b1b3346ccc0351c015e67b3705a0ca2136ee443e75c",
+          "swete_native_reference": "20.20",
+          "swete_sha256": "84644a2e8522328900de3e3d4972354aecccffd36f2daee57fcd98dedea70517"
+        }
+      ]
+    },
+    {
+      "theorem": "household_rest_all",
+      "source_references": [
+        "Exod.20.10"
+      ],
+      "scope": "defined scoped model; not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "20.10",
+          "hebrew_sha256": "2db6bc9ceb1422bfd99f92cbe555c868ca14f235df1f9a4e00455e9d2ed9fd32",
+          "swete_native_reference": "20.10",
+          "swete_sha256": "fa60ed6b4a1d7ad9649dbb66f9893fafb26dbff91198bcbe4543992d10d6a0fb"
+        }
+      ]
+    },
+    {
+      "theorem": "servants_included",
+      "source_references": [
+        "Exod.20.10"
+      ],
+      "scope": "defined scoped model; not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "20.10",
+          "hebrew_sha256": "2db6bc9ceb1422bfd99f92cbe555c868ca14f235df1f9a4e00455e9d2ed9fd32",
+          "swete_native_reference": "20.10",
+          "swete_sha256": "fa60ed6b4a1d7ad9649dbb66f9893fafb26dbff91198bcbe4543992d10d6a0fb"
+        }
+      ]
+    },
+    {
+      "theorem": "sojourner_included",
+      "source_references": [
+        "Exod.20.10"
+      ],
+      "scope": "defined scoped model; not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "20.10",
+          "hebrew_sha256": "2db6bc9ceb1422bfd99f92cbe555c868ca14f235df1f9a4e00455e9d2ed9fd32",
+          "swete_native_reference": "20.10",
+          "swete_sha256": "fa60ed6b4a1d7ad9649dbb66f9893fafb26dbff91198bcbe4543992d10d6a0fb"
+        }
+      ]
+    },
+    {
+      "theorem": "seventh_release",
+      "source_references": [
+        "Exod.21.2"
+      ],
+      "scope": "defined scoped model; not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "21.2",
+          "hebrew_sha256": "92f27ea14af0a6d4e0fa54873d676bfebb5cbeafba3f4d20f814b939c0c8759b",
+          "swete_native_reference": "21.2",
+          "swete_sha256": "f937e8e46f65de9ac094fc8a1ea618120db3a20754ea54ae5e023a62105c615e"
+        }
+      ]
+    },
+    {
+      "theorem": "unmet_three_release",
+      "source_references": [
+        "Exod.21.10",
+        "Exod.21.11"
+      ],
+      "scope": "defined scoped model; not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "21.10",
+          "hebrew_sha256": "fd9aa24e49692aa9b0026fd0460897206b39a11334654eb066daab12fe9cf8c6",
+          "swete_native_reference": "21.10",
+          "swete_sha256": "ab0b16a995ec3d525b6ccabf238ea8beb330e491ab3344da641c22ebe9ba360d"
+        },
+        {
+          "reference": "21.11",
+          "hebrew_sha256": "9af3b25900a0aaa187a5395d9b181b78c92d10a3cd0160b03a0d2ca402c0ace4",
+          "swete_native_reference": "21.11",
+          "swete_sha256": "f8707155458bb5c0735ad3c056995602212842f3167a1b1131cc778273910f59"
+        }
+      ]
+    },
+    {
+      "theorem": "eye_release",
+      "source_references": [
+        "Exod.21.26"
+      ],
+      "scope": "defined scoped model; not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "21.26",
+          "hebrew_sha256": "eeebc7579c6c2244a24e53c8c0c2d0e181b80999714f891e4ea2b00c03b970ba",
+          "swete_native_reference": "21.26",
+          "swete_sha256": "c4cc3336e6ff8ce26d537931d5bd1c1a86ab54052fe96d9ddc7924bbbed702c1"
+        }
+      ]
+    },
+    {
+      "theorem": "tooth_release",
+      "source_references": [
+        "Exod.21.27"
+      ],
+      "scope": "defined scoped model; not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "21.27",
+          "hebrew_sha256": "9b8b2fb7e91c25a470a450cf416db7d0df6fdf4d4d97289f36ef0b78d8d4a894",
+          "swete_native_reference": "21.27",
+          "swete_sha256": "144b88dc022aa28fb63fb6abf4cf85ce0be2fa375c9115bcb655d7e91ea12dc2"
+        }
+      ]
+    },
+    {
+      "theorem": "injury_release_distinct_from_year",
+      "source_references": [
+        "Exod.21.2",
+        "Exod.21.26"
+      ],
+      "scope": "defined scoped model; not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "21.2",
+          "hebrew_sha256": "92f27ea14af0a6d4e0fa54873d676bfebb5cbeafba3f4d20f814b939c0c8759b",
+          "swete_native_reference": "21.2",
+          "swete_sha256": "f937e8e46f65de9ac094fc8a1ea618120db3a20754ea54ae5e023a62105c615e"
+        },
+        {
+          "reference": "21.26",
+          "hebrew_sha256": "eeebc7579c6c2244a24e53c8c0c2d0e181b80999714f891e4ea2b00c03b970ba",
+          "swete_native_reference": "21.26",
+          "swete_sha256": "c4cc3336e6ff8ce26d537931d5bd1c1a86ab54052fe96d9ddc7924bbbed702c1"
+        }
+      ]
+    },
+    {
+      "theorem": "intent_changes_disposition",
+      "source_references": [
+        "Exod.21.13",
+        "Exod.21.14"
+      ],
+      "scope": "defined scoped model; not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "21.13",
+          "hebrew_sha256": "4b61fc36e4948b9c5c85a4a80f6a374db4bce2c9f9fe7b570c6ad0c3fecb5493",
+          "swete_native_reference": "21.13",
+          "swete_sha256": "90b5a54d5fb3bed034095cb048333564f63cf03ad58f54c196dcbc2d72542974"
+        },
+        {
+          "reference": "21.14",
+          "hebrew_sha256": "89c172743b271fa2427e9fcc1b575db08121143c2fab5b36ddcae48ff0773b3c",
+          "swete_native_reference": "21.14",
+          "swete_sha256": "8ee9b33fb7e9514fd9de0adfb0cbc8fe5c168033034bbea2d372a1191b9c6611"
+        }
+      ]
+    },
+    {
+      "theorem": "unintended_refuge",
+      "source_references": [
+        "Exod.21.13"
+      ],
+      "scope": "defined scoped model; not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "21.13",
+          "hebrew_sha256": "4b61fc36e4948b9c5c85a4a80f6a374db4bce2c9f9fe7b570c6ad0c3fecb5493",
+          "swete_native_reference": "21.13",
+          "swete_sha256": "90b5a54d5fb3bed034095cb048333564f63cf03ad58f54c196dcbc2d72542974"
+        }
+      ]
+    },
+    {
+      "theorem": "recovery_compensation",
+      "source_references": [
+        "Exod.21.18",
+        "Exod.21.19"
+      ],
+      "scope": "defined scoped model; not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "21.18",
+          "hebrew_sha256": "ee68203024ce1fa210c32ebc995465a7cadb7e63d009d3ef3520a46ade43cb6a",
+          "swete_native_reference": "21.18",
+          "swete_sha256": "20abbe267f7ca340b19583aa5d64419b9938ed27b78d6ff9b524047de676d16f"
+        },
+        {
+          "reference": "21.19",
+          "hebrew_sha256": "671c14a5870d9b812e5bc7eaedee402de10448a896ca45836539fff5ad874e01",
+          "swete_native_reference": "21.19",
+          "swete_sha256": "19ee43571ff6c35aa1267fa7cac9b9220c4ca113218942997066ee9b67249a96"
+        }
+      ]
+    },
+    {
+      "theorem": "hb_no_harm",
+      "source_references": [
+        "Exod.21.22"
+      ],
+      "scope": "defined scoped model; not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "21.22",
+          "hebrew_sha256": "4ca46caba95ca094ca107f52eb914107d6d1bb3118b8a75257522aaf582cb60c",
+          "swete_native_reference": "21.22",
+          "swete_sha256": "91241836f858d2c7dd9464ca6f82a709ff8548d3013a36dc6a010ba7881d1ad6"
+        }
+      ]
+    },
+    {
+      "theorem": "hb_harm",
+      "source_references": [
+        "Exod.21.23"
+      ],
+      "scope": "defined scoped model; not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "21.23",
+          "hebrew_sha256": "d0d1fdef4c93a06cc21daf10f87e6944e3cfe97e4937e373dabcae5143f81435",
+          "swete_native_reference": "21.23",
+          "swete_sha256": "aaef26d9e1ee3184aa7d25e4bb908dd42cbea556a18f3556001f0063cc10111e"
+        }
+      ]
+    },
+    {
+      "theorem": "swete_unformed",
+      "source_references": [
+        "Exod.21.22"
+      ],
+      "scope": "defined scoped model; not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "21.22",
+          "hebrew_sha256": "4ca46caba95ca094ca107f52eb914107d6d1bb3118b8a75257522aaf582cb60c",
+          "swete_native_reference": "21.22",
+          "swete_sha256": "91241836f858d2c7dd9464ca6f82a709ff8548d3013a36dc6a010ba7881d1ad6"
+        }
+      ]
+    },
+    {
+      "theorem": "swete_formed",
+      "source_references": [
+        "Exod.21.23"
+      ],
+      "scope": "defined scoped model; not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "21.23",
+          "hebrew_sha256": "d0d1fdef4c93a06cc21daf10f87e6944e3cfe97e4937e373dabcae5143f81435",
+          "swete_native_reference": "21.23",
+          "swete_sha256": "aaef26d9e1ee3184aa7d25e4bb908dd42cbea556a18f3556001f0063cc10111e"
+        }
+      ]
+    },
+    {
+      "theorem": "predicates_not_interchangeable",
+      "source_references": [
+        "Exod.21.22",
+        "Exod.21.23"
+      ],
+      "scope": "defined scoped model; not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "21.22",
+          "hebrew_sha256": "4ca46caba95ca094ca107f52eb914107d6d1bb3118b8a75257522aaf582cb60c",
+          "swete_native_reference": "21.22",
+          "swete_sha256": "91241836f858d2c7dd9464ca6f82a709ff8548d3013a36dc6a010ba7881d1ad6"
+        },
+        {
+          "reference": "21.23",
+          "hebrew_sha256": "d0d1fdef4c93a06cc21daf10f87e6944e3cfe97e4937e373dabcae5143f81435",
+          "swete_native_reference": "21.23",
+          "swete_sha256": "aaef26d9e1ee3184aa7d25e4bb908dd42cbea556a18f3556001f0063cc10111e"
+        }
+      ]
+    },
+    {
+      "theorem": "warned_unrestrained",
+      "source_references": [
+        "Exod.21.29"
+      ],
+      "scope": "defined scoped model; not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "21.29",
+          "hebrew_sha256": "4d6e7eb9d1337ee64e2686b18fcaae1e44d3317ce58cf9085cb52730ab53e1dc",
+          "swete_native_reference": "21.29",
+          "swete_sha256": "f4ea83fd3c88537c2d23aad79b7565b15d2e3353fe4c125da2f4b4ae1d503fc1"
+        }
+      ]
+    },
+    {
+      "theorem": "restraint_breaks_condition",
+      "source_references": [
+        "Exod.21.29"
+      ],
+      "scope": "defined scoped model; not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "21.29",
+          "hebrew_sha256": "4d6e7eb9d1337ee64e2686b18fcaae1e44d3317ce58cf9085cb52730ab53e1dc",
+          "swete_native_reference": "21.29",
+          "swete_sha256": "f4ea83fd3c88537c2d23aad79b7565b15d2e3353fe4c125da2f4b4ae1d503fc1"
+        }
+      ]
+    },
+    {
+      "theorem": "missing_warning_breaks_condition",
+      "source_references": [
+        "Exod.21.29"
+      ],
+      "scope": "defined scoped model; not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "21.29",
+          "hebrew_sha256": "4d6e7eb9d1337ee64e2686b18fcaae1e44d3317ce58cf9085cb52730ab53e1dc",
+          "swete_native_reference": "21.29",
+          "swete_sha256": "f4ea83fd3c88537c2d23aad79b7565b15d2e3353fe4c125da2f4b4ae1d503fc1"
+        }
+      ]
+    },
+    {
+      "theorem": "no_prior_danger_breaks_condition",
+      "source_references": [
+        "Exod.21.29"
+      ],
+      "scope": "defined scoped model; not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "21.29",
+          "hebrew_sha256": "4d6e7eb9d1337ee64e2686b18fcaae1e44d3317ce58cf9085cb52730ab53e1dc",
+          "swete_native_reference": "21.29",
+          "swete_sha256": "f4ea83fd3c88537c2d23aad79b7565b15d2e3353fe4c125da2f4b4ae1d503fc1"
+        }
+      ]
+    },
+    {
+      "theorem": "fatal_owner_distinction",
+      "source_references": [
+        "Exod.21.28",
+        "Exod.21.29",
+        "Exod.21.30"
+      ],
+      "scope": "defined scoped model; not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "21.28",
+          "hebrew_sha256": "ed86573481881a9d246c7955675a893255e3c2c49f18f57d192fcb41daf2781c",
+          "swete_native_reference": "21.28",
+          "swete_sha256": "eb19a3cfbf14d8a38e10cbe3c23041ccc5c9633615bcb945fc64c8d2cdcc1d4e"
+        },
+        {
+          "reference": "21.29",
+          "hebrew_sha256": "4d6e7eb9d1337ee64e2686b18fcaae1e44d3317ce58cf9085cb52730ab53e1dc",
+          "swete_native_reference": "21.29",
+          "swete_sha256": "f4ea83fd3c88537c2d23aad79b7565b15d2e3353fe4c125da2f4b4ae1d503fc1"
+        },
+        {
+          "reference": "21.30",
+          "hebrew_sha256": "30cdd56a0938da26275eef3fe17d3ce24a28c1fb2f238b2688c722ff6329684c",
+          "swete_native_reference": "21.30",
+          "swete_sha256": "beac32bc16937678579b6958d2a01d09e007e44c8fdbe8e8ba7caf255fb45ce2"
+        }
+      ]
+    },
+    {
+      "theorem": "property_owner_distinction",
+      "source_references": [
+        "Exod.21.35",
+        "Exod.21.36"
+      ],
+      "scope": "defined scoped model; not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "21.35",
+          "hebrew_sha256": "14924773a171ef5a91b602b463f5bcb568c88f7e5bbdbcbee086f67df1a7548a",
+          "swete_native_reference": "21.35",
+          "swete_sha256": "841d2b207191113ac1c38d82aca3d87951852f08b9ad6e367d04f5dd8f6cdc82"
+        },
+        {
+          "reference": "21.36",
+          "hebrew_sha256": "9273c112bacba069ab0d36fea999c6337b13a19f6c16d0b74635b5ce765f5443",
+          "swete_native_reference": "21.36",
+          "swete_sha256": "a583bfadce05cddbe720f84b61faaffed766bd5b21a82474b172b1e0f44d328b"
+        }
+      ]
+    },
+    {
+      "theorem": "property_and_fatal_not_flattened",
+      "source_references": [
+        "Exod.21.29",
+        "Exod.21.30",
+        "Exod.21.36"
+      ],
+      "scope": "defined scoped model; not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "21.29",
+          "hebrew_sha256": "4d6e7eb9d1337ee64e2686b18fcaae1e44d3317ce58cf9085cb52730ab53e1dc",
+          "swete_native_reference": "21.29",
+          "swete_sha256": "f4ea83fd3c88537c2d23aad79b7565b15d2e3353fe4c125da2f4b4ae1d503fc1"
+        },
+        {
+          "reference": "21.30",
+          "hebrew_sha256": "30cdd56a0938da26275eef3fe17d3ce24a28c1fb2f238b2688c722ff6329684c",
+          "swete_native_reference": "21.30",
+          "swete_sha256": "beac32bc16937678579b6958d2a01d09e007e44c8fdbe8e8ba7caf255fb45ce2"
+        },
+        {
+          "reference": "21.36",
+          "hebrew_sha256": "9273c112bacba069ab0d36fea999c6337b13a19f6c16d0b74635b5ce765f5443",
+          "swete_native_reference": "21.36",
+          "swete_sha256": "a583bfadce05cddbe720f84b61faaffed766bd5b21a82474b172b1e0f44d328b"
+        }
+      ]
+    }
+  ],
+  "formal_source": {
+    "path": "formal/SinaiCovenantJudgment.lean",
+    "sha256": "8f443574fba250c5569a54826c2e8bfc52f0c6ad93c3f64376af315f8afe32b7"
+  },
+  "logs": {
+    "build062": "5568f17190e7de4c46a40298ef52098271aba0e3b2297eb1e732be4201696193",
+    "audit062": "4f341a4e2d2a9da1e380054c8e0ed0688013f7ca04032ed59ce567bc85c602c2",
+    "regression062": "79238c8d64a5fe88ed7519ff0d1b7667ff9a0b1597315e5d51a455b5588c4ed2",
+    "test062": "0dbc30ca4b788ba27860db894f15c380e4aad43abd6158b634d6da4c724c6aa6"
+  },
+  "jcs": {
+    "status": "PASS",
+    "tests": 344,
+    "new_tests": 17,
+    "exact_parent_projections": 5,
+    "ledger_sha256": "74cdf02997708fcfde86822d6b1e49a03a2981d0448c8cbcd4f8414933c422f9",
+    "translation_sha256": "f158c9b4310b7dbb5d44ccc03cd47d576e968a893fdadb5ae03487f8c430c427",
+    "registry_sha256": "5cb661e774fc38b6741890f4331d1e78f42fb3e443faa2f8f9493d6d2f07cf6a",
+    "metrics": {
+      "draft_verses": 88,
+      "reviewed": 88,
+      "bounded_open": 25,
+      "hebrew_rows": 88,
+      "greek_rows": 88,
+      "shifted_labels": 1,
+      "reordered_groups": 2,
+      "source_controls": 70,
+      "nt_reception_verses": 11,
+      "nt_reception_tokens": 178,
+      "formal_theorems": 38
+    },
+    "human_approved": 0
+  },
+  "isabelle": "out of scope; separate thread",
+  "model_notes": "Named fact patterns, not exhaustive adjudication. Conditional hearing/keeping, scoped role and access; harm and formation kept distinct; no universal legal or normative extrapolation."
+}

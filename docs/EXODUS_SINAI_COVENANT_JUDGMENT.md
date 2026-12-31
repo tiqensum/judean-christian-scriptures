@@ -1,0 +1,27 @@
+# Checkpoint 062 — Sinai, covenant, holiness, and judgments
+
+88 Hebrew-native verse candidates and 88 aligned Swete witnesses, 25 bounded-open readings, 70 source controls. Native Swete sequence is retained: 20:14,15,13; 21:17,16; Hebrew 21:37 maps to Swete 22:1. The existing OSHB projection in Exodus 20 includes joined surface forms; diagnostic matching removes combining marks and separators, while exact original text and hashes are retained. No reconstructed words replace stored witnesses.
+
+## Covenant and access
+
+Exodus 19:4–6 places prior deliverance before the hearing and keeping condition. All the earth belongs to YHWH; Israel is addressed with a distinctive treasured-possession, kingdom-of-priests and holy-nation vocation. The people's pledge in 19:8 is reported commitment, not evidence of later performance. Swete has the additional pledge to hear. 19:9 ties credibility of the mediator to the people's hearing divine speech. Holiness and access remain distinct: the congregation is consecrated, even the approaching priests must consecrate themselves, and the renewed warning admits Moses and Aaron while prohibiting priests and people from breaking through. 19:13's horn versus cloud/sound departure wording remains open; the model scopes itself to 19:24.
+
+The retained 1 Peter 2:9–10, Revelation 5:9–10 and Hebrews 12:18–24 token witnesses (178 exact existing rows, 11 verse references) retain the royal priesthood/holy nation, kingdom and priests, and Sinai/Zion contrast. These are prior source projections, not independently acquired manuscript witnesses. Token joins are display text only. The royal priesthood phrase of 1 Peter matches Swete; Revelation has distinct wording and a multi-people scope. Hebrews quotes the animal boundary and recalls the people's request, then describes a new covenant mediator. The source ledger does not retroject those later claims into the Exodus wording.
+
+## Commands
+
+The deliverance prologue grounds the address. Exclusivity of allegiance, image-making, bowing and service, visiting iniquity in the stated hate-scope and chesed toward those loving and keeping commands, bearing the name for falsehood, and the Sabbath are retained. No automatic inherited-personal-guilt rule is inferred from 20:5; its textual scope is open for fuller cross-book review. Sabbath cessation explicitly reaches the children, enslaved people, livestock and sojourner under the household's authority. The creation rationale is preserved, including the Hebrew explicit sea. The short prohibitions retain their Hebrew ordering without flattening Greek sequence or imposing a denomination's commandment enumeration. Coveting is not collapsed into an overt theft event. The two fear expressions in 20:20 use the same Hebrew root, in context reassurance versus deterrence from sin.
+
+## Named legal fact patterns
+
+The rulings distinguish release after six years for the named Hebrew slave, the wife/children constraint, gendered exit provisions, redemption and protection against foreign sale, three dues, and release upon specified injuries. The Hebrew ha-elohim in 21:6 is open between divine and judicial reference; Swete explicitly says tribunal of God. 21:8's ketiv/qere and 21:10's rare marital-duty term remain open. Unequal legal status and constrained choices are preserved rather than euphemized.
+
+Fatal striking, intent/treachery, refuge, nonfatal injury recovery and restitution differ. The death-under-hand vengeance formula is not identical to the explicitly named death sanction. 21:22–23 is a pivotal edition divergence: Hebrew children come out and branches on ason (harm/disaster), without an explicit named harmed party; Swete branches on the child's unformed/formed condition. No equation of these predicates, claim about fetal status, or modern doctrine is inferred. Nephesh in 21:23 and 21:30 denotes life in the named consequence/ransom contexts; later compensation or release mechanisms are not inferred from the proportional formula alone.
+
+Prior danger, warning and failed restraint distinguish the aggravated fatal-ox example; ransom is conditional. The known-danger property case specifies replacement versus division in the generic case. The thirty-shekel rule for a slave is a separate status-dependent provision. The uncovered pit imposes restitution. Multifold restitution in 21:37 follows the Hebrew chapter boundary.
+
+## Formal scope
+
+38 scoped Lean theorems model the specified hearing/keeping, pledge counterexample, corporate address, renewed access, contextual fear, household rest, named release, intention, edition-specific harm/formation branches and the distinct owner-liability cases. The simple booleans represent only the named patterns (a false conjunction does not universally establish exoneration); the addressed-role model refers to the covenant address rather than ultimate salvation or actual conduct. The harm/formation disagreement proof is a logical countermodel to an assumed equivalence, not a historical identification of an injury. The named release predicate is nonexhaustive and does not collapse the special conditions or constrained election of 21:5–6. The model does not settle normative applicability beyond the passage. Original witnesses and mapped theorem scope preserved.
+
+Reproduce: `python3 tools/exodus_sinai.py --check`; `python3 -m unittest discover -s tests -v`. Isabelle is managed separately.

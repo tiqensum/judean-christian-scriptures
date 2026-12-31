@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "checkpoint": "062",
+  "sources": [
+    {
+      "path": "sources/exodus-sinai/OSHB-Exodus-19-21.tsv",
+      "edition": "Westminster Leningrad Codex via Open Scriptures Hebrew Bible",
+      "parent_checkpoint": "Lean 0.79.0",
+      "parent_path": "Corpus/ExodusFoundation/Exodus.oshb.tsv",
+      "parent_sha256": "cca3ef13466355e96dd684d0c71165d4d801318b7b5cd7bb1f829859d8130acd",
+      "selection_sha256": "a5b22b75f2d639e22f0f8fe70a83f9c3040641c0037e66bd029df337fd60f4a6",
+      "selection": "native Exodus 19–21",
+      "role": "exact local corpus projection; NT tokens reused, not new independent witnesses"
+    },
+    {
+      "path": "sources/exodus-sinai/Swete-Exodus-19-22-1.tsv",
+      "edition": "H. B. Swete, The Old Testament in Greek",
+      "parent_checkpoint": "Lean 0.79.0",
+      "parent_path": "Corpus/ExodusFoundation/Swete-Exodus.tsv",
+      "parent_sha256": "6d76a78336a14cd7097173013f1445ca7aa900a4675b8a8d89e878ae6af7dbc9",
+      "selection_sha256": "53e5c203e825f69cfbb320f76f74dfb461a3b5123e52aca0fa7b81159cbebbc6",
+      "selection": "native Exodus 19–21 plus 22:1; native order preserved",
+      "role": "exact local corpus projection; NT tokens reused, not new independent witnesses"
+    },
+    {
+      "path": "sources/exodus-sinai/Nestle1904-1Pet-tokens.tsv",
+      "edition": "Nestle 1904 Greek New Testament token witness",
+      "parent_checkpoint": "JCS 061",
+      "parent_path": "sources/formation-providence/nestle1904-formation.tsv",
+      "parent_sha256": "9b3767a77f8ca215c565d3b55073b5be3589eb453f8056dc2f0d92fab225d7c5",
+      "selection_sha256": "3b6caae03170f918a19443010b3752a6704a36b78add8e3cbd798348be06d2b2",
+      "selection": "1Pet 2:9–10",
+      "role": "exact local corpus projection; NT tokens reused, not new independent witnesses"
+    },
+    {
+      "path": "sources/exodus-sinai/Nestle1904-Heb-tokens.tsv",
+      "edition": "Nestle 1904 Greek New Testament token witness",
+      "parent_checkpoint": "JCS 061",
+      "parent_path": "sources/inheritance-succession/nestle1904-succession.tsv",
+      "parent_sha256": "8ef5eec0eac22420c2dd41262e138aa6f259c4aa00448b88311c4acf2e274b79",
+      "selection_sha256": "d949b8a2f0cf367b35735be7cf86d071cf06d9b52306ef95264c4caa9159289f",
+      "selection": "Heb 12:18–24",
+      "role": "exact local corpus projection; NT tokens reused, not new independent witnesses"
+    },
+    {
+      "path": "sources/exodus-sinai/Nestle1904-Rev-tokens.tsv",
+      "edition": "Nestle 1904 Greek New Testament token witness",
+      "parent_checkpoint": "JCS 061",
+      "parent_path": "sources/genesis-closure/nestle1904-closure.tsv",
+      "parent_sha256": "89ac84ed781e3789e8a9cb2298a1781b819a6fa39a79e7e830c2f193bc7de346",
+      "selection_sha256": "ac9b5dd0f1c1440a65aeea9cf433a0360a1f4b5f124e86082afc776fdd7db495",
+      "selection": "Rev 5:9–10",
+      "role": "exact local corpus projection; NT tokens reused, not new independent witnesses"
+    }
+  ],
+  "attribution": "Hebrew: original work of the Open Scriptures Hebrew Bible, https://github.com/openscriptures/morphhb; Hebrew transcription public domain; annotations CC BY 4.0, see ../oshb/LICENSE.md. Swete and Nestle 1904 editions public domain."
+}
