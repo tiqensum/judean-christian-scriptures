@@ -6,7 +6,8 @@ This is an inquiry, not a creed or a conclusion. No religious institution, denom
 
 ## Current state — v0.16 working branch
 - Complete Genesis source: 50 chapters, 1,533 verses, Westminster Leningrad Codex via Open Scriptures Hebrew Bible (OSHB).
-- Original source bytes and morphology preserved; Git blob and SHA-256 checks verified.
+- Original Genesis source bytes and morphology preserved; Git blob and SHA-256 checks verified.
+- Exodus 1–3: 69 Hebrew-primary draft verses, 69 Hebrew/Swete paired rows and 36 retained Greek reception witnesses. Total draft coverage: 1,602 verses (Genesis 1–50 + Exodus 1–3).
 - Genesis 1–50 (all 1,533 verses): preliminary English candidates, verse-level source anchors, and selected ambiguity records. No verse is human approved. This is full-book draft coverage, not a finished translation.
 - A SILO-inspired evidence-governance adapter implements an inspectable model → probe → repair → verify loop. It is a project-specific implementation, not a release of the SILO core.
 - 13 reproducible Genesis-wide lexical probes establish exact occurrence locators, not semantic conclusions.
@@ -300,3 +301,7 @@ Provisional land, selection, succession and birthright overlay: 121 verses revie
 ### Checkpoint 055 — Genesis 47–50
 
 112 verses reviewed, five proposed wording refinements, 53 bounded open decisions, 36 new Lean obligations PASS, 256 Python regressions PASS. Lean v0.73.0 cumulative PASS (724 jobs, 110 regression files, 43359 audited declarations). Isabelle paused unchanged at checkpoint 048; 36 new checks deferred, 203 since pause. All 1,533 candidates release-blocked. [Semantic review](docs/INHERITANCE_BLESSING_RETURN.md), [Lean receipt](formal/inheritance-blessing-return-lean-receipt.json), [ledger](evidence/inheritance-blessing-return.json), [candidate](translation/genesis-inheritance-blessing-return-candidate.md). [Coverage audit](evidence/genesis-coverage-055.json): 1,533 draft verses, 1,378 distinct verse decisions, 155 remaining explicit overlay gaps in Genesis 1–15.
+
+### Checkpoint 056 — Exodus 1–3
+
+69 new draft verses and explicit verse decisions; 22 bounded open readings; 24 Lean theorem declarations (23 contextual constraints plus one generic lemma) PASS. Reused the existing ExodusOpeningReception source and alignment module. Lean v0.74.0 cumulative PASS (726 jobs, 110 regression files, 43,890 audited declarations); 265 Python regressions PASS. Isabelle remains paused at checkpoint 048. Genesis 055 unchanged: the 155 count is a late explicit-overlay index metric, not a count of untranslated verses or proof of absent earlier review. The Exodus translation preserves Hebrew-native numbering, witness-level divergences and scoped NT reception. [Semantic review](docs/EXODUS_OPENING_COVENANT_AGENCY.md), [Lean receipt](formal/exodus-opening-lean-receipt.json), [ledger](evidence/exodus-opening.json), [candidate](translation/exodus-01-03-candidate.md). Next: Exodus 4–6.

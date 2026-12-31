@@ -1,0 +1,280 @@
+{
+  "checkpoint": 56,
+  "lean": {
+    "path": "formal/OpeningCovenantAgency.lean",
+    "sha256": "d1d00864029f3a9b480f0ee63485bb2ec07e99b1ea9e402aab82c8471b8bc87a",
+    "version": "v0.74.0",
+    "kernel": "Lean 4.36.0",
+    "cumulative_status": "PASS",
+    "module_status": "PASS",
+    "candidate_path": "ScriptureLean/Studies/Exodus/OpeningCovenantAgency.lean",
+    "build_jobs": 726,
+    "regression_files": 110,
+    "audited_declarations": 43890,
+    "existing_reused_module": {
+      "path": "ScriptureLean/Studies/Exodus/ExodusOpeningReception.lean",
+      "sha256": "9cd3931c6105ca94a023c53e4758ce74e2a949686bed1dc416deee0a3e2a462d"
+    },
+    "logs": {
+      "build056.log": "a1f5f895900906cf63600835683ec4e76c458d931747a5447c937dc184f72e93",
+      "audit056.log": "5556ed3014f0d8cf18be32ea8872e45bd34ddc114ee0e724c3795156dce4c533",
+      "regression056.log": "79238c8d64a5fe88ed7519ff0d1b7667ff9a0b1597315e5d51a455b5588c4ed2"
+    }
+  },
+  "obligations": [
+    {
+      "lean": "nonidentification",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Exod.1.9",
+        "Exod.1.10",
+        "Exod.2.19",
+        "Exod.3.19"
+      ],
+      "scope": "generic non-identification lemma",
+      "isabelle_status": "DEFERRED_USER_PAUSE"
+    },
+    {
+      "lean": "family_counts_preserve_witness_difference",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Exod.1.5",
+        "Acts.7.14"
+      ],
+      "scope": "finite-model constraint",
+      "isabelle_status": "DEFERRED_USER_PAUSE"
+    },
+    {
+      "lean": "generational_death_compatible_with_continuing_promise",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Exod.1.6",
+        "Exod.1.7",
+        "Gen.50.24"
+      ],
+      "scope": "finite-model constraint",
+      "isabelle_status": "DEFERRED_USER_PAUSE"
+    },
+    {
+      "lean": "prediction_not_identification_of_intent",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Exod.1.9",
+        "Exod.1.10"
+      ],
+      "scope": "finite-model constraint",
+      "isabelle_status": "DEFERRED_USER_PAUSE"
+    },
+    {
+      "lean": "affliction_compatible_with_multiplication",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Exod.1.12"
+      ],
+      "scope": "finite-model constraint",
+      "isabelle_status": "DEFERRED_USER_PAUSE"
+    },
+    {
+      "lean": "command_compatible_with_refusal",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Exod.1.16",
+        "Exod.1.17"
+      ],
+      "scope": "finite-model constraint",
+      "isabelle_status": "DEFERRED_USER_PAUSE"
+    },
+    {
+      "lean": "fear_of_god_compatible_with_preserving_life",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Exod.1.17",
+        "Exod.1.20"
+      ],
+      "scope": "finite-model constraint",
+      "isabelle_status": "DEFERRED_USER_PAUSE"
+    },
+    {
+      "lean": "reported_speech_not_identification_of_verified_content",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Exod.1.19"
+      ],
+      "scope": "finite-model constraint",
+      "isabelle_status": "DEFERRED_USER_PAUSE"
+    },
+    {
+      "lean": "household_actor_readings_distinct",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Exod.1.21"
+      ],
+      "scope": "finite-model constraint",
+      "isabelle_status": "DEFERRED_USER_PAUSE"
+    },
+    {
+      "lean": "recognized_outgroup_compatible_with_compassion",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Exod.2.6"
+      ],
+      "scope": "finite-model constraint",
+      "isabelle_status": "DEFERRED_USER_PAUSE"
+    },
+    {
+      "lean": "adoption_compatible_with_levite_descent",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Exod.2.1",
+        "Exod.2.10"
+      ],
+      "scope": "finite-model constraint",
+      "isabelle_status": "DEFERRED_USER_PAUSE"
+    },
+    {
+      "lean": "perceived_identity_not_identification_of_descent",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Exod.2.1",
+        "Exod.2.19"
+      ],
+      "scope": "finite-model constraint",
+      "isabelle_status": "DEFERRED_USER_PAUSE"
+    },
+    {
+      "lean": "rescue_not_identification_of_national_commission",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Exod.2.17",
+        "Exod.3.10"
+      ],
+      "scope": "finite-model constraint",
+      "isabelle_status": "DEFERRED_USER_PAUSE"
+    },
+    {
+      "lean": "earlier_rejection_compatible_with_later_commission",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Exod.2.14",
+        "Exod.3.10",
+        "Acts.7.35"
+      ],
+      "scope": "finite-model constraint",
+      "isabelle_status": "DEFERRED_USER_PAUSE"
+    },
+    {
+      "lean": "royal_death_compatible_with_continued_servitude",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Exod.2.23"
+      ],
+      "scope": "finite-model constraint",
+      "isabelle_status": "DEFERRED_USER_PAUSE"
+    },
+    {
+      "lean": "remembering_not_identification_of_prior_forgetting",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Exod.2.24"
+      ],
+      "scope": "finite-model constraint",
+      "isabelle_status": "DEFERRED_USER_PAUSE"
+    },
+    {
+      "lean": "messenger_role_not_identification_of_ontology",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Exod.3.2",
+        "Exod.3.4",
+        "Acts.7.30",
+        "Acts.7.35"
+      ],
+      "scope": "finite-model constraint",
+      "isabelle_status": "DEFERRED_USER_PAUSE"
+    },
+    {
+      "lean": "commission_not_identification_of_completed_result",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Exod.3.10",
+        "Exod.3.12"
+      ],
+      "scope": "finite-model constraint",
+      "isabelle_status": "DEFERRED_USER_PAUSE"
+    },
+    {
+      "lean": "exit_not_identification_of_inheritance_arrival",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Exod.3.8",
+        "Exod.3.17"
+      ],
+      "scope": "finite-model constraint",
+      "isabelle_status": "DEFERRED_USER_PAUSE"
+    },
+    {
+      "lean": "service_objects_distinct",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Exod.1.13",
+        "Exod.3.12"
+      ],
+      "scope": "finite-model constraint",
+      "isabelle_status": "DEFERRED_USER_PAUSE"
+    },
+    {
+      "lean": "name_readings_preserve_alternatives",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Exod.3.12",
+        "Exod.3.14"
+      ],
+      "scope": "finite-model constraint",
+      "isabelle_status": "DEFERRED_USER_PAUSE"
+    },
+    {
+      "lean": "lexical_similarity_not_identification_of_direct_quotation",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Exod.3.14",
+        "John.8.58"
+      ],
+      "scope": "finite-model constraint",
+      "isabelle_status": "DEFERRED_USER_PAUSE"
+    },
+    {
+      "lean": "foreknowledge_not_identification_of_causation",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Exod.3.19",
+        "Exod.3.20"
+      ],
+      "scope": "finite-model constraint",
+      "isabelle_status": "DEFERRED_USER_PAUSE"
+    },
+    {
+      "lean": "requesting_not_identification_of_loan",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Exod.3.22"
+      ],
+      "scope": "finite-model constraint",
+      "isabelle_status": "DEFERRED_USER_PAUSE"
+    }
+  ],
+  "jcs": {
+    "source_projection_match": "PASS",
+    "regression_tests": 265,
+    "regression_status": "PASS",
+    "evidence_sha256": "71e80dba806cc383510062d4e59b6899e004525ab48458b6b68f56e768e6e888",
+    "translation_sha256": "7eac1f387fde8290ff1b81743a9561dd397588555322fb7bb9edb477a8e3195f",
+    "draft_verses": 69,
+    "open_decisions": 22,
+    "release": "BLOCKED"
+  },
+  "isabelle": {
+    "status": "DEFERRED_USER_PAUSE",
+    "last_active_checkpoint": 48
+  },
+  "interpretation": "Compiled finite-model relationship constraints and countermodels; semantic and historical readings remain subject to witnesses and evidence governance. Existing Exodus opening reception checks are reused unchanged."
+}
