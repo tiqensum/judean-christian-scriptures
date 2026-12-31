@@ -7,7 +7,7 @@ This is an inquiry, not a creed or a conclusion. No religious institution, denom
 ## Current state — v0.16 working branch
 - Complete Genesis source: 50 chapters, 1,533 verses, Westminster Leningrad Codex via Open Scriptures Hebrew Bible (OSHB).
 - Original Genesis source bytes and morphology preserved; Git blob and SHA-256 checks verified.
-- Exodus 1–21: 582 Hebrew-primary draft verses, 581 Hebrew/Swete paired rows and one explicitly absent Swete label (4:26); 32 shifted native labels in Exodus 7–9, Hebrew 21:37 / Swete 22:1, and two reordered groups in Exodus 20–21 explicitly mapped. Total draft coverage: 2,115 verses (Genesis 1–50 + Exodus 1–21).
+- Exodus 1–24: 663 Hebrew-primary draft verses, 662 Hebrew/Swete paired rows and one explicitly absent Swete label (4:26); 32 shifted native labels in Exodus 7–9, Hebrew 21:37 / Swete 22:1, 30 shifted native labels in Exodus 22, and two reordered groups in Exodus 20–21 explicitly mapped. Total draft coverage: 2,196 verses (Genesis 1–50 + Exodus 1–24).
 - Genesis 1–50 (all 1,533 verses): preliminary English candidates, verse-level source anchors, and selected ambiguity records. No verse is human approved. This is full-book draft coverage, not a finished translation.
 - A SILO-inspired evidence-governance adapter implements an inspectable model → probe → repair → verify loop. It is a project-specific implementation, not a release of the SILO core.
 - 13 reproducible Genesis-wide lexical probes establish exact occurrence locators, not semantic conclusions.
@@ -334,3 +334,8 @@ Provisional land, selection, succession and birthright overlay: 121 verses revie
 ### Checkpoint 062 — Exodus 19–21
 
 88 new draft verses and source-linked decisions; 25 bounded open readings; 38 Lean theorem declarations PASS. Lean v0.80.0 cumulative PASS (738 jobs, 110 regression files, 46,195 audited declarations); 344 Python regressions PASS. 70 exact source controls; 11 retained NT reception references (178 exact reused tokens). Covenant hearing and keeping, prior deliverance, priestly vocation, holiness and access, contextual fear, household Sabbath, named release, intentionality, edition-specific harm/formation, and knowledge-sensitive liability. Two reordered Swete groups and Hebrew 21:37 / Swete 22:1 mapping preserved. Isabelle maintained separately; no changes. [Semantic review](docs/EXODUS_SINAI_COVENANT_JUDGMENT.md), [Lean receipt](formal/exodus-sinai-lean-receipt.json), [ledger](evidence/exodus-sinai.json), [candidate](translation/exodus-19-21-candidate.md). Next: Exodus 22–24.
+
+
+### Checkpoint 063 — Exodus 22–24
+
+81 new draft verses and source-linked decisions; 28 bounded open readings; 41 Lean theorem declarations PASS. Lean v0.81.0 cumulative PASS (740 jobs, 110 regression files, 46,650 audited declarations); 363 Python regressions PASS. 87 exact source controls; 7 retained NT reception references (118 exact reused tokens). Named restitution and custody cases, two-sided impartiality, obligations to enemies, protection of vulnerable persons, sojourner nephesh, distinct Sabbath benefits, commissioned messenger and name-bearing role, and covenant ratification order. Hebrew 22:1–30 / Swete 22:2–31 and edition-specific 23:22 repetition and 24:10–11 perception descriptions preserved. Isabelle maintained separately; no changes. [Semantic review](docs/EXODUS_RESTITUTION_COVENANT_RATIFICATION.md), [Lean receipt](formal/exodus-ratification-lean-receipt.json), [ledger](evidence/exodus-ratification.json), [candidate](translation/exodus-22-24-candidate.md). Next: Exodus 25–27.

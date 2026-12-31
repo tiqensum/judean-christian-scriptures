@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "checkpoint": "063",
+  "sources": [
+    {
+      "path": "sources/exodus-ratification/OSHB-Exodus-22-24.tsv",
+      "edition": "Westminster Leningrad Codex via Open Scriptures Hebrew Bible",
+      "parent_checkpoint": "Lean 0.80.0",
+      "parent_path": "Corpus/ExodusFoundation/Exodus.oshb.tsv",
+      "parent_sha256": "cca3ef13466355e96dd684d0c71165d4d801318b7b5cd7bb1f829859d8130acd",
+      "selection_sha256": "5eee73a6bf5ac0e750ae5fe13504ec26004e56dcd7e21df32ca7936864cb0282",
+      "selection": "native Exodus 22–24",
+      "role": "exact local corpus projection; NT tokens reused, not new independent witnesses"
+    },
+    {
+      "path": "sources/exodus-ratification/Swete-Exodus-22-2-24.tsv",
+      "edition": "H. B. Swete, The Old Testament in Greek",
+      "parent_checkpoint": "Lean 0.80.0",
+      "parent_path": "Corpus/ExodusFoundation/Swete-Exodus.tsv",
+      "parent_sha256": "6d76a78336a14cd7097173013f1445ca7aa900a4675b8a8d89e878ae6af7dbc9",
+      "selection_sha256": "153f516bb969b0a21b46343704685f2e18856dbf595881c7c9beef7894d45528",
+      "selection": "native Exodus 22:2–31 and 23–24; 22:1 belongs to Hebrew 21:37, already in 062",
+      "role": "exact local corpus projection; NT tokens reused, not new independent witnesses"
+    },
+    {
+      "path": "sources/exodus-ratification/Nestle1904-Heb9-Gal3-tokens.tsv",
+      "edition": "Nestle 1904 Greek New Testament token witness",
+      "parent_checkpoint": "JCS 062",
+      "parent_path": "sources/abraham-offering/nestle1904-offering.tsv",
+      "parent_sha256": "89741b98c654c923fa2b78a52550573e6a06a96198a3db948a1112e09b6178b4",
+      "selection_sha256": "99d8780d258e455cc6892c3141a51c5caa6349c8dbe70266cfdac600c4fc197e",
+      "selection": "Gal 3:19 and Heb 9:18–22",
+      "role": "exact local corpus projection; NT tokens reused, not new independent witnesses"
+    },
+    {
+      "path": "sources/exodus-ratification/Nestle1904-Heb12-24-tokens.tsv",
+      "edition": "Nestle 1904 Greek New Testament token witness",
+      "parent_checkpoint": "JCS 062",
+      "parent_path": "sources/exodus-sinai/Nestle1904-Heb-tokens.tsv",
+      "parent_sha256": "d949b8a2f0cf367b35735be7cf86d071cf06d9b52306ef95264c4caa9159289f",
+      "selection_sha256": "532cfdb7ec00596ee18cdf6a4b64305ceba5341f4e8847a29b1c27f603c9dea7",
+      "selection": "Heb 12:24",
+      "role": "exact local corpus projection; NT tokens reused, not new independent witnesses"
+    }
+  ],
+  "prior_source_sha256": {
+    "sources/exodus-sinai/OSHB-Exodus-19-21.tsv": "a5b22b75f2d639e22f0f8fe70a83f9c3040641c0037e66bd029df337fd60f4a6",
+    "sources/exodus-sinai/Swete-Exodus-19-22-1.tsv": "53e5c203e825f69cfbb320f76f74dfb461a3b5123e52aca0fa7b81159cbebbc6"
+  },
+  "attribution": "Hebrew: original work of the Open Scriptures Hebrew Bible, https://github.com/openscriptures/morphhb; Hebrew transcription public domain; annotations CC BY 4.0, see ../oshb/LICENSE.md. Swete and Nestle 1904 editions public domain."
+}

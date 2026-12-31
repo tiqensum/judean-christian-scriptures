@@ -17,4 +17,4 @@ We begin in the Jewish scriptural world. The inquiry is: what if Jesus of Nazare
 11. Genesis is the semantic seedbed. Derive initial concepts and relations in context, test later uses and counterexamples, and revisit seed decisions when discriminating evidence changes. See [Genesis seedbed method](docs/GENESIS_SEEDBED.md).
 12. Test coherent explanatory hypotheses holistically, including their strongest countermodels. Formal relationship checks and explanatory models may clarify consequences; neither can replace primary textual evidence or human approval.
 
-Genesis remains the semantic seedbed and initial pilot. The working translation now extends through Exodus 1–21. No decision has been made here about the complete canon, order of books, or final title.
+Genesis remains the semantic seedbed and initial pilot. The working translation now extends through Exodus 1–24. No decision has been made here about the complete canon, order of books, or final title.
