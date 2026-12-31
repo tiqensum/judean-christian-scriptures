@@ -1,0 +1,333 @@
+{
+  "checkpoint": 59,
+  "lean": {
+    "path": "formal/PassoverDeliverance.lean",
+    "sha256": "6932f88b0ec1930bea196188a478cbf5f393a30b24cf8ec47e492800a587d94b",
+    "version": "v0.77.0",
+    "kernel": "Lean 4.36.0",
+    "cumulative_status": "PASS",
+    "module_status": "PASS",
+    "candidate_path": "ScriptureLean/Studies/Exodus/PassoverDeliverance.lean",
+    "build_jobs": 732,
+    "regression_files": 110,
+    "audited_declarations": 45058,
+    "existing_reused_modules": [
+      {
+        "path": "ScriptureLean/Studies/Exodus/PlagueHardeningAgency.lean",
+        "sha256": "585ae71578e70ba07ccbf1cde7385a2f2f8c9a1cdebc6166efb14607361a9d07"
+      },
+      {
+        "path": "ScriptureLean/Studies/Exodus/PlaguesHebrew.lean",
+        "sha256": "7fdfbe5e39800fbe439f4c2af73595d77da99f79a7b1f5555ae6298a59a581df"
+      },
+      {
+        "path": "ScriptureLean/Studies/Exodus/PlaguesReception.lean",
+        "sha256": "d131f24178783edee67aa0316c71775d3bc48df719aec09a66de0ad138d6a873"
+      },
+      {
+        "path": "ScriptureLean/Studies/Exodus/SeaHebrew.lean",
+        "sha256": "b059e45d668d028a34b2bb6cf085c059ec1f7c880869c689d1f52c269f7db6ee"
+      },
+      {
+        "path": "ScriptureLean/Studies/Exodus/SeaReception.lean",
+        "sha256": "0f1ab294b86607d6ea37aa631181afc918b7eb1cef21235204cfca83c3425bbf"
+      }
+    ],
+    "logs": {
+      "build059r.log": "fe4dda00aad28799cac153b093c4654a0ed2416d2d5df089d8e923e88df033f9",
+      "audit059r.log": "779d62b82643bf650023bbf7e49fe2f7cf2c4a3bcbd0bcd89a47ec50e6fe86dc",
+      "regression059r.log": "79238c8d64a5fe88ed7519ff0d1b7667ff9a0b1597315e5d51a455b5588c4ed2"
+    },
+    "revision": "Rebuilt and reran all regressions after separating appended servants in Exod 9:34 from explicitly named servants' hearts in 10:1."
+  },
+  "obligations": [
+    {
+      "lean": "trace_count",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Exod.9.12",
+        "Exod.9.34",
+        "Exod.10.1",
+        "Exod.10.20",
+        "Exod.10.27",
+        "Exod.11.10"
+      ],
+      "scope": "finite attribution/discourse query",
+      "isabelle_status": "OUT_OF_SCOPE_SEPARATE_MODULARIZATION_THREAD"
+    },
+    {
+      "lean": "divine_kabed_attested",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Exod.10.1"
+      ],
+      "scope": "finite attribution/discourse query",
+      "isabelle_status": "OUT_OF_SCOPE_SEPARATE_MODULARIZATION_THREAD"
+    },
+    {
+      "lean": "human_kabed_attested",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Exod.9.34"
+      ],
+      "scope": "finite attribution/discourse query",
+      "isabelle_status": "OUT_OF_SCOPE_SEPARATE_MODULARIZATION_THREAD"
+    },
+    {
+      "lean": "narrated_divine_refs",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Exod.9.12",
+        "Exod.10.20",
+        "Exod.10.27"
+      ],
+      "scope": "finite attribution/discourse query",
+      "isabelle_status": "OUT_OF_SCOPE_SEPARATE_MODULARIZATION_THREAD"
+    },
+    {
+      "lean": "retrospective_not_new_narration",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Exod.10.1"
+      ],
+      "scope": "finite attribution/discourse query",
+      "isabelle_status": "OUT_OF_SCOPE_SEPARATE_MODULARIZATION_THREAD"
+    },
+    {
+      "lean": "summary_not_new_narration",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Exod.11.10"
+      ],
+      "scope": "finite attribution/discourse query",
+      "isabelle_status": "OUT_OF_SCOPE_SEPARATE_MODULARIZATION_THREAD"
+    },
+    {
+      "lean": "servants_appended_distinct_from_explicit_heart_object",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Exod.9.34",
+        "Exod.10.1"
+      ],
+      "scope": "finite attribution/discourse query",
+      "isabelle_status": "OUT_OF_SCOPE_SEPARATE_MODULARIZATION_THREAD"
+    },
+    {
+      "lean": "servants_explicit_in_retrospective",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Exod.10.1"
+      ],
+      "scope": "finite attribution/discourse query",
+      "isabelle_status": "OUT_OF_SCOPE_SEPARATE_MODULARIZATION_THREAD"
+    },
+    {
+      "lean": "servants_protest_after_retrospective",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Exod.10.1",
+        "Exod.10.7"
+      ],
+      "scope": "finite attribution/discourse query",
+      "isabelle_status": "OUT_OF_SCOPE_SEPARATE_MODULARIZATION_THREAD"
+    },
+    {
+      "lean": "confession_relief_refusal_order",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Exod.10.16",
+        "Exod.10.19",
+        "Exod.10.20"
+      ],
+      "scope": "finite attribution/discourse query",
+      "isabelle_status": "OUT_OF_SCOPE_SEPARATE_MODULARIZATION_THREAD"
+    },
+    {
+      "lean": "men_only_insufficient",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Exod.10.9",
+        "Exod.10.11"
+      ],
+      "scope": "explicit release grant model",
+      "isabelle_status": "OUT_OF_SCOPE_SEPARATE_MODULARIZATION_THREAD"
+    },
+    {
+      "lean": "children_without_herds_insufficient",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Exod.10.9",
+        "Exod.10.24",
+        "Exod.10.26"
+      ],
+      "scope": "explicit release grant model",
+      "isabelle_status": "OUT_OF_SCOPE_SEPARATE_MODULARIZATION_THREAD"
+    },
+    {
+      "lean": "final_grant_satisfies",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Exod.10.9",
+        "Exod.12.31",
+        "Exod.12.32"
+      ],
+      "scope": "explicit release grant model",
+      "isabelle_status": "OUT_OF_SCOPE_SEPARATE_MODULARIZATION_THREAD"
+    },
+    {
+      "lean": "second_offer_expands_people_not_livestock",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Exod.10.11",
+        "Exod.10.24"
+      ],
+      "scope": "explicit release grant model",
+      "isabelle_status": "OUT_OF_SCOPE_SEPARATE_MODULARIZATION_THREAD"
+    },
+    {
+      "lean": "marked_indoors_protected",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Exod.12.13",
+        "Exod.12.22",
+        "Exod.12.23"
+      ],
+      "scope": "bounded protection implication or countermodel",
+      "isabelle_status": "OUT_OF_SCOPE_SEPARATE_MODULARIZATION_THREAD"
+    },
+    {
+      "lean": "absent_sign_does_not_identify_outcome",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Exod.12.13",
+        "Exod.12.22"
+      ],
+      "scope": "bounded protection implication or countermodel",
+      "isabelle_status": "OUT_OF_SCOPE_SEPARATE_MODULARIZATION_THREAD"
+    },
+    {
+      "lean": "permission_and_entry_distinct",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Exod.12.23"
+      ],
+      "scope": "bounded protection implication or countermodel",
+      "isabelle_status": "OUT_OF_SCOPE_SEPARATE_MODULARIZATION_THREAD"
+    },
+    {
+      "lean": "uncircumcised_excluded",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Exod.12.48"
+      ],
+      "scope": "bounded meal admission model",
+      "isabelle_status": "OUT_OF_SCOPE_SEPARATE_MODULARIZATION_THREAD"
+    },
+    {
+      "lean": "purchased_circumcised_admitted",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Exod.12.44"
+      ],
+      "scope": "bounded meal admission model",
+      "isabelle_status": "OUT_OF_SCOPE_SEPARATE_MODULARIZATION_THREAD"
+    },
+    {
+      "lean": "sojourner_household_condition",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Exod.12.48"
+      ],
+      "scope": "bounded meal admission model",
+      "isabelle_status": "OUT_OF_SCOPE_SEPARATE_MODULARIZATION_THREAD"
+    },
+    {
+      "lean": "native_and_qualified_sojourner_same_access",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Exod.12.48",
+        "Exod.12.49"
+      ],
+      "scope": "bounded meal admission model",
+      "isabelle_status": "OUT_OF_SCOPE_SEPARATE_MODULARIZATION_THREAD"
+    },
+    {
+      "lean": "admitted_non_native_exists",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Exod.12.48",
+        "Exod.12.49"
+      ],
+      "scope": "bounded meal admission model",
+      "isabelle_status": "OUT_OF_SCOPE_SEPARATE_MODULARIZATION_THREAD"
+    },
+    {
+      "lean": "circumcision_alone_not_universal_admission",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Exod.12.43",
+        "Exod.12.45",
+        "Exod.12.48"
+      ],
+      "scope": "bounded meal admission model",
+      "isabelle_status": "OUT_OF_SCOPE_SEPARATE_MODULARIZATION_THREAD"
+    },
+    {
+      "lean": "duration_numbers_differ",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Exod.12.40",
+        "Exod.12.41"
+      ],
+      "scope": "edition duration or scope comparison",
+      "isabelle_status": "OUT_OF_SCOPE_SEPARATE_MODULARIZATION_THREAD"
+    },
+    {
+      "lean": "duration_difference_five",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Exod.12.40",
+        "Exod.12.41"
+      ],
+      "scope": "edition duration or scope comparison",
+      "isabelle_status": "OUT_OF_SCOPE_SEPARATE_MODULARIZATION_THREAD"
+    },
+    {
+      "lean": "duration_domains_differ",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Exod.12.40"
+      ],
+      "scope": "edition duration or scope comparison",
+      "isabelle_status": "OUT_OF_SCOPE_SEPARATE_MODULARIZATION_THREAD"
+    },
+    {
+      "lean": "same_number_cannot_identify_scope",
+      "status": "LEAN_PASS",
+      "witnesses": [
+        "Exod.12.40",
+        "Gal.3.17"
+      ],
+      "scope": "edition duration or scope comparison",
+      "isabelle_status": "OUT_OF_SCOPE_SEPARATE_MODULARIZATION_THREAD"
+    }
+  ],
+  "jcs": {
+    "source_projection_match": "PASS",
+    "regression_tests": 300,
+    "regression_status": "PASS",
+    "regression_log_sha256": "763a870d42304b6979e230c481558fd42612ffdcf65d3a15856a1cdb74456b5c",
+    "evidence_sha256": "c2b28f46bc7724981fd089ab89b34b056a1c7a6a74579d2e03584b1dc11048bd",
+    "translation_sha256": "cd02621d3a7381b8035e7f3e92bd4b943bf0c0b9d5cda5f0b68fd86d5cd94142",
+    "registry_sha256": "9ad9f7e28f2935c2a743eb54cd3a853fbbd4759307037f15603f62f6adae5ab7",
+    "draft_verses": 90,
+    "open_decisions": 34,
+    "source_controls": 33,
+    "reception_rows": 15,
+    "release": "BLOCKED"
+  },
+  "isabelle": {
+    "status": "OUT_OF_SCOPE_SEPARATE_MODULARIZATION_THREAD"
+  },
+  "interpretation": "Formal constraints distinguish explicit textual attributions, conditional protection and meal access. The 430/435-year witness difference and interval scope remain open. Existing source guards reused; models do not determine historical or doctrinal conclusions."
+}

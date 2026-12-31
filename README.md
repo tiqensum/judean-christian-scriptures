@@ -7,7 +7,7 @@ This is an inquiry, not a creed or a conclusion. No religious institution, denom
 ## Current state — v0.16 working branch
 - Complete Genesis source: 50 chapters, 1,533 verses, Westminster Leningrad Codex via Open Scriptures Hebrew Bible (OSHB).
 - Original Genesis source bytes and morphology preserved; Git blob and SHA-256 checks verified.
-- Exodus 1–9: 245 Hebrew-primary draft verses, 244 Hebrew/Swete paired rows and one explicitly absent Swete label (4:26); 32 shifted native labels in Exodus 7–9 explicitly mapped. Total draft coverage: 1,778 verses (Genesis 1–50 + Exodus 1–9).
+- Exodus 1–12: 335 Hebrew-primary draft verses, 334 Hebrew/Swete paired rows and one explicitly absent Swete label (4:26); 32 shifted native labels in Exodus 7–9 explicitly mapped. Total draft coverage: 1,868 verses (Genesis 1–50 + Exodus 1–12).
 - Genesis 1–50 (all 1,533 verses): preliminary English candidates, verse-level source anchors, and selected ambiguity records. No verse is human approved. This is full-book draft coverage, not a finished translation.
 - A SILO-inspired evidence-governance adapter implements an inspectable model → probe → repair → verify loop. It is a project-specific implementation, not a release of the SILO core.
 - 13 reproducible Genesis-wide lexical probes establish exact occurrence locators, not semantic conclusions.
@@ -314,3 +314,8 @@ Provisional land, selection, succession and birthright overlay: 121 verses revie
 ### Checkpoint 058 — Exodus 7–9
 
 92 new draft verses and explicit source-linked decisions; 33 bounded open readings; 23 Lean theorem declarations PASS. Lean v0.76.0 cumulative PASS (730 jobs, 110 regression files, 44,669 audited declarations); 288 Python regressions PASS. Twelve hardening trace events (including the reused 4:21 antecedent), three Hebrew roots, native Hebrew–Swete alignment, explicit Pharaoh-attributed hardening before and after the first narrated divine action, variable Egyptian response to warning, and Romans 9:17 quotation variants. Existing first-audience and plague Hebrew/reception modules reused. Isabelle maintained separately; no changes. [Semantic review](docs/EXODUS_PLAGUE_HARDENING_AGENCY.md), [Lean receipt](formal/exodus-plagues-lean-receipt.json), [ledger](evidence/exodus-plagues.json), [candidate](translation/exodus-07-09-candidate.md). Next: Exodus 10–12.
+
+
+### Checkpoint 059 — Exodus 10–12
+
+90 new draft verses and explicit source-linked decisions; 34 bounded open readings; 27 Lean theorem declarations PASS. Lean v0.77.0 cumulative PASS (732 jobs, 110 regression files, 45,058 audited declarations); 300 Python regressions PASS. 33 exact source controls and 15 selected NT witnesses. Refined hardening attribution, explicit release grants, Passover sign and protection, nephesh as participating person, circumcision and household admission, and 430/435-year edition differences with distinct interval scope. Isabelle maintained separately; no changes. [Semantic review](docs/EXODUS_PASSOVER_DELIVERANCE.md), [Lean receipt](formal/exodus-passover-lean-receipt.json), [ledger](evidence/exodus-passover.json), [candidate](translation/exodus-10-12-candidate.md). Next: Exodus 13–15.
