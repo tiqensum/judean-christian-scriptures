@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "checkpoint": "065",
+  "sources": [
+    {
+      "path": "sources/exodus-priesthood/OSHB-Exodus-28-30.tsv",
+      "edition": "Westminster Leningrad Codex via Open Scriptures Hebrew Bible",
+      "parent_path": "Corpus/ExodusFoundation/Exodus.oshb.tsv",
+      "parent_sha256": "cca3ef13466355e96dd684d0c71165d4d801318b7b5cd7bb1f829859d8130acd",
+      "parent_checkpoint": "Lean 0.82.0",
+      "selection": "native Exodus 28–30",
+      "selection_sha256": "bd25d52befe04d5b9eebd7b97edca22d0dcef9114a2d645bf89eb66fa6e1972d",
+      "role": "exact local corpus projection; retained NT references not new independent manuscripts"
+    },
+    {
+      "path": "sources/exodus-priesthood/Swete-Exodus-28-30.tsv",
+      "edition": "H. B. Swete, The Old Testament in Greek",
+      "parent_path": "Corpus/ExodusFoundation/Swete-Exodus.tsv",
+      "parent_sha256": "6d76a78336a14cd7097173013f1445ca7aa900a4675b8a8d89e878ae6af7dbc9",
+      "parent_checkpoint": "Lean 0.82.0",
+      "selection": "native Exodus 28–30 all rows",
+      "selection_sha256": "91028fb7b0e70059e1a7f42a999830df974eac9ba7d9a2dcd3695dfebd8a53e5",
+      "role": "exact local corpus projection; retained NT references not new independent manuscripts"
+    },
+    {
+      "path": "sources/exodus-priesthood/Nestle1904-Heb7-tokens.tsv",
+      "edition": "Nestle 1904 Greek New Testament token witness",
+      "parent_path": "sources/joseph-judah/nestle1904-joseph.tsv",
+      "parent_sha256": "789068c0e094d1c0a13e9cfefa72a55467caac3367cd5a71b9fc141bada14f45",
+      "parent_checkpoint": "JCS 064",
+      "selection": "Heb 7:23–28",
+      "selection_sha256": "0f4ccee68fd027476593abdfac62f73019d737b285672e8e0325c146b9feb6a8",
+      "role": "exact local corpus projection; retained NT references not new independent manuscripts"
+    },
+    {
+      "path": "sources/exodus-priesthood/Nestle1904-Heb9-10-tokens.tsv",
+      "edition": "Nestle 1904 Greek New Testament token witness",
+      "parent_path": "sources/abraham-offering/nestle1904-offering.tsv",
+      "parent_sha256": "89741b98c654c923fa2b78a52550573e6a06a96198a3db948a1112e09b6178b4",
+      "parent_checkpoint": "JCS 064",
+      "selection": "Heb 9:6–14,22; 10:10–12,14",
+      "selection_sha256": "cc03e533b8678fea9cd63d9f2d8fad2c29db4ae84cfebb7f51e071ba9c996f60",
+      "role": "exact local corpus projection; retained NT references not new independent manuscripts"
+    },
+    {
+      "path": "sources/exodus-priesthood/Nestle1904-Rev5-8-tokens.tsv",
+      "edition": "Nestle 1904 Greek New Testament token witness",
+      "parent_path": "sources/genesis-closure/nestle1904-closure.tsv",
+      "parent_sha256": "89ac84ed781e3789e8a9cb2298a1781b819a6fa39a79e7e830c2f193bc7de346",
+      "parent_checkpoint": "JCS 064",
+      "selection": "Rev 5:8",
+      "selection_sha256": "cd42ed63291e5b414d14cb28ab344dd9b407cdfe4e71851dd50e82c431d089ee",
+      "role": "exact local corpus projection; retained NT references not new independent manuscripts"
+    }
+  ],
+  "attribution": "Hebrew: Open Scriptures Hebrew Bible, https://github.com/openscriptures/morphhb; Hebrew transcription public domain; annotations CC BY 4.0, see ../oshb/LICENSE.md. Swete and Nestle 1904 editions public domain."
+}

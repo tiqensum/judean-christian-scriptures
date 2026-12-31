@@ -1,0 +1,1197 @@
+{
+  "checkpoint": "065",
+  "base_checkpoint": "064",
+  "date": "2026-12-31",
+  "runtime": "L-Tunnell WSL",
+  "lean_version": "4.36.0",
+  "project_version": "0.83.0",
+  "proof_status": "PASS",
+  "scope": "Cumulative Lake build, compiled release audit, all existing Tests/*.lean",
+  "build_jobs": 744,
+  "audited_declarations": 47643,
+  "regression_files_passed": 110,
+  "new_theorem_declarations": 58,
+  "formal_mapping": [
+    {
+      "theorem": "aaron_named",
+      "source_references": [
+        "Exod.28.1"
+      ],
+      "scope": "scoped named role, ritual, schedule or arithmetic model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "28.1",
+          "hebrew_sha256": "c22e885bb24a2446891c939d65d84681cad4ea035e349fd827e203454cafec74",
+          "swete_native_reference": "28.1",
+          "swete_sha256": "838149c53bfa726b6b400acb477509080aefbab429c91fa82aadfe8960867058"
+        }
+      ]
+    },
+    {
+      "theorem": "four_sons_named",
+      "source_references": [
+        "Exod.28.1"
+      ],
+      "scope": "scoped named role, ritual, schedule or arithmetic model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "28.1",
+          "hebrew_sha256": "c22e885bb24a2446891c939d65d84681cad4ea035e349fd827e203454cafec74",
+          "swete_native_reference": "28.1",
+          "swete_sha256": "838149c53bfa726b6b400acb477509080aefbab429c91fa82aadfe8960867058"
+        }
+      ]
+    },
+    {
+      "theorem": "unnamed_not_certified",
+      "source_references": [
+        "Exod.28.1"
+      ],
+      "scope": "scoped named role, ritual, schedule or arithmetic model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "28.1",
+          "hebrew_sha256": "c22e885bb24a2446891c939d65d84681cad4ea035e349fd827e203454cafec74",
+          "swete_native_reference": "28.1",
+          "swete_sha256": "838149c53bfa726b6b400acb477509080aefbab429c91fa82aadfe8960867058"
+        }
+      ]
+    },
+    {
+      "theorem": "names_on_shoulders",
+      "source_references": [
+        "Exod.28.12"
+      ],
+      "scope": "scoped named role, ritual, schedule or arithmetic model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "28.12",
+          "hebrew_sha256": "e8b330b37cddbcd88a29004e18b4f79bfa7de21e26f20f5f2fbfd6fc06676893",
+          "swete_native_reference": "28.12",
+          "swete_sha256": "6c19a13f754ab131111383578c42e9e98510d170a6a0b02382656a0f1f110372"
+        }
+      ]
+    },
+    {
+      "theorem": "names_on_heart",
+      "source_references": [
+        "Exod.28.29"
+      ],
+      "scope": "scoped named role, ritual, schedule or arithmetic model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "28.29",
+          "hebrew_sha256": "b10f4d2fe53083f16a4bbfc21d1b7bdcdaad2466eee11cabe87e6b95b1c121f8",
+          "swete_native_reference": "28.29",
+          "swete_sha256": "44ce4848b22b172dac523b5d583e0f1e5141f16ed1e1c35552dbe3d18f43d1df"
+        }
+      ]
+    },
+    {
+      "theorem": "judgment_on_heart",
+      "source_references": [
+        "Exod.28.30"
+      ],
+      "scope": "scoped named role, ritual, schedule or arithmetic model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "28.30",
+          "hebrew_sha256": "8725be7d2c05ef4abc38149e724493a271050e026cd1ffd9503e2bf02d398267",
+          "swete_native_reference": "28.30",
+          "swete_sha256": "472cf6aeb27e2674cd08d153aa9078512d0db96980ef07e60884254e0815c070"
+        }
+      ]
+    },
+    {
+      "theorem": "gift_iniquity_forehead",
+      "source_references": [
+        "Exod.28.38"
+      ],
+      "scope": "scoped named role, ritual, schedule or arithmetic model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "28.38",
+          "hebrew_sha256": "7f72e3307937c2dfd74c818b03e3aabf04182df447a93ee74c5f623a80c54453",
+          "swete_native_reference": "28.38",
+          "swete_sha256": "22f00486b24da63349aa51f1176f563209b213d0ff001e7abfc3e61233aea695"
+        }
+      ]
+    },
+    {
+      "theorem": "gift_burden_distinct_from_judgment",
+      "source_references": [
+        "Exod.28.30",
+        "Exod.28.38"
+      ],
+      "scope": "scoped named role, ritual, schedule or arithmetic model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "28.30",
+          "hebrew_sha256": "8725be7d2c05ef4abc38149e724493a271050e026cd1ffd9503e2bf02d398267",
+          "swete_native_reference": "28.30",
+          "swete_sha256": "472cf6aeb27e2674cd08d153aa9078512d0db96980ef07e60884254e0815c070"
+        },
+        {
+          "reference": "28.38",
+          "hebrew_sha256": "7f72e3307937c2dfd74c818b03e3aabf04182df447a93ee74c5f623a80c54453",
+          "swete_native_reference": "28.38",
+          "swete_sha256": "22f00486b24da63349aa51f1176f563209b213d0ff001e7abfc3e61233aea695"
+        }
+      ]
+    },
+    {
+      "theorem": "shoulder_twelve_names",
+      "source_references": [
+        "Exod.28.10"
+      ],
+      "scope": "scoped named role, ritual, schedule or arithmetic model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "28.10",
+          "hebrew_sha256": "548b7bb438707ec7b1205a5838af3e7fb8c7f1509f9a6a3cfba6dbbb1ba83cd7",
+          "swete_native_reference": "28.10",
+          "swete_sha256": "9c997a4f5fc3cc596d6f3f1618bd26dcf210646b7b013243ea564c41dc37959a"
+        }
+      ]
+    },
+    {
+      "theorem": "breastpiece_twelve_stones",
+      "source_references": [
+        "Exod.28.17",
+        "Exod.28.18",
+        "Exod.28.19",
+        "Exod.28.20",
+        "Exod.28.21"
+      ],
+      "scope": "scoped named role, ritual, schedule or arithmetic model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "28.17",
+          "hebrew_sha256": "5b6e30404ad728b38b4ac60adb135a22062b8d72dec9b656fa51af9b2a0ff232",
+          "swete_native_reference": "28.17",
+          "swete_sha256": "36989e6f04b65311e4300a876e3090a85c1fb5cd619902354407fb045c0cca93"
+        },
+        {
+          "reference": "28.18",
+          "hebrew_sha256": "a20f7e4770d3076d03ed6080d0ed63339fc2aa6758a8af03a762a273d2c8952d",
+          "swete_native_reference": "28.18",
+          "swete_sha256": "074a98ef214ef3534e8abe795c9e20c047459fdf04d6cdabe9fb010a40440b7d"
+        },
+        {
+          "reference": "28.19",
+          "hebrew_sha256": "272bf6ca638415970cde77b9a54391d6124a28effcb76e0f18a9572fbfc9322f",
+          "swete_native_reference": "28.19",
+          "swete_sha256": "8d15327760b4e1553035a656771a8c78eb0de1a7f1af0c904ad248905d330c1f"
+        },
+        {
+          "reference": "28.20",
+          "hebrew_sha256": "aceca5d3d546481db53b56a05768253e5fc1401017e8f030410599672244ab0a",
+          "swete_native_reference": "28.20",
+          "swete_sha256": "9da975ebd994c26921617f9feae8597a80e53796a4f6217151477ab5c86e5378"
+        },
+        {
+          "reference": "28.21",
+          "hebrew_sha256": "591c829d9948967a3304ac7c15e0b20fe89aa1631e7a4f6c3c2b946b02ccc507",
+          "swete_native_reference": "28.21",
+          "swete_sha256": "49515f69b2eefc41ddc339ea3c256de594b4f40639193cb288abe99f7b48f48f"
+        }
+      ]
+    },
+    {
+      "theorem": "equal_representation_counts",
+      "source_references": [
+        "Exod.28.10",
+        "Exod.28.21"
+      ],
+      "scope": "scoped named role, ritual, schedule or arithmetic model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "28.10",
+          "hebrew_sha256": "548b7bb438707ec7b1205a5838af3e7fb8c7f1509f9a6a3cfba6dbbb1ba83cd7",
+          "swete_native_reference": "28.10",
+          "swete_sha256": "9c997a4f5fc3cc596d6f3f1618bd26dcf210646b7b013243ea564c41dc37959a"
+        },
+        {
+          "reference": "28.21",
+          "hebrew_sha256": "591c829d9948967a3304ac7c15e0b20fe89aa1631e7a4f6c3c2b946b02ccc507",
+          "swete_native_reference": "28.21",
+          "swete_sha256": "49515f69b2eefc41ddc339ea3c256de594b4f40639193cb288abe99f7b48f48f"
+        }
+      ]
+    },
+    {
+      "theorem": "no_garments_blocks",
+      "source_references": [
+        "Exod.28.43"
+      ],
+      "scope": "scoped named role, ritual, schedule or arithmetic model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "28.43",
+          "hebrew_sha256": "628b0be181baccadd7246e33bc7ba4f8baf0c3d36f446bc38468b22ea6b66842",
+          "swete_native_reference": "28.43",
+          "swete_sha256": "7c0d0e8016268d36eb3d631bce5507cc3cfdb235851f9a2cfbc4a72d0ecbac4c"
+        }
+      ]
+    },
+    {
+      "theorem": "no_hand_wash_blocks",
+      "source_references": [
+        "Exod.30.19",
+        "Exod.30.20",
+        "Exod.30.21"
+      ],
+      "scope": "scoped named role, ritual, schedule or arithmetic model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "30.19",
+          "hebrew_sha256": "19c7c2d08ef3ba61844353777d8b277a4810f0cd9d111de9ea932106f641a179",
+          "swete_native_reference": "30.19",
+          "swete_sha256": "0f114e498335e3dec879e352ba4a46987fd0c238a31327d8219b5f664965ebb2"
+        },
+        {
+          "reference": "30.20",
+          "hebrew_sha256": "dc1cb0ecd03789699ab636c0c21201898bc61bb9f90ea648735bd5f6f93ae78f",
+          "swete_native_reference": "30.20",
+          "swete_sha256": "a8ea519f5b39c37a0133b60cefc7949e7bc39b9472d94c235fb5f6c69d77c0dc"
+        },
+        {
+          "reference": "30.21",
+          "hebrew_sha256": "e34d6b3630a84b2e5cd05de1fc90dd44e26b36334c41479643351aa0612b3c63",
+          "swete_native_reference": "30.21",
+          "swete_sha256": "02996d7e4caecd510017142e5b62c563d1cd66cb363f2b6c779acfe8dba57974"
+        }
+      ]
+    },
+    {
+      "theorem": "no_foot_wash_blocks",
+      "source_references": [
+        "Exod.30.19",
+        "Exod.30.20",
+        "Exod.30.21"
+      ],
+      "scope": "scoped named role, ritual, schedule or arithmetic model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "30.19",
+          "hebrew_sha256": "19c7c2d08ef3ba61844353777d8b277a4810f0cd9d111de9ea932106f641a179",
+          "swete_native_reference": "30.19",
+          "swete_sha256": "0f114e498335e3dec879e352ba4a46987fd0c238a31327d8219b5f664965ebb2"
+        },
+        {
+          "reference": "30.20",
+          "hebrew_sha256": "dc1cb0ecd03789699ab636c0c21201898bc61bb9f90ea648735bd5f6f93ae78f",
+          "swete_native_reference": "30.20",
+          "swete_sha256": "a8ea519f5b39c37a0133b60cefc7949e7bc39b9472d94c235fb5f6c69d77c0dc"
+        },
+        {
+          "reference": "30.21",
+          "hebrew_sha256": "e34d6b3630a84b2e5cd05de1fc90dd44e26b36334c41479643351aa0612b3c63",
+          "swete_native_reference": "30.21",
+          "swete_sha256": "02996d7e4caecd510017142e5b62c563d1cd66cb363f2b6c779acfe8dba57974"
+        }
+      ]
+    },
+    {
+      "theorem": "named_guard_all_present",
+      "source_references": [
+        "Exod.28.43",
+        "Exod.30.19",
+        "Exod.30.20",
+        "Exod.30.21"
+      ],
+      "scope": "scoped named role, ritual, schedule or arithmetic model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "28.43",
+          "hebrew_sha256": "628b0be181baccadd7246e33bc7ba4f8baf0c3d36f446bc38468b22ea6b66842",
+          "swete_native_reference": "28.43",
+          "swete_sha256": "7c0d0e8016268d36eb3d631bce5507cc3cfdb235851f9a2cfbc4a72d0ecbac4c"
+        },
+        {
+          "reference": "30.19",
+          "hebrew_sha256": "19c7c2d08ef3ba61844353777d8b277a4810f0cd9d111de9ea932106f641a179",
+          "swete_native_reference": "30.19",
+          "swete_sha256": "0f114e498335e3dec879e352ba4a46987fd0c238a31327d8219b5f664965ebb2"
+        },
+        {
+          "reference": "30.20",
+          "hebrew_sha256": "dc1cb0ecd03789699ab636c0c21201898bc61bb9f90ea648735bd5f6f93ae78f",
+          "swete_native_reference": "30.20",
+          "swete_sha256": "a8ea519f5b39c37a0133b60cefc7949e7bc39b9472d94c235fb5f6c69d77c0dc"
+        },
+        {
+          "reference": "30.21",
+          "hebrew_sha256": "e34d6b3630a84b2e5cd05de1fc90dd44e26b36334c41479643351aa0612b3c63",
+          "swete_native_reference": "30.21",
+          "swete_sha256": "02996d7e4caecd510017142e5b62c563d1cd66cb363f2b6c779acfe8dba57974"
+        }
+      ]
+    },
+    {
+      "theorem": "bull_purification",
+      "source_references": [
+        "Exod.29.14"
+      ],
+      "scope": "scoped named role, ritual, schedule or arithmetic model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "29.14",
+          "hebrew_sha256": "5d629bceb014203f01b8d2198f675a7bae25b77a9b74ceea98f8dab506555b7e",
+          "swete_native_reference": "29.14",
+          "swete_sha256": "ce0160f0dfea8051585a706d1fbfa206d2718f45775098e748ce3738c426aa95"
+        }
+      ]
+    },
+    {
+      "theorem": "first_ram_whole",
+      "source_references": [
+        "Exod.29.18"
+      ],
+      "scope": "scoped named role, ritual, schedule or arithmetic model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "29.18",
+          "hebrew_sha256": "fb080c44001c3bc06f6600bea50c8e1364cb2278a8001a363b21741b5a2f9e32",
+          "swete_native_reference": "29.18",
+          "swete_sha256": "c066a831bb34e5be05ce074a35dbb71bf4a24d859bce65ff607cda43f5a7f83c"
+        }
+      ]
+    },
+    {
+      "theorem": "second_ram_installation",
+      "source_references": [
+        "Exod.29.22"
+      ],
+      "scope": "scoped named role, ritual, schedule or arithmetic model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "29.22",
+          "hebrew_sha256": "78009bb109e3ff91dab7d6f36b071a3d056d94283e5d8f576217abfc74135f00",
+          "swete_native_reference": "29.22",
+          "swete_sha256": "cc453b3ec3e42cc65e749e165ebba9f7fe30e5d336589863ac5dcf66f525097c"
+        }
+      ]
+    },
+    {
+      "theorem": "rams_distinct_roles",
+      "source_references": [
+        "Exod.29.18",
+        "Exod.29.22"
+      ],
+      "scope": "scoped named role, ritual, schedule or arithmetic model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "29.18",
+          "hebrew_sha256": "fb080c44001c3bc06f6600bea50c8e1364cb2278a8001a363b21741b5a2f9e32",
+          "swete_native_reference": "29.18",
+          "swete_sha256": "c066a831bb34e5be05ce074a35dbb71bf4a24d859bce65ff607cda43f5a7f83c"
+        },
+        {
+          "reference": "29.22",
+          "hebrew_sha256": "78009bb109e3ff91dab7d6f36b071a3d056d94283e5d8f576217abfc74135f00",
+          "swete_native_reference": "29.22",
+          "swete_sha256": "cc453b3ec3e42cc65e749e165ebba9f7fe30e5d336589863ac5dcf66f525097c"
+        }
+      ]
+    },
+    {
+      "theorem": "bull_horns_and_base",
+      "source_references": [
+        "Exod.29.12"
+      ],
+      "scope": "scoped named role, ritual, schedule or arithmetic model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "29.12",
+          "hebrew_sha256": "185d7044db8d633e9ef6cdab40f1a6a04f2c31c9474a36a282d54f0b3f04b8b4",
+          "swete_native_reference": "29.12",
+          "swete_sha256": "bcf730fe11ccab4e603f039f843bd827954c502fa93901f67d43fe0a02545ced"
+        }
+      ]
+    },
+    {
+      "theorem": "first_ram_around_altar",
+      "source_references": [
+        "Exod.29.16"
+      ],
+      "scope": "scoped named role, ritual, schedule or arithmetic model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "29.16",
+          "hebrew_sha256": "a88b75f2bb31c621a914402e0be5d93a5753b2d4961546f48d0f0cfe72232edc",
+          "swete_native_reference": "29.16",
+          "swete_sha256": "859b6aff648bdc9620ea5905e46be5d9f5b06f64de8a2c05e3a063d74a760dbc"
+        }
+      ]
+    },
+    {
+      "theorem": "second_ram_right_ear",
+      "source_references": [
+        "Exod.29.20"
+      ],
+      "scope": "scoped named role, ritual, schedule or arithmetic model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "29.20",
+          "hebrew_sha256": "99ae4c5b3c8b5b371a4e7150b608627274658efaea3ecf6c20032aa7147f0702",
+          "swete_native_reference": "29.20",
+          "swete_sha256": "9780e8b83ef883f3a3b98a241ac00dbdd7256cb31fd10a6a308dbb1ba4e43c70"
+        }
+      ]
+    },
+    {
+      "theorem": "second_ram_right_thumb",
+      "source_references": [
+        "Exod.29.20"
+      ],
+      "scope": "scoped named role, ritual, schedule or arithmetic model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "29.20",
+          "hebrew_sha256": "99ae4c5b3c8b5b371a4e7150b608627274658efaea3ecf6c20032aa7147f0702",
+          "swete_native_reference": "29.20",
+          "swete_sha256": "9780e8b83ef883f3a3b98a241ac00dbdd7256cb31fd10a6a308dbb1ba4e43c70"
+        }
+      ]
+    },
+    {
+      "theorem": "second_ram_right_toe",
+      "source_references": [
+        "Exod.29.20"
+      ],
+      "scope": "scoped named role, ritual, schedule or arithmetic model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "29.20",
+          "hebrew_sha256": "99ae4c5b3c8b5b371a4e7150b608627274658efaea3ecf6c20032aa7147f0702",
+          "swete_native_reference": "29.20",
+          "swete_sha256": "9780e8b83ef883f3a3b98a241ac00dbdd7256cb31fd10a6a308dbb1ba4e43c70"
+        }
+      ]
+    },
+    {
+      "theorem": "second_ram_garments",
+      "source_references": [
+        "Exod.29.21"
+      ],
+      "scope": "scoped named role, ritual, schedule or arithmetic model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "29.21",
+          "hebrew_sha256": "49929fd29bc36d3d1d176b93ee7ddcabc14bb057545f1280a970c1bf3adf1613",
+          "swete_native_reference": "29.21",
+          "swete_sha256": "fe495fae06623ca60b73aaf7beb6bd210c20ee938d9064b29f562ebe0dd750da"
+        }
+      ]
+    },
+    {
+      "theorem": "no_bull_garment_application",
+      "source_references": [
+        "Exod.29.12",
+        "Exod.29.21"
+      ],
+      "scope": "scoped named role, ritual, schedule or arithmetic model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "29.12",
+          "hebrew_sha256": "185d7044db8d633e9ef6cdab40f1a6a04f2c31c9474a36a282d54f0b3f04b8b4",
+          "swete_native_reference": "29.12",
+          "swete_sha256": "bcf730fe11ccab4e603f039f843bd827954c502fa93901f67d43fe0a02545ced"
+        },
+        {
+          "reference": "29.21",
+          "hebrew_sha256": "49929fd29bc36d3d1d176b93ee7ddcabc14bb057545f1280a970c1bf3adf1613",
+          "swete_native_reference": "29.21",
+          "swete_sha256": "fe495fae06623ca60b73aaf7beb6bd210c20ee938d9064b29f562ebe0dd750da"
+        }
+      ]
+    },
+    {
+      "theorem": "wash_before_clothe",
+      "source_references": [
+        "Exod.29.4",
+        "Exod.29.5"
+      ],
+      "scope": "scoped named role, ritual, schedule or arithmetic model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "29.4",
+          "hebrew_sha256": "a0aacdae80e956aaa79a6ede60f321162795bdaa4114b72808118f00a177d2c4",
+          "swete_native_reference": "29.4",
+          "swete_sha256": "420a4e52b290a7c778e0146be1bea3fb7880843de10304046e8702a0a36b4fb1"
+        },
+        {
+          "reference": "29.5",
+          "hebrew_sha256": "da5e46cfe5b5d8e2d328cd85cc820c89d20d0bd0a8bd61b15ceaee4b65a7fb69",
+          "swete_native_reference": "29.5",
+          "swete_sha256": "5c12367f070e331e29a2ee187a33056db85f04f616c6f41c4ce07917c0106d2c"
+        }
+      ]
+    },
+    {
+      "theorem": "clothe_before_anoint",
+      "source_references": [
+        "Exod.29.5",
+        "Exod.29.7"
+      ],
+      "scope": "scoped named role, ritual, schedule or arithmetic model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "29.5",
+          "hebrew_sha256": "da5e46cfe5b5d8e2d328cd85cc820c89d20d0bd0a8bd61b15ceaee4b65a7fb69",
+          "swete_native_reference": "29.5",
+          "swete_sha256": "5c12367f070e331e29a2ee187a33056db85f04f616c6f41c4ce07917c0106d2c"
+        },
+        {
+          "reference": "29.7",
+          "hebrew_sha256": "a0f9049e488e915b6cc6b67d9149e34d7922250569c8d1c3269887fc2231af47",
+          "swete_native_reference": "29.7",
+          "swete_sha256": "c64fc24f044561a75f014a3c59bac3a270c7f3c55ec7a63114e70eac174abaf8"
+        }
+      ]
+    },
+    {
+      "theorem": "bull_before_first_ram",
+      "source_references": [
+        "Exod.29.10",
+        "Exod.29.15"
+      ],
+      "scope": "scoped named role, ritual, schedule or arithmetic model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "29.10",
+          "hebrew_sha256": "98add4b2387337500e2af2409c51460c6ba2c3d5f97eb4cb0757eeef9b6331d1",
+          "swete_native_reference": "29.10",
+          "swete_sha256": "801c7c40c7c0f52bee7035c29613156c5de774309ce00ae3a7db41097ed08c27"
+        },
+        {
+          "reference": "29.15",
+          "hebrew_sha256": "610b5c210abe20ba2367ec489e9303efe821c023985208835dfed4442ea9196e",
+          "swete_native_reference": "29.15",
+          "swete_sha256": "fb93d17f3088153d789b89eae614daf0b6600b766e25305b24b6eaa1e26a1382"
+        }
+      ]
+    },
+    {
+      "theorem": "first_before_second_ram",
+      "source_references": [
+        "Exod.29.15",
+        "Exod.29.19"
+      ],
+      "scope": "scoped named role, ritual, schedule or arithmetic model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "29.15",
+          "hebrew_sha256": "610b5c210abe20ba2367ec489e9303efe821c023985208835dfed4442ea9196e",
+          "swete_native_reference": "29.15",
+          "swete_sha256": "fb93d17f3088153d789b89eae614daf0b6600b766e25305b24b6eaa1e26a1382"
+        },
+        {
+          "reference": "29.19",
+          "hebrew_sha256": "e009aedad803be62aab792df6b2cf2a7e23082ce74913c4287d1d45990c4cfcf",
+          "swete_native_reference": "29.19",
+          "swete_sha256": "ea34ae807c0acd2898125371d35554b1402c7eb09b5ff18eccf381b4c348a0dc"
+        }
+      ]
+    },
+    {
+      "theorem": "priest_fresh_meal",
+      "source_references": [
+        "Exod.29.32",
+        "Exod.29.33"
+      ],
+      "scope": "scoped named role, ritual, schedule or arithmetic model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "29.32",
+          "hebrew_sha256": "74bfb576bb2c091eebd412f787f8cb82b85683878235c75ca9f4b71848933f87",
+          "swete_native_reference": "29.32",
+          "swete_sha256": "b22bde194a5e18a96b93e6f3b6c553bd2fa9d85ef9c0e99b4dea4ab99e1dfd68"
+        },
+        {
+          "reference": "29.33",
+          "hebrew_sha256": "df70a47899218fbbde43464e457b78d3cb85600da5f2f999799fe7f0d94f9c64",
+          "swete_native_reference": "29.33",
+          "swete_sha256": "0274758ae07174d270e62ed1ad1986bb3166920a601e1a896932572ecdaf0c0c"
+        }
+      ]
+    },
+    {
+      "theorem": "outsider_not_meal",
+      "source_references": [
+        "Exod.29.33"
+      ],
+      "scope": "scoped named role, ritual, schedule or arithmetic model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "29.33",
+          "hebrew_sha256": "df70a47899218fbbde43464e457b78d3cb85600da5f2f999799fe7f0d94f9c64",
+          "swete_native_reference": "29.33",
+          "swete_sha256": "0274758ae07174d270e62ed1ad1986bb3166920a601e1a896932572ecdaf0c0c"
+        }
+      ]
+    },
+    {
+      "theorem": "leftover_not_meal",
+      "source_references": [
+        "Exod.29.34"
+      ],
+      "scope": "scoped named role, ritual, schedule or arithmetic model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "29.34",
+          "hebrew_sha256": "59d32fe9f3af43cd2042bf516e169e3247116f829556ffcb5ac13e145d4428f4",
+          "swete_native_reference": "29.34",
+          "swete_sha256": "89c3f5eb5e0561602544126066fb5ee7b9a20bc6a50793ae6c2ebf6e70d795c4"
+        }
+      ]
+    },
+    {
+      "theorem": "installation_seven_days",
+      "source_references": [
+        "Exod.29.35"
+      ],
+      "scope": "scoped named role, ritual, schedule or arithmetic model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "29.35",
+          "hebrew_sha256": "6e280d74d0cbeffa8caa0c066eed83bf8928b94f943e48399458b7c596a52fa8",
+          "swete_native_reference": "29.35",
+          "swete_sha256": "d130344fe4d6904a6f2cd211511467dbf60d9aa211888fe829ae28a9e06b8003"
+        }
+      ]
+    },
+    {
+      "theorem": "altar_purification_seven_days",
+      "source_references": [
+        "Exod.29.37"
+      ],
+      "scope": "scoped named role, ritual, schedule or arithmetic model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "29.37",
+          "hebrew_sha256": "865a4dc76ca0cbd7f4ccb60248fef8f80a9fbee11e265c467cb623102d259806",
+          "swete_native_reference": "29.37",
+          "swete_sha256": "cbfd038ccab9e1548d73687ce4b5e70b5de1d11180b4056502acd571ed84157a"
+        }
+      ]
+    },
+    {
+      "theorem": "daily_burnt_twice",
+      "source_references": [
+        "Exod.29.38",
+        "Exod.29.39"
+      ],
+      "scope": "scoped named role, ritual, schedule or arithmetic model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "29.38",
+          "hebrew_sha256": "cf501d5899a23fc0e0aabe868dcecec6801b630810fa72c7746697650fed2557",
+          "swete_native_reference": "29.38",
+          "swete_sha256": "35d6d1ea0a8cdde32ba495bfb9f210e52371687fb9eb7620fe90ced028c256f9"
+        },
+        {
+          "reference": "29.39",
+          "hebrew_sha256": "d3bda5c6ef6e6c921f905627977b0394e77541d5155b98d5bf1f67e06d7ddab5",
+          "swete_native_reference": "29.39",
+          "swete_sha256": "282ff52bfa7598085136f409c9303dbb2eaa57b03ccff9139cddc4ce860dced7"
+        }
+      ]
+    },
+    {
+      "theorem": "daily_incense_twice",
+      "source_references": [
+        "Exod.30.7",
+        "Exod.30.8"
+      ],
+      "scope": "scoped named role, ritual, schedule or arithmetic model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "30.7",
+          "hebrew_sha256": "f429f7abf4f2487192c3e9a6cd29b1c6efd8f191cd1b021fe0eb569d0c7686ea",
+          "swete_native_reference": "30.7",
+          "swete_sha256": "2d2a5e379a73e4f91db34ebba2caf845bc2f2f30f803f1361c792a6ec458f6b6"
+        },
+        {
+          "reference": "30.8",
+          "hebrew_sha256": "6b84cde3f3d7f37c323496ab83e800e44ebc711381774fccea970c45a17aa8d7",
+          "swete_native_reference": "30.8",
+          "swete_sha256": "a4d3bea8724fe66c1343ed072e42e989fd131afc0c2e8bef72930d32b3f7e7b1"
+        }
+      ]
+    },
+    {
+      "theorem": "annual_atonement_distinct",
+      "source_references": [
+        "Exod.30.7",
+        "Exod.30.8",
+        "Exod.30.10"
+      ],
+      "scope": "scoped named role, ritual, schedule or arithmetic model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "30.7",
+          "hebrew_sha256": "f429f7abf4f2487192c3e9a6cd29b1c6efd8f191cd1b021fe0eb569d0c7686ea",
+          "swete_native_reference": "30.7",
+          "swete_sha256": "2d2a5e379a73e4f91db34ebba2caf845bc2f2f30f803f1361c792a6ec458f6b6"
+        },
+        {
+          "reference": "30.8",
+          "hebrew_sha256": "6b84cde3f3d7f37c323496ab83e800e44ebc711381774fccea970c45a17aa8d7",
+          "swete_native_reference": "30.8",
+          "swete_sha256": "a4d3bea8724fe66c1343ed072e42e989fd131afc0c2e8bef72930d32b3f7e7b1"
+        },
+        {
+          "reference": "30.10",
+          "hebrew_sha256": "a65d71387623fb036bc9e3a4ba4aba8962e04dd439b9aaf47bccf3f29183649d",
+          "swete_native_reference": "30.10",
+          "swete_sha256": "1925534eeb57f1ca9222b72d53954a38a06a4c7ee88d5ddeb5fe853b550882ef"
+        }
+      ]
+    },
+    {
+      "theorem": "persons_installation_means",
+      "source_references": [
+        "Exod.29.31",
+        "Exod.29.32",
+        "Exod.29.33"
+      ],
+      "scope": "scoped named role, ritual, schedule or arithmetic model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "29.31",
+          "hebrew_sha256": "9af130643253916429ef7a859c5ec1618deca322d4998519e0a0c08a5067b8fd",
+          "swete_native_reference": "29.31",
+          "swete_sha256": "6b39711978a6a06df5c304de78c41b527d7b823142217154e630dccd9fad823e"
+        },
+        {
+          "reference": "29.32",
+          "hebrew_sha256": "74bfb576bb2c091eebd412f787f8cb82b85683878235c75ca9f4b71848933f87",
+          "swete_native_reference": "29.32",
+          "swete_sha256": "b22bde194a5e18a96b93e6f3b6c553bd2fa9d85ef9c0e99b4dea4ab99e1dfd68"
+        },
+        {
+          "reference": "29.33",
+          "hebrew_sha256": "df70a47899218fbbde43464e457b78d3cb85600da5f2f999799fe7f0d94f9c64",
+          "swete_native_reference": "29.33",
+          "swete_sha256": "0274758ae07174d270e62ed1ad1986bb3166920a601e1a896932572ecdaf0c0c"
+        }
+      ]
+    },
+    {
+      "theorem": "altar_purification_means",
+      "source_references": [
+        "Exod.29.36",
+        "Exod.29.37"
+      ],
+      "scope": "scoped named role, ritual, schedule or arithmetic model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "29.36",
+          "hebrew_sha256": "5e8dcf3365d5ef4819e6176c988a452b2f8c3a4140a0f186c02db208ef5e0bc3",
+          "swete_native_reference": "29.36",
+          "swete_sha256": "1eb42bd9e24c74400f9f35b247162fbfe7d6216bd9331fc26b5f2579f28573a7"
+        },
+        {
+          "reference": "29.37",
+          "hebrew_sha256": "865a4dc76ca0cbd7f4ccb60248fef8f80a9fbee11e265c467cb623102d259806",
+          "swete_native_reference": "29.37",
+          "swete_sha256": "cbfd038ccab9e1548d73687ce4b5e70b5de1d11180b4056502acd571ed84157a"
+        }
+      ]
+    },
+    {
+      "theorem": "horns_annual_blood",
+      "source_references": [
+        "Exod.30.10"
+      ],
+      "scope": "scoped named role, ritual, schedule or arithmetic model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "30.10",
+          "hebrew_sha256": "a65d71387623fb036bc9e3a4ba4aba8962e04dd439b9aaf47bccf3f29183649d",
+          "swete_native_reference": "30.10",
+          "swete_sha256": "1925534eeb57f1ca9222b72d53954a38a06a4c7ee88d5ddeb5fe853b550882ef"
+        }
+      ]
+    },
+    {
+      "theorem": "census_ransom_money",
+      "source_references": [
+        "Exod.30.12",
+        "Exod.30.15",
+        "Exod.30.16"
+      ],
+      "scope": "scoped named role, ritual, schedule or arithmetic model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "30.12",
+          "hebrew_sha256": "e90d7851e3fbf413d4d99e9d8a24fb64006ba8ebcfa5f5fa734fcf6d39e75af8",
+          "swete_native_reference": "30.12",
+          "swete_sha256": "9578d889697f9882ab2b2ef88e0f3516cdcfece25a74fb4dde4781d47b99aacc"
+        },
+        {
+          "reference": "30.15",
+          "hebrew_sha256": "4190ad0ca5a51af35cc928e2b8b935f1b2a1d844e2ad80b2321f2a3562e181e1",
+          "swete_native_reference": "30.15",
+          "swete_sha256": "410a28f181559b3514afd3b11fad31387de001c4dc7554c768be05b477fac79d"
+        },
+        {
+          "reference": "30.16",
+          "hebrew_sha256": "948783ce3f560733bb4d817dedb760754d7be5432e139811c905cc7723c15f76",
+          "swete_native_reference": "30.16",
+          "swete_sha256": "e71b2aae400965b96cc3cf934cea851107ec58a5bb1063e9008be7afb4fc1a80"
+        }
+      ]
+    },
+    {
+      "theorem": "census_not_horns_means",
+      "source_references": [
+        "Exod.30.10",
+        "Exod.30.12",
+        "Exod.30.15",
+        "Exod.30.16"
+      ],
+      "scope": "scoped named role, ritual, schedule or arithmetic model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "30.10",
+          "hebrew_sha256": "a65d71387623fb036bc9e3a4ba4aba8962e04dd439b9aaf47bccf3f29183649d",
+          "swete_native_reference": "30.10",
+          "swete_sha256": "1925534eeb57f1ca9222b72d53954a38a06a4c7ee88d5ddeb5fe853b550882ef"
+        },
+        {
+          "reference": "30.12",
+          "hebrew_sha256": "e90d7851e3fbf413d4d99e9d8a24fb64006ba8ebcfa5f5fa734fcf6d39e75af8",
+          "swete_native_reference": "30.12",
+          "swete_sha256": "9578d889697f9882ab2b2ef88e0f3516cdcfece25a74fb4dde4781d47b99aacc"
+        },
+        {
+          "reference": "30.15",
+          "hebrew_sha256": "4190ad0ca5a51af35cc928e2b8b935f1b2a1d844e2ad80b2321f2a3562e181e1",
+          "swete_native_reference": "30.15",
+          "swete_sha256": "410a28f181559b3514afd3b11fad31387de001c4dc7554c768be05b477fac79d"
+        },
+        {
+          "reference": "30.16",
+          "hebrew_sha256": "948783ce3f560733bb4d817dedb760754d7be5432e139811c905cc7723c15f76",
+          "swete_native_reference": "30.16",
+          "swete_sha256": "e71b2aae400965b96cc3cf934cea851107ec58a5bb1063e9008be7afb4fc1a80"
+        }
+      ]
+    },
+    {
+      "theorem": "census_age_twenty",
+      "source_references": [
+        "Exod.30.14"
+      ],
+      "scope": "scoped named role, ritual, schedule or arithmetic model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "30.14",
+          "hebrew_sha256": "66e164b599bcfce390ce3946fba46104ead1d6f6e51b992caff2b67b541f03a5",
+          "swete_native_reference": "30.14",
+          "swete_sha256": "e5d1eaeb6ccfeb790ade4dd9a1c365d8457171b7f67e954188301590cf6af11e"
+        }
+      ]
+    },
+    {
+      "theorem": "census_under_twenty",
+      "source_references": [
+        "Exod.30.14"
+      ],
+      "scope": "scoped named role, ritual, schedule or arithmetic model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "30.14",
+          "hebrew_sha256": "66e164b599bcfce390ce3946fba46104ead1d6f6e51b992caff2b67b541f03a5",
+          "swete_native_reference": "30.14",
+          "swete_sha256": "e5d1eaeb6ccfeb790ade4dd9a1c365d8457171b7f67e954188301590cf6af11e"
+        }
+      ]
+    },
+    {
+      "theorem": "census_not_enumerated",
+      "source_references": [
+        "Exod.30.14"
+      ],
+      "scope": "scoped named role, ritual, schedule or arithmetic model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "30.14",
+          "hebrew_sha256": "66e164b599bcfce390ce3946fba46104ead1d6f6e51b992caff2b67b541f03a5",
+          "swete_native_reference": "30.14",
+          "swete_sha256": "e5d1eaeb6ccfeb790ade4dd9a1c365d8457171b7f67e954188301590cf6af11e"
+        }
+      ]
+    },
+    {
+      "theorem": "rich_poor_equal",
+      "source_references": [
+        "Exod.30.15"
+      ],
+      "scope": "scoped named role, ritual, schedule or arithmetic model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "30.15",
+          "hebrew_sha256": "4190ad0ca5a51af35cc928e2b8b935f1b2a1d844e2ad80b2321f2a3562e181e1",
+          "swete_native_reference": "30.15",
+          "swete_sha256": "410a28f181559b3514afd3b11fad31387de001c4dc7554c768be05b477fac79d"
+        }
+      ]
+    },
+    {
+      "theorem": "half_shekel_ten_gerah",
+      "source_references": [
+        "Exod.30.13",
+        "Exod.30.15"
+      ],
+      "scope": "scoped named role, ritual, schedule or arithmetic model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "30.13",
+          "hebrew_sha256": "49c473063f2aa0e547394ce1e6bf9d46e21fba6339951fea7174b140e97ac3d0",
+          "swete_native_reference": "30.13",
+          "swete_sha256": "2f3776ed2e7ef28f61e03c641ca884f6f0e79f95bce486b3f651d15a9d87517c"
+        },
+        {
+          "reference": "30.15",
+          "hebrew_sha256": "4190ad0ca5a51af35cc928e2b8b935f1b2a1d844e2ad80b2321f2a3562e181e1",
+          "swete_native_reference": "30.15",
+          "swete_sha256": "410a28f181559b3514afd3b11fad31387de001c4dc7554c768be05b477fac79d"
+        }
+      ]
+    },
+    {
+      "theorem": "prescribed_incense_allowed",
+      "source_references": [
+        "Exod.30.7",
+        "Exod.30.8"
+      ],
+      "scope": "scoped named role, ritual, schedule or arithmetic model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "30.7",
+          "hebrew_sha256": "f429f7abf4f2487192c3e9a6cd29b1c6efd8f191cd1b021fe0eb569d0c7686ea",
+          "swete_native_reference": "30.7",
+          "swete_sha256": "2d2a5e379a73e4f91db34ebba2caf845bc2f2f30f803f1361c792a6ec458f6b6"
+        },
+        {
+          "reference": "30.8",
+          "hebrew_sha256": "6b84cde3f3d7f37c323496ab83e800e44ebc711381774fccea970c45a17aa8d7",
+          "swete_native_reference": "30.8",
+          "swete_sha256": "a4d3bea8724fe66c1343ed072e42e989fd131afc0c2e8bef72930d32b3f7e7b1"
+        }
+      ]
+    },
+    {
+      "theorem": "strange_incense_excluded",
+      "source_references": [
+        "Exod.30.9"
+      ],
+      "scope": "scoped named role, ritual, schedule or arithmetic model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "30.9",
+          "hebrew_sha256": "6bafebba5bd60ff9956a42b813bfca7072c87f7995d8c17a198babf3a1587937",
+          "swete_native_reference": "30.9",
+          "swete_sha256": "1aed68ebc5cc971ed7aae06d22e0c1543bc7b043a189297b18775eaee407792c"
+        }
+      ]
+    },
+    {
+      "theorem": "burnt_excluded",
+      "source_references": [
+        "Exod.30.9"
+      ],
+      "scope": "scoped named role, ritual, schedule or arithmetic model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "30.9",
+          "hebrew_sha256": "6bafebba5bd60ff9956a42b813bfca7072c87f7995d8c17a198babf3a1587937",
+          "swete_native_reference": "30.9",
+          "swete_sha256": "1aed68ebc5cc971ed7aae06d22e0c1543bc7b043a189297b18775eaee407792c"
+        }
+      ]
+    },
+    {
+      "theorem": "grain_excluded",
+      "source_references": [
+        "Exod.30.9"
+      ],
+      "scope": "scoped named role, ritual, schedule or arithmetic model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "30.9",
+          "hebrew_sha256": "6bafebba5bd60ff9956a42b813bfca7072c87f7995d8c17a198babf3a1587937",
+          "swete_native_reference": "30.9",
+          "swete_sha256": "1aed68ebc5cc971ed7aae06d22e0c1543bc7b043a189297b18775eaee407792c"
+        }
+      ]
+    },
+    {
+      "theorem": "libation_excluded",
+      "source_references": [
+        "Exod.30.9"
+      ],
+      "scope": "scoped named role, ritual, schedule or arithmetic model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "30.9",
+          "hebrew_sha256": "6bafebba5bd60ff9956a42b813bfca7072c87f7995d8c17a198babf3a1587937",
+          "swete_native_reference": "30.9",
+          "swete_sha256": "1aed68ebc5cc971ed7aae06d22e0c1543bc7b043a189297b18775eaee407792c"
+        }
+      ]
+    },
+    {
+      "theorem": "oil_replica_excluded",
+      "source_references": [
+        "Exod.30.32"
+      ],
+      "scope": "scoped named role, ritual, schedule or arithmetic model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "30.32",
+          "hebrew_sha256": "b9f34ec38ddafbe60cbe272f48b2cc55124dce0973daf2920bd4ccfa01c3d57c",
+          "swete_native_reference": "30.32",
+          "swete_sha256": "4317d087d2147f0ea20b2f37a53daef5ea121759016f6999b91fc894ead030c0"
+        }
+      ]
+    },
+    {
+      "theorem": "incense_replica_excluded",
+      "source_references": [
+        "Exod.30.37",
+        "Exod.30.38"
+      ],
+      "scope": "scoped named role, ritual, schedule or arithmetic model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "30.37",
+          "hebrew_sha256": "593a02ff883a272b79ddcc700696719a215ed4f77a62035fb456620074a8e46f",
+          "swete_native_reference": "30.37",
+          "swete_sha256": "1c48c3f7cff695d9f7e6e4cc42c9bc231565a30e16ce6de3f207e34a05b665dd"
+        },
+        {
+          "reference": "30.38",
+          "hebrew_sha256": "89e735cae735f8b7922a5528c83aa8151c6f51dfe03e4fc31c86d84f2efc22d5",
+          "swete_native_reference": "30.38",
+          "swete_sha256": "33a69f7054349d607672745eb1aaffdfcee5e3553401ccfc4251055b4a54ce08"
+        }
+      ]
+    },
+    {
+      "theorem": "oil_named_use_allowed",
+      "source_references": [
+        "Exod.30.26",
+        "Exod.30.30"
+      ],
+      "scope": "scoped named role, ritual, schedule or arithmetic model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "30.26",
+          "hebrew_sha256": "d6e10c0d784cd783a71221a87877eb85b2fd7326153641c249f15d34965a26cd",
+          "swete_native_reference": "30.26",
+          "swete_sha256": "63935a28903c2c4cecc4fe81f30307eb59acbb502f4b73947a8482e647e54921"
+        },
+        {
+          "reference": "30.30",
+          "hebrew_sha256": "102d550bc6cfe9231a36949080dd99f95d0b0381447fd232b21194ece48adafc",
+          "swete_native_reference": "30.30",
+          "swete_sha256": "b236089a181261cc15251dff42baef171af4df36860230a6a3ef2996eec31051"
+        }
+      ]
+    },
+    {
+      "theorem": "incense_named_use_allowed",
+      "source_references": [
+        "Exod.30.7",
+        "Exod.30.8",
+        "Exod.30.36"
+      ],
+      "scope": "scoped named role, ritual, schedule or arithmetic model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "30.7",
+          "hebrew_sha256": "f429f7abf4f2487192c3e9a6cd29b1c6efd8f191cd1b021fe0eb569d0c7686ea",
+          "swete_native_reference": "30.7",
+          "swete_sha256": "2d2a5e379a73e4f91db34ebba2caf845bc2f2f30f803f1361c792a6ec458f6b6"
+        },
+        {
+          "reference": "30.8",
+          "hebrew_sha256": "6b84cde3f3d7f37c323496ab83e800e44ebc711381774fccea970c45a17aa8d7",
+          "swete_native_reference": "30.8",
+          "swete_sha256": "a4d3bea8724fe66c1343ed072e42e989fd131afc0c2e8bef72930d32b3f7e7b1"
+        },
+        {
+          "reference": "30.36",
+          "hebrew_sha256": "0455fcf14be3942eef52d6928063ad7877bb85d3e753aa894a76c709a101ec41",
+          "swete_native_reference": "30.36",
+          "swete_sha256": "e44b7f05f5bd02bb2b37366380258300845c4e2ed71c7db21a084c1433e9535d"
+        }
+      ]
+    },
+    {
+      "theorem": "dwelling_predicates_distinct",
+      "source_references": [
+        "Exod.29.45",
+        "Exod.29.46"
+      ],
+      "scope": "scoped named role, ritual, schedule or arithmetic model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "29.45",
+          "hebrew_sha256": "96ce2fc85146607be986f7505be1ff31ed690a9602a622367adbdbd7b17acd6c",
+          "swete_native_reference": "29.45",
+          "swete_sha256": "da119e9f0bd373867c72f02aa1bdf5583627dc4badabfb50a3526af307009374"
+        },
+        {
+          "reference": "29.46",
+          "hebrew_sha256": "6a223706ab72686a9444b215ccfd407980788759bec62a588b7536e73813e991",
+          "swete_native_reference": "29.46",
+          "swete_sha256": "2dd0e7504be8b132500162a5b4f07f63d6b3cdffbbd6c4a4fa314f39f4a36a18"
+        }
+      ]
+    }
+  ],
+  "formal_source": {
+    "path": "formal/PriesthoodConsecrationAtonement.lean",
+    "sha256": "e131628660e7d10fc8b991430c7acd5dee2710908cec73c9f8e0ac8ff9e82e96"
+  },
+  "logs": {
+    "build065": "917de18b4a7c91eafdeac3331414a6b814adf7edb1d370b0af4fa72456df9cf7",
+    "audit065": "1849ba07d2b26815e03b9d8d63e7dec1f9e37f7982aa5661d2737a5ccb0f6baa",
+    "regression065": "79238c8d64a5fe88ed7519ff0d1b7667ff9a0b1597315e5d51a455b5588c4ed2",
+    "test065": "2f97ced5d2df43339b2490e59da9ba47f4467f4de092c45d18611ed4406d1853"
+  },
+  "jcs": {
+    "status": "PASS",
+    "tests": 409,
+    "new_tests": 24,
+    "exact_parent_projections": 5,
+    "ledger_sha256": "7f605eaaab685fdab29b394599a50ff8ceb91aedc9e4fa60e8e0ec64c6130e17",
+    "translation_sha256": "3f20840cf3ed251e3bbc3dcdbf09f3703ce400a8be33fb5db8ea959984b1ad22",
+    "registry_sha256": "d653afba0bb6a1613600e44cd577e4dc64ba5b1ef8250120e2d51c4d0999f0e7",
+    "metrics": {
+      "draft_verses": 127,
+      "reviewed": 127,
+      "bounded_open": 50,
+      "hebrew_rows": 127,
+      "greek_rows": 123,
+      "paired_rows": 123,
+      "absent_primary": 4,
+      "reordered_groups": 1,
+      "group_alignments": 4,
+      "supplemental_rows": 0,
+      "source_controls": 96,
+      "nt_reception_verses": 21,
+      "nt_reception_tokens": 391,
+      "formal_theorems": 58
+    },
+    "human_approved": 0
+  },
+  "isabelle": "out of scope; separate thread",
+  "model_notes": "Scoped roles, rituals, necessary service conditions, schedules and arithmetic. Ransom amount intentionally independent of wealth (unused-variable linter warning); no universal priesthood, atonement or access theorem."
+}
