@@ -1,0 +1,1084 @@
+{
+  "checkpoint": "064",
+  "base_checkpoint": "063",
+  "date": "2026-12-31",
+  "runtime": "L-Tunnell WSL",
+  "lean_version": "4.36.0",
+  "project_version": "0.82.0",
+  "proof_status": "PASS",
+  "scope": "Cumulative Lake build, compiled release audit, all existing Tests/*.lean",
+  "build_jobs": 742,
+  "audited_declarations": 47029,
+  "regression_files_passed": 110,
+  "new_theorem_declarations": 50,
+  "formal_mapping": [
+    {
+      "theorem": "willing_received",
+      "source_references": [
+        "Exod.25.2"
+      ],
+      "scope": "scoped role, placement or arithmetic model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "25.2",
+          "hebrew_sha256": "dd61ede4dacf246345afc6cceb5e1be520b540dd4496e850b02e17a35c968500",
+          "swete_native_reference": "25.2",
+          "swete_sha256": "9f75e612ea63ee42f9ae2818b67960e138e1c6f754d7dd37a1db1e183125c423"
+        }
+      ]
+    },
+    {
+      "theorem": "unwilling_not_authorized",
+      "source_references": [
+        "Exod.25.2"
+      ],
+      "scope": "scoped role, placement or arithmetic model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "25.2",
+          "hebrew_sha256": "dd61ede4dacf246345afc6cceb5e1be520b540dd4496e850b02e17a35c968500",
+          "swete_native_reference": "25.2",
+          "swete_sha256": "9f75e612ea63ee42f9ae2818b67960e138e1c6f754d7dd37a1db1e183125c423"
+        }
+      ]
+    },
+    {
+      "theorem": "dwelling_among_israel",
+      "source_references": [
+        "Exod.25.8"
+      ],
+      "scope": "scoped role, placement or arithmetic model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "25.8",
+          "hebrew_sha256": "515aeff5bc1a2269f8ed62f8f6ace962b96e84bc9a927e94fea0ee42a74efae6",
+          "swete_native_reference": "25.8",
+          "swete_sha256": "a226e3f7f847a52103a7c05536e441f49eb70ddc0e15e584b64a1e4feaf584ab"
+        }
+      ]
+    },
+    {
+      "theorem": "meeting_with_moses",
+      "source_references": [
+        "Exod.25.22"
+      ],
+      "scope": "scoped role, placement or arithmetic model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "25.22",
+          "hebrew_sha256": "7a033844173d4360128f4d041f95103cb059a16cd28877569e522e4e8024c2a8",
+          "swete_native_reference": "25.22",
+          "swete_sha256": "eafddcbeb8a69e8ef75bd7a874384cd74910bd5bb6ac150a1bca6b8bd0a03a8b"
+        }
+      ]
+    },
+    {
+      "theorem": "meeting_speaking_same_roles",
+      "source_references": [
+        "Exod.25.22"
+      ],
+      "scope": "scoped role, placement or arithmetic model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "25.22",
+          "hebrew_sha256": "7a033844173d4360128f4d041f95103cb059a16cd28877569e522e4e8024c2a8",
+          "swete_native_reference": "25.22",
+          "swete_sha256": "eafddcbeb8a69e8ef75bd7a874384cd74910bd5bb6ac150a1bca6b8bd0a03a8b"
+        }
+      ]
+    },
+    {
+      "theorem": "meeting_not_collective_dwelling",
+      "source_references": [
+        "Exod.25.8",
+        "Exod.25.22"
+      ],
+      "scope": "scoped role, placement or arithmetic model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "25.8",
+          "hebrew_sha256": "515aeff5bc1a2269f8ed62f8f6ace962b96e84bc9a927e94fea0ee42a74efae6",
+          "swete_native_reference": "25.8",
+          "swete_sha256": "a226e3f7f847a52103a7c05536e441f49eb70ddc0e15e584b64a1e4feaf584ab"
+        },
+        {
+          "reference": "25.22",
+          "hebrew_sha256": "7a033844173d4360128f4d041f95103cb059a16cd28877569e522e4e8024c2a8",
+          "swete_native_reference": "25.22",
+          "swete_sha256": "eafddcbeb8a69e8ef75bd7a874384cd74910bd5bb6ac150a1bca6b8bd0a03a8b"
+        }
+      ]
+    },
+    {
+      "theorem": "commissioned_words_to_israel",
+      "source_references": [
+        "Exod.25.22"
+      ],
+      "scope": "scoped role, placement or arithmetic model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "25.22",
+          "hebrew_sha256": "7a033844173d4360128f4d041f95103cb059a16cd28877569e522e4e8024c2a8",
+          "swete_native_reference": "25.22",
+          "swete_sha256": "eafddcbeb8a69e8ef75bd7a874384cd74910bd5bb6ac150a1bca6b8bd0a03a8b"
+        }
+      ]
+    },
+    {
+      "theorem": "presence_wording_distinct",
+      "source_references": [
+        "Exod.25.8"
+      ],
+      "scope": "scoped role, placement or arithmetic model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "25.8",
+          "hebrew_sha256": "515aeff5bc1a2269f8ed62f8f6ace962b96e84bc9a927e94fea0ee42a74efae6",
+          "swete_native_reference": "25.8",
+          "swete_sha256": "a226e3f7f847a52103a7c05536e441f49eb70ddc0e15e584b64a1e4feaf584ab"
+        }
+      ]
+    },
+    {
+      "theorem": "dwelling_pattern_required",
+      "source_references": [
+        "Exod.25.9",
+        "Exod.26.30"
+      ],
+      "scope": "scoped role, placement or arithmetic model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "25.9",
+          "hebrew_sha256": "d76ed9161c089e21046be9f4d252fbc071090e33069cb9bbf9bb15dccc5d1d6a",
+          "swete_native_reference": "25.9",
+          "swete_sha256": "3d7c9db78443dce94f4c8667679d72821a6252c731cea07dd835d722f4fb1242"
+        },
+        {
+          "reference": "26.30",
+          "hebrew_sha256": "8f782ee0425a033b8ac7eafea9bbcf3f77c7e6443edee10c23cea5ec550c800f",
+          "swete_native_reference": "26.30",
+          "swete_sha256": "fb428449ec705842f2a2e5b104fccb32c4bd6ececc4bd06290a55b022440bae7"
+        }
+      ]
+    },
+    {
+      "theorem": "furnishing_pattern_required",
+      "source_references": [
+        "Exod.25.9",
+        "Exod.25.40"
+      ],
+      "scope": "scoped role, placement or arithmetic model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "25.9",
+          "hebrew_sha256": "d76ed9161c089e21046be9f4d252fbc071090e33069cb9bbf9bb15dccc5d1d6a",
+          "swete_native_reference": "25.9",
+          "swete_sha256": "3d7c9db78443dce94f4c8667679d72821a6252c731cea07dd835d722f4fb1242"
+        },
+        {
+          "reference": "25.40",
+          "hebrew_sha256": "27e536f2c57fa7baf68908aecfef4863e7f9e46f115802a00c50f94c62b55450",
+          "swete_native_reference": "25.40",
+          "swete_sha256": "3a70173942812993d8bf808676717099f1576d9a27ec4cee23d05c46222753dc"
+        }
+      ]
+    },
+    {
+      "theorem": "altar_pattern_required",
+      "source_references": [
+        "Exod.27.8"
+      ],
+      "scope": "scoped role, placement or arithmetic model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "27.8",
+          "hebrew_sha256": "43b0645170fd742017282e2c19d3839eada34ee87054b1997c4f5bb077e9e867",
+          "swete_native_reference": "27.8",
+          "swete_sha256": "730ea5e322a2bc524009e6f85708e5a54ed95f6414a023859b31e16215ec8fd7"
+        }
+      ]
+    },
+    {
+      "theorem": "ark_cover_matches",
+      "source_references": [
+        "Exod.25.10",
+        "Exod.25.17"
+      ],
+      "scope": "scoped role, placement or arithmetic model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "25.10",
+          "hebrew_sha256": "5320a48fe6d3c638a8ac7844320a64eb4ae47c83c6ee129ac4bcf999f36bb8f0",
+          "swete_native_reference": "25.10",
+          "swete_sha256": "8fbcafca04e22ef8a7ac50301b286621437cb051815b5e5bef666f74cbb5bbfe"
+        },
+        {
+          "reference": "25.17",
+          "hebrew_sha256": "ca9ef637533b0bedcf00e96dbb5548f7b1666f85f7ea45f098ce0badd8ab5d44",
+          "swete_native_reference": "25.17",
+          "swete_sha256": "eb1411f4f7784ee2b6c062e5c12ba85373cbbf22a6fd2606092a740ddb162db1"
+        }
+      ]
+    },
+    {
+      "theorem": "ark_height_equals_width",
+      "source_references": [
+        "Exod.25.10"
+      ],
+      "scope": "scoped role, placement or arithmetic model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "25.10",
+          "hebrew_sha256": "5320a48fe6d3c638a8ac7844320a64eb4ae47c83c6ee129ac4bcf999f36bb8f0",
+          "swete_native_reference": "25.10",
+          "swete_sha256": "8fbcafca04e22ef8a7ac50301b286621437cb051815b5e5bef666f74cbb5bbfe"
+        }
+      ]
+    },
+    {
+      "theorem": "table_dims_differ_from_ark",
+      "source_references": [
+        "Exod.25.10",
+        "Exod.25.23"
+      ],
+      "scope": "scoped role, placement or arithmetic model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "25.10",
+          "hebrew_sha256": "5320a48fe6d3c638a8ac7844320a64eb4ae47c83c6ee129ac4bcf999f36bb8f0",
+          "swete_native_reference": "25.10",
+          "swete_sha256": "8fbcafca04e22ef8a7ac50301b286621437cb051815b5e5bef666f74cbb5bbfe"
+        },
+        {
+          "reference": "25.23",
+          "hebrew_sha256": "15a4685ea13b6516450c2e7f7f7226bd31968c903237a31d3a81035a136c072e",
+          "swete_native_reference": "25.23",
+          "swete_sha256": "fbe3df99878c12f57d0ca37e361b008172df19c83b5f477647cf99c476f1b837"
+        }
+      ]
+    },
+    {
+      "theorem": "altar_square",
+      "source_references": [
+        "Exod.27.1"
+      ],
+      "scope": "scoped role, placement or arithmetic model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "27.1",
+          "hebrew_sha256": "507f24927ea81ea1516047e08de803213eeac5ec72ce7fecca929b5bd5104de7",
+          "swete_native_reference": "27.1",
+          "swete_sha256": "b908b60c020b34a3b0c9fb0eed31ea09660783379823e02e6781831824982d97"
+        }
+      ]
+    },
+    {
+      "theorem": "altar_height_distinct",
+      "source_references": [
+        "Exod.27.1"
+      ],
+      "scope": "scoped role, placement or arithmetic model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "27.1",
+          "hebrew_sha256": "507f24927ea81ea1516047e08de803213eeac5ec72ce7fecca929b5bd5104de7",
+          "swete_native_reference": "27.1",
+          "swete_sha256": "b908b60c020b34a3b0c9fb0eed31ea09660783379823e02e6781831824982d97"
+        }
+      ]
+    },
+    {
+      "theorem": "ark_ring_distribution",
+      "source_references": [
+        "Exod.25.12"
+      ],
+      "scope": "scoped role, placement or arithmetic model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "25.12",
+          "hebrew_sha256": "f7a93f3ce47a10b06858035c6f2b264bb3675ce39a676582c70a070e0d58f533",
+          "swete_native_reference": "25.12",
+          "swete_sha256": "19faa87480355e455ae79a52e31ff9aeb6edfbfba99b45d7cd9e680477d345d5"
+        }
+      ]
+    },
+    {
+      "theorem": "lamp_branch_distribution",
+      "source_references": [
+        "Exod.25.32"
+      ],
+      "scope": "scoped role, placement or arithmetic model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "25.32",
+          "hebrew_sha256": "cb25e57c0ea4d064146d966d08d9640dceb18392b766db51888d3342a7d9266b",
+          "swete_native_reference": "25.32",
+          "swete_sha256": "a0e6205baa4f862a8d6458428f7aedb0dfe0f741b83c5bb3d5be9c98425427f2"
+        }
+      ]
+    },
+    {
+      "theorem": "lamp_count_exceeds_branch_count",
+      "source_references": [
+        "Exod.25.32",
+        "Exod.25.37"
+      ],
+      "scope": "scoped role, placement or arithmetic model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "25.32",
+          "hebrew_sha256": "cb25e57c0ea4d064146d966d08d9640dceb18392b766db51888d3342a7d9266b",
+          "swete_native_reference": "25.32",
+          "swete_sha256": "a0e6205baa4f862a8d6458428f7aedb0dfe0f741b83c5bb3d5be9c98425427f2"
+        },
+        {
+          "reference": "25.37",
+          "hebrew_sha256": "846718203a57d1e55848723fbfea83985389af56dbb82198fdec9392e1ebb93e",
+          "swete_native_reference": "25.37",
+          "swete_sha256": "c0f075946d7d14edebefff4c39b5645fde01d625b09e8fa1f0beecb80117abb9"
+        }
+      ]
+    },
+    {
+      "theorem": "almond_cups_model_total",
+      "source_references": [
+        "Exod.25.33",
+        "Exod.25.34"
+      ],
+      "scope": "scoped role, placement or arithmetic model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "25.33",
+          "hebrew_sha256": "f1b58ca6f7ca702aa074de3f7fcd15b0c7cb40b9fa44b4080416cf8d94336476",
+          "swete_native_reference": "25.33",
+          "swete_sha256": "ab186ba796ff8d5dcb35e6fe399b8bbf0de6dce216594b0da981be4f335ace21"
+        },
+        {
+          "reference": "25.34",
+          "hebrew_sha256": "5201bab2fbf4eff4d2147ee531127cd42a95c0199e7f05791ac2cd025d913d31",
+          "swete_native_reference": "25.34a",
+          "swete_sha256": "4efd44d1c2508b9609df37ce380584535656a4ef4660049f92eae37368cd2487"
+        }
+      ]
+    },
+    {
+      "theorem": "fabric_count",
+      "source_references": [
+        "Exod.26.1",
+        "Exod.26.3"
+      ],
+      "scope": "scoped role, placement or arithmetic model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "26.1",
+          "hebrew_sha256": "4ee3a12ee8a0daf94e8529b9394d2ee8972a3ce5b98cf8ce77a3c58c2604be23",
+          "swete_native_reference": "26.1",
+          "swete_sha256": "77b3b24f8ecbdeef89be84119754117ccc5cc274694e7dffce1e77650f7c877c"
+        },
+        {
+          "reference": "26.3",
+          "hebrew_sha256": "0edefdfc2829dad7d7837103d8679697b10c92b25fd343ce04faf0b0a0fc391b",
+          "swete_native_reference": "26.3",
+          "swete_sha256": "39e04b1beca32c030acbcb1a466cebf6a7f8d0520bcdb425e885de1be4bb6cba"
+        }
+      ]
+    },
+    {
+      "theorem": "hair_count",
+      "source_references": [
+        "Exod.26.7",
+        "Exod.26.9"
+      ],
+      "scope": "scoped role, placement or arithmetic model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "26.7",
+          "hebrew_sha256": "bf57b5f055fcbd3c887828077b7c2c50d9210e46a89db9935677beafd566c3b9",
+          "swete_native_reference": "26.7",
+          "swete_sha256": "5684e78a75f726d5168c75fe95f932a326880a68540757ac75127bf49e40b035"
+        },
+        {
+          "reference": "26.9",
+          "hebrew_sha256": "0d63e54e57392c4deccf7b98fb058596c17c73435fd24bf0976d75856986ea43",
+          "swete_native_reference": "26.9",
+          "swete_sha256": "cb4297285c44deaef60ce607e4d4afe0b53bd4152346c8ef9daa6ea30359fdb3"
+        }
+      ]
+    },
+    {
+      "theorem": "hair_length_overhang",
+      "source_references": [
+        "Exod.26.2",
+        "Exod.26.8",
+        "Exod.26.13"
+      ],
+      "scope": "scoped role, placement or arithmetic model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "26.2",
+          "hebrew_sha256": "7f25ad6824e1678ca9e3f30082179ff6513aaa345f5cfb66849ce87d44158f95",
+          "swete_native_reference": "26.2",
+          "swete_sha256": "3d69a683f17302e94e92d3ffaac9ff586d630697003f321db7193f2e38b01a45"
+        },
+        {
+          "reference": "26.8",
+          "hebrew_sha256": "2d650e64a5c1e5ac86a3201fd7e377e7c280304743ffc791be391f8932a1e744",
+          "swete_native_reference": "26.8",
+          "swete_sha256": "6588d369109b41f8966ce850efe38fd3d3041739c456cc8620bfc5a2aedafca9"
+        },
+        {
+          "reference": "26.13",
+          "hebrew_sha256": "545baf13ebb74b74479129c5c536d55fd2245f3118d9477d81409652c50dde42",
+          "swete_native_reference": "26.13",
+          "swete_sha256": "a614fed2ce8de6e11d60df84c6577a5e7a59706ba1b8bcdd8294c9835c8ce0fd"
+        }
+      ]
+    },
+    {
+      "theorem": "loops_matched",
+      "source_references": [
+        "Exod.26.5",
+        "Exod.26.6",
+        "Exod.26.10",
+        "Exod.26.11"
+      ],
+      "scope": "scoped role, placement or arithmetic model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "26.5",
+          "hebrew_sha256": "025ad9de510a9d9f668d99b25c3b261221fde7801c63a4906beac0eaf01ad54b",
+          "swete_native_reference": "26.5",
+          "swete_sha256": "8905899e941e7a9cdbc786f1ce1c917ba25d7017789b2bc865a4a3d276267828"
+        },
+        {
+          "reference": "26.6",
+          "hebrew_sha256": "84fd23fa6e319b180f8c5f34bd23477e295950e1128d87ba0055b3dc8629d639",
+          "swete_native_reference": "26.6",
+          "swete_sha256": "015101637f5fcb098e957f07520dc03d4df61fd1517f0947dc46a4ecaf8caee0"
+        },
+        {
+          "reference": "26.10",
+          "hebrew_sha256": "88558ecfec82fcff345099ad4ab89e1544446a2233a72bfd945032787729e5f3",
+          "swete_native_reference": "26.10",
+          "swete_sha256": "3f862166226163729bcad2a8c9f9a0aea0cbd5ba2b74e6cc8fdba402b2b4b994"
+        },
+        {
+          "reference": "26.11",
+          "hebrew_sha256": "7976e81ac9acd2ec3f8a67784e5a4720c1061c08a312c4b9c607243043fc45cf",
+          "swete_native_reference": "26.11",
+          "swete_sha256": "7ba7fcad08e601bb0936a1251f751577dac8a5a374ba0f7d196111c2fa2c36f2"
+        }
+      ]
+    },
+    {
+      "theorem": "clasp_metals_distinct",
+      "source_references": [
+        "Exod.26.6",
+        "Exod.26.11"
+      ],
+      "scope": "scoped role, placement or arithmetic model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "26.6",
+          "hebrew_sha256": "84fd23fa6e319b180f8c5f34bd23477e295950e1128d87ba0055b3dc8629d639",
+          "swete_native_reference": "26.6",
+          "swete_sha256": "015101637f5fcb098e957f07520dc03d4df61fd1517f0947dc46a4ecaf8caee0"
+        },
+        {
+          "reference": "26.11",
+          "hebrew_sha256": "7976e81ac9acd2ec3f8a67784e5a4720c1061c08a312c4b9c607243043fc45cf",
+          "swete_native_reference": "26.11",
+          "swete_sha256": "7ba7fcad08e601bb0936a1251f751577dac8a5a374ba0f7d196111c2fa2c36f2"
+        }
+      ]
+    },
+    {
+      "theorem": "rear_board_count",
+      "source_references": [
+        "Exod.26.22",
+        "Exod.26.23",
+        "Exod.26.25"
+      ],
+      "scope": "scoped role, placement or arithmetic model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "26.22",
+          "hebrew_sha256": "ae6153b5e2140fc3ffa685ad364b35ad9558ef79a19ac379ee576588ea6cf8ba",
+          "swete_native_reference": "26.22",
+          "swete_sha256": "a5322a9a7948600de2ae934c4c0f14888238f1b76980ccab6b292b77038799b9"
+        },
+        {
+          "reference": "26.23",
+          "hebrew_sha256": "35c32493c0dd8181863b2af93559966340afa2cbe69ed40e3fd568537ab87f65",
+          "swete_native_reference": "26.23",
+          "swete_sha256": "5c3b95075ad6d5b6cdb607ee15d156551d089fee08a8e134c3492361d59a9a19"
+        },
+        {
+          "reference": "26.25",
+          "hebrew_sha256": "66e0cbb8a7e2cd678aca33762bc7aa43ad21396047acb6ea364a707fb8ce8bb7",
+          "swete_native_reference": "26.25",
+          "swete_sha256": "6c9338c683858559141a7f6a2ec66d03c329845c16c4906e8282d3ef8d6ec5d2"
+        }
+      ]
+    },
+    {
+      "theorem": "side_socket_count",
+      "source_references": [
+        "Exod.26.18",
+        "Exod.26.19",
+        "Exod.26.20",
+        "Exod.26.21"
+      ],
+      "scope": "scoped role, placement or arithmetic model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "26.18",
+          "hebrew_sha256": "8936aae2333bafc77390098a9b97441e29528c3e8994035df095090feed4aff1",
+          "swete_native_reference": "26.18",
+          "swete_sha256": "25ae1a2b8f67a0c564d901f02bc7327d88e1ec342b2d2b86f900a68d373f05d2"
+        },
+        {
+          "reference": "26.19",
+          "hebrew_sha256": "c43bb6222b9a6a88fc3bd5b7a8f031b0932b626afcfbce08d5a765824b180651",
+          "swete_native_reference": "26.19",
+          "swete_sha256": "c0e68ae5b3ef92bd21e914d09deab04fb7fe126dc251b01d2c8d3ffb6ae61a11"
+        },
+        {
+          "reference": "26.20",
+          "hebrew_sha256": "13023e0d1f51cc774731c71e2e7eaca3d18d535180e4e8c79b2ad64b43dd09af",
+          "swete_native_reference": "26.20",
+          "swete_sha256": "c5ff1f8a68bd474d750f58c6ad7750d7919db08832b0f87c1ebb6ef4aef60d77"
+        },
+        {
+          "reference": "26.21",
+          "hebrew_sha256": "f67daa34a3ad334ddc8520fa9512496ceae8b47d1518e24568da440dba5e9e47",
+          "swete_native_reference": "26.21",
+          "swete_sha256": "45021cde81ea68ff3470d66f10ee94d69c621f53c2bd0d4ce0c56ae17e5c6b42"
+        }
+      ]
+    },
+    {
+      "theorem": "rear_socket_count",
+      "source_references": [
+        "Exod.26.25"
+      ],
+      "scope": "scoped role, placement or arithmetic model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "26.25",
+          "hebrew_sha256": "66e0cbb8a7e2cd678aca33762bc7aa43ad21396047acb6ea364a707fb8ce8bb7",
+          "swete_native_reference": "26.25",
+          "swete_sha256": "6c9338c683858559141a7f6a2ec66d03c329845c16c4906e8282d3ef8d6ec5d2"
+        }
+      ]
+    },
+    {
+      "theorem": "named_frame_boards",
+      "source_references": [
+        "Exod.26.18",
+        "Exod.26.20",
+        "Exod.26.25"
+      ],
+      "scope": "scoped role, placement or arithmetic model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "26.18",
+          "hebrew_sha256": "8936aae2333bafc77390098a9b97441e29528c3e8994035df095090feed4aff1",
+          "swete_native_reference": "26.18",
+          "swete_sha256": "25ae1a2b8f67a0c564d901f02bc7327d88e1ec342b2d2b86f900a68d373f05d2"
+        },
+        {
+          "reference": "26.20",
+          "hebrew_sha256": "13023e0d1f51cc774731c71e2e7eaca3d18d535180e4e8c79b2ad64b43dd09af",
+          "swete_native_reference": "26.20",
+          "swete_sha256": "c5ff1f8a68bd474d750f58c6ad7750d7919db08832b0f87c1ebb6ef4aef60d77"
+        },
+        {
+          "reference": "26.25",
+          "hebrew_sha256": "66e0cbb8a7e2cd678aca33762bc7aa43ad21396047acb6ea364a707fb8ce8bb7",
+          "swete_native_reference": "26.25",
+          "swete_sha256": "6c9338c683858559141a7f6a2ec66d03c329845c16c4906e8282d3ef8d6ec5d2"
+        }
+      ]
+    },
+    {
+      "theorem": "named_frame_sockets",
+      "source_references": [
+        "Exod.26.19",
+        "Exod.26.21",
+        "Exod.26.25"
+      ],
+      "scope": "scoped role, placement or arithmetic model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "26.19",
+          "hebrew_sha256": "c43bb6222b9a6a88fc3bd5b7a8f031b0932b626afcfbce08d5a765824b180651",
+          "swete_native_reference": "26.19",
+          "swete_sha256": "c0e68ae5b3ef92bd21e914d09deab04fb7fe126dc251b01d2c8d3ffb6ae61a11"
+        },
+        {
+          "reference": "26.21",
+          "hebrew_sha256": "f67daa34a3ad334ddc8520fa9512496ceae8b47d1518e24568da440dba5e9e47",
+          "swete_native_reference": "26.21",
+          "swete_sha256": "45021cde81ea68ff3470d66f10ee94d69c621f53c2bd0d4ce0c56ae17e5c6b42"
+        },
+        {
+          "reference": "26.25",
+          "hebrew_sha256": "66e0cbb8a7e2cd678aca33762bc7aa43ad21396047acb6ea364a707fb8ce8bb7",
+          "swete_native_reference": "26.25",
+          "swete_sha256": "6c9338c683858559141a7f6a2ec66d03c329845c16c4906e8282d3ef8d6ec5d2"
+        }
+      ]
+    },
+    {
+      "theorem": "bar_count",
+      "source_references": [
+        "Exod.26.26",
+        "Exod.26.27"
+      ],
+      "scope": "scoped role, placement or arithmetic model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "26.26",
+          "hebrew_sha256": "9d4c0ae752cb8c378e065d315ea3b0a5206e43c39b108231b89154c4bef79526",
+          "swete_native_reference": "26.26",
+          "swete_sha256": "cfee8b2722afdcd79c855bb49dc00db2a2cfd3ab6fa42a3cf7dfe69a70493b63"
+        },
+        {
+          "reference": "26.27",
+          "hebrew_sha256": "fa786e2d688e0284b7048ebe9b4dc845a4c51b04c7ed2311a17a4952e68c4656",
+          "swete_native_reference": "26.27",
+          "swete_sha256": "972dd0fa1cf9de9158fe8c8eaa2e8da0d0cd21daee040c70613919a976779629"
+        }
+      ]
+    },
+    {
+      "theorem": "frame_first_direction_differs",
+      "source_references": [
+        "Exod.26.18"
+      ],
+      "scope": "scoped role, placement or arithmetic model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "26.18",
+          "hebrew_sha256": "8936aae2333bafc77390098a9b97441e29528c3e8994035df095090feed4aff1",
+          "swete_native_reference": "26.18",
+          "swete_sha256": "25ae1a2b8f67a0c564d901f02bc7327d88e1ec342b2d2b86f900a68d373f05d2"
+        }
+      ]
+    },
+    {
+      "theorem": "frame_second_direction_differs",
+      "source_references": [
+        "Exod.26.20"
+      ],
+      "scope": "scoped role, placement or arithmetic model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "26.20",
+          "hebrew_sha256": "13023e0d1f51cc774731c71e2e7eaca3d18d535180e4e8c79b2ad64b43dd09af",
+          "swete_native_reference": "26.20",
+          "swete_sha256": "c5ff1f8a68bd474d750f58c6ad7750d7919db08832b0f87c1ebb6ef4aef60d77"
+        }
+      ]
+    },
+    {
+      "theorem": "first_hebrew_second_swete",
+      "source_references": [
+        "Exod.26.18",
+        "Exod.26.20"
+      ],
+      "scope": "scoped role, placement or arithmetic model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "26.18",
+          "hebrew_sha256": "8936aae2333bafc77390098a9b97441e29528c3e8994035df095090feed4aff1",
+          "swete_native_reference": "26.18",
+          "swete_sha256": "25ae1a2b8f67a0c564d901f02bc7327d88e1ec342b2d2b86f900a68d373f05d2"
+        },
+        {
+          "reference": "26.20",
+          "hebrew_sha256": "13023e0d1f51cc774731c71e2e7eaca3d18d535180e4e8c79b2ad64b43dd09af",
+          "swete_native_reference": "26.20",
+          "swete_sha256": "c5ff1f8a68bd474d750f58c6ad7750d7919db08832b0f87c1ebb6ef4aef60d77"
+        }
+      ]
+    },
+    {
+      "theorem": "ark_inside",
+      "source_references": [
+        "Exod.26.33"
+      ],
+      "scope": "scoped role, placement or arithmetic model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "26.33",
+          "hebrew_sha256": "4ceb61e12efd0afcc9e258ec5fecc17e4c76b9384de037525be3cf5663603e85",
+          "swete_native_reference": "26.33",
+          "swete_sha256": "449fd276dc9b0a4dd20b0b596448ef6afe561ef9d6379cfc9e318d7ce52803bb"
+        }
+      ]
+    },
+    {
+      "theorem": "cover_with_ark",
+      "source_references": [
+        "Exod.26.34"
+      ],
+      "scope": "scoped role, placement or arithmetic model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "26.34",
+          "hebrew_sha256": "cd6469a6c4dcbeb107456306b2b128cdb36eb3c3e07572fd5dc78d56c2ec6214",
+          "swete_native_reference": "26.34",
+          "swete_sha256": "f1a98184d06ceae18d50131f580fbabf085b3275696ba7757dc451687ad147fb"
+        }
+      ]
+    },
+    {
+      "theorem": "table_outside",
+      "source_references": [
+        "Exod.26.35"
+      ],
+      "scope": "scoped role, placement or arithmetic model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "26.35",
+          "hebrew_sha256": "6b725d0da9582ca552c60501988e2037254afb1e7711dbd2e58e8b112ffa99b9",
+          "swete_native_reference": "26.35",
+          "swete_sha256": "aa1c7aa1f29422f40b39bf1d9d5e34f4578291ccf82bfb937aaa584157f17695"
+        }
+      ]
+    },
+    {
+      "theorem": "lamp_outside",
+      "source_references": [
+        "Exod.26.35"
+      ],
+      "scope": "scoped role, placement or arithmetic model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "26.35",
+          "hebrew_sha256": "6b725d0da9582ca552c60501988e2037254afb1e7711dbd2e58e8b112ffa99b9",
+          "swete_native_reference": "26.35",
+          "swete_sha256": "aa1c7aa1f29422f40b39bf1d9d5e34f4578291ccf82bfb937aaa584157f17695"
+        }
+      ]
+    },
+    {
+      "theorem": "ark_table_separated",
+      "source_references": [
+        "Exod.26.33",
+        "Exod.26.35"
+      ],
+      "scope": "scoped role, placement or arithmetic model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "26.33",
+          "hebrew_sha256": "4ceb61e12efd0afcc9e258ec5fecc17e4c76b9384de037525be3cf5663603e85",
+          "swete_native_reference": "26.33",
+          "swete_sha256": "449fd276dc9b0a4dd20b0b596448ef6afe561ef9d6379cfc9e318d7ce52803bb"
+        },
+        {
+          "reference": "26.35",
+          "hebrew_sha256": "6b725d0da9582ca552c60501988e2037254afb1e7711dbd2e58e8b112ffa99b9",
+          "swete_native_reference": "26.35",
+          "swete_sha256": "aa1c7aa1f29422f40b39bf1d9d5e34f4578291ccf82bfb937aaa584157f17695"
+        }
+      ]
+    },
+    {
+      "theorem": "lamp_table_same_zone",
+      "source_references": [
+        "Exod.26.35"
+      ],
+      "scope": "scoped role, placement or arithmetic model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "26.35",
+          "hebrew_sha256": "6b725d0da9582ca552c60501988e2037254afb1e7711dbd2e58e8b112ffa99b9",
+          "swete_native_reference": "26.35",
+          "swete_sha256": "aa1c7aa1f29422f40b39bf1d9d5e34f4578291ccf82bfb937aaa584157f17695"
+        }
+      ]
+    },
+    {
+      "theorem": "table_lamp_opposite",
+      "source_references": [
+        "Exod.26.35"
+      ],
+      "scope": "scoped role, placement or arithmetic model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "26.35",
+          "hebrew_sha256": "6b725d0da9582ca552c60501988e2037254afb1e7711dbd2e58e8b112ffa99b9",
+          "swete_native_reference": "26.35",
+          "swete_sha256": "aa1c7aa1f29422f40b39bf1d9d5e34f4578291ccf82bfb937aaa584157f17695"
+        }
+      ]
+    },
+    {
+      "theorem": "inner_outer_screen_posts",
+      "source_references": [
+        "Exod.26.32",
+        "Exod.26.37"
+      ],
+      "scope": "scoped role, placement or arithmetic model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "26.32",
+          "hebrew_sha256": "28362a147d15e58ce8430d1eae99f25982e4aceebd48ff0820f02d7234f22235",
+          "swete_native_reference": "26.32",
+          "swete_sha256": "63064da699db2f990b66c709478ef2f9530145294078e508e358ac34f20f627b"
+        },
+        {
+          "reference": "26.37",
+          "hebrew_sha256": "2ff0aedfbaeaedb3f8ec8a68df26bf2b92bba9b743f7dffe7ddab61afb83622e",
+          "swete_native_reference": "26.37",
+          "swete_sha256": "941873011b34f55aa1eba26069879bce2b469b0aa03a448b91cf246f63a0d472"
+        }
+      ]
+    },
+    {
+      "theorem": "screen_socket_metals",
+      "source_references": [
+        "Exod.26.32",
+        "Exod.26.37"
+      ],
+      "scope": "scoped role, placement or arithmetic model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "26.32",
+          "hebrew_sha256": "28362a147d15e58ce8430d1eae99f25982e4aceebd48ff0820f02d7234f22235",
+          "swete_native_reference": "26.32",
+          "swete_sha256": "63064da699db2f990b66c709478ef2f9530145294078e508e358ac34f20f627b"
+        },
+        {
+          "reference": "26.37",
+          "hebrew_sha256": "2ff0aedfbaeaedb3f8ec8a68df26bf2b92bba9b743f7dffe7ddab61afb83622e",
+          "swete_native_reference": "26.37",
+          "swete_sha256": "941873011b34f55aa1eba26069879bce2b469b0aa03a448b91cf246f63a0d472"
+        }
+      ]
+    },
+    {
+      "theorem": "court_gate_width_partition",
+      "source_references": [
+        "Exod.27.13",
+        "Exod.27.14",
+        "Exod.27.15",
+        "Exod.27.16"
+      ],
+      "scope": "scoped role, placement or arithmetic model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "27.13",
+          "hebrew_sha256": "c88180a4f166b0dd44bea36451db49a600617eb0dabb8e0eba16acea74445e25",
+          "swete_native_reference": "27.13",
+          "swete_sha256": "e282e596562eefeeb3c06b605a28c4fb902a85eb0eebe971dd7a106d765b5e66"
+        },
+        {
+          "reference": "27.14",
+          "hebrew_sha256": "6eb4cc963e7505892f1fd8d9ff2a7493e990f6afb03d12f6e272c9b3d6679ccf",
+          "swete_native_reference": "27.14",
+          "swete_sha256": "bdad01a5c57cfeda166f35a17c80d0c6fa946a2f0de1c67706559fd84169da13"
+        },
+        {
+          "reference": "27.15",
+          "hebrew_sha256": "1d8b0d109eadddcaac7f019bd6e9b22c0e1efbb09265147fee4f24567aae40b8",
+          "swete_native_reference": "27.15",
+          "swete_sha256": "f78781395119b1e1fc2155d56d1f5f2ab3ecc358f090defa42fe24ee58d5f6e2"
+        },
+        {
+          "reference": "27.16",
+          "hebrew_sha256": "59e1d8171bb3fb1e3719638a665efabb20539edecbdf9faa81bf0a78983dc1b4",
+          "swete_native_reference": "27.16",
+          "swete_sha256": "d005e7a8747f05445acb474e3ec74cf0b009b16945fe980e8821771bd9985383"
+        }
+      ]
+    },
+    {
+      "theorem": "court_gate_pillar_partition",
+      "source_references": [
+        "Exod.27.14",
+        "Exod.27.15",
+        "Exod.27.16"
+      ],
+      "scope": "scoped role, placement or arithmetic model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "27.14",
+          "hebrew_sha256": "6eb4cc963e7505892f1fd8d9ff2a7493e990f6afb03d12f6e272c9b3d6679ccf",
+          "swete_native_reference": "27.14",
+          "swete_sha256": "bdad01a5c57cfeda166f35a17c80d0c6fa946a2f0de1c67706559fd84169da13"
+        },
+        {
+          "reference": "27.15",
+          "hebrew_sha256": "1d8b0d109eadddcaac7f019bd6e9b22c0e1efbb09265147fee4f24567aae40b8",
+          "swete_native_reference": "27.15",
+          "swete_sha256": "f78781395119b1e1fc2155d56d1f5f2ab3ecc358f090defa42fe24ee58d5f6e2"
+        },
+        {
+          "reference": "27.16",
+          "hebrew_sha256": "59e1d8171bb3fb1e3719638a665efabb20539edecbdf9faa81bf0a78983dc1b4",
+          "swete_native_reference": "27.16",
+          "swete_sha256": "d005e7a8747f05445acb474e3ec74cf0b009b16945fe980e8821771bd9985383"
+        }
+      ]
+    },
+    {
+      "theorem": "named_court_pillars",
+      "source_references": [
+        "Exod.27.10",
+        "Exod.27.11",
+        "Exod.27.12",
+        "Exod.27.14",
+        "Exod.27.15",
+        "Exod.27.16"
+      ],
+      "scope": "scoped role, placement or arithmetic model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "27.10",
+          "hebrew_sha256": "f923a7e3985aecbca334b22448d342bb1a34a511dbc57dd749647e742f2dfe80",
+          "swete_native_reference": "27.10",
+          "swete_sha256": "324df294d007ea277e61dffa35bbecdc0b9318828787da9f2e84d252e0c000eb"
+        },
+        {
+          "reference": "27.11",
+          "hebrew_sha256": "c4bb6aa37157f2fe22c4393aa448c870f3092f038b97cbbf5260e0a0e60e7306",
+          "swete_native_reference": "27.11",
+          "swete_sha256": "c19e05b4a67332160348aa5f623d44ec0dfcff47a54667ac98c02d33ce2e1f68"
+        },
+        {
+          "reference": "27.12",
+          "hebrew_sha256": "30559cb199df91826cd97d2fd5ac596ea067723dd4168e57ec7ff8209131538d",
+          "swete_native_reference": "27.12",
+          "swete_sha256": "e0bb083b74828e86ffa22f6047928b59c50b040f2698aa2cb701b149e1ed414b"
+        },
+        {
+          "reference": "27.14",
+          "hebrew_sha256": "6eb4cc963e7505892f1fd8d9ff2a7493e990f6afb03d12f6e272c9b3d6679ccf",
+          "swete_native_reference": "27.14",
+          "swete_sha256": "bdad01a5c57cfeda166f35a17c80d0c6fa946a2f0de1c67706559fd84169da13"
+        },
+        {
+          "reference": "27.15",
+          "hebrew_sha256": "1d8b0d109eadddcaac7f019bd6e9b22c0e1efbb09265147fee4f24567aae40b8",
+          "swete_native_reference": "27.15",
+          "swete_sha256": "f78781395119b1e1fc2155d56d1f5f2ab3ecc358f090defa42fe24ee58d5f6e2"
+        },
+        {
+          "reference": "27.16",
+          "hebrew_sha256": "59e1d8171bb3fb1e3719638a665efabb20539edecbdf9faa81bf0a78983dc1b4",
+          "swete_native_reference": "27.16",
+          "swete_sha256": "d005e7a8747f05445acb474e3ec74cf0b009b16945fe980e8821771bd9985383"
+        }
+      ]
+    },
+    {
+      "theorem": "rectangle_nominal_area",
+      "source_references": [
+        "Exod.27.18"
+      ],
+      "scope": "scoped role, placement or arithmetic model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "27.18",
+          "hebrew_sha256": "65a2c44b54046443c8380a4089ceafff53d57a1f1c9b4b8e682dfe8938c14bac",
+          "swete_native_reference": "27.18",
+          "swete_sha256": "e3cdc0161138f94f5d7884849f0c30844746d7eb405e860c863d519272467476"
+        }
+      ]
+    },
+    {
+      "theorem": "israel_supplies_oil",
+      "source_references": [
+        "Exod.27.20"
+      ],
+      "scope": "scoped role, placement or arithmetic model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "27.20",
+          "hebrew_sha256": "d3532c5ff938eb9f9b5a08660011fa48d70c940fa252dce66e81181c6bbf87f5",
+          "swete_native_reference": "27.20",
+          "swete_sha256": "65bcab6df52e4e0986e33ef12c2a436648cda67cc138871eba052218a7580a13"
+        }
+      ]
+    },
+    {
+      "theorem": "priests_arrange_lamp",
+      "source_references": [
+        "Exod.27.21"
+      ],
+      "scope": "scoped role, placement or arithmetic model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "27.21",
+          "hebrew_sha256": "54979667dac79ea205daa519d9c763cbe1801a2c0ef05b7369661442a969574b",
+          "swete_native_reference": "27.21",
+          "swete_sha256": "f10df5a5ef6b433552f53dae763b8e129312ea212e7a6ecf01fddb17d28c79a7"
+        }
+      ]
+    },
+    {
+      "theorem": "lamp_duties_distinct",
+      "source_references": [
+        "Exod.27.20",
+        "Exod.27.21"
+      ],
+      "scope": "scoped role, placement or arithmetic model, not proof of interpretive premises",
+      "witnesses": [
+        {
+          "reference": "27.20",
+          "hebrew_sha256": "d3532c5ff938eb9f9b5a08660011fa48d70c940fa252dce66e81181c6bbf87f5",
+          "swete_native_reference": "27.20",
+          "swete_sha256": "65bcab6df52e4e0986e33ef12c2a436648cda67cc138871eba052218a7580a13"
+        },
+        {
+          "reference": "27.21",
+          "hebrew_sha256": "54979667dac79ea205daa519d9c763cbe1801a2c0ef05b7369661442a969574b",
+          "swete_native_reference": "27.21",
+          "swete_sha256": "f10df5a5ef6b433552f53dae763b8e129312ea212e7a6ecf01fddb17d28c79a7"
+        }
+      ]
+    }
+  ],
+  "formal_source": {
+    "path": "formal/SanctuaryDwellingPattern.lean",
+    "sha256": "d21c34aa8ff8a72bba45c626891aa93c5206c4fdb476a98145709ff2c483d9c6"
+  },
+  "logs": {
+    "build064": "8732b072cb9b8f2686f0a525d1d7c1ad5710c88b2dd5338c128412be83cddfb1",
+    "audit064": "1def8ecc25dd1f9d9e6d126f0b00cd2980116d38e09e40b7afde1d93595fb6f6",
+    "regression064": "79238c8d64a5fe88ed7519ff0d1b7667ff9a0b1597315e5d51a455b5588c4ed2",
+    "test064": "b41254fb48d0776246bd7cf7e4c5b9457ba553235e4f6661bae160d4661bb520"
+  },
+  "jcs": {
+    "status": "PASS",
+    "tests": 385,
+    "new_tests": 22,
+    "exact_parent_projections": 5,
+    "ledger_sha256": "58b16640251872caed093fe05390862742091d171a8e2f6a8f099036b9a3c05d",
+    "translation_sha256": "1640b58da94f7a9393f39da310787dd01dfc1d7653155d9cf5aa53f9ac097f2a",
+    "registry_sha256": "15f337b2be855bda61646a0331e0b8fbe0e69d2e4a67280d952d2ba77bf047d8",
+    "metrics": {
+      "draft_verses": 98,
+      "reviewed": 98,
+      "bounded_open": 41,
+      "hebrew_rows": 98,
+      "greek_rows": 98,
+      "paired_rows": 97,
+      "absent_primary": 1,
+      "shifted_labels": 1,
+      "group_alignments": 3,
+      "supplemental_rows": 1,
+      "source_controls": 93,
+      "nt_reception_verses": 19,
+      "nt_reception_tokens": 373,
+      "formal_theorems": 50
+    },
+    "human_approved": 0
+  },
+  "isabelle": "out of scope; separate thread",
+  "model_notes": "Named discourse, physical placements, count arithmetic; not exact historical engineering or metaphysical identity. Kapporet remains open, Hebrews 8:5 requires exact pinned witness."
+}

@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "checkpoint": "064",
+  "sources": [
+    {
+      "path": "sources/exodus-sanctuary/OSHB-Exodus-25-27.tsv",
+      "edition": "Westminster Leningrad Codex via Open Scriptures Hebrew Bible",
+      "parent_path": "Corpus/ExodusFoundation/Exodus.oshb.tsv",
+      "parent_sha256": "cca3ef13466355e96dd684d0c71165d4d801318b7b5cd7bb1f829859d8130acd",
+      "parent_checkpoint": "Lean 0.81.0",
+      "selection": "native Exodus 25–27",
+      "selection_sha256": "6593704cb23bf015dfb35b0a50dcdc0b21616b0a25648d060c594bb44acfb655",
+      "role": "exact local corpus projection; retained NT references not new independent manuscripts"
+    },
+    {
+      "path": "sources/exodus-sanctuary/Swete-Exodus-25-27.tsv",
+      "edition": "H. B. Swete, The Old Testament in Greek",
+      "parent_path": "Corpus/ExodusFoundation/Swete-Exodus.tsv",
+      "parent_sha256": "6d76a78336a14cd7097173013f1445ca7aa900a4675b8a8d89e878ae6af7dbc9",
+      "parent_checkpoint": "Lean 0.81.0",
+      "selection": "native Exodus 25–27, all labels",
+      "selection_sha256": "8e2abd722f90c262430ebe13fa43d4730d50cafb9af14409ec9c1a59c7c3c3b0",
+      "role": "exact local corpus projection; retained NT references not new independent manuscripts"
+    },
+    {
+      "path": "sources/exodus-sanctuary/Nestle1904-Heb9-10-tokens.tsv",
+      "edition": "Nestle 1904 Greek New Testament token witness",
+      "parent_path": "sources/abraham-offering/nestle1904-offering.tsv",
+      "parent_sha256": "89741b98c654c923fa2b78a52550573e6a06a96198a3db948a1112e09b6178b4",
+      "parent_checkpoint": "JCS 063",
+      "selection": "Heb 9:1–12,23–24; 10:1,19–20",
+      "selection_sha256": "dd7f05eb62e1732482227c3702188d2aa874a2af2699d6700f7d2133d3ce9577",
+      "role": "exact local corpus projection; retained NT references not new independent manuscripts"
+    },
+    {
+      "path": "sources/exodus-sanctuary/Nestle1904-Rom3-25-tokens.tsv",
+      "edition": "Nestle 1904 Greek New Testament token witness",
+      "parent_path": "sources/election-justice/nestle1904-justice.tsv",
+      "parent_sha256": "7ee453d5305e4c7a9c516945a81f916be31653e0ec5a96bb575c7968bd694197",
+      "parent_checkpoint": "JCS 063",
+      "selection": "Rom 3:25",
+      "selection_sha256": "c49084cabc0b093cb8a245a0cc6287f027e0c0bea125976a4c8d38f1e0080522",
+      "role": "exact local corpus projection; retained NT references not new independent manuscripts"
+    },
+    {
+      "path": "sources/exodus-sanctuary/Nestle1904-Rev21-3-tokens.tsv",
+      "edition": "Nestle 1904 Greek New Testament token witness",
+      "parent_path": "sources/covenant-identity/nestle1904-covenant.tsv",
+      "parent_sha256": "c95bb51f7016acea64fe066a720f3a3f3c992cf8178aa6dea1c32d730ef621ff",
+      "parent_checkpoint": "JCS 063",
+      "selection": "Rev 21:3",
+      "selection_sha256": "240089b5ef2a99e9d1eb3d192f61ffe2e9fb9ec104a1f8a10293bdeaba6bdf4d",
+      "role": "exact local corpus projection; retained NT references not new independent manuscripts"
+    }
+  ],
+  "attribution": "Hebrew: Open Scriptures Hebrew Bible, https://github.com/openscriptures/morphhb; Hebrew transcription public domain; annotations CC BY 4.0, see ../oshb/LICENSE.md. Swete and Nestle 1904 editions public domain."
+}
