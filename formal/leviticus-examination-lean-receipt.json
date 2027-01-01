@@ -1,0 +1,28 @@
+{
+  "checkpoint": "073",
+  "base_checkpoint": "072",
+  "version": "0.91.0",
+  "runtime": "L-Tunnell WSL Ubuntu Lean 4.36.0",
+  "source_module": "ScriptureLean/Studies/Leviticus/ExaminationRestoration.lean",
+  "module_sha256": "d45400a8b75c8dbb6347b42456a996b9a8d1bd97395632b05b28e2b10eeb65e6",
+  "formal_copy_sha256": "d45400a8b75c8dbb6347b42456a996b9a8d1bd97395632b05b28e2b10eeb65e6",
+  "focused": "PASS",
+  "cumulative_build": "PASS",
+  "build_jobs": 760,
+  "compiled_declarations_audited": 50730,
+  "release_audit": "PASS; no project-declared axioms or sorry found",
+  "regression_files": 110,
+  "regression": "PASS; output byte-identical to checkpoint 072",
+  "jcs_tests": 617,
+  "jcs_tests_status": "PASS",
+  "new_scoped_theorems": 54,
+  "log_sha256": {
+    "focused073.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "build073.log": "2645b537bb333846d3fc331fa2063e2d99bd08fa146d5d678f81b2a81cff8e8e",
+    "audit073.log": "87770b4ecf0452c214d24db869454ae34b7fb67e8cde4e139fb9f6fe742c700b",
+    "regression073.log": "79238c8d64a5fe88ed7519ff0d1b7667ff9a0b1597315e5d51a455b5588c4ed2"
+  },
+  "jcs_log_sha256": "613039c998ef387d18e1bce292d2f765a718bca7e9ac3cfbd72fd207308b93b8",
+  "isabelle": "separate modular stream; unchanged",
+  "translation_release": "BLOCKED"
+}
