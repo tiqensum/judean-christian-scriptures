@@ -1,0 +1,891 @@
+{
+  "checkpoint": "069",
+  "base_checkpoint": "068",
+  "date": "2026-12-31",
+  "runtime": "L-Tunnell WSL",
+  "lean_version": "4.36.0",
+  "project_version": "0.87.0",
+  "proof_status": "PASS",
+  "build_jobs": 752,
+  "audited_declarations": 49353,
+  "regression_files_passed": 110,
+  "new_theorem_declarations": 43,
+  "module_sha256": "c0a4ffa69c40823952e8a353c51bda30edf41e6c307d3987996e60cf263a036d",
+  "build_log_sha256": "cd475b9f985d266f3ba13f239209a095f055864422b6e9c5bf5cd91d05ae079e",
+  "audit_log_sha256": "8aeea26d2edfeb3a743a52f6da507130efcec3c0f7dbdc857a8c31c32480f8a5",
+  "regression_log_sha256": "79238c8d64a5fe88ed7519ff0d1b7667ff9a0b1597315e5d51a455b5588c4ed2",
+  "formal_mapping": [
+    {
+      "theorem": "ascending_herd",
+      "source_references": [
+        "Lev.1.3"
+      ],
+      "witnesses": [
+        {
+          "reference": "Lev.1.3",
+          "hebrew_sha256": "2459dade059dd4843775d26beea4e37fc17a7ffd69cd9353de031fa53acc268e",
+          "swete_sha256": "a0db583dcf7c1b7adb2b92396a2b5afbabbf37cd3cf2ebcf661d442be5a8c8cd"
+        }
+      ],
+      "scope": "Named procedural model or counterexample; not exhaustive requirements outside the stated case."
+    },
+    {
+      "theorem": "ascending_flock",
+      "source_references": [
+        "Lev.1.10"
+      ],
+      "witnesses": [
+        {
+          "reference": "Lev.1.10",
+          "hebrew_sha256": "635bff3df9fa874388020697fd40ba63b0595a6a106b3999b8173354d9eff41f",
+          "swete_sha256": "d245ae4327649780351cc9ec6ecf263fc2fbade91d53ff353e97ea0365469a13"
+        }
+      ],
+      "scope": "Named procedural model or counterexample; not exhaustive requirements outside the stated case."
+    },
+    {
+      "theorem": "ascending_bird",
+      "source_references": [
+        "Lev.1.14"
+      ],
+      "witnesses": [
+        {
+          "reference": "Lev.1.14",
+          "hebrew_sha256": "5e34508d7b90ddb7b977ee061edb405e51f349ecdafe3370ec6f6b59036871f8",
+          "swete_sha256": "7b1d1aad501bd63eaf4517a0b6e9fc1e32ae063066678559fd6f4fd4d8f91ac5"
+        }
+      ],
+      "scope": "Named procedural model or counterexample; not exhaustive requirements outside the stated case."
+    },
+    {
+      "theorem": "grain_not_animal",
+      "source_references": [
+        "Lev.2.1"
+      ],
+      "witnesses": [
+        {
+          "reference": "Lev.2.1",
+          "hebrew_sha256": "b8a1c9e0fba23486585e9b9f3352e6995298adbf5f56e95b3a4f58516bd91334",
+          "swete_sha256": "b813979a949c5daff003b13456964ed80216e4569d039162045aa9b48f227f2c"
+        }
+      ],
+      "scope": "Named procedural model or counterexample; not exhaustive requirements outside the stated case."
+    },
+    {
+      "theorem": "grain_eligible",
+      "source_references": [
+        "Lev.2.1"
+      ],
+      "witnesses": [
+        {
+          "reference": "Lev.2.1",
+          "hebrew_sha256": "b8a1c9e0fba23486585e9b9f3352e6995298adbf5f56e95b3a4f58516bd91334",
+          "swete_sha256": "b813979a949c5daff003b13456964ed80216e4569d039162045aa9b48f227f2c"
+        }
+      ],
+      "scope": "Named procedural model or counterexample; not exhaustive requirements outside the stated case."
+    },
+    {
+      "theorem": "well_being_herd",
+      "source_references": [
+        "Lev.3.1"
+      ],
+      "witnesses": [
+        {
+          "reference": "Lev.3.1",
+          "hebrew_sha256": "9eb00775fd55c9a5bd5bfa3129514eaec252b5b7740ec6264fc3dfe7980ccdf4",
+          "swete_sha256": "a8e68d974c9c39b59a75ed5342970d9356ad27dfe2f670a336edb05a8ffadec9"
+        }
+      ],
+      "scope": "Named procedural model or counterexample; not exhaustive requirements outside the stated case."
+    },
+    {
+      "theorem": "well_being_flock",
+      "source_references": [
+        "Lev.3.6"
+      ],
+      "witnesses": [
+        {
+          "reference": "Lev.3.6",
+          "hebrew_sha256": "56280bc6dd71166a0bdb63496ebcaf75d281ded9a26d40dc95d46c899ea44ccf",
+          "swete_sha256": "e8aa3ff37e208ee1211be11b85fa91d96c882a09c58f0119f8085a79c2c03715"
+        }
+      ],
+      "scope": "Named procedural model or counterexample; not exhaustive requirements outside the stated case."
+    },
+    {
+      "theorem": "well_being_bird_not_listed",
+      "source_references": [
+        "Lev.3.1",
+        "Lev.3.6",
+        "Lev.3.12"
+      ],
+      "witnesses": [
+        {
+          "reference": "Lev.3.1",
+          "hebrew_sha256": "9eb00775fd55c9a5bd5bfa3129514eaec252b5b7740ec6264fc3dfe7980ccdf4",
+          "swete_sha256": "a8e68d974c9c39b59a75ed5342970d9356ad27dfe2f670a336edb05a8ffadec9"
+        },
+        {
+          "reference": "Lev.3.6",
+          "hebrew_sha256": "56280bc6dd71166a0bdb63496ebcaf75d281ded9a26d40dc95d46c899ea44ccf",
+          "swete_sha256": "e8aa3ff37e208ee1211be11b85fa91d96c882a09c58f0119f8085a79c2c03715"
+        },
+        {
+          "reference": "Lev.3.12",
+          "hebrew_sha256": "2712f7388167e1f1f45471a2ab7f66c68ba612545e4212c36cc1ca0e44432d9e",
+          "swete_sha256": "78e1c737c48ff9c812c33fc0babd70c44e852a0d5b5df3212c5b8b08862a4f4a"
+        }
+      ],
+      "scope": "Named procedural model or counterexample; not exhaustive requirements outside the stated case."
+    },
+    {
+      "theorem": "grain_not_ascending",
+      "source_references": [
+        "Lev.1.3",
+        "Lev.1.10",
+        "Lev.1.14"
+      ],
+      "witnesses": [
+        {
+          "reference": "Lev.1.3",
+          "hebrew_sha256": "2459dade059dd4843775d26beea4e37fc17a7ffd69cd9353de031fa53acc268e",
+          "swete_sha256": "a0db583dcf7c1b7adb2b92396a2b5afbabbf37cd3cf2ebcf661d442be5a8c8cd"
+        },
+        {
+          "reference": "Lev.1.10",
+          "hebrew_sha256": "635bff3df9fa874388020697fd40ba63b0595a6a106b3999b8173354d9eff41f",
+          "swete_sha256": "d245ae4327649780351cc9ec6ecf263fc2fbade91d53ff353e97ea0365469a13"
+        },
+        {
+          "reference": "Lev.1.14",
+          "hebrew_sha256": "5e34508d7b90ddb7b977ee061edb405e51f349ecdafe3370ec6f6b59036871f8",
+          "swete_sha256": "7b1d1aad501bd63eaf4517a0b6e9fc1e32ae063066678559fd6f4fd4d8f91ac5"
+        }
+      ],
+      "scope": "Named procedural model or counterexample; not exhaustive requirements outside the stated case."
+    },
+    {
+      "theorem": "male_ascending_eligible",
+      "source_references": [
+        "Lev.1.3"
+      ],
+      "witnesses": [
+        {
+          "reference": "Lev.1.3",
+          "hebrew_sha256": "2459dade059dd4843775d26beea4e37fc17a7ffd69cd9353de031fa53acc268e",
+          "swete_sha256": "a0db583dcf7c1b7adb2b92396a2b5afbabbf37cd3cf2ebcf661d442be5a8c8cd"
+        }
+      ],
+      "scope": "Named procedural model or counterexample; not exhaustive requirements outside the stated case."
+    },
+    {
+      "theorem": "female_ascending_rejected",
+      "source_references": [
+        "Lev.1.3",
+        "Lev.1.10"
+      ],
+      "witnesses": [
+        {
+          "reference": "Lev.1.3",
+          "hebrew_sha256": "2459dade059dd4843775d26beea4e37fc17a7ffd69cd9353de031fa53acc268e",
+          "swete_sha256": "a0db583dcf7c1b7adb2b92396a2b5afbabbf37cd3cf2ebcf661d442be5a8c8cd"
+        },
+        {
+          "reference": "Lev.1.10",
+          "hebrew_sha256": "635bff3df9fa874388020697fd40ba63b0595a6a106b3999b8173354d9eff41f",
+          "swete_sha256": "d245ae4327649780351cc9ec6ecf263fc2fbade91d53ff353e97ea0365469a13"
+        }
+      ],
+      "scope": "Named procedural model or counterexample; not exhaustive requirements outside the stated case."
+    },
+    {
+      "theorem": "female_well_being_eligible",
+      "source_references": [
+        "Lev.3.1"
+      ],
+      "witnesses": [
+        {
+          "reference": "Lev.3.1",
+          "hebrew_sha256": "9eb00775fd55c9a5bd5bfa3129514eaec252b5b7740ec6264fc3dfe7980ccdf4",
+          "swete_sha256": "a8e68d974c9c39b59a75ed5342970d9356ad27dfe2f670a336edb05a8ffadec9"
+        }
+      ],
+      "scope": "Named procedural model or counterexample; not exhaustive requirements outside the stated case."
+    },
+    {
+      "theorem": "male_well_being_eligible",
+      "source_references": [
+        "Lev.3.6"
+      ],
+      "witnesses": [
+        {
+          "reference": "Lev.3.6",
+          "hebrew_sha256": "56280bc6dd71166a0bdb63496ebcaf75d281ded9a26d40dc95d46c899ea44ccf",
+          "swete_sha256": "e8aa3ff37e208ee1211be11b85fa91d96c882a09c58f0119f8085a79c2c03715"
+        }
+      ],
+      "scope": "Named procedural model or counterexample; not exhaustive requirements outside the stated case."
+    },
+    {
+      "theorem": "blemished_not_eligible",
+      "source_references": [
+        "Lev.1.3",
+        "Lev.1.10",
+        "Lev.3.1",
+        "Lev.3.6"
+      ],
+      "witnesses": [
+        {
+          "reference": "Lev.1.3",
+          "hebrew_sha256": "2459dade059dd4843775d26beea4e37fc17a7ffd69cd9353de031fa53acc268e",
+          "swete_sha256": "a0db583dcf7c1b7adb2b92396a2b5afbabbf37cd3cf2ebcf661d442be5a8c8cd"
+        },
+        {
+          "reference": "Lev.1.10",
+          "hebrew_sha256": "635bff3df9fa874388020697fd40ba63b0595a6a106b3999b8173354d9eff41f",
+          "swete_sha256": "d245ae4327649780351cc9ec6ecf263fc2fbade91d53ff353e97ea0365469a13"
+        },
+        {
+          "reference": "Lev.3.1",
+          "hebrew_sha256": "9eb00775fd55c9a5bd5bfa3129514eaec252b5b7740ec6264fc3dfe7980ccdf4",
+          "swete_sha256": "a8e68d974c9c39b59a75ed5342970d9356ad27dfe2f670a336edb05a8ffadec9"
+        },
+        {
+          "reference": "Lev.3.6",
+          "hebrew_sha256": "56280bc6dd71166a0bdb63496ebcaf75d281ded9a26d40dc95d46c899ea44ccf",
+          "swete_sha256": "e8aa3ff37e208ee1211be11b85fa91d96c882a09c58f0119f8085a79c2c03715"
+        }
+      ],
+      "scope": "Named procedural model or counterexample; not exhaustive requirements outside the stated case."
+    },
+    {
+      "theorem": "eligibility_requires_unblemished",
+      "source_references": [
+        "Lev.1.3",
+        "Lev.1.10",
+        "Lev.3.1",
+        "Lev.3.6"
+      ],
+      "witnesses": [
+        {
+          "reference": "Lev.1.3",
+          "hebrew_sha256": "2459dade059dd4843775d26beea4e37fc17a7ffd69cd9353de031fa53acc268e",
+          "swete_sha256": "a0db583dcf7c1b7adb2b92396a2b5afbabbf37cd3cf2ebcf661d442be5a8c8cd"
+        },
+        {
+          "reference": "Lev.1.10",
+          "hebrew_sha256": "635bff3df9fa874388020697fd40ba63b0595a6a106b3999b8173354d9eff41f",
+          "swete_sha256": "d245ae4327649780351cc9ec6ecf263fc2fbade91d53ff353e97ea0365469a13"
+        },
+        {
+          "reference": "Lev.3.1",
+          "hebrew_sha256": "9eb00775fd55c9a5bd5bfa3129514eaec252b5b7740ec6264fc3dfe7980ccdf4",
+          "swete_sha256": "a8e68d974c9c39b59a75ed5342970d9356ad27dfe2f670a336edb05a8ffadec9"
+        },
+        {
+          "reference": "Lev.3.6",
+          "hebrew_sha256": "56280bc6dd71166a0bdb63496ebcaf75d281ded9a26d40dc95d46c899ea44ccf",
+          "swete_sha256": "e8aa3ff37e208ee1211be11b85fa91d96c882a09c58f0119f8085a79c2c03715"
+        }
+      ],
+      "scope": "Named procedural model or counterexample; not exhaustive requirements outside the stated case."
+    },
+    {
+      "theorem": "not_all_kinds_same_material",
+      "source_references": [
+        "Lev.1.14",
+        "Lev.2.1"
+      ],
+      "witnesses": [
+        {
+          "reference": "Lev.1.14",
+          "hebrew_sha256": "5e34508d7b90ddb7b977ee061edb405e51f349ecdafe3370ec6f6b59036871f8",
+          "swete_sha256": "7b1d1aad501bd63eaf4517a0b6e9fc1e32ae063066678559fd6f4fd4d8f91ac5"
+        },
+        {
+          "reference": "Lev.2.1",
+          "hebrew_sha256": "b8a1c9e0fba23486585e9b9f3352e6995298adbf5f56e95b3a4f58516bd91334",
+          "swete_sha256": "b813979a949c5daff003b13456964ed80216e4569d039162045aa9b48f227f2c"
+        }
+      ],
+      "scope": "Named procedural model or counterexample; not exhaustive requirements outside the stated case."
+    },
+    {
+      "theorem": "herd_blood_around",
+      "source_references": [
+        "Lev.1.5"
+      ],
+      "witnesses": [
+        {
+          "reference": "Lev.1.5",
+          "hebrew_sha256": "a2d614517813dba32365d57c67a1240b8fe2d873e92d61e61b0dc714f3737375",
+          "swete_sha256": "dc56d5a25fba032da0af7f8f50caf70ab45f1d7ec63ec372222130671e6a0fca"
+        }
+      ],
+      "scope": "Named procedural model or counterexample; not exhaustive requirements outside the stated case."
+    },
+    {
+      "theorem": "flock_blood_around",
+      "source_references": [
+        "Lev.1.11"
+      ],
+      "witnesses": [
+        {
+          "reference": "Lev.1.11",
+          "hebrew_sha256": "67c991d5ba5ab9e18f79ceda020ebb0db6e487356c525f606a142fdf04bd4c5a",
+          "swete_sha256": "95808d03c89c5839379ad075781593152d154554700cdb16b0c2591fa65e29ce"
+        }
+      ],
+      "scope": "Named procedural model or counterexample; not exhaustive requirements outside the stated case."
+    },
+    {
+      "theorem": "bird_blood_wall",
+      "source_references": [
+        "Lev.1.15"
+      ],
+      "witnesses": [
+        {
+          "reference": "Lev.1.15",
+          "hebrew_sha256": "4ade6c174a1353c9d04e1fcae3720a54ca14796a18118995a7b5f101249aa467",
+          "swete_sha256": "1fe65cbafd2313765ab762c41921f7502bbbbd990afc3ac6232870cab82119fb"
+        }
+      ],
+      "scope": "Named procedural model or counterexample; not exhaustive requirements outside the stated case."
+    },
+    {
+      "theorem": "grain_blood_not_specified",
+      "source_references": [
+        "Lev.2.1",
+        "Lev.2.2",
+        "Lev.2.9",
+        "Lev.2.16"
+      ],
+      "witnesses": [
+        {
+          "reference": "Lev.2.1",
+          "hebrew_sha256": "b8a1c9e0fba23486585e9b9f3352e6995298adbf5f56e95b3a4f58516bd91334",
+          "swete_sha256": "b813979a949c5daff003b13456964ed80216e4569d039162045aa9b48f227f2c"
+        },
+        {
+          "reference": "Lev.2.2",
+          "hebrew_sha256": "1056c70d42bdc03cb1c03132a11c50ff726b2b8ed5db418ad11b785478114cf5",
+          "swete_sha256": "3d5470c58a248e23f4be551bfc56472114f9891396f30ab635b048496bd79b07"
+        },
+        {
+          "reference": "Lev.2.9",
+          "hebrew_sha256": "b12684f60cadb2087a298a4340705705fe75776597ed8a60c5e557184f4d0f0e",
+          "swete_sha256": "27e501dd20da292779a42aac9b7cd30e1da08c50299c7df56bf547f261624aa4"
+        },
+        {
+          "reference": "Lev.2.16",
+          "hebrew_sha256": "00af2cf508333388b22a9f4051711e847c6d7f60e1aebd1eb4591711bec666db",
+          "swete_sha256": "d5ab331f3bfd405a498c71228278d54e5c9bded5e8548264b9b4dab5c063109a"
+        }
+      ],
+      "scope": "Named procedural model or counterexample; not exhaustive requirements outside the stated case."
+    },
+    {
+      "theorem": "bird_route_distinct",
+      "source_references": [
+        "Lev.1.5",
+        "Lev.1.15"
+      ],
+      "witnesses": [
+        {
+          "reference": "Lev.1.5",
+          "hebrew_sha256": "a2d614517813dba32365d57c67a1240b8fe2d873e92d61e61b0dc714f3737375",
+          "swete_sha256": "dc56d5a25fba032da0af7f8f50caf70ab45f1d7ec63ec372222130671e6a0fca"
+        },
+        {
+          "reference": "Lev.1.15",
+          "hebrew_sha256": "4ade6c174a1353c9d04e1fcae3720a54ca14796a18118995a7b5f101249aa467",
+          "swete_sha256": "1fe65cbafd2313765ab762c41921f7502bbbbd990afc3ac6232870cab82119fb"
+        }
+      ],
+      "scope": "Named procedural model or counterexample; not exhaustive requirements outside the stated case."
+    },
+    {
+      "theorem": "salted_unleavened_without_honey",
+      "source_references": [
+        "Lev.2.11",
+        "Lev.2.13"
+      ],
+      "witnesses": [
+        {
+          "reference": "Lev.2.11",
+          "hebrew_sha256": "8c3ed7dee471c2aad332c83624e391d9acd7669fdf6f63fc0954ab234fb4af32",
+          "swete_sha256": "dc193eff249a8644abe1a76cffb5e7adbeacfc317803b9d0d7d33c8c52d249fa"
+        },
+        {
+          "reference": "Lev.2.13",
+          "hebrew_sha256": "0f1065f48ae785251efe52b04190f533b2ab1dd6ffbf454c0c1610cdfac72b5d",
+          "swete_sha256": "4772f33ec64a29ba6b590a04841d421a13ea98e9d0bfc174b0037a7e2dcb5a7c"
+        }
+      ],
+      "scope": "Named procedural model or counterexample; not exhaustive requirements outside the stated case."
+    },
+    {
+      "theorem": "grain_without_salt_rejected",
+      "source_references": [
+        "Lev.2.13"
+      ],
+      "witnesses": [
+        {
+          "reference": "Lev.2.13",
+          "hebrew_sha256": "0f1065f48ae785251efe52b04190f533b2ab1dd6ffbf454c0c1610cdfac72b5d",
+          "swete_sha256": "4772f33ec64a29ba6b590a04841d421a13ea98e9d0bfc174b0037a7e2dcb5a7c"
+        }
+      ],
+      "scope": "Named procedural model or counterexample; not exhaustive requirements outside the stated case."
+    },
+    {
+      "theorem": "grain_leaven_rejected",
+      "source_references": [
+        "Lev.2.11"
+      ],
+      "witnesses": [
+        {
+          "reference": "Lev.2.11",
+          "hebrew_sha256": "8c3ed7dee471c2aad332c83624e391d9acd7669fdf6f63fc0954ab234fb4af32",
+          "swete_sha256": "dc193eff249a8644abe1a76cffb5e7adbeacfc317803b9d0d7d33c8c52d249fa"
+        }
+      ],
+      "scope": "Named procedural model or counterexample; not exhaustive requirements outside the stated case."
+    },
+    {
+      "theorem": "grain_honey_rejected",
+      "source_references": [
+        "Lev.2.11"
+      ],
+      "witnesses": [
+        {
+          "reference": "Lev.2.11",
+          "hebrew_sha256": "8c3ed7dee471c2aad332c83624e391d9acd7669fdf6f63fc0954ab234fb4af32",
+          "swete_sha256": "dc193eff249a8644abe1a76cffb5e7adbeacfc317803b9d0d7d33c8c52d249fa"
+        }
+      ],
+      "scope": "Named procedural model or counterexample; not exhaustive requirements outside the stated case."
+    },
+    {
+      "theorem": "altar_eligibility_requires_salt",
+      "source_references": [
+        "Lev.2.13"
+      ],
+      "witnesses": [
+        {
+          "reference": "Lev.2.13",
+          "hebrew_sha256": "0f1065f48ae785251efe52b04190f533b2ab1dd6ffbf454c0c1610cdfac72b5d",
+          "swete_sha256": "4772f33ec64a29ba6b590a04841d421a13ea98e9d0bfc174b0037a7e2dcb5a7c"
+        }
+      ],
+      "scope": "Named procedural model or counterexample; not exhaustive requirements outside the stated case."
+    },
+    {
+      "theorem": "first_produce_brought",
+      "source_references": [
+        "Lev.2.12"
+      ],
+      "witnesses": [
+        {
+          "reference": "Lev.2.12",
+          "hebrew_sha256": "d965af24e99dc300dfbd8de88c4e4e2b9e22ed793d1a62650852421328055ed6",
+          "swete_sha256": "87086ab838d0dd34c33045c0a0ae83150e906f761f99fcd62bfc7b95a41d7125"
+        }
+      ],
+      "scope": "Named procedural model or counterexample; not exhaustive requirements outside the stated case."
+    },
+    {
+      "theorem": "first_produce_not_altar_aroma",
+      "source_references": [
+        "Lev.2.12"
+      ],
+      "witnesses": [
+        {
+          "reference": "Lev.2.12",
+          "hebrew_sha256": "d965af24e99dc300dfbd8de88c4e4e2b9e22ed793d1a62650852421328055ed6",
+          "swete_sha256": "87086ab838d0dd34c33045c0a0ae83150e906f761f99fcd62bfc7b95a41d7125"
+        }
+      ],
+      "scope": "Named procedural model or counterexample; not exhaustive requirements outside the stated case."
+    },
+    {
+      "theorem": "bringing_not_sufficient_for_altar_aroma",
+      "source_references": [
+        "Lev.2.11",
+        "Lev.2.12"
+      ],
+      "witnesses": [
+        {
+          "reference": "Lev.2.11",
+          "hebrew_sha256": "8c3ed7dee471c2aad332c83624e391d9acd7669fdf6f63fc0954ab234fb4af32",
+          "swete_sha256": "dc193eff249a8644abe1a76cffb5e7adbeacfc317803b9d0d7d33c8c52d249fa"
+        },
+        {
+          "reference": "Lev.2.12",
+          "hebrew_sha256": "d965af24e99dc300dfbd8de88c4e4e2b9e22ed793d1a62650852421328055ed6",
+          "swete_sha256": "87086ab838d0dd34c33045c0a0ae83150e906f761f99fcd62bfc7b95a41d7125"
+        }
+      ],
+      "scope": "Named procedural model or counterexample; not exhaustive requirements outside the stated case."
+    },
+    {
+      "theorem": "ascending_all_prepared",
+      "source_references": [
+        "Lev.1.9",
+        "Lev.1.13"
+      ],
+      "witnesses": [
+        {
+          "reference": "Lev.1.9",
+          "hebrew_sha256": "afa4d5c5b665183fe9006d061f58acf87637c03421db7d09b400ef524a6bddfa",
+          "swete_sha256": "f6b1b459e17bf69c4fc5e4e4dad6c761eb90b5c02d838c13367089fffc7d683a"
+        },
+        {
+          "reference": "Lev.1.13",
+          "hebrew_sha256": "227978a3a8ef77890874b0d84006512be7aff04414fca96b776e24a5a3cef750",
+          "swete_sha256": "972604d075b9fd4fdd12412907efcbbe7509f9fbe92869ce053aff881e4262a6"
+        }
+      ],
+      "scope": "Named procedural model or counterexample; not exhaustive requirements outside the stated case."
+    },
+    {
+      "theorem": "grain_memorial_portion",
+      "source_references": [
+        "Lev.2.2",
+        "Lev.2.9"
+      ],
+      "witnesses": [
+        {
+          "reference": "Lev.2.2",
+          "hebrew_sha256": "1056c70d42bdc03cb1c03132a11c50ff726b2b8ed5db418ad11b785478114cf5",
+          "swete_sha256": "3d5470c58a248e23f4be551bfc56472114f9891396f30ab635b048496bd79b07"
+        },
+        {
+          "reference": "Lev.2.9",
+          "hebrew_sha256": "b12684f60cadb2087a298a4340705705fe75776597ed8a60c5e557184f4d0f0e",
+          "swete_sha256": "27e501dd20da292779a42aac9b7cd30e1da08c50299c7df56bf547f261624aa4"
+        }
+      ],
+      "scope": "Named procedural model or counterexample; not exhaustive requirements outside the stated case."
+    },
+    {
+      "theorem": "well_being_specified_fat",
+      "source_references": [
+        "Lev.3.3",
+        "Lev.3.4",
+        "Lev.3.9",
+        "Lev.3.10",
+        "Lev.3.14",
+        "Lev.3.15"
+      ],
+      "witnesses": [
+        {
+          "reference": "Lev.3.3",
+          "hebrew_sha256": "eddf9828e9a8cd9cc96ea54c25dd87e0e42dd9669cb5502174bfd2cf5e0cafcf",
+          "swete_sha256": "df727b8677c1c0c8a8f1b5b4f12924837c23f65e6d2fc40f57e87798284a6242"
+        },
+        {
+          "reference": "Lev.3.4",
+          "hebrew_sha256": "4722537b7ea99193e6006c04ecf710a1716ff2af35bde35da948b1dda66dce3f",
+          "swete_sha256": "2486c526f8bb4f18554e23ef42e4c2c936965391cf15808fa893345e8bf0c9bd"
+        },
+        {
+          "reference": "Lev.3.9",
+          "hebrew_sha256": "e49a73b35a33f29af9d0d571d9bdf7d037985f80e841e67a345d70c070e7720b",
+          "swete_sha256": "fe52b0eb2cc21a3cfece4a3d98880975b3db572c15188f8901941c07e17aea72"
+        },
+        {
+          "reference": "Lev.3.10",
+          "hebrew_sha256": "cd782ee748b174f3e2ab279bd03a7691a836de1837590dfdb79dc3b129594fa7",
+          "swete_sha256": "9cf7e11d83e3ddc4dbc1dd4c2d9e50b37e96c9ee2594fc5bc5a3e5f6704bbfbb"
+        },
+        {
+          "reference": "Lev.3.14",
+          "hebrew_sha256": "34060b5b7644a11ff5319654f8154e7dd426b3df192d806687f8b672dbe6a3c0",
+          "swete_sha256": "772771c0894780c0e9224e4b7f6562dd54e1d275b5961387bd01ab0e7b8e4091"
+        },
+        {
+          "reference": "Lev.3.15",
+          "hebrew_sha256": "cd782ee748b174f3e2ab279bd03a7691a836de1837590dfdb79dc3b129594fa7",
+          "swete_sha256": "10c063f1b0276c583ecbaabe0a4568e747b8dceaf8fd558124527ed587a0012b"
+        }
+      ],
+      "scope": "Named procedural model or counterexample; not exhaustive requirements outside the stated case."
+    },
+    {
+      "theorem": "all_and_memorial_distinct",
+      "source_references": [
+        "Lev.1.9",
+        "Lev.2.2",
+        "Lev.2.3"
+      ],
+      "witnesses": [
+        {
+          "reference": "Lev.1.9",
+          "hebrew_sha256": "afa4d5c5b665183fe9006d061f58acf87637c03421db7d09b400ef524a6bddfa",
+          "swete_sha256": "f6b1b459e17bf69c4fc5e4e4dad6c761eb90b5c02d838c13367089fffc7d683a"
+        },
+        {
+          "reference": "Lev.2.2",
+          "hebrew_sha256": "1056c70d42bdc03cb1c03132a11c50ff726b2b8ed5db418ad11b785478114cf5",
+          "swete_sha256": "3d5470c58a248e23f4be551bfc56472114f9891396f30ab635b048496bd79b07"
+        },
+        {
+          "reference": "Lev.2.3",
+          "hebrew_sha256": "bda969483537bc06aac16ed4bfeff0f15190ad9f10a0eb1e940a9c25b965d525",
+          "swete_sha256": "1dde85aa65c2dc437b79bc6d9cc06477ec36547e6311fa614efa9baf6e58c544"
+        }
+      ],
+      "scope": "Named procedural model or counterexample; not exhaustive requirements outside the stated case."
+    },
+    {
+      "theorem": "memorial_and_fat_distinct",
+      "source_references": [
+        "Lev.2.2",
+        "Lev.3.3"
+      ],
+      "witnesses": [
+        {
+          "reference": "Lev.2.2",
+          "hebrew_sha256": "1056c70d42bdc03cb1c03132a11c50ff726b2b8ed5db418ad11b785478114cf5",
+          "swete_sha256": "3d5470c58a248e23f4be551bfc56472114f9891396f30ab635b048496bd79b07"
+        },
+        {
+          "reference": "Lev.3.3",
+          "hebrew_sha256": "eddf9828e9a8cd9cc96ea54c25dd87e0e42dd9669cb5502174bfd2cf5e0cafcf",
+          "swete_sha256": "df727b8677c1c0c8a8f1b5b4f12924837c23f65e6d2fc40f57e87798284a6242"
+        }
+      ],
+      "scope": "Named procedural model or counterexample; not exhaustive requirements outside the stated case."
+    },
+    {
+      "theorem": "grain_remainder_for_aaron_sons",
+      "source_references": [
+        "Lev.2.3",
+        "Lev.2.10"
+      ],
+      "witnesses": [
+        {
+          "reference": "Lev.2.3",
+          "hebrew_sha256": "bda969483537bc06aac16ed4bfeff0f15190ad9f10a0eb1e940a9c25b965d525",
+          "swete_sha256": "1dde85aa65c2dc437b79bc6d9cc06477ec36547e6311fa614efa9baf6e58c544"
+        },
+        {
+          "reference": "Lev.2.10",
+          "hebrew_sha256": "5da494383588f898b7cdbd61c99935c4bf69bc64cc0cf20d8caae6a42bf72373",
+          "swete_sha256": "1566f52e43a9e1913ff846f0df285028246d7dc02a6daf7e6a414e5b40081919"
+        }
+      ],
+      "scope": "Named procedural model or counterexample; not exhaustive requirements outside the stated case."
+    },
+    {
+      "theorem": "lamb_tail_named",
+      "source_references": [
+        "Lev.3.7",
+        "Lev.3.9"
+      ],
+      "witnesses": [
+        {
+          "reference": "Lev.3.7",
+          "hebrew_sha256": "72882eae5fea9bed92e93d502008a9f73cd8b684e9f73e8ea484094abff8313d",
+          "swete_sha256": "5ca15951b9b6786484f058f8ae21a74f0168a1e07f9bd0144a915625971d4a48"
+        },
+        {
+          "reference": "Lev.3.9",
+          "hebrew_sha256": "e49a73b35a33f29af9d0d571d9bdf7d037985f80e841e67a345d70c070e7720b",
+          "swete_sha256": "fe52b0eb2cc21a3cfece4a3d98880975b3db572c15188f8901941c07e17aea72"
+        }
+      ],
+      "scope": "Named procedural model or counterexample; not exhaustive requirements outside the stated case."
+    },
+    {
+      "theorem": "goat_tail_not_named",
+      "source_references": [
+        "Lev.3.12",
+        "Lev.3.14",
+        "Lev.3.15"
+      ],
+      "witnesses": [
+        {
+          "reference": "Lev.3.12",
+          "hebrew_sha256": "2712f7388167e1f1f45471a2ab7f66c68ba612545e4212c36cc1ca0e44432d9e",
+          "swete_sha256": "78e1c737c48ff9c812c33fc0babd70c44e852a0d5b5df3212c5b8b08862a4f4a"
+        },
+        {
+          "reference": "Lev.3.14",
+          "hebrew_sha256": "34060b5b7644a11ff5319654f8154e7dd426b3df192d806687f8b672dbe6a3c0",
+          "swete_sha256": "772771c0894780c0e9224e4b7f6562dd54e1d275b5961387bd01ab0e7b8e4091"
+        },
+        {
+          "reference": "Lev.3.15",
+          "hebrew_sha256": "cd782ee748b174f3e2ab279bd03a7691a836de1837590dfdb79dc3b129594fa7",
+          "swete_sha256": "10c063f1b0276c583ecbaabe0a4568e747b8dceaf8fd558124527ed587a0012b"
+        }
+      ],
+      "scope": "Named procedural model or counterexample; not exhaustive requirements outside the stated case."
+    },
+    {
+      "theorem": "herd_tail_not_named",
+      "source_references": [
+        "Lev.3.1",
+        "Lev.3.3",
+        "Lev.3.4"
+      ],
+      "witnesses": [
+        {
+          "reference": "Lev.3.1",
+          "hebrew_sha256": "9eb00775fd55c9a5bd5bfa3129514eaec252b5b7740ec6264fc3dfe7980ccdf4",
+          "swete_sha256": "a8e68d974c9c39b59a75ed5342970d9356ad27dfe2f670a336edb05a8ffadec9"
+        },
+        {
+          "reference": "Lev.3.3",
+          "hebrew_sha256": "eddf9828e9a8cd9cc96ea54c25dd87e0e42dd9669cb5502174bfd2cf5e0cafcf",
+          "swete_sha256": "df727b8677c1c0c8a8f1b5b4f12924837c23f65e6d2fc40f57e87798284a6242"
+        },
+        {
+          "reference": "Lev.3.4",
+          "hebrew_sha256": "4722537b7ea99193e6006c04ecf710a1716ff2af35bde35da948b1dda66dce3f",
+          "swete_sha256": "2486c526f8bb4f18554e23ef42e4c2c936965391cf15808fa893345e8bf0c9bd"
+        }
+      ],
+      "scope": "Named procedural model or counterexample; not exhaustive requirements outside the stated case."
+    },
+    {
+      "theorem": "blood_not_fat_allocation",
+      "source_references": [
+        "Lev.3.3",
+        "Lev.3.4",
+        "Lev.3.17"
+      ],
+      "witnesses": [
+        {
+          "reference": "Lev.3.3",
+          "hebrew_sha256": "eddf9828e9a8cd9cc96ea54c25dd87e0e42dd9669cb5502174bfd2cf5e0cafcf",
+          "swete_sha256": "df727b8677c1c0c8a8f1b5b4f12924837c23f65e6d2fc40f57e87798284a6242"
+        },
+        {
+          "reference": "Lev.3.4",
+          "hebrew_sha256": "4722537b7ea99193e6006c04ecf710a1716ff2af35bde35da948b1dda66dce3f",
+          "swete_sha256": "2486c526f8bb4f18554e23ef42e4c2c936965391cf15808fa893345e8bf0c9bd"
+        },
+        {
+          "reference": "Lev.3.17",
+          "hebrew_sha256": "6a781cb913d6b1429960e95f821b7ab390af4fc3a7012d66e8c3ebe44b67d5b4",
+          "swete_sha256": "8a7b07e887cec2713da178240e7722b7a5eecc79881c87405af90a1bcb938da9"
+        }
+      ],
+      "scope": "Named procedural model or counterexample; not exhaustive requirements outside the stated case."
+    },
+    {
+      "theorem": "calling_compatible_with_entry_denial",
+      "source_references": [
+        "Exod.40.35",
+        "Lev.1.1"
+      ],
+      "witnesses": [
+        {
+          "reference": "Exod.40.35",
+          "hebrew_sha256": "7b7640cbe4da2b12de106eb82c06e64fa88277ed385911c7dea10ea12d007633",
+          "swete_sha256": "1cad02188f9284c97473d5b5a8cf3a9b00a8f2b9ecd4327c6b428be292c11c62"
+        },
+        {
+          "reference": "Lev.1.1",
+          "hebrew_sha256": "c12b5da8501bd99ac69719b90e82c7e8ff65edd84089a935bde6189e7ee073a6",
+          "swete_sha256": "f9de6c95f655c6dd2671ba7790be910022f10199f96f57c4f67bd6ea5b819561"
+        }
+      ],
+      "scope": "Named procedural model or counterexample; not exhaustive requirements outside the stated case."
+    },
+    {
+      "theorem": "named_atonement_ascending",
+      "source_references": [
+        "Lev.1.4"
+      ],
+      "witnesses": [
+        {
+          "reference": "Lev.1.4",
+          "hebrew_sha256": "794124bbc5a0d93f0f4ea1b7ff40e78a3376b3ff8985ce2b4b542a327a5d9d5b",
+          "swete_sha256": "fcff0145f46a41723f1f4d016dacc3b7c3c0b045c3ded55374d97aa4530521cf"
+        }
+      ],
+      "scope": "Named procedural model or counterexample; not exhaustive requirements outside the stated case."
+    },
+    {
+      "theorem": "grain_pleasing_aroma_without_named_blood",
+      "source_references": [
+        "Lev.2.2"
+      ],
+      "witnesses": [
+        {
+          "reference": "Lev.2.2",
+          "hebrew_sha256": "1056c70d42bdc03cb1c03132a11c50ff726b2b8ed5db418ad11b785478114cf5",
+          "swete_sha256": "3d5470c58a248e23f4be551bfc56472114f9891396f30ab635b048496bd79b07"
+        }
+      ],
+      "scope": "Named procedural model or counterexample; not exhaustive requirements outside the stated case."
+    },
+    {
+      "theorem": "aroma_not_sufficient_for_explicit_atonement",
+      "source_references": [
+        "Lev.1.4",
+        "Lev.2.2"
+      ],
+      "witnesses": [
+        {
+          "reference": "Lev.1.4",
+          "hebrew_sha256": "794124bbc5a0d93f0f4ea1b7ff40e78a3376b3ff8985ce2b4b542a327a5d9d5b",
+          "swete_sha256": "fcff0145f46a41723f1f4d016dacc3b7c3c0b045c3ded55374d97aa4530521cf"
+        },
+        {
+          "reference": "Lev.2.2",
+          "hebrew_sha256": "1056c70d42bdc03cb1c03132a11c50ff726b2b8ed5db418ad11b785478114cf5",
+          "swete_sha256": "3d5470c58a248e23f4be551bfc56472114f9891396f30ab635b048496bd79b07"
+        }
+      ],
+      "scope": "Named procedural model or counterexample; not exhaustive requirements outside the stated case."
+    }
+  ],
+  "jcs": {
+    "status": "PASS",
+    "tests_passed": 531,
+    "new_tests": 36,
+    "full_exodus_parent_hashes": "PASS",
+    "test_log_sha256": "4214492a3167f9662e2c0b7422a4879053f55091be29093185ecfd0bf4a5ba94",
+    "exodus_reconciliation": {
+      "chapters": 40,
+      "draft_verses": 1213,
+      "bounded_open": 423,
+      "swete_rows": 1165,
+      "primary_pairs": 1161,
+      "without_distinct_primary": 52,
+      "supplemental": 4,
+      "revision_operations": 18,
+      "revised_verses": 17,
+      "family_groups": 12,
+      "family_checks": 65,
+      "new_reception_verses": 7
+    },
+    "leviticus": {
+      "draft_verses": 50,
+      "hebrew_rows": 50,
+      "greek_rows": 50,
+      "paired_rows": 50,
+      "bounded_open": 17,
+      "hebrew_word_elements": 701,
+      "source_controls": 58,
+      "formal_theorems": 43,
+      "nt_reception_verses": 4
+    },
+    "artifacts": {
+      "evidence/exodus-reconciliation.json": "7d1de640e5e19220c639628f8d283284f3e15dff77c7d57195191ce09e35db89",
+      "evidence/leviticus-offerings.json": "5d48cdb2de6e7aedfe96453b7fdd7eb1a0422a8157308ec1b3627250d6c35eff",
+      "translation/exodus-reconciliation-preview.md": "876eacc22bd003451dfe0ebd0df1dd3769fb2533371b8c5c37aab7332ef59475",
+      "translation/leviticus-01-03-candidate.md": "bad361aa40f8ece48d5a82b482fdbb921c8868deb93a2f381bb9bf58a676773a",
+      "sources/leviticus-offerings/registry.json": "be04f20a6397e736f4f7860025f19a70f9a3270a214c175c0559ba9987a17ac0"
+    },
+    "human_approved": 0
+  },
+  "isabelle": "separate thread",
+  "scope": "Full cumulative kernel and JCS regression pass. Exodus source bytes reconstructed in native full order; bounded lexical decisions retained; scoped offering models."
+}

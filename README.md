@@ -7,7 +7,8 @@ This is an inquiry, not a creed or a conclusion. No religious institution, denom
 ## Current state — v0.16 working branch
 - Complete Genesis source: 50 chapters, 1,533 verses, Westminster Leningrad Codex via Open Scriptures Hebrew Bible (OSHB).
 - Original Genesis source bytes and morphology preserved; Git blob and SHA-256 checks verified.
-- Exodus 1–40 (complete book): 1,213 Hebrew-primary drafts; 1,161 distinct primary Hebrew/Swete pairs, 52 without a separate primary pairing (including nine explicitly grouped continuations in 37–40), and four supplemental native rows. Native verse order, split and grouped rows, and edition differences are retained in chapter ledgers. Total draft coverage: 2,746 verses (Genesis 1–50 + Exodus 1–40).
+- Exodus 1–40 (complete book): 1,213 Hebrew-primary drafts; 1,161 distinct primary Hebrew/Swete pairs, 52 without a separate primary pairing (including nine explicitly grouped continuations in 37–40), and four supplemental native rows. Native verse order, split and grouped rows, and edition differences are retained in chapter ledgers. Whole-book reconciliation: both full parent corpus hashes restored, 17 proposed revised verses (18 reversible operations), 423 bounded-open decisions retained.
+- Leviticus 1–3: 50 Hebrew-primary candidates, 50 paired Swete displayed labels, 701 annotated Hebrew word elements. Total draft coverage: 2,796 verses (Genesis 1–50 + Exodus 1–40 + Leviticus 1–3).
 - Genesis 1–50 (all 1,533 verses): preliminary English candidates, verse-level source anchors, and selected ambiguity records. No verse is human approved. This is full-book draft coverage, not a finished translation.
 - A SILO-inspired evidence-governance adapter implements an inspectable model → probe → repair → verify loop. It is a project-specific implementation, not a release of the SILO core.
 - 13 reproducible Genesis-wide lexical probes establish exact occurrence locators, not semantic conclusions.
@@ -363,3 +364,9 @@ Provisional land, selection, succession and birthright overlay: 121 verses revie
 ## Checkpoint 068 — sanctuary completion, inspection and presence
 
 [Exodus 37–40 report](docs/EXODUS_SANCTUARY_COMPLETION_INSPECTION_PRESENCE.md), [candidate](translation/exodus-37-40-candidate.md), [evidence ledger](evidence/exodus-completion.json), [Lean receipt](formal/exodus-completion-lean-receipt.json). 141 drafts, 125 native Swete rows, 122 primary pairs, nine grouped continuations, ten unmapped labels, three supplemental rows, 85 exact source controls, 33 plan–execution pairs, 18 retained NT verses and 55 scoped Lean theorems. Cumulative L-Tunnell build PASS (750 jobs, 49,010 audited declarations); 495 cumulative JCS tests PASS. Exodus draft coverage complete; proceed to whole-book reconciliation. Preserve the distinct gold/bronze and court-length readings, women serving/fasting, and the distinct access conditions in the final cloud episode.
+
+## Checkpoint 069 — Exodus reconciliation and Leviticus opening
+
+[Exodus reconciliation](docs/EXODUS_RECONCILIATION.md), [whole-book overlay preview](translation/exodus-reconciliation-preview.md), [reconciliation ledger](evidence/exodus-reconciliation.json). Both complete source parent hashes reproduced, including cross-chapter interleaving; 18 reversible operations across 17 verses, 65 source anchors across 12 groups; 2 Cor 3:7–13 exact witness recovered and prior 14–18 overlaps checked. The earlier draft records remain unchanged.
+
+[Leviticus offerings](docs/LEVITICUS_OFFERING_KINDS.md), [1–3 candidate](translation/leviticus-01-03-candidate.md), [source ledger](evidence/leviticus-offerings.json), [Lean receipt](formal/exodus-reconciliation-leviticus-lean-receipt.json). 50 drafts, 58 source controls, 43 scoped theorems, four NT reception witnesses. L-Tunnell Lean 0.87.0: 752 jobs, 49,353 audited declarations, 110 regression files PASS; 531 cumulative JCS tests PASS. Next: Leviticus 4–6.

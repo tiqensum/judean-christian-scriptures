@@ -1,0 +1,11 @@
+# Leviticus 1–3 — ascending, grain and well-being offerings
+
+Exodus 40:35 records Moses unable to enter the cloud-filled tent; Lev 1:1 introduces YHWH speaking to Moses from the tent. Speech from there does not imply that Moses entered during the filling episode.
+
+Leviticus supplies three named offering families. The ascending offering (olah; Greek holokautoma/kartoma) has herd, flock and bird branches; herd/flock males unblemished, with the whole prepared animal offered. Blood handling varies in the bird branch (Hebrew altar wall, Greek base). Lev 1:4 explicitly joins hand-laying, acceptance and atonement for the offerer. It does not itself name a transfer of punishment or explain every sacrificial mechanism.
+
+Grain offering (cultic minchah) begins with a nephesh, a person bringing an offering. Flour, oil, frankincense and memorial portion occur in specified cases; the remainder is assigned to Aaron and his sons, most holy. The salt of the covenant is required. Lev 2:11–12 distinguishes the altar-fire restriction on leaven and honey from bringing them as first produce; 2:14–16 has a distinct firstfruits grain case, not a contradiction. Grain offering does not name blood or kipper in this chapter, so pleasing aroma cannot be identified with an explicit atonement statement across all kinds.
+
+Well-being offering (shelamim; Greek thysia soteriou) permits male or female, unblemished herd or flock. Blood and specified fat portions, not the whole animal, are named. The lamb has a separate fat-tail instruction; the goat does not. Hebrew describes a food offering in 3:11,16; Greek uses aroma language. Lev 3:17 prohibits fat and blood in the stated generational/dwelling scope.
+
+50 Hebrew-primary candidates, 50 Greek paired displayed labels, 701 OSHB word elements, 58 source controls, 17 bounded-open lexical decisions, 43 scoped Lean theorems. Greek display is from Swete 1909 via BibleHub/Wong, whose versification is adjusted; note the independent digital transcription defect in 1:4 (not an ancient variant). OSHB annotated source elements preserved. Eph 5:2 and Rom 12:1 exact Nestle 1904 words retained alongside previous Heb 9:12 and 10:1 witnesses; later usages are reception edges, not axioms imposed on Torah. Next: Lev 4–6, purification and reparation offerings, including distinction between sin, guilt, atonement and forgiveness.

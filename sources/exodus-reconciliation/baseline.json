@@ -1,0 +1,67 @@
+[
+  {
+    "path": "evidence/exodus-opening.json",
+    "sha256": "71e80dba806cc383510062d4e59b6899e004525ab48458b6b68f56e768e6e888",
+    "checkpoint": "056"
+  },
+  {
+    "path": "evidence/exodus-first-audience.json",
+    "sha256": "15aea413ef411d5024c362c9d5ca6cbaf3f8bb98bb27809b360e066d87aa7834",
+    "checkpoint": "057"
+  },
+  {
+    "path": "evidence/exodus-plagues.json",
+    "sha256": "4ca7f95e26e675a7bc741731a12b1a721eb93d3ce4db28bd04d46046e96992ab",
+    "checkpoint": "058"
+  },
+  {
+    "path": "evidence/exodus-passover.json",
+    "sha256": "c2b28f46bc7724981fd089ab89b34b056a1c7a6a74579d2e03584b1dc11048bd",
+    "checkpoint": "059"
+  },
+  {
+    "path": "evidence/exodus-sea.json",
+    "sha256": "2452295f1eb9f78d33a33a499a14b5e02ebed396d4b46ad3a166bbb6b6f57ebb",
+    "checkpoint": "060"
+  },
+  {
+    "path": "evidence/exodus-manna-governance.json",
+    "sha256": "55d4fa85ac5df227c831d9dd336d6256b2914fcbef7b3464281308ffe82db3a8",
+    "checkpoint": "061"
+  },
+  {
+    "path": "evidence/exodus-sinai.json",
+    "sha256": "74cdf02997708fcfde86822d6b1e49a03a2981d0448c8cbcd4f8414933c422f9",
+    "checkpoint": "062"
+  },
+  {
+    "path": "evidence/exodus-ratification.json",
+    "sha256": "92772017b8a4af8cd972bace13610032ca4a4d7df24da67153a53dba6120312a",
+    "checkpoint": "063"
+  },
+  {
+    "path": "evidence/exodus-sanctuary.json",
+    "sha256": "58b16640251872caed093fe05390862742091d171a8e2f6a8f099036b9a3c05d",
+    "checkpoint": "064"
+  },
+  {
+    "path": "evidence/exodus-priesthood.json",
+    "sha256": "7f605eaaab685fdab29b394599a50ff8ceb91aedc9e4fa60e8e0ec64c6130e17",
+    "checkpoint": "065"
+  },
+  {
+    "path": "evidence/exodus-intercession.json",
+    "sha256": "c70954a99196c8a0e0172719fe71fbc7be5bf78d98f3f59db9c1f00256c01345",
+    "checkpoint": "066"
+  },
+  {
+    "path": "evidence/exodus-renewal.json",
+    "sha256": "c901103a84e8abb17499eeb0e9ac4c3355cb99410bb37b98c9f191832c56e76a",
+    "checkpoint": "067"
+  },
+  {
+    "path": "evidence/exodus-completion.json",
+    "sha256": "c24f2fefea3bbf199b10c9a146d415f63a8cf0cdd825c5e9a79768b633f856eb",
+    "checkpoint": "068"
+  }
+]
