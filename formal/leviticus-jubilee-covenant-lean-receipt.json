@@ -1,0 +1,34 @@
+{
+  "checkpoint": "077",
+  "base_checkpoint": "076",
+  "version": "0.95.0",
+  "runtime": "L-Tunnell WSL Ubuntu Lean 4.36.0",
+  "source_module": "ScriptureLean/Studies/Leviticus/JubileeCovenantValuation.lean",
+  "module_sha256": "c7a5ef3f84e54f0d435a372d889b4a76665d677bc0c1aab8e233357eeb727895",
+  "formal_copy_sha256": "c7a5ef3f84e54f0d435a372d889b4a76665d677bc0c1aab8e233357eeb727895",
+  "focused": "PASS",
+  "cumulative_build": "PASS",
+  "build_jobs": 768,
+  "compiled_declarations_audited": 52728,
+  "release_audit": "PASS; no project-declared axioms or sorry found",
+  "regression_files": 110,
+  "regression": "PASS; output byte-identical to checkpoint 076",
+  "jcs_tests": 712,
+  "jcs_tests_status": "PASS",
+  "new_scoped_theorems": 57,
+  "log_sha256": {
+    "focused077.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "build077.log": "466a3536b08cd40a4509c616c5e4336b442aa4fe1940501fab55fababf331d84",
+    "audit077.log": "7b3668f5fabb4d7bb8652616a98a3ce34e8ea9ace3967ea51c004d02cb6f1415",
+    "regression077.log": "79238c8d64a5fe88ed7519ff0d1b7667ff9a0b1597315e5d51a455b5588c4ed2"
+  },
+  "jcs_log_sha256": "894c39c26a0383c10c64831d6ce3c8ef75c0bf635c1afe81e51c2a0027118587",
+  "book_coverage": {
+    "leviticus_native_verses": 859,
+    "unique_displayed_swete_rows": 859,
+    "parent_native_order_verified": true,
+    "ledger_sha256": "888ece019fb56f5c46a96f1d1a37c342cd77391708d913c16823e01c384cdb3f"
+  },
+  "isabelle": "separate modular stream; unchanged",
+  "translation_release": "BLOCKED"
+}

@@ -1,0 +1,4408 @@
+{
+  "checkpoint": "077",
+  "scope": "Native verse and unique displayed Swete row coverage, not a completed semantic reconciliation or human approval.",
+  "parent_oshb_git_blob": "71dca6003694912dd283b5d4f7e98d0790a123f6",
+  "native_chapter_counts": {
+    "1": 17,
+    "2": 16,
+    "3": 17,
+    "4": 35,
+    "5": 26,
+    "6": 23,
+    "7": 38,
+    "8": 36,
+    "9": 24,
+    "10": 20,
+    "11": 47,
+    "12": 8,
+    "13": 59,
+    "14": 57,
+    "15": 33,
+    "16": 34,
+    "17": 16,
+    "18": 30,
+    "19": 37,
+    "20": 27,
+    "21": 24,
+    "22": 33,
+    "23": 44,
+    "24": 23,
+    "25": 55,
+    "26": 46,
+    "27": 34
+  },
+  "native_verses": 859,
+  "unique_swete_rows": 859,
+  "segments": [
+    {
+      "file": "evidence/leviticus-offerings.json",
+      "sha256": "5d48cdb2de6e7aedfe96453b7fdd7eb1a0422a8157308ec1b3627250d6c35eff",
+      "checkpoint": "069",
+      "first": "Lev.1.1",
+      "last": "Lev.3.17",
+      "rows": 50
+    },
+    {
+      "file": "evidence/leviticus-purification.json",
+      "sha256": "8fbf15f4a97e0f57199f72b8dc06a25e96c40b0fdea2c1f89935fc5ea3ff702c",
+      "checkpoint": "070",
+      "first": "Lev.4.1",
+      "last": "Lev.6.23",
+      "rows": 84
+    },
+    {
+      "file": "evidence/leviticus-consecration.json",
+      "sha256": "7c9f80005f826ed51ece42bb128d6649584957b14b8956d12c0db2e0c711adb1",
+      "checkpoint": "071",
+      "first": "Lev.7.1",
+      "last": "Lev.9.24",
+      "rows": 98
+    },
+    {
+      "file": "evidence/leviticus-holiness.json",
+      "sha256": "e1b76dd7f616ba9f0ccb666e757d9a4da375e0c2b8fc2491296fa8816ebb221a",
+      "checkpoint": "072",
+      "first": "Lev.10.1",
+      "last": "Lev.12.8",
+      "rows": 75
+    },
+    {
+      "file": "evidence/leviticus-examination.json",
+      "sha256": "5ac5b002b5050af794657fa3f532745edea12e59288019a98fdeb805aec5f17e",
+      "checkpoint": "073",
+      "first": "Lev.13.1",
+      "last": "Lev.15.33",
+      "rows": 149
+    },
+    {
+      "file": "evidence/leviticus-atonement.json",
+      "sha256": "5a9528a15585be65de18076c5355b7706127a035bafbce451a98a26fa83b6bf2",
+      "checkpoint": "074",
+      "first": "Lev.16.1",
+      "last": "Lev.18.30",
+      "rows": 80
+    },
+    {
+      "file": "evidence/leviticus-holiness-justice.json",
+      "sha256": "741363707021bf020110209d656b662fa5cb5165048f22b9126d0217e1393e34",
+      "checkpoint": "075",
+      "first": "Lev.19.1",
+      "last": "Lev.21.24",
+      "rows": 88
+    },
+    {
+      "file": "evidence/leviticus-appointed-times.json",
+      "sha256": "515b8692b4dda4a003098996cbe20d0501bffe34e8572142d96e60cb63362009",
+      "checkpoint": "076",
+      "first": "Lev.22.1",
+      "last": "Lev.24.23",
+      "rows": 100
+    },
+    {
+      "file": "evidence/leviticus-jubilee-covenant.json",
+      "sha256": "a628b6913c23bf0c57e456d4057038aa928a444d77b36d982ee8958ad0f40a14",
+      "checkpoint": "077",
+      "first": "Lev.25.1",
+      "last": "Lev.27.34",
+      "rows": 135
+    }
+  ],
+  "verse_index": {
+    "Lev.1.1": {
+      "ledger": "evidence/leviticus-offerings.json",
+      "displayed_swete": "1.1",
+      "candidate_sha256": "f2e993c9e042d55ea52deb1b83450e524434779c72e310bd729a8e3a677e6bb7"
+    },
+    "Lev.1.2": {
+      "ledger": "evidence/leviticus-offerings.json",
+      "displayed_swete": "1.2",
+      "candidate_sha256": "01727d6cd105bfcf395d88523f276a8ece60e55bbfa92a7751d096f37ef79ae0"
+    },
+    "Lev.1.3": {
+      "ledger": "evidence/leviticus-offerings.json",
+      "displayed_swete": "1.3",
+      "candidate_sha256": "48a2df207eca8ecf18a0e0aeda43d53448c6d46320232790d501a2fbb1291464"
+    },
+    "Lev.1.4": {
+      "ledger": "evidence/leviticus-offerings.json",
+      "displayed_swete": "1.4",
+      "candidate_sha256": "2135c9751eb2499080173692409b8da0a665fd2bb51b557b297dae195f8243cb"
+    },
+    "Lev.1.5": {
+      "ledger": "evidence/leviticus-offerings.json",
+      "displayed_swete": "1.5",
+      "candidate_sha256": "132b7d7e07cfa1b65cf893eeb6b4e33b052de9755f344f64d10535177dfd1ed3"
+    },
+    "Lev.1.6": {
+      "ledger": "evidence/leviticus-offerings.json",
+      "displayed_swete": "1.6",
+      "candidate_sha256": "639a8ae97cfd5182ba56d12abcc524756702f2378f48c9a434c2bd80ef161c7c"
+    },
+    "Lev.1.7": {
+      "ledger": "evidence/leviticus-offerings.json",
+      "displayed_swete": "1.7",
+      "candidate_sha256": "9227ee5e5849db202f6cf4648b53263bbcd9665f81279054c54318728db9e8bb"
+    },
+    "Lev.1.8": {
+      "ledger": "evidence/leviticus-offerings.json",
+      "displayed_swete": "1.8",
+      "candidate_sha256": "dfd6d1a002920214cbf9a4ad4184aba5a544e28e777d6ac8cad3d74fef960281"
+    },
+    "Lev.1.9": {
+      "ledger": "evidence/leviticus-offerings.json",
+      "displayed_swete": "1.9",
+      "candidate_sha256": "456fadbeafe6e1745aa2bb803dbb55fb7580c14b0365bd8a2b97706b9d4f8fbb"
+    },
+    "Lev.1.10": {
+      "ledger": "evidence/leviticus-offerings.json",
+      "displayed_swete": "1.10",
+      "candidate_sha256": "0218b6c88ba4414b697e1c33316496483c4bf429a415d37b3d96f6cde7f8ed84"
+    },
+    "Lev.1.11": {
+      "ledger": "evidence/leviticus-offerings.json",
+      "displayed_swete": "1.11",
+      "candidate_sha256": "f896ebf3262054c25f8c1ef866ca77cb05b3e9e9747e3b701d007936ddd5c3e8"
+    },
+    "Lev.1.12": {
+      "ledger": "evidence/leviticus-offerings.json",
+      "displayed_swete": "1.12",
+      "candidate_sha256": "e8beaf34f2163153a780c7ca7ca6cb4e2a90d87e673003d058322fe348891156"
+    },
+    "Lev.1.13": {
+      "ledger": "evidence/leviticus-offerings.json",
+      "displayed_swete": "1.13",
+      "candidate_sha256": "6f5f1db67ae34f3f17ab3b35314bfd5b7a5b87cc6f5c8546948753ecc008f282"
+    },
+    "Lev.1.14": {
+      "ledger": "evidence/leviticus-offerings.json",
+      "displayed_swete": "1.14",
+      "candidate_sha256": "a64cfdce266837060c572d7b47157904d3e9c65f3f4ba13bb64252be88b0f797"
+    },
+    "Lev.1.15": {
+      "ledger": "evidence/leviticus-offerings.json",
+      "displayed_swete": "1.15",
+      "candidate_sha256": "8b7224cc4008796a37abdfb86f4441826e2e597b49cd2b682a4361af37b7ebf9"
+    },
+    "Lev.1.16": {
+      "ledger": "evidence/leviticus-offerings.json",
+      "displayed_swete": "1.16",
+      "candidate_sha256": "1d6a3646da243946ead6da8ed06da2923202d3fca777857c8342bc9e1d95d25b"
+    },
+    "Lev.1.17": {
+      "ledger": "evidence/leviticus-offerings.json",
+      "displayed_swete": "1.17",
+      "candidate_sha256": "073458a0790b929a0d8e2598f3d94dedd505cddbe31cc2e4a49a512f69a95e3b"
+    },
+    "Lev.2.1": {
+      "ledger": "evidence/leviticus-offerings.json",
+      "displayed_swete": "2.1",
+      "candidate_sha256": "7924f6a47176a423f52c5de495fe203461db3ff0ae5381225f6048f48495ff3e"
+    },
+    "Lev.2.2": {
+      "ledger": "evidence/leviticus-offerings.json",
+      "displayed_swete": "2.2",
+      "candidate_sha256": "39fb035a5150f6aea987b9c15375d22b926a72c91623db54112b87b02afa9019"
+    },
+    "Lev.2.3": {
+      "ledger": "evidence/leviticus-offerings.json",
+      "displayed_swete": "2.3",
+      "candidate_sha256": "6db8621976e4ca073c16c563dc78ae969a057397fcfeaf4f0d59aa76853f0bff"
+    },
+    "Lev.2.4": {
+      "ledger": "evidence/leviticus-offerings.json",
+      "displayed_swete": "2.4",
+      "candidate_sha256": "063490bb64846c5c7a58925d325ca43817c4c52deee09bbfa116aca06a1fd288"
+    },
+    "Lev.2.5": {
+      "ledger": "evidence/leviticus-offerings.json",
+      "displayed_swete": "2.5",
+      "candidate_sha256": "736abc1259a4b0ce66e85dede18a7f315f1a43a2434ca5db26bf877deb6cc87c"
+    },
+    "Lev.2.6": {
+      "ledger": "evidence/leviticus-offerings.json",
+      "displayed_swete": "2.6",
+      "candidate_sha256": "8d1f72f4448d1245f384b22732fa76b4d3355c1f59c851bf735320d07dc53f21"
+    },
+    "Lev.2.7": {
+      "ledger": "evidence/leviticus-offerings.json",
+      "displayed_swete": "2.7",
+      "candidate_sha256": "e5c33bcdae3bc37844e3db8894e1f3d8a0978ae6e807d7e6110210f1e5fd6cf2"
+    },
+    "Lev.2.8": {
+      "ledger": "evidence/leviticus-offerings.json",
+      "displayed_swete": "2.8",
+      "candidate_sha256": "5091380cfa274aa6b6562bea567bcebfa47d0ea8eaef1fd6c6d13a68880177ec"
+    },
+    "Lev.2.9": {
+      "ledger": "evidence/leviticus-offerings.json",
+      "displayed_swete": "2.9",
+      "candidate_sha256": "9ac1b4396df7be9b66e9bc0f57748a3445ce858e0ffbbd62e04d6cc885e2c2c8"
+    },
+    "Lev.2.10": {
+      "ledger": "evidence/leviticus-offerings.json",
+      "displayed_swete": "2.10",
+      "candidate_sha256": "6db8621976e4ca073c16c563dc78ae969a057397fcfeaf4f0d59aa76853f0bff"
+    },
+    "Lev.2.11": {
+      "ledger": "evidence/leviticus-offerings.json",
+      "displayed_swete": "2.11",
+      "candidate_sha256": "7fe4ea44e393ec21a9c35ce7879901e5de5c956ae537648d8b0b51eff0fd5585"
+    },
+    "Lev.2.12": {
+      "ledger": "evidence/leviticus-offerings.json",
+      "displayed_swete": "2.12",
+      "candidate_sha256": "97a81c67da116fa53a11d61b612fb64fffef1d5d6cb3e2606db546f847aa0699"
+    },
+    "Lev.2.13": {
+      "ledger": "evidence/leviticus-offerings.json",
+      "displayed_swete": "2.13",
+      "candidate_sha256": "7be021911726b9ec1aa70d1f1c26a56488e903bfff72ac5b5478ce0d4ae23ce1"
+    },
+    "Lev.2.14": {
+      "ledger": "evidence/leviticus-offerings.json",
+      "displayed_swete": "2.14",
+      "candidate_sha256": "b419481f34a95814796845aa344d0e88029a09fbead5c28775397af29de6d11d"
+    },
+    "Lev.2.15": {
+      "ledger": "evidence/leviticus-offerings.json",
+      "displayed_swete": "2.15",
+      "candidate_sha256": "3d4fb8e3244c6681ffc3622efa245e4f944d7a65e81a626a0e507fa606a21f35"
+    },
+    "Lev.2.16": {
+      "ledger": "evidence/leviticus-offerings.json",
+      "displayed_swete": "2.16",
+      "candidate_sha256": "1839021bc9ad672ed3d0d9bc82655f82c85a5c23c4efe129117a64804d64dc0d"
+    },
+    "Lev.3.1": {
+      "ledger": "evidence/leviticus-offerings.json",
+      "displayed_swete": "3.1",
+      "candidate_sha256": "f6859ca09b3d24822e67a7c15485eed5d6e989f8dff316c3a50a42b715739d62"
+    },
+    "Lev.3.2": {
+      "ledger": "evidence/leviticus-offerings.json",
+      "displayed_swete": "3.2",
+      "candidate_sha256": "78c187ad71e4257fce64f8cfca1ab2f54f068ebae4a0b322b935f6fba2119b50"
+    },
+    "Lev.3.3": {
+      "ledger": "evidence/leviticus-offerings.json",
+      "displayed_swete": "3.3",
+      "candidate_sha256": "b60973d665638ba42c46c2d057ddeb48519523714ff46eb331be2a29fdcfa24b"
+    },
+    "Lev.3.4": {
+      "ledger": "evidence/leviticus-offerings.json",
+      "displayed_swete": "3.4",
+      "candidate_sha256": "237a3ba9a4958f17e6165893b76155af807dd085b9bf50fda4b3a82ada5b118f"
+    },
+    "Lev.3.5": {
+      "ledger": "evidence/leviticus-offerings.json",
+      "displayed_swete": "3.5",
+      "candidate_sha256": "35c7de436d76907ba9992fe45744e2890ec34ac657cdd9d12d9efc1729c5269b"
+    },
+    "Lev.3.6": {
+      "ledger": "evidence/leviticus-offerings.json",
+      "displayed_swete": "3.6",
+      "candidate_sha256": "549938f58af13d315926f5885796d6ed572b46aa50004b60339d92e9b7a34ed9"
+    },
+    "Lev.3.7": {
+      "ledger": "evidence/leviticus-offerings.json",
+      "displayed_swete": "3.7",
+      "candidate_sha256": "0f9a1a208a20f687ed1daa57aa297e2d638307f1ac66326ca0066f944f01a3db"
+    },
+    "Lev.3.8": {
+      "ledger": "evidence/leviticus-offerings.json",
+      "displayed_swete": "3.8",
+      "candidate_sha256": "99ad7d3f6972fd52fc28b08009cf53b89ae5a99a1057dfa68593f16aa19b5c3d"
+    },
+    "Lev.3.9": {
+      "ledger": "evidence/leviticus-offerings.json",
+      "displayed_swete": "3.9",
+      "candidate_sha256": "1495a7f9e175a23316ab05ac9b3ea225d3bb168959f892cb83cdbbc948a4e37d"
+    },
+    "Lev.3.10": {
+      "ledger": "evidence/leviticus-offerings.json",
+      "displayed_swete": "3.10",
+      "candidate_sha256": "237a3ba9a4958f17e6165893b76155af807dd085b9bf50fda4b3a82ada5b118f"
+    },
+    "Lev.3.11": {
+      "ledger": "evidence/leviticus-offerings.json",
+      "displayed_swete": "3.11",
+      "candidate_sha256": "693dfa77039693af3a42d2b5b51b907c200e10448a5b639aedc983e5c61e3483"
+    },
+    "Lev.3.12": {
+      "ledger": "evidence/leviticus-offerings.json",
+      "displayed_swete": "3.12",
+      "candidate_sha256": "1c48b81db08d02c0a9b1755da98d23bcf8cb68477b9131f2f54a62687057de76"
+    },
+    "Lev.3.13": {
+      "ledger": "evidence/leviticus-offerings.json",
+      "displayed_swete": "3.13",
+      "candidate_sha256": "d5f632d79c718c70e535beb69b0fc4c311ef681c39105c8e112e304778f5c0ea"
+    },
+    "Lev.3.14": {
+      "ledger": "evidence/leviticus-offerings.json",
+      "displayed_swete": "3.14",
+      "candidate_sha256": "383230ccc4bf1a087117b5ca291ce89072e56101ac220b8bcbbcc7dc11e61996"
+    },
+    "Lev.3.15": {
+      "ledger": "evidence/leviticus-offerings.json",
+      "displayed_swete": "3.15",
+      "candidate_sha256": "237a3ba9a4958f17e6165893b76155af807dd085b9bf50fda4b3a82ada5b118f"
+    },
+    "Lev.3.16": {
+      "ledger": "evidence/leviticus-offerings.json",
+      "displayed_swete": "3.16",
+      "candidate_sha256": "d166b4d816167a9b83d1c120d09d028bf097771d1a9c9ea170fdc6ca765807a9"
+    },
+    "Lev.3.17": {
+      "ledger": "evidence/leviticus-offerings.json",
+      "displayed_swete": "3.17",
+      "candidate_sha256": "2215868205bd94a5b8199b1a3d2f9cf038313ecdd96df8837a086e5f944dd221"
+    },
+    "Lev.4.1": {
+      "ledger": "evidence/leviticus-purification.json",
+      "displayed_swete": "4.1",
+      "candidate_sha256": "7d0c918007b38e791580bdfbc93180c3f91bcef2b28ef663eb3dd0378921b9c9"
+    },
+    "Lev.4.2": {
+      "ledger": "evidence/leviticus-purification.json",
+      "displayed_swete": "4.2",
+      "candidate_sha256": "5d0b62483d37ba47e229cf010b782cca442986ab30c581c6053d3d8acea6f7a7"
+    },
+    "Lev.4.3": {
+      "ledger": "evidence/leviticus-purification.json",
+      "displayed_swete": "4.3",
+      "candidate_sha256": "0f62db8bfaa15c47bb887da4aa14c6a5529a454f884fa2a4d62c8c25845ccb7a"
+    },
+    "Lev.4.4": {
+      "ledger": "evidence/leviticus-purification.json",
+      "displayed_swete": "4.4",
+      "candidate_sha256": "6ae2e47158c4b89d71e6265c4aac7b423a8c0ad5afd33ee18b578a67737f0797"
+    },
+    "Lev.4.5": {
+      "ledger": "evidence/leviticus-purification.json",
+      "displayed_swete": "4.5",
+      "candidate_sha256": "11d0639fa5edbf00769cd571b74af2cd9dc90b6b8d9fa3c1234417edfdc27dea"
+    },
+    "Lev.4.6": {
+      "ledger": "evidence/leviticus-purification.json",
+      "displayed_swete": "4.6",
+      "candidate_sha256": "38da4f111a4dfb7823d8682cd7d3fbc670f75ad65d560e5db1bd952e8748331f"
+    },
+    "Lev.4.7": {
+      "ledger": "evidence/leviticus-purification.json",
+      "displayed_swete": "4.7",
+      "candidate_sha256": "0d86789f791eb1444a586c5b258a6f42b0e5a9c60c36bcbfe307d503199f66af"
+    },
+    "Lev.4.8": {
+      "ledger": "evidence/leviticus-purification.json",
+      "displayed_swete": "4.8",
+      "candidate_sha256": "490ebe648404293ca12091f3df7d3a835793cdc35238198bd07181cb2e71d051"
+    },
+    "Lev.4.9": {
+      "ledger": "evidence/leviticus-purification.json",
+      "displayed_swete": "4.9",
+      "candidate_sha256": "6d3989cec2a5a74961761153779506b87e5a086895b2df16fba4d9d19df57a58"
+    },
+    "Lev.4.10": {
+      "ledger": "evidence/leviticus-purification.json",
+      "displayed_swete": "4.10",
+      "candidate_sha256": "6d0754e5e20e2b8efbfb217f45d134f1d0409399cbc590f3096d4a437cd0564b"
+    },
+    "Lev.4.11": {
+      "ledger": "evidence/leviticus-purification.json",
+      "displayed_swete": "4.11",
+      "candidate_sha256": "a45d38a8e442c59738e64ee03201dd870601f26c76f5c379469044aa6e2f09e7"
+    },
+    "Lev.4.12": {
+      "ledger": "evidence/leviticus-purification.json",
+      "displayed_swete": "4.12",
+      "candidate_sha256": "7e360bbf1754b9570d3f09f69f1e176797fbd0493cc38a5da52f60873c699867"
+    },
+    "Lev.4.13": {
+      "ledger": "evidence/leviticus-purification.json",
+      "displayed_swete": "4.13",
+      "candidate_sha256": "3eadb67590b218cba1815504c96d1d851442132b031b9cbb75762cba53bc0ddf"
+    },
+    "Lev.4.14": {
+      "ledger": "evidence/leviticus-purification.json",
+      "displayed_swete": "4.14",
+      "candidate_sha256": "92745d753bb819123f53a148bb85af8ebd158e64c00bf30753b59765c29a8d9c"
+    },
+    "Lev.4.15": {
+      "ledger": "evidence/leviticus-purification.json",
+      "displayed_swete": "4.15",
+      "candidate_sha256": "d9dca25c106f1da4e714209dec90a7033850537f26206aadafc5aa58bf93d639"
+    },
+    "Lev.4.16": {
+      "ledger": "evidence/leviticus-purification.json",
+      "displayed_swete": "4.16",
+      "candidate_sha256": "5e44f52fba969cf2e149c3b82c5412908a61c16dfa856ca30c979a39cca60e95"
+    },
+    "Lev.4.17": {
+      "ledger": "evidence/leviticus-purification.json",
+      "displayed_swete": "4.17",
+      "candidate_sha256": "09c86d3873515520bc605ecee3e5973ac1a0eeedeb3adef2c5f6c9b2c7c96e5b"
+    },
+    "Lev.4.18": {
+      "ledger": "evidence/leviticus-purification.json",
+      "displayed_swete": "4.18",
+      "candidate_sha256": "2123150a202ebb881fe9cb694d0283089f87fa9c89f107565b6733ebf393e4cb"
+    },
+    "Lev.4.19": {
+      "ledger": "evidence/leviticus-purification.json",
+      "displayed_swete": "4.19",
+      "candidate_sha256": "fd6c243952a7031a2c40674011c31eb82d16a106adbbe2430531999fa0fe641b"
+    },
+    "Lev.4.20": {
+      "ledger": "evidence/leviticus-purification.json",
+      "displayed_swete": "4.20",
+      "candidate_sha256": "043d1948d28586df0904f22aaaffbf7aaee0ae409e716b40b72319d2f6f1724e"
+    },
+    "Lev.4.21": {
+      "ledger": "evidence/leviticus-purification.json",
+      "displayed_swete": "4.21",
+      "candidate_sha256": "1b73b9e451a1047b83fc543633ae6999c89d4c54f29f51dd3254c9c1977f6271"
+    },
+    "Lev.4.22": {
+      "ledger": "evidence/leviticus-purification.json",
+      "displayed_swete": "4.22",
+      "candidate_sha256": "df832cdc7df83b2aea326489d9fd1ae7df80f618bffee2f73258c883ca2aa034"
+    },
+    "Lev.4.23": {
+      "ledger": "evidence/leviticus-purification.json",
+      "displayed_swete": "4.23",
+      "candidate_sha256": "8a40d0c57e2a6953864eb825079cad59500ea07465d141015d9af6122cde2975"
+    },
+    "Lev.4.24": {
+      "ledger": "evidence/leviticus-purification.json",
+      "displayed_swete": "4.24",
+      "candidate_sha256": "e37cb04cb0d670d0b872c95c6b0b78b975fbb3335ed1aab3e0b75c641b1db153"
+    },
+    "Lev.4.25": {
+      "ledger": "evidence/leviticus-purification.json",
+      "displayed_swete": "4.25",
+      "candidate_sha256": "cd1d547092d172c905b381bd14c20a66023b9bc9752bf26521c44d188bcc0753"
+    },
+    "Lev.4.26": {
+      "ledger": "evidence/leviticus-purification.json",
+      "displayed_swete": "4.26",
+      "candidate_sha256": "fcbf6cc5a7838f36f21d0a6308ba60f786586d5957b311085d141605197d230d"
+    },
+    "Lev.4.27": {
+      "ledger": "evidence/leviticus-purification.json",
+      "displayed_swete": "4.27",
+      "candidate_sha256": "bd1c9f293fe8118b110033a3de2a7b831d53fc9d14cbdd0115fde3f4f54a4363"
+    },
+    "Lev.4.28": {
+      "ledger": "evidence/leviticus-purification.json",
+      "displayed_swete": "4.28",
+      "candidate_sha256": "37e5ec067f43db098f0d551ad366552d8743bf7062f33bd28ed605769445c490"
+    },
+    "Lev.4.29": {
+      "ledger": "evidence/leviticus-purification.json",
+      "displayed_swete": "4.29",
+      "candidate_sha256": "4fd09b21349199c6d81c1f495c7bd9daec47352383c3606c16430a49a93e758f"
+    },
+    "Lev.4.30": {
+      "ledger": "evidence/leviticus-purification.json",
+      "displayed_swete": "4.30",
+      "candidate_sha256": "9624e724428d627fe7428cbf8dce9d2a676c8714bb7e4444900b4d08f98a9134"
+    },
+    "Lev.4.31": {
+      "ledger": "evidence/leviticus-purification.json",
+      "displayed_swete": "4.31",
+      "candidate_sha256": "56b1b3947f280d459e1a009a424cc39b97d9e7ba72adbf3720a893c2be837732"
+    },
+    "Lev.4.32": {
+      "ledger": "evidence/leviticus-purification.json",
+      "displayed_swete": "4.32",
+      "candidate_sha256": "5e17dddf2fe87f459054c408436580d24dbdcca1c928413abce3195ee7abefb9"
+    },
+    "Lev.4.33": {
+      "ledger": "evidence/leviticus-purification.json",
+      "displayed_swete": "4.33",
+      "candidate_sha256": "867306de4a4d0e08f858b4da37957bc0ec38cc5f0c056ebcab34b18e06124380"
+    },
+    "Lev.4.34": {
+      "ledger": "evidence/leviticus-purification.json",
+      "displayed_swete": "4.34",
+      "candidate_sha256": "4e0836ac15e4b23b50a735f09a060efeb0b672c76067f8ad021df37a938b61c0"
+    },
+    "Lev.4.35": {
+      "ledger": "evidence/leviticus-purification.json",
+      "displayed_swete": "4.35",
+      "candidate_sha256": "09a3246d7aec12a3a710e04225dc4f085a5257496e55168cbe84cdb048813d75"
+    },
+    "Lev.5.1": {
+      "ledger": "evidence/leviticus-purification.json",
+      "displayed_swete": "5.1",
+      "candidate_sha256": "ca2300dd83c7465df5f7254501a121400ecd4d338ccd5beb956836022a514b44"
+    },
+    "Lev.5.2": {
+      "ledger": "evidence/leviticus-purification.json",
+      "displayed_swete": "5.2",
+      "candidate_sha256": "f23639f616deb2213d1a7f3c468c5fc08d029d457b2cff8c1397140d6a0e641b"
+    },
+    "Lev.5.3": {
+      "ledger": "evidence/leviticus-purification.json",
+      "displayed_swete": "5.3",
+      "candidate_sha256": "d4745057518ca123ab8044bc55ae7f0ba02a78fdfd476e70ef18efdbc466f1ba"
+    },
+    "Lev.5.4": {
+      "ledger": "evidence/leviticus-purification.json",
+      "displayed_swete": "5.4",
+      "candidate_sha256": "7031dc7987d5598833d8a3bf1059dd374232777dae067a67e9e4b0fcb0081274"
+    },
+    "Lev.5.5": {
+      "ledger": "evidence/leviticus-purification.json",
+      "displayed_swete": "5.5",
+      "candidate_sha256": "ef75fa96d5af0d5f6ba1332da9a236fea29c99ed17b8eaac928d86dd35fc6dc5"
+    },
+    "Lev.5.6": {
+      "ledger": "evidence/leviticus-purification.json",
+      "displayed_swete": "5.6",
+      "candidate_sha256": "2b43fa93c99a783827c13bc303175d7028c0345400957f2e19c4e45b62d3e78f"
+    },
+    "Lev.5.7": {
+      "ledger": "evidence/leviticus-purification.json",
+      "displayed_swete": "5.7",
+      "candidate_sha256": "82025924422b7a6f9f413a11bfde78d1986fe1464e85ce19ab7ee2df1a73f51c"
+    },
+    "Lev.5.8": {
+      "ledger": "evidence/leviticus-purification.json",
+      "displayed_swete": "5.8",
+      "candidate_sha256": "85acf4042c2d8aede3dcdd20c7c9a72dc9f3f7a80f42b66518dd0365be7494db"
+    },
+    "Lev.5.9": {
+      "ledger": "evidence/leviticus-purification.json",
+      "displayed_swete": "5.9",
+      "candidate_sha256": "a54d98c22a560719b4f30f286f63e09d8753130b66f182879e3a5b3449af234e"
+    },
+    "Lev.5.10": {
+      "ledger": "evidence/leviticus-purification.json",
+      "displayed_swete": "5.10",
+      "candidate_sha256": "b55ee9afc8d7ba10c0f3f022bc0a2c3d5857ff77cd3856ec37571af413698cc6"
+    },
+    "Lev.5.11": {
+      "ledger": "evidence/leviticus-purification.json",
+      "displayed_swete": "5.11",
+      "candidate_sha256": "755f757f48d49b84bd0562cb936fb4044528b629efbb30afe54cc4dce173a187"
+    },
+    "Lev.5.12": {
+      "ledger": "evidence/leviticus-purification.json",
+      "displayed_swete": "5.12",
+      "candidate_sha256": "1489cfbccdf2aa0de784206c015b9a2dd6555b29ee2e42495fab64ef368a6a6e"
+    },
+    "Lev.5.13": {
+      "ledger": "evidence/leviticus-purification.json",
+      "displayed_swete": "5.13",
+      "candidate_sha256": "1bdaaf9f20961ec1894dde0de471fd9163b55767f0e2223b993814a400154467"
+    },
+    "Lev.5.14": {
+      "ledger": "evidence/leviticus-purification.json",
+      "displayed_swete": "5.14",
+      "candidate_sha256": "7d0c918007b38e791580bdfbc93180c3f91bcef2b28ef663eb3dd0378921b9c9"
+    },
+    "Lev.5.15": {
+      "ledger": "evidence/leviticus-purification.json",
+      "displayed_swete": "5.15",
+      "candidate_sha256": "0fe362b80144dcc1decb4460a406c064db5945b76f9b5a64486d4754023a129d"
+    },
+    "Lev.5.16": {
+      "ledger": "evidence/leviticus-purification.json",
+      "displayed_swete": "5.16",
+      "candidate_sha256": "735893ab208b14265b6125fdaa897771916124bc4c9fd4795455dfb3ce610a90"
+    },
+    "Lev.5.17": {
+      "ledger": "evidence/leviticus-purification.json",
+      "displayed_swete": "5.17",
+      "candidate_sha256": "bddd32a524ca3ccad402214a34c904b62d5e01c70a8b2a19ff964f4fc272b542"
+    },
+    "Lev.5.18": {
+      "ledger": "evidence/leviticus-purification.json",
+      "displayed_swete": "5.18",
+      "candidate_sha256": "0b1baf7ac1a56fb96bf64879ab3803fe3f77f6afeb2040c1ceca702fc2f528d6"
+    },
+    "Lev.5.19": {
+      "ledger": "evidence/leviticus-purification.json",
+      "displayed_swete": "5.19",
+      "candidate_sha256": "ece871b972c0498a8abf83bb37446382fda92b395c23212280a25c1eff81904e"
+    },
+    "Lev.5.20": {
+      "ledger": "evidence/leviticus-purification.json",
+      "displayed_swete": "6.1",
+      "candidate_sha256": "7d0c918007b38e791580bdfbc93180c3f91bcef2b28ef663eb3dd0378921b9c9"
+    },
+    "Lev.5.21": {
+      "ledger": "evidence/leviticus-purification.json",
+      "displayed_swete": "6.2",
+      "candidate_sha256": "b34c6f9837b3727ab3dc651b7591fb2c25bdff62998082ca91b09839b8d45b53"
+    },
+    "Lev.5.22": {
+      "ledger": "evidence/leviticus-purification.json",
+      "displayed_swete": "6.3",
+      "candidate_sha256": "c8409253f8ebf4870f8ff659596ae01bb8a10aad4fcdbb7354247bdb03494293"
+    },
+    "Lev.5.23": {
+      "ledger": "evidence/leviticus-purification.json",
+      "displayed_swete": "6.4",
+      "candidate_sha256": "c96f702e4dc4ad4bba9d9cedbf988de59a83a0b117e187b38f606d22c1511944"
+    },
+    "Lev.5.24": {
+      "ledger": "evidence/leviticus-purification.json",
+      "displayed_swete": "6.5",
+      "candidate_sha256": "98b6ffaf98cd5dde77b433a1db513163b3642652799164c6659ee8eae2845feb"
+    },
+    "Lev.5.25": {
+      "ledger": "evidence/leviticus-purification.json",
+      "displayed_swete": "6.6",
+      "candidate_sha256": "adf826ff1a1c71cf2a96e975d7f4959b4e53f95c61b2144bcb25c3a96398e997"
+    },
+    "Lev.5.26": {
+      "ledger": "evidence/leviticus-purification.json",
+      "displayed_swete": "6.7",
+      "candidate_sha256": "732e29b92dfbfba718fb3ac7817170010f0208c04a9c797e6cc717167ab31c25"
+    },
+    "Lev.6.1": {
+      "ledger": "evidence/leviticus-purification.json",
+      "displayed_swete": "6.8",
+      "candidate_sha256": "7d0c918007b38e791580bdfbc93180c3f91bcef2b28ef663eb3dd0378921b9c9"
+    },
+    "Lev.6.2": {
+      "ledger": "evidence/leviticus-purification.json",
+      "displayed_swete": "6.9",
+      "candidate_sha256": "c4f1b10d3f33598debef9ab56ae9f30e796b6b09951759f98e139c05478ddf72"
+    },
+    "Lev.6.3": {
+      "ledger": "evidence/leviticus-purification.json",
+      "displayed_swete": "6.10",
+      "candidate_sha256": "d4f0840384ce7a1587c1c2ecbd206f8d4327f4f17987d16ce3472f96968eb16d"
+    },
+    "Lev.6.4": {
+      "ledger": "evidence/leviticus-purification.json",
+      "displayed_swete": "6.11",
+      "candidate_sha256": "a7c6cc2e416e9927dc0233446a52ba6b825a9687d808b6a55f836fb3b0cc5e3f"
+    },
+    "Lev.6.5": {
+      "ledger": "evidence/leviticus-purification.json",
+      "displayed_swete": "6.12",
+      "candidate_sha256": "db6df325f2542b5d75f276b848ac23fd968a0e736ae6c00a9264a426839ad50d"
+    },
+    "Lev.6.6": {
+      "ledger": "evidence/leviticus-purification.json",
+      "displayed_swete": "6.13",
+      "candidate_sha256": "9be8107cd0632c4e3ef68f722377e53546caa526ed860de8991c7a8643b44859"
+    },
+    "Lev.6.7": {
+      "ledger": "evidence/leviticus-purification.json",
+      "displayed_swete": "6.14",
+      "candidate_sha256": "081c9b89175ac365db6e2b9c37957dceea3b3bf1f3cd4d4df3d29c7ffa31ec9b"
+    },
+    "Lev.6.8": {
+      "ledger": "evidence/leviticus-purification.json",
+      "displayed_swete": "6.15",
+      "candidate_sha256": "7dcbfa36c25a25d5b7cea12dc6544fd9efec62436f7cbc57a2561d02615fd0a3"
+    },
+    "Lev.6.9": {
+      "ledger": "evidence/leviticus-purification.json",
+      "displayed_swete": "6.16",
+      "candidate_sha256": "a3672e43d0cbb981ddd4a95687c245679548969c64b7b9349f6f77120bd53513"
+    },
+    "Lev.6.10": {
+      "ledger": "evidence/leviticus-purification.json",
+      "displayed_swete": "6.17",
+      "candidate_sha256": "f93b7aefa45130cb7e6fedde8e6890f940bcccb79da2e5c2a2907dbecb90d3d7"
+    },
+    "Lev.6.11": {
+      "ledger": "evidence/leviticus-purification.json",
+      "displayed_swete": "6.18",
+      "candidate_sha256": "504e436380a56048d9e15c81267534551fbaa54b463c3edd17ec9ba2379eefe0"
+    },
+    "Lev.6.12": {
+      "ledger": "evidence/leviticus-purification.json",
+      "displayed_swete": "6.19",
+      "candidate_sha256": "7d0c918007b38e791580bdfbc93180c3f91bcef2b28ef663eb3dd0378921b9c9"
+    },
+    "Lev.6.13": {
+      "ledger": "evidence/leviticus-purification.json",
+      "displayed_swete": "6.20",
+      "candidate_sha256": "e3e840be071372722944957125a67e8e4799ec43af1bcae97fe8bcb69599e291"
+    },
+    "Lev.6.14": {
+      "ledger": "evidence/leviticus-purification.json",
+      "displayed_swete": "6.21",
+      "candidate_sha256": "f93273ded5e54d4646d529839f29d674afe7f64fb72a448df5bc56de04ba6d8d"
+    },
+    "Lev.6.15": {
+      "ledger": "evidence/leviticus-purification.json",
+      "displayed_swete": "6.22",
+      "candidate_sha256": "870976c19c79262cbf4886debafdf519c82d37a2818822b7fecd619aacd35f48"
+    },
+    "Lev.6.16": {
+      "ledger": "evidence/leviticus-purification.json",
+      "displayed_swete": "6.23",
+      "candidate_sha256": "852cf30135000983f81b4544cd9a3c2f1022d94b97d7671cc5a2c5e371be8a2b"
+    },
+    "Lev.6.17": {
+      "ledger": "evidence/leviticus-purification.json",
+      "displayed_swete": "6.24",
+      "candidate_sha256": "7d0c918007b38e791580bdfbc93180c3f91bcef2b28ef663eb3dd0378921b9c9"
+    },
+    "Lev.6.18": {
+      "ledger": "evidence/leviticus-purification.json",
+      "displayed_swete": "6.25",
+      "candidate_sha256": "6bcb071c9dccc7352502b856ef2c08ecdb8d183c1e4a464308f4747768c6db6f"
+    },
+    "Lev.6.19": {
+      "ledger": "evidence/leviticus-purification.json",
+      "displayed_swete": "6.26",
+      "candidate_sha256": "ba730daaa73ce402f6f0e813e17b12b8f3611ac18687f293b6da6c722591cdab"
+    },
+    "Lev.6.20": {
+      "ledger": "evidence/leviticus-purification.json",
+      "displayed_swete": "6.27",
+      "candidate_sha256": "cf896ce45a5ed43f87d95e9ada3a613804f09c13a344f445a6660c690c36fcc1"
+    },
+    "Lev.6.21": {
+      "ledger": "evidence/leviticus-purification.json",
+      "displayed_swete": "6.28",
+      "candidate_sha256": "d4458e62557e4ab742abe57a3b2af9a0dc2db7032f88f726cb4555ff2da7bd94"
+    },
+    "Lev.6.22": {
+      "ledger": "evidence/leviticus-purification.json",
+      "displayed_swete": "6.29",
+      "candidate_sha256": "c1b3d25ee99faf1cc5e93798cafe6bd75a6258e2e6ed3c54e9f3cb7b0d356cb2"
+    },
+    "Lev.6.23": {
+      "ledger": "evidence/leviticus-purification.json",
+      "displayed_swete": "6.30",
+      "candidate_sha256": "f0f9b369c8eeec3ad076bcd4247ccffc17f85dc50a5616061e096fdb8bc4e8cd"
+    },
+    "Lev.7.1": {
+      "ledger": "evidence/leviticus-consecration.json",
+      "displayed_swete": "7.1",
+      "candidate_sha256": "2a8685e17391ed68ddc3f4d7c0b9281d1080a7c802f05884a8468ab81cae90ae"
+    },
+    "Lev.7.2": {
+      "ledger": "evidence/leviticus-consecration.json",
+      "displayed_swete": "7.2",
+      "candidate_sha256": "b76b3671260488c5adadcc6e62b40477a650ae2af86736c486d650ede31aa902"
+    },
+    "Lev.7.3": {
+      "ledger": "evidence/leviticus-consecration.json",
+      "displayed_swete": "7.3",
+      "candidate_sha256": "e9a1e55ee2565f99c6213c5c44791ce8b1a400ab87f201b90009e90ab8c75235"
+    },
+    "Lev.7.4": {
+      "ledger": "evidence/leviticus-consecration.json",
+      "displayed_swete": "7.4",
+      "candidate_sha256": "f62b430b40f88071ecfa1044f9aa0371813fb889d1de824c246c9c726a2a19dc"
+    },
+    "Lev.7.5": {
+      "ledger": "evidence/leviticus-consecration.json",
+      "displayed_swete": "7.5",
+      "candidate_sha256": "641eae1f3703b5f52a9baddc39dec749711d53fced013defaec675943952a14d"
+    },
+    "Lev.7.6": {
+      "ledger": "evidence/leviticus-consecration.json",
+      "displayed_swete": "7.6",
+      "candidate_sha256": "07c246029a8ea1121eb81a0367d5886f7edd9a3e0144d1bac1a4ce99832d4e04"
+    },
+    "Lev.7.7": {
+      "ledger": "evidence/leviticus-consecration.json",
+      "displayed_swete": "7.7",
+      "candidate_sha256": "712269d5c1de7479493b1d476361a94d34d68c26c95929a9d98fa3195335438a"
+    },
+    "Lev.7.8": {
+      "ledger": "evidence/leviticus-consecration.json",
+      "displayed_swete": "7.8",
+      "candidate_sha256": "604717c48290fc17dcdc6a811e13a8f5aef58e14f26f0662604e172cdddef39a"
+    },
+    "Lev.7.9": {
+      "ledger": "evidence/leviticus-consecration.json",
+      "displayed_swete": "7.9",
+      "candidate_sha256": "fef4accb6e9fe1125202643a955664d5aabc28f08ed49aa0ef54c3d7ea152e66"
+    },
+    "Lev.7.10": {
+      "ledger": "evidence/leviticus-consecration.json",
+      "displayed_swete": "7.10",
+      "candidate_sha256": "5ec2d96e27c74564b87b4b54bb39040236fb24e1ee4b0aea4a0bdae224f68668"
+    },
+    "Lev.7.11": {
+      "ledger": "evidence/leviticus-consecration.json",
+      "displayed_swete": "7.11",
+      "candidate_sha256": "05240c12a5ea390c807fd336c9aed307e52099b89d805f5afaf9dc37ac377c59"
+    },
+    "Lev.7.12": {
+      "ledger": "evidence/leviticus-consecration.json",
+      "displayed_swete": "7.12",
+      "candidate_sha256": "1884d589500b52d496fbaeee13dcd3340cf423b8e2889f7e8b26a73d15865a58"
+    },
+    "Lev.7.13": {
+      "ledger": "evidence/leviticus-consecration.json",
+      "displayed_swete": "7.13",
+      "candidate_sha256": "b0baf0ea2f2f0dcc4e18d74c44d477caa55014a4370b7961bd0491629b861424"
+    },
+    "Lev.7.14": {
+      "ledger": "evidence/leviticus-consecration.json",
+      "displayed_swete": "7.14",
+      "candidate_sha256": "2805f03a429b43660083e710691fda0e90785fa992476c26a48529f2c464098c"
+    },
+    "Lev.7.15": {
+      "ledger": "evidence/leviticus-consecration.json",
+      "displayed_swete": "7.15",
+      "candidate_sha256": "383f7be6844b3c9126b588be44ad25bc43f4d518f9bed2c434599a071a827cc0"
+    },
+    "Lev.7.16": {
+      "ledger": "evidence/leviticus-consecration.json",
+      "displayed_swete": "7.16",
+      "candidate_sha256": "90b69cb27a47db20ed6bdfec2ed7ba96efb22bb042de538adc18a4da90021a33"
+    },
+    "Lev.7.17": {
+      "ledger": "evidence/leviticus-consecration.json",
+      "displayed_swete": "7.17",
+      "candidate_sha256": "28eab3199de3237fe31c534228d221b400609686307b063eb3e19dc2a90e7cb0"
+    },
+    "Lev.7.18": {
+      "ledger": "evidence/leviticus-consecration.json",
+      "displayed_swete": "7.18",
+      "candidate_sha256": "370ce8eb07adaf221f21f5f5708ac022aa2550c150280886144541a4b7576f30"
+    },
+    "Lev.7.19": {
+      "ledger": "evidence/leviticus-consecration.json",
+      "displayed_swete": "7.19",
+      "candidate_sha256": "b6bbcf67c799ed4e44d2b3d5d980cbec0da26957fe262691f5f0332cd762a7f1"
+    },
+    "Lev.7.20": {
+      "ledger": "evidence/leviticus-consecration.json",
+      "displayed_swete": "7.20",
+      "candidate_sha256": "8ae4a434b658da3ae80a2b34453bfc671be340ef49949aa7b64e0ec0acd1afc4"
+    },
+    "Lev.7.21": {
+      "ledger": "evidence/leviticus-consecration.json",
+      "displayed_swete": "7.21",
+      "candidate_sha256": "b33a08caacc812b473fcf55190d5f999c65c736d9dad2168a35ccc382919a774"
+    },
+    "Lev.7.22": {
+      "ledger": "evidence/leviticus-consecration.json",
+      "displayed_swete": "7.22",
+      "candidate_sha256": "ccada8fd6fd6c80481629f7c96c3637057490bdfccc9e74e8b0869d226bef620"
+    },
+    "Lev.7.23": {
+      "ledger": "evidence/leviticus-consecration.json",
+      "displayed_swete": "7.23",
+      "candidate_sha256": "ff3cfdb661c974950fc3cf6047b2ca0fc249d0d6e56113f7f3346e823c585f36"
+    },
+    "Lev.7.24": {
+      "ledger": "evidence/leviticus-consecration.json",
+      "displayed_swete": "7.24",
+      "candidate_sha256": "fd918267b4185f02b034e7b3e4860302a454ffcf056d4a8256a3d3cc2a187909"
+    },
+    "Lev.7.25": {
+      "ledger": "evidence/leviticus-consecration.json",
+      "displayed_swete": "7.25",
+      "candidate_sha256": "f8a8cf71a9eff429de3459adbd3a91edecca4b15544f10c51b1f6eaca05c6167"
+    },
+    "Lev.7.26": {
+      "ledger": "evidence/leviticus-consecration.json",
+      "displayed_swete": "7.26",
+      "candidate_sha256": "5ba704c2340f4149f37360b5d13ede22a3b38da3f2485bc09f757e879fe94df8"
+    },
+    "Lev.7.27": {
+      "ledger": "evidence/leviticus-consecration.json",
+      "displayed_swete": "7.27",
+      "candidate_sha256": "23fab5c50284dbe04a4e9c0cb0111a96f9c230350d27884f11ad878c70a0f6a9"
+    },
+    "Lev.7.28": {
+      "ledger": "evidence/leviticus-consecration.json",
+      "displayed_swete": "7.28",
+      "candidate_sha256": "ccada8fd6fd6c80481629f7c96c3637057490bdfccc9e74e8b0869d226bef620"
+    },
+    "Lev.7.29": {
+      "ledger": "evidence/leviticus-consecration.json",
+      "displayed_swete": "7.29",
+      "candidate_sha256": "a007fae67daf923180dcabbffcd1f6bd5ebab8c55cc52c666e0123d44fd4b8fd"
+    },
+    "Lev.7.30": {
+      "ledger": "evidence/leviticus-consecration.json",
+      "displayed_swete": "7.30",
+      "candidate_sha256": "15c8d72fabef6365f13773306201284641169a78454965beecad5954c4a6c337"
+    },
+    "Lev.7.31": {
+      "ledger": "evidence/leviticus-consecration.json",
+      "displayed_swete": "7.31",
+      "candidate_sha256": "3f9598114acfceac0e966691d6721d115156875ad10a0165ecff64afc6f4ee94"
+    },
+    "Lev.7.32": {
+      "ledger": "evidence/leviticus-consecration.json",
+      "displayed_swete": "7.32",
+      "candidate_sha256": "32a86111d2df0eb329ce0597ac1d683d8cd0a8e766af9d074f9a8503064f555f"
+    },
+    "Lev.7.33": {
+      "ledger": "evidence/leviticus-consecration.json",
+      "displayed_swete": "7.33",
+      "candidate_sha256": "ebf92a32619c7f841a8dcc4da4ed22f19bc59254d02963e59a3eae3d0a04d9bb"
+    },
+    "Lev.7.34": {
+      "ledger": "evidence/leviticus-consecration.json",
+      "displayed_swete": "7.34",
+      "candidate_sha256": "813eb05d148997cf214e475cd435ab50feaa32a6f1846d49ede794940e0356d2"
+    },
+    "Lev.7.35": {
+      "ledger": "evidence/leviticus-consecration.json",
+      "displayed_swete": "7.35",
+      "candidate_sha256": "15655beeb7c8fe6e3045ea8a9e95acee93678fc7a6c97b2f00f9c9aafd82648a"
+    },
+    "Lev.7.36": {
+      "ledger": "evidence/leviticus-consecration.json",
+      "displayed_swete": "7.36",
+      "candidate_sha256": "9d4b838a28d3d767652dcee708f9f63b31ffae68d246a5d88a93b3be21f73878"
+    },
+    "Lev.7.37": {
+      "ledger": "evidence/leviticus-consecration.json",
+      "displayed_swete": "7.37",
+      "candidate_sha256": "60880cf213caedb91fb9e0a8a1c66b746f2ba80aaa25f7ea76919fb2063037b5"
+    },
+    "Lev.7.38": {
+      "ledger": "evidence/leviticus-consecration.json",
+      "displayed_swete": "7.38",
+      "candidate_sha256": "91515b47d0a1885603490f740f03f99f1202600d3943fa12b1b9b52ee8472c8e"
+    },
+    "Lev.8.1": {
+      "ledger": "evidence/leviticus-consecration.json",
+      "displayed_swete": "8.1",
+      "candidate_sha256": "ccada8fd6fd6c80481629f7c96c3637057490bdfccc9e74e8b0869d226bef620"
+    },
+    "Lev.8.2": {
+      "ledger": "evidence/leviticus-consecration.json",
+      "displayed_swete": "8.2",
+      "candidate_sha256": "4325251aba9ee6765d84544451bb2411d6277658575ca4b3e2a77d99dfce6a17"
+    },
+    "Lev.8.3": {
+      "ledger": "evidence/leviticus-consecration.json",
+      "displayed_swete": "8.3",
+      "candidate_sha256": "a0f853c1d68c90ca61e7a37f883633e613d91c8fc4928f6db14e37c7387b9b64"
+    },
+    "Lev.8.4": {
+      "ledger": "evidence/leviticus-consecration.json",
+      "displayed_swete": "8.4",
+      "candidate_sha256": "fa5880d8c7b0dab3e922b94538bf8445da53fece84027fa4bf7185de8cb3097d"
+    },
+    "Lev.8.5": {
+      "ledger": "evidence/leviticus-consecration.json",
+      "displayed_swete": "8.5",
+      "candidate_sha256": "962cf34d681038ab37f8cbbed5b4e4b63dbea9ed1614991fea482d326c5a2561"
+    },
+    "Lev.8.6": {
+      "ledger": "evidence/leviticus-consecration.json",
+      "displayed_swete": "8.6",
+      "candidate_sha256": "9c70e1009b08f396eb334e918f02d8d0dd854067ca55c8ee07ba75bd1cc2ae25"
+    },
+    "Lev.8.7": {
+      "ledger": "evidence/leviticus-consecration.json",
+      "displayed_swete": "8.7",
+      "candidate_sha256": "a91a4290586d8de79bdb5761c95c7284ba545c83a40c5b4a70fc11053aca83e8"
+    },
+    "Lev.8.8": {
+      "ledger": "evidence/leviticus-consecration.json",
+      "displayed_swete": "8.8",
+      "candidate_sha256": "f0d53fa1bba71f1acb8867e975a4507cb38de81c86db4cce69cc03627e62e5f8"
+    },
+    "Lev.8.9": {
+      "ledger": "evidence/leviticus-consecration.json",
+      "displayed_swete": "8.9",
+      "candidate_sha256": "3e1791003c16323fa3d0d5561964aaa3c55f9bd6d5fb9bb18fa0c79d625a2355"
+    },
+    "Lev.8.10": {
+      "ledger": "evidence/leviticus-consecration.json",
+      "displayed_swete": "8.10",
+      "candidate_sha256": "23d7d70393f4562ca16786900356063ddd9d8c051a4f526632833838b0e43809"
+    },
+    "Lev.8.11": {
+      "ledger": "evidence/leviticus-consecration.json",
+      "displayed_swete": "8.11",
+      "candidate_sha256": "c0e2d15e4399c4a20f4667d9961ef6b14faf9659c209cb461aa39d6a2f994de7"
+    },
+    "Lev.8.12": {
+      "ledger": "evidence/leviticus-consecration.json",
+      "displayed_swete": "8.12",
+      "candidate_sha256": "fb6823f492c7f66b9362492866241b12a49986d46160c6ef76c241cfe0556e4e"
+    },
+    "Lev.8.13": {
+      "ledger": "evidence/leviticus-consecration.json",
+      "displayed_swete": "8.13",
+      "candidate_sha256": "43b71058fc928d50740ab0afceb9771d7b3166da157a816ff544a027c074f629"
+    },
+    "Lev.8.14": {
+      "ledger": "evidence/leviticus-consecration.json",
+      "displayed_swete": "8.14",
+      "candidate_sha256": "dceda6137137a2fea7d626cb29484b4855e62acd8296ed946281f3ed1f2865a0"
+    },
+    "Lev.8.15": {
+      "ledger": "evidence/leviticus-consecration.json",
+      "displayed_swete": "8.15",
+      "candidate_sha256": "c22d1907eee99f4b3d4b40f10048b05111995d77f65786c9bbc3cfe29aa3bc10"
+    },
+    "Lev.8.16": {
+      "ledger": "evidence/leviticus-consecration.json",
+      "displayed_swete": "8.16",
+      "candidate_sha256": "8d74d22a477a93da863ddbd9c885e542014fe2fc06986c024415f2e68c0bb440"
+    },
+    "Lev.8.17": {
+      "ledger": "evidence/leviticus-consecration.json",
+      "displayed_swete": "8.17",
+      "candidate_sha256": "d5cdbb3874618313f38b1f3da51ccbb733bfc7731e8c76055cd2aa12805810db"
+    },
+    "Lev.8.18": {
+      "ledger": "evidence/leviticus-consecration.json",
+      "displayed_swete": "8.18",
+      "candidate_sha256": "2b9149faf17d2885ca4761840c59efc32c3b8e883ae97b99047389f3920c351a"
+    },
+    "Lev.8.19": {
+      "ledger": "evidence/leviticus-consecration.json",
+      "displayed_swete": "8.19",
+      "candidate_sha256": "923f8aa15e4d8cfab3688b67eaacfa945bc915fc382d71f62330bd06d52148e2"
+    },
+    "Lev.8.20": {
+      "ledger": "evidence/leviticus-consecration.json",
+      "displayed_swete": "8.20",
+      "candidate_sha256": "e017a46dfd235c4043887c1b1396b287ba6c4ef9611c2f2af3f0dbf745571a6b"
+    },
+    "Lev.8.21": {
+      "ledger": "evidence/leviticus-consecration.json",
+      "displayed_swete": "8.21",
+      "candidate_sha256": "0e3513344e3301ca0bad928a271f195022aba86540ca4414e5dad1d3b06ab311"
+    },
+    "Lev.8.22": {
+      "ledger": "evidence/leviticus-consecration.json",
+      "displayed_swete": "8.22",
+      "candidate_sha256": "0a944d69843b5b5fd2a7ebc6c94596f0682ad32c35b8233ac0edcaf730d58ab9"
+    },
+    "Lev.8.23": {
+      "ledger": "evidence/leviticus-consecration.json",
+      "displayed_swete": "8.23",
+      "candidate_sha256": "32661d7477e810bea7c85ea77e5c288af734e5c84dffd6cc8d90b04917084bf1"
+    },
+    "Lev.8.24": {
+      "ledger": "evidence/leviticus-consecration.json",
+      "displayed_swete": "8.24",
+      "candidate_sha256": "669d8487cbf6c35dbe84e54aec7628261cf718ff95efb499256bb880607bbfd9"
+    },
+    "Lev.8.25": {
+      "ledger": "evidence/leviticus-consecration.json",
+      "displayed_swete": "8.25",
+      "candidate_sha256": "b42308e0adfcf8772d6e8e33eac886603d82338b707fed7df3715783b88c7daf"
+    },
+    "Lev.8.26": {
+      "ledger": "evidence/leviticus-consecration.json",
+      "displayed_swete": "8.26",
+      "candidate_sha256": "2604da687a18a2d5980252640125567134f39576109a0ddaa524ccbea94fca51"
+    },
+    "Lev.8.27": {
+      "ledger": "evidence/leviticus-consecration.json",
+      "displayed_swete": "8.27",
+      "candidate_sha256": "9ccd921570f92c6589e0f3e335487a9749ff5d1c4e373ab4433c1c3741017dde"
+    },
+    "Lev.8.28": {
+      "ledger": "evidence/leviticus-consecration.json",
+      "displayed_swete": "8.28",
+      "candidate_sha256": "70a220a597af0d8884909288979330d820ebaca51c0fdbd2b8a8ac5240b116c0"
+    },
+    "Lev.8.29": {
+      "ledger": "evidence/leviticus-consecration.json",
+      "displayed_swete": "8.29",
+      "candidate_sha256": "40ce09081aa9a296553f929f2ef6e0b837efc09b4a83495431d86950101c1f95"
+    },
+    "Lev.8.30": {
+      "ledger": "evidence/leviticus-consecration.json",
+      "displayed_swete": "8.30",
+      "candidate_sha256": "00e26aa690853c92ec592375fa6dc0df2e812e816f49dabe13d06d7396c51048"
+    },
+    "Lev.8.31": {
+      "ledger": "evidence/leviticus-consecration.json",
+      "displayed_swete": "8.31",
+      "candidate_sha256": "054b24f929691ec5b8dabc2d7ae02f90cec027ca8d1724badb06ec05b5e6cb6c"
+    },
+    "Lev.8.32": {
+      "ledger": "evidence/leviticus-consecration.json",
+      "displayed_swete": "8.32",
+      "candidate_sha256": "807e12e8ec930d0668305c5d2dc93943569862e51423ab11d524038c2dc72748"
+    },
+    "Lev.8.33": {
+      "ledger": "evidence/leviticus-consecration.json",
+      "displayed_swete": "8.33",
+      "candidate_sha256": "f733831835eecdd2172c8444962eb5f7bb795bfa7a3f2a8adb17122c9ab4b70b"
+    },
+    "Lev.8.34": {
+      "ledger": "evidence/leviticus-consecration.json",
+      "displayed_swete": "8.34",
+      "candidate_sha256": "af6fc28637b68c310d8ddd546c8ca3dd171e7b3894a7fe9f9e73639f4d4054af"
+    },
+    "Lev.8.35": {
+      "ledger": "evidence/leviticus-consecration.json",
+      "displayed_swete": "8.35",
+      "candidate_sha256": "066ffff348a716919927c6e247db9f328c9d7aedf97d142fcaef071309418de1"
+    },
+    "Lev.8.36": {
+      "ledger": "evidence/leviticus-consecration.json",
+      "displayed_swete": "8.36",
+      "candidate_sha256": "39633447ea9e34455cb98f0c9e9766e1339b5b64245de56e6170e29aab559502"
+    },
+    "Lev.9.1": {
+      "ledger": "evidence/leviticus-consecration.json",
+      "displayed_swete": "9.1",
+      "candidate_sha256": "f2381920ca2eabe4e200a558583529bc7373fb52f385640fc4dc3fbcfdb67596"
+    },
+    "Lev.9.2": {
+      "ledger": "evidence/leviticus-consecration.json",
+      "displayed_swete": "9.2",
+      "candidate_sha256": "906311b6ee77bcb90f9f3badc81c8d4cafc7e2f26b3986f30e3c35e1c406777a"
+    },
+    "Lev.9.3": {
+      "ledger": "evidence/leviticus-consecration.json",
+      "displayed_swete": "9.3",
+      "candidate_sha256": "fdfb7583b8cb3b6cfbe24bb48e9afed6c84c3872559106b26365171ce4125a1f"
+    },
+    "Lev.9.4": {
+      "ledger": "evidence/leviticus-consecration.json",
+      "displayed_swete": "9.4",
+      "candidate_sha256": "fc4d4dc19c68a31aabca021807e1b223d22edbde0312f076a46d7e970af55b87"
+    },
+    "Lev.9.5": {
+      "ledger": "evidence/leviticus-consecration.json",
+      "displayed_swete": "9.5",
+      "candidate_sha256": "3ef9c14c270f6f493be15819b7c1d9dea3d4104ea404e36784c4577e4ad955a9"
+    },
+    "Lev.9.6": {
+      "ledger": "evidence/leviticus-consecration.json",
+      "displayed_swete": "9.6",
+      "candidate_sha256": "17095b904f2bc37a49b92214a63c36c85c091e8416ff5cad8cc6093960804e6f"
+    },
+    "Lev.9.7": {
+      "ledger": "evidence/leviticus-consecration.json",
+      "displayed_swete": "9.7",
+      "candidate_sha256": "e22a67756d77be55694fc95d14ded824bf91b292d8e2883b3cd0c7d3c2d39bb9"
+    },
+    "Lev.9.8": {
+      "ledger": "evidence/leviticus-consecration.json",
+      "displayed_swete": "9.8",
+      "candidate_sha256": "a8d9cbe710a9fe7408cd69995b993f96c6eb9a301fde40418e95dbfd917a158d"
+    },
+    "Lev.9.9": {
+      "ledger": "evidence/leviticus-consecration.json",
+      "displayed_swete": "9.9",
+      "candidate_sha256": "c57dc2d7a947b88fb9a2fccfe115ebf1dbaed4d09868cf017215bdc034ece221"
+    },
+    "Lev.9.10": {
+      "ledger": "evidence/leviticus-consecration.json",
+      "displayed_swete": "9.10",
+      "candidate_sha256": "83da00c9270beb66cba2bcaeb8c979475cf34d25ba1190d320dd1d4979cb52b3"
+    },
+    "Lev.9.11": {
+      "ledger": "evidence/leviticus-consecration.json",
+      "displayed_swete": "9.11",
+      "candidate_sha256": "e69c6f08b43df143837e99b2f11d3feb50d41859bcf4a7175bea865ead40db72"
+    },
+    "Lev.9.12": {
+      "ledger": "evidence/leviticus-consecration.json",
+      "displayed_swete": "9.12",
+      "candidate_sha256": "e65e7b8ecddfd82d9f34cead4313e0ddeb8b35fcfb340043e687c9aefb28e65f"
+    },
+    "Lev.9.13": {
+      "ledger": "evidence/leviticus-consecration.json",
+      "displayed_swete": "9.13",
+      "candidate_sha256": "1638ef5c03bbdef1c7065fc0ffedb1cec00e4d706413ff5774e55514a33e8798"
+    },
+    "Lev.9.14": {
+      "ledger": "evidence/leviticus-consecration.json",
+      "displayed_swete": "9.14",
+      "candidate_sha256": "c3c99c090a5639a138348bc94b71d5f61898b5121b7e87a69dcb483c1a27a9a4"
+    },
+    "Lev.9.15": {
+      "ledger": "evidence/leviticus-consecration.json",
+      "displayed_swete": "9.15",
+      "candidate_sha256": "def7e70856a8c9cadd257bee61b6a68a8abdbfda3231570e337377d3fc843b8c"
+    },
+    "Lev.9.16": {
+      "ledger": "evidence/leviticus-consecration.json",
+      "displayed_swete": "9.16",
+      "candidate_sha256": "e70e88a9739d774312e0d74de6b8c2290c703bd35cf83d10a6b8e90a25f1aa9b"
+    },
+    "Lev.9.17": {
+      "ledger": "evidence/leviticus-consecration.json",
+      "displayed_swete": "9.17",
+      "candidate_sha256": "60902f691e84d0f5e2caf92d30869eb02e54635a04677ac09c47b71909a9173a"
+    },
+    "Lev.9.18": {
+      "ledger": "evidence/leviticus-consecration.json",
+      "displayed_swete": "9.18",
+      "candidate_sha256": "db85883456f14943d220710fc5e7bd19ec7778b7ed4503284c15c6b6d658457b"
+    },
+    "Lev.9.19": {
+      "ledger": "evidence/leviticus-consecration.json",
+      "displayed_swete": "9.19",
+      "candidate_sha256": "c6e7919a0f06209ad24bb1f5f3a625acaa8e5e83148c06a065fabd8631d99b77"
+    },
+    "Lev.9.20": {
+      "ledger": "evidence/leviticus-consecration.json",
+      "displayed_swete": "9.20",
+      "candidate_sha256": "80e156a19d169d3448c9b3b1ffe4a72bd36d7d09ac161e74d5ccf09f5061568f"
+    },
+    "Lev.9.21": {
+      "ledger": "evidence/leviticus-consecration.json",
+      "displayed_swete": "9.21",
+      "candidate_sha256": "e3863826d9964dea240546df580aba87bbaa77f8be215aa197921d3fc262fe18"
+    },
+    "Lev.9.22": {
+      "ledger": "evidence/leviticus-consecration.json",
+      "displayed_swete": "9.22",
+      "candidate_sha256": "2c08602f6fb3d5254787ff568225e60faf69ef57c7beed7eee0193420d35c49f"
+    },
+    "Lev.9.23": {
+      "ledger": "evidence/leviticus-consecration.json",
+      "displayed_swete": "9.23",
+      "candidate_sha256": "b39f8d0ab832e8d6d74c2ca4f8df398b48dd45a14021c59357b48b74bf1abc1d"
+    },
+    "Lev.9.24": {
+      "ledger": "evidence/leviticus-consecration.json",
+      "displayed_swete": "9.24",
+      "candidate_sha256": "d019a23b84dce9a5b902e8d767ac89bd7bbe8416e8c7ff3199d997eee0368ecc"
+    },
+    "Lev.10.1": {
+      "ledger": "evidence/leviticus-holiness.json",
+      "displayed_swete": "10.1",
+      "candidate_sha256": "ed16957ac6f06f4e01f730dd603b15624746c50c6b9fe3b278d04514fe6bea05"
+    },
+    "Lev.10.2": {
+      "ledger": "evidence/leviticus-holiness.json",
+      "displayed_swete": "10.2",
+      "candidate_sha256": "f510c0795f56d992ca065890a9f2fe90e871ba67ca110c775a9117ad5421f9e8"
+    },
+    "Lev.10.3": {
+      "ledger": "evidence/leviticus-holiness.json",
+      "displayed_swete": "10.3",
+      "candidate_sha256": "9b4be5b0c9451cb4a49fe5a1c3c57d1eb10a7d1ccf33d1fe05c8c3c3f00dcff6"
+    },
+    "Lev.10.4": {
+      "ledger": "evidence/leviticus-holiness.json",
+      "displayed_swete": "10.4",
+      "candidate_sha256": "b5781fbe6bdf1e34a36104aa92b6713a9f80b0befb9ba3e42ea02df60de731b8"
+    },
+    "Lev.10.5": {
+      "ledger": "evidence/leviticus-holiness.json",
+      "displayed_swete": "10.5",
+      "candidate_sha256": "a06388964d2dfe1f52549d7e17a7f75e8dbc3a9b7e1ab14f27607616139a4ce4"
+    },
+    "Lev.10.6": {
+      "ledger": "evidence/leviticus-holiness.json",
+      "displayed_swete": "10.6",
+      "candidate_sha256": "82500157ecaa005250eb5da888756d414bf29d58b538115d34a33a4115af30b1"
+    },
+    "Lev.10.7": {
+      "ledger": "evidence/leviticus-holiness.json",
+      "displayed_swete": "10.7",
+      "candidate_sha256": "8408321baaf782d55c165414f7f904bad607d4a6a1ee08dc9143ab8390808f19"
+    },
+    "Lev.10.8": {
+      "ledger": "evidence/leviticus-holiness.json",
+      "displayed_swete": "10.8",
+      "candidate_sha256": "8c7157ad777d7aa51e76f1648b11e496307bf86dbe9952036a5a767d63062c43"
+    },
+    "Lev.10.9": {
+      "ledger": "evidence/leviticus-holiness.json",
+      "displayed_swete": "10.9",
+      "candidate_sha256": "862a0326ff89172f0f91697a359bd19af8485b0a3668a050401e25806df0c10c"
+    },
+    "Lev.10.10": {
+      "ledger": "evidence/leviticus-holiness.json",
+      "displayed_swete": "10.10",
+      "candidate_sha256": "488db373b82597334021b782caf0acb2b9bb6c6136cd6f1eab28d82b03a6f015"
+    },
+    "Lev.10.11": {
+      "ledger": "evidence/leviticus-holiness.json",
+      "displayed_swete": "10.11",
+      "candidate_sha256": "9515147e67dd9742434799cefc0956b023f74c2c48e0de5cbb7eb9323f98171a"
+    },
+    "Lev.10.12": {
+      "ledger": "evidence/leviticus-holiness.json",
+      "displayed_swete": "10.12",
+      "candidate_sha256": "27928921f7418307a96d95c95a407ec35787d5cab1d507b730f8e20dc76b3320"
+    },
+    "Lev.10.13": {
+      "ledger": "evidence/leviticus-holiness.json",
+      "displayed_swete": "10.13",
+      "candidate_sha256": "fffb9a1e7f226f583d1e8a467c06d2aa99d00ae77b2c64980e5468f0291bbad7"
+    },
+    "Lev.10.14": {
+      "ledger": "evidence/leviticus-holiness.json",
+      "displayed_swete": "10.14",
+      "candidate_sha256": "aae9d3ae2e44a876fae5a477acc893df48d10f4ed6cfe660f508829cfc04d720"
+    },
+    "Lev.10.15": {
+      "ledger": "evidence/leviticus-holiness.json",
+      "displayed_swete": "10.15",
+      "candidate_sha256": "363d4eb5db2e643f74fa421b8214aca0f1b8220e0715b9bb3e71f291ddd616ca"
+    },
+    "Lev.10.16": {
+      "ledger": "evidence/leviticus-holiness.json",
+      "displayed_swete": "10.16",
+      "candidate_sha256": "ffee70062f49887c2c558ec6c863d00adf5eca3a6f394ff90032b8f7ced3176a"
+    },
+    "Lev.10.17": {
+      "ledger": "evidence/leviticus-holiness.json",
+      "displayed_swete": "10.17",
+      "candidate_sha256": "5c28c17f6edc065b4a9d259e5d3258b50c28a29b7257a3fd842273f0a6d5e81e"
+    },
+    "Lev.10.18": {
+      "ledger": "evidence/leviticus-holiness.json",
+      "displayed_swete": "10.18",
+      "candidate_sha256": "30d72cd4e1362fc537f3630f6c82479b569b3b8c9d893e6c2b438406faee07f2"
+    },
+    "Lev.10.19": {
+      "ledger": "evidence/leviticus-holiness.json",
+      "displayed_swete": "10.19",
+      "candidate_sha256": "35926a3ad09723d729dc65cf060a38fb22b838976e5b1f742a900319c6a3a5a6"
+    },
+    "Lev.10.20": {
+      "ledger": "evidence/leviticus-holiness.json",
+      "displayed_swete": "10.20",
+      "candidate_sha256": "da57511df2a1bc7643b817f22bab7f8f88f0692aafd1644488be9d4b761ccf7a"
+    },
+    "Lev.11.1": {
+      "ledger": "evidence/leviticus-holiness.json",
+      "displayed_swete": "11.1",
+      "candidate_sha256": "f3b4b5409609370e8fc578628edbc75c82c3ae1ed1d499f841ce9bcb2b0d1a38"
+    },
+    "Lev.11.2": {
+      "ledger": "evidence/leviticus-holiness.json",
+      "displayed_swete": "11.2",
+      "candidate_sha256": "83e06a9dbe7cb0a2b2aaa859ad4d6b6134766b57a74e9c35b7d923755667dcc1"
+    },
+    "Lev.11.3": {
+      "ledger": "evidence/leviticus-holiness.json",
+      "displayed_swete": "11.3",
+      "candidate_sha256": "9b7bce925ae1ffeba76679b89768edb0ebf1eae831008faa7141381280bd893c"
+    },
+    "Lev.11.4": {
+      "ledger": "evidence/leviticus-holiness.json",
+      "displayed_swete": "11.4",
+      "candidate_sha256": "398c8ab218ace4d22c5d0ff89e68168c97a1902d023f939ae0f3eb8ae6ebb693"
+    },
+    "Lev.11.5": {
+      "ledger": "evidence/leviticus-holiness.json",
+      "displayed_swete": "11.5",
+      "candidate_sha256": "1150549a6c4b1c702c65bf0ee2e4e005aa9d7069978513e6cdf066161559e1d6"
+    },
+    "Lev.11.6": {
+      "ledger": "evidence/leviticus-holiness.json",
+      "displayed_swete": "11.6",
+      "candidate_sha256": "97bce985baf2d60c98ddd748e091bb97b6d29c0c207c28989f7cb6e852b2c37e"
+    },
+    "Lev.11.7": {
+      "ledger": "evidence/leviticus-holiness.json",
+      "displayed_swete": "11.7",
+      "candidate_sha256": "8e67440f9045bfb2cb79e484347c56ebdc68a29d1294f6994c67a72a2a06c864"
+    },
+    "Lev.11.8": {
+      "ledger": "evidence/leviticus-holiness.json",
+      "displayed_swete": "11.8",
+      "candidate_sha256": "d378ec0530d84b8261658a99018ae0f5e9963cf93c12bc968c18593267e89f43"
+    },
+    "Lev.11.9": {
+      "ledger": "evidence/leviticus-holiness.json",
+      "displayed_swete": "11.9",
+      "candidate_sha256": "2ab1fce4e8e1e7b223a53181d38578d82ce2a18ea7fad5315bd016e27b9c48f4"
+    },
+    "Lev.11.10": {
+      "ledger": "evidence/leviticus-holiness.json",
+      "displayed_swete": "11.10",
+      "candidate_sha256": "7f6691a9646639aae4f86a17fe19759d477c811fdb6d0f0053bad3cabcde874d"
+    },
+    "Lev.11.11": {
+      "ledger": "evidence/leviticus-holiness.json",
+      "displayed_swete": "11.11",
+      "candidate_sha256": "1db80324e56da8a5ac352d2e7395550b104e6e68a0d968ba77b4d636a37212a8"
+    },
+    "Lev.11.12": {
+      "ledger": "evidence/leviticus-holiness.json",
+      "displayed_swete": "11.12",
+      "candidate_sha256": "e4ee95698d947ba7ed42664f7b944517f5360acf3e57ccc7235584e51bd9a98e"
+    },
+    "Lev.11.13": {
+      "ledger": "evidence/leviticus-holiness.json",
+      "displayed_swete": "11.13",
+      "candidate_sha256": "d0b82b93ad555b509f5bc2126b820773b5d4af0399cbd27032e8ccf3d0042067"
+    },
+    "Lev.11.14": {
+      "ledger": "evidence/leviticus-holiness.json",
+      "displayed_swete": "11.14",
+      "candidate_sha256": "4fb0f87ec1e93af9ac25d9d46e6afaea75513b583f0670f00d994ab8e5209525"
+    },
+    "Lev.11.15": {
+      "ledger": "evidence/leviticus-holiness.json",
+      "displayed_swete": "11.15",
+      "candidate_sha256": "e59878e491dd972243a4d403f453d6da69fb7263835a8fec10f2e28f7dbfc8a6"
+    },
+    "Lev.11.16": {
+      "ledger": "evidence/leviticus-holiness.json",
+      "displayed_swete": "11.16",
+      "candidate_sha256": "e75a760ed1528acd21b964f27cff3bc8d16bd2e72aa5df24d3675e6205f6450d"
+    },
+    "Lev.11.17": {
+      "ledger": "evidence/leviticus-holiness.json",
+      "displayed_swete": "11.17",
+      "candidate_sha256": "71eb8dd10930af6bca97272c2dffbbd5366563f2bb07a7b1be7ff3a022b2d177"
+    },
+    "Lev.11.18": {
+      "ledger": "evidence/leviticus-holiness.json",
+      "displayed_swete": "11.18",
+      "candidate_sha256": "20c483682a154cc4855e33c740a807ced81162cd9daff6669446cd1696c3d96d"
+    },
+    "Lev.11.19": {
+      "ledger": "evidence/leviticus-holiness.json",
+      "displayed_swete": "11.19",
+      "candidate_sha256": "a948fd4450c29222f4e673c475561d125fa870bc4c140bb73b68f95f6a76b0a0"
+    },
+    "Lev.11.20": {
+      "ledger": "evidence/leviticus-holiness.json",
+      "displayed_swete": "11.20",
+      "candidate_sha256": "339ae46910c8bec2610d68316780831764e024bdc595d7dc7beec6af3581a39e"
+    },
+    "Lev.11.21": {
+      "ledger": "evidence/leviticus-holiness.json",
+      "displayed_swete": "11.21",
+      "candidate_sha256": "0628b2b0a1ecb5ffd28280c37905b5637b7d06c5001e352319157086bdb5428c"
+    },
+    "Lev.11.22": {
+      "ledger": "evidence/leviticus-holiness.json",
+      "displayed_swete": "11.22",
+      "candidate_sha256": "062ecb2c791353973587b645eec7cd8a6f0b784aa668d90df36ecb87fdb5de99"
+    },
+    "Lev.11.23": {
+      "ledger": "evidence/leviticus-holiness.json",
+      "displayed_swete": "11.23",
+      "candidate_sha256": "1f75bb34d34b6afbfc30fc101774f0bdc0b22c5b4dd96f138a8d840e222ef224"
+    },
+    "Lev.11.24": {
+      "ledger": "evidence/leviticus-holiness.json",
+      "displayed_swete": "11.24",
+      "candidate_sha256": "83cfc3635f506c29502c4aa20eab0dd71ee99704a77a8c59df0ee3438008e850"
+    },
+    "Lev.11.25": {
+      "ledger": "evidence/leviticus-holiness.json",
+      "displayed_swete": "11.25",
+      "candidate_sha256": "f8b200389916f6ca4f61eee12141345bd1441d19b8cbffbaac1f40ee3a09f5ae"
+    },
+    "Lev.11.26": {
+      "ledger": "evidence/leviticus-holiness.json",
+      "displayed_swete": "11.26",
+      "candidate_sha256": "a72d4f49b6116df11c1e48861799d2ed641df5a3756c96670852006f959e7ddb"
+    },
+    "Lev.11.27": {
+      "ledger": "evidence/leviticus-holiness.json",
+      "displayed_swete": "11.27",
+      "candidate_sha256": "cf1a0c3fa98eeed93e4813b8e4203d83725e485b2074d6111a17b80ae1a1e04e"
+    },
+    "Lev.11.28": {
+      "ledger": "evidence/leviticus-holiness.json",
+      "displayed_swete": "11.28",
+      "candidate_sha256": "d78b0aed8964fa2322a85fbd3ee0ca9b1a876bd763e2b14684ca8c540fa43439"
+    },
+    "Lev.11.29": {
+      "ledger": "evidence/leviticus-holiness.json",
+      "displayed_swete": "11.29",
+      "candidate_sha256": "3fa24285c5dc1453dd35e370d0f194d3b369f7aaad13d01498e868346f3080ff"
+    },
+    "Lev.11.30": {
+      "ledger": "evidence/leviticus-holiness.json",
+      "displayed_swete": "11.30",
+      "candidate_sha256": "92397eea429fa92f3e3e97d89939af82fc2b3f56ef5e4c9880360ea1f1ba462f"
+    },
+    "Lev.11.31": {
+      "ledger": "evidence/leviticus-holiness.json",
+      "displayed_swete": "11.31",
+      "candidate_sha256": "4ff99a4b203114b0279f5069590a6a86e4b23b0d589a31338d1212d209a3f1a3"
+    },
+    "Lev.11.32": {
+      "ledger": "evidence/leviticus-holiness.json",
+      "displayed_swete": "11.32",
+      "candidate_sha256": "052f71c0b472208f6026ae77f746a5422e0123647898b87f69c8b16fa91db6ff"
+    },
+    "Lev.11.33": {
+      "ledger": "evidence/leviticus-holiness.json",
+      "displayed_swete": "11.33",
+      "candidate_sha256": "13ee3b8e52cea999f790f44d9a9a69777b0efbb8235ec3c93c5e4677a3420842"
+    },
+    "Lev.11.34": {
+      "ledger": "evidence/leviticus-holiness.json",
+      "displayed_swete": "11.34",
+      "candidate_sha256": "d763988d4f50d7839d1f10ba963b035bdc2ee5baea963f507eb49e0720816eb9"
+    },
+    "Lev.11.35": {
+      "ledger": "evidence/leviticus-holiness.json",
+      "displayed_swete": "11.35",
+      "candidate_sha256": "137d84bbaa4ebeb94d1e587075e1a0f73341ce7176823ebc10cac043ce210d6d"
+    },
+    "Lev.11.36": {
+      "ledger": "evidence/leviticus-holiness.json",
+      "displayed_swete": "11.36",
+      "candidate_sha256": "b5b8cb1b09fc2bfc784f521231e78ba38147006dea453e27d932e6eb48200e60"
+    },
+    "Lev.11.37": {
+      "ledger": "evidence/leviticus-holiness.json",
+      "displayed_swete": "11.37",
+      "candidate_sha256": "534e88fab0f079f31c68e4742396a70d25b0d94585a99051529b3bfb491c7c07"
+    },
+    "Lev.11.38": {
+      "ledger": "evidence/leviticus-holiness.json",
+      "displayed_swete": "11.38",
+      "candidate_sha256": "14bc6c1103752a408b678b2fff94ca8df54bb238dacc795685ffecd6d17900e0"
+    },
+    "Lev.11.39": {
+      "ledger": "evidence/leviticus-holiness.json",
+      "displayed_swete": "11.39",
+      "candidate_sha256": "c9840bce8cf5b4fd3abf2a294f59bc4eab5f6ff3eb3caa4a1f2fa4d334ac7690"
+    },
+    "Lev.11.40": {
+      "ledger": "evidence/leviticus-holiness.json",
+      "displayed_swete": "11.40",
+      "candidate_sha256": "f2324b4c9240818051c2bd0a8d61cde1dad1bf439924ebf4f2f1b713a1cb1dbe"
+    },
+    "Lev.11.41": {
+      "ledger": "evidence/leviticus-holiness.json",
+      "displayed_swete": "11.41",
+      "candidate_sha256": "f72434e44fc7c4a66984fb151b0484e4dc93d7ad13ba8259b2f2dc35688de616"
+    },
+    "Lev.11.42": {
+      "ledger": "evidence/leviticus-holiness.json",
+      "displayed_swete": "11.42",
+      "candidate_sha256": "261926e46afdcb391368f5f2e939c25a25642cccdf4a18d5ec214c2ecc85c6ca"
+    },
+    "Lev.11.43": {
+      "ledger": "evidence/leviticus-holiness.json",
+      "displayed_swete": "11.43",
+      "candidate_sha256": "67b49ec94b8eddeaf4d17b4920423cd2c0e6d5161a580308fd3f65f6c2b883c4"
+    },
+    "Lev.11.44": {
+      "ledger": "evidence/leviticus-holiness.json",
+      "displayed_swete": "11.44",
+      "candidate_sha256": "0de13236587cf99d02f824bda6e91f1a782aff5a276b5b6d5f2320a595006961"
+    },
+    "Lev.11.45": {
+      "ledger": "evidence/leviticus-holiness.json",
+      "displayed_swete": "11.45",
+      "candidate_sha256": "a03a4eccbd29062082d913028f32ba325f5ff672cec4d426f6070c5ddc3ce738"
+    },
+    "Lev.11.46": {
+      "ledger": "evidence/leviticus-holiness.json",
+      "displayed_swete": "11.46",
+      "candidate_sha256": "6700b7f942d76438a9d704ee6f7760f09507cc4e2f6dc8f0ddf2357db078ca30"
+    },
+    "Lev.11.47": {
+      "ledger": "evidence/leviticus-holiness.json",
+      "displayed_swete": "11.47",
+      "candidate_sha256": "6fd68fe1ab9417122cda5eb9a4459ad8ed6d8d6e50beaf71b9ca9fc2b72dbe57"
+    },
+    "Lev.12.1": {
+      "ledger": "evidence/leviticus-holiness.json",
+      "displayed_swete": "12.1",
+      "candidate_sha256": "ccada8fd6fd6c80481629f7c96c3637057490bdfccc9e74e8b0869d226bef620"
+    },
+    "Lev.12.2": {
+      "ledger": "evidence/leviticus-holiness.json",
+      "displayed_swete": "12.2",
+      "candidate_sha256": "d21252f68d45abac71de620fcb0ae2e6e92d733cdea912bf0e508a8ec8a4bb6b"
+    },
+    "Lev.12.3": {
+      "ledger": "evidence/leviticus-holiness.json",
+      "displayed_swete": "12.3",
+      "candidate_sha256": "5ab5b5a4ebf1a71e5fb052ce2b13a59eaaac94171f55c6fb20c6f722a6a024fa"
+    },
+    "Lev.12.4": {
+      "ledger": "evidence/leviticus-holiness.json",
+      "displayed_swete": "12.4",
+      "candidate_sha256": "0033e38fdb021e905fd8d738ab5c62e8634928e93bce96003cec13075368eca1"
+    },
+    "Lev.12.5": {
+      "ledger": "evidence/leviticus-holiness.json",
+      "displayed_swete": "12.5",
+      "candidate_sha256": "622cee21d953cf44393de40c5148e89f213727062b1e978af91293af65c5d8d0"
+    },
+    "Lev.12.6": {
+      "ledger": "evidence/leviticus-holiness.json",
+      "displayed_swete": "12.6",
+      "candidate_sha256": "22d2db9ee9e157f14354b57159b7160ae4daca5146e871f02fa8200b459e4635"
+    },
+    "Lev.12.7": {
+      "ledger": "evidence/leviticus-holiness.json",
+      "displayed_swete": "12.7",
+      "candidate_sha256": "5c8bbb95c6eb97727195ab2a5fec572273e76a7312811648e8223980a18a5cc1"
+    },
+    "Lev.12.8": {
+      "ledger": "evidence/leviticus-holiness.json",
+      "displayed_swete": "12.8",
+      "candidate_sha256": "d04d06124105125509b02cf38ff9555eed3932d527963506f3862f6a4d433697"
+    },
+    "Lev.13.1": {
+      "ledger": "evidence/leviticus-examination.json",
+      "displayed_swete": "13.1",
+      "candidate_sha256": "76c32dff9c486090498ffeeec2db355104ae63089402afdece96ec0060dd0722"
+    },
+    "Lev.13.2": {
+      "ledger": "evidence/leviticus-examination.json",
+      "displayed_swete": "13.2",
+      "candidate_sha256": "34b0e626c01cc5281f943ee5139f80b5f1b2eec15e857911510a5c050d1719a1"
+    },
+    "Lev.13.3": {
+      "ledger": "evidence/leviticus-examination.json",
+      "displayed_swete": "13.3",
+      "candidate_sha256": "e1aaccf64f0876961e3469a193d46c564d882b3ea4d4cb2cabf87ae6a62307e2"
+    },
+    "Lev.13.4": {
+      "ledger": "evidence/leviticus-examination.json",
+      "displayed_swete": "13.4",
+      "candidate_sha256": "b3955f2a456f7bee52cd8eb0f7163b8065a3f66c02f89329c99bd7195416cfdc"
+    },
+    "Lev.13.5": {
+      "ledger": "evidence/leviticus-examination.json",
+      "displayed_swete": "13.5",
+      "candidate_sha256": "84de20e1a90121d767edc427a53d2a8af313da18cc05c8763cdd5171c58e8d79"
+    },
+    "Lev.13.6": {
+      "ledger": "evidence/leviticus-examination.json",
+      "displayed_swete": "13.6",
+      "candidate_sha256": "2d056e9bcbded318cfcbed68c5798e5c1150fcc610d00065d02ab414755846b5"
+    },
+    "Lev.13.7": {
+      "ledger": "evidence/leviticus-examination.json",
+      "displayed_swete": "13.7",
+      "candidate_sha256": "91f6dbc275bf08706d48aed3a62ac361b20fd21bf75605382a676eae922786d7"
+    },
+    "Lev.13.8": {
+      "ledger": "evidence/leviticus-examination.json",
+      "displayed_swete": "13.8",
+      "candidate_sha256": "50b759243935f09f42f0023125fcce9a65d7923f83b61aacf8ec93cd0b8eb444"
+    },
+    "Lev.13.9": {
+      "ledger": "evidence/leviticus-examination.json",
+      "displayed_swete": "13.9",
+      "candidate_sha256": "2f59482a68127d0ce2ef74c238871c9cb73928a1cf217863907e80ec6dc80974"
+    },
+    "Lev.13.10": {
+      "ledger": "evidence/leviticus-examination.json",
+      "displayed_swete": "13.10",
+      "candidate_sha256": "17466e46e31732b08b0336b77df4b24196fa89a3471334b4e7f7587c588361d7"
+    },
+    "Lev.13.11": {
+      "ledger": "evidence/leviticus-examination.json",
+      "displayed_swete": "13.11",
+      "candidate_sha256": "12dd9856acfc24c656226dad572cda4b3ba06250c14b03f5cfd434c175e97351"
+    },
+    "Lev.13.12": {
+      "ledger": "evidence/leviticus-examination.json",
+      "displayed_swete": "13.12",
+      "candidate_sha256": "aab8573d1e51dc24d1e2e4f79b66e3c67c358498338556598c4146b1cb3a3375"
+    },
+    "Lev.13.13": {
+      "ledger": "evidence/leviticus-examination.json",
+      "displayed_swete": "13.13",
+      "candidate_sha256": "5a0e23fa2bb1330a0051a7b26888b5c0a95ea48ad7357949c32bf01260c5ef72"
+    },
+    "Lev.13.14": {
+      "ledger": "evidence/leviticus-examination.json",
+      "displayed_swete": "13.14",
+      "candidate_sha256": "f88f6b21fe594d561a1dff8a0523b6e9b8391451f6c0da6713cf4097c66772a1"
+    },
+    "Lev.13.15": {
+      "ledger": "evidence/leviticus-examination.json",
+      "displayed_swete": "13.15",
+      "candidate_sha256": "ef8bd41ae4f0371c0d5210d776f87e73158b4af7622d55082538bdf62709c216"
+    },
+    "Lev.13.16": {
+      "ledger": "evidence/leviticus-examination.json",
+      "displayed_swete": "13.16",
+      "candidate_sha256": "85a7eb1bbcc45f93f7e32351cdc2a10b15f2021cccd5ebf764c616dc00764b42"
+    },
+    "Lev.13.17": {
+      "ledger": "evidence/leviticus-examination.json",
+      "displayed_swete": "13.17",
+      "candidate_sha256": "7bd30c7eff5293d4bc1a6713da33bd23d5b870e4475a632cf1555fef1f6fd07b"
+    },
+    "Lev.13.18": {
+      "ledger": "evidence/leviticus-examination.json",
+      "displayed_swete": "13.18",
+      "candidate_sha256": "0d9ae9166f8f2a131db66214d156db30391ddd2c7668e5d66010d7aa7decf3ac"
+    },
+    "Lev.13.19": {
+      "ledger": "evidence/leviticus-examination.json",
+      "displayed_swete": "13.19",
+      "candidate_sha256": "40d8755956572a34835cbe94b2bdaab703dacdb8f4a80e32ab93e2f3374d97be"
+    },
+    "Lev.13.20": {
+      "ledger": "evidence/leviticus-examination.json",
+      "displayed_swete": "13.20",
+      "candidate_sha256": "6d0f4c4a46d1166c91c16916cc6922ca699a2c1efe02c3bbbab2ac139d729b04"
+    },
+    "Lev.13.21": {
+      "ledger": "evidence/leviticus-examination.json",
+      "displayed_swete": "13.21",
+      "candidate_sha256": "a3f9a47a773c77ac6a0f6fffff899d4ccc85951e6098b8b3724a12085be9c391"
+    },
+    "Lev.13.22": {
+      "ledger": "evidence/leviticus-examination.json",
+      "displayed_swete": "13.22",
+      "candidate_sha256": "c4dbdcdf2c40ac74910db4ffd9dfb212a179d5a7ccd42eb300e3c0c3b342c6c2"
+    },
+    "Lev.13.23": {
+      "ledger": "evidence/leviticus-examination.json",
+      "displayed_swete": "13.23",
+      "candidate_sha256": "7c47611cc8066de630f3b326014c46c9a239434e6573e9fd2b221326e2b544cb"
+    },
+    "Lev.13.24": {
+      "ledger": "evidence/leviticus-examination.json",
+      "displayed_swete": "13.24",
+      "candidate_sha256": "00378d9a3782e32a8b73299038a0266bdfcd3b442855070c3dc20b26eddcece1"
+    },
+    "Lev.13.25": {
+      "ledger": "evidence/leviticus-examination.json",
+      "displayed_swete": "13.25",
+      "candidate_sha256": "9a3a8a2f7ece51038defa03eb1c895ff687a991f7d1d15ad846d863dbe0f1375"
+    },
+    "Lev.13.26": {
+      "ledger": "evidence/leviticus-examination.json",
+      "displayed_swete": "13.26",
+      "candidate_sha256": "507b1474cd12f83691431de2c2f3b2b19453fea714f92ca29136cb31ee5bd0ed"
+    },
+    "Lev.13.27": {
+      "ledger": "evidence/leviticus-examination.json",
+      "displayed_swete": "13.27",
+      "candidate_sha256": "054fb73fa2c42cdba26a405e02a9165236c770e12d3e1dbd5862f1e565342925"
+    },
+    "Lev.13.28": {
+      "ledger": "evidence/leviticus-examination.json",
+      "displayed_swete": "13.28",
+      "candidate_sha256": "0a138530c83e48bea58b5523992159d8cd096492d723978623d70909f6a5ecc4"
+    },
+    "Lev.13.29": {
+      "ledger": "evidence/leviticus-examination.json",
+      "displayed_swete": "13.29",
+      "candidate_sha256": "c6626ed3b60f9e21a1d562fcef0390cca2285078847ec7b288102ab63d9639ec"
+    },
+    "Lev.13.30": {
+      "ledger": "evidence/leviticus-examination.json",
+      "displayed_swete": "13.30",
+      "candidate_sha256": "3f0886817344b82d4fb48e578b03fa43584262d89201a61e965ae109f72d84ae"
+    },
+    "Lev.13.31": {
+      "ledger": "evidence/leviticus-examination.json",
+      "displayed_swete": "13.31",
+      "candidate_sha256": "c9cd592f54c8dd8a766144aa26cdf3f6b0acaef74925d1d03a630fc9d1357fc6"
+    },
+    "Lev.13.32": {
+      "ledger": "evidence/leviticus-examination.json",
+      "displayed_swete": "13.32",
+      "candidate_sha256": "350fb4d29c278f54a19c3648fa12cfcc0c10e7dd389d1831dbd8488c15a77ad3"
+    },
+    "Lev.13.33": {
+      "ledger": "evidence/leviticus-examination.json",
+      "displayed_swete": "13.33",
+      "candidate_sha256": "cc3ff4bc28b6d5db64be9c922dc9aa752a9ff45877785f10884728f77e990da6"
+    },
+    "Lev.13.34": {
+      "ledger": "evidence/leviticus-examination.json",
+      "displayed_swete": "13.34",
+      "candidate_sha256": "e3d1fc78cb64dff0bdc9132dde04d4ab5b3bb7a91f27f03f6eed66d973038779"
+    },
+    "Lev.13.35": {
+      "ledger": "evidence/leviticus-examination.json",
+      "displayed_swete": "13.35",
+      "candidate_sha256": "66e61b7b909838d900c9ec8d2e623ab3d48cbef97c674e8779efd9e56a82caa6"
+    },
+    "Lev.13.36": {
+      "ledger": "evidence/leviticus-examination.json",
+      "displayed_swete": "13.36",
+      "candidate_sha256": "0b37f6e252a60b9ba0bc5b0233ae6bcd4f683c26e63f5eba142477dc6a5c8cf5"
+    },
+    "Lev.13.37": {
+      "ledger": "evidence/leviticus-examination.json",
+      "displayed_swete": "13.37",
+      "candidate_sha256": "0451dab1acda44c1f94799c41d9795eb897a64e4268694666ff651b92176fb4c"
+    },
+    "Lev.13.38": {
+      "ledger": "evidence/leviticus-examination.json",
+      "displayed_swete": "13.38",
+      "candidate_sha256": "94e5e5b0eb8b5be60c72dc5ad425a075617d8d6879ac6432f5cd54836566b083"
+    },
+    "Lev.13.39": {
+      "ledger": "evidence/leviticus-examination.json",
+      "displayed_swete": "13.39",
+      "candidate_sha256": "13c438147fad1cdda5171ae4be0823a552da7b3e464510979d8abb0bc8a44783"
+    },
+    "Lev.13.40": {
+      "ledger": "evidence/leviticus-examination.json",
+      "displayed_swete": "13.40",
+      "candidate_sha256": "c5c10c1c6df60db8942924d894995c3d8cded91b49c91041207def5781955051"
+    },
+    "Lev.13.41": {
+      "ledger": "evidence/leviticus-examination.json",
+      "displayed_swete": "13.41",
+      "candidate_sha256": "6c50a7294893c83b14754350ade745ce93fb8a3bf007f86870a1fd0b92a6c1eb"
+    },
+    "Lev.13.42": {
+      "ledger": "evidence/leviticus-examination.json",
+      "displayed_swete": "13.42",
+      "candidate_sha256": "9e67428a4a69b1401ef13a41a570ff606b86b06bb12f8826c9000afc19b67497"
+    },
+    "Lev.13.43": {
+      "ledger": "evidence/leviticus-examination.json",
+      "displayed_swete": "13.43",
+      "candidate_sha256": "0b7de720ef95e847cc420cdd96215efbc1fd0d637fa80c8d73c87f175d768f21"
+    },
+    "Lev.13.44": {
+      "ledger": "evidence/leviticus-examination.json",
+      "displayed_swete": "13.44",
+      "candidate_sha256": "331378d6c0bb34885030385ac31492821f9aa3e4c7d0acc2cbc66c0570ed2e81"
+    },
+    "Lev.13.45": {
+      "ledger": "evidence/leviticus-examination.json",
+      "displayed_swete": "13.45",
+      "candidate_sha256": "3d7399c1ca5614f6002197635880849f352380a61785da2c1b97e1a1d6560d77"
+    },
+    "Lev.13.46": {
+      "ledger": "evidence/leviticus-examination.json",
+      "displayed_swete": "13.46",
+      "candidate_sha256": "f26741aa662f7a6ff9317eb86ee2d3a64495d49d87b75672ba037439fb970819"
+    },
+    "Lev.13.47": {
+      "ledger": "evidence/leviticus-examination.json",
+      "displayed_swete": "13.47",
+      "candidate_sha256": "949fb0bc260f2da7a34cd1e6fab946c4e43225df634531ea246d22d6a7260412"
+    },
+    "Lev.13.48": {
+      "ledger": "evidence/leviticus-examination.json",
+      "displayed_swete": "13.48",
+      "candidate_sha256": "66260e2b6c80cd159cfe7f1fc6155c591a9f4d477fc9c28baba46bfaac72d690"
+    },
+    "Lev.13.49": {
+      "ledger": "evidence/leviticus-examination.json",
+      "displayed_swete": "13.49",
+      "candidate_sha256": "d8c75f4a89fbfa633c7e66ddf6cb0e29ad2bad9e6b4cc474c24cc184a544c806"
+    },
+    "Lev.13.50": {
+      "ledger": "evidence/leviticus-examination.json",
+      "displayed_swete": "13.50",
+      "candidate_sha256": "58bf37b530d3372448d76645c25cb19b09bfc0e7354813275695993e1ea1849a"
+    },
+    "Lev.13.51": {
+      "ledger": "evidence/leviticus-examination.json",
+      "displayed_swete": "13.51",
+      "candidate_sha256": "b11857b877d8325c32fad9bf246720ef68e647f1afdbdcf83ab3c4330d0cb24c"
+    },
+    "Lev.13.52": {
+      "ledger": "evidence/leviticus-examination.json",
+      "displayed_swete": "13.52",
+      "candidate_sha256": "d5833a22cbc09aa0bc9c522d7388d83084d8a4c50acc7f3ba90a1a50b01f7d70"
+    },
+    "Lev.13.53": {
+      "ledger": "evidence/leviticus-examination.json",
+      "displayed_swete": "13.53",
+      "candidate_sha256": "165c31a9b702cb6db4452eef8f9554b644e373bc084d88d2eb18b44bda9e2b7a"
+    },
+    "Lev.13.54": {
+      "ledger": "evidence/leviticus-examination.json",
+      "displayed_swete": "13.54",
+      "candidate_sha256": "b81562a07b2e40687ebd1e660521d17e7b49bf1e1368501fa2e22de2b8bab5b8"
+    },
+    "Lev.13.55": {
+      "ledger": "evidence/leviticus-examination.json",
+      "displayed_swete": "13.55",
+      "candidate_sha256": "d2f6217f8d31c4ff32b40454588f14dd1515a329ea9f9908b09e1cb04229212d"
+    },
+    "Lev.13.56": {
+      "ledger": "evidence/leviticus-examination.json",
+      "displayed_swete": "13.56",
+      "candidate_sha256": "db1db2a74afa5346d180be162de856f046d7f474074212eb4ea310eaed2818a5"
+    },
+    "Lev.13.57": {
+      "ledger": "evidence/leviticus-examination.json",
+      "displayed_swete": "13.57",
+      "candidate_sha256": "267b4db7d2e53a72e401706032b231060d0c804aedd6ceb09dc775d3efe8b261"
+    },
+    "Lev.13.58": {
+      "ledger": "evidence/leviticus-examination.json",
+      "displayed_swete": "13.58",
+      "candidate_sha256": "9fd3ba68bd1d5008041ce7d3c593bea30358c30c5a577208adb03b81fe2c4f7b"
+    },
+    "Lev.13.59": {
+      "ledger": "evidence/leviticus-examination.json",
+      "displayed_swete": "13.59",
+      "candidate_sha256": "6e6060240a776d628aef03486d91f7951ed6dd1b6f16b87121adaa0e33da6804"
+    },
+    "Lev.14.1": {
+      "ledger": "evidence/leviticus-examination.json",
+      "displayed_swete": "14.1",
+      "candidate_sha256": "7d0c918007b38e791580bdfbc93180c3f91bcef2b28ef663eb3dd0378921b9c9"
+    },
+    "Lev.14.2": {
+      "ledger": "evidence/leviticus-examination.json",
+      "displayed_swete": "14.2",
+      "candidate_sha256": "890e90c9096e3e1b969a9b42cb3799844fe20a3ab890980ec7d0e6e858d53fee"
+    },
+    "Lev.14.3": {
+      "ledger": "evidence/leviticus-examination.json",
+      "displayed_swete": "14.3",
+      "candidate_sha256": "167fd27d3d2b267fadd89d130082c97aec1732496d43c18fec361aa85f7bfefc"
+    },
+    "Lev.14.4": {
+      "ledger": "evidence/leviticus-examination.json",
+      "displayed_swete": "14.4",
+      "candidate_sha256": "64b757d9088291d1edac34e1aedb30ad9ce58aeacb557f7646511dde066fed5e"
+    },
+    "Lev.14.5": {
+      "ledger": "evidence/leviticus-examination.json",
+      "displayed_swete": "14.5",
+      "candidate_sha256": "ff283fe2bca3717e5fba9ab01d528ff814fc3245db17ade190b60e7d84a067a2"
+    },
+    "Lev.14.6": {
+      "ledger": "evidence/leviticus-examination.json",
+      "displayed_swete": "14.6",
+      "candidate_sha256": "52c3cc21c3d46bdf137357b95ea59681c7ad7dedd9a8da52de2afd2f830b1101"
+    },
+    "Lev.14.7": {
+      "ledger": "evidence/leviticus-examination.json",
+      "displayed_swete": "14.7",
+      "candidate_sha256": "23628887432dce758a91a56c43d462b2076aab0a0b534d475e5325e03639ca92"
+    },
+    "Lev.14.8": {
+      "ledger": "evidence/leviticus-examination.json",
+      "displayed_swete": "14.8",
+      "candidate_sha256": "c81d4a16018b327b2f4b80bebf03b1f4a42c6adff57102227b269f0e1a164f3d"
+    },
+    "Lev.14.9": {
+      "ledger": "evidence/leviticus-examination.json",
+      "displayed_swete": "14.9",
+      "candidate_sha256": "d15cca11f23bb46fe87f576f717984152abf8381022ba918ade89cf9d14577ce"
+    },
+    "Lev.14.10": {
+      "ledger": "evidence/leviticus-examination.json",
+      "displayed_swete": "14.10",
+      "candidate_sha256": "68ad8c77fd02f284d3069356fad590334b6f6b008d4e837efbd4aed195c5ee37"
+    },
+    "Lev.14.11": {
+      "ledger": "evidence/leviticus-examination.json",
+      "displayed_swete": "14.11",
+      "candidate_sha256": "15a5bf86694bd8462eac967e2dd851e9ac70e0de0795f6f84a0057a13d32d5bc"
+    },
+    "Lev.14.12": {
+      "ledger": "evidence/leviticus-examination.json",
+      "displayed_swete": "14.12",
+      "candidate_sha256": "c3c292f2ba83819824fd194249db75b1d249c0ef4d2625a4970fbb5b5af3eb23"
+    },
+    "Lev.14.13": {
+      "ledger": "evidence/leviticus-examination.json",
+      "displayed_swete": "14.13",
+      "candidate_sha256": "2d28c3486667db9117d6538943e35c398d32665f1b620ffed0e584e718c88819"
+    },
+    "Lev.14.14": {
+      "ledger": "evidence/leviticus-examination.json",
+      "displayed_swete": "14.14",
+      "candidate_sha256": "648e29b5db9f8352d153a2ecb9db2e428f543c9ba44da4ac462ec5fc0ed6447a"
+    },
+    "Lev.14.15": {
+      "ledger": "evidence/leviticus-examination.json",
+      "displayed_swete": "14.15",
+      "candidate_sha256": "7940cd03ed9f79f758ccc34a530a8b3eb960b768f3d4ad6fd4228de16b667e85"
+    },
+    "Lev.14.16": {
+      "ledger": "evidence/leviticus-examination.json",
+      "displayed_swete": "14.16",
+      "candidate_sha256": "31e1f74f7fad57f1df22e6a32ad299f5d8b3a75f2df02edb40cc4d13b72f828e"
+    },
+    "Lev.14.17": {
+      "ledger": "evidence/leviticus-examination.json",
+      "displayed_swete": "14.17",
+      "candidate_sha256": "af62f1ec552153dc50cc73fdfb4c75a3e8ce88dd3e1b8401ac52db439c5ff4f6"
+    },
+    "Lev.14.18": {
+      "ledger": "evidence/leviticus-examination.json",
+      "displayed_swete": "14.18",
+      "candidate_sha256": "cf1e124a39c6e89104f3ebe655de1c99b3f1463d3831ea3cb6600731b6eec87e"
+    },
+    "Lev.14.19": {
+      "ledger": "evidence/leviticus-examination.json",
+      "displayed_swete": "14.19",
+      "candidate_sha256": "93a4e267acdc20d236693356eb4fbf31108b9b23c0a0c2789ba7323b941c8775"
+    },
+    "Lev.14.20": {
+      "ledger": "evidence/leviticus-examination.json",
+      "displayed_swete": "14.20",
+      "candidate_sha256": "e530f3a7d35df71402b66e2d9064ceb3fda941b2f63a2841d28de927c9f24d35"
+    },
+    "Lev.14.21": {
+      "ledger": "evidence/leviticus-examination.json",
+      "displayed_swete": "14.21",
+      "candidate_sha256": "c99c7cd6d032896f52425e1ba8dab2f3475b1e5dc0803da3243d151f1fdebc29"
+    },
+    "Lev.14.22": {
+      "ledger": "evidence/leviticus-examination.json",
+      "displayed_swete": "14.22",
+      "candidate_sha256": "e2604fe565d1e025b890227ced00a237b4627b3f49d43e1c15e846ae6372c9fa"
+    },
+    "Lev.14.23": {
+      "ledger": "evidence/leviticus-examination.json",
+      "displayed_swete": "14.23",
+      "candidate_sha256": "78a6883501b7431e18b1c40854c8640e583d392a5ca980c4644410c160a83150"
+    },
+    "Lev.14.24": {
+      "ledger": "evidence/leviticus-examination.json",
+      "displayed_swete": "14.24",
+      "candidate_sha256": "d3c1062db8423b2b8ec2fcb87a5ca145182d139cfb0f37203a6bf1686f89b575"
+    },
+    "Lev.14.25": {
+      "ledger": "evidence/leviticus-examination.json",
+      "displayed_swete": "14.25",
+      "candidate_sha256": "3d78f08b305ec54a1d3b1d51a354425351b1b544cef001657b6c8aec2e566adc"
+    },
+    "Lev.14.26": {
+      "ledger": "evidence/leviticus-examination.json",
+      "displayed_swete": "14.26",
+      "candidate_sha256": "0c7b47a66fc436c08040b08680a26e5a073a5754b1e1c1fbdf0235c90292f2b4"
+    },
+    "Lev.14.27": {
+      "ledger": "evidence/leviticus-examination.json",
+      "displayed_swete": "14.27",
+      "candidate_sha256": "873fac85d7cc387804fe8851a2060788ee7f46775bbb7a82a173971113a4ab0a"
+    },
+    "Lev.14.28": {
+      "ledger": "evidence/leviticus-examination.json",
+      "displayed_swete": "14.28",
+      "candidate_sha256": "8752d771dbfaa1e581001fbcbb4d653c8ae6479608a3174d0014f8af26c7e247"
+    },
+    "Lev.14.29": {
+      "ledger": "evidence/leviticus-examination.json",
+      "displayed_swete": "14.29",
+      "candidate_sha256": "2dcba2d10df6c85b5121b8ec0b2436accbcdc5ef9372d26657f8e97073d44210"
+    },
+    "Lev.14.30": {
+      "ledger": "evidence/leviticus-examination.json",
+      "displayed_swete": "14.30",
+      "candidate_sha256": "21a6826d85438023e03ebc84d34cf951781b2c44a35e2b2f1f5099ce462d2f7b"
+    },
+    "Lev.14.31": {
+      "ledger": "evidence/leviticus-examination.json",
+      "displayed_swete": "14.31",
+      "candidate_sha256": "b922ee50a2b0bcd283d2ae016663af593539bb2358a7460f5bb99295342121cf"
+    },
+    "Lev.14.32": {
+      "ledger": "evidence/leviticus-examination.json",
+      "displayed_swete": "14.32",
+      "candidate_sha256": "fc7558eca255469675538928d68f52ffd81fcd3c4015e6c9e843c1483b650f06"
+    },
+    "Lev.14.33": {
+      "ledger": "evidence/leviticus-examination.json",
+      "displayed_swete": "14.33",
+      "candidate_sha256": "76c32dff9c486090498ffeeec2db355104ae63089402afdece96ec0060dd0722"
+    },
+    "Lev.14.34": {
+      "ledger": "evidence/leviticus-examination.json",
+      "displayed_swete": "14.34",
+      "candidate_sha256": "49cd9917e6a6d17f8d30415eeb3cde6d0ce8b268ac18d99cdba0fa63ce86cc32"
+    },
+    "Lev.14.35": {
+      "ledger": "evidence/leviticus-examination.json",
+      "displayed_swete": "14.35",
+      "candidate_sha256": "b97f11a42904748ff58239bf7497328815f5dba0f8fad79d2bbde6bdeebc9c82"
+    },
+    "Lev.14.36": {
+      "ledger": "evidence/leviticus-examination.json",
+      "displayed_swete": "14.36",
+      "candidate_sha256": "a7f18f4f78964463cbef0e709e12612c922c799ca44dca3ecbd89a2210a9ae52"
+    },
+    "Lev.14.37": {
+      "ledger": "evidence/leviticus-examination.json",
+      "displayed_swete": "14.37",
+      "candidate_sha256": "bda137d0a7a9a0dcf0495a4ef95a3ae25b8676eb3819955cded62e5e368294e6"
+    },
+    "Lev.14.38": {
+      "ledger": "evidence/leviticus-examination.json",
+      "displayed_swete": "14.38",
+      "candidate_sha256": "91dc6d024573007e4d8fd0fa4296c8d8892198fb7bb7588c929cd4385ff0e34b"
+    },
+    "Lev.14.39": {
+      "ledger": "evidence/leviticus-examination.json",
+      "displayed_swete": "14.39",
+      "candidate_sha256": "1d4469b06bc4546b7d54f7c4c723e80b58b10ac278b83b49ac02d93608b533ea"
+    },
+    "Lev.14.40": {
+      "ledger": "evidence/leviticus-examination.json",
+      "displayed_swete": "14.40",
+      "candidate_sha256": "fd5fa70a5cee4369871c53ecd65a672372af676b9530ed498e7f7f5e5a071f20"
+    },
+    "Lev.14.41": {
+      "ledger": "evidence/leviticus-examination.json",
+      "displayed_swete": "14.41",
+      "candidate_sha256": "c97f57d105dda4f97111a90473b5db3eb09839239585e19be200ebb8d2ed9be6"
+    },
+    "Lev.14.42": {
+      "ledger": "evidence/leviticus-examination.json",
+      "displayed_swete": "14.42",
+      "candidate_sha256": "dee6506e2d8cc442907f3cc28f5295438495131993b6f56f293a4c28f071ea76"
+    },
+    "Lev.14.43": {
+      "ledger": "evidence/leviticus-examination.json",
+      "displayed_swete": "14.43",
+      "candidate_sha256": "6051483843da1896bc7f768d0efc08ed1ea1dd22dae2c1f4eb8dec59c7de579b"
+    },
+    "Lev.14.44": {
+      "ledger": "evidence/leviticus-examination.json",
+      "displayed_swete": "14.44",
+      "candidate_sha256": "1ba7ecd71c7d7ab64c9e17873ce3d04f3bf9c8071fbcbf7e890512a64fcd588c"
+    },
+    "Lev.14.45": {
+      "ledger": "evidence/leviticus-examination.json",
+      "displayed_swete": "14.45",
+      "candidate_sha256": "66055537caa4acdb5f359b4e8ae8f4e6a44592a2e514cbfeec4e34676a2b75be"
+    },
+    "Lev.14.46": {
+      "ledger": "evidence/leviticus-examination.json",
+      "displayed_swete": "14.46",
+      "candidate_sha256": "cf2f384fa6157afe3b01804798a2f362d51eba6cfa3e876aadd713ed564957f4"
+    },
+    "Lev.14.47": {
+      "ledger": "evidence/leviticus-examination.json",
+      "displayed_swete": "14.47",
+      "candidate_sha256": "caefc04a2aaa5e25ef37a8384f9cd43a91f627a39ebccfa016d6782133570975"
+    },
+    "Lev.14.48": {
+      "ledger": "evidence/leviticus-examination.json",
+      "displayed_swete": "14.48",
+      "candidate_sha256": "ef30a071ec178a1a8a6f69e98ff3121bb4eb269ce0feafb6b5ac5ae84e5268ca"
+    },
+    "Lev.14.49": {
+      "ledger": "evidence/leviticus-examination.json",
+      "displayed_swete": "14.49",
+      "candidate_sha256": "634d77d3d203145a9c6156d5ae419e2753c9ed36dea2eb8630f88804c2c9c3c3"
+    },
+    "Lev.14.50": {
+      "ledger": "evidence/leviticus-examination.json",
+      "displayed_swete": "14.50",
+      "candidate_sha256": "22950eb791a02dabd491c00f444e122a29977513adbd1f683c5054e9eff820af"
+    },
+    "Lev.14.51": {
+      "ledger": "evidence/leviticus-examination.json",
+      "displayed_swete": "14.51",
+      "candidate_sha256": "0eaf62db29aa367b6f0a16cd2ac2e250c7980a873f15f3c95143c9c98a9b2c18"
+    },
+    "Lev.14.52": {
+      "ledger": "evidence/leviticus-examination.json",
+      "displayed_swete": "14.52",
+      "candidate_sha256": "1e7ca11310dc2dad5e996ca91d9a54cdb408561f95c83934948cddfaf89fd58e"
+    },
+    "Lev.14.53": {
+      "ledger": "evidence/leviticus-examination.json",
+      "displayed_swete": "14.53",
+      "candidate_sha256": "41b548a2bcc49ec8de9e04c668d905290e12b4e23b9fa9842126a4600fb40942"
+    },
+    "Lev.14.54": {
+      "ledger": "evidence/leviticus-examination.json",
+      "displayed_swete": "14.54",
+      "candidate_sha256": "8d32d5f2bce6a31cd6e10406e82c3b591a5bb7c820179fc526a7a0adfef4aee3"
+    },
+    "Lev.14.55": {
+      "ledger": "evidence/leviticus-examination.json",
+      "displayed_swete": "14.55",
+      "candidate_sha256": "c959bb2d16c9e525ba0bd505d7850bea5ce8a492ab05e6d958966bc8e27e37f3"
+    },
+    "Lev.14.56": {
+      "ledger": "evidence/leviticus-examination.json",
+      "displayed_swete": "14.56",
+      "candidate_sha256": "79ea0ae039c9186aa1db63dca95e0a98acdc6543768233efc30b8f06654574ae"
+    },
+    "Lev.14.57": {
+      "ledger": "evidence/leviticus-examination.json",
+      "displayed_swete": "14.57",
+      "candidate_sha256": "e0e38efb9c03a725edc1280c946cd724c2b725c94362c98e810af4c453d5150b"
+    },
+    "Lev.15.1": {
+      "ledger": "evidence/leviticus-examination.json",
+      "displayed_swete": "15.1",
+      "candidate_sha256": "76c32dff9c486090498ffeeec2db355104ae63089402afdece96ec0060dd0722"
+    },
+    "Lev.15.2": {
+      "ledger": "evidence/leviticus-examination.json",
+      "displayed_swete": "15.2",
+      "candidate_sha256": "56e6c87ef2c69ae3c81bd9fc37372bca82f7f69dff7f506e84c85fe3dfca7f6e"
+    },
+    "Lev.15.3": {
+      "ledger": "evidence/leviticus-examination.json",
+      "displayed_swete": "15.3",
+      "candidate_sha256": "65a9b332179ad027a34ce403e2fcafceda4f183bb58595f23b0cce127a1f57c9"
+    },
+    "Lev.15.4": {
+      "ledger": "evidence/leviticus-examination.json",
+      "displayed_swete": "15.4",
+      "candidate_sha256": "8ed40949cfd3c21f09465283c3f70706458c6cd16854baf735edc38d440db43c"
+    },
+    "Lev.15.5": {
+      "ledger": "evidence/leviticus-examination.json",
+      "displayed_swete": "15.5",
+      "candidate_sha256": "c2ca93fda6f4afd22116f582e53802c1ef6c66b3d4b28919082608032d493dbc"
+    },
+    "Lev.15.6": {
+      "ledger": "evidence/leviticus-examination.json",
+      "displayed_swete": "15.6",
+      "candidate_sha256": "98b9cc056d93898a4920d4c56b674fdfb33a7eb3f5aca6ef71a8812ac6c8963e"
+    },
+    "Lev.15.7": {
+      "ledger": "evidence/leviticus-examination.json",
+      "displayed_swete": "15.7",
+      "candidate_sha256": "9be431e6e97d7a6b61b6a75485468b76892c647a769fe3ebb1136dd5fca389be"
+    },
+    "Lev.15.8": {
+      "ledger": "evidence/leviticus-examination.json",
+      "displayed_swete": "15.8",
+      "candidate_sha256": "222895d88c5ff950cdc4def3bc1512dd923006fd5435696034bf3e85c3add376"
+    },
+    "Lev.15.9": {
+      "ledger": "evidence/leviticus-examination.json",
+      "displayed_swete": "15.9",
+      "candidate_sha256": "9dffeef144fed498b76331d3257bfd426af835d0dcf94e1f04c17241eafd42aa"
+    },
+    "Lev.15.10": {
+      "ledger": "evidence/leviticus-examination.json",
+      "displayed_swete": "15.10",
+      "candidate_sha256": "cd4a2fbbca2a2314a7b77ab4c47035e86914f83a3a2e0dae3c31fd927be1860c"
+    },
+    "Lev.15.11": {
+      "ledger": "evidence/leviticus-examination.json",
+      "displayed_swete": "15.11",
+      "candidate_sha256": "8fa22b1075c96a0eeff308fbd617934c674f67e585bee29356d87646a29fc926"
+    },
+    "Lev.15.12": {
+      "ledger": "evidence/leviticus-examination.json",
+      "displayed_swete": "15.12",
+      "candidate_sha256": "dee3e6e3c0102fea81416cec14360928397902b64363ade59f31abf8c58f68bf"
+    },
+    "Lev.15.13": {
+      "ledger": "evidence/leviticus-examination.json",
+      "displayed_swete": "15.13",
+      "candidate_sha256": "413324e15226a056c8c0cf8e1ab489efea8114365fcd8a5c4afdc0d2482b8d66"
+    },
+    "Lev.15.14": {
+      "ledger": "evidence/leviticus-examination.json",
+      "displayed_swete": "15.14",
+      "candidate_sha256": "6aef60071367f6790a276d1cf25d6b29a0014bb7d8be5c2522412a7c5e7d549b"
+    },
+    "Lev.15.15": {
+      "ledger": "evidence/leviticus-examination.json",
+      "displayed_swete": "15.15",
+      "candidate_sha256": "b1fd04aa67a38cfe0ef88f720046a88ae7af8654b2373a9c101490561af8ab30"
+    },
+    "Lev.15.16": {
+      "ledger": "evidence/leviticus-examination.json",
+      "displayed_swete": "15.16",
+      "candidate_sha256": "65516a0c104836e5bc4c352400efe594bb4ae86d36d8e3390194dd0f9f1eee4e"
+    },
+    "Lev.15.17": {
+      "ledger": "evidence/leviticus-examination.json",
+      "displayed_swete": "15.17",
+      "candidate_sha256": "24fa0696c9b3be987f4af19d8e7889559de2cf1c279fb82221126705e605d63b"
+    },
+    "Lev.15.18": {
+      "ledger": "evidence/leviticus-examination.json",
+      "displayed_swete": "15.18",
+      "candidate_sha256": "98d5ebdce86c19b1114d477a20d6fbe567f69d7b3042b52dfe8aedf3fa2f3ace"
+    },
+    "Lev.15.19": {
+      "ledger": "evidence/leviticus-examination.json",
+      "displayed_swete": "15.19",
+      "candidate_sha256": "16c88879bc9bd613556aaaed21e28240f736c01f000e6da865432b88aaa91efd"
+    },
+    "Lev.15.20": {
+      "ledger": "evidence/leviticus-examination.json",
+      "displayed_swete": "15.20",
+      "candidate_sha256": "a7f051ad1e858f2d81bd93cd13157cb4d6d087bae9bb8e62563e2515d3a776f5"
+    },
+    "Lev.15.21": {
+      "ledger": "evidence/leviticus-examination.json",
+      "displayed_swete": "15.21",
+      "candidate_sha256": "cc06d036132119ff5fdb4dd2fd41156879df5682fcbc0c7c4b9656e6bf80b62b"
+    },
+    "Lev.15.22": {
+      "ledger": "evidence/leviticus-examination.json",
+      "displayed_swete": "15.22",
+      "candidate_sha256": "9f74abd1c6d5951ff1effaf222d1dda9858ea0a6a809ae27e9f1b9f62442d698"
+    },
+    "Lev.15.23": {
+      "ledger": "evidence/leviticus-examination.json",
+      "displayed_swete": "15.23",
+      "candidate_sha256": "1cd1ae6dfdc1b58d96cccd23d523a6e992b79927a95166cd2ea83fdf017683a4"
+    },
+    "Lev.15.24": {
+      "ledger": "evidence/leviticus-examination.json",
+      "displayed_swete": "15.24",
+      "candidate_sha256": "ae3d5de270ed4b757ff6b4c0d3ca673e2fc3e073c3a7c5bbe7314b5560e0b7ea"
+    },
+    "Lev.15.25": {
+      "ledger": "evidence/leviticus-examination.json",
+      "displayed_swete": "15.25",
+      "candidate_sha256": "0733f688b1da77ae639ad403aef9ad85c4989dfe170c9baa3e892562028ea7df"
+    },
+    "Lev.15.26": {
+      "ledger": "evidence/leviticus-examination.json",
+      "displayed_swete": "15.26",
+      "candidate_sha256": "a7370802e637e0e8c3c5b527e8f3174da6c93ae892fef611fc3ad0fa02ab901a"
+    },
+    "Lev.15.27": {
+      "ledger": "evidence/leviticus-examination.json",
+      "displayed_swete": "15.27",
+      "candidate_sha256": "071e658ea8eed69e1d25269297f4ec62e01994932f0d221aabeebbf9b32906ce"
+    },
+    "Lev.15.28": {
+      "ledger": "evidence/leviticus-examination.json",
+      "displayed_swete": "15.28",
+      "candidate_sha256": "723da9e6bc429f75b9a80f17c28d754b7df2eabe44a53c575f3fbe1201881591"
+    },
+    "Lev.15.29": {
+      "ledger": "evidence/leviticus-examination.json",
+      "displayed_swete": "15.29",
+      "candidate_sha256": "7f95e72104363822e68f93b51b6589be9ff49a2a64ba77ec15f9f68732348ed9"
+    },
+    "Lev.15.30": {
+      "ledger": "evidence/leviticus-examination.json",
+      "displayed_swete": "15.30",
+      "candidate_sha256": "1fcb924f73ffe16551f54e39d44ed8f22d0daeeb373252c6e22eb37c24914b91"
+    },
+    "Lev.15.31": {
+      "ledger": "evidence/leviticus-examination.json",
+      "displayed_swete": "15.31",
+      "candidate_sha256": "b3f154908c18b89746079ab10f1663cec93b2cdbe38c267014ffeabcf539e5fd"
+    },
+    "Lev.15.32": {
+      "ledger": "evidence/leviticus-examination.json",
+      "displayed_swete": "15.32",
+      "candidate_sha256": "88590ac2ce69ffb8307f68a335a3c8c4495a92a5ab10fcc6af27222f52d1ee68"
+    },
+    "Lev.15.33": {
+      "ledger": "evidence/leviticus-examination.json",
+      "displayed_swete": "15.33",
+      "candidate_sha256": "2c53cb01e3f5a851828d45b7654fb7ae05a5fe71852b80f83c6a611dabcad31b"
+    },
+    "Lev.16.1": {
+      "ledger": "evidence/leviticus-atonement.json",
+      "displayed_swete": "16.1",
+      "candidate_sha256": "d853bb4e6b934815c1c73937f94255021ec8200bfa728918fda136cb1242af7c"
+    },
+    "Lev.16.2": {
+      "ledger": "evidence/leviticus-atonement.json",
+      "displayed_swete": "16.2",
+      "candidate_sha256": "c4379ab0d0b67c7a0ad247ed7bf5455490ec345ee367375b989a4b72bd2390e3"
+    },
+    "Lev.16.3": {
+      "ledger": "evidence/leviticus-atonement.json",
+      "displayed_swete": "16.3",
+      "candidate_sha256": "2b475790e749825a8687c9e8bdc5708e65ec6b20e39178afd6fb31a698d75dee"
+    },
+    "Lev.16.4": {
+      "ledger": "evidence/leviticus-atonement.json",
+      "displayed_swete": "16.4",
+      "candidate_sha256": "d9727e172ab39ecaa27778c5dfc77237e5f298ec590dc06fe446b96646ad08b9"
+    },
+    "Lev.16.5": {
+      "ledger": "evidence/leviticus-atonement.json",
+      "displayed_swete": "16.5",
+      "candidate_sha256": "8ed4615f64dd9bb465fa06fddfebe79ab956e18233b6a96553b5d11b6bae5a91"
+    },
+    "Lev.16.6": {
+      "ledger": "evidence/leviticus-atonement.json",
+      "displayed_swete": "16.6",
+      "candidate_sha256": "cca4ae23cf562b3d6125d029197d1ef73a06dcd6e7ef6a67ffd82c6b1bbf8cda"
+    },
+    "Lev.16.7": {
+      "ledger": "evidence/leviticus-atonement.json",
+      "displayed_swete": "16.7",
+      "candidate_sha256": "b99aaa298e957d75b71a5b06d0a806f733b6334a3ae7e25f16d3ea46d2b12379"
+    },
+    "Lev.16.8": {
+      "ledger": "evidence/leviticus-atonement.json",
+      "displayed_swete": "16.8",
+      "candidate_sha256": "4f0c66962c35a5c1da199f59f1c87a12ead92d5dfccc3759f475a75c6d715630"
+    },
+    "Lev.16.9": {
+      "ledger": "evidence/leviticus-atonement.json",
+      "displayed_swete": "16.9",
+      "candidate_sha256": "89d0df2fc28a22e5717b75556334bce7c4fb9458023a99d6bdea69e4b32c5424"
+    },
+    "Lev.16.10": {
+      "ledger": "evidence/leviticus-atonement.json",
+      "displayed_swete": "16.10",
+      "candidate_sha256": "cee40b27709730ba8375b7c603da938495d95f0500666da749508876efc941e1"
+    },
+    "Lev.16.11": {
+      "ledger": "evidence/leviticus-atonement.json",
+      "displayed_swete": "16.11",
+      "candidate_sha256": "2a19439addcded35e9c6325150c710242510e49e7a1eba1ab372e7ace9647c31"
+    },
+    "Lev.16.12": {
+      "ledger": "evidence/leviticus-atonement.json",
+      "displayed_swete": "16.12",
+      "candidate_sha256": "66dd266c63873448a6f33173a8bab41f4174fccca7186ff10f3a60a94f736e60"
+    },
+    "Lev.16.13": {
+      "ledger": "evidence/leviticus-atonement.json",
+      "displayed_swete": "16.13",
+      "candidate_sha256": "b20eef5ea75500ea576fd209d59cf24608f24812409bf300e9ffe4916d2105d5"
+    },
+    "Lev.16.14": {
+      "ledger": "evidence/leviticus-atonement.json",
+      "displayed_swete": "16.14",
+      "candidate_sha256": "76021c90f2328cecbf7c816a8ad84844a30d39775c2cf0310d3e02030b0dce77"
+    },
+    "Lev.16.15": {
+      "ledger": "evidence/leviticus-atonement.json",
+      "displayed_swete": "16.15",
+      "candidate_sha256": "9e39d245ea191090d07fb650c98df52dd6087ad7818a4d0bacef0f97a42c786d"
+    },
+    "Lev.16.16": {
+      "ledger": "evidence/leviticus-atonement.json",
+      "displayed_swete": "16.16",
+      "candidate_sha256": "a7ce8d6ef8539806cfc312ce8569763064fb75d323ef7d3262efa8a162847c9a"
+    },
+    "Lev.16.17": {
+      "ledger": "evidence/leviticus-atonement.json",
+      "displayed_swete": "16.17",
+      "candidate_sha256": "df867e30e0ee68c438b1ae8278ac039e4ac892fc4d49761f1caac4549b11a43d"
+    },
+    "Lev.16.18": {
+      "ledger": "evidence/leviticus-atonement.json",
+      "displayed_swete": "16.18",
+      "candidate_sha256": "9a39bb9731dae28fdeb126a78f2696daf727b5baaf173438b4db62f9f8aa6e31"
+    },
+    "Lev.16.19": {
+      "ledger": "evidence/leviticus-atonement.json",
+      "displayed_swete": "16.19",
+      "candidate_sha256": "b893e01d05914fd173f2dcf93870ce035e2eb0f19c4a02de5a62fcfa6f5ed3b9"
+    },
+    "Lev.16.20": {
+      "ledger": "evidence/leviticus-atonement.json",
+      "displayed_swete": "16.20",
+      "candidate_sha256": "bf16f9356ec7f13e234d51cddae888de72415c8a2ab04065004367ec30a9643e"
+    },
+    "Lev.16.21": {
+      "ledger": "evidence/leviticus-atonement.json",
+      "displayed_swete": "16.21",
+      "candidate_sha256": "c022fee1558f4cdf03f2f114338e45b06268981ac09e82b19cd5d39ce0cc7e99"
+    },
+    "Lev.16.22": {
+      "ledger": "evidence/leviticus-atonement.json",
+      "displayed_swete": "16.22",
+      "candidate_sha256": "52219fcb0a79edd6df6314718fb76771968d027b508f878b1e954c83c70f5c55"
+    },
+    "Lev.16.23": {
+      "ledger": "evidence/leviticus-atonement.json",
+      "displayed_swete": "16.23",
+      "candidate_sha256": "f7ac4d2f5ca588cf645747e561ef5fdb2b23bc1fbb7387a230db3a1ec081a58a"
+    },
+    "Lev.16.24": {
+      "ledger": "evidence/leviticus-atonement.json",
+      "displayed_swete": "16.24",
+      "candidate_sha256": "46a54b844184ae1232dc6a4c3a5a728905cb493ee7e6f8a9913ef0bbf58974c7"
+    },
+    "Lev.16.25": {
+      "ledger": "evidence/leviticus-atonement.json",
+      "displayed_swete": "16.25",
+      "candidate_sha256": "731672bce2728dffaa56427559851b609357b324dc1421ea2ea9583aa9ab080e"
+    },
+    "Lev.16.26": {
+      "ledger": "evidence/leviticus-atonement.json",
+      "displayed_swete": "16.26",
+      "candidate_sha256": "4ed3f9085ab323326bcab43626d1af3435018d35e951f0188a6921577bac5111"
+    },
+    "Lev.16.27": {
+      "ledger": "evidence/leviticus-atonement.json",
+      "displayed_swete": "16.27",
+      "candidate_sha256": "a2133f556bb516ba8623fcf153f2ac5734a7282999e4aaf821296342eb95b949"
+    },
+    "Lev.16.28": {
+      "ledger": "evidence/leviticus-atonement.json",
+      "displayed_swete": "16.28",
+      "candidate_sha256": "11300a406eadba7cec594753db0c73fd53937d170fdeb7cecb4b2cea20895be8"
+    },
+    "Lev.16.29": {
+      "ledger": "evidence/leviticus-atonement.json",
+      "displayed_swete": "16.29",
+      "candidate_sha256": "589ea128ab283b857e67718a00d6b579f2ba42fc801f844525ba46514da3d158"
+    },
+    "Lev.16.30": {
+      "ledger": "evidence/leviticus-atonement.json",
+      "displayed_swete": "16.30",
+      "candidate_sha256": "0a77d2b4a88dfe7b81d58fc6f8adedcccf47bd4677568655e6fea1fb129ee7f1"
+    },
+    "Lev.16.31": {
+      "ledger": "evidence/leviticus-atonement.json",
+      "displayed_swete": "16.31",
+      "candidate_sha256": "b0dfa17170f709420c077adbcacb21bd31f8d03357d56d9048d4b3b938891dda"
+    },
+    "Lev.16.32": {
+      "ledger": "evidence/leviticus-atonement.json",
+      "displayed_swete": "16.32",
+      "candidate_sha256": "04a3f4536f4511e15606f7b0efbe74f8b1c30eeb9f5d32693b25620712726378"
+    },
+    "Lev.16.33": {
+      "ledger": "evidence/leviticus-atonement.json",
+      "displayed_swete": "16.33",
+      "candidate_sha256": "e2227789577a08da620b7045660f110ffaf5274e0bf477533742ef9739fa3d58"
+    },
+    "Lev.16.34": {
+      "ledger": "evidence/leviticus-atonement.json",
+      "displayed_swete": "16.34",
+      "candidate_sha256": "f27a8f3b1305e59297b5c4be694733f349f2e077dfd195c8f9947291a3bddcfb"
+    },
+    "Lev.17.1": {
+      "ledger": "evidence/leviticus-atonement.json",
+      "displayed_swete": "17.1",
+      "candidate_sha256": "7d0c918007b38e791580bdfbc93180c3f91bcef2b28ef663eb3dd0378921b9c9"
+    },
+    "Lev.17.2": {
+      "ledger": "evidence/leviticus-atonement.json",
+      "displayed_swete": "17.2",
+      "candidate_sha256": "f09661b6baf2f21b3f5b99f31fc26c6ebbf350c88b086e362b5fc95fcc124348"
+    },
+    "Lev.17.3": {
+      "ledger": "evidence/leviticus-atonement.json",
+      "displayed_swete": "17.3",
+      "candidate_sha256": "abc57dce928035d3dec70b07c7e17850f0c98f0a44acdbc8613695a0fc0ae2a4"
+    },
+    "Lev.17.4": {
+      "ledger": "evidence/leviticus-atonement.json",
+      "displayed_swete": "17.4",
+      "candidate_sha256": "bf35de1477567c89d7bf8408a5a7291112056e57dfca7f99b16b13b2f7f840a1"
+    },
+    "Lev.17.5": {
+      "ledger": "evidence/leviticus-atonement.json",
+      "displayed_swete": "17.5",
+      "candidate_sha256": "5d0b47c04e093fb8c3b005294f986cc6f65274520f9681ad4080457e6dc25bca"
+    },
+    "Lev.17.6": {
+      "ledger": "evidence/leviticus-atonement.json",
+      "displayed_swete": "17.6",
+      "candidate_sha256": "a0ab1baa5954b216ef610d2c041b187b4cd9b7707ee43fdc464291fc7267c36f"
+    },
+    "Lev.17.7": {
+      "ledger": "evidence/leviticus-atonement.json",
+      "displayed_swete": "17.7",
+      "candidate_sha256": "dcb2849279c7475fc090f37fa63684ab11b11f2f27f74df089e1195c7ff6d55c"
+    },
+    "Lev.17.8": {
+      "ledger": "evidence/leviticus-atonement.json",
+      "displayed_swete": "17.8",
+      "candidate_sha256": "ebc5c398feca96779c7a5f39b11162ba9dab1d0aa34110a825da99077f23bf2b"
+    },
+    "Lev.17.9": {
+      "ledger": "evidence/leviticus-atonement.json",
+      "displayed_swete": "17.9",
+      "candidate_sha256": "27920b01fdca29cdc18ebdeab26f957e9f31b3612cd35e5a0c5132c5e42770c6"
+    },
+    "Lev.17.10": {
+      "ledger": "evidence/leviticus-atonement.json",
+      "displayed_swete": "17.10",
+      "candidate_sha256": "07dcf81697cd24460545207b4b64f12237ba4aed674ffbee4ed9178dbb8e1462"
+    },
+    "Lev.17.11": {
+      "ledger": "evidence/leviticus-atonement.json",
+      "displayed_swete": "17.11",
+      "candidate_sha256": "4f238e9710f6b6500235c29e7ae10bf5c24bdb6171fd5cbb28b0d0767a2e6e59"
+    },
+    "Lev.17.12": {
+      "ledger": "evidence/leviticus-atonement.json",
+      "displayed_swete": "17.12",
+      "candidate_sha256": "ad37fc2af91694c570f5154da791d4640b7ae2e32ddb2b006b998543e0df4c10"
+    },
+    "Lev.17.13": {
+      "ledger": "evidence/leviticus-atonement.json",
+      "displayed_swete": "17.13",
+      "candidate_sha256": "a710ef5307744f862f5a7ee7c28efaacc0af1fb6bfd7ad06839f063a60dfcd3b"
+    },
+    "Lev.17.14": {
+      "ledger": "evidence/leviticus-atonement.json",
+      "displayed_swete": "17.14",
+      "candidate_sha256": "635aa6e78a9392ee888c02036631809db997180e35c815bccf2331c65f74eb11"
+    },
+    "Lev.17.15": {
+      "ledger": "evidence/leviticus-atonement.json",
+      "displayed_swete": "17.15",
+      "candidate_sha256": "74a3d08bf303b65594e344c5a72daa6620247d75b5c43afd2e61c14a2afc8f87"
+    },
+    "Lev.17.16": {
+      "ledger": "evidence/leviticus-atonement.json",
+      "displayed_swete": "17.16",
+      "candidate_sha256": "51d8ec0785b571905f91a054ee21165ecf6618ba2b5e5d51231e02916cf0e1d6"
+    },
+    "Lev.18.1": {
+      "ledger": "evidence/leviticus-atonement.json",
+      "displayed_swete": "18.1",
+      "candidate_sha256": "7d0c918007b38e791580bdfbc93180c3f91bcef2b28ef663eb3dd0378921b9c9"
+    },
+    "Lev.18.2": {
+      "ledger": "evidence/leviticus-atonement.json",
+      "displayed_swete": "18.2",
+      "candidate_sha256": "87c7263816e997379142c7334078a46a33e3d8796f50641a40ee1f6d57935e91"
+    },
+    "Lev.18.3": {
+      "ledger": "evidence/leviticus-atonement.json",
+      "displayed_swete": "18.3",
+      "candidate_sha256": "c9ff0b724acc13b148fadc539275d4162439f98c42e32138cbe99d6d0a21d70a"
+    },
+    "Lev.18.4": {
+      "ledger": "evidence/leviticus-atonement.json",
+      "displayed_swete": "18.4",
+      "candidate_sha256": "bbc0711e565a1fd158de7a62d6d846a20149fe391b3b27a98bd5234ca8776bd9"
+    },
+    "Lev.18.5": {
+      "ledger": "evidence/leviticus-atonement.json",
+      "displayed_swete": "18.5",
+      "candidate_sha256": "687dfee3a4768aae46207ba70765c07496122e8d4b039d51aa89bbd66884d39c"
+    },
+    "Lev.18.6": {
+      "ledger": "evidence/leviticus-atonement.json",
+      "displayed_swete": "18.6",
+      "candidate_sha256": "950211e64e6faa4395cf63cf4297177d59832ced585ba060470063c18b1a4901"
+    },
+    "Lev.18.7": {
+      "ledger": "evidence/leviticus-atonement.json",
+      "displayed_swete": "18.7",
+      "candidate_sha256": "6bfc6bb2c81dfd1c2ec54c778939ad794ba30f32264d8444439f06305040e96c"
+    },
+    "Lev.18.8": {
+      "ledger": "evidence/leviticus-atonement.json",
+      "displayed_swete": "18.8",
+      "candidate_sha256": "7d4ca24f4fec76e7c80044e53cccb3e30f3014509deccabf11f3b1148be4f269"
+    },
+    "Lev.18.9": {
+      "ledger": "evidence/leviticus-atonement.json",
+      "displayed_swete": "18.9",
+      "candidate_sha256": "95fd86f724d68b64fe72a917b0f943a0feaac248d41a2c0cc5f45d70f9c599fd"
+    },
+    "Lev.18.10": {
+      "ledger": "evidence/leviticus-atonement.json",
+      "displayed_swete": "18.10",
+      "candidate_sha256": "2ce526b9b4636a39344545c2438a3f388320c40593e216151ed31455bb5697cd"
+    },
+    "Lev.18.11": {
+      "ledger": "evidence/leviticus-atonement.json",
+      "displayed_swete": "18.11",
+      "candidate_sha256": "5872447b5d9c948560646840247b74bbaffe4e6378f3d6175511c821a5714720"
+    },
+    "Lev.18.12": {
+      "ledger": "evidence/leviticus-atonement.json",
+      "displayed_swete": "18.12",
+      "candidate_sha256": "e2c2f7940d1d32244522dc3b96e482707015bd019df7d57c16e33ba2dd2ce42b"
+    },
+    "Lev.18.13": {
+      "ledger": "evidence/leviticus-atonement.json",
+      "displayed_swete": "18.13",
+      "candidate_sha256": "bb44ca5d0649c97136a3cf87e089c291f408f8856056a26e1e1410e5be0aa025"
+    },
+    "Lev.18.14": {
+      "ledger": "evidence/leviticus-atonement.json",
+      "displayed_swete": "18.14",
+      "candidate_sha256": "835976b3ad1f2a67478fce986ba5e9b9a168d7077f7e913568f51d54d2692d90"
+    },
+    "Lev.18.15": {
+      "ledger": "evidence/leviticus-atonement.json",
+      "displayed_swete": "18.15",
+      "candidate_sha256": "ebcb0db1d4c4c36beb51945d6ddc74b6ba18dbbaf5f5c1053e42ce017c074bce"
+    },
+    "Lev.18.16": {
+      "ledger": "evidence/leviticus-atonement.json",
+      "displayed_swete": "18.16",
+      "candidate_sha256": "ef1f90f8f5eb1745bc8f97fb8349c8bcc61adcdddd4be5835f9d4a7fbb59294b"
+    },
+    "Lev.18.17": {
+      "ledger": "evidence/leviticus-atonement.json",
+      "displayed_swete": "18.17",
+      "candidate_sha256": "a205d7c00f3b5b98c9f89c31e4cce6090b6e7df873be1cce1ffc8fdd5dc0b975"
+    },
+    "Lev.18.18": {
+      "ledger": "evidence/leviticus-atonement.json",
+      "displayed_swete": "18.18",
+      "candidate_sha256": "756e6d8048123f1bae6bbae6e4e5ee0e526fed6e2e7aae6540a8eebf96db30e4"
+    },
+    "Lev.18.19": {
+      "ledger": "evidence/leviticus-atonement.json",
+      "displayed_swete": "18.19",
+      "candidate_sha256": "09eeed377dd17a5a6831b1cde7f31fd2b987b836a03b1619e2a3730393c71294"
+    },
+    "Lev.18.20": {
+      "ledger": "evidence/leviticus-atonement.json",
+      "displayed_swete": "18.20",
+      "candidate_sha256": "621a1bf93c7e7420f693ae14d72855d976471d0eff38e370d2f57a00c7e1af09"
+    },
+    "Lev.18.21": {
+      "ledger": "evidence/leviticus-atonement.json",
+      "displayed_swete": "18.21",
+      "candidate_sha256": "db5827f6d4cf7d91a99e809ef6579d9993fa10781ce8197a07d44955573890dc"
+    },
+    "Lev.18.22": {
+      "ledger": "evidence/leviticus-atonement.json",
+      "displayed_swete": "18.22",
+      "candidate_sha256": "0ced3eeb61963c356df1c209c85e309a8127b3adfd5b02907d91c9f741ce15ae"
+    },
+    "Lev.18.23": {
+      "ledger": "evidence/leviticus-atonement.json",
+      "displayed_swete": "18.23",
+      "candidate_sha256": "ac5c3309c703f806043c1194a673788dc54b4874c333dc854fa57dedea50ce15"
+    },
+    "Lev.18.24": {
+      "ledger": "evidence/leviticus-atonement.json",
+      "displayed_swete": "18.24",
+      "candidate_sha256": "5a6bd440113aae4272739e1245af4fbfb32d67a5a939ecf28fe97e1c93057601"
+    },
+    "Lev.18.25": {
+      "ledger": "evidence/leviticus-atonement.json",
+      "displayed_swete": "18.25",
+      "candidate_sha256": "914f0fdd118d988b8fd4dbf48500de31eae6a44cc0eb61a938404ee2b1dabb33"
+    },
+    "Lev.18.26": {
+      "ledger": "evidence/leviticus-atonement.json",
+      "displayed_swete": "18.26",
+      "candidate_sha256": "b90aee897bb7a8aa8129bbfbf5fbaf852be5656a468819ce180db759bf65c5e5"
+    },
+    "Lev.18.27": {
+      "ledger": "evidence/leviticus-atonement.json",
+      "displayed_swete": "18.27",
+      "candidate_sha256": "2c2dbc93d95185ba1919a986b47e1cb78e1f4ef1f708d1ff44005761b928413b"
+    },
+    "Lev.18.28": {
+      "ledger": "evidence/leviticus-atonement.json",
+      "displayed_swete": "18.28",
+      "candidate_sha256": "d13cdfec0d529ec328ba71f6450aff69935d30be426f1e78002ff7e214727a41"
+    },
+    "Lev.18.29": {
+      "ledger": "evidence/leviticus-atonement.json",
+      "displayed_swete": "18.29",
+      "candidate_sha256": "25c2b7ad69ae6feb9e53afebaa493fcc2964089ac7f6bce6d5f02715060362bc"
+    },
+    "Lev.18.30": {
+      "ledger": "evidence/leviticus-atonement.json",
+      "displayed_swete": "18.30",
+      "candidate_sha256": "980682e870d36136a4d0c94c8741c6c7c62f36a829d0b128d707900410f29f75"
+    },
+    "Lev.19.1": {
+      "ledger": "evidence/leviticus-holiness-justice.json",
+      "displayed_swete": "19.1",
+      "candidate_sha256": "7d0c918007b38e791580bdfbc93180c3f91bcef2b28ef663eb3dd0378921b9c9"
+    },
+    "Lev.19.2": {
+      "ledger": "evidence/leviticus-holiness-justice.json",
+      "displayed_swete": "19.2",
+      "candidate_sha256": "1d0a6a1229a448908a60536ed5e2c7b2ba72ee3dc96d24922f81dbc38ee73375"
+    },
+    "Lev.19.3": {
+      "ledger": "evidence/leviticus-holiness-justice.json",
+      "displayed_swete": "19.3",
+      "candidate_sha256": "01b3c47e4ffee1d6631fab0d5f6d44e0b902fff5daf6c8bcfe6ef20f8fffbd55"
+    },
+    "Lev.19.4": {
+      "ledger": "evidence/leviticus-holiness-justice.json",
+      "displayed_swete": "19.4",
+      "candidate_sha256": "ac3107c86da73e0e5df8246a09f19d15b3a834285aa8ad768d893952552aeebc"
+    },
+    "Lev.19.5": {
+      "ledger": "evidence/leviticus-holiness-justice.json",
+      "displayed_swete": "19.5",
+      "candidate_sha256": "e2a1f5dd509d6248509a48c69fdf705c3c7a65f8f8621c540f4be04e4a1e37a8"
+    },
+    "Lev.19.6": {
+      "ledger": "evidence/leviticus-holiness-justice.json",
+      "displayed_swete": "19.6",
+      "candidate_sha256": "ee7a8a450c9a824f969c57da364ff6d1ba1ce23592571b936de363f7f50077f6"
+    },
+    "Lev.19.7": {
+      "ledger": "evidence/leviticus-holiness-justice.json",
+      "displayed_swete": "19.7",
+      "candidate_sha256": "855069658c6e65d19f805634e5ab64edb0b368d268a9f0e281406f2cd991b94f"
+    },
+    "Lev.19.8": {
+      "ledger": "evidence/leviticus-holiness-justice.json",
+      "displayed_swete": "19.8",
+      "candidate_sha256": "f20ba82eb170af04fbc3d010f7c9fb0a758d3cc2edef9574fd44ca0a93408e0e"
+    },
+    "Lev.19.9": {
+      "ledger": "evidence/leviticus-holiness-justice.json",
+      "displayed_swete": "19.9",
+      "candidate_sha256": "08295c70df58bcfb910233a787ddc45d2fff9d8bb82f1e6c0f20bf4d6dbff5ec"
+    },
+    "Lev.19.10": {
+      "ledger": "evidence/leviticus-holiness-justice.json",
+      "displayed_swete": "19.10",
+      "candidate_sha256": "1436d199d113f135d551d0a3b2cc72fddbabe24a41d81fb8538898bbe955e9b6"
+    },
+    "Lev.19.11": {
+      "ledger": "evidence/leviticus-holiness-justice.json",
+      "displayed_swete": "19.11",
+      "candidate_sha256": "252264d57f76e3fee2c86e770cd54805e88f890b2991b37f213fe09a2a80484f"
+    },
+    "Lev.19.12": {
+      "ledger": "evidence/leviticus-holiness-justice.json",
+      "displayed_swete": "19.12",
+      "candidate_sha256": "65386fc6bf432688cceb89b4a9b38563eb184bf044585b2f9b1aa9387f2c00a7"
+    },
+    "Lev.19.13": {
+      "ledger": "evidence/leviticus-holiness-justice.json",
+      "displayed_swete": "19.13",
+      "candidate_sha256": "647d3cf696a38bdd736de787c2570dca40f3bb230dd7cc2a3f10d4ca6ccf1bc8"
+    },
+    "Lev.19.14": {
+      "ledger": "evidence/leviticus-holiness-justice.json",
+      "displayed_swete": "19.14",
+      "candidate_sha256": "cf8273b14e03258de226dc87b2a8d93fae3320957c5daccac94b8e454971f55c"
+    },
+    "Lev.19.15": {
+      "ledger": "evidence/leviticus-holiness-justice.json",
+      "displayed_swete": "19.15",
+      "candidate_sha256": "19770035470f55ec45e3bfa3a7de1f26a2165e8eb40678580b395c5c1d427b9c"
+    },
+    "Lev.19.16": {
+      "ledger": "evidence/leviticus-holiness-justice.json",
+      "displayed_swete": "19.16",
+      "candidate_sha256": "2130897fedec0f18937e2474a6fac6bfeff4a04d77234bae5f3376a7f98a1963"
+    },
+    "Lev.19.17": {
+      "ledger": "evidence/leviticus-holiness-justice.json",
+      "displayed_swete": "19.17",
+      "candidate_sha256": "cc68f152ba68dabf7be8896fd2836c0e9e023a1339f74d0a445ffc83ff68f969"
+    },
+    "Lev.19.18": {
+      "ledger": "evidence/leviticus-holiness-justice.json",
+      "displayed_swete": "19.18",
+      "candidate_sha256": "9265a36dcb92547d5ab32721a090894f9c167e0411825c64622ceadae42f8408"
+    },
+    "Lev.19.19": {
+      "ledger": "evidence/leviticus-holiness-justice.json",
+      "displayed_swete": "19.19",
+      "candidate_sha256": "5cb3ead836faeb60d8bc23aee9ec8e83d1805830cd50a717833b3a2163b79f58"
+    },
+    "Lev.19.20": {
+      "ledger": "evidence/leviticus-holiness-justice.json",
+      "displayed_swete": "19.20",
+      "candidate_sha256": "28ae53459b71fcd1ed04f0a864598d2d3e0cb811e9eae4c626a9311d299d073b"
+    },
+    "Lev.19.21": {
+      "ledger": "evidence/leviticus-holiness-justice.json",
+      "displayed_swete": "19.21",
+      "candidate_sha256": "24dcbb75176c64004adfb291c183df920e9ef2ad86d1cd27aa14b71572ffb8d2"
+    },
+    "Lev.19.22": {
+      "ledger": "evidence/leviticus-holiness-justice.json",
+      "displayed_swete": "19.22",
+      "candidate_sha256": "d6adb06e5e4ae7b2c54101880969398416ace1491f9ed213ec4ca3b941182ecb"
+    },
+    "Lev.19.23": {
+      "ledger": "evidence/leviticus-holiness-justice.json",
+      "displayed_swete": "19.23",
+      "candidate_sha256": "1bb3951b9d122dde96cc1390a3de87e865e34862686f778610c75b40c3ef03a4"
+    },
+    "Lev.19.24": {
+      "ledger": "evidence/leviticus-holiness-justice.json",
+      "displayed_swete": "19.24",
+      "candidate_sha256": "92a84c3b176a083e70f7b0452ff4bc93c8054b70bbad82943ff692e5f220a5e5"
+    },
+    "Lev.19.25": {
+      "ledger": "evidence/leviticus-holiness-justice.json",
+      "displayed_swete": "19.25",
+      "candidate_sha256": "7eb32cb76d0d63d2ae0ae7c56abc8fef3f25619df8126f5b1aa40cf86bb4f228"
+    },
+    "Lev.19.26": {
+      "ledger": "evidence/leviticus-holiness-justice.json",
+      "displayed_swete": "19.26",
+      "candidate_sha256": "597b72b53a77d85bc5abb5e8e07aba0d43fd7bc115fea21e13c9a3b092019c4b"
+    },
+    "Lev.19.27": {
+      "ledger": "evidence/leviticus-holiness-justice.json",
+      "displayed_swete": "19.27",
+      "candidate_sha256": "33484b3f21191d51ca5db668bc15e328adeeed909497c186cc77d64d0e3b94b1"
+    },
+    "Lev.19.28": {
+      "ledger": "evidence/leviticus-holiness-justice.json",
+      "displayed_swete": "19.28",
+      "candidate_sha256": "7a23c5da27a87693dd6d78f5db04ac1e6f377bf27723f98950acd985f0664f15"
+    },
+    "Lev.19.29": {
+      "ledger": "evidence/leviticus-holiness-justice.json",
+      "displayed_swete": "19.29",
+      "candidate_sha256": "3de65ebb5b37323b39abc672a457cecdbbedf7dd12acf4ddff95792c666c083e"
+    },
+    "Lev.19.30": {
+      "ledger": "evidence/leviticus-holiness-justice.json",
+      "displayed_swete": "19.30",
+      "candidate_sha256": "866ccf23a0ecbb63acb8b8bec60e3d73ff809995f37117483d09704d96fe2fc5"
+    },
+    "Lev.19.31": {
+      "ledger": "evidence/leviticus-holiness-justice.json",
+      "displayed_swete": "19.31",
+      "candidate_sha256": "37ef983818165c70cfda36d083bae8f76f66f002d7dcd2bca3d95897963af162"
+    },
+    "Lev.19.32": {
+      "ledger": "evidence/leviticus-holiness-justice.json",
+      "displayed_swete": "19.32",
+      "candidate_sha256": "77fbfc23773a744f6988dae59e2fddcffa941ad9fbaf9cacf409b36551cb963e"
+    },
+    "Lev.19.33": {
+      "ledger": "evidence/leviticus-holiness-justice.json",
+      "displayed_swete": "19.33",
+      "candidate_sha256": "7e1f665ac27c5eef86c5880658cf2de40062c00d7fb647784c96a7b4448376f3"
+    },
+    "Lev.19.34": {
+      "ledger": "evidence/leviticus-holiness-justice.json",
+      "displayed_swete": "19.34",
+      "candidate_sha256": "3dbfa2a3169420e2e558fca1fd601cc00791deaf8a9583d01e38dae18884cec1"
+    },
+    "Lev.19.35": {
+      "ledger": "evidence/leviticus-holiness-justice.json",
+      "displayed_swete": "19.35",
+      "candidate_sha256": "c04eaac846be981c22eced486a2fb36dca47aa38c1cb162b21f77ee4eee85618"
+    },
+    "Lev.19.36": {
+      "ledger": "evidence/leviticus-holiness-justice.json",
+      "displayed_swete": "19.36",
+      "candidate_sha256": "a5279e95c9d51a409f74d3f5a554106c266efce8c74eaf55c90cfc1184a27d48"
+    },
+    "Lev.19.37": {
+      "ledger": "evidence/leviticus-holiness-justice.json",
+      "displayed_swete": "19.37",
+      "candidate_sha256": "38d4c05ef0e1fcca2dc7490fbd6e8ef133922fe438892170632af83094e8bf47"
+    },
+    "Lev.20.1": {
+      "ledger": "evidence/leviticus-holiness-justice.json",
+      "displayed_swete": "20.1",
+      "candidate_sha256": "7d0c918007b38e791580bdfbc93180c3f91bcef2b28ef663eb3dd0378921b9c9"
+    },
+    "Lev.20.2": {
+      "ledger": "evidence/leviticus-holiness-justice.json",
+      "displayed_swete": "20.2",
+      "candidate_sha256": "3e5a0d28833574d1165413dc8dcbff24fc5fb7c42211cdb9b36e86c9dae14be4"
+    },
+    "Lev.20.3": {
+      "ledger": "evidence/leviticus-holiness-justice.json",
+      "displayed_swete": "20.3",
+      "candidate_sha256": "8cf3ad9a01ac340e6e3d3559dbb66f44643c21a7f027963fefc098d56ec36a92"
+    },
+    "Lev.20.4": {
+      "ledger": "evidence/leviticus-holiness-justice.json",
+      "displayed_swete": "20.4",
+      "candidate_sha256": "e19b3063468e37dcae7a4569ff9d0af6d5f52022380dde3022e10dd79f261431"
+    },
+    "Lev.20.5": {
+      "ledger": "evidence/leviticus-holiness-justice.json",
+      "displayed_swete": "20.5",
+      "candidate_sha256": "1e39ef7e72846c670232c89f9f7b56e6a1a733e74328bfc6e5db1e335422eb5e"
+    },
+    "Lev.20.6": {
+      "ledger": "evidence/leviticus-holiness-justice.json",
+      "displayed_swete": "20.6",
+      "candidate_sha256": "df1232c556fd8a0ec4d24c773d0eb0a95d0fb7a64184950146ce0b8aa4370d38"
+    },
+    "Lev.20.7": {
+      "ledger": "evidence/leviticus-holiness-justice.json",
+      "displayed_swete": "20.7",
+      "candidate_sha256": "f8dbe1e0aa4fd4cd6f40a7d3c18359ba44ea12452ebdd1edd5a1fb51e0ac4a25"
+    },
+    "Lev.20.8": {
+      "ledger": "evidence/leviticus-holiness-justice.json",
+      "displayed_swete": "20.8",
+      "candidate_sha256": "05a759842ee4a5526df477daebe4b6eae56dd1814ff19a9481e48d06aa1d3b99"
+    },
+    "Lev.20.9": {
+      "ledger": "evidence/leviticus-holiness-justice.json",
+      "displayed_swete": "20.9",
+      "candidate_sha256": "627d4d7a21a9be17dd6a05196e1cfc6f7d621c7cbad73496f93f79bddc3c7bd9"
+    },
+    "Lev.20.10": {
+      "ledger": "evidence/leviticus-holiness-justice.json",
+      "displayed_swete": "20.10",
+      "candidate_sha256": "759963f6b3f0d99c446c87c25406c32efe851efacbae81b14deacc52ba49e32f"
+    },
+    "Lev.20.11": {
+      "ledger": "evidence/leviticus-holiness-justice.json",
+      "displayed_swete": "20.11",
+      "candidate_sha256": "cc6618e6567dd414ede5b4095ca598ffe11878acad13c16542d16ab457deca8f"
+    },
+    "Lev.20.12": {
+      "ledger": "evidence/leviticus-holiness-justice.json",
+      "displayed_swete": "20.12",
+      "candidate_sha256": "76c5b7d5c0d21ac383588c3a396c7717dc04c508925daa615433fec9655db730"
+    },
+    "Lev.20.13": {
+      "ledger": "evidence/leviticus-holiness-justice.json",
+      "displayed_swete": "20.13",
+      "candidate_sha256": "70c4efdc1bcf83553d042f206245f9c9b562134b72e6e3f805ffc5d21e687ca8"
+    },
+    "Lev.20.14": {
+      "ledger": "evidence/leviticus-holiness-justice.json",
+      "displayed_swete": "20.14",
+      "candidate_sha256": "40eae1298bf02d5be5c03e37b5c13936ef939412ab083024714c19476615f02c"
+    },
+    "Lev.20.15": {
+      "ledger": "evidence/leviticus-holiness-justice.json",
+      "displayed_swete": "20.15",
+      "candidate_sha256": "8b2c48a50fa106476677610595d434a7fc98da4f531f92164cfa0c6a5ddc21b2"
+    },
+    "Lev.20.16": {
+      "ledger": "evidence/leviticus-holiness-justice.json",
+      "displayed_swete": "20.16",
+      "candidate_sha256": "df2d06be4e750ff7f0810b80e8a26518e87513524c2938e78275263411c286b9"
+    },
+    "Lev.20.17": {
+      "ledger": "evidence/leviticus-holiness-justice.json",
+      "displayed_swete": "20.17",
+      "candidate_sha256": "3ec8f37749ed50586ec813e149125191c5035bc783dcbe2cf1a3b515e7bc0098"
+    },
+    "Lev.20.18": {
+      "ledger": "evidence/leviticus-holiness-justice.json",
+      "displayed_swete": "20.18",
+      "candidate_sha256": "4d80347a23556aa8eee657b31f16e22010a732bd416449f750109fc8d48017ac"
+    },
+    "Lev.20.19": {
+      "ledger": "evidence/leviticus-holiness-justice.json",
+      "displayed_swete": "20.19",
+      "candidate_sha256": "61ae67b93986de97a8c43fca5fee6e214b0e6f82a25192a8ccfb360301e7c685"
+    },
+    "Lev.20.20": {
+      "ledger": "evidence/leviticus-holiness-justice.json",
+      "displayed_swete": "20.20",
+      "candidate_sha256": "e4a47b9fa45fe0eb85b04f128941b58f313dfb8217e4065781f6092fc8fca912"
+    },
+    "Lev.20.21": {
+      "ledger": "evidence/leviticus-holiness-justice.json",
+      "displayed_swete": "20.21",
+      "candidate_sha256": "c7c089ad1d78ee1c4e39a856dcefd09d33d35533a9be83a3d1a2edfac9bde14c"
+    },
+    "Lev.20.22": {
+      "ledger": "evidence/leviticus-holiness-justice.json",
+      "displayed_swete": "20.22",
+      "candidate_sha256": "1c063a8ac2ba1e00cca73d1f84f1cec00fefe0dfa13c6a010fc0e8e621a2154e"
+    },
+    "Lev.20.23": {
+      "ledger": "evidence/leviticus-holiness-justice.json",
+      "displayed_swete": "20.23",
+      "candidate_sha256": "197c0027adb19b838ba27c20e028677f6bf55cb0729b5d7bb20ac5ea99a41912"
+    },
+    "Lev.20.24": {
+      "ledger": "evidence/leviticus-holiness-justice.json",
+      "displayed_swete": "20.24",
+      "candidate_sha256": "59f514c8ccf098f37cb7c08502b6cf4ad9d782f782cbdf2a610835160bb63ab1"
+    },
+    "Lev.20.25": {
+      "ledger": "evidence/leviticus-holiness-justice.json",
+      "displayed_swete": "20.25",
+      "candidate_sha256": "c0675af727617059f1e95805a17244eb118c44bb22b4dcd844bcb68dac88ed65"
+    },
+    "Lev.20.26": {
+      "ledger": "evidence/leviticus-holiness-justice.json",
+      "displayed_swete": "20.26",
+      "candidate_sha256": "7f23b0cffbec54dfa6adec625f8ad07c78d76b46c41a92d81d760df9043f1ec0"
+    },
+    "Lev.20.27": {
+      "ledger": "evidence/leviticus-holiness-justice.json",
+      "displayed_swete": "20.27",
+      "candidate_sha256": "270c7855d388f3258c3cca333d287acc9355378cd9053c3cbbce2285d2211177"
+    },
+    "Lev.21.1": {
+      "ledger": "evidence/leviticus-holiness-justice.json",
+      "displayed_swete": "21.1",
+      "candidate_sha256": "de8e170a6b5c6991d711bdfbad148d39045bb20239cdb79633f2bf37e0bc5179"
+    },
+    "Lev.21.2": {
+      "ledger": "evidence/leviticus-holiness-justice.json",
+      "displayed_swete": "21.2",
+      "candidate_sha256": "9dd63f980807355cde8064fecdad247975c38cdf91ccca8cfebaec047c29fa0f"
+    },
+    "Lev.21.3": {
+      "ledger": "evidence/leviticus-holiness-justice.json",
+      "displayed_swete": "21.3",
+      "candidate_sha256": "8f324905055a60a1c54315788ea9635ac4a5e1fcb1e689a12cd80f1fda6d080f"
+    },
+    "Lev.21.4": {
+      "ledger": "evidence/leviticus-holiness-justice.json",
+      "displayed_swete": "21.4",
+      "candidate_sha256": "4008a7b537cc3e448b7d8e217ec32a899c007a9dd90f5fddc91723280a970f48"
+    },
+    "Lev.21.5": {
+      "ledger": "evidence/leviticus-holiness-justice.json",
+      "displayed_swete": "21.5",
+      "candidate_sha256": "f0995242d0210262dd16c06d51ee3a96e9900ca63236b538469bd6f8c0034c59"
+    },
+    "Lev.21.6": {
+      "ledger": "evidence/leviticus-holiness-justice.json",
+      "displayed_swete": "21.6",
+      "candidate_sha256": "cd8eb1af3bba23026b7e4578c5417c796f244a9e19137447cb57691426ec150a"
+    },
+    "Lev.21.7": {
+      "ledger": "evidence/leviticus-holiness-justice.json",
+      "displayed_swete": "21.7",
+      "candidate_sha256": "a66586b885f162b25aa75e0ca02cb38b73508167172e95f7365c60638e72cc39"
+    },
+    "Lev.21.8": {
+      "ledger": "evidence/leviticus-holiness-justice.json",
+      "displayed_swete": "21.8",
+      "candidate_sha256": "609e3a0a515fe088a7c85c344960ac7813685974df205d2805731150ee20164a"
+    },
+    "Lev.21.9": {
+      "ledger": "evidence/leviticus-holiness-justice.json",
+      "displayed_swete": "21.9",
+      "candidate_sha256": "b57252205cdaba59097c8de609375815427161f3507b80bb513ae8f33b6dc806"
+    },
+    "Lev.21.10": {
+      "ledger": "evidence/leviticus-holiness-justice.json",
+      "displayed_swete": "21.10",
+      "candidate_sha256": "ab0b752161c39393f122a8ff09823c365579910c88a198363f3c9dd5c9c03888"
+    },
+    "Lev.21.11": {
+      "ledger": "evidence/leviticus-holiness-justice.json",
+      "displayed_swete": "21.11",
+      "candidate_sha256": "f0edbe3c5a8d56e80dd20edced03bb8baf13719d0896082c21cb6d9d5404e4ce"
+    },
+    "Lev.21.12": {
+      "ledger": "evidence/leviticus-holiness-justice.json",
+      "displayed_swete": "21.12",
+      "candidate_sha256": "654725f7969e28d67fcfa5570c57094585571a0a0688bd1e33885d47dbfc68ed"
+    },
+    "Lev.21.13": {
+      "ledger": "evidence/leviticus-holiness-justice.json",
+      "displayed_swete": "21.13",
+      "candidate_sha256": "b516fe235b5b6180c65148c892d83509b43e7fc0618e91e04f8850245bfe4ccb"
+    },
+    "Lev.21.14": {
+      "ledger": "evidence/leviticus-holiness-justice.json",
+      "displayed_swete": "21.14",
+      "candidate_sha256": "ab54a5abdc548d7b35f497dc54b220fc1e88f40d6c153a2e269f15eb20cc3362"
+    },
+    "Lev.21.15": {
+      "ledger": "evidence/leviticus-holiness-justice.json",
+      "displayed_swete": "21.15",
+      "candidate_sha256": "1a5e12bbd1c7ad1a5c7632428c2f92152209e0b3c1069f23acddc655d86f28ef"
+    },
+    "Lev.21.16": {
+      "ledger": "evidence/leviticus-holiness-justice.json",
+      "displayed_swete": "21.16",
+      "candidate_sha256": "7d0c918007b38e791580bdfbc93180c3f91bcef2b28ef663eb3dd0378921b9c9"
+    },
+    "Lev.21.17": {
+      "ledger": "evidence/leviticus-holiness-justice.json",
+      "displayed_swete": "21.17",
+      "candidate_sha256": "1b1ec6e86c749cb1737bba91af2a0a3356e7116bce27eeb570b5eb9ea1faf6fe"
+    },
+    "Lev.21.18": {
+      "ledger": "evidence/leviticus-holiness-justice.json",
+      "displayed_swete": "21.18",
+      "candidate_sha256": "fad5d227550a4d776377fc1d18548598cd43db50373fa954a9c08b86c15f21dc"
+    },
+    "Lev.21.19": {
+      "ledger": "evidence/leviticus-holiness-justice.json",
+      "displayed_swete": "21.19",
+      "candidate_sha256": "1b52c5f3b9e2b647321882aeee79d9f314bf74fb92f5f89cb714612e4b15af3d"
+    },
+    "Lev.21.20": {
+      "ledger": "evidence/leviticus-holiness-justice.json",
+      "displayed_swete": "21.20",
+      "candidate_sha256": "c7a988ad25f2c84db60a207230a11b3343dd704f7d0b21ea06dba2690a40d3c1"
+    },
+    "Lev.21.21": {
+      "ledger": "evidence/leviticus-holiness-justice.json",
+      "displayed_swete": "21.21",
+      "candidate_sha256": "7f3513834140f0bc1fe84e635ade948b4952fa2599f955b1ad133a5c1629886d"
+    },
+    "Lev.21.22": {
+      "ledger": "evidence/leviticus-holiness-justice.json",
+      "displayed_swete": "21.22",
+      "candidate_sha256": "3976d597e96ee551024e293b2060bde71e7526ed6976c10eb2259da7c6faeef1"
+    },
+    "Lev.21.23": {
+      "ledger": "evidence/leviticus-holiness-justice.json",
+      "displayed_swete": "21.23",
+      "candidate_sha256": "e25746059aa543e84b0ad8df752955263fc64e622ac6c1aaed810d18d73addda"
+    },
+    "Lev.21.24": {
+      "ledger": "evidence/leviticus-holiness-justice.json",
+      "displayed_swete": "21.24",
+      "candidate_sha256": "894da98a9ce2f130970b032c0574134263b399d803fa7eb35dfca4067e3e6bc0"
+    },
+    "Lev.22.1": {
+      "ledger": "evidence/leviticus-appointed-times.json",
+      "displayed_swete": "22.1",
+      "candidate_sha256": "7d0c918007b38e791580bdfbc93180c3f91bcef2b28ef663eb3dd0378921b9c9"
+    },
+    "Lev.22.2": {
+      "ledger": "evidence/leviticus-appointed-times.json",
+      "displayed_swete": "22.2",
+      "candidate_sha256": "01b3d05ba6eb5c3bf38ed7dfe8441033863675fc31756bc8fe56c9b9d2b14901"
+    },
+    "Lev.22.3": {
+      "ledger": "evidence/leviticus-appointed-times.json",
+      "displayed_swete": "22.3",
+      "candidate_sha256": "be31c2e96327601f43150697afdb117c4da837eacbeed6adcd257d2f59a488d1"
+    },
+    "Lev.22.4": {
+      "ledger": "evidence/leviticus-appointed-times.json",
+      "displayed_swete": "22.4",
+      "candidate_sha256": "6418d9a9edb380d42ba7c6c56974168a60640645b56be94fdec550a24315949c"
+    },
+    "Lev.22.5": {
+      "ledger": "evidence/leviticus-appointed-times.json",
+      "displayed_swete": "22.5",
+      "candidate_sha256": "bd9703fd4375b763a0959c9350b3496cf56d9482f0cd99697e4fd220533e6089"
+    },
+    "Lev.22.6": {
+      "ledger": "evidence/leviticus-appointed-times.json",
+      "displayed_swete": "22.6",
+      "candidate_sha256": "bdd84c0b74d40cbb77d3ef79816b2979df02ecb5308d6f8eb88c8623437fa575"
+    },
+    "Lev.22.7": {
+      "ledger": "evidence/leviticus-appointed-times.json",
+      "displayed_swete": "22.7",
+      "candidate_sha256": "221ce69f2a9d6cbc855a7f5620a8b75d1a58134cc191d61ecebd96de175c645d"
+    },
+    "Lev.22.8": {
+      "ledger": "evidence/leviticus-appointed-times.json",
+      "displayed_swete": "22.8",
+      "candidate_sha256": "4d86a8ce7b8ae4d67171c1a56072744ee29381294fbe5a698ead6c6bad948e5e"
+    },
+    "Lev.22.9": {
+      "ledger": "evidence/leviticus-appointed-times.json",
+      "displayed_swete": "22.9",
+      "candidate_sha256": "0a84b73484797ab977c5703367a0ac075a163cc2462ea5ba0fb3eba182185035"
+    },
+    "Lev.22.10": {
+      "ledger": "evidence/leviticus-appointed-times.json",
+      "displayed_swete": "22.10",
+      "candidate_sha256": "313401ee46d1bdeda630d03b1c4309de81f8c69ad75d46d835df7094e7717a26"
+    },
+    "Lev.22.11": {
+      "ledger": "evidence/leviticus-appointed-times.json",
+      "displayed_swete": "22.11",
+      "candidate_sha256": "537d72c54f205fa6efb60652a275e08623f8cabc695b2c68963046bfbbe98a1b"
+    },
+    "Lev.22.12": {
+      "ledger": "evidence/leviticus-appointed-times.json",
+      "displayed_swete": "22.12",
+      "candidate_sha256": "ef751db0e3a3bd3313f0987481ac77f3a7ed07c12a58e997cbdb64ff38a55e19"
+    },
+    "Lev.22.13": {
+      "ledger": "evidence/leviticus-appointed-times.json",
+      "displayed_swete": "22.13",
+      "candidate_sha256": "df5c44ff6055edc63d557d7110c24d75dc87bcc794fa3bda1bfa0d910e6987df"
+    },
+    "Lev.22.14": {
+      "ledger": "evidence/leviticus-appointed-times.json",
+      "displayed_swete": "22.14",
+      "candidate_sha256": "4028a6e7cf27dba01546e0bf548f30b67a456616846d87f4e801b0604b499f4e"
+    },
+    "Lev.22.15": {
+      "ledger": "evidence/leviticus-appointed-times.json",
+      "displayed_swete": "22.15",
+      "candidate_sha256": "ca4b512cd3503e6473a618e28e1e9fe22a24ea6d14a5eadd16348dc721d7afba"
+    },
+    "Lev.22.16": {
+      "ledger": "evidence/leviticus-appointed-times.json",
+      "displayed_swete": "22.16",
+      "candidate_sha256": "7273c470c8872799e3cda9ae88c0d9ae8656a482d387034a2e6f20ef2035a7a0"
+    },
+    "Lev.22.17": {
+      "ledger": "evidence/leviticus-appointed-times.json",
+      "displayed_swete": "22.17",
+      "candidate_sha256": "7d0c918007b38e791580bdfbc93180c3f91bcef2b28ef663eb3dd0378921b9c9"
+    },
+    "Lev.22.18": {
+      "ledger": "evidence/leviticus-appointed-times.json",
+      "displayed_swete": "22.18",
+      "candidate_sha256": "8ed1b24914c16c1f53afdcac05194f180b6dad77c7ea1b9ffb28317df6c98d0b"
+    },
+    "Lev.22.19": {
+      "ledger": "evidence/leviticus-appointed-times.json",
+      "displayed_swete": "22.19",
+      "candidate_sha256": "23d7f8930675a0bcf06294ddac03b44ba82e83baa5edcbf04c9c426d42b6bdb2"
+    },
+    "Lev.22.20": {
+      "ledger": "evidence/leviticus-appointed-times.json",
+      "displayed_swete": "22.20",
+      "candidate_sha256": "d9fadbce8ac428bc4b7c3e86bdbb977a1e8506fba625d161f95b41505a3d7b05"
+    },
+    "Lev.22.21": {
+      "ledger": "evidence/leviticus-appointed-times.json",
+      "displayed_swete": "22.21",
+      "candidate_sha256": "a17bcadec5203239b2b6b0e079a722cab754a6d607a6b84f26bc6e3aff9e5152"
+    },
+    "Lev.22.22": {
+      "ledger": "evidence/leviticus-appointed-times.json",
+      "displayed_swete": "22.22",
+      "candidate_sha256": "821c97fb99f7f64f26ed4f61eba6ade34b6e5e2193edf517ba8e1e777698b541"
+    },
+    "Lev.22.23": {
+      "ledger": "evidence/leviticus-appointed-times.json",
+      "displayed_swete": "22.23",
+      "candidate_sha256": "64be4233361f6591163b166252e409dcb3eee6cb65d92e38ca9a4cd70ee1cac7"
+    },
+    "Lev.22.24": {
+      "ledger": "evidence/leviticus-appointed-times.json",
+      "displayed_swete": "22.24",
+      "candidate_sha256": "835683ae58bdfeee7f086290cfc58baeecd78bd4754a4fec69d3aa702da572e0"
+    },
+    "Lev.22.25": {
+      "ledger": "evidence/leviticus-appointed-times.json",
+      "displayed_swete": "22.25",
+      "candidate_sha256": "2925427668137de389e690d966048a088e7e3062449d88c9e3c5b5e40025e2db"
+    },
+    "Lev.22.26": {
+      "ledger": "evidence/leviticus-appointed-times.json",
+      "displayed_swete": "22.26",
+      "candidate_sha256": "7d0c918007b38e791580bdfbc93180c3f91bcef2b28ef663eb3dd0378921b9c9"
+    },
+    "Lev.22.27": {
+      "ledger": "evidence/leviticus-appointed-times.json",
+      "displayed_swete": "22.27",
+      "candidate_sha256": "a4f752acf581fb80e153aea17c30c40710f08e4d37394ef86f962270a7a09d1c"
+    },
+    "Lev.22.28": {
+      "ledger": "evidence/leviticus-appointed-times.json",
+      "displayed_swete": "22.28",
+      "candidate_sha256": "0cc4338ad85057edb8bea94a55a33927088d94d978777644fdbc9e66b519c551"
+    },
+    "Lev.22.29": {
+      "ledger": "evidence/leviticus-appointed-times.json",
+      "displayed_swete": "22.29",
+      "candidate_sha256": "21939abad3bdea09b999098f864340218d5a031b0ad2765a287f409ec941d501"
+    },
+    "Lev.22.30": {
+      "ledger": "evidence/leviticus-appointed-times.json",
+      "displayed_swete": "22.30",
+      "candidate_sha256": "9c16b8d3a45453f6c3759ef97acc7af797a4ac5ea5825d9dd7313f1cd9600c85"
+    },
+    "Lev.22.31": {
+      "ledger": "evidence/leviticus-appointed-times.json",
+      "displayed_swete": "22.31",
+      "candidate_sha256": "976bd352d59ec3dd1a65c5063d9887ad8af7e41c86cf05c3a7ad54a59d9bc744"
+    },
+    "Lev.22.32": {
+      "ledger": "evidence/leviticus-appointed-times.json",
+      "displayed_swete": "22.32",
+      "candidate_sha256": "15f1c31c50b2830dd1bbc21129f02346cecf842b15973db6da7f609996e473d7"
+    },
+    "Lev.22.33": {
+      "ledger": "evidence/leviticus-appointed-times.json",
+      "displayed_swete": "22.33",
+      "candidate_sha256": "60484407ab5f8e16ac58e8d611582d38e7648a1cd36ee768dfa231db36ff3585"
+    },
+    "Lev.23.1": {
+      "ledger": "evidence/leviticus-appointed-times.json",
+      "displayed_swete": "23.1",
+      "candidate_sha256": "7d0c918007b38e791580bdfbc93180c3f91bcef2b28ef663eb3dd0378921b9c9"
+    },
+    "Lev.23.2": {
+      "ledger": "evidence/leviticus-appointed-times.json",
+      "displayed_swete": "23.2",
+      "candidate_sha256": "6d6de5302ae53a5b9a4b3598cec4c40b97a9ecb54db50e71ff5de3db1ee834a2"
+    },
+    "Lev.23.3": {
+      "ledger": "evidence/leviticus-appointed-times.json",
+      "displayed_swete": "23.3",
+      "candidate_sha256": "1306d77e1669cd8736ab1c80a500023cefe88d522d2c430582bc4e4624645dce"
+    },
+    "Lev.23.4": {
+      "ledger": "evidence/leviticus-appointed-times.json",
+      "displayed_swete": "23.4",
+      "candidate_sha256": "fb86a0e76a3af9fa01a9ecc20d80001f91d47db8c53d82666ff98c7849976c02"
+    },
+    "Lev.23.5": {
+      "ledger": "evidence/leviticus-appointed-times.json",
+      "displayed_swete": "23.5",
+      "candidate_sha256": "2fa12e5eff88481ef584690ce4492c69d55b64e07fec29a761690627521172ed"
+    },
+    "Lev.23.6": {
+      "ledger": "evidence/leviticus-appointed-times.json",
+      "displayed_swete": "23.6",
+      "candidate_sha256": "4c14c4700dbc17a735adf7703a14b0e0bb1158d8bc82819b1b11f6cd109479da"
+    },
+    "Lev.23.7": {
+      "ledger": "evidence/leviticus-appointed-times.json",
+      "displayed_swete": "23.7",
+      "candidate_sha256": "931db3091b8191317214370ea8d67ef35bcb4a350584d49f4d9f8c23d5769311"
+    },
+    "Lev.23.8": {
+      "ledger": "evidence/leviticus-appointed-times.json",
+      "displayed_swete": "23.8",
+      "candidate_sha256": "797790764db827517c00c5fcfccff3a5be4e864de9b05341d942079c1e572e7d"
+    },
+    "Lev.23.9": {
+      "ledger": "evidence/leviticus-appointed-times.json",
+      "displayed_swete": "23.9",
+      "candidate_sha256": "7d0c918007b38e791580bdfbc93180c3f91bcef2b28ef663eb3dd0378921b9c9"
+    },
+    "Lev.23.10": {
+      "ledger": "evidence/leviticus-appointed-times.json",
+      "displayed_swete": "23.10",
+      "candidate_sha256": "0209de11d517dfe7e516687d7c4c6f6fb252c02dd58f1221b566af48924f9245"
+    },
+    "Lev.23.11": {
+      "ledger": "evidence/leviticus-appointed-times.json",
+      "displayed_swete": "23.11",
+      "candidate_sha256": "b8a794f1bde3afb71b9f86871b380918788708162e0f480cb888ef6349a8dc54"
+    },
+    "Lev.23.12": {
+      "ledger": "evidence/leviticus-appointed-times.json",
+      "displayed_swete": "23.12",
+      "candidate_sha256": "875d51b9f9e37fbe1c1486d368557c636918be8adee905d10bcb8a73c8d48253"
+    },
+    "Lev.23.13": {
+      "ledger": "evidence/leviticus-appointed-times.json",
+      "displayed_swete": "23.13",
+      "candidate_sha256": "f17bf0e779f8e8119a88f8ac820f7d9a20e38d622783c788a117e16ca04f3e86"
+    },
+    "Lev.23.14": {
+      "ledger": "evidence/leviticus-appointed-times.json",
+      "displayed_swete": "23.14",
+      "candidate_sha256": "7661fc8a52c6d70f67c37b9fddc8cb600d3bf575d1eeb89cfe52bace89926bec"
+    },
+    "Lev.23.15": {
+      "ledger": "evidence/leviticus-appointed-times.json",
+      "displayed_swete": "23.15",
+      "candidate_sha256": "71999d500f6328fb8f46188dc90f7e81fb4d675d57752adfe5c327c9224b9ef1"
+    },
+    "Lev.23.16": {
+      "ledger": "evidence/leviticus-appointed-times.json",
+      "displayed_swete": "23.16",
+      "candidate_sha256": "57828137a9fdecadf1cd25f2907371781122607462f2cd2ebe6cfa7a0c645b41"
+    },
+    "Lev.23.17": {
+      "ledger": "evidence/leviticus-appointed-times.json",
+      "displayed_swete": "23.17",
+      "candidate_sha256": "9f8223a80dcef4151072edd6fc3bb8666931d24464ff9474185589917ff7bc98"
+    },
+    "Lev.23.18": {
+      "ledger": "evidence/leviticus-appointed-times.json",
+      "displayed_swete": "23.18",
+      "candidate_sha256": "1637af74ba371d73c87a039dfdf51fea3b3a827dee6c7dbc0204c67dee407b0a"
+    },
+    "Lev.23.19": {
+      "ledger": "evidence/leviticus-appointed-times.json",
+      "displayed_swete": "23.19",
+      "candidate_sha256": "bc8e6c47dcef9258c7c7b745e8c57babff7ab322ec318556371406110bbe1885"
+    },
+    "Lev.23.20": {
+      "ledger": "evidence/leviticus-appointed-times.json",
+      "displayed_swete": "23.20",
+      "candidate_sha256": "959eb3205cf3e99cf3e6ddbc188d2e44924b60d40cc22ac50306ae282dbe19f2"
+    },
+    "Lev.23.21": {
+      "ledger": "evidence/leviticus-appointed-times.json",
+      "displayed_swete": "23.21",
+      "candidate_sha256": "260e32f0294cc9e2620fb01d7530226683fdc238e49672d23f52f0ebc753c05a"
+    },
+    "Lev.23.22": {
+      "ledger": "evidence/leviticus-appointed-times.json",
+      "displayed_swete": "23.22",
+      "candidate_sha256": "abcbca6a2d716efc2a90a29160a1e5fc8715284bdff5a9f40a553f0dca50d0f9"
+    },
+    "Lev.23.23": {
+      "ledger": "evidence/leviticus-appointed-times.json",
+      "displayed_swete": "23.23",
+      "candidate_sha256": "7d0c918007b38e791580bdfbc93180c3f91bcef2b28ef663eb3dd0378921b9c9"
+    },
+    "Lev.23.24": {
+      "ledger": "evidence/leviticus-appointed-times.json",
+      "displayed_swete": "23.24",
+      "candidate_sha256": "14da9721129f789c45edc2814b17724ad642d382d984284f9d648b60cad0cf0d"
+    },
+    "Lev.23.25": {
+      "ledger": "evidence/leviticus-appointed-times.json",
+      "displayed_swete": "23.25",
+      "candidate_sha256": "afe98ed576f7a7a1efc74a1a9a65855430cf9d6ac474adc26c47db62ed8aeb80"
+    },
+    "Lev.23.26": {
+      "ledger": "evidence/leviticus-appointed-times.json",
+      "displayed_swete": "23.26",
+      "candidate_sha256": "7d0c918007b38e791580bdfbc93180c3f91bcef2b28ef663eb3dd0378921b9c9"
+    },
+    "Lev.23.27": {
+      "ledger": "evidence/leviticus-appointed-times.json",
+      "displayed_swete": "23.27",
+      "candidate_sha256": "46e3ba8669600df93904f9726d5698c3a3ca8f09b5ac6b741980b63e9f6fc2ce"
+    },
+    "Lev.23.28": {
+      "ledger": "evidence/leviticus-appointed-times.json",
+      "displayed_swete": "23.28",
+      "candidate_sha256": "1d173beefd12b2899ba3e91f9c7c3a5ae10ed053109e5c79dfe8917ef422ddfe"
+    },
+    "Lev.23.29": {
+      "ledger": "evidence/leviticus-appointed-times.json",
+      "displayed_swete": "23.29",
+      "candidate_sha256": "bc112c9061f7a44ac1ff2a27d899e5bd1a5785d364bf4e751296d6173af74cdd"
+    },
+    "Lev.23.30": {
+      "ledger": "evidence/leviticus-appointed-times.json",
+      "displayed_swete": "23.30",
+      "candidate_sha256": "94cc7d282030262644a9bc6fb1d8ccbbe2561ce2ab11d7a8db2c0431b2dbe905"
+    },
+    "Lev.23.31": {
+      "ledger": "evidence/leviticus-appointed-times.json",
+      "displayed_swete": "23.31",
+      "candidate_sha256": "a0c9551ca6fb122dfe2df43af1934cdda905a22bca9e56de26a3f49c42ecc270"
+    },
+    "Lev.23.32": {
+      "ledger": "evidence/leviticus-appointed-times.json",
+      "displayed_swete": "23.32",
+      "candidate_sha256": "e94263a18b7c017be7741fecf1a26b5aee6b6b153428f880fb77b50705d34f58"
+    },
+    "Lev.23.33": {
+      "ledger": "evidence/leviticus-appointed-times.json",
+      "displayed_swete": "23.33",
+      "candidate_sha256": "7d0c918007b38e791580bdfbc93180c3f91bcef2b28ef663eb3dd0378921b9c9"
+    },
+    "Lev.23.34": {
+      "ledger": "evidence/leviticus-appointed-times.json",
+      "displayed_swete": "23.34",
+      "candidate_sha256": "c4e9f38dae989259f4687e2384ae5da00d227534a9d9f7f9517c6f53ce000b9d"
+    },
+    "Lev.23.35": {
+      "ledger": "evidence/leviticus-appointed-times.json",
+      "displayed_swete": "23.35",
+      "candidate_sha256": "7111ee7d9b2a6422c216f57118e0fa6ebaa85a64c6de37657ceeb333967870c1"
+    },
+    "Lev.23.36": {
+      "ledger": "evidence/leviticus-appointed-times.json",
+      "displayed_swete": "23.36",
+      "candidate_sha256": "0f7be1fe0c0ac7a39bcf0509acb82fa214d2d8346187c5e3428d5f5a7bad7894"
+    },
+    "Lev.23.37": {
+      "ledger": "evidence/leviticus-appointed-times.json",
+      "displayed_swete": "23.37",
+      "candidate_sha256": "83f914739e9f41945fae8fecdb89e6a7b7b7888558b66b820cec61287251b729"
+    },
+    "Lev.23.38": {
+      "ledger": "evidence/leviticus-appointed-times.json",
+      "displayed_swete": "23.38",
+      "candidate_sha256": "701dfeb8d15deb6635c6940ea739674c52c86088aed83b1b9bb287f83f9a9b00"
+    },
+    "Lev.23.39": {
+      "ledger": "evidence/leviticus-appointed-times.json",
+      "displayed_swete": "23.39",
+      "candidate_sha256": "a9aa4fe151f180571766ac2beeb63587b6ab65fd731d667153a42291302c4372"
+    },
+    "Lev.23.40": {
+      "ledger": "evidence/leviticus-appointed-times.json",
+      "displayed_swete": "23.40",
+      "candidate_sha256": "7265d923d96e89c8a89109344de325934255d0ba7e0523c3b8676514b74bb662"
+    },
+    "Lev.23.41": {
+      "ledger": "evidence/leviticus-appointed-times.json",
+      "displayed_swete": "23.41",
+      "candidate_sha256": "8b3abea54418b7e3d87d21acb52c51dbc0f6ca8a2190c5b8915366c505e0f86a"
+    },
+    "Lev.23.42": {
+      "ledger": "evidence/leviticus-appointed-times.json",
+      "displayed_swete": "23.42",
+      "candidate_sha256": "38eab74e0b7039fa743cab28e38f64fb057c938f986547b2e7c2fdcc731f3065"
+    },
+    "Lev.23.43": {
+      "ledger": "evidence/leviticus-appointed-times.json",
+      "displayed_swete": "23.43",
+      "candidate_sha256": "8dd8adfc0fa321c89f8570c2472a39a884cc19ce14b32ba41eb80604f5a98a90"
+    },
+    "Lev.23.44": {
+      "ledger": "evidence/leviticus-appointed-times.json",
+      "displayed_swete": "23.44",
+      "candidate_sha256": "840515e8be59f801402091ba577789c7fced4b27804a4ef360f4153dd1855c87"
+    },
+    "Lev.24.1": {
+      "ledger": "evidence/leviticus-appointed-times.json",
+      "displayed_swete": "24.1",
+      "candidate_sha256": "7d0c918007b38e791580bdfbc93180c3f91bcef2b28ef663eb3dd0378921b9c9"
+    },
+    "Lev.24.2": {
+      "ledger": "evidence/leviticus-appointed-times.json",
+      "displayed_swete": "24.2",
+      "candidate_sha256": "ca38307284fd2bbab8c6c43eaeaa8ce28ae13a0c95a2f49e67d5e1901feefef9"
+    },
+    "Lev.24.3": {
+      "ledger": "evidence/leviticus-appointed-times.json",
+      "displayed_swete": "24.3",
+      "candidate_sha256": "2f3e1a65fb8a52f770f796407f862fc0e4789b494894edbbe3c2fc188ade4cab"
+    },
+    "Lev.24.4": {
+      "ledger": "evidence/leviticus-appointed-times.json",
+      "displayed_swete": "24.4",
+      "candidate_sha256": "9a0071fa83595329bc9bb446c2d108a3973c4a176a3517034edc54d492461df0"
+    },
+    "Lev.24.5": {
+      "ledger": "evidence/leviticus-appointed-times.json",
+      "displayed_swete": "24.5",
+      "candidate_sha256": "4c2bdb857de32755792e6266c34a99125cd8e88394cde9b07a7a999f9152ce1f"
+    },
+    "Lev.24.6": {
+      "ledger": "evidence/leviticus-appointed-times.json",
+      "displayed_swete": "24.6",
+      "candidate_sha256": "4118a34f113dcbd78328cfd7697d4c8057ba69647dc0698cfc04190521664f22"
+    },
+    "Lev.24.7": {
+      "ledger": "evidence/leviticus-appointed-times.json",
+      "displayed_swete": "24.7",
+      "candidate_sha256": "a765ee5f0a5e4761e8f831716378582bdac28438569c65d58be54c816d543c1e"
+    },
+    "Lev.24.8": {
+      "ledger": "evidence/leviticus-appointed-times.json",
+      "displayed_swete": "24.8",
+      "candidate_sha256": "8a3bf47a559ea75796935a19cc9240579e10c60d9d92c2eb344df2df9c9bc76f"
+    },
+    "Lev.24.9": {
+      "ledger": "evidence/leviticus-appointed-times.json",
+      "displayed_swete": "24.9",
+      "candidate_sha256": "0b4b3924462dbe7a4ebc1d2aee288f12896e6950319deee5e4b5fb7fd393ac5b"
+    },
+    "Lev.24.10": {
+      "ledger": "evidence/leviticus-appointed-times.json",
+      "displayed_swete": "24.10",
+      "candidate_sha256": "4df6b806f79165f40312754f1ee86ae8aeabce9a9f633854724bd6152344d9fa"
+    },
+    "Lev.24.11": {
+      "ledger": "evidence/leviticus-appointed-times.json",
+      "displayed_swete": "24.11",
+      "candidate_sha256": "fb6a2ed6fa3c7fc1ad6fcb977f12a0aeb2e054006b551e9ea83c63f5c2ec03f8"
+    },
+    "Lev.24.12": {
+      "ledger": "evidence/leviticus-appointed-times.json",
+      "displayed_swete": "24.12",
+      "candidate_sha256": "375150db1a67d0531b33bbb4d037a19eb8d6a004bcf9e24398e16f6630a764bc"
+    },
+    "Lev.24.13": {
+      "ledger": "evidence/leviticus-appointed-times.json",
+      "displayed_swete": "24.13",
+      "candidate_sha256": "7d0c918007b38e791580bdfbc93180c3f91bcef2b28ef663eb3dd0378921b9c9"
+    },
+    "Lev.24.14": {
+      "ledger": "evidence/leviticus-appointed-times.json",
+      "displayed_swete": "24.14",
+      "candidate_sha256": "56f9d3d7ef1a7cfb98da15d5fa41c1d927e1a604570c7533ab11a7948ad623bc"
+    },
+    "Lev.24.15": {
+      "ledger": "evidence/leviticus-appointed-times.json",
+      "displayed_swete": "24.15",
+      "candidate_sha256": "f9161cd6190cf2f35200dc59d84c8bf45f7d7317b840c7c6540090b297fbb059"
+    },
+    "Lev.24.16": {
+      "ledger": "evidence/leviticus-appointed-times.json",
+      "displayed_swete": "24.16",
+      "candidate_sha256": "1e3ce29045a2b30352c0773a2eabc97b240d43441eebdd09a5f2985fb9729d45"
+    },
+    "Lev.24.17": {
+      "ledger": "evidence/leviticus-appointed-times.json",
+      "displayed_swete": "24.17",
+      "candidate_sha256": "3aa558ea1f765884f611dff8dd0cfa679f1a5f31b90cd97c106f9cc939f02d58"
+    },
+    "Lev.24.18": {
+      "ledger": "evidence/leviticus-appointed-times.json",
+      "displayed_swete": "24.18",
+      "candidate_sha256": "694ed1c959a9e67892625edf95663f6acfedcb2ba61b3c8995ad0027e008d8bc"
+    },
+    "Lev.24.19": {
+      "ledger": "evidence/leviticus-appointed-times.json",
+      "displayed_swete": "24.19",
+      "candidate_sha256": "6b756cae386baa132cf6d5efdc0ea571e99f690784e696266f9f2da964ef0134"
+    },
+    "Lev.24.20": {
+      "ledger": "evidence/leviticus-appointed-times.json",
+      "displayed_swete": "24.20",
+      "candidate_sha256": "ad7061497f69db0545987b964cc490730941557bab290e371cdfb0432e0e1f7f"
+    },
+    "Lev.24.21": {
+      "ledger": "evidence/leviticus-appointed-times.json",
+      "displayed_swete": "24.21",
+      "candidate_sha256": "f5b8d61dd6e65bc1e482e237003d52e4547e779234e55ea844f103d3c3afc9fd"
+    },
+    "Lev.24.22": {
+      "ledger": "evidence/leviticus-appointed-times.json",
+      "displayed_swete": "24.22",
+      "candidate_sha256": "af7e766f231282f559720947dbb868291dde28c2e6e107c7be6ede9752def3b5"
+    },
+    "Lev.24.23": {
+      "ledger": "evidence/leviticus-appointed-times.json",
+      "displayed_swete": "24.23",
+      "candidate_sha256": "4357c730ec1734b5bd2ac74a753e806eb6ac8b81de8aca6a64e4d6232838d79e"
+    },
+    "Lev.25.1": {
+      "ledger": "evidence/leviticus-jubilee-covenant.json",
+      "displayed_swete": "25.1",
+      "candidate_sha256": "d9a2c354ad7c77f4af796b30d00c1cf9f6e2d56bf5cec93df765cf3d838b870e"
+    },
+    "Lev.25.2": {
+      "ledger": "evidence/leviticus-jubilee-covenant.json",
+      "displayed_swete": "25.2",
+      "candidate_sha256": "0ec05b12598a3979642c766a03265c4c3c4ea20b2c76cba000d11ed810f3fd19"
+    },
+    "Lev.25.3": {
+      "ledger": "evidence/leviticus-jubilee-covenant.json",
+      "displayed_swete": "25.3",
+      "candidate_sha256": "db49eebdd167dc71ccf5420d7f0359565ee9ac931c323bee16c3ca342e1b7952"
+    },
+    "Lev.25.4": {
+      "ledger": "evidence/leviticus-jubilee-covenant.json",
+      "displayed_swete": "25.4",
+      "candidate_sha256": "aeccb8a304df88d2507d26ce4a11703e86873883109f5d7f0f3a5eaa6515e338"
+    },
+    "Lev.25.5": {
+      "ledger": "evidence/leviticus-jubilee-covenant.json",
+      "displayed_swete": "25.5",
+      "candidate_sha256": "4b3252758aa16991bfc4ea6e2bf8fd13f236a83b2c1c16b7f2de2cbfbcf53612"
+    },
+    "Lev.25.6": {
+      "ledger": "evidence/leviticus-jubilee-covenant.json",
+      "displayed_swete": "25.6",
+      "candidate_sha256": "fa4d46ce6374eda8789e2cd9cd0b42524bce3fc68e23f7019810731b9762c4ef"
+    },
+    "Lev.25.7": {
+      "ledger": "evidence/leviticus-jubilee-covenant.json",
+      "displayed_swete": "25.7",
+      "candidate_sha256": "c5f84e6901cbf35049a64e37a11c70fc88015ca5302d3d2500acce94a44256fc"
+    },
+    "Lev.25.8": {
+      "ledger": "evidence/leviticus-jubilee-covenant.json",
+      "displayed_swete": "25.8",
+      "candidate_sha256": "8c05e2150d0215f65cf14ad1d5663c960c008fe131d00a7d8795085360196baf"
+    },
+    "Lev.25.9": {
+      "ledger": "evidence/leviticus-jubilee-covenant.json",
+      "displayed_swete": "25.9",
+      "candidate_sha256": "0fc9875733eeb471991dd1574412900cc3fe4c8e9bd51ebfa47ec410c2907bba"
+    },
+    "Lev.25.10": {
+      "ledger": "evidence/leviticus-jubilee-covenant.json",
+      "displayed_swete": "25.10",
+      "candidate_sha256": "9673b08d0cd5cc8d506d3bf59a9f158075a23577199902725ddcdd1789d38a88"
+    },
+    "Lev.25.11": {
+      "ledger": "evidence/leviticus-jubilee-covenant.json",
+      "displayed_swete": "25.11",
+      "candidate_sha256": "41101c9f92da6375260c191b23f26fd9d64ea07fd75b7abcb6459d696ab4d7f6"
+    },
+    "Lev.25.12": {
+      "ledger": "evidence/leviticus-jubilee-covenant.json",
+      "displayed_swete": "25.12",
+      "candidate_sha256": "8d781215ae31ad42b4281ef65fa7d68b7cd566b0239dbdbcc9bc2719cc062a21"
+    },
+    "Lev.25.13": {
+      "ledger": "evidence/leviticus-jubilee-covenant.json",
+      "displayed_swete": "25.13",
+      "candidate_sha256": "74c06b529a6829cde913f67abb1af298faa2ced85af3de9c1ff4c112a8f42bd8"
+    },
+    "Lev.25.14": {
+      "ledger": "evidence/leviticus-jubilee-covenant.json",
+      "displayed_swete": "25.14",
+      "candidate_sha256": "0a512aa606f80ac85e812887b15f02df6631486d35df004024ee065825b0ac50"
+    },
+    "Lev.25.15": {
+      "ledger": "evidence/leviticus-jubilee-covenant.json",
+      "displayed_swete": "25.15",
+      "candidate_sha256": "31acb3fd6feba57c13a5954fe77041f4cc2f8bc44eef075592a519475e8446f1"
+    },
+    "Lev.25.16": {
+      "ledger": "evidence/leviticus-jubilee-covenant.json",
+      "displayed_swete": "25.16",
+      "candidate_sha256": "aaf9158125f0e8e9471193066c1ea5e5875f0897e11234a117c836b43cdc0b83"
+    },
+    "Lev.25.17": {
+      "ledger": "evidence/leviticus-jubilee-covenant.json",
+      "displayed_swete": "25.17",
+      "candidate_sha256": "208427b4955c9bfa8ed159aab8489b781d6d8ffa9c8dfd98b9949358842b1afc"
+    },
+    "Lev.25.18": {
+      "ledger": "evidence/leviticus-jubilee-covenant.json",
+      "displayed_swete": "25.18",
+      "candidate_sha256": "7b4716a93b895a0a795fec82a642e5eb634baa318c610d3e9f1bb58b3c0bd18b"
+    },
+    "Lev.25.19": {
+      "ledger": "evidence/leviticus-jubilee-covenant.json",
+      "displayed_swete": "25.19",
+      "candidate_sha256": "158ab8a21345c52e46e461ab5b1d1f3450ca07bb070a1f3a521c60e6dc6ed59d"
+    },
+    "Lev.25.20": {
+      "ledger": "evidence/leviticus-jubilee-covenant.json",
+      "displayed_swete": "25.20",
+      "candidate_sha256": "626d3d34227ebfc92644e502e83c8d0b422f512cf32a7696b64d89eb1b2abd85"
+    },
+    "Lev.25.21": {
+      "ledger": "evidence/leviticus-jubilee-covenant.json",
+      "displayed_swete": "25.21",
+      "candidate_sha256": "f555660a4bf3ae69ee3bb3a05ae2c8608a021277a0f70e2a52fddaea2dcbc7e3"
+    },
+    "Lev.25.22": {
+      "ledger": "evidence/leviticus-jubilee-covenant.json",
+      "displayed_swete": "25.22",
+      "candidate_sha256": "ca2848248262c45180ea7a809740b4c2fbafe5c11c99058e03f007af4ebe4fa8"
+    },
+    "Lev.25.23": {
+      "ledger": "evidence/leviticus-jubilee-covenant.json",
+      "displayed_swete": "25.23",
+      "candidate_sha256": "956b7e93e89cbe3c7499e34aa05dec69f6812ad582d990dd1e2557fc6701097b"
+    },
+    "Lev.25.24": {
+      "ledger": "evidence/leviticus-jubilee-covenant.json",
+      "displayed_swete": "25.24",
+      "candidate_sha256": "c149f40260ef0b87d03707d367ad19aabc02044ef71bef7ca2e9686bcd675f49"
+    },
+    "Lev.25.25": {
+      "ledger": "evidence/leviticus-jubilee-covenant.json",
+      "displayed_swete": "25.25",
+      "candidate_sha256": "d8a65067b22f7a65d12cb5fe6f97e23d1d850a2c929063ae19f21dbea8648033"
+    },
+    "Lev.25.26": {
+      "ledger": "evidence/leviticus-jubilee-covenant.json",
+      "displayed_swete": "25.26",
+      "candidate_sha256": "0dfd2ef8c1e5551af20a5a65ca73bbebe9c919a82c9282bdef16e5b4b218fa24"
+    },
+    "Lev.25.27": {
+      "ledger": "evidence/leviticus-jubilee-covenant.json",
+      "displayed_swete": "25.27",
+      "candidate_sha256": "4064418f30996febe3b1c99f0304916262d8e96c25a11a2db9bfdcb19cdfed81"
+    },
+    "Lev.25.28": {
+      "ledger": "evidence/leviticus-jubilee-covenant.json",
+      "displayed_swete": "25.28",
+      "candidate_sha256": "f143d042cd2f25ef656de18ab28eb95341d1ac4eb5ec632723abe6365e9eebe4"
+    },
+    "Lev.25.29": {
+      "ledger": "evidence/leviticus-jubilee-covenant.json",
+      "displayed_swete": "25.29",
+      "candidate_sha256": "bdbde76a9c0bcc2e89a8998a8de53851a314874c3e1efe38f02208036f7c83b2"
+    },
+    "Lev.25.30": {
+      "ledger": "evidence/leviticus-jubilee-covenant.json",
+      "displayed_swete": "25.30",
+      "candidate_sha256": "59172ad47858f0687637598f51d1952d40c86b81ab6915e038f033d371cdce41"
+    },
+    "Lev.25.31": {
+      "ledger": "evidence/leviticus-jubilee-covenant.json",
+      "displayed_swete": "25.31",
+      "candidate_sha256": "1978c3fea60cbc4a80080c43bb7210222343ec93a55c84ea6eb33042d90f3fe4"
+    },
+    "Lev.25.32": {
+      "ledger": "evidence/leviticus-jubilee-covenant.json",
+      "displayed_swete": "25.32",
+      "candidate_sha256": "236db6816582e79a18773ba12bba19f25ee81a0f911fc1893c7c6457d6edbfd8"
+    },
+    "Lev.25.33": {
+      "ledger": "evidence/leviticus-jubilee-covenant.json",
+      "displayed_swete": "25.33",
+      "candidate_sha256": "79a3644d60be3bfd4fbb81871a52093d002d04449de6577375050bd73333756d"
+    },
+    "Lev.25.34": {
+      "ledger": "evidence/leviticus-jubilee-covenant.json",
+      "displayed_swete": "25.34",
+      "candidate_sha256": "8be6c0959250bd0dfbcd5d7092551032cd200f4be2ee2a19915f47f7c0389898"
+    },
+    "Lev.25.35": {
+      "ledger": "evidence/leviticus-jubilee-covenant.json",
+      "displayed_swete": "25.35",
+      "candidate_sha256": "61a20215349581a30d0e5b773d919834c1d9f89548d893359a9bc25f1d92cf47"
+    },
+    "Lev.25.36": {
+      "ledger": "evidence/leviticus-jubilee-covenant.json",
+      "displayed_swete": "25.36",
+      "candidate_sha256": "ebb83da8c198dc4f485a5b36508a0174bf0df8fbe7c654db5e9ebaa947cd7493"
+    },
+    "Lev.25.37": {
+      "ledger": "evidence/leviticus-jubilee-covenant.json",
+      "displayed_swete": "25.37",
+      "candidate_sha256": "634e1888becabf76d857da8e77d50ec51159a5bfc684cd4707cd84f3ee2568e1"
+    },
+    "Lev.25.38": {
+      "ledger": "evidence/leviticus-jubilee-covenant.json",
+      "displayed_swete": "25.38",
+      "candidate_sha256": "0b05e1c587d10ff18252cdfd8d3fa2fa01230174e3964060e59c3610d5d2e5ac"
+    },
+    "Lev.25.39": {
+      "ledger": "evidence/leviticus-jubilee-covenant.json",
+      "displayed_swete": "25.39",
+      "candidate_sha256": "d979b8fd1d215d265b20c36b6d4fb52f59bcb42a58e82417abb940e73fb7bcc8"
+    },
+    "Lev.25.40": {
+      "ledger": "evidence/leviticus-jubilee-covenant.json",
+      "displayed_swete": "25.40",
+      "candidate_sha256": "2d8ab034aea20f9bfccc79dcba67d0a16f4414963b9e8946c3179d72351bcf38"
+    },
+    "Lev.25.41": {
+      "ledger": "evidence/leviticus-jubilee-covenant.json",
+      "displayed_swete": "25.41",
+      "candidate_sha256": "f74896414b95ff38e66e29ff78fe3372b3647a1daeef091c591df101eeba0adc"
+    },
+    "Lev.25.42": {
+      "ledger": "evidence/leviticus-jubilee-covenant.json",
+      "displayed_swete": "25.42",
+      "candidate_sha256": "01785eccf75a9d9651da65539d102fd6adb5973ce3bb582668691003eb7185c4"
+    },
+    "Lev.25.43": {
+      "ledger": "evidence/leviticus-jubilee-covenant.json",
+      "displayed_swete": "25.43",
+      "candidate_sha256": "3253544c0d015b865a92b65b9501cc21c4a251d2468d37412a4cc5469107f3e1"
+    },
+    "Lev.25.44": {
+      "ledger": "evidence/leviticus-jubilee-covenant.json",
+      "displayed_swete": "25.44",
+      "candidate_sha256": "2aef52748d44c8fb7d27f5ecca214afd8332f89cdbaef87181067bd805b6a618"
+    },
+    "Lev.25.45": {
+      "ledger": "evidence/leviticus-jubilee-covenant.json",
+      "displayed_swete": "25.45",
+      "candidate_sha256": "b0c9d08a57b99d2c6680da55830a71e92f681edf99d447f819b4eba9a68e06d5"
+    },
+    "Lev.25.46": {
+      "ledger": "evidence/leviticus-jubilee-covenant.json",
+      "displayed_swete": "25.46",
+      "candidate_sha256": "6184ec6f7d1dc526292ba5517738413b5f9ed1b66ce66b3c86397a6f7431cb73"
+    },
+    "Lev.25.47": {
+      "ledger": "evidence/leviticus-jubilee-covenant.json",
+      "displayed_swete": "25.47",
+      "candidate_sha256": "e730f660d4103170d5626375662e0a1b838536ebb54fbf40255e49c4622740d1"
+    },
+    "Lev.25.48": {
+      "ledger": "evidence/leviticus-jubilee-covenant.json",
+      "displayed_swete": "25.48",
+      "candidate_sha256": "c5c64127f9962bc64e019625d2bdee14c72b0c41487a4f5062b3f3e7ddae73d7"
+    },
+    "Lev.25.49": {
+      "ledger": "evidence/leviticus-jubilee-covenant.json",
+      "displayed_swete": "25.49",
+      "candidate_sha256": "94b9ce27903a3783ddf04ca1dece3667b2bdc77700d4d2502e807937967f5854"
+    },
+    "Lev.25.50": {
+      "ledger": "evidence/leviticus-jubilee-covenant.json",
+      "displayed_swete": "25.50",
+      "candidate_sha256": "077d09a46d4b19b7ff941d925c170eb48ce4b654070e8e8dcd593aff3915e1e9"
+    },
+    "Lev.25.51": {
+      "ledger": "evidence/leviticus-jubilee-covenant.json",
+      "displayed_swete": "25.51",
+      "candidate_sha256": "1d00f2f27cd534b1e22e9eca7d1094379a6e7f37b6cca4e9f656026d33944551"
+    },
+    "Lev.25.52": {
+      "ledger": "evidence/leviticus-jubilee-covenant.json",
+      "displayed_swete": "25.52",
+      "candidate_sha256": "91c702600b46165fc2dcfad1b52b25403e8949cceb5b68f582ff558430e8235e"
+    },
+    "Lev.25.53": {
+      "ledger": "evidence/leviticus-jubilee-covenant.json",
+      "displayed_swete": "25.53",
+      "candidate_sha256": "ecad8873b032198c240d78cda7e90d2e122414535fbefe6d681fb29ad5233cbc"
+    },
+    "Lev.25.54": {
+      "ledger": "evidence/leviticus-jubilee-covenant.json",
+      "displayed_swete": "25.54",
+      "candidate_sha256": "a6e4c0cca10f3b825043873594695c359ea4cc88b3ec3d16cfa1b6860b6be7cf"
+    },
+    "Lev.25.55": {
+      "ledger": "evidence/leviticus-jubilee-covenant.json",
+      "displayed_swete": "25.55",
+      "candidate_sha256": "f8ec582d2398dd13572ae45216a478d90903c52ad20ebb6419404449d9d3d68e"
+    },
+    "Lev.26.1": {
+      "ledger": "evidence/leviticus-jubilee-covenant.json",
+      "displayed_swete": "26.1",
+      "candidate_sha256": "a137c2846a111d09d6c0b57406f6cf9d459dfcab1318ecdb1339df8defba3004"
+    },
+    "Lev.26.2": {
+      "ledger": "evidence/leviticus-jubilee-covenant.json",
+      "displayed_swete": "26.2",
+      "candidate_sha256": "a81adce6b0d3c310e8371370cb516afe5ecbeb07b3540f5f92ff8d85ca007f18"
+    },
+    "Lev.26.3": {
+      "ledger": "evidence/leviticus-jubilee-covenant.json",
+      "displayed_swete": "26.3",
+      "candidate_sha256": "70e9b764286594779a497263258e48885454a68b9cc2e77573c480c25303ca76"
+    },
+    "Lev.26.4": {
+      "ledger": "evidence/leviticus-jubilee-covenant.json",
+      "displayed_swete": "26.4",
+      "candidate_sha256": "0ebbb30f5a304b416cb9698d034de9222b584e78c0a7f07c734f81314c25fbab"
+    },
+    "Lev.26.5": {
+      "ledger": "evidence/leviticus-jubilee-covenant.json",
+      "displayed_swete": "26.5",
+      "candidate_sha256": "524ab3cd1e1bc1a70d1226f751fb47ccf6b84beca200443aa3a6daba4d01faa1"
+    },
+    "Lev.26.6": {
+      "ledger": "evidence/leviticus-jubilee-covenant.json",
+      "displayed_swete": "26.6",
+      "candidate_sha256": "c178213cc4f6345530224db4115805f5431ac1f32f32339b1902e0312fc7ced4"
+    },
+    "Lev.26.7": {
+      "ledger": "evidence/leviticus-jubilee-covenant.json",
+      "displayed_swete": "26.7",
+      "candidate_sha256": "ebae3fe1604a0ac91b6bf595f5ce0b1a91d23e0c4c99d8da7b36697ac002cc34"
+    },
+    "Lev.26.8": {
+      "ledger": "evidence/leviticus-jubilee-covenant.json",
+      "displayed_swete": "26.8",
+      "candidate_sha256": "908a224f3eb6e3295d21144316f03c1fcf126e5d6e9abb52e811e3f2b1ad6f63"
+    },
+    "Lev.26.9": {
+      "ledger": "evidence/leviticus-jubilee-covenant.json",
+      "displayed_swete": "26.9",
+      "candidate_sha256": "d31a2f575b5402c72d298d3bd98240d770f690ff591a4bba98580ac10441e28e"
+    },
+    "Lev.26.10": {
+      "ledger": "evidence/leviticus-jubilee-covenant.json",
+      "displayed_swete": "26.10",
+      "candidate_sha256": "87e1109d60e071ef726447b48f117f75eca70706b41e302ce8dc29140ea3728c"
+    },
+    "Lev.26.11": {
+      "ledger": "evidence/leviticus-jubilee-covenant.json",
+      "displayed_swete": "26.11",
+      "candidate_sha256": "d3d9ae16b2242009bb9440232751450b5298efb6e93a4698f5203f384e418c19"
+    },
+    "Lev.26.12": {
+      "ledger": "evidence/leviticus-jubilee-covenant.json",
+      "displayed_swete": "26.12",
+      "candidate_sha256": "4606d06784b9b4f33ef46ee9562bd564d4b085f1771e5b56119fc6e29fdc9934"
+    },
+    "Lev.26.13": {
+      "ledger": "evidence/leviticus-jubilee-covenant.json",
+      "displayed_swete": "26.13",
+      "candidate_sha256": "db997bc600d8b09207a0f4c6a664f9150c0be40e2b6793b676d824c473ec116b"
+    },
+    "Lev.26.14": {
+      "ledger": "evidence/leviticus-jubilee-covenant.json",
+      "displayed_swete": "26.14",
+      "candidate_sha256": "19222171f4c93a0d042c29ed11ea8c9bed44c2f3d7c893a833c8922cfa60ab29"
+    },
+    "Lev.26.15": {
+      "ledger": "evidence/leviticus-jubilee-covenant.json",
+      "displayed_swete": "26.15",
+      "candidate_sha256": "ddc256ada3d340ea25fc07bc82c1daa2ca4f4351807c841770f9662b7f63cd5c"
+    },
+    "Lev.26.16": {
+      "ledger": "evidence/leviticus-jubilee-covenant.json",
+      "displayed_swete": "26.16",
+      "candidate_sha256": "d988bb60a59f4976411e238b996a996dfce31c6d67c0cdacf93f4bd86fffb8ad"
+    },
+    "Lev.26.17": {
+      "ledger": "evidence/leviticus-jubilee-covenant.json",
+      "displayed_swete": "26.17",
+      "candidate_sha256": "f5f3b973599ba37cafd152462d7e64be848006a6dc41f03911f89685377823fc"
+    },
+    "Lev.26.18": {
+      "ledger": "evidence/leviticus-jubilee-covenant.json",
+      "displayed_swete": "26.18",
+      "candidate_sha256": "46c343f89f0402395db282e486c3f5f6aa553f65ee6225f62edbe9cee75e9766"
+    },
+    "Lev.26.19": {
+      "ledger": "evidence/leviticus-jubilee-covenant.json",
+      "displayed_swete": "26.19",
+      "candidate_sha256": "7a5f5681010f87002df38c521edd5ffcc02018391d01220f38e26f5044f37ace"
+    },
+    "Lev.26.20": {
+      "ledger": "evidence/leviticus-jubilee-covenant.json",
+      "displayed_swete": "26.20",
+      "candidate_sha256": "cf517395f53a59d96b3e7eafa7cca245f0fdac84d23ea884579049045be53d94"
+    },
+    "Lev.26.21": {
+      "ledger": "evidence/leviticus-jubilee-covenant.json",
+      "displayed_swete": "26.21",
+      "candidate_sha256": "472599b50e53694ad51960d6e83df46ded6b509be9d11c6f1833f238b66c1e22"
+    },
+    "Lev.26.22": {
+      "ledger": "evidence/leviticus-jubilee-covenant.json",
+      "displayed_swete": "26.22",
+      "candidate_sha256": "69d948befd856dc2be37303300f7589c93dd80ada68f6a3d411d50f940ae269c"
+    },
+    "Lev.26.23": {
+      "ledger": "evidence/leviticus-jubilee-covenant.json",
+      "displayed_swete": "26.23",
+      "candidate_sha256": "de66356ad0985b206c2e9fc1aa1f3d379ea07f49e4cf09d064f33cc4e13878ee"
+    },
+    "Lev.26.24": {
+      "ledger": "evidence/leviticus-jubilee-covenant.json",
+      "displayed_swete": "26.24",
+      "candidate_sha256": "8b0093bc6ada40ef4f5508b7410853e91a3743e95ba54e6808274f36c0526c27"
+    },
+    "Lev.26.25": {
+      "ledger": "evidence/leviticus-jubilee-covenant.json",
+      "displayed_swete": "26.25",
+      "candidate_sha256": "f6ffcf0af2ad456f7169fc037a65488f13787bbfb83dd584a1f1c4b4241bf41d"
+    },
+    "Lev.26.26": {
+      "ledger": "evidence/leviticus-jubilee-covenant.json",
+      "displayed_swete": "26.26",
+      "candidate_sha256": "51c3c9003455a6456ff1bb0a560ec31ec42f0a96224ee0ef42155b7c6e67d288"
+    },
+    "Lev.26.27": {
+      "ledger": "evidence/leviticus-jubilee-covenant.json",
+      "displayed_swete": "26.27",
+      "candidate_sha256": "96ea1466752684a7767888f5bd32dfc2e197fa88338d27bcbadb6e462d11287c"
+    },
+    "Lev.26.28": {
+      "ledger": "evidence/leviticus-jubilee-covenant.json",
+      "displayed_swete": "26.28",
+      "candidate_sha256": "0816d1e683e7c7816030bca2a9943b107c7da80abdc64963cd8e2f9162440475"
+    },
+    "Lev.26.29": {
+      "ledger": "evidence/leviticus-jubilee-covenant.json",
+      "displayed_swete": "26.29",
+      "candidate_sha256": "5ee068b20eb5882e1012510c2148485695594e2b9ee25e2f2c3e160448cd0ba3"
+    },
+    "Lev.26.30": {
+      "ledger": "evidence/leviticus-jubilee-covenant.json",
+      "displayed_swete": "26.30",
+      "candidate_sha256": "7c2a48e2b1865158342754539eeaee2e81472d14a729d624e88d101f020f78bf"
+    },
+    "Lev.26.31": {
+      "ledger": "evidence/leviticus-jubilee-covenant.json",
+      "displayed_swete": "26.31",
+      "candidate_sha256": "9e5fb4d7932ae3df424e93fb7f6dea6835070aeb82b396ae29929b163d2829f0"
+    },
+    "Lev.26.32": {
+      "ledger": "evidence/leviticus-jubilee-covenant.json",
+      "displayed_swete": "26.32",
+      "candidate_sha256": "d49147a628f47eca8ebdd10aa76d9b61353c5f5882a0750077c74c5da585dc65"
+    },
+    "Lev.26.33": {
+      "ledger": "evidence/leviticus-jubilee-covenant.json",
+      "displayed_swete": "26.33",
+      "candidate_sha256": "3da328c9bf0902c6a1964e937db2bf8d704adecc94d4469e25488673e6609947"
+    },
+    "Lev.26.34": {
+      "ledger": "evidence/leviticus-jubilee-covenant.json",
+      "displayed_swete": "26.34",
+      "candidate_sha256": "3858f8e24ff6168f00969cd56f0b93ab3640e6286e79e671973ab550c300b786"
+    },
+    "Lev.26.35": {
+      "ledger": "evidence/leviticus-jubilee-covenant.json",
+      "displayed_swete": "26.35",
+      "candidate_sha256": "f4cb7f6a20562ce2dce66b82f892bc3dea74932da7aa396337d98c1db6eb465f"
+    },
+    "Lev.26.36": {
+      "ledger": "evidence/leviticus-jubilee-covenant.json",
+      "displayed_swete": "26.36",
+      "candidate_sha256": "03b91db5ff9a4cba80dc18d6452f3a736a99e79c95d4ea4d9e4a0684584215ae"
+    },
+    "Lev.26.37": {
+      "ledger": "evidence/leviticus-jubilee-covenant.json",
+      "displayed_swete": "26.37",
+      "candidate_sha256": "3536479af4e8d4807d231f7237504d8f9fa6a9e77e6bc3ed15054b6f9ff24926"
+    },
+    "Lev.26.38": {
+      "ledger": "evidence/leviticus-jubilee-covenant.json",
+      "displayed_swete": "26.38",
+      "candidate_sha256": "dfe48dec6e71d9965d94c39a7819c711770c03a23bcb8a7a225bfb7f91e7f0e2"
+    },
+    "Lev.26.39": {
+      "ledger": "evidence/leviticus-jubilee-covenant.json",
+      "displayed_swete": "26.39",
+      "candidate_sha256": "0ded839ac67f13588439632a70881085da1c49a31bf3bbdd26ffa522428d6743"
+    },
+    "Lev.26.40": {
+      "ledger": "evidence/leviticus-jubilee-covenant.json",
+      "displayed_swete": "26.40",
+      "candidate_sha256": "d9a89bc1cc5761f7041b97f7ca447a470d39b1464a58cc180ff3dc60122e7739"
+    },
+    "Lev.26.41": {
+      "ledger": "evidence/leviticus-jubilee-covenant.json",
+      "displayed_swete": "26.41",
+      "candidate_sha256": "fc54da5a8502f86fad8144e73b3dc9a1481eea68d16630782af454cd944fe92d"
+    },
+    "Lev.26.42": {
+      "ledger": "evidence/leviticus-jubilee-covenant.json",
+      "displayed_swete": "26.42",
+      "candidate_sha256": "03cd07ef436fd9e1aa1e93d26f9db6f1524e9d41332746015181c661d40934a9"
+    },
+    "Lev.26.43": {
+      "ledger": "evidence/leviticus-jubilee-covenant.json",
+      "displayed_swete": "26.43",
+      "candidate_sha256": "02620b69b02de715263b8d3c4d5bdbe8cb21b3c66e4fa700f41cbf7fb9c566cb"
+    },
+    "Lev.26.44": {
+      "ledger": "evidence/leviticus-jubilee-covenant.json",
+      "displayed_swete": "26.44",
+      "candidate_sha256": "6d114e1af02ddf97cdd6978091d5479829ac7afe7c4258feb5163b44abc98f7b"
+    },
+    "Lev.26.45": {
+      "ledger": "evidence/leviticus-jubilee-covenant.json",
+      "displayed_swete": "26.45",
+      "candidate_sha256": "03aa66ccc039edc83d8b48af0fd3ee23d8ea697c31ce15ac2f8c215a0ea293cf"
+    },
+    "Lev.26.46": {
+      "ledger": "evidence/leviticus-jubilee-covenant.json",
+      "displayed_swete": "26.46",
+      "candidate_sha256": "39926864a71e4a7772b3f7bf425a6f2ccf30d580196715031c344a6a99a1b663"
+    },
+    "Lev.27.1": {
+      "ledger": "evidence/leviticus-jubilee-covenant.json",
+      "displayed_swete": "27.1",
+      "candidate_sha256": "7d0c918007b38e791580bdfbc93180c3f91bcef2b28ef663eb3dd0378921b9c9"
+    },
+    "Lev.27.2": {
+      "ledger": "evidence/leviticus-jubilee-covenant.json",
+      "displayed_swete": "27.2",
+      "candidate_sha256": "5355b69cf126d32e82e72204b38383b2bd7d73fc8f3fad4697790746905287c1"
+    },
+    "Lev.27.3": {
+      "ledger": "evidence/leviticus-jubilee-covenant.json",
+      "displayed_swete": "27.3",
+      "candidate_sha256": "0adc956e6ec213324f2026276970b3cd01dd91f6f3305e1104674728564c9c5e"
+    },
+    "Lev.27.4": {
+      "ledger": "evidence/leviticus-jubilee-covenant.json",
+      "displayed_swete": "27.4",
+      "candidate_sha256": "3faa66eb8d4c7c9bfc332606371413c7d16dd7a8e5622115a7ddb3e987c883a3"
+    },
+    "Lev.27.5": {
+      "ledger": "evidence/leviticus-jubilee-covenant.json",
+      "displayed_swete": "27.5",
+      "candidate_sha256": "be6bb8abdb518d1f6bd6118585ff81d51d6ff29a90a9e7af6da836896cb42690"
+    },
+    "Lev.27.6": {
+      "ledger": "evidence/leviticus-jubilee-covenant.json",
+      "displayed_swete": "27.6",
+      "candidate_sha256": "0f05033b812a7d5d7d65cd19d505d9b450ba3b5a5ba0bd410f29aba45393b907"
+    },
+    "Lev.27.7": {
+      "ledger": "evidence/leviticus-jubilee-covenant.json",
+      "displayed_swete": "27.7",
+      "candidate_sha256": "e863f0f490c96f4081deb0e4c75eb75ca397875b4fdb15ff832912506b457938"
+    },
+    "Lev.27.8": {
+      "ledger": "evidence/leviticus-jubilee-covenant.json",
+      "displayed_swete": "27.8",
+      "candidate_sha256": "c2dcac6e81c6d105e2db95c14f3f68a0cd12f022d7dbf299754f7ae136061c6f"
+    },
+    "Lev.27.9": {
+      "ledger": "evidence/leviticus-jubilee-covenant.json",
+      "displayed_swete": "27.9",
+      "candidate_sha256": "5b50e28a764fccee152e2ce0cb681df40873c55821b73ce343c5ffaa3613cc93"
+    },
+    "Lev.27.10": {
+      "ledger": "evidence/leviticus-jubilee-covenant.json",
+      "displayed_swete": "27.10",
+      "candidate_sha256": "cc6237d1f032ad3d1be7db19df484a0835dd8e36e14837b26b0c57d0c9d7172f"
+    },
+    "Lev.27.11": {
+      "ledger": "evidence/leviticus-jubilee-covenant.json",
+      "displayed_swete": "27.11",
+      "candidate_sha256": "435da8a178af02f4f7b1249155563ba2e6afd542e563b4793b41aca94904cf18"
+    },
+    "Lev.27.12": {
+      "ledger": "evidence/leviticus-jubilee-covenant.json",
+      "displayed_swete": "27.12",
+      "candidate_sha256": "c85a410a5f62230361541051b39986a3b2cce410292edc19d53a5a011d0195ca"
+    },
+    "Lev.27.13": {
+      "ledger": "evidence/leviticus-jubilee-covenant.json",
+      "displayed_swete": "27.13",
+      "candidate_sha256": "81d3e148fbbd50b0d6f64f651d01cfa4589bc2063be50dc0ebf07105682a68ed"
+    },
+    "Lev.27.14": {
+      "ledger": "evidence/leviticus-jubilee-covenant.json",
+      "displayed_swete": "27.14",
+      "candidate_sha256": "d3d3fca9693e83c65a0579b33571eef65bd2d68595ace3b233e4cbf40518e787"
+    },
+    "Lev.27.15": {
+      "ledger": "evidence/leviticus-jubilee-covenant.json",
+      "displayed_swete": "27.15",
+      "candidate_sha256": "01fe820ba34be95201326162eb1ebde75ea2804b5ae7607a8aedb413736309d4"
+    },
+    "Lev.27.16": {
+      "ledger": "evidence/leviticus-jubilee-covenant.json",
+      "displayed_swete": "27.16",
+      "candidate_sha256": "bfab4c31a059c52ff8bce1c45849cb44e5c2b9fb27eba781c84410f541ea6c81"
+    },
+    "Lev.27.17": {
+      "ledger": "evidence/leviticus-jubilee-covenant.json",
+      "displayed_swete": "27.17",
+      "candidate_sha256": "6cfc7785457889fd50e71cb12b2acd7b876179322c71d9d8b845d435df2274e9"
+    },
+    "Lev.27.18": {
+      "ledger": "evidence/leviticus-jubilee-covenant.json",
+      "displayed_swete": "27.18",
+      "candidate_sha256": "8a4d1df6492f8d9c7ac6d561535def021424ecaa849cf0c0c8a117d862ccccb2"
+    },
+    "Lev.27.19": {
+      "ledger": "evidence/leviticus-jubilee-covenant.json",
+      "displayed_swete": "27.19",
+      "candidate_sha256": "d75b9098d64103338212addc5fa155d70d8d27e696827b073928a58b310ff5e2"
+    },
+    "Lev.27.20": {
+      "ledger": "evidence/leviticus-jubilee-covenant.json",
+      "displayed_swete": "27.20",
+      "candidate_sha256": "d49b74237a1a45f8baea90c60f1f228d09c0ecc7b66d73e43f249d4ed129438f"
+    },
+    "Lev.27.21": {
+      "ledger": "evidence/leviticus-jubilee-covenant.json",
+      "displayed_swete": "27.21",
+      "candidate_sha256": "2df61db3679e60a23d27dd04f22ddc016b9082b3d6161d6bf499d7397f3f78d5"
+    },
+    "Lev.27.22": {
+      "ledger": "evidence/leviticus-jubilee-covenant.json",
+      "displayed_swete": "27.22",
+      "candidate_sha256": "b13b3f7cc2ed9e4e2782babd4cc4e3834073bfda35fce0c773fa02f5069cc492"
+    },
+    "Lev.27.23": {
+      "ledger": "evidence/leviticus-jubilee-covenant.json",
+      "displayed_swete": "27.23",
+      "candidate_sha256": "2cce992d184bb9f5f3958277c9a4a8884ed2fb19c567659c0fdea56eff0eb032"
+    },
+    "Lev.27.24": {
+      "ledger": "evidence/leviticus-jubilee-covenant.json",
+      "displayed_swete": "27.24",
+      "candidate_sha256": "76229a398efb10cf74119f764461720fea0751096136d9415a4a1ad9dfef6877"
+    },
+    "Lev.27.25": {
+      "ledger": "evidence/leviticus-jubilee-covenant.json",
+      "displayed_swete": "27.25",
+      "candidate_sha256": "915b1254a13367f70ff045144e0e3bded1ad25d4bf7c76826f3ff7bc774f953a"
+    },
+    "Lev.27.26": {
+      "ledger": "evidence/leviticus-jubilee-covenant.json",
+      "displayed_swete": "27.26",
+      "candidate_sha256": "67416c4011b34d194c8bdd50b0c2dba7631ce58a703d02ea23720343e4a3f28b"
+    },
+    "Lev.27.27": {
+      "ledger": "evidence/leviticus-jubilee-covenant.json",
+      "displayed_swete": "27.27",
+      "candidate_sha256": "25c8d11b7fddcf60d6d08505c8165ce2dc323f3dde7f5c7e28af6bcb508fd52e"
+    },
+    "Lev.27.28": {
+      "ledger": "evidence/leviticus-jubilee-covenant.json",
+      "displayed_swete": "27.28",
+      "candidate_sha256": "4646fb9dd20e05e72d6d3922887ff67c2ebf871c9a823205240ec6a1f1028be9"
+    },
+    "Lev.27.29": {
+      "ledger": "evidence/leviticus-jubilee-covenant.json",
+      "displayed_swete": "27.29",
+      "candidate_sha256": "9769c62ec243c677b814098105baf4f03c61c694dc079a1f8785e1ac9588b0bc"
+    },
+    "Lev.27.30": {
+      "ledger": "evidence/leviticus-jubilee-covenant.json",
+      "displayed_swete": "27.30",
+      "candidate_sha256": "0eab9a3c14370645081a31e998ebf0fbd8c9955af55577e2d33982e20efd72a5"
+    },
+    "Lev.27.31": {
+      "ledger": "evidence/leviticus-jubilee-covenant.json",
+      "displayed_swete": "27.31",
+      "candidate_sha256": "531a31ee68ceb84a56a3749b71c58b6d6b2f607bfa6d233011833708fd7aad73"
+    },
+    "Lev.27.32": {
+      "ledger": "evidence/leviticus-jubilee-covenant.json",
+      "displayed_swete": "27.32",
+      "candidate_sha256": "8fbfadd059b7bb4463c1ddfaf285ffa993277bcd57285afdf017ff41c4327065"
+    },
+    "Lev.27.33": {
+      "ledger": "evidence/leviticus-jubilee-covenant.json",
+      "displayed_swete": "27.33",
+      "candidate_sha256": "52f42ed5600eb5b5963a49ef69fba3c259a91262462d8504fc810c9225b5bed7"
+    },
+    "Lev.27.34": {
+      "ledger": "evidence/leviticus-jubilee-covenant.json",
+      "displayed_swete": "27.34",
+      "candidate_sha256": "7e466c5d054907cbea5575e409a2b67dd3725ed4bba69ce9a7d5bd583220bf8e"
+    }
+  },
+  "release": "BLOCKED"
+}
