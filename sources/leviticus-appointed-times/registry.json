@@ -1,0 +1,30 @@
+{
+  "checkpoint": "076",
+  "sources": [
+    {
+      "path": "sources/leviticus-appointed-times/OSHB-Leviticus-22-24.xml",
+      "sha256": "50cfdcf9711f9e11fd638d8540f8c5ea9ac51b717fdfb33b41e7acc160b95782",
+      "provenance": "OSHB openscriptures/morphhb wlc/Lev.xml Git blob 71dca6003694912dd283b5d4f7e98d0790a123f6; exact selected chapter elements; Hebrew public domain; OSHB markup CC BY 4.0; Daniel Owens and David Troidl."
+    },
+    {
+      "path": "sources/leviticus-appointed-times/Swete-Leviticus-22-24.tsv",
+      "sha256": "d6fb7c39af1ff6951d91c2112f2984adae0ff5dd5faa8aa024dc98189301cfae",
+      "provenance": "Swete 1909 fourth edition via BibleHub/Wong NES-Swete-1930, https://biblehub.com/sepd/leviticus/22.htm, 23.htm, 24.htm; displayed labels; stripped headings and HTML; underlying public domain; digital transcription GPL v3.0; Eliran Wong."
+    },
+    {
+      "path": "sources/leviticus-appointed-times/Nestle1904-appointed-times-reception.xml",
+      "sha256": "411e3f7bca60aac0e875a3d81b54153d9ae171a44652f84a9b92f97c4f58ffe6",
+      "provenance": "biblicalhumanities/Nestle1904 commit 713f28a3b7d4d66132f5aa809fa223fe79762e5d; exact ordered word elements; Nestle 1904 public domain.",
+      "parents": {
+        "xml/07-1corinthians.xml": "fc48dc627d5faaae96e552805887fd1652950271",
+        "xml/05-acts.xml": "cabe645b749a59b747bafef3a68d8380ed4d3744",
+        "xml/04-john.xml": "493035c724ab2df8c14aaf962d62161524c7460b",
+        "xml/01-matthew.xml": "06088037280bbaa43359d063424e735e6c13787c",
+        "xml/19-hebrews.xml": "d2b8660eddee103fcb5db92f77a188986f8c68e6",
+        "xml/03-luke.xml": "e3691b4f82e4d64d5e02a8847de119862184010a",
+        "xml/12-colossians.xml": "7707ca3fd7ae807ac338f385ed0b8759b19ed17f",
+        "xml/21-1peter.xml": "a57519bf249e9404befb53fe6a45067d5de2dc16"
+      }
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "checkpoint": "076",
+  "base_checkpoint": "075",
+  "version": "0.94.0",
+  "runtime": "L-Tunnell WSL Ubuntu Lean 4.36.0",
+  "source_module": "ScriptureLean/Studies/Leviticus/AppointedTimesEquitableLaw.lean",
+  "module_sha256": "701a13183dc74c28d8879023e5e5947e09ac95704be9fb5b4b69e99c37b88945",
+  "formal_copy_sha256": "701a13183dc74c28d8879023e5e5947e09ac95704be9fb5b4b69e99c37b88945",
+  "focused": "PASS",
+  "cumulative_build": "PASS",
+  "build_jobs": 766,
+  "compiled_declarations_audited": 52198,
+  "release_audit": "PASS; no project-declared axioms or sorry found",
+  "regression_files": 110,
+  "regression": "PASS; output byte-identical to checkpoint 075",
+  "jcs_tests": 685,
+  "jcs_tests_status": "PASS",
+  "new_scoped_theorems": 54,
+  "log_sha256": {
+    "focused076.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "build076.log": "bd61367f1c07fbe2ebfb9b50c4ce375f337286d40ddb1d8eb7049fa7e03c2784",
+    "audit076.log": "f933b7eac0695ff8af77f386286d11b210d41c0cf7c8f3c63ab6f7527f96f93c",
+    "regression076.log": "79238c8d64a5fe88ed7519ff0d1b7667ff9a0b1597315e5d51a455b5588c4ed2"
+  },
+  "jcs_log_sha256": "aa9afd2381725082cd936c910e74460a03d376ce6c1d34561d1fcf2ab3b5a6d0",
+  "isabelle": "separate modular stream; unchanged",
+  "translation_release": "BLOCKED"
+}
