@@ -1,0 +1,56 @@
+theorem	references
+no_poverty_bias	19.15
+no_power_bias	19.15
+justice_invariant_under_status	19.15
+evidence_changes_verdict	19.15
+field_edge_left	19.9
+fallen_harvest_left	19.9
+vineyard_remnant_left	19.10
+fallen_grape_left	19.10
+poor_native_beneficiary	19.10
+sojourner_beneficiary	19.10
+provision_not_judicial_preference	19.9 19.10 19.15
+retained_wage_prohibited	19.13
+honest_measure_valid	19.35 19.36
+unequal_measure_invalid	19.35 19.36
+love_with_rebuke_possible	19.17 19.18
+love_not_license_for_hatred	19.17 19.18
+love_not_license_for_vengeance	19.18
+love_not_license_for_grudge	19.18
+omission_of_rebuke_not_all_listed_obligations	19.17 19.18
+love_native	19.18
+love_sojourner	19.34
+love_scope_equal	19.18 19.34
+sojourner_oppression_prohibited	19.33
+first_year_not_eaten	19.23
+second_year_not_eaten	19.23
+third_year_not_eaten	19.23
+fourth_year_holy	19.24
+fifth_year_eaten	19.25
+hebrew_over_blood	19.26
+swete_on_mountains	19.26
+eating_witness_difference	19.26
+specified_unfreed_case_noncapital_reparation	19.20 19.21 19.22
+freed_case_not_decided_here	19.20
+undesignated_case_not_decided_here	19.20
+divine_opposition_without_concealment	20.2 20.3
+divine_opposition_with_concealment	20.4 20.5
+concealment_does_not_negate_divine_response	20.3 20.4 20.5
+concealment_named_associates	20.4 20.5
+no_response_inferred_without_act	20.2 20.3 20.4 20.5
+ordinary_mother_exception	21.1 21.2
+ordinary_father_exception	21.1 21.2
+ordinary_child_exception	21.2
+ordinary_sibling_exception	21.2 21.3
+unspecified_other_not_named_exception	21.1 21.2 21.3 21.4
+high_priest_mother_no_exception	21.11
+high_priest_father_no_exception	21.11
+high_priest_no_corpse_exception	21.11
+role_matters_for_parent	21.2 21.11
+specified_condition_offering_barred	21.17 21.21
+specified_condition_altar_barred	21.23
+specified_condition_curtain_barred	21.23
+specified_condition_holy_food_retained	21.22
+specified_condition_most_holy_food_retained	21.22
+service_restriction_not_food_exclusion	21.21 21.22 21.23
+absence_of_condition_not_full_authorization	21.17 21.21 21.22 21.23

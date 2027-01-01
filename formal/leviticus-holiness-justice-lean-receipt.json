@@ -1,0 +1,28 @@
+{
+  "checkpoint": "075",
+  "base_checkpoint": "074",
+  "version": "0.93.0",
+  "runtime": "L-Tunnell WSL Ubuntu Lean 4.36.0",
+  "source_module": "ScriptureLean/Studies/Leviticus/HolinessJusticePriesthood.lean",
+  "module_sha256": "4416672835edbd3e44b956f9513429ef45c317447b3573220ed88fe1f3bacc87",
+  "formal_copy_sha256": "4416672835edbd3e44b956f9513429ef45c317447b3573220ed88fe1f3bacc87",
+  "focused": "PASS",
+  "cumulative_build": "PASS",
+  "build_jobs": 764,
+  "compiled_declarations_audited": 51669,
+  "release_audit": "PASS; no project-declared axioms or sorry found",
+  "regression_files": 110,
+  "regression": "PASS; output byte-identical to checkpoint 074",
+  "jcs_tests": 661,
+  "jcs_tests_status": "PASS",
+  "new_scoped_theorems": 55,
+  "log_sha256": {
+    "focused075.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "build075.log": "39cae9d7fbed018c6f912a59dbe435b8e29a0b0e33f1f52540a7003efb658af6",
+    "audit075.log": "de368ebcf593f4347bded5943fdfd61217185db11b4fecc89ab876418fd05ca0",
+    "regression075.log": "79238c8d64a5fe88ed7519ff0d1b7667ff9a0b1597315e5d51a455b5588c4ed2"
+  },
+  "jcs_log_sha256": "0e918dac0e43c3b3b4202781248d7a34cd13b60c0f41e09416cd6d8fb97e92e2",
+  "isabelle": "separate modular stream; unchanged",
+  "translation_release": "BLOCKED"
+}

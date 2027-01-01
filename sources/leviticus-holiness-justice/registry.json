@@ -1,0 +1,30 @@
+{
+  "checkpoint": "075",
+  "sources": [
+    {
+      "path": "sources/leviticus-holiness-justice/OSHB-Leviticus-19-21.xml",
+      "sha256": "8e93477b24d7f2f0cb5e3cdefde0d3ac59f93a268fdba9b38643b3f53598e7c1",
+      "provenance": "OSHB openscriptures/morphhb wlc/Lev.xml Git blob 71dca6003694912dd283b5d4f7e98d0790a123f6; exact selected chapter elements; Hebrew public domain; OSHB markup CC BY 4.0; Daniel Owens and David Troidl."
+    },
+    {
+      "path": "sources/leviticus-holiness-justice/Swete-Leviticus-19-21.tsv",
+      "sha256": "4668ebc1cf85dd0310a155b8474dd88de438983bba7f4750efd4dbc23ef5cbef",
+      "provenance": "Swete 1909 fourth edition via BibleHub/Wong NES-Swete-1930, https://biblehub.com/sepd/leviticus/19.htm, 20.htm, 21.htm; displayed labels; stripped headings and HTML; underlying public domain; digital transcription GPL v3.0; Eliran Wong."
+    },
+    {
+      "path": "sources/leviticus-holiness-justice/Nestle1904-holiness-justice-reception.xml",
+      "sha256": "b0ba73f472c3b4af98d34c7c795db4d870b52eff7c14f35eb0a2a3e1621332be",
+      "provenance": "biblicalhumanities/Nestle1904 commit 713f28a3b7d4d66132f5aa809fa223fe79762e5d; exact ordered word elements; Nestle 1904 public domain.",
+      "parents": {
+        "xml/01-matthew.xml": "06088037280bbaa43359d063424e735e6c13787c",
+        "xml/02-mark.xml": "89e8b868f1adac0cf9baaed1deac506a9d254e94",
+        "xml/03-luke.xml": "e3691b4f82e4d64d5e02a8847de119862184010a",
+        "xml/06-romans.xml": "dc214b6fa689ffeda7376775fa15d7394aab76b5",
+        "xml/09-galatians.xml": "0450f4684782d4d7d41132644107643da7052a98",
+        "xml/20-james.xml": "dcd9632e65dc40ba244f5b2fbf3c142af94d0082",
+        "xml/21-1peter.xml": "a57519bf249e9404befb53fe6a45067d5de2dc16",
+        "xml/19-hebrews.xml": "d2b8660eddee103fcb5db92f77a188986f8c68e6"
+      }
+    }
+  ]
+}
