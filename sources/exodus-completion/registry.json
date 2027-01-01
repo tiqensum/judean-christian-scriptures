@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "checkpoint": "068",
+  "sources": [
+    {
+      "path": "sources/exodus-completion/OSHB-Exodus-37-40.tsv",
+      "edition": "OSHB, Westminster Leningrad Codex",
+      "parent_path": "Corpus/ExodusFoundation/Exodus.oshb.tsv",
+      "parent_sha256": "cca3ef13466355e96dd684d0c71165d4d801318b7b5cd7bb1f829859d8130acd",
+      "selection_sha256": "ffbb1afc6086b82bcc31bced7950ef32771478b0aa8866645545c4291a9dbee7",
+      "role": "exact retained local witness; prior context is not a new independent manuscript"
+    },
+    {
+      "path": "sources/exodus-completion/Swete-Exodus-37-40.tsv",
+      "edition": "Swete Old Testament in Greek",
+      "parent_path": "Corpus/ExodusFoundation/Swete-Exodus.tsv",
+      "parent_sha256": "6d76a78336a14cd7097173013f1445ca7aa900a4675b8a8d89e878ae6af7dbc9",
+      "selection_sha256": "b7bdbd4e6a4dac752379f7d906ebf76fdcfec86e4ba2e108361d4155c88082ef",
+      "role": "exact retained local witness; prior context is not a new independent manuscript"
+    },
+    {
+      "path": "sources/exodus-completion/OSHB-Exodus-25-27.tsv",
+      "edition": "OSHB plan",
+      "parent_path": "sources/exodus-sanctuary/OSHB-Exodus-25-27.tsv",
+      "parent_sha256": "6593704cb23bf015dfb35b0a50dcdc0b21616b0a25648d060c594bb44acfb655",
+      "selection_sha256": "6593704cb23bf015dfb35b0a50dcdc0b21616b0a25648d060c594bb44acfb655",
+      "role": "exact retained local witness; prior context is not a new independent manuscript"
+    },
+    {
+      "path": "sources/exodus-completion/OSHB-Exodus-28-30.tsv",
+      "edition": "OSHB plan",
+      "parent_path": "sources/exodus-priesthood/OSHB-Exodus-28-30.tsv",
+      "parent_sha256": "bd25d52befe04d5b9eebd7b97edca22d0dcef9114a2d645bf89eb66fa6e1972d",
+      "selection_sha256": "bd25d52befe04d5b9eebd7b97edca22d0dcef9114a2d645bf89eb66fa6e1972d",
+      "role": "exact retained local witness; prior context is not a new independent manuscript"
+    },
+    {
+      "path": "sources/exodus-completion/OSHB-Exodus-34-36.tsv",
+      "edition": "OSHB prior frame account",
+      "parent_path": "sources/exodus-renewal/OSHB-Exodus-34-36.tsv",
+      "parent_sha256": "3ac415bef79e27bd8668f757c3daa192cc0e39562e16dd1fa55971715622e9b4",
+      "selection_sha256": "3ac415bef79e27bd8668f757c3daa192cc0e39562e16dd1fa55971715622e9b4",
+      "role": "exact retained local witness; prior context is not a new independent manuscript"
+    },
+    {
+      "path": "sources/exodus-completion/Nestle1904-Heb9-10-tokens.tsv",
+      "edition": "Nestle 1904 tokens",
+      "parent_path": "sources/exodus-sanctuary/Nestle1904-Heb9-10-tokens.tsv",
+      "parent_sha256": "dd7f05eb62e1732482227c3702188d2aa874a2af2699d6700f7d2133d3ce9577",
+      "selection_sha256": "dd7f05eb62e1732482227c3702188d2aa874a2af2699d6700f7d2133d3ce9577",
+      "role": "exact retained local witness; prior context is not a new independent manuscript"
+    },
+    {
+      "path": "sources/exodus-completion/Nestle1904-Rev21-3-tokens.tsv",
+      "edition": "Nestle 1904 tokens",
+      "parent_path": "sources/exodus-sanctuary/Nestle1904-Rev21-3-tokens.tsv",
+      "parent_sha256": "240089b5ef2a99e9d1eb3d192f61ffe2e9fb9ec104a1f8a10293bdeaba6bdf4d",
+      "selection_sha256": "240089b5ef2a99e9d1eb3d192f61ffe2e9fb9ec104a1f8a10293bdeaba6bdf4d",
+      "role": "exact retained local witness; prior context is not a new independent manuscript"
+    }
+  ],
+  "attribution": "Hebrew OSHB https://github.com/openscriptures/morphhb; transcription public domain; annotations CC BY 4.0, see ../oshb/LICENSE.md. Swete and Nestle 1904 public domain editions."
+}

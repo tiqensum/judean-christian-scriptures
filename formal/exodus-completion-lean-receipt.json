@@ -1,0 +1,1059 @@
+{
+  "checkpoint": "068",
+  "base_checkpoint": "067",
+  "date": "2026-12-31",
+  "runtime": "L-Tunnell WSL",
+  "lean_version": "4.36.0",
+  "project_version": "0.86.0",
+  "proof_status": "PASS",
+  "scope": "Cumulative Lake build and compiled release audit; cumulative regression log and 110 test files inspected; no error diagnostics.",
+  "build_jobs": 750,
+  "audited_declarations": 49010,
+  "regression_files": 110,
+  "regression_error_diagnostics": 0,
+  "new_theorem_declarations": 55,
+  "formal_mapping": [
+    {
+      "theorem": "ark_dimensions",
+      "source_references": [
+        "Exod.37.1"
+      ],
+      "scope": "named source premise, arithmetic, scoped predicate or model counterexample",
+      "witnesses": [
+        {
+          "reference": "37.1",
+          "hebrew_sha256": "076d65e731a26a219138042e210de267f809a5a824a6ae088e12881d3f8cb543",
+          "swete_native_reference": "37.1",
+          "swete_sha256": "e6e944fb345b894b84d2611611d6d3977cd063111fa51e666cf9b04992c984fe"
+        }
+      ]
+    },
+    {
+      "theorem": "cover_matches_ark_footprint",
+      "source_references": [
+        "Exod.37.1",
+        "Exod.37.6"
+      ],
+      "scope": "named source premise, arithmetic, scoped predicate or model counterexample",
+      "witnesses": [
+        {
+          "reference": "37.1",
+          "hebrew_sha256": "076d65e731a26a219138042e210de267f809a5a824a6ae088e12881d3f8cb543",
+          "swete_native_reference": "37.1",
+          "swete_sha256": "e6e944fb345b894b84d2611611d6d3977cd063111fa51e666cf9b04992c984fe"
+        },
+        {
+          "reference": "37.6",
+          "hebrew_sha256": "cd4bdf15fe830bff71914547c12dca89ae4d6a0e3c247fa1f616b8b675da45bd",
+          "swete_native_reference": "37.6",
+          "swete_sha256": "fa272ddafaaff7f527b618d88bc565fb27d33fa468494ae53254cc94c2a43f9c"
+        }
+      ]
+    },
+    {
+      "theorem": "table_dimensions",
+      "source_references": [
+        "Exod.37.10"
+      ],
+      "scope": "named source premise, arithmetic, scoped predicate or model counterexample",
+      "witnesses": [
+        {
+          "reference": "37.10",
+          "hebrew_sha256": "b42dc8c94f7659c70b972ee21e08be564bfb367cb963655e042d4b3c26436482",
+          "swete_native_reference": "37.10",
+          "swete_sha256": "f8ac9ba733d11209d49e5e8491699c4d56ce74f730e02f4a79791184ae58e185"
+        }
+      ]
+    },
+    {
+      "theorem": "incense_altar_square",
+      "source_references": [
+        "Exod.37.25"
+      ],
+      "scope": "named source premise, arithmetic, scoped predicate or model counterexample",
+      "witnesses": [
+        {
+          "reference": "37.25",
+          "hebrew_sha256": "7100764d31af203cbf4348c4cac63f11320c6e4a89bcb67cfd2a3fb842ef9770",
+          "swete_native_reference": null,
+          "swete_sha256": null
+        }
+      ]
+    },
+    {
+      "theorem": "burnt_altar_square",
+      "source_references": [
+        "Exod.38.1"
+      ],
+      "scope": "named source premise, arithmetic, scoped predicate or model counterexample",
+      "witnesses": [
+        {
+          "reference": "38.1",
+          "hebrew_sha256": "2278501c00012250fdd75a33e88d5955ac29c7bfd630531c5097b3e1fe20c1f4",
+          "swete_native_reference": "38.1-2",
+          "swete_sha256": "a4261db12fa52895527c7499b71c2b89cc69e7bb0d47b791da51a702ed2c2649"
+        }
+      ]
+    },
+    {
+      "theorem": "altars_different_footprints",
+      "source_references": [
+        "Exod.37.25",
+        "Exod.38.1"
+      ],
+      "scope": "named source premise, arithmetic, scoped predicate or model counterexample",
+      "witnesses": [
+        {
+          "reference": "37.25",
+          "hebrew_sha256": "7100764d31af203cbf4348c4cac63f11320c6e4a89bcb67cfd2a3fb842ef9770",
+          "swete_native_reference": null,
+          "swete_sha256": null
+        },
+        {
+          "reference": "38.1",
+          "hebrew_sha256": "2278501c00012250fdd75a33e88d5955ac29c7bfd630531c5097b3e1fe20c1f4",
+          "swete_native_reference": "38.1-2",
+          "swete_sha256": "a4261db12fa52895527c7499b71c2b89cc69e7bb0d47b791da51a702ed2c2649"
+        }
+      ]
+    },
+    {
+      "theorem": "altar_heights_distinct",
+      "source_references": [
+        "Exod.37.25",
+        "Exod.38.1"
+      ],
+      "scope": "named source premise, arithmetic, scoped predicate or model counterexample",
+      "witnesses": [
+        {
+          "reference": "37.25",
+          "hebrew_sha256": "7100764d31af203cbf4348c4cac63f11320c6e4a89bcb67cfd2a3fb842ef9770",
+          "swete_native_reference": null,
+          "swete_sha256": null
+        },
+        {
+          "reference": "38.1",
+          "hebrew_sha256": "2278501c00012250fdd75a33e88d5955ac29c7bfd630531c5097b3e1fe20c1f4",
+          "swete_native_reference": "38.1-2",
+          "swete_sha256": "a4261db12fa52895527c7499b71c2b89cc69e7bb0d47b791da51a702ed2c2649"
+        }
+      ]
+    },
+    {
+      "theorem": "six_side_branches",
+      "source_references": [
+        "Exod.37.18"
+      ],
+      "scope": "named source premise, arithmetic, scoped predicate or model counterexample",
+      "witnesses": [
+        {
+          "reference": "37.18",
+          "hebrew_sha256": "0a2086ba78abb3fd3b02fddf92858fdf541a45eb0cec68bad4db9e95fb78bd52",
+          "swete_native_reference": "37.18",
+          "swete_sha256": "80264d98c50cc0e2083d0de8451aadc98afaefa78f2f22174bc76ffaaeebc2eb"
+        }
+      ]
+    },
+    {
+      "theorem": "seven_lamps",
+      "source_references": [
+        "Exod.37.23"
+      ],
+      "scope": "named source premise, arithmetic, scoped predicate or model counterexample",
+      "witnesses": [
+        {
+          "reference": "37.23",
+          "hebrew_sha256": "78bab9586416348061d18262daf252b48c93c69eb4fe07b5b2383fef3479d6e4",
+          "swete_native_reference": "37.23-24",
+          "swete_sha256": "1f6c7ec00aadb59b13409b463946db951d9584d15acb9afc5569e5baf31b6a37"
+        }
+      ]
+    },
+    {
+      "theorem": "side_branches_plus_central_lamp_count",
+      "source_references": [
+        "Exod.37.18",
+        "Exod.37.23"
+      ],
+      "scope": "named source premise, arithmetic, scoped predicate or model counterexample",
+      "witnesses": [
+        {
+          "reference": "37.18",
+          "hebrew_sha256": "0a2086ba78abb3fd3b02fddf92858fdf541a45eb0cec68bad4db9e95fb78bd52",
+          "swete_native_reference": "37.18",
+          "swete_sha256": "80264d98c50cc0e2083d0de8451aadc98afaefa78f2f22174bc76ffaaeebc2eb"
+        },
+        {
+          "reference": "37.23",
+          "hebrew_sha256": "78bab9586416348061d18262daf252b48c93c69eb4fe07b5b2383fef3479d6e4",
+          "swete_native_reference": "37.23-24",
+          "swete_sha256": "1f6c7ec00aadb59b13409b463946db951d9584d15acb9afc5569e5baf31b6a37"
+        }
+      ]
+    },
+    {
+      "theorem": "two_cherubim",
+      "source_references": [
+        "Exod.37.7"
+      ],
+      "scope": "named source premise, arithmetic, scoped predicate or model counterexample",
+      "witnesses": [
+        {
+          "reference": "37.7",
+          "hebrew_sha256": "4be192b5f9b04c82999c7a74d6e13bdc61510aeb65f39e1a4dc2bfa9f64f5bd2",
+          "swete_native_reference": "37.7",
+          "swete_sha256": "cb648944d491b8dc949728e15509a5ee6dd631d221a70ccd30ca3c91b0430d59"
+        }
+      ]
+    },
+    {
+      "theorem": "incense_gold",
+      "source_references": [
+        "Exod.37.26"
+      ],
+      "scope": "named source premise, arithmetic, scoped predicate or model counterexample",
+      "witnesses": [
+        {
+          "reference": "37.26",
+          "hebrew_sha256": "aaf97382c5e2de33a85df1aba4627c220e86617a047828cf549ed9bfdc8aeef1",
+          "swete_native_reference": null,
+          "swete_sha256": null
+        }
+      ]
+    },
+    {
+      "theorem": "burnt_bronze",
+      "source_references": [
+        "Exod.38.2"
+      ],
+      "scope": "named source premise, arithmetic, scoped predicate or model counterexample",
+      "witnesses": [
+        {
+          "reference": "38.2",
+          "hebrew_sha256": "9ca92817cfe4f876fe964bb78fb72a22c078946964b501c4d913ed167a953ba2",
+          "swete_native_reference": null,
+          "swete_sha256": null
+        }
+      ]
+    },
+    {
+      "theorem": "basin_bronze",
+      "source_references": [
+        "Exod.38.8"
+      ],
+      "scope": "named source premise, arithmetic, scoped predicate or model counterexample",
+      "witnesses": [
+        {
+          "reference": "38.8",
+          "hebrew_sha256": "b49757be5c8680dc867e37063d91e9be444e330f41aa234669935e2250e3c930",
+          "swete_native_reference": "38.8",
+          "swete_sha256": "b1ebc8f8869b75ee9139e5e598405256b5850386385e31f65af49f9b83b6dc0a"
+        }
+      ]
+    },
+    {
+      "theorem": "altar_finishes_distinct",
+      "source_references": [
+        "Exod.37.26",
+        "Exod.38.2"
+      ],
+      "scope": "named source premise, arithmetic, scoped predicate or model counterexample",
+      "witnesses": [
+        {
+          "reference": "37.26",
+          "hebrew_sha256": "aaf97382c5e2de33a85df1aba4627c220e86617a047828cf549ed9bfdc8aeef1",
+          "swete_native_reference": null,
+          "swete_sha256": null
+        },
+        {
+          "reference": "38.2",
+          "hebrew_sha256": "9ca92817cfe4f876fe964bb78fb72a22c078946964b501c4d913ed167a953ba2",
+          "swete_native_reference": null,
+          "swete_sha256": null
+        }
+      ]
+    },
+    {
+      "theorem": "census_even",
+      "source_references": [
+        "Exod.38.26"
+      ],
+      "scope": "named source premise, arithmetic, scoped predicate or model counterexample",
+      "witnesses": [
+        {
+          "reference": "38.26",
+          "hebrew_sha256": "3ef2ebf51bbb24613dfd69ee83074777774936d64155fbb7e71ed9ea01d7e038",
+          "swete_native_reference": "38.26",
+          "swete_sha256": "3d10677b8c64944cf703f2c205790586599ee0d02bc3520c8fa19fce87df04e6"
+        }
+      ]
+    },
+    {
+      "theorem": "census_half_total",
+      "source_references": [
+        "Exod.38.26"
+      ],
+      "scope": "named source premise, arithmetic, scoped predicate or model counterexample",
+      "witnesses": [
+        {
+          "reference": "38.26",
+          "hebrew_sha256": "3ef2ebf51bbb24613dfd69ee83074777774936d64155fbb7e71ed9ea01d7e038",
+          "swete_native_reference": "38.26",
+          "swete_sha256": "3d10677b8c64944cf703f2c205790586599ee0d02bc3520c8fa19fce87df04e6"
+        }
+      ]
+    },
+    {
+      "theorem": "silver_total",
+      "source_references": [
+        "Exod.38.25",
+        "Exod.38.26"
+      ],
+      "scope": "named source premise, arithmetic, scoped predicate or model counterexample",
+      "witnesses": [
+        {
+          "reference": "38.25",
+          "hebrew_sha256": "40afef266d4ad961a000735215b1964742fe09be490ff0500a60c9a4f90f8433",
+          "swete_native_reference": "38.25",
+          "swete_sha256": "09cc5d81dd63e02cf027614f24eccc493d4636fdc268e8d90b1723eb81c496f6"
+        },
+        {
+          "reference": "38.26",
+          "hebrew_sha256": "3ef2ebf51bbb24613dfd69ee83074777774936d64155fbb7e71ed9ea01d7e038",
+          "swete_native_reference": "38.26",
+          "swete_sha256": "3d10677b8c64944cf703f2c205790586599ee0d02bc3520c8fa19fce87df04e6"
+        }
+      ]
+    },
+    {
+      "theorem": "census_silver_reconciles",
+      "source_references": [
+        "Exod.38.25",
+        "Exod.38.26"
+      ],
+      "scope": "named source premise, arithmetic, scoped predicate or model counterexample",
+      "witnesses": [
+        {
+          "reference": "38.25",
+          "hebrew_sha256": "40afef266d4ad961a000735215b1964742fe09be490ff0500a60c9a4f90f8433",
+          "swete_native_reference": "38.25",
+          "swete_sha256": "09cc5d81dd63e02cf027614f24eccc493d4636fdc268e8d90b1723eb81c496f6"
+        },
+        {
+          "reference": "38.26",
+          "hebrew_sha256": "3ef2ebf51bbb24613dfd69ee83074777774936d64155fbb7e71ed9ea01d7e038",
+          "swete_native_reference": "38.26",
+          "swete_sha256": "3d10677b8c64944cf703f2c205790586599ee0d02bc3520c8fa19fce87df04e6"
+        }
+      ]
+    },
+    {
+      "theorem": "one_talent_each_socket",
+      "source_references": [
+        "Exod.38.27"
+      ],
+      "scope": "named source premise, arithmetic, scoped predicate or model counterexample",
+      "witnesses": [
+        {
+          "reference": "38.27",
+          "hebrew_sha256": "721b23ac033e3cc9619f361717bd3114b56bf23025d9e2bdcf3a1af3f5df8177",
+          "swete_native_reference": "38.27",
+          "swete_sha256": "c398e5ae99ff8ac3a6ec2a353d7962b5e1eac01094e0a66e01f42f481542449c"
+        }
+      ]
+    },
+    {
+      "theorem": "residual_silver",
+      "source_references": [
+        "Exod.38.25",
+        "Exod.38.27",
+        "Exod.38.28"
+      ],
+      "scope": "named source premise, arithmetic, scoped predicate or model counterexample",
+      "witnesses": [
+        {
+          "reference": "38.25",
+          "hebrew_sha256": "40afef266d4ad961a000735215b1964742fe09be490ff0500a60c9a4f90f8433",
+          "swete_native_reference": "38.25",
+          "swete_sha256": "09cc5d81dd63e02cf027614f24eccc493d4636fdc268e8d90b1723eb81c496f6"
+        },
+        {
+          "reference": "38.27",
+          "hebrew_sha256": "721b23ac033e3cc9619f361717bd3114b56bf23025d9e2bdcf3a1af3f5df8177",
+          "swete_native_reference": "38.27",
+          "swete_sha256": "c398e5ae99ff8ac3a6ec2a353d7962b5e1eac01094e0a66e01f42f481542449c"
+        },
+        {
+          "reference": "38.28",
+          "hebrew_sha256": "fbb87060550fb831b8a0885f7d2798653420fd5d8b0873edd03845c1bd43b30c",
+          "swete_native_reference": "38.28",
+          "swete_sha256": "565b7fdc1a1cdc1323c0a078da2c5927d114dbc1d483ca3090cb80cbe28e5bdf"
+        }
+      ]
+    },
+    {
+      "theorem": "socket_count_consistent_with_frame",
+      "source_references": [
+        "Exod.36.24",
+        "Exod.36.26",
+        "Exod.36.30",
+        "Exod.36.36",
+        "Exod.38.27"
+      ],
+      "scope": "named source premise, arithmetic, scoped predicate or model counterexample",
+      "witnesses": [
+        {
+          "reference": "36.24",
+          "hebrew_sha256": "1c70800cbc741a0de922123da1554ab14e27b2e9332b5bffbad173e8e532d2a2",
+          "swete_native_reference": null,
+          "swete_sha256": null
+        },
+        {
+          "reference": "36.26",
+          "hebrew_sha256": "21ba7a742e3c78f3b1ae1075ad14d4b3b9ff54a1d4180dd281eb183e13ebb23b",
+          "swete_native_reference": null,
+          "swete_sha256": null
+        },
+        {
+          "reference": "36.30",
+          "hebrew_sha256": "3cc0eb83bf0067a2281cba3c03303ea603b05d812df6599917cf0dda4ed9ce2b",
+          "swete_native_reference": null,
+          "swete_sha256": null
+        },
+        {
+          "reference": "36.36",
+          "hebrew_sha256": "53151f05e249085fdf36be28f46ad5a0c585d700398598f2dc619a788684dbb5",
+          "swete_native_reference": null,
+          "swete_sha256": null
+        },
+        {
+          "reference": "38.27",
+          "hebrew_sha256": "721b23ac033e3cc9619f361717bd3114b56bf23025d9e2bdcf3a1af3f5df8177",
+          "swete_native_reference": "38.27",
+          "swete_sha256": "c398e5ae99ff8ac3a6ec2a353d7962b5e1eac01094e0a66e01f42f481542449c"
+        }
+      ]
+    },
+    {
+      "theorem": "gold_remainder_difference",
+      "source_references": [
+        "Exod.38.24"
+      ],
+      "scope": "named source premise, arithmetic, scoped predicate or model counterexample",
+      "witnesses": [
+        {
+          "reference": "38.24",
+          "hebrew_sha256": "ec15aff8afe9d6714255865b68aa6f273f57f1366a966a4c76c4651bd4962af1",
+          "swete_native_reference": "38.24",
+          "swete_sha256": "57b95922bdf6a3b58ef7570fc0edcd6fc9f269aca1b8802fc0557a2bb5c3441b"
+        }
+      ]
+    },
+    {
+      "theorem": "bronze_remainder_difference",
+      "source_references": [
+        "Exod.38.29"
+      ],
+      "scope": "named source premise, arithmetic, scoped predicate or model counterexample",
+      "witnesses": [
+        {
+          "reference": "38.29",
+          "hebrew_sha256": "83e08654795e574c709bd6a5c600265306e20757d5fabe0d61e85f809ec6e863",
+          "swete_native_reference": "38.29",
+          "swete_sha256": "ff06c00fd6e33e21b78c52d0ec466035fe5c7fdc61c299366630ec809d723379"
+        }
+      ]
+    },
+    {
+      "theorem": "gold_witnesses_unequal",
+      "source_references": [
+        "Exod.38.24"
+      ],
+      "scope": "named source premise, arithmetic, scoped predicate or model counterexample",
+      "witnesses": [
+        {
+          "reference": "38.24",
+          "hebrew_sha256": "ec15aff8afe9d6714255865b68aa6f273f57f1366a966a4c76c4651bd4962af1",
+          "swete_native_reference": "38.24",
+          "swete_sha256": "57b95922bdf6a3b58ef7570fc0edcd6fc9f269aca1b8802fc0557a2bb5c3441b"
+        }
+      ]
+    },
+    {
+      "theorem": "bronze_witnesses_unequal",
+      "source_references": [
+        "Exod.38.29"
+      ],
+      "scope": "named source premise, arithmetic, scoped predicate or model counterexample",
+      "witnesses": [
+        {
+          "reference": "38.29",
+          "hebrew_sha256": "83e08654795e574c709bd6a5c600265306e20757d5fabe0d61e85f809ec6e863",
+          "swete_native_reference": "38.29",
+          "swete_sha256": "ff06c00fd6e33e21b78c52d0ec466035fe5c7fdc61c299366630ec809d723379"
+        }
+      ]
+    },
+    {
+      "theorem": "completion_before_delivery",
+      "source_references": [
+        "Exod.39.32",
+        "Exod.39.33"
+      ],
+      "scope": "named source premise, arithmetic, scoped predicate or model counterexample",
+      "witnesses": [
+        {
+          "reference": "39.32",
+          "hebrew_sha256": "365d2e4e70693ed841bf3c49c4e6ebbf8943a7f48e7ace044a08c2ee4526b40c",
+          "swete_native_reference": "39.32",
+          "swete_sha256": "bee1eebaf45bffff8732c540f38a1253556369c71dd3885d6570c04f958d02b3"
+        },
+        {
+          "reference": "39.33",
+          "hebrew_sha256": "eec1018aa392d5a49f44252fe06f7e2be2c5a643dfb817f30b3f10afb82d096e",
+          "swete_native_reference": "39.33",
+          "swete_sha256": "afc87c97efd55416dd56100e8c88957d0757da4be5f6e829ea89405e62753830"
+        }
+      ]
+    },
+    {
+      "theorem": "delivery_before_inspection",
+      "source_references": [
+        "Exod.39.33",
+        "Exod.39.43"
+      ],
+      "scope": "named source premise, arithmetic, scoped predicate or model counterexample",
+      "witnesses": [
+        {
+          "reference": "39.33",
+          "hebrew_sha256": "eec1018aa392d5a49f44252fe06f7e2be2c5a643dfb817f30b3f10afb82d096e",
+          "swete_native_reference": "39.33",
+          "swete_sha256": "afc87c97efd55416dd56100e8c88957d0757da4be5f6e829ea89405e62753830"
+        },
+        {
+          "reference": "39.43",
+          "hebrew_sha256": "21e644018e0a15ffbafedcb0612b1582bd79d359d09a994b7a4d22dd5632b2a7",
+          "swete_native_reference": "39.43",
+          "swete_sha256": "1e0419769ff717f5e493293fa6f6d0420c6602b8fad6b17210d827caf65ddb7f"
+        }
+      ]
+    },
+    {
+      "theorem": "inspection_before_blessing",
+      "source_references": [
+        "Exod.39.43"
+      ],
+      "scope": "named source premise, arithmetic, scoped predicate or model counterexample",
+      "witnesses": [
+        {
+          "reference": "39.43",
+          "hebrew_sha256": "21e644018e0a15ffbafedcb0612b1582bd79d359d09a994b7a4d22dd5632b2a7",
+          "swete_native_reference": "39.43",
+          "swete_sha256": "1e0419769ff717f5e493293fa6f6d0420c6602b8fad6b17210d827caf65ddb7f"
+        }
+      ]
+    },
+    {
+      "theorem": "blessing_before_raising",
+      "source_references": [
+        "Exod.39.43",
+        "Exod.40.17"
+      ],
+      "scope": "named source premise, arithmetic, scoped predicate or model counterexample",
+      "witnesses": [
+        {
+          "reference": "39.43",
+          "hebrew_sha256": "21e644018e0a15ffbafedcb0612b1582bd79d359d09a994b7a4d22dd5632b2a7",
+          "swete_native_reference": "39.43",
+          "swete_sha256": "1e0419769ff717f5e493293fa6f6d0420c6602b8fad6b17210d827caf65ddb7f"
+        },
+        {
+          "reference": "40.17",
+          "hebrew_sha256": "575510ea063c1dc3c0998925c75da3ebde579645349a254666ae12518a681202",
+          "swete_native_reference": "40.17",
+          "swete_sha256": "d1acfda37cbcd6eaaba4422c4b51053363b2e09354927d4ae1d40a9a4d874f0e"
+        }
+      ]
+    },
+    {
+      "theorem": "assembly_before_cloud",
+      "source_references": [
+        "Exod.40.33",
+        "Exod.40.34"
+      ],
+      "scope": "named source premise, arithmetic, scoped predicate or model counterexample",
+      "witnesses": [
+        {
+          "reference": "40.33",
+          "hebrew_sha256": "56a5d4a71283c5291a45d0b7478f5cd28bd128fbf46b1cc423ebfdae1b1bc1e9",
+          "swete_native_reference": "40.33",
+          "swete_sha256": "7b7cf326a353dc84c76a3af8e3eb7cf67c414b59152be6f967db070e43c472f1"
+        },
+        {
+          "reference": "40.34",
+          "hebrew_sha256": "20ab9fff387a3b11345e577af9111587afc42f345e60e5f1e4be61a629cb6568",
+          "swete_native_reference": "40.34",
+          "swete_sha256": "a3892894f398cf980c6b11009a3b3feec6d254b51b7428d694f52375461761d2"
+        }
+      ]
+    },
+    {
+      "theorem": "cloud_before_access_restriction",
+      "source_references": [
+        "Exod.40.34",
+        "Exod.40.35"
+      ],
+      "scope": "named source premise, arithmetic, scoped predicate or model counterexample",
+      "witnesses": [
+        {
+          "reference": "40.34",
+          "hebrew_sha256": "20ab9fff387a3b11345e577af9111587afc42f345e60e5f1e4be61a629cb6568",
+          "swete_native_reference": "40.34",
+          "swete_sha256": "a3892894f398cf980c6b11009a3b3feec6d254b51b7428d694f52375461761d2"
+        },
+        {
+          "reference": "40.35",
+          "hebrew_sha256": "7b7640cbe4da2b12de106eb82c06e64fa88277ed385911c7dea10ea12d007633",
+          "swete_native_reference": "40.35",
+          "swete_sha256": "1cad02188f9284c97473d5b5a8cf3a9b00a8f2b9ecd4327c6b428be292c11c62"
+        }
+      ]
+    },
+    {
+      "theorem": "claimed_completion_not_sufficient",
+      "source_references": [
+        "Exod.39.32",
+        "Exod.39.43"
+      ],
+      "scope": "named source premise, arithmetic, scoped predicate or model counterexample",
+      "witnesses": [
+        {
+          "reference": "39.32",
+          "hebrew_sha256": "365d2e4e70693ed841bf3c49c4e6ebbf8943a7f48e7ace044a08c2ee4526b40c",
+          "swete_native_reference": "39.32",
+          "swete_sha256": "bee1eebaf45bffff8732c540f38a1253556369c71dd3885d6570c04f958d02b3"
+        },
+        {
+          "reference": "39.43",
+          "hebrew_sha256": "21e644018e0a15ffbafedcb0612b1582bd79d359d09a994b7a4d22dd5632b2a7",
+          "swete_native_reference": "39.43",
+          "swete_sha256": "1e0419769ff717f5e493293fa6f6d0420c6602b8fad6b17210d827caf65ddb7f"
+        }
+      ]
+    },
+    {
+      "theorem": "inspection_required",
+      "source_references": [
+        "Exod.39.43"
+      ],
+      "scope": "named source premise, arithmetic, scoped predicate or model counterexample",
+      "witnesses": [
+        {
+          "reference": "39.43",
+          "hebrew_sha256": "21e644018e0a15ffbafedcb0612b1582bd79d359d09a994b7a4d22dd5632b2a7",
+          "swete_native_reference": "39.43",
+          "swete_sha256": "1e0419769ff717f5e493293fa6f6d0420c6602b8fad6b17210d827caf65ddb7f"
+        }
+      ]
+    },
+    {
+      "theorem": "conformity_required",
+      "source_references": [
+        "Exod.39.42",
+        "Exod.39.43"
+      ],
+      "scope": "named source premise, arithmetic, scoped predicate or model counterexample",
+      "witnesses": [
+        {
+          "reference": "39.42",
+          "hebrew_sha256": "e144c53587c3cc048a2f7de947636b3bffcb4d4ce37a5b0d47582b24c780dcda",
+          "swete_native_reference": "39.42",
+          "swete_sha256": "890056dc56c0ed38e1dfbcd2c014ff2c39dba52f0f1a69b7363b92e28f223491"
+        },
+        {
+          "reference": "39.43",
+          "hebrew_sha256": "21e644018e0a15ffbafedcb0612b1582bd79d359d09a994b7a4d22dd5632b2a7",
+          "swete_native_reference": "39.43",
+          "swete_sha256": "1e0419769ff717f5e493293fa6f6d0420c6602b8fad6b17210d827caf65ddb7f"
+        }
+      ]
+    },
+    {
+      "theorem": "reported_review_pass",
+      "source_references": [
+        "Exod.39.43"
+      ],
+      "scope": "named source premise, arithmetic, scoped predicate or model counterexample",
+      "witnesses": [
+        {
+          "reference": "39.43",
+          "hebrew_sha256": "21e644018e0a15ffbafedcb0612b1582bd79d359d09a994b7a4d22dd5632b2a7",
+          "swete_native_reference": "39.43",
+          "swete_sha256": "1e0419769ff717f5e493293fa6f6d0420c6602b8fad6b17210d827caf65ddb7f"
+        }
+      ]
+    },
+    {
+      "theorem": "ark_within_veil",
+      "source_references": [
+        "Exod.40.20",
+        "Exod.40.21"
+      ],
+      "scope": "named source premise, arithmetic, scoped predicate or model counterexample",
+      "witnesses": [
+        {
+          "reference": "40.20",
+          "hebrew_sha256": "424de0e2fae6480a8e50ae8ee20e348e6226561b8c7f046023a9e567cdf17e21",
+          "swete_native_reference": "40.20",
+          "swete_sha256": "2b5b8f6e6cb21e43564c89a48860417791278fd5383ac912593fbb275247bc7a"
+        },
+        {
+          "reference": "40.21",
+          "hebrew_sha256": "4a972bd65a27e86c66ee9ddb4639fb65e5796d95195ff74ee437fac27272b05a",
+          "swete_native_reference": "40.21",
+          "swete_sha256": "2431403bb04e99c60dd2a2c6a1306d466794a1869d56894f5600cdaccbf3c7ce"
+        }
+      ]
+    },
+    {
+      "theorem": "table_north",
+      "source_references": [
+        "Exod.40.22"
+      ],
+      "scope": "named source premise, arithmetic, scoped predicate or model counterexample",
+      "witnesses": [
+        {
+          "reference": "40.22",
+          "hebrew_sha256": "30a4f811430b348c019c0e4b1f38f9a0787bc30fb96fdf6b1e39b4ebf9baf468",
+          "swete_native_reference": "40.22",
+          "swete_sha256": "20a317d3a17c8be587f841437c617084dd0dfa665eb47a69c3215fc5b55d961d"
+        }
+      ]
+    },
+    {
+      "theorem": "lamp_south",
+      "source_references": [
+        "Exod.40.24"
+      ],
+      "scope": "named source premise, arithmetic, scoped predicate or model counterexample",
+      "witnesses": [
+        {
+          "reference": "40.24",
+          "hebrew_sha256": "e03fc1ac617224448c71bd746bb53349ac1c2d166db839dcec4d2549d2febb83",
+          "swete_native_reference": "40.24",
+          "swete_sha256": "13937ed4e19937656680a5a86c37327ad436048f16d7a38912a44b0668b7786b"
+        }
+      ]
+    },
+    {
+      "theorem": "incense_before_veil",
+      "source_references": [
+        "Exod.40.26"
+      ],
+      "scope": "named source premise, arithmetic, scoped predicate or model counterexample",
+      "witnesses": [
+        {
+          "reference": "40.26",
+          "hebrew_sha256": "946e4e43b07fac05ebc35fe29840922d51eb1abd1d3a170d398491aea50079fa",
+          "swete_native_reference": "40.26",
+          "swete_sha256": "90652c2c0d590861a2c75f58e07596f7e494458bfb35e02ff5ad733d1094a834"
+        }
+      ]
+    },
+    {
+      "theorem": "burnt_at_entrance",
+      "source_references": [
+        "Exod.40.29"
+      ],
+      "scope": "named source premise, arithmetic, scoped predicate or model counterexample",
+      "witnesses": [
+        {
+          "reference": "40.29",
+          "hebrew_sha256": "799dae770d0cebdc5fbd1cb4100c344c93ac8ea73782e9c4403989e175e82be3",
+          "swete_native_reference": "40.29",
+          "swete_sha256": "dc12199e5821dbb3529c5ddf75a1f68726e9e5a85210e89b8bde08b8461ea25a"
+        }
+      ]
+    },
+    {
+      "theorem": "basin_between",
+      "source_references": [
+        "Exod.40.30"
+      ],
+      "scope": "named source premise, arithmetic, scoped predicate or model counterexample",
+      "witnesses": [
+        {
+          "reference": "40.30",
+          "hebrew_sha256": "17da5a1e4fd57f475a8ce354b6021a8b32fdd4d41d9a6ff10075c9c8d6d6feb5",
+          "swete_native_reference": "40.30-31",
+          "swete_sha256": "031a1fe9b405fc4e6e25197a064a36ef152a34ea7e96e2181144bc8df0ed96b7"
+        }
+      ]
+    },
+    {
+      "theorem": "lamp_table_opposite",
+      "source_references": [
+        "Exod.40.22",
+        "Exod.40.24"
+      ],
+      "scope": "named source premise, arithmetic, scoped predicate or model counterexample",
+      "witnesses": [
+        {
+          "reference": "40.22",
+          "hebrew_sha256": "30a4f811430b348c019c0e4b1f38f9a0787bc30fb96fdf6b1e39b4ebf9baf468",
+          "swete_native_reference": "40.22",
+          "swete_sha256": "20a317d3a17c8be587f841437c617084dd0dfa665eb47a69c3215fc5b55d961d"
+        },
+        {
+          "reference": "40.24",
+          "hebrew_sha256": "e03fc1ac617224448c71bd746bb53349ac1c2d166db839dcec4d2549d2febb83",
+          "swete_native_reference": "40.24",
+          "swete_sha256": "13937ed4e19937656680a5a86c37327ad436048f16d7a38912a44b0668b7786b"
+        }
+      ]
+    },
+    {
+      "theorem": "entry_hands_feet",
+      "source_references": [
+        "Exod.40.31",
+        "Exod.40.32"
+      ],
+      "scope": "named source premise, arithmetic, scoped predicate or model counterexample",
+      "witnesses": [
+        {
+          "reference": "40.31",
+          "hebrew_sha256": "61e80beb958916c2dd5c1bae9f73012ac646d8a1b3f1dc52c6ebeb3f8e3ff29e",
+          "swete_native_reference": null,
+          "swete_sha256": null
+        },
+        {
+          "reference": "40.32",
+          "hebrew_sha256": "9fcf7262cb31bcdfdb75337ad16951ca5403fe3c830f599d9b65cce4087e34d7",
+          "swete_native_reference": "40.32",
+          "swete_sha256": "681360fc70bc5b534b27c2720c9556858bb74c85d79d9b9250c84ce13286b994"
+        }
+      ]
+    },
+    {
+      "theorem": "altar_hands_feet",
+      "source_references": [
+        "Exod.40.31",
+        "Exod.40.32"
+      ],
+      "scope": "named source premise, arithmetic, scoped predicate or model counterexample",
+      "witnesses": [
+        {
+          "reference": "40.31",
+          "hebrew_sha256": "61e80beb958916c2dd5c1bae9f73012ac646d8a1b3f1dc52c6ebeb3f8e3ff29e",
+          "swete_native_reference": null,
+          "swete_sha256": null
+        },
+        {
+          "reference": "40.32",
+          "hebrew_sha256": "9fcf7262cb31bcdfdb75337ad16951ca5403fe3c830f599d9b65cce4087e34d7",
+          "swete_native_reference": "40.32",
+          "swete_sha256": "681360fc70bc5b534b27c2720c9556858bb74c85d79d9b9250c84ce13286b994"
+        }
+      ]
+    },
+    {
+      "theorem": "lift_permits_departure",
+      "source_references": [
+        "Exod.40.36"
+      ],
+      "scope": "named source premise, arithmetic, scoped predicate or model counterexample",
+      "witnesses": [
+        {
+          "reference": "40.36",
+          "hebrew_sha256": "2812ad97620a435e55fc8a2b8ef5676236d55a1beef20f73327847c65167862a",
+          "swete_native_reference": "40.36",
+          "swete_sha256": "743cf13bbed2e084e004c74e4511a5860e5725108706f7c7dc7a56406c6a2c0c"
+        }
+      ]
+    },
+    {
+      "theorem": "unlifted_wait",
+      "source_references": [
+        "Exod.40.37"
+      ],
+      "scope": "named source premise, arithmetic, scoped predicate or model counterexample",
+      "witnesses": [
+        {
+          "reference": "40.37",
+          "hebrew_sha256": "a759c9403772015ce099992955543ab1242322551b657b05b2777439ed3f9375",
+          "swete_native_reference": "40.37",
+          "swete_sha256": "e2e156d6f14e48a4a06ef8c1add66371d681ce60887a5fe2011808166f51ab41"
+        }
+      ]
+    },
+    {
+      "theorem": "departure_requires_lift",
+      "source_references": [
+        "Exod.40.36",
+        "Exod.40.37"
+      ],
+      "scope": "named source premise, arithmetic, scoped predicate or model counterexample",
+      "witnesses": [
+        {
+          "reference": "40.36",
+          "hebrew_sha256": "2812ad97620a435e55fc8a2b8ef5676236d55a1beef20f73327847c65167862a",
+          "swete_native_reference": "40.36",
+          "swete_sha256": "743cf13bbed2e084e004c74e4511a5860e5725108706f7c7dc7a56406c6a2c0c"
+        },
+        {
+          "reference": "40.37",
+          "hebrew_sha256": "a759c9403772015ce099992955543ab1242322551b657b05b2777439ed3f9375",
+          "swete_native_reference": "40.37",
+          "swete_sha256": "e2e156d6f14e48a4a06ef8c1add66371d681ce60887a5fe2011808166f51ab41"
+        }
+      ]
+    },
+    {
+      "theorem": "cloud_over_tent",
+      "source_references": [
+        "Exod.40.34"
+      ],
+      "scope": "named source premise, arithmetic, scoped predicate or model counterexample",
+      "witnesses": [
+        {
+          "reference": "40.34",
+          "hebrew_sha256": "20ab9fff387a3b11345e577af9111587afc42f345e60e5f1e4be61a629cb6568",
+          "swete_native_reference": "40.34",
+          "swete_sha256": "a3892894f398cf980c6b11009a3b3feec6d254b51b7428d694f52375461761d2"
+        }
+      ]
+    },
+    {
+      "theorem": "glory_fills_tent",
+      "source_references": [
+        "Exod.40.34"
+      ],
+      "scope": "named source premise, arithmetic, scoped predicate or model counterexample",
+      "witnesses": [
+        {
+          "reference": "40.34",
+          "hebrew_sha256": "20ab9fff387a3b11345e577af9111587afc42f345e60e5f1e4be61a629cb6568",
+          "swete_native_reference": "40.34",
+          "swete_sha256": "a3892894f398cf980c6b11009a3b3feec6d254b51b7428d694f52375461761d2"
+        }
+      ]
+    },
+    {
+      "theorem": "moses_entry_blocked",
+      "source_references": [
+        "Exod.40.35"
+      ],
+      "scope": "named source premise, arithmetic, scoped predicate or model counterexample",
+      "witnesses": [
+        {
+          "reference": "40.35",
+          "hebrew_sha256": "7b7640cbe4da2b12de106eb82c06e64fa88277ed385911c7dea10ea12d007633",
+          "swete_native_reference": "40.35",
+          "swete_sha256": "1cad02188f9284c97473d5b5a8cf3a9b00a8f2b9ecd4327c6b428be292c11c62"
+        }
+      ]
+    },
+    {
+      "theorem": "visible_presence_not_entry_permission",
+      "source_references": [
+        "Exod.40.34",
+        "Exod.40.35"
+      ],
+      "scope": "named source premise, arithmetic, scoped predicate or model counterexample",
+      "witnesses": [
+        {
+          "reference": "40.34",
+          "hebrew_sha256": "20ab9fff387a3b11345e577af9111587afc42f345e60e5f1e4be61a629cb6568",
+          "swete_native_reference": "40.34",
+          "swete_sha256": "a3892894f398cf980c6b11009a3b3feec6d254b51b7428d694f52375461761d2"
+        },
+        {
+          "reference": "40.35",
+          "hebrew_sha256": "7b7640cbe4da2b12de106eb82c06e64fa88277ed385911c7dea10ea12d007633",
+          "swete_native_reference": "40.35",
+          "swete_sha256": "1cad02188f9284c97473d5b5a8cf3a9b00a8f2b9ecd4327c6b428be292c11c62"
+        }
+      ]
+    },
+    {
+      "theorem": "day_cloud",
+      "source_references": [
+        "Exod.40.38"
+      ],
+      "scope": "named source premise, arithmetic, scoped predicate or model counterexample",
+      "witnesses": [
+        {
+          "reference": "40.38",
+          "hebrew_sha256": "a00201224d144a073028721c8b3d802db8c2e793f4db27d17850c7d57f44d3d8",
+          "swete_native_reference": "40.38",
+          "swete_sha256": "757b83abfe9c16f9c3130666d92148c3b9dccdbdbdfb9635ec0db1c845a107b6"
+        }
+      ]
+    },
+    {
+      "theorem": "night_fire",
+      "source_references": [
+        "Exod.40.38"
+      ],
+      "scope": "named source premise, arithmetic, scoped predicate or model counterexample",
+      "witnesses": [
+        {
+          "reference": "40.38",
+          "hebrew_sha256": "a00201224d144a073028721c8b3d802db8c2e793f4db27d17850c7d57f44d3d8",
+          "swete_native_reference": "40.38",
+          "swete_sha256": "757b83abfe9c16f9c3130666d92148c3b9dccdbdbdfb9635ec0db1c845a107b6"
+        }
+      ]
+    },
+    {
+      "theorem": "signs_distinguished",
+      "source_references": [
+        "Exod.40.38"
+      ],
+      "scope": "named source premise, arithmetic, scoped predicate or model counterexample",
+      "witnesses": [
+        {
+          "reference": "40.38",
+          "hebrew_sha256": "a00201224d144a073028721c8b3d802db8c2e793f4db27d17850c7d57f44d3d8",
+          "swete_native_reference": "40.38",
+          "swete_sha256": "757b83abfe9c16f9c3130666d92148c3b9dccdbdbdfb9635ec0db1c845a107b6"
+        }
+      ]
+    }
+  ],
+  "module_sha256": "a1435779941e285d2c2e80d2c97e037e00885fc41f4d081f2e13cf62a87c42a0",
+  "build_log_sha256": "57149fa5f832c3b4932e5aa317c2a7276f2309eb17a60af4752beab8644b51a2",
+  "audit_log_sha256": "02b8552db1758e7d9f85983c7d98cdc21ae2a48e47d534b841c265dba5e37b75",
+  "regression_log_sha256": "79238c8d64a5fe88ed7519ff0d1b7667ff9a0b1597315e5d51a455b5588c4ed2",
+  "jcs": {
+    "status": "PASS",
+    "parent_projections": "PASS",
+    "regeneration": "PASS",
+    "tests_passed": 495,
+    "new_tests": 31,
+    "test_log_sha256": "c71874498c3b5aef9a02f1f4152b5431eef9cb3bc1466d116e97e8a114f88cbc",
+    "ledger_sha256": "c24f2fefea3bbf199b10c9a146d415f63a8cf0cdd825c5e9a79768b633f856eb",
+    "translation_sha256": "f7e02af3cead141b43e6f40998244d1298344dfb6ba66b2dc17f2343a2849563",
+    "registry_sha256": "96d9f851a3b5b3a602fab90f8413d60210e06270ed1ea4c2e3c1a45cd37f6910",
+    "metrics": {
+      "draft_verses": 141,
+      "reviewed": 141,
+      "bounded_open": 14,
+      "hebrew_rows": 141,
+      "greek_rows": 125,
+      "paired_rows": 122,
+      "absent_primary": 19,
+      "grouped_continuations": 9,
+      "unmapped_native_labels": 10,
+      "supplemental_rows": 3,
+      "group_alignments": 9,
+      "source_controls": 85,
+      "nt_reception_verses": 18,
+      "plan_execution_pairs": 33,
+      "formal_theorems": 55
+    },
+    "human_approved": 0
+  },
+  "isabelle": "out of scope; separate thread",
+  "model_notes": "Source-bound construction dimensions, silver arithmetic, divergent edition readings, review model, narrative stages, installation and conditional movement. Model claims remain distinct from interpretive premises. Exact Greek label gaps and combined rows preserved; no final translation approval."
+}
