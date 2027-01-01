@@ -1,0 +1,25 @@
+{
+  "checkpoint": "078",
+  "sources": [
+    {
+      "path": "sources/numbers-census-camp-levites/OSHB-Numbers-1-3.xml",
+      "sha256": "4554bc7f04b589275f7c662ba94dcc3777051b2423821ef71b63a0775ad83948",
+      "provenance": "OSHB openscriptures/morphhb commit db6c5c9b46b8f39346f10915ddb1a70dcd429901 wlc/Num.xml Git blob 15339e5a99c7900cf37810f8d6d7f18c59ad0aa0; selected chapter elements; Hebrew public domain; OSHB markup CC BY 4.0; Daniel Owens and David Troidl."
+    },
+    {
+      "path": "sources/numbers-census-camp-levites/Swete-Numbers-1-3.tsv",
+      "sha256": "720e9220f1e0d35fd131fb035c77842280076c24b2f28e26851a34b34e62fafc",
+      "provenance": "Swete 1909 fourth edition via BibleHub/Wong NES-Swete-1930, https://biblehub.com/sepd/numbers/1.htm, 2.htm, 3.htm; displayed labels; stripped headings and HTML; underlying public domain; digital transcription GPL v3.0; Eliran Wong."
+    },
+    {
+      "path": "sources/numbers-census-camp-levites/Nestle1904-census-camp-levites-reception.xml",
+      "sha256": "ed554e4aa3526493cd14f463b3717a240d0e4c0e9f1acd117916c2bdc9f14f18",
+      "provenance": "biblicalhumanities/Nestle1904 commit 713f28a3b7d4d66132f5aa809fa223fe79762e5d; exact ordered word elements; Nestle 1904 public domain.",
+      "parents": {
+        "xml/03-luke.xml": "e3691b4f82e4d64d5e02a8847de119862184010a",
+        "xml/19-hebrews.xml": "d2b8660eddee103fcb5db92f77a188986f8c68e6",
+        "xml/21-1peter.xml": "a57519bf249e9404befb53fe6a45067d5de2dc16"
+      }
+    }
+  ]
+}

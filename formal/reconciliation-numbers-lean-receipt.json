@@ -1,0 +1,46 @@
+{
+  "checkpoint": "078",
+  "base_checkpoint": "077",
+  "version": "0.96.0",
+  "runtime": "L-Tunnell WSL Ubuntu Lean 4.36.0",
+  "modules": {
+    "ScriptureLean/Studies/Leviticus/BookReconciliation.lean": "47a0b0d188cbbcebd6e919dcf70093ac7321dd8ec54c40e7855d32495152d7ca",
+    "ScriptureLean/Studies/Numbers/CensusCampLevites.lean": "3da24c2ceb8b61bfc17a49b9c5816b6adbd8d17eea41098aca8453ad30cadc16"
+  },
+  "focused": "PASS (both modules)",
+  "cumulative_build": "PASS",
+  "build_jobs": 772,
+  "compiled_declarations_audited": 53130,
+  "release_audit": "PASS; no project-declared axioms or sorry found",
+  "regression_files": 110,
+  "regression": "PASS; output byte-identical to checkpoint 077",
+  "jcs_tests": 744,
+  "jcs_tests_status": "PASS",
+  "new_scoped_theorems": 62,
+  "reconciliation_cross_module_theorems": 11,
+  "numbers_theorems": 51,
+  "log_sha256": {
+    "focused078-recon.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "focused078-num.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "build078-recon.log": "4e2f25ea70575e682aac7af6cea30b5a83f3667cc537f50a1cd59976bc2995a8",
+    "build078.log": "412e6d0f8546635d16932945782f3881e8b7c3fbfba80c93aa15efb899de120d",
+    "audit078.log": "449fd3b794fbae506f3368f21cd4b72748300bd5575ee47c8e9bf2ddd0e7af24",
+    "regression078.log": "79238c8d64a5fe88ed7519ff0d1b7667ff9a0b1597315e5d51a455b5588c4ed2"
+  },
+  "jcs_log_sha256": "c75ae78b27adc6120681e02f86a2314814b635b166473aa16ef1f15dc9bffc25",
+  "leviticus_reconciliation": {
+    "ledger_sha256": "cda41f442704b4de7b0e0ebb0c68cfc47e06fa140abbecfb5d5ae6265c2ddc49",
+    "full_parent_xml_elements_replayed": true,
+    "native_verses": 859,
+    "unique_swete_rows": 859,
+    "source_files_rehashed": 44,
+    "bounded_open_carried": 279,
+    "reversible_verse_overlays": 20,
+    "semantic_families": 10,
+    "semantic_anchors": 74,
+    "cross_module_theorems": 11
+  },
+  "numbers_ledger_sha256": "a053cffb81be13822f477d8a265f281aa8247de49d607f898a24bb7165076a39",
+  "isabelle": "separate modular stream; unchanged",
+  "translation_release": "BLOCKED"
+}
