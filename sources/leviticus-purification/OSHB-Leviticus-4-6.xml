@@ -1,0 +1,1305 @@
+<selection xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<chapter osisID="Lev.4">
+        <verse osisID="Lev.4.1">
+          <w lemma="c/1696" morph="HC/Vpw3ms" id="03krV">וַ/יְדַבֵּ֥ר</w>
+          <w lemma="3068" n="0.0" morph="HNp" id="03sQy">יְהוָ֖ה</w>
+          <w lemma="413" morph="HR" id="03asy">אֶל</w><seg type="x-maqqef">־</seg><w lemma="4872" morph="HNp" id="03rxG">מֹשֶׁ֥ה</w>
+          <w lemma="l/559" n="0" morph="HR/Vqc" id="036fj">לֵּ/אמֹֽר</w><seg type="x-sof-pasuq">׃</seg>
+        </verse>
+        <verse osisID="Lev.4.2">
+          <w lemma="1696" n="1.0" morph="HVpv2ms" id="03oGi">דַּבֵּ֞ר</w>
+          <w lemma="413" morph="HR" id="03PrG">אֶל</w><seg type="x-maqqef">־</seg><w lemma="1121 a" morph="HNcmpc" id="03Ao4">בְּנֵ֣י</w>
+          <w lemma="3478" morph="HNp" id="03fjK">יִשְׂרָאֵ֘ל</w>
+          <note n="1">BHS has been faithful to the Leningrad Codex where there might be a question of the validity of the form and we keep the same form as BHS. </note>
+          <w lemma="l/559" n="1.2" morph="HR/Vqc" id="03Dwm">לֵ/אמֹר֒</w>
+          <w lemma="5315" n="1.1.2" morph="HNcbsa" id="0331Z">נֶ֗פֶשׁ</w>
+          <w lemma="3588 a" morph="HC" id="03nRw">כִּֽי</w><seg type="x-maqqef">־</seg><w lemma="2398" morph="HVqi3fs" id="03qjY">תֶחֱטָ֤א</w>
+          <w lemma="b/7684" n="1.1.1" morph="HR/Ncfsa" id="032oH">בִ/שְׁגָגָה֙</w>
+          <w lemma="m/3605" n="1.1.0" morph="HR/Ncmsc" id="03H3W">מִ/כֹּל֙</w>
+          <w lemma="4687" morph="HNcfpc" id="03wQL">מִצְוֺ֣ת</w>
+          <w lemma="3068" n="1.1" morph="HNp" id="034LW">יְהוָ֔ה</w>
+          <w lemma="834 a" n="1.0" morph="HTr" id="03q4j">אֲשֶׁ֖ר</w>
+          <w lemma="3808" morph="HTn" id="03Jdu">לֹ֣א</w>
+          <w lemma="6213 a" n="1" morph="HVNi3fp" id="03cgg">תֵעָשֶׂ֑ינָה</w>
+          <w lemma="c/6213 a" n="0.1" morph="HC/Vqq3ms" id="03x5W">וְ/עָשָׂ֕ה</w>
+          <w lemma="m/259" n="0.0" morph="HR/Acfsa" id="03s3h">מֵ/אַחַ֖ת</w>
+          <w lemma="m/2007" n="0" morph="HR/Pp3fp" id="03ymv">מֵ/הֵֽנָּה</w><seg type="x-sof-pasuq">׃</seg>
+        </verse>
+        <verse osisID="Lev.4.3">
+          <w lemma="518 a" morph="HC" id="0362T">אִ֣ם</w>
+          <w lemma="d/3548" morph="HTd/Ncmsa" id="03NmZ">הַ/כֹּהֵ֧ן</w>
+          <w lemma="d/4899" n="1.0.0" morph="HTd/Ncmsa" id="03RD4">הַ/מָּשִׁ֛יחַ</w>
+          <w lemma="2398" n="1.0" morph="HVqi3ms" id="03Xjv">יֶחֱטָ֖א</w>
+          <w lemma="l/819" morph="HR/Ncfsc" id="03WVH">לְ/אַשְׁמַ֣ת</w>
+          <w lemma="d/5971 a" n="1" morph="HTd/Ncmsa" id="03WMK">הָ/עָ֑ם</w>
+          <w lemma="c/7126" n="0.0.0.1" morph="HC/Vhq3ms" id="03ctU">וְ/הִקְרִ֡יב</w>
+          <w lemma="5921 a" morph="HR" id="03CmP">עַ֣ל</w>
+          <w lemma="2403 b" morph="HNcfsc/Sp3ms" id="03LY2">חַטָּאת/וֹ֩</w>
+          <w lemma="834 a" morph="HTr" id="03k7w">אֲשֶׁ֨ר</w>
+          <w lemma="2398" n="0.0.0.0" morph="HVqp3ms" id="03JFy">חָטָ֜א</w>
+          <w lemma="6499" morph="HNcmsa" id="03Amf">פַּ֣ר</w>
+          <w lemma="1121 a" morph="HNcmsc" id="03i9m">בֶּן</w><seg type="x-maqqef">־</seg><w lemma="1241" morph="HNcbsa" id="03FCo">בָּקָ֥ר</w>
+          <w lemma="8549" n="0.0.0" morph="HAamsa" id="03wNS">תָּמִ֛ים</w>
+          <w lemma="l/3068" n="0.0" morph="HR/Np" id="03XPV">לַ/יהוָ֖ה</w>
+          <w lemma="l/2403 b" n="0" morph="HR/Ncfsa" id="03K9E">לְ/חַטָּֽאת</w><seg type="x-sof-pasuq">׃</seg>
+        </verse>
+        <verse osisID="Lev.4.4">
+          <w lemma="c/935" morph="HC/Vhq3ms" id="03sNR">וְ/הֵבִ֣יא</w>
+          <w lemma="853" morph="HTo" id="03pww">אֶת</w><seg type="x-maqqef">־</seg><w lemma="d/6499" n="1.0.1" morph="HTd/Ncmsa" id="03d1k">הַ/פָּ֗ר</w>
+          <w lemma="413" morph="HR" id="03Gpp">אֶל</w><seg type="x-maqqef">־</seg><w lemma="6607" n="1.0.0" morph="HNcmsc" id="03T85">פֶּ֛תַח</w>
+          <w lemma="168" morph="HNcmsc" id="03E2x">אֹ֥הֶל</w>
+          <w lemma="4150" n="1.0" morph="HNcmsa" id="03vUM">מוֹעֵ֖ד</w>
+          <w lemma="l/6440" morph="HR/Ncbpc" id="03pMW">לִ/פְנֵ֣י</w>
+          <w lemma="3068" n="1" morph="HNp" id="03fiZ">יְהוָ֑ה</w>
+          <w lemma="c/5564" morph="HC/Vqq3ms" id="03FQf">וְ/סָמַ֤ךְ</w>
+          <w lemma="853" morph="HTo" id="03Gbx">אֶת</w><seg type="x-maqqef">־</seg><w lemma="3027" n="0.1.0" morph="HNcbsc/Sp3ms" id="03H82">יָד/וֹ֙</w>
+          <w lemma="5921 a" morph="HR" id="03XaZ">עַל</w><seg type="x-maqqef">־</seg><w lemma="7218 a" morph="HNcmsc" id="03RGz">רֹ֣אשׁ</w>
+          <w lemma="d/6499" n="0.1" morph="HTd/Ncmsa" id="03tQ1">הַ/פָּ֔ר</w>
+          <w lemma="c/7819 a" morph="HC/Vqq3ms" id="03oSR">וְ/שָׁחַ֥ט</w>
+          <w lemma="853" morph="HTo" id="03rUR">אֶת</w><seg type="x-maqqef">־</seg><w lemma="d/6499" n="0.0" morph="HTd/Ncmsa" id="03NME">הַ/פָּ֖ר</w>
+          <w lemma="l/6440" morph="HR/Ncbpc" id="03eQs">לִ/פְנֵ֥י</w>
+          <w lemma="3068" n="0" morph="HNp" id="03fE2">יְהוָֽה</w><seg type="x-sof-pasuq">׃</seg>
+        </verse>
+        <verse osisID="Lev.4.5">
+          <w lemma="c/3947" n="1.0.0" morph="HC/Vqq3ms" id="03rio">וְ/לָקַ֛ח</w>
+          <w lemma="d/3548" morph="HTd/Ncmsa" id="03hum">הַ/כֹּהֵ֥ן</w>
+          <w lemma="d/4899" n="1.0" morph="HTd/Ncmsa" id="03UG5">הַ/מָּשִׁ֖יחַ</w>
+          <w lemma="m/1818" morph="HR/Ncmsc" id="03tZb">מִ/דַּ֣ם</w>
+          <w lemma="d/6499" n="1" morph="HTd/Ncmsa" id="03UEd">הַ/פָּ֑ר</w>
+          <w lemma="c/935" morph="HC/Vhq3ms" id="03zit">וְ/הֵבִ֥יא</w>
+          <w lemma="853" n="0.0" morph="HTo/Sp3ms" id="03pcg">אֹת֖/וֹ</w>
+          <w lemma="413" morph="HR" id="031pD">אֶל</w><seg type="x-maqqef">־</seg><w lemma="168" morph="HNcmsc" id="03UCh">אֹ֥הֶל</w>
+          <w lemma="4150" n="0" morph="HNcmsa" id="03jZZ">מוֹעֵֽד</w><seg type="x-sof-pasuq">׃</seg>
+        </verse>
+        <verse osisID="Lev.4.6">
+          <w lemma="c/2881" morph="HC/Vqq3ms" id="037a3">וְ/טָבַ֧ל</w>
+          <w lemma="d/3548" n="1.0.0" morph="HTd/Ncmsa" id="03k23">הַ/כֹּהֵ֛ן</w>
+          <w lemma="853" morph="HTo" id="03nxs">אֶת</w><seg type="x-maqqef">־</seg><w lemma="676" n="1.0" morph="HNcfsc/Sp3ms" id="03Rs7">אֶצְבָּע֖/וֹ</w>
+          <w lemma="b/1818" n="1" morph="HRd/Ncmsa" id="03x1q">בַּ/דָּ֑ם</w>
+          <w lemma="c/5137 a" morph="HC/Vhq3ms" id="03ozK">וְ/הִזָּ֨ה</w>
+          <w lemma="4480 a" morph="HR" id="036Tj">מִן</w><seg type="x-maqqef">־</seg><w lemma="d/1818" n="0.1.0.0" morph="HTd/Ncmsa" id="03Wp4">הַ/דָּ֜ם</w>
+          <w lemma="7651" morph="HAcfsa" id="03ayu">שֶׁ֤בַע</w>
+          <w lemma="6471" n="0.1.0" morph="HNcfpa" id="03izi">פְּעָמִים֙</w>
+          <w lemma="l/6440" morph="HR/Ncbpc" id="03cNi">לִ/פְנֵ֣י</w>
+          <w lemma="3068" n="0.1" morph="HNp" id="032Z3">יְהוָ֔ה</w>
+          <w lemma="854" morph="HR" id="03bTo">אֶת</w><seg type="x-maqqef">־</seg><w lemma="6440" n="0.0" morph="HNcbpc" id="03hvK">פְּנֵ֖י</w>
+          <w lemma="6532" morph="HNcfsc" id="03XQw">פָּרֹ֥כֶת</w>
+          <w lemma="d/6944" n="0" morph="HTd/Ncmsa" id="03Ssi">הַ/קֹּֽדֶשׁ</w><seg type="x-sof-pasuq">׃</seg>
+        </verse>
+        <verse osisID="Lev.4.7">
+          <w lemma="c/5414" morph="HC/Vqq3ms" id="03UtQ">וְ/נָתַן֩</w>
+          <w lemma="d/3548" morph="HTd/Ncmsa" id="03MVx">הַ/כֹּהֵ֨ן</w>
+          <w lemma="4480 a" morph="HR" id="034dp">מִן</w><seg type="x-maqqef">־</seg><w lemma="d/1818" n="1.1.0.1" morph="HTd/Ncmsa" id="03nsw">הַ/דָּ֜ם</w>
+          <w lemma="5921 a" morph="HR" id="03KGj">עַל</w><seg type="x-maqqef">־</seg><w lemma="7161 a" n="1.1.0.0" morph="HNcbpc" id="038xz">קַ֠רְנוֹת</w>
+          <w lemma="4196" morph="HNcmsc" id="03y1Z">מִזְבַּ֨ח</w>
+          <w lemma="7004" morph="HNcfsc" id="03Uq9">קְטֹ֤רֶת</w>
+          <w lemma="d/5561" n="1.1.0" morph="HTd/Ncmpa" id="03TiM">הַ/סַּמִּים֙</w>
+          <w lemma="l/6440" morph="HR/Ncbpc" id="03NqW">לִ/פְנֵ֣י</w>
+          <w lemma="3068" n="1.1" morph="HNp" id="03emv">יְהוָ֔ה</w>
+          <w lemma="834 a" n="1.0" morph="HTr" id="033r3">אֲשֶׁ֖ר</w>
+          <w lemma="b/168" morph="HR/Ncmsc" id="03sEP">בְּ/אֹ֣הֶל</w>
+          <w lemma="4150" n="1" morph="HNcmsa" id="03BYi">מוֹעֵ֑ד</w>
+          <w lemma="c/853" n="0.1.2.0" morph="HC/To" id="03K78">וְ/אֵ֣ת</w>
+          <seg type="x-paseq">׀</seg>
+          <w lemma="3605" morph="HNcmsc" id="03LG5">כָּל</w><seg type="x-maqqef">־</seg><w lemma="1818" morph="HNcmsc" id="03pvY">דַּ֣ם</w>
+          <w lemma="d/6499" n="0.1.2" morph="HTd/Ncmsa" id="03B6g">הַ/פָּ֗ר</w>
+          <w lemma="8210" n="0.1.1" morph="HVqi3ms" id="03UDg">יִשְׁפֹּךְ֙</w>
+          <w lemma="413" morph="HR" id="03Baw">אֶל</w><seg type="x-maqqef">־</seg><w lemma="3247" n="0.1.0" morph="HNcmsc" id="03MZ9">יְסוֹד֙</w>
+          <w lemma="4196" morph="HNcmsc" id="03Svn">מִזְבַּ֣ח</w>
+          <w lemma="d/5930 a" n="0.1" morph="HTd/Ncfsa" id="03x62">הָ/עֹלָ֔ה</w>
+          <w lemma="834 a" morph="HTr" id="03dQK">אֲשֶׁר</w><seg type="x-maqqef">־</seg><w lemma="6607" n="0.0" morph="HNcmsc" id="03dDm">פֶּ֖תַח</w>
+          <w lemma="168" morph="HNcmsc" id="03XwG">אֹ֥הֶל</w>
+          <w lemma="4150" n="0" morph="HNcmsa" id="03iPC">מוֹעֵֽד</w><seg type="x-sof-pasuq">׃</seg>
+        </verse>
+        <verse osisID="Lev.4.8">
+          <w lemma="c/853" morph="HC/To" id="038E1">וְ/אֶת</w><seg type="x-maqqef">־</seg><w lemma="3605" morph="HNcmsc" id="034vF">כָּל</w><seg type="x-maqqef">־</seg><w lemma="2459" n="1.0.0" morph="HNcmsc" id="03y7z">חֵ֛לֶב</w>
+          <w lemma="6499" morph="HNcmsc" id="03bvs">פַּ֥ר</w>
+          <w lemma="d/2403 b" n="1.0" morph="HTd/Ncfsa" id="03Gxe">הַֽ/חַטָּ֖את</w>
+          <w lemma="7311 a" morph="HVhi3ms" id="03Qjd">יָרִ֣ים</w>
+          <w lemma="4480 a" n="1" morph="HR/Sp1cp" id="03t98">מִמֶּ֑/נּוּ</w>
+          <w lemma="853" morph="HTo" id="03YfW">אֶת</w><seg type="x-maqqef">־</seg><w lemma="d/2459" n="0.2.0" morph="HTd/Ncmsa" id="03P1s">הַ/חֵ֨לֶב֙</w>
+          <w lemma="d/3680" morph="HTd/Vprmsa" id="03a9X">הַֽ/מְכַסֶּ֣ה</w>
+          <w lemma="5921 a" morph="HR" id="03RUp">עַל</w><seg type="x-maqqef">־</seg><w lemma="d/7130" n="0.2" morph="HTd/Ncmsa" id="037Kw">הַ/קֶּ֔רֶב</w>
+          <w lemma="c/853" n="0.1.0" morph="HC/To" id="03E6n">וְ/אֵת֙</w>
+          <w lemma="3605" morph="HNcmsc" id="034YU">כָּל</w><seg type="x-maqqef">־</seg><w lemma="d/2459" n="0.1" morph="HTd/Ncmsa" id="03yMS">הַ/חֵ֔לֶב</w>
+          <w lemma="834 a" n="0.0" morph="HTr" id="03RZD">אֲשֶׁ֖ר</w>
+          <w lemma="5921 a" morph="HR" id="03T97">עַל</w><seg type="x-maqqef">־</seg><w lemma="d/7130" n="0" morph="HTd/Ncmsa" id="035L1">הַ/קֶּֽרֶב</w><seg type="x-sof-pasuq">׃</seg>
+        </verse>
+        <verse osisID="Lev.4.9">
+          <w lemma="c/853" n="1.2.0" morph="HC/To" id="03nY7">וְ/אֵת֙</w>
+          <w lemma="8147" morph="HAcfdc" id="03S83">שְׁתֵּ֣י</w>
+          <w lemma="d/3629" n="1.2" morph="HTd/Ncfpa" id="03SDb">הַ/כְּלָיֹ֔ת</w>
+          <w lemma="c/853" morph="HC/To" id="03DKS">וְ/אֶת</w><seg type="x-maqqef">־</seg><w lemma="d/2459" n="1.1.0" morph="HTd/Ncmsa" id="03YKr">הַ/חֵ֨לֶב֙</w>
+          <w lemma="834 a" morph="HTr" id="03r66">אֲשֶׁ֣ר</w>
+          <w lemma="5921 a" n="1.1" morph="HR/Sp3fp" id="03TW5">עֲלֵי/הֶ֔ן</w>
+          <w lemma="834 a" n="1.0" morph="HTr" id="03KaN">אֲשֶׁ֖ר</w>
+          <w lemma="5921 a" morph="HR" id="03FsE">עַל</w><seg type="x-maqqef">־</seg><w lemma="d/3689" n="1" morph="HTd/Ncmpa" id="037Np">הַ/כְּסָלִ֑ים</w>
+          <w lemma="c/853" morph="HC/To" id="03965">וְ/אֶת</w><seg type="x-maqqef">־</seg><w lemma="d/3508" n="0.1.0" morph="HTd/Ncfsa" id="03MeK">הַ/יֹּתֶ֨רֶת֙</w>
+          <w lemma="5921 a" morph="HR" id="03Pw8">עַל</w><seg type="x-maqqef">־</seg><w lemma="d/3516" n="0.1" morph="HTd/Ncfsa" id="03Bxn">הַ/כָּבֵ֔ד</w>
+          <w lemma="5921 a" morph="HR" id="03Gne">עַל</w><seg type="x-maqqef">־</seg><w lemma="d/3629" n="0.0" morph="HTd/Ncfpa" id="03uXm">הַ/כְּלָי֖וֹת</w>
+          <w lemma="5493" n="0" morph="HVhi3ms/Sp3fs" id="03Cmf">יְסִירֶֽ/נָּה</w><seg type="x-sof-pasuq">׃</seg>
+        </verse>
+        <verse osisID="Lev.4.10">
+          <w lemma="k/834 d" morph="HR/Tr" id="03K6T">כַּ/אֲשֶׁ֣ר</w>
+          <w lemma="7311 a" n="1.1" morph="HVHi3ms" id="03XFF">יוּרַ֔ם</w>
+          <w lemma="m/7794" n="1.0" morph="HR/Ncmsc" id="03gKP">מִ/שּׁ֖וֹר</w>
+          <w lemma="2077" morph="HNcmsc" id="03YUv">זֶ֣בַח</w>
+          <w lemma="d/8002" n="1" morph="HTd/Ncmpa" id="03HQ9">הַ/שְּׁלָמִ֑ים</w>
+          <w lemma="c/6999 a" n="0.1.0" morph="HC/Vhq3ms/Sp3mp" id="03D5P">וְ/הִקְטִירָ/ם֙</w>
+          <w lemma="d/3548" n="0.1" morph="HTd/Ncmsa" id="03pVx">הַ/כֹּהֵ֔ן</w>
+          <w lemma="5921 a" n="0.0" morph="HR" id="03WAq">עַ֖ל</w>
+          <w lemma="4196" morph="HNcmsc" id="03PxM">מִזְבַּ֥ח</w>
+          <w lemma="d/5930 a" n="0" morph="HTd/Ncfsa" id="03oCH">הָ/עֹלָֽה</w><seg type="x-sof-pasuq">׃</seg>
+        </verse>
+        <verse osisID="Lev.4.11">
+          <w lemma="c/853" morph="HC/To" id="03tQE">וְ/אֶת</w><seg type="x-maqqef">־</seg><w lemma="5785" morph="HNcmsc" id="03wtX">ע֤וֹר</w>
+          <w lemma="d/6499" n="1.1.0" morph="HTd/Ncmsa" id="03Hso">הַ/פָּר֙</w>
+          <w lemma="c/853" morph="HC/To" id="03yS3">וְ/אֶת</w><seg type="x-maqqef">־</seg><w lemma="3605" morph="HNcmsc" id="03PHG">כָּל</w><seg type="x-maqqef">־</seg><w lemma="1320" n="1.1" morph="HNcmsc/Sp3ms" id="031go">בְּשָׂר֔/וֹ</w>
+          <w lemma="5921 a" morph="HR" id="03XLB">עַל</w><seg type="x-maqqef">־</seg><w lemma="7218 a" n="1.0" morph="HNcmsc/Sp3ms" id="03KTJ">רֹאשׁ֖/וֹ</w>
+          <w lemma="c/5921 a" morph="HC/R" id="03twL">וְ/עַל</w><seg type="x-maqqef">־</seg><w lemma="3767" n="1" morph="HNcbdc/Sp3ms" id="033MS">כְּרָעָ֑י/ו</w>
+          <w lemma="c/7130" n="0.0" morph="HC/Ncmsc/Sp3ms" id="03GnD">וְ/קִרְבּ֖/וֹ</w>
+          <w lemma="c/6569" n="0" morph="HC/Ncmsc/Sp3ms" id="03rVJ">וּ/פִרְשֽׁ/וֹ</w><seg type="x-sof-pasuq">׃</seg>
+        </verse>
+        <verse osisID="Lev.4.12">
+          <w lemma="c/3318" morph="HC/Vhp3ms" id="03w2R">וְ/הוֹצִ֣יא</w>
+          <w lemma="853" morph="HTo" id="03JsR">אֶת</w><seg type="x-maqqef">־</seg><w lemma="3605" morph="HNcmsc" id="03Sv8">כָּל</w><seg type="x-maqqef">־</seg><w lemma="d/6499" n="1.1.0.1" morph="HTd/Ncmsa" id="03adR">הַ֠/פָּר</w>
+          <w lemma="413" morph="HR" id="03xek">אֶל</w><seg type="x-maqqef">־</seg><w lemma="m/2351" morph="HR/Ncmsa" id="03UEH">מִ/ח֨וּץ</w>
+          <w lemma="l/4264" n="1.1.0.0" morph="HRd/Ncbsa" id="03L2G">לַֽ/מַּחֲנֶ֜ה</w>
+          <w lemma="413" morph="HR" id="03oPm">אֶל</w><seg type="x-maqqef">־</seg><w lemma="4725" morph="HNcmsa" id="03azH">מָק֤וֹם</w>
+          <w lemma="2889" n="1.1.0" morph="HAamsa" id="03fZA">טָהוֹר֙</w>
+          <w lemma="413" morph="HR" id="036Hj">אֶל</w><seg type="x-maqqef">־</seg><w lemma="8211" morph="HNcmsc" id="03UCE">שֶׁ֣פֶךְ</w>
+          <w lemma="d/1880" n="1.1" morph="HTd/Ncmsa" id="03dvY">הַ/דֶּ֔שֶׁן</w>
+          <w lemma="c/8313" morph="HC/Vqp3ms" id="03YkN">וְ/שָׂרַ֥ף</w>
+          <w lemma="853" n="1.0.0" morph="HTo/Sp3ms" id="03k6s">אֹת֛/וֹ</w>
+          <w lemma="5921 a" morph="HR" id="03awY">עַל</w><seg type="x-maqqef">־</seg><w lemma="6086" n="1.0" morph="HNcmpa" id="03Wb1">עֵצִ֖ים</w>
+          <w lemma="b/784" n="1" morph="HRd/Ncbsa" id="03EAT">בָּ/אֵ֑שׁ</w>
+          <w lemma="5921 a" morph="HR" id="03MzG">עַל</w><seg type="x-maqqef">־</seg><w lemma="8211" morph="HNcmsc" id="03RBM">שֶׁ֥פֶךְ</w>
+          <w lemma="d/1880" n="0.0" morph="HTd/Ncmsa" id="03wzx">הַ/דֶּ֖שֶׁן</w>
+          <w lemma="8313" n="0" morph="HVNi3ms" id="037Vm">יִשָּׂרֵֽף</w><seg type="x-sof-pasuq">׃</seg>
+          <seg type="x-pe">פ</seg>
+        </verse>
+        <verse osisID="Lev.4.13">
+          <w lemma="c/518 a" morph="HC/C" id="03vSy">וְ/אִ֨ם</w>
+          <w lemma="3605" morph="HNcmsc" id="03qgp">כָּל</w><seg type="x-maqqef">־</seg><w lemma="5712" morph="HNcfsc" id="03bcQ">עֲדַ֤ת</w>
+          <w lemma="3478" n="1.2.0" morph="HNp" id="03GFP">יִשְׂרָאֵל֙</w>
+          <w lemma="7686" n="1.2" morph="HVqi3mp" id="03QZx">יִשְׁגּ֔וּ</w>
+          <w lemma="c/5956" morph="HC/VNq3ms" id="03JH9">וְ/נֶעְלַ֣ם</w>
+          <w lemma="1697" n="1.1" morph="HNcmsa" id="03Cdg">דָּבָ֔ר</w>
+          <w lemma="m/5869 a" n="1.0" morph="HR/Ncbdc" id="03Uv6">מֵ/עֵינֵ֖י</w>
+          <w lemma="d/6951" n="1" morph="HTd/Ncmsa" id="03eec">הַ/קָּהָ֑ל</w>
+          <w lemma="c/6213 a" n="0.0.0.0" morph="HC/Vqq3cp" id="03bea">וְ֠/עָשׂוּ</w>
+          <w lemma="259" morph="HAcfsa" id="03zx5">אַחַ֨ת</w>
+          <w lemma="m/3605" morph="HR/Ncmsc" id="03SMW">מִ/כָּל</w><seg type="x-maqqef">־</seg><w lemma="4687" morph="HNcfpc" id="03GYp">מִצְוֺ֧ת</w>
+          <w lemma="3068" n="0.0.0" morph="HNp" id="031GH">יְהוָ֛ה</w>
+          <w lemma="834 a" morph="HTr" id="033QW">אֲשֶׁ֥ר</w>
+          <w lemma="3808" morph="HTn" id="03tAW">לֹא</w><seg type="x-maqqef">־</seg><w lemma="6213 a" n="0.0" morph="HVNi3fp" id="03DCB">תֵעָשֶׂ֖ינָה</w>
+          <w lemma="c/816" n="0" morph="HC/Vqq3cp" id="03r2Z">וְ/אָשֵֽׁמוּ</w><seg type="x-sof-pasuq">׃</seg>
+        </verse>
+        <verse osisID="Lev.4.14">
+          <w lemma="c/3045" n="1.1.0" morph="HC/VNq3fs" id="03don">וְ/נֽוֹדְעָה֙</w>
+          <w lemma="d/2403 b" n="1.1" morph="HTd/Ncfsa" id="03cdc">הַֽ/חַטָּ֔את</w>
+          <w lemma="834 a" morph="HTr" id="03Ybs">אֲשֶׁ֥ר</w>
+          <w lemma="2398" n="1.0" morph="HVqp3cp" id="03iFe">חָטְא֖וּ</w>
+          <w lemma="5921 a" n="1" morph="HR/Sp3fs" id="039w8">עָלֶ֑י/הָ</w>
+          <w lemma="c/7126" morph="HC/Vhq3cp" id="039fJ">וְ/הִקְרִ֨יבוּ</w>
+          <w lemma="d/6951" n="0.2.0.0" morph="HTd/Ncmsa" id="03rMg">הַ/קָּהָ֜ל</w>
+          <w lemma="6499" morph="HNcmsa" id="03T3v">פַּ֤ר</w>
+          <w lemma="1121 a" morph="HNcmsc" id="03e37">בֶּן</w><seg type="x-maqqef">־</seg><w lemma="1241" n="0.2.0" morph="HNcbsa" id="03F5j">בָּקָר֙</w>
+          <w lemma="l/2403 b" n="0.2" morph="HR/Ncfsa" id="03drK">לְ/חַטָּ֔את</w>
+          <w lemma="c/935" morph="HC/Vhq3cp" id="031TS">וְ/הֵבִ֣יאוּ</w>
+          <w lemma="853" n="0.1" morph="HTo/Sp3ms" id="03e65">אֹת֔/וֹ</w>
+          <w lemma="l/6440" n="0.0" morph="HR/Ncbpc" id="03Fkx">לִ/פְנֵ֖י</w>
+          <w lemma="168" morph="HNcmsc" id="03ZVs">אֹ֥הֶל</w>
+          <w lemma="4150" n="0" morph="HNcmsa" id="03bmu">מוֹעֵֽד</w><seg type="x-sof-pasuq">׃</seg>
+        </verse>
+        <verse osisID="Lev.4.15">
+          <w lemma="c/5564" n="1.0.0.0" morph="HC/Vqq3cp" id="03eis">וְ֠/סָמְכוּ</w>
+          <w lemma="2205" morph="HAampc" id="03B8V">זִקְנֵ֨י</w>
+          <w lemma="d/5712" morph="HTd/Ncfsa" id="03gjk">הָ/עֵדָ֧ה</w>
+          <w lemma="853" morph="HTo" id="03tiD">אֶת</w><seg type="x-maqqef">־</seg><w lemma="3027" n="1.0.0" morph="HNcbdc/Sp3mp" id="03kXw">יְדֵי/הֶ֛ם</w>
+          <w lemma="5921 a" morph="HR" id="03cHm">עַל</w><seg type="x-maqqef">־</seg><w lemma="7218 a" morph="HNcmsc" id="03Loa">רֹ֥אשׁ</w>
+          <w lemma="d/6499" n="1.0" morph="HTd/Ncmsa" id="03NW8">הַ/פָּ֖ר</w>
+          <w lemma="l/6440" morph="HR/Ncbpc" id="03Ufy">לִ/פְנֵ֣י</w>
+          <w lemma="3068" n="1" morph="HNp" id="03FCe">יְהוָ֑ה</w>
+          <w lemma="c/7819 a" morph="HC/Vqq3ms" id="03CBn">וְ/שָׁחַ֥ט</w>
+          <w lemma="853" morph="HTo" id="03QFm">אֶת</w><seg type="x-maqqef">־</seg><w lemma="d/6499" n="0.0" morph="HTd/Ncmsa" id="032st">הַ/פָּ֖ר</w>
+          <w lemma="l/6440" morph="HR/Ncbpc" id="03rCW">לִ/פְנֵ֥י</w>
+          <w lemma="3068" n="0" morph="HNp" id="037gm">יְהוָֽה</w><seg type="x-sof-pasuq">׃</seg>
+        </verse>
+        <verse osisID="Lev.4.16">
+          <w lemma="c/935" n="1.0.0" morph="HC/Vhq3ms" id="03zkf">וְ/הֵבִ֛יא</w>
+          <w lemma="d/3548" morph="HTd/Ncmsa" id="03941">הַ/כֹּהֵ֥ן</w>
+          <w lemma="d/4899" n="1.0" morph="HTd/Ncmsa" id="036C3">הַ/מָּשִׁ֖יחַ</w>
+          <w lemma="m/1818" morph="HR/Ncmsc" id="03WMb">מִ/דַּ֣ם</w>
+          <w lemma="d/6499" n="1" morph="HTd/Ncmsa" id="03ZgJ">הַ/פָּ֑ר</w>
+          <w lemma="413" morph="HR" id="03Ft4">אֶל</w><seg type="x-maqqef">־</seg><w lemma="168" n="0.0" morph="HNcmsc" id="03iMP">אֹ֖הֶל</w>
+          <w lemma="4150" n="0" morph="HNcmsa" id="03aom">מוֹעֵֽד</w><seg type="x-sof-pasuq">׃</seg>
+        </verse>
+        <verse osisID="Lev.4.17">
+          <w lemma="c/2881" morph="HC/Vqq3ms" id="03xKf">וְ/טָבַ֧ל</w>
+          <w lemma="d/3548" n="1.0.0" morph="HTd/Ncmsa" id="03EnU">הַ/כֹּהֵ֛ן</w>
+          <w lemma="676" n="1.0" morph="HNcfsc/Sp3ms" id="03Zax">אֶצְבָּע֖/וֹ</w>
+          <w lemma="4480 a" morph="HR" id="03Q2e">מִן</w><seg type="x-maqqef">־</seg><w lemma="d/1818" n="1" morph="HTd/Ncmsa" id="03ZRJ">הַ/דָּ֑ם</w>
+          <w lemma="c/5137 a" n="0.1.0.0" morph="HC/Vhq3ms" id="03YEi">וְ/הִזָּ֞ה</w>
+          <w lemma="7651" morph="HAcfsa" id="03gvb">שֶׁ֤בַע</w>
+          <w lemma="6471" n="0.1.0" morph="HNcfpa" id="03bJa">פְּעָמִים֙</w>
+          <w lemma="l/6440" morph="HR/Ncbpc" id="0389f">לִ/פְנֵ֣י</w>
+          <w lemma="3068" n="0.1" morph="HNp" id="03re5">יְהוָ֔ה</w>
+          <w lemma="854" n="0.0" morph="HR" id="03Xh3">אֵ֖ת</w>
+          <w lemma="6440" morph="HNcbpc" id="03EyU">פְּנֵ֥י</w>
+          <w lemma="d/6532" n="0" morph="HTd/Ncfsa" id="03aci">הַ/פָּרֹֽכֶת</w><seg type="x-sof-pasuq">׃</seg>
+        </verse>
+        <verse osisID="Lev.4.18">
+          <w lemma="c/4480 a" morph="HC/R" id="03kbc">וּ/מִן</w><seg type="x-maqqef">־</seg><w lemma="d/1818" n="1.1.1.1" morph="HTd/Ncmsa" id="03baF">הַ/דָּ֞ם</w>
+          <w lemma="5414" n="1.1.1.0" morph="HVqi3ms" id="03ZNU">יִתֵּ֣ן</w>
+          <seg type="x-paseq">׀</seg>
+          <w lemma="5921 a" morph="HR" id="03KqQ">עַל</w><seg type="x-maqqef">־</seg><w lemma="7161 a" morph="HNcbpc" id="03gLV">קַרְנֹ֣ת</w>
+          <w lemma="d/4196" n="1.1.1" morph="HTd/Ncmsa" id="03KTp">הַ/מִּזְבֵּ֗חַ</w>
+          <w lemma="834 a" n="1.1.0" morph="HTr" id="03rzR">אֲשֶׁר֙</w>
+          <w lemma="l/6440" morph="HR/Ncbpc" id="03bh3">לִ/פְנֵ֣י</w>
+          <w lemma="3068" n="1.1" morph="HNp" id="03duZ">יְהוָ֔ה</w>
+          <w lemma="834 a" n="1.0" morph="HTr" id="03YHi">אֲשֶׁ֖ר</w>
+          <w lemma="b/168" morph="HR/Ncmsc" id="03GV7">בְּ/אֹ֣הֶל</w>
+          <w lemma="4150" n="1" morph="HNcmsa" id="03A76">מוֹעֵ֑ד</w>
+          <w lemma="c/853" morph="HC/To" id="03eHZ">וְ/אֵ֣ת</w>
+          <w lemma="3605" morph="HNcmsc" id="03ycY">כָּל</w><seg type="x-maqqef">־</seg><w lemma="d/1818" n="0.1.2" morph="HTd/Ncmsa" id="03ejK">הַ/דָּ֗ם</w>
+          <w lemma="8210" n="0.1.1" morph="HVqi3ms" id="03Jb3">יִשְׁפֹּךְ֙</w>
+          <w lemma="413" morph="HR" id="03XXt">אֶל</w><seg type="x-maqqef">־</seg><w lemma="3247" n="0.1.0" morph="HNcmsc" id="03rKT">יְסוֹד֙</w>
+          <w lemma="4196" morph="HNcmsc" id="03Q8c">מִזְבַּ֣ח</w>
+          <w lemma="d/5930 a" n="0.1" morph="HTd/Ncfsa" id="03rHh">הָ/עֹלָ֔ה</w>
+          <w lemma="834 a" morph="HTr" id="03mUo">אֲשֶׁר</w><seg type="x-maqqef">־</seg><w lemma="6607" n="0.0" morph="HNcmsc" id="03Hfj">פֶּ֖תַח</w>
+          <w lemma="168" morph="HNcmsc" id="03ACV">אֹ֥הֶל</w>
+          <w lemma="4150" n="0" morph="HNcmsa" id="03ioH">מוֹעֵֽד</w><seg type="x-sof-pasuq">׃</seg>
+        </verse>
+        <verse osisID="Lev.4.19">
+          <w lemma="c/853" morph="HC/To" id="03FCG">וְ/אֵ֥ת</w>
+          <w lemma="3605" morph="HNcmsc" id="037Jo">כָּל</w><seg type="x-maqqef">־</seg><w lemma="2459" n="1.0" morph="HNcmsc/Sp3ms" id="03wKF">חֶלְבּ֖/וֹ</w>
+          <w lemma="7311 a" morph="HVhi3ms" id="03YU5">יָרִ֣ים</w>
+          <w lemma="4480 a" n="1" morph="HR/Sp1cp" id="03xmV">מִמֶּ֑/נּוּ</w>
+          <w lemma="c/6999 a" n="0.0" morph="HC/Vhq3ms" id="03ZvX">וְ/הִקְטִ֖יר</w>
+          <w lemma="d/4196" n="0" morph="HTd/Ncmsa/Sd" id="037Ch">הַ/מִּזְבֵּֽחָ/ה</w><seg type="x-sof-pasuq">׃</seg>
+        </verse>
+        <verse osisID="Lev.4.20">
+          <w lemma="c/6213 a" morph="HC/Vqq3ms" id="03S67">וְ/עָשָׂ֣ה</w>
+          <w lemma="l/6499" n="1.2" morph="HRd/Ncmsa" id="03Hmd">לַ/פָּ֔ר</w>
+          <w lemma="k/834 d" morph="HR/Tr" id="034Yz">כַּ/אֲשֶׁ֤ר</w>
+          <w lemma="6213 a" n="1.1.0" morph="HVqp3ms" id="03zbA">עָשָׂה֙</w>
+          <w lemma="l/6499" morph="HR/Ncmsc" id="03koP">לְ/פַ֣ר</w>
+          <w lemma="d/2403 b" n="1.1" morph="HTd/Ncfsa" id="03Mdv">הַֽ/חַטָּ֔את</w>
+          <w lemma="3651 c" n="1.0" morph="HTm" id="03TXv">כֵּ֖ן</w>
+          <w lemma="6213 a" morph="HVqi3ms" id="03pbV">יַעֲשֶׂה</w><seg type="x-maqqef">־</seg><w lemma="l" n="1" morph="HR/Sp3ms" id="03MSY">לּ֑/וֹ</w>
+          <w lemma="c/3722 a" morph="HC/Vpq3ms" id="03GXC">וְ/כִפֶּ֧ר</w>
+          <w lemma="5921 a" n="0.0.0" morph="HR/Sp3mp" id="03Y6k">עֲלֵ/הֶ֛ם</w>
+          <w lemma="d/3548" n="0.0" morph="HTd/Ncmsa" id="03ctR">הַ/כֹּהֵ֖ן</w>
+          <w lemma="c/5545" morph="HC/VNq3ms" id="03Qq3">וְ/נִסְלַ֥ח</w>
+          <w lemma="l" n="0" morph="HR/Sp3mp" id="03GdR">לָ/הֶֽם</w><seg type="x-sof-pasuq">׃</seg>
+        </verse>
+        <verse osisID="Lev.4.21">
+          <w lemma="c/3318" morph="HC/Vhq3ms" id="03kV4">וְ/הוֹצִ֣יא</w>
+          <w lemma="853" morph="HTo" id="03Zy7">אֶת</w><seg type="x-maqqef">־</seg><w lemma="d/6499" n="1.3.1" morph="HTd/Ncmsa" id="03ozy">הַ/פָּ֗ר</w>
+          <w lemma="413" morph="HR" id="03H6W">אֶל</w><seg type="x-maqqef">־</seg><w lemma="m/2351" n="1.3.0" morph="HR/Ncmsa" id="03297">מִ/חוּץ֙</w>
+          <w lemma="l/4264" n="1.3" morph="HRd/Ncbsa" id="03Eyi">לַֽ/מַּחֲנֶ֔ה</w>
+          <w lemma="c/8313" morph="HC/Vqq3ms" id="03kz6">וְ/שָׂרַ֣ף</w>
+          <w lemma="853" n="1.2" morph="HTo/Sp3ms" id="03PZP">אֹת֔/וֹ</w>
+          <w lemma="k/834 d" morph="HR/Tr" id="03tkv">כַּ/אֲשֶׁ֣ר</w>
+          <w lemma="8313" n="1.1" morph="HVqp3ms" id="03YJk">שָׂרַ֔ף</w>
+          <w lemma="853" n="1.0" morph="HTo" id="03zp3">אֵ֖ת</w>
+          <w lemma="d/6499" morph="HTd/Ncmsa" id="03GVz">הַ/פָּ֣ר</w>
+          <w lemma="d/7223" n="1" morph="HTd/Aamsa" id="03MRd">הָ/רִאשׁ֑וֹן</w>
+          <w lemma="2403 b" morph="HNcfsc" id="03Ci2">חַטַּ֥את</w>
+          <w lemma="d/6951" n="0.0" morph="HTd/Ncmsa" id="03TD8">הַ/קָּהָ֖ל</w>
+          <w lemma="1931" n="0" morph="HPp3ms" id="036R1">הֽוּא</w><seg type="x-sof-pasuq">׃</seg>
+          <seg type="x-pe">פ</seg>
+        </verse>
+        <verse osisID="Lev.4.22">
+          <w lemma="834 a" morph="HTr" id="03c7o">אֲשֶׁ֥ר</w>
+          <w lemma="5387 a" n="1.0" morph="HNcmsa" id="032Ss">נָשִׂ֖יא</w>
+          <w lemma="2398" n="1" morph="HVqi3ms" id="03JyU">יֶֽחֱטָ֑א</w>
+          <w lemma="c/6213 a" n="0.0.0.1" morph="HC/Vqq3ms" id="03uF7">וְ/עָשָׂ֡ה</w>
+          <w lemma="259" morph="HAcfsa" id="03fbk">אַחַ֣ת</w>
+          <w lemma="m/3605" morph="HR/Ncmsc" id="03RxS">מִ/כָּל</w><seg type="x-maqqef">־</seg><w lemma="4687" morph="HNcfpc" id="03PTT">מִצְוֺת֩</w>
+          <w lemma="3068" morph="HNp" id="031bY">יְהוָ֨ה</w>
+          <w lemma="430" n="0.0.0.0" morph="HNcmpc/Sp3ms" id="03GMz">אֱלֹהָ֜י/ו</w>
+          <w lemma="834 a" morph="HTr" id="03uCN">אֲשֶׁ֧ר</w>
+          <w lemma="3808" morph="HTn" id="03Wmn">לֹא</w><seg type="x-maqqef">־</seg><w lemma="6213 a" n="0.0.0" morph="HVNi3fp" id="03Lri">תֵעָשֶׂ֛ינָה</w>
+          <w lemma="b/7684" n="0.0" morph="HR/Ncfsa" id="03ymB">בִּ/שְׁגָגָ֖ה</w>
+          <w lemma="c/816" n="0" morph="HC/Vqq3ms" id="03fac">וְ/אָשֵֽׁם</w><seg type="x-sof-pasuq">׃</seg>
+        </verse>
+        <verse osisID="Lev.4.23">
+          <w lemma="176 a" morph="HC" id="03X2q">אֽוֹ</w><seg type="x-maqqef">־</seg><w lemma="3045" morph="HVHp3ms" id="039d7">הוֹדַ֤ע</w>
+          <w lemma="413" n="1.1.0" morph="HR/Sp3ms" id="03bj4">אֵלָי/ו֙</w>
+          <w lemma="2403 b" n="1.1" morph="HNcfsc/Sp3ms" id="03ZRD">חַטָּאת֔/וֹ</w>
+          <w lemma="834 a" morph="HTr" id="03iFV">אֲשֶׁ֥ר</w>
+          <w lemma="2398" n="1.0" morph="HVqp3ms" id="03JzQ">חָטָ֖א</w>
+          <w lemma="b" n="1" morph="HR/Sp3fs" id="03qbn">בָּ֑/הּ</w>
+          <w lemma="c/935" morph="HC/Vhq3ms" id="03WeU">וְ/הֵבִ֧יא</w>
+          <w lemma="853" morph="HTo" id="03TMW">אֶת</w><seg type="x-maqqef">־</seg><w lemma="7133 a" n="0.0.0" morph="HNcmsc/Sp3ms" id="03KvW">קָרְבָּנ֛/וֹ</w>
+          <w lemma="8163 b" morph="HNcmsc" id="03wz5">שְׂעִ֥יר</w>
+          <w lemma="5795" n="0.0" morph="HNcfpa" id="03g5b">עִזִּ֖ים</w>
+          <w lemma="2145" morph="HAamsa" id="036Cg">זָכָ֥ר</w>
+          <w lemma="8549" n="0" morph="HAamsa" id="03cqw">תָּמִֽים</w><seg type="x-sof-pasuq">׃</seg>
+        </verse>
+        <verse osisID="Lev.4.24">
+          <w lemma="c/5564" morph="HC/Vqq3ms" id="0376C">וְ/סָמַ֤ךְ</w>
+          <w lemma="3027" n="1.2.0" morph="HNcbsc/Sp3ms" id="03t1W">יָד/וֹ֙</w>
+          <w lemma="5921 a" morph="HR" id="03vfm">עַל</w><seg type="x-maqqef">־</seg><w lemma="7218 a" morph="HNcmsc" id="03pjd">רֹ֣אשׁ</w>
+          <w lemma="d/8163 b" n="1.2" morph="HTd/Ncmsa" id="03Atm">הַ/שָּׂעִ֔יר</w>
+          <w lemma="c/7819 a" morph="HC/Vqq3ms" id="03vFb">וְ/שָׁחַ֣ט</w>
+          <w lemma="853" n="1.1" morph="HTo/Sp3ms" id="03sFr">אֹת֔/וֹ</w>
+          <w lemma="b/4725" n="1.0.0" morph="HR/Ncmsc" id="03Q98">בִּ/מְק֛וֹם</w>
+          <w lemma="834 a" morph="HTr" id="03e6Q">אֲשֶׁר</w><seg type="x-maqqef">־</seg><w lemma="7819 a" morph="HVqi3ms" id="03Zzk">יִשְׁחַ֥ט</w>
+          <w lemma="853" morph="HTo" id="03Ynf">אֶת</w><seg type="x-maqqef">־</seg><w lemma="d/5930 a" n="1.0" morph="HTd/Ncfsa" id="035pP">הָ/עֹלָ֖ה</w>
+          <w lemma="l/6440" morph="HR/Ncbpc" id="03Xxj">לִ/פְנֵ֣י</w>
+          <w lemma="3068" n="1" morph="HNp" id="03eNB">יְהוָ֑ה</w>
+          <w lemma="2403 b" n="0.0" morph="HNcfsa" id="03r8g">חַטָּ֖את</w>
+          <w lemma="1931" n="0" morph="HPp3ms" id="03sJk">הֽוּא</w><seg type="x-sof-pasuq">׃</seg>
+        </verse>
+        <verse osisID="Lev.4.25">
+          <w lemma="c/3947" morph="HC/Vqq3ms" id="03wBJ">וְ/לָקַ֨ח</w>
+          <w lemma="d/3548" n="1.2.0.0" morph="HTd/Ncmsa" id="03tvR">הַ/כֹּהֵ֜ן</w>
+          <w lemma="m/1818" morph="HR/Ncmsc" id="03Uoi">מִ/דַּ֤ם</w>
+          <w lemma="d/2403 b" n="1.2.0" morph="HTd/Ncfsa" id="03H29">הַֽ/חַטָּאת֙</w>
+          <w lemma="b/676" n="1.2" morph="HR/Ncfsc/Sp3ms" id="03m2e">בְּ/אֶצְבָּע֔/וֹ</w>
+          <w lemma="c/5414" n="1.1" morph="HC/Vqq3ms" id="03WQ1">וְ/נָתַ֕ן</w>
+          <w lemma="5921 a" morph="HR" id="037uv">עַל</w><seg type="x-maqqef">־</seg><w lemma="7161 a" n="1.0" morph="HNcbpc" id="03Z1J">קַרְנֹ֖ת</w>
+          <w lemma="4196" morph="HNcmsc" id="03KZa">מִזְבַּ֣ח</w>
+          <w lemma="d/5930 a" n="1" morph="HTd/Ncfsa" id="032u6">הָ/עֹלָ֑ה</w>
+          <w lemma="c/853" morph="HC/To" id="03CGY">וְ/אֶת</w><seg type="x-maqqef">־</seg><w lemma="1818" morph="HNcmsc/Sp3ms" id="03cy3">דָּמ֣/וֹ</w>
+          <w lemma="8210" n="0.1" morph="HVqi3ms" id="035EE">יִשְׁפֹּ֔ךְ</w>
+          <w lemma="413" morph="HR" id="037yo">אֶל</w><seg type="x-maqqef">־</seg><w lemma="3247" n="0.0" morph="HNcmsc" id="036ot">יְס֖וֹד</w>
+          <w lemma="4196" morph="HNcmsc" id="032Sx">מִזְבַּ֥ח</w>
+          <w lemma="d/5930 a" n="0" morph="HTd/Ncfsa" id="034mo">הָ/עֹלָֽה</w><seg type="x-sof-pasuq">׃</seg>
+        </verse>
+        <verse osisID="Lev.4.26">
+          <w lemma="c/853" morph="HC/To" id="03RqC">וְ/אֶת</w><seg type="x-maqqef">־</seg><w lemma="3605" morph="HNcmsc" id="03ESM">כָּל</w><seg type="x-maqqef">־</seg><w lemma="2459" n="1.1.0" morph="HNcmsc/Sp3ms" id="03mCp">חֶלְבּ/וֹ֙</w>
+          <w lemma="6999 a" morph="HVhi3ms" id="03DCR">יַקְטִ֣יר</w>
+          <w lemma="d/4196" n="1.1" morph="HTd/Ncmsa/Sd" id="039jq">הַ/מִּזְבֵּ֔חָ/ה</w>
+          <w lemma="k/2459" n="1.0" morph="HR/Ncmsc" id="03uFy">כְּ/חֵ֖לֶב</w>
+          <w lemma="2077" morph="HNcmsc" id="03rnW">זֶ֣בַח</w>
+          <w lemma="d/8002" n="1" morph="HTd/Ncmpa" id="03to2">הַ/שְּׁלָמִ֑ים</w>
+          <w lemma="c/3722 a" morph="HC/Vpq3ms" id="03XrY">וְ/כִפֶּ֨ר</w>
+          <w lemma="5921 a" morph="HR/Sp3ms" id="034De">עָלָ֧י/ו</w>
+          <w lemma="d/3548" n="0.0.0" morph="HTd/Ncmsa" id="03dPn">הַ/כֹּהֵ֛ן</w>
+          <w lemma="m/2403 b" n="0.0" morph="HR/Ncfsc/Sp3ms" id="03Qve">מֵ/חַטָּאת֖/וֹ</w>
+          <w lemma="c/5545" morph="HC/VNq3ms" id="033dz">וְ/נִסְלַ֥ח</w>
+          <w lemma="l" n="0" morph="HR/Sp3ms" id="03vcq">לֽ/וֹ</w><seg type="x-sof-pasuq">׃</seg>
+          <seg type="x-pe">פ</seg>
+        </verse>
+        <verse osisID="Lev.4.27">
+          <w lemma="c/518 a" morph="HC/C" id="034Ed">וְ/אִם</w><seg type="x-maqqef">־</seg><w lemma="5315" morph="HNcbsc" id="03kfR">נֶ֧פֶשׁ</w>
+          <w lemma="259" n="1.0.0" morph="HAcfsa" id="03FUa">אַחַ֛ת</w>
+          <w lemma="2398" morph="HVqi3fs" id="03RZP">תֶּחֱטָ֥א</w>
+          <w lemma="b/7684" n="1.0" morph="HR/Ncfsa" id="03qLo">בִ/שְׁגָגָ֖ה</w>
+          <w lemma="m/5971 a" morph="HR/Ncmsc" id="03UwQ">מֵ/עַ֣ם</w>
+          <w lemma="d/776" n="1" morph="HTd/Ncbsa" id="03EG9">הָ/אָ֑רֶץ</w>
+          <w lemma="b/6213 a" n="0.0.0.0" morph="HR/Vqc/Sp3fs" id="03fSj">בַּ֠/עֲשֹׂתָ/הּ</w>
+          <w lemma="259" morph="HAcfsa" id="03LGP">אַחַ֨ת</w>
+          <w lemma="m/4687" morph="HR/Ncfpc" id="03oYa">מִ/מִּצְוֺ֧ת</w>
+          <w lemma="3068" n="0.0.0" morph="HNp" id="03L3V">יְהוָ֛ה</w>
+          <w lemma="834 a" morph="HTr" id="03Nkc">אֲשֶׁ֥ר</w>
+          <w lemma="3808" morph="HTn" id="038qm">לֹא</w><seg type="x-maqqef">־</seg><w lemma="6213 a" n="0.0" morph="HVNi3fp" id="03XRb">תֵעָשֶׂ֖ינָה</w>
+          <w lemma="c/816" n="0" morph="HC/Vqq3ms" id="03AkY">וְ/אָשֵֽׁם</w><seg type="x-sof-pasuq">׃</seg>
+        </verse>
+        <verse osisID="Lev.4.28">
+          <w lemma="176 a" n="1.1.0" morph="HC" id="03e5T">א֚וֹ</w>
+          <w lemma="3045" morph="HVHp3ms" id="03MGG">הוֹדַ֣ע</w>
+          <w lemma="413" n="1.1" morph="HR/Sp3ms" id="036q3">אֵלָ֔י/ו</w>
+          <w lemma="2403 b" n="1.0" morph="HNcfsc/Sp3ms" id="03MDa">חַטָּאת֖/וֹ</w>
+          <w lemma="834 a" morph="HTr" id="03WBd">אֲשֶׁ֣ר</w>
+          <w lemma="2398" n="1" morph="HVqp3ms" id="03jGt">חָטָ֑א</w>
+          <w lemma="c/935" morph="HC/Vhq3ms" id="03tyS">וְ/הֵבִ֨יא</w>
+          <w lemma="7133 a" n="0.1.0.0" morph="HNcmsc/Sp3ms" id="03k6N">קָרְבָּנ֜/וֹ</w>
+          <w lemma="8166" morph="HNcfsc" id="03mY8">שְׂעִירַ֤ת</w>
+          <w lemma="5795" n="0.1.0" morph="HNcfpa" id="03Hod">עִזִּים֙</w>
+          <w lemma="8549" morph="HAafsa" id="03LbG">תְּמִימָ֣ה</w>
+          <w lemma="5347" n="0.1" morph="HNcfsa" id="03jJf">נְקֵבָ֔ה</w>
+          <w lemma="5921 a" morph="HR" id="03zJw">עַל</w><seg type="x-maqqef">־</seg><w lemma="2403 b" n="0.0" morph="HNcfsc/Sp3ms" id="03Sho">חַטָּאת֖/וֹ</w>
+          <w lemma="834 a" morph="HTr" id="038zu">אֲשֶׁ֥ר</w>
+          <w lemma="2398" n="0" morph="HVqp3ms" id="036TZ">חָטָֽא</w><seg type="x-sof-pasuq">׃</seg>
+        </verse>
+        <verse osisID="Lev.4.29">
+          <w lemma="c/5564" n="1.1.0" morph="HC/Vqq3ms" id="03mQU">וְ/סָמַךְ֙</w>
+          <w lemma="853" morph="HTo" id="035oN">אֶת</w><seg type="x-maqqef">־</seg><w lemma="3027" n="1.1" morph="HNcbsc/Sp3ms" id="03HQC">יָד֔/וֹ</w>
+          <w lemma="5921 a" n="1.0" morph="HR" id="03tFU">עַ֖ל</w>
+          <w lemma="7218 a" morph="HNcmsc" id="03QHV">רֹ֣אשׁ</w>
+          <w lemma="d/2403 b" n="1" morph="HTd/Ncfsa" id="03ot3">הַֽ/חַטָּ֑את</w>
+          <w lemma="c/7819 a" n="0.1.0" morph="HC/Vqq3ms" id="03HBY">וְ/שָׁחַט֙</w>
+          <w lemma="853" morph="HTo" id="035H9">אֶת</w><seg type="x-maqqef">־</seg><w lemma="d/2403 b" n="0.1" morph="HTd/Ncfsa" id="03eWk">הַ֣/חַטָּ֔את</w>
+          <w lemma="b/4725" n="0.0" morph="HR/Ncmsc" id="03UNQ">בִּ/מְק֖וֹם</w>
+          <w lemma="d/5930 a" n="0" morph="HTd/Ncfsa" id="03GX8">הָ/עֹלָֽה</w><seg type="x-sof-pasuq">׃</seg>
+        </verse>
+        <verse osisID="Lev.4.30">
+          <w lemma="c/3947" morph="HC/Vqq3ms" id="03pky">וְ/לָקַ֨ח</w>
+          <w lemma="d/3548" morph="HTd/Ncmsa" id="033N5">הַ/כֹּהֵ֤ן</w>
+          <w lemma="m/1818" n="1.2.0" morph="HR/Ncmsc/Sp3fs" id="03gv9">מִ/דָּמָ/הּ֙</w>
+          <w lemma="b/676" n="1.2" morph="HR/Ncfsc/Sp3ms" id="0328H">בְּ/אֶצְבָּע֔/וֹ</w>
+          <w lemma="c/5414" n="1.1" morph="HC/Vqq3ms" id="03cog">וְ/נָתַ֕ן</w>
+          <w lemma="5921 a" morph="HR" id="03dVq">עַל</w><seg type="x-maqqef">־</seg><w lemma="7161 a" n="1.0" morph="HNcbpc" id="03SmU">קַרְנֹ֖ת</w>
+          <w lemma="4196" morph="HNcmsc" id="03xRR">מִזְבַּ֣ח</w>
+          <w lemma="d/5930 a" n="1" morph="HTd/Ncfsa" id="03NYp">הָ/עֹלָ֑ה</w>
+          <w lemma="c/853" morph="HC/To" id="03Gjw">וְ/אֶת</w><seg type="x-maqqef">־</seg><w lemma="3605" morph="HNcmsc" id="039Na">כָּל</w><seg type="x-maqqef">־</seg><w lemma="1818" morph="HNcmsc/Sp3fs" id="03xjb">דָּמָ֣/הּ</w>
+          <w lemma="8210" n="0.1" morph="HVqi3ms" id="0378y">יִשְׁפֹּ֔ךְ</w>
+          <w lemma="413" morph="HR" id="03Vgg">אֶל</w><seg type="x-maqqef">־</seg><w lemma="3247" n="0.0" morph="HNcmsc" id="03F1H">יְס֖וֹד</w>
+          <w lemma="d/4196" n="0" morph="HTd/Ncmsa" id="03j2J">הַ/מִּזְבֵּֽחַ</w><seg type="x-sof-pasuq">׃</seg>
+        </verse>
+        <verse osisID="Lev.4.31">
+          <w lemma="c/853" morph="HC/To" id="03ch4">וְ/אֶת</w><seg type="x-maqqef">־</seg><w lemma="3605" morph="HNcmsc" id="03etU">כָּל</w><seg type="x-maqqef">־</seg><w lemma="2459" morph="HNcmsc/Sp3fs" id="03ean">חֶלְבָּ֣/הּ</w>
+          <w lemma="5493" n="1.2.1" morph="HVhi3ms" id="03aJG">יָסִ֗יר</w>
+          <w lemma="k/834 d" morph="HR/Tr" id="03nF8">כַּ/אֲשֶׁ֨ר</w>
+          <w lemma="5493" morph="HVHp3ms" id="03wEW">הוּסַ֣ר</w>
+          <w lemma="2459" n="1.2.0" morph="HNcmsa" id="03fJd">חֵלֶב֮</w>
+          <w lemma="m/5921 a" morph="HR/R" id="03eEh">מֵ/עַ֣ל</w>
+          <w lemma="2077" morph="HNcmsc" id="03K1s">זֶ֣בַח</w>
+          <w lemma="d/8002" n="1.2" morph="HTd/Ncmpa" id="0376o">הַ/שְּׁלָמִים֒</w>
+          <w lemma="c/6999 a" morph="HC/Vhq3ms" id="03omx">וְ/הִקְטִ֤יר</w>
+          <w lemma="d/3548" n="1.1.0" morph="HTd/Ncmsa" id="03XBe">הַ/כֹּהֵן֙</w>
+          <w lemma="d/4196" n="1.1" morph="HTd/Ncmsa/Sd" id="038A2">הַ/מִּזְבֵּ֔חָ/ה</w>
+          <w lemma="l/7381" morph="HR/Ncmsc" id="033Qm">לְ/רֵ֥יחַ</w>
+          <w lemma="5207" n="1.0" morph="HNcmsa" id="03yeG">נִיחֹ֖חַ</w>
+          <w lemma="l/3068" n="1" morph="HR/Np" id="031NW">לַ/יהוָ֑ה</w>
+          <w lemma="c/3722 a" morph="HC/Vpq3ms" id="03f13">וְ/כִפֶּ֥ר</w>
+          <w lemma="5921 a" n="0.0.0" morph="HR/Sp3ms" id="035on">עָלָ֛י/ו</w>
+          <w lemma="d/3548" n="0.0" morph="HTd/Ncmsa" id="03b2J">הַ/כֹּהֵ֖ן</w>
+          <w lemma="c/5545" morph="HC/VNq3ms" id="03MnD">וְ/נִסְלַ֥ח</w>
+          <w lemma="l" n="0" morph="HR/Sp3ms" id="032B3">לֽ/וֹ</w><seg type="x-sof-pasuq">׃</seg>
+          <seg type="x-pe">פ</seg>
+        </verse>
+        <verse osisID="Lev.4.32">
+          <w lemma="c/518 a" morph="HC/C" id="03eAA">וְ/אִם</w><seg type="x-maqqef">־</seg><w lemma="3532" n="1.0.0" morph="HNcmsa" id="03usA">כֶּ֛בֶשׂ</w>
+          <w lemma="935" morph="HVhi3ms" id="03bmL">יָבִ֥יא</w>
+          <w lemma="7133 a" n="1.0" morph="HNcmsc/Sp3ms" id="03DK9">קָרְבָּנ֖/וֹ</w>
+          <w lemma="l/2403 b" n="1" morph="HR/Ncfsa" id="037vQ">לְ/חַטָּ֑את</w>
+          <w lemma="5347" morph="HNcfsa" id="03JoL">נְקֵבָ֥ה</w>
+          <w lemma="8549" n="0.0" morph="HAafsa" id="03Zzg">תְמִימָ֖ה</w>
+          <w lemma="935" n="0" morph="HVhi3ms/Sp3fs" id="03k3m">יְבִיאֶֽ/נָּה</w><seg type="x-sof-pasuq">׃</seg>
+        </verse>
+        <verse osisID="Lev.4.33">
+          <w lemma="c/5564" n="1.1.0" morph="HC/Vqq3ms" id="03Q2N">וְ/סָמַךְ֙</w>
+          <w lemma="853" morph="HTo" id="03Ggr">אֶת</w><seg type="x-maqqef">־</seg><w lemma="3027" n="1.1" morph="HNcbsc/Sp3ms" id="03hnA">יָד֔/וֹ</w>
+          <w lemma="5921 a" n="1.0" morph="HR" id="037tY">עַ֖ל</w>
+          <w lemma="7218 a" morph="HNcmsc" id="032Dp">רֹ֣אשׁ</w>
+          <w lemma="d/2403 b" n="1" morph="HTd/Ncfsa" id="03BQa">הַֽ/חַטָּ֑את</w>
+          <w lemma="c/7819 a" morph="HC/Vqq3ms" id="03qNm">וְ/שָׁחַ֤ט</w>
+          <w lemma="853" n="0.2.0" morph="HTo/Sp3fs" id="034xx">אֹתָ/הּ֙</w>
+          <w lemma="l/2403 b" n="0.2" morph="HR/Ncfsa" id="03E57">לְ/חַטָּ֔את</w>
+          <w lemma="b/4725" n="0.1" morph="HR/Ncmsc" id="03zfG">בִּ/מְק֕וֹם</w>
+          <w lemma="834 a" morph="HTr" id="03y3Z">אֲשֶׁ֥ר</w>
+          <w lemma="7819 a" n="0.0" morph="HVqi3ms" id="03vtM">יִשְׁחַ֖ט</w>
+          <w lemma="853" morph="HTo" id="03BNu">אֶת</w><seg type="x-maqqef">־</seg><w lemma="d/5930 a" n="0" morph="HTd/Ncfsa" id="03QTj">הָ/עֹלָֽה</w><seg type="x-sof-pasuq">׃</seg>
+        </verse>
+        <verse osisID="Lev.4.34">
+          <w lemma="c/3947" morph="HC/Vqq3ms" id="03Tgd">וְ/לָקַ֨ח</w>
+          <w lemma="d/3548" n="1.2.0.0" morph="HTd/Ncmsa" id="03hAp">הַ/כֹּהֵ֜ן</w>
+          <w lemma="m/1818" morph="HR/Ncmsc" id="03KNK">מִ/דַּ֤ם</w>
+          <w lemma="d/2403 b" n="1.2.0" morph="HTd/Ncfsa" id="03nk3">הַֽ/חַטָּאת֙</w>
+          <w lemma="b/676" n="1.2" morph="HR/Ncfsc/Sp3ms" id="03wj3">בְּ/אֶצְבָּע֔/וֹ</w>
+          <w lemma="c/5414" n="1.1" morph="HC/Vqq3ms" id="03vFK">וְ/נָתַ֕ן</w>
+          <w lemma="5921 a" morph="HR" id="03QNk">עַל</w><seg type="x-maqqef">־</seg><w lemma="7161 a" n="1.0" morph="HNcbpc" id="03h1i">קַרְנֹ֖ת</w>
+          <w lemma="4196" morph="HNcmsc" id="03c5a">מִזְבַּ֣ח</w>
+          <w lemma="d/5930 a" n="1" morph="HTd/Ncfsa" id="03MZK">הָ/עֹלָ֑ה</w>
+          <w lemma="c/853" morph="HC/To" id="03Hx4">וְ/אֶת</w><seg type="x-maqqef">־</seg><w lemma="3605" morph="HNcmsc" id="03f6t">כָּל</w><seg type="x-maqqef">־</seg><w lemma="1818" morph="HNcmsc/Sp3fs" id="03BzF">דָּמָ֣/הּ</w>
+          <w lemma="8210" n="0.1" morph="HVqi3ms" id="03mrv">יִשְׁפֹּ֔ךְ</w>
+          <w lemma="413" morph="HR" id="03TVv">אֶל</w><seg type="x-maqqef">־</seg><w lemma="3247" n="0.0" morph="HNcmsc" id="03ZUH">יְס֖וֹד</w>
+          <w lemma="d/4196" n="0" morph="HTd/Ncmsa" id="03HWF">הַ/מִּזְבֵּֽחַ</w><seg type="x-sof-pasuq">׃</seg>
+        </verse>
+        <verse osisID="Lev.4.35">
+          <w lemma="c/853" morph="HC/To" id="03rhu">וְ/אֶת</w><seg type="x-maqqef">־</seg><w lemma="3605" morph="HNcmsc" id="037YX">כָּל</w><seg type="x-maqqef">־</seg><w lemma="2459" morph="HNcmsc/Sp3fs" id="03caE">חֶלְבָּ֣/ה</w>
+          <w lemma="5493" n="1.2.1" morph="HVhi3ms" id="03w2r">יָסִ֗יר</w>
+          <w lemma="k/834 d" morph="HR/Tr" id="03j2a">כַּ/אֲשֶׁ֨ר</w>
+          <w lemma="5493" morph="HVHi3ms" id="034ei">יוּסַ֥ר</w>
+          <w lemma="2459" morph="HNcmsc" id="03iQS">חֵֽלֶב</w><seg type="x-maqqef">־</seg><w lemma="d/3775" n="1.2.0" morph="HTd/Ncmsa" id="03pu1">הַ/כֶּשֶׂב֮</w>
+          <w lemma="m/2077" morph="HR/Ncmsc" id="039Gr">מִ/זֶּ֣בַח</w>
+          <w lemma="d/8002" n="1.2" morph="HTd/Ncmpa" id="03jGA">הַ/שְּׁלָמִים֒</w>
+          <w lemma="c/6999 a" morph="HC/Vhq3ms" id="03Q9B">וְ/הִקְטִ֨יר</w>
+          <w lemma="d/3548" morph="HTd/Ncmsa" id="038LK">הַ/כֹּהֵ֤ן</w>
+          <w lemma="853" n="1.1.0" morph="HTo/Sp3mp" id="03aWe">אֹתָ/ם֙</w>
+          <w lemma="d/4196" n="1.1" morph="HTd/Ncmsa/Sd" id="03JRh">הַ/מִּזְבֵּ֔חָ/ה</w>
+          <w lemma="5921 a" n="1.0" morph="HR" id="03iqH">עַ֖ל</w>
+          <w lemma="801" morph="HNcmpc" id="034ze">אִשֵּׁ֣י</w>
+          <w lemma="3068" n="1" morph="HNp" id="03Eur">יְהוָ֑ה</w>
+          <w lemma="c/3722 a" morph="HC/Vpq3ms" id="03e9g">וְ/כִפֶּ֨ר</w>
+          <w lemma="5921 a" morph="HR/Sp3ms" id="03hHu">עָלָ֧י/ו</w>
+          <w lemma="d/3548" n="0.0.0" morph="HTd/Ncmsa" id="03C47">הַ/כֹּהֵ֛ן</w>
+          <w lemma="5921 a" morph="HR" id="03TWu">עַל</w><seg type="x-maqqef">־</seg><w lemma="2403 b" morph="HNcfsc/Sp3ms" id="03EWV">חַטָּאת֥/וֹ</w>
+          <w lemma="834 a" morph="HTr" id="03nDr">אֲשֶׁר</w><seg type="x-maqqef">־</seg><w lemma="2398" n="0.0" morph="HVqp3ms" id="03NH6">חָטָ֖א</w>
+          <w lemma="c/5545" morph="HC/VNq3ms" id="03PP2">וְ/נִסְלַ֥ח</w>
+          <w lemma="l" n="0" morph="HR/Sp3ms" id="03sgH">לֽ/וֹ</w><seg type="x-sof-pasuq">׃</seg>
+          <seg type="x-pe">פ</seg>
+        </verse>
+      </chapter>
+<chapter osisID="Lev.5">
+        <verse osisID="Lev.5.1">
+          <w lemma="c/5315" morph="HC/Ncbsa" id="037YZ">וְ/נֶ֣פֶשׁ</w>
+          <w lemma="3588 a" morph="HC" id="03DLP">כִּֽי</w><seg type="x-maqqef">־</seg><w lemma="2398" n="1.2.1" morph="HVqi3fs" id="03Wgd">תֶחֱטָ֗א</w>
+          <w lemma="c/8085" n="1.2.0" morph="HC/Vqq3fs" id="03tA5">וְ/שָֽׁמְעָה֙</w>
+          <w lemma="6963 a" morph="HNcmsc" id="03FQu">ק֣וֹל</w>
+          <w lemma="423" n="1.2" morph="HNcfsa" id="03rxc">אָלָ֔ה</w>
+          <w lemma="c/1931" morph="HC/Pp3ms" id="03185">וְ/ה֣וּא</w>
+          <w lemma="5707" n="1.1" morph="HNcmsa" id="03ssA">עֵ֔ד</w>
+          <w lemma="176 a" morph="HC" id="03un2">א֥וֹ</w>
+          <w lemma="7200" n="1.0" morph="HVqp3ms" id="034Ei">רָאָ֖ה</w>
+          <w lemma="176 a" morph="HC" id="03wp8">א֣וֹ</w>
+          <w lemma="3045" n="1" morph="HVqp3ms" id="03fZr">יָדָ֑ע</w>
+          <w lemma="518 a" morph="HC" id="03qsm">אִם</w><seg type="x-maqqef">־</seg><w lemma="3808" morph="HTn" id="03Yvd">ל֥וֹא</w>
+          <w lemma="5046" n="0.0" morph="HVhi3ms" id="03qo8">יַגִּ֖יד</w>
+          <w lemma="c/5375" morph="HC/Vqq3ms" id="03Rvz">וְ/נָשָׂ֥א</w>
+          <w lemma="5771" n="0" morph="HNcbsc/Sp3ms" id="03UiP">עֲוֺנֽ/וֹ</w><seg type="x-sof-pasuq">׃</seg>
+        </verse>
+        <verse osisID="Lev.5.2">
+          <w lemma="176 a" morph="HC" id="03zc2">א֣וֹ</w>
+          <w lemma="5315" n="1.3.1" morph="HNcbsa" id="03jWU">נֶ֗פֶשׁ</w>
+          <w lemma="834 a" morph="HTr" id="03WRL">אֲשֶׁ֣ר</w>
+          <w lemma="5060" n="1.3.0" morph="HVqi3fs" id="03MEe">תִּגַּע֮</w>
+          <w lemma="b/3605" morph="HR/Ncmsc" id="03Lz7">בְּ/כָל</w><seg type="x-maqqef">־</seg><w lemma="1697" morph="HNcmsa" id="03C5b">דָּבָ֣ר</w>
+          <w lemma="2931" n="1.3" morph="HAamsa" id="03KGK">טָמֵא֒</w>
+          <w lemma="176 a" morph="HC" id="03V8j">אוֹ֩</w>
+          <w lemma="b/5038" morph="HR/Ncfsc" id="03PaR">בְ/נִבְלַ֨ת</w>
+          <w lemma="2416 c" n="1.2.1.0" morph="HNcfsa" id="03Env">חַיָּ֜ה</w>
+          <w lemma="2931" n="1.2.1" morph="HAafsa" id="038Dt">טְמֵאָ֗ה</w>
+          <w lemma="176 a" morph="HC" id="03iSw">א֤וֹ</w>
+          <note n="c">We read one or more accents in L differently than BHS. Often this notation indicates a typographical error in BHS. </note>
+          <w lemma="b/5038" n="1.2.0" morph="HR/Ncfsc" id="03cX6">בְּ/נִבְלַת֙</w>
+          <w lemma="929" morph="HNcfsa" id="03nM3">בְּהֵמָ֣ה</w>
+          <w lemma="2931" n="1.2" morph="HAafsa" id="037Xe">טְמֵאָ֔ה</w>
+          <w lemma="176 a" n="1.1" morph="HC" id="03noN">א֕וֹ</w>
+          <w lemma="b/5038" n="1.0" morph="HR/Ncfsc" id="03hHR">בְּ/נִבְלַ֖ת</w>
+          <w lemma="8318" morph="HNcmsa" id="03CoS">שֶׁ֣רֶץ</w>
+          <w lemma="2931" n="1" morph="HAamsa" id="03KXg">טָמֵ֑א</w>
+          <w lemma="c/5956" morph="HC/VNq3ms" id="03Gq2">וְ/נֶעְלַ֣ם</w>
+          <w lemma="4480 a" n="0.1" morph="HR/Sp1cp" id="03sk8">מִמֶּ֔/נּוּ</w>
+          <w lemma="c/1931" morph="HC/Pp3ms" id="03Vfr">וְ/ה֥וּא</w>
+          <w lemma="2931" n="0.0" morph="HAamsa" id="03tkY">טָמֵ֖א</w>
+          <w lemma="c/816" n="0" morph="HC/Vqq3ms" id="03r5i">וְ/אָשֵֽׁם</w><seg type="x-sof-pasuq">׃</seg>
+        </verse>
+        <verse osisID="Lev.5.3">
+          <w lemma="176 a" morph="HC" id="032bH">א֣וֹ</w>
+          <w lemma="3588 a" morph="HC" id="03wCy">כִ֤י</w>
+          <w lemma="5060" n="1.2.0" morph="HVqi3ms" id="032ee">יִגַּע֙</w>
+          <w lemma="b/2932" morph="HR/Ncfsc" id="03b7E">בְּ/טֻמְאַ֣ת</w>
+          <w lemma="120" n="1.2" morph="HNcmsa" id="0345a">אָדָ֔ם</w>
+          <w lemma="l/3605" n="1.1.0" morph="HR/Ncmsc" id="03Gby">לְ/כֹל֙</w>
+          <w lemma="2932" n="1.1" morph="HNcfsc/Sp3ms" id="03t6e">טֻמְאָת֔/וֹ</w>
+          <w lemma="834 a" morph="HTr" id="034wi">אֲשֶׁ֥ר</w>
+          <w lemma="2930 a" n="1.0" morph="HVqi3ms" id="03LNA">יִטְמָ֖א</w>
+          <w lemma="b" n="1" morph="HR/Sp3fs" id="03bU4">בָּ֑/הּ</w>
+          <w lemma="c/5956" morph="HC/VNq3ms" id="03R6Q">וְ/נֶעְלַ֣ם</w>
+          <w lemma="4480 a" n="0.1" morph="HR/Sp1cp" id="03LiE">מִמֶּ֔/נּוּ</w>
+          <w lemma="c/1931" morph="HC/Pp3ms" id="03uCS">וְ/ה֥וּא</w>
+          <w lemma="3045" n="0.0" morph="HVqp3ms" id="03taS">יָדַ֖ע</w>
+          <w lemma="c/816" n="0" morph="HC/Vqq3ms" id="03Erp">וְ/אָשֵֽׁם</w><seg type="x-sof-pasuq">׃</seg>
+        </verse>
+        <verse osisID="Lev.5.4">
+          <w lemma="176 a" morph="HC" id="03azc">א֣וֹ</w>
+          <w lemma="5315" n="1.0.1.2" morph="HNcbsa" id="03HpH">נֶ֡פֶשׁ</w>
+          <w lemma="3588 a" morph="HC" id="03wcd">כִּ֣י</w>
+          <w lemma="7650" morph="HVNi3fs" id="03DR2">תִשָּׁבַע֩</w>
+          <w lemma="l/981" morph="HR/Vpc" id="038MF">לְ/בַטֵּ֨א</w>
+          <w lemma="b/8193" n="1.0.1.1" morph="HR/Ncfda" id="035wJ">בִ/שְׂפָתַ֜יִם</w>
+          <w lemma="l/7489 a" n="1.0.1.0" morph="HR/Vhc" id="03AuA">לְ/הָרַ֣ע</w>
+          <seg type="x-paseq">׀</seg>
+          <w lemma="176 a" morph="HC" id="03pa7">א֣וֹ</w>
+          <w lemma="l/3190" n="1.0.1" morph="HR/Vhc" id="031Q7">לְ/הֵיטִ֗יב</w>
+          <w lemma="l/3605" n="1.0.0.0" morph="HR/Ncmsa" id="03147">לְ֠/כֹל</w>
+          <w lemma="834 a" morph="HTr" id="03qpX">אֲשֶׁ֨ר</w>
+          <w lemma="981" morph="HVpi3ms" id="03eEg">יְבַטֵּ֧א</w>
+          <w lemma="d/120" n="1.0.0" morph="HTd/Ncmsa" id="03FHa">הָ/אָדָ֛ם</w>
+          <w lemma="b/7621" n="1.0" morph="HR/Ncfsa" id="03ExS">בִּ/שְׁבֻעָ֖ה</w>
+          <w lemma="c/5956" morph="HC/VNq3ms" id="0316M">וְ/נֶעְלַ֣ם</w>
+          <w lemma="4480 a" n="1" morph="HR/Sp1cp" id="03nj6">מִמֶּ֑/נּוּ</w>
+          <w lemma="c/1931" morph="HC/Pp3ms" id="037hm">וְ/הוּא</w><seg type="x-maqqef">־</seg><w lemma="3045" morph="HVqp3ms" id="03yrZ">יָדַ֥ע</w>
+          <w lemma="c/816" n="0.0" morph="HC/Vqq3ms" id="03cpd">וְ/אָשֵׁ֖ם</w>
+          <w lemma="l/259" morph="HR/Acfsa" id="03QR7">לְ/אַחַ֥ת</w>
+          <w lemma="m/428" n="0" morph="HR/Pdxcp" id="03388">מֵ/אֵֽלֶּה</w><seg type="x-sof-pasuq">׃</seg>
+        </verse>
+        <verse osisID="Lev.5.5">
+          <w lemma="c/1961" morph="HC/Vqq3ms" id="03D9B">וְ/הָיָ֥ה</w>
+          <w lemma="3588 a" morph="HC" id="03KQr">כִֽי</w><seg type="x-maqqef">־</seg><w lemma="816" n="1.0" morph="HVqi3ms" id="03bRM">יֶאְשַׁ֖ם</w>
+          <w lemma="l/259" morph="HR/Acfsa" id="03TPs">לְ/אַחַ֣ת</w>
+          <w lemma="m/428" n="1" morph="HR/Pdxcp" id="03Mef">מֵ/אֵ֑לֶּה</w>
+          <w lemma="c/3034" n="0.1" morph="HC/Vtq3ms" id="03UeD">וְ/הִ֨תְוַדָּ֔ה</w>
+          <w lemma="834 a" morph="HTr" id="03Ddz">אֲשֶׁ֥ר</w>
+          <w lemma="2398" n="0.0" morph="HVqp3ms" id="03VYG">חָטָ֖א</w>
+          <w lemma="5921 a" n="0" morph="HR/Sp3fs" id="03zd1">עָלֶֽי/הָ</w><seg type="x-sof-pasuq">׃</seg>
+        </verse>
+        <verse osisID="Lev.5.6">
+          <w lemma="c/935" morph="HC/Vhq3ms" id="03mw6">וְ/הֵבִ֣יא</w>
+          <w lemma="853" morph="HTo" id="034AV">אֶת</w><seg type="x-maqqef">־</seg><w lemma="817" morph="HNcmsc/Sp3ms" id="03RJM">אֲשָׁמ֣/וֹ</w>
+          <w lemma="l/3068" n="1.0.0.1" morph="HR/Np" id="03ZPm">לַ/יהוָ֡ה</w>
+          <w lemma="5921 a" morph="HR" id="03aZX">עַ֣ל</w>
+          <w lemma="2403 b" morph="HNcfsc/Sp3ms" id="03QJg">חַטָּאת/וֹ֩</w>
+          <w lemma="834 a" morph="HTr" id="03P5E">אֲשֶׁ֨ר</w>
+          <w lemma="2398" n="1.0.0.0" morph="HVqp3ms" id="03yrH">חָטָ֜א</w>
+          <w lemma="5347" morph="HNcfsa" id="03sud">נְקֵבָ֨ה</w>
+          <w lemma="4480 a" morph="HR" id="03id4">מִן</w><seg type="x-maqqef">־</seg><w lemma="d/6629" morph="HTd/Ncbsa" id="03rbK">הַ/צֹּ֥אן</w>
+          <w lemma="3776" n="1.0.0" morph="HNcfsa" id="03fQG">כִּשְׂבָּ֛ה</w>
+          <w lemma="176 a" morph="HC" id="03HAz">אֽוֹ</w><seg type="x-maqqef">־</seg><w lemma="8166" morph="HNcfsc" id="03J4B">שְׂעִירַ֥ת</w>
+          <w lemma="5795" n="1.0" morph="HNcfpa" id="03cc4">עִזִּ֖ים</w>
+          <w lemma="l/2403 b" n="1" morph="HR/Ncfsa" id="03oRq">לְ/חַטָּ֑את</w>
+          <w lemma="c/3722 a" morph="HC/Vpq3ms" id="03cUw">וְ/כִפֶּ֥ר</w>
+          <w lemma="5921 a" n="0.0.0" morph="HR/Sp3ms" id="03MVU">עָלָ֛י/ו</w>
+          <w lemma="d/3548" n="0.0" morph="HTd/Ncmsa" id="03CE4">הַ/כֹּהֵ֖ן</w>
+          <w lemma="m/2403 b" n="0" morph="HR/Ncfsc/Sp3ms" id="03Li4">מֵ/חַטָּאתֽ/וֹ</w><seg type="x-sof-pasuq">׃</seg>
+        </verse>
+        <verse osisID="Lev.5.7">
+          <w lemma="c/518 a" morph="HC/C" id="03L6s">וְ/אִם</w><seg type="x-maqqef">־</seg><w lemma="3808" morph="HTn" id="03g5n">לֹ֨א</w>
+          <w lemma="5060" morph="HVhi3fs" id="03jmB">תַגִּ֣יע</w>
+          <note n="1">BHS has been faithful to the Leningrad Codex where there might be a question of the validity of the form and we keep the same form as BHS. </note>
+          <w lemma="3027" n="1.1.0" morph="HNcbsc/Sp3ms" id="03kmE">יָד/וֹ֮</w>
+          <w lemma="1767" morph="HNcmsc" id="03hyH">דֵּ֣י</w>
+          <w lemma="7716" n="1.1" morph="HNcbsa" id="03DMx">שֶׂה֒</w>
+          <w lemma="c/935" morph="HC/Vhq3ms" id="03D1c">וְ/הֵבִ֨יא</w>
+          <w lemma="853" morph="HTo" id="03sgn">אֶת</w><seg type="x-maqqef">־</seg><w lemma="817" n="1.0.1.0" morph="HNcmsc/Sp3ms" id="03cLA">אֲשָׁמ֜/וֹ</w>
+          <w lemma="834 a" morph="HTr" id="03Jrt">אֲשֶׁ֣ר</w>
+          <w lemma="2398" n="1.0.1" morph="HVqp3ms" id="03jwP">חָטָ֗א</w>
+          <w lemma="8147" morph="HAcfdc" id="03XZe">שְׁתֵּ֥י</w>
+          <w lemma="8449" n="1.0.0" morph="HNcbpa" id="03dip">תֹרִ֛ים</w>
+          <w lemma="176 a" morph="HC" id="03f7v">אֽוֹ</w><seg type="x-maqqef">־</seg><w lemma="8147" morph="HAcmdc" id="035hr">שְׁנֵ֥י</w>
+          <w lemma="1121 a" morph="HNcmpc" id="03RDs">בְנֵֽי</w><seg type="x-maqqef">־</seg><w lemma="3123" n="1.0" morph="HNcfsa" id="03Tvm">יוֹנָ֖ה</w>
+          <w lemma="l/3068" n="1" morph="HR/Np" id="031vy">לַֽ/יהוָ֑ה</w>
+          <w lemma="259" morph="HAcmsa" id="03JzC">אֶחָ֥ד</w>
+          <w lemma="l/2403 b" n="0.0" morph="HR/Ncfsa" id="03Pv9">לְ/חַטָּ֖את</w>
+          <w lemma="c/259" morph="HC/Acmsa" id="03u6Y">וְ/אֶחָ֥ד</w>
+          <w lemma="l/5930 a" n="0" morph="HR/Ncfsa" id="03iTM">לְ/עֹלָֽה</w><seg type="x-sof-pasuq">׃</seg>
+        </verse>
+        <verse osisID="Lev.5.8">
+          <w lemma="c/935" morph="HC/Vhq3ms" id="03jDe">וְ/הֵבִ֤יא</w>
+          <w lemma="853" n="1.1.0" morph="HTo/Sp3mp" id="03uHz">אֹתָ/ם֙</w>
+          <w lemma="413" morph="HR" id="032iJ">אֶל</w><seg type="x-maqqef">־</seg><w lemma="d/3548" n="1.1" morph="HTd/Ncmsa" id="03evD">הַ/כֹּהֵ֔ן</w>
+          <w lemma="c/7126" n="1.0.0" morph="HC/Vhq3ms" id="03vKo">וְ/הִקְרִ֛יב</w>
+          <w lemma="853" morph="HTo" id="03mvJ">אֶת</w><seg type="x-maqqef">־</seg><w lemma="834 a" morph="HTr" id="03pDQ">אֲשֶׁ֥ר</w>
+          <w lemma="l/2403 b" n="1.0" morph="HRd/Ncfsa" id="03deG">לַ/חַטָּ֖את</w>
+          <w lemma="7223" n="1" morph="HAafsa" id="03Nvj">רִאשׁוֹנָ֑ה</w>
+          <w lemma="c/4454" morph="HC/Vqq3ms" id="03Gye">וּ/מָלַ֧ק</w>
+          <w lemma="853" morph="HTo" id="03qCo">אֶת</w><seg type="x-maqqef">־</seg><w lemma="7218 a" n="0.0.0" morph="HNcmsc/Sp3ms" id="03h3K">רֹאשׁ֛/וֹ</w>
+          <w lemma="m/4136" morph="HR/R" id="03USJ">מִ/מּ֥וּל</w>
+          <w lemma="6203" n="0.0" morph="HNcmsc/Sp3ms" id="03rMp">עָרְפּ֖/וֹ</w>
+          <w lemma="c/3808" morph="HC/Tn" id="03sd2">וְ/לֹ֥א</w>
+          <w lemma="914" n="0" morph="HVhi3ms" id="03Ssu">יַבְדִּֽיל</w><seg type="x-sof-pasuq">׃</seg>
+        </verse>
+        <verse osisID="Lev.5.9">
+          <w lemma="c/5137 a" n="1.2.0.0" morph="HC/Vhq3ms" id="03x1x">וְ/הִזָּ֞ה</w>
+          <w lemma="m/1818" morph="HR/Ncmsc" id="03w5T">מִ/דַּ֤ם</w>
+          <w lemma="d/2403 b" n="1.2.0" morph="HTd/Ncfsa" id="03FrL">הַ/חַטָּאת֙</w>
+          <w lemma="5921 a" morph="HR" id="03q3X">עַל</w><seg type="x-maqqef">־</seg><w lemma="7023" morph="HNcmsc" id="03YjW">קִ֣יר</w>
+          <w lemma="d/4196" n="1.2" morph="HTd/Ncmsa" id="034i9">הַ/מִּזְבֵּ֔חַ</w>
+          <w lemma="c/d/7604" morph="HC/Td/VNrmsa" id="03Afw">וְ/הַ/נִּשְׁאָ֣ר</w>
+          <w lemma="b/1818" n="1.1" morph="HRd/Ncmsa" id="03Vcq">בַּ/דָּ֔ם</w>
+          <w lemma="4680" n="1.0" morph="HVNi3ms" id="03eF7">יִמָּצֵ֖ה</w>
+          <w lemma="413" morph="HR" id="03wPX">אֶל</w><seg type="x-maqqef">־</seg><w lemma="3247" morph="HNcmsc" id="03tUi">יְס֣וֹד</w>
+          <w lemma="d/4196" n="1" morph="HTd/Ncmsa" id="03S6i">הַ/מִּזְבֵּ֑חַ</w>
+          <w lemma="2403 b" n="0.0" morph="HNcfsa" id="03KNH">חַטָּ֖את</w>
+          <w lemma="1931" n="0" morph="HPp3ms" id="03XUc">הֽוּא</w><seg type="x-sof-pasuq">׃</seg>
+        </verse>
+        <verse osisID="Lev.5.10">
+          <w lemma="c/853" morph="HC/To" id="03KGa">וְ/אֶת</w><seg type="x-maqqef">־</seg><w lemma="d/8145" n="1.0.0" morph="HTd/Aomsa" id="03jzU">הַ/שֵּׁנִ֛י</w>
+          <w lemma="6213 a" morph="HVqi3ms" id="033ws">יַעֲשֶׂ֥ה</w>
+          <w lemma="5930 a" n="1.0" morph="HNcfsa" id="03nkE">עֹלָ֖ה</w>
+          <w lemma="k/4941" n="1" morph="HRd/Ncmsa" id="03UeK">כַּ/מִּשְׁפָּ֑ט</w>
+          <w lemma="c/3722 a" morph="HC/Vpq3ms" id="03CYD">וְ/כִפֶּ֨ר</w>
+          <w lemma="5921 a" morph="HR/Sp3ms" id="039gs">עָלָ֧י/ו</w>
+          <w lemma="d/3548" n="0.0.0" morph="HTd/Ncmsa" id="03GTQ">הַ/כֹּהֵ֛ן</w>
+          <w lemma="m/2403 b" morph="HR/Ncfsc/Sp3ms" id="03gKo">מֵ/חַטָּאת֥/וֹ</w>
+          <w lemma="834 a" morph="HTr" id="03oZb">אֲשֶׁר</w><seg type="x-maqqef">־</seg><w lemma="2398" n="0.0" morph="HVqp3ms" id="03KCy">חָטָ֖א</w>
+          <w lemma="c/5545" morph="HC/VNq3ms" id="03juz">וְ/נִסְלַ֥ח</w>
+          <w lemma="l" n="0" morph="HR/Sp3ms" id="03DH2">לֽ/וֹ</w><seg type="x-sof-pasuq">׃</seg>
+          <seg type="x-samekh">ס</seg>
+        </verse>
+        <verse osisID="Lev.5.11">
+          <w lemma="c/518 a" morph="HC/C" id="034VF">וְ/אִם</w><seg type="x-maqqef">־</seg><w lemma="3808" morph="HTn" id="0372H">לֹא֩</w>
+          <w lemma="5381" morph="HVhi3fs" id="0325j">תַשִּׂ֨יג</w>
+          <w lemma="3027" n="1.1.1.0" morph="HNcbsc/Sp3ms" id="03Vo3">יָד֜/וֹ</w>
+          <w lemma="l/8147" morph="HR/Acfdc" id="03dhD">לִ/שְׁתֵּ֣י</w>
+          <w lemma="8449" n="1.1.1" morph="HNcbpa" id="036uw">תֹרִ֗ים</w>
+          <w lemma="176 a" n="1.1.0" morph="HC" id="03zjv">אוֹ֮</w>
+          <w lemma="l/8147" morph="HR/Acmdc" id="031Mn">לִ/שְׁנֵ֣י</w>
+          <w lemma="1121 a" morph="HNcmpc" id="036qW">בְנֵי</w><seg type="x-maqqef">־</seg><w lemma="3123" n="1.1" morph="HNcfsa" id="03Zjx">יוֹנָה֒</w>
+          <w lemma="c/935" morph="HC/Vhq3ms" id="03aoZ">וְ/הֵבִ֨יא</w>
+          <w lemma="853" morph="HTo" id="03EJP">אֶת</w><seg type="x-maqqef">־</seg><w lemma="7133 a" n="1.0.1.0" morph="HNcmsc/Sp3ms" id="034HM">קָרְבָּנ֜/וֹ</w>
+          <w lemma="834 a" morph="HTr" id="03EjA">אֲשֶׁ֣ר</w>
+          <w lemma="2398" n="1.0.1" morph="HVqp3ms" id="03E1f">חָטָ֗א</w>
+          <w lemma="6224" morph="HAofsc" id="03Hwq">עֲשִׂירִ֧ת</w>
+          <w lemma="d/374" n="1.0.0" morph="HTd/Ncfsa" id="03MWU">הָ/אֵפָ֛ה</w>
+          <w lemma="5560" n="1.0" morph="HNcfsa" id="03vD2">סֹ֖לֶת</w>
+          <w lemma="l/2403 b" n="1" morph="HR/Ncfsa" id="03ygZ">לְ/חַטָּ֑את</w>
+          <w lemma="3808" morph="HTn" id="036YP">לֹא</w><seg type="x-maqqef">־</seg><w lemma="7760 a" morph="HVqi3ms" id="03UhH">יָשִׂ֨ים</w>
+          <w lemma="5921 a" n="0.1.1.0" morph="HR/Sp3fs" id="03MSM">עָלֶ֜י/הָ</w>
+          <w lemma="8081" n="0.1.1" morph="HNcmsa" id="03TYN">שֶׁ֗מֶן</w>
+          <w lemma="c/3808" morph="HC/Tn" id="03cMr">וְ/לֹא</w><seg type="x-maqqef">־</seg><w lemma="5414" morph="HVqi3ms" id="034Up">יִתֵּ֤ן</w>
+          <w lemma="5921 a" n="0.1.0" morph="HR/Sp3fs" id="03pa1">עָלֶ֨י/הָ֙</w>
+          <w lemma="3828" n="0.1" morph="HNcfsa" id="03GDg">לְבֹנָ֔ה</w>
+          <w lemma="3588 a" morph="HC" id="03ZxK">כִּ֥י</w>
+          <w lemma="2403 b" n="0.0" morph="HNcfsa" id="03KpZ">חַטָּ֖את</w>
+          <w lemma="1931" n="0" morph="HPp3fs" id="03nwq">הִֽיא</w><seg type="x-sof-pasuq">׃</seg>
+        </verse>
+        <verse osisID="Lev.5.12">
+          <w lemma="c/935" n="1.2.0" morph="HC/Vhq3ms/Sp3fs" id="03Lgy">וֶ/הֱבִיאָ/הּ֮</w>
+          <w lemma="413" morph="HR" id="035AY">אֶל</w><seg type="x-maqqef">־</seg><w lemma="d/3548" n="1.2" morph="HTd/Ncmsa" id="03HUX">הַ/כֹּהֵן֒</w>
+          <w lemma="c/7061" morph="HC/Vqq3ms" id="03RYU">וְ/קָמַ֣ץ</w>
+          <w lemma="d/3548" n="1.1.0.2" morph="HTd/Ncmsa" id="033Q1">הַ/כֹּהֵ֣ן</w>
+          <seg type="x-paseq">׀</seg>
+          <w lemma="4480 a" n="1.1.0.1" morph="HR/Sp3fs" id="03ikx">מִ֠מֶּ/נָּה</w>
+          <w lemma="4393" morph="HNcmsc" id="035Xt">מְל֨וֹא</w>
+          <w lemma="7062" n="1.1.0.0" morph="HNcmsc/Sp3ms" id="038jj">קֻמְצ֜/וֹ</w>
+          <w lemma="853" morph="HTo" id="033v4">אֶת</w><seg type="x-maqqef">־</seg><w lemma="234" n="1.1.0" morph="HNcfsc/Sp3fs" id="03hFh">אַזְכָּרָתָ/ה֙</w>
+          <w lemma="c/6999 a" morph="HC/Vhq3ms" id="033it">וְ/הִקְטִ֣יר</w>
+          <w lemma="d/4196" n="1.1" morph="HTd/Ncmsa/Sd" id="03pf7">הַ/מִּזְבֵּ֔חָ/ה</w>
+          <w lemma="5921 a" n="1.0" morph="HR" id="03Dne">עַ֖ל</w>
+          <w lemma="801" morph="HNcmpc" id="03fqZ">אִשֵּׁ֣י</w>
+          <w lemma="3068" n="1" morph="HNp" id="037ev">יְהוָ֑ה</w>
+          <w lemma="2403 b" n="0.0" morph="HNcfsa" id="03eWV">חַטָּ֖את</w>
+          <w lemma="1931" n="0" morph="HPp3fs" id="03DUZ">הִֽוא</w><seg type="x-sof-pasuq">׃</seg>
+        </verse>
+        <verse osisID="Lev.5.13">
+          <w lemma="c/3722 a" morph="HC/Vpq3ms" id="03abv">וְ/כִפֶּר֩</w>
+          <w lemma="5921 a" morph="HR/Sp3ms" id="039XH">עָלָ֨י/ו</w>
+          <w lemma="d/3548" n="1.0.0.0" morph="HTd/Ncmsa" id="03tui">הַ/כֹּהֵ֜ן</w>
+          <w lemma="5921 a" morph="HR" id="035mW">עַל</w><seg type="x-maqqef">־</seg><w lemma="2403 b" morph="HNcfsc/Sp3ms" id="039p4">חַטָּאת֧/וֹ</w>
+          <w lemma="834 a" morph="HTr" id="031AP">אֲשֶׁר</w><seg type="x-maqqef">־</seg><w lemma="2398" n="1.0.0" morph="HVqp3ms" id="03Dh6">חָטָ֛א</w>
+          <w lemma="m/259" morph="HR/Acfsa" id="03q22">מֵֽ/אַחַ֥ת</w>
+          <w lemma="m/428" n="1.0" morph="HR/Pdxcp" id="03Z1p">מֵ/אֵ֖לֶּה</w>
+          <w lemma="c/5545" morph="HC/VNq3ms" id="034mF">וְ/נִסְלַ֣ח</w>
+          <w lemma="l" n="1" morph="HR/Sp3ms" id="03PJU">ל֑/וֹ</w>
+          <w lemma="c/1961" morph="HC/Vqq3fs" id="03eKG">וְ/הָיְתָ֥ה</w>
+          <w lemma="l/3548" n="0.0" morph="HRd/Ncmsa" id="03Anx">לַ/כֹּהֵ֖ן</w>
+          <w lemma="k/4503" n="0" morph="HRd/Ncfsa" id="03kWB">כַּ/מִּנְחָֽה</w><seg type="x-sof-pasuq">׃</seg>
+          <seg type="x-samekh">ס</seg>
+        </verse>
+        <verse osisID="Lev.5.14">
+          <w lemma="c/1696" morph="HC/Vpw3ms" id="0326j">וַ/יְדַבֵּ֥ר</w>
+          <w lemma="3068" n="0.0" morph="HNp" id="03ZiN">יְהוָ֖ה</w>
+          <w lemma="413" morph="HR" id="03NAb">אֶל</w><seg type="x-maqqef">־</seg><w lemma="4872" morph="HNp" id="03NJS">מֹשֶׁ֥ה</w>
+          <w lemma="l/559" n="0" morph="HR/Vqc" id="03S4e">לֵּ/אמֹֽר</w><seg type="x-sof-pasuq">׃</seg>
+        </verse>
+        <verse osisID="Lev.5.15">
+          <w lemma="5315" n="1.2.0" morph="HNcbsa" id="03cZG">נֶ֚פֶשׁ</w>
+          <w lemma="3588 a" morph="HC" id="03Nqf">כִּֽי</w><seg type="x-maqqef">־</seg><w lemma="4603" morph="HVqi3fs" id="03tKV">תִמְעֹ֣ל</w>
+          <w lemma="4604" n="1.2" morph="HNcmsa" id="03hpd">מַ֔עַל</w>
+          <w lemma="c/2398" n="1.1.0" morph="HC/Vqq3fs" id="03CAC">וְ/חָֽטְאָה֙</w>
+          <w lemma="b/7684" n="1.1" morph="HR/Ncfsa" id="03MBs">בִּ/שְׁגָגָ֔ה</w>
+          <w lemma="m/6944" n="1.0" morph="HR/Ncmpc" id="03uCk">מִ/קָּדְשֵׁ֖י</w>
+          <w lemma="3068" n="1" morph="HNp" id="03KHf">יְהוָ֑ה</w>
+          <w lemma="c/935" morph="HC/Vhq3ms" id="03bcM">וְ/הֵבִיא֩</w>
+          <w lemma="853" morph="HTo" id="03mry">אֶת</w><seg type="x-maqqef">־</seg><w lemma="817" morph="HNcmsc/Sp3ms" id="03e4r">אֲשָׁמ֨/וֹ</w>
+          <w lemma="l/3068" n="0.0.1.0" morph="HR/Np" id="03rFe">לַֽ/יהוָ֜ה</w>
+          <w lemma="352 a" morph="HNcmsa" id="03bu5">אַ֧יִל</w>
+          <w lemma="8549" morph="HAamsa" id="03nfi">תָּמִ֣ים</w>
+          <w lemma="4480 a" morph="HR" id="03kkD">מִן</w><seg type="x-maqqef">־</seg><w lemma="d/6629" n="0.0.1" morph="HTd/Ncbsa" id="03EPr">הַ/צֹּ֗אן</w>
+          <w lemma="b/6187" n="0.0.0" morph="HR/Ncmsc/Sp2ms" id="03KoZ">בְּ/עֶרְכְּ/ךָ֛</w>
+          <w lemma="3701" morph="HNcmsc" id="03A4n">כֶּֽסֶף</w><seg type="x-maqqef">־</seg><w lemma="8255" morph="HNcmpa" id="03Eq3">שְׁקָלִ֥ים</w>
+          <w lemma="b/8255" morph="HR/Ncmsc" id="034c8">בְּ/שֶֽׁקֶל</w><seg type="x-maqqef">־</seg><w lemma="d/6944" n="0.0" morph="HTd/Ncmsa" id="03Npb">הַ/קֹּ֖דֶשׁ</w>
+          <w lemma="l/817" n="0" morph="HR/Ncmsa" id="03ETF">לְ/אָשָֽׁם</w><seg type="x-sof-pasuq">׃</seg>
+        </verse>
+        <verse osisID="Lev.5.16">
+          <w lemma="c/853" morph="HC/To" id="03TmV">וְ/אֵ֣ת</w>
+          <w lemma="834 a" morph="HTr" id="03tBT">אֲשֶׁר֩</w>
+          <w lemma="2398" morph="HVqp3ms" id="03BBm">חָטָ֨א</w>
+          <w lemma="4480 a" morph="HR" id="03qKL">מִן</w><seg type="x-maqqef">־</seg><w lemma="d/6944" n="1.1.1.0" morph="HTd/Ncmsa" id="03qip">הַ/קֹּ֜דֶשׁ</w>
+          <w lemma="7999 a" n="1.1.1" morph="HVpi3ms" id="03p4D">יְשַׁלֵּ֗ם</w>
+          <w lemma="c/853" morph="HC/To" id="03G5R">וְ/אֶת</w><seg type="x-maqqef">־</seg><w lemma="2549" n="1.1.0" morph="HNcfsc/Sp3ms" id="03GXr">חֲמִֽישִׁת/וֹ֙</w>
+          <w lemma="3254" morph="HVhj3ms" id="03XSa">יוֹסֵ֣ף</w>
+          <w lemma="5921 a" n="1.1" morph="HR/Sp3ms" id="03bsA">עָלָ֔י/ו</w>
+          <w lemma="c/5414" morph="HC/Vqq3ms" id="03nnJ">וְ/נָתַ֥ן</w>
+          <w lemma="853" n="1.0" morph="HTo/Sp3ms" id="03b2r">אֹת֖/וֹ</w>
+          <w lemma="l/3548" n="1" morph="HRd/Ncmsa" id="03Tzx">לַ/כֹּהֵ֑ן</w>
+          <w lemma="c/d/3548" n="0.0.1" morph="HC/Td/Ncmsa" id="03fTQ">וְ/הַ/כֹּהֵ֗ן</w>
+          <w lemma="3722 a" morph="HVpi3ms" id="03nCu">יְכַפֵּ֥ר</w>
+          <w lemma="5921 a" n="0.0.0" morph="HR/Sp3ms" id="03Gds">עָלָ֛י/ו</w>
+          <w lemma="b/352 a" morph="HR/Ncmsc" id="039cC">בְּ/אֵ֥יל</w>
+          <w lemma="d/817" n="0.0" morph="HTd/Ncmsa" id="03Y4b">הָ/אָשָׁ֖ם</w>
+          <w lemma="c/5545" morph="HC/VNq3ms" id="03RWu">וְ/נִסְלַ֥ח</w>
+          <w lemma="l" n="0" morph="HR/Sp3ms" id="03MLc">לֽ/וֹ</w><seg type="x-sof-pasuq">׃</seg>
+          <seg type="x-pe">פ</seg>
+        </verse>
+        <verse osisID="Lev.5.17">
+          <w lemma="c/518 a" morph="HC/C" id="03DKB">וְ/אִם</w><seg type="x-maqqef">־</seg><w lemma="5315" n="1.2.0" morph="HNcbsa" id="03h2V">נֶ֨פֶשׁ֙</w>
+          <w lemma="3588 a" morph="HC" id="03Z2k">כִּ֣י</w>
+          <w lemma="2398" n="1.2" morph="HVqi3fs" id="035VT">תֶֽחֱטָ֔א</w>
+          <w lemma="c/6213 a" n="1.1.1" morph="HC/Vqq3fs" id="038JC">וְ/עָֽשְׂתָ֗ה</w>
+          <w lemma="259" n="1.1.0" morph="HAcfsa" id="03Lqq">אַחַת֙</w>
+          <w lemma="m/3605" morph="HR/Ncmsc" id="03qDM">מִ/כָּל</w><seg type="x-maqqef">־</seg><w lemma="4687" morph="HNcfpc" id="03qqx">מִצְוֺ֣ת</w>
+          <w lemma="3068" n="1.1" morph="HNp" id="03Q3F">יְהוָ֔ה</w>
+          <w lemma="834 a" n="1.0" morph="HTr" id="032Kw">אֲשֶׁ֖ר</w>
+          <w lemma="3808" morph="HTn" id="03jCk">לֹ֣א</w>
+          <w lemma="6213 a" n="1" morph="HVNi3fp" id="03jJB">תֵעָשֶׂ֑ינָה</w>
+          <w lemma="c/3808" morph="HC/Tn" id="032Ur">וְ/לֹֽא</w><seg type="x-maqqef">־</seg><w lemma="3045" morph="HVqp3ms" id="03bTz">יָדַ֥ע</w>
+          <w lemma="c/816" n="0.0" morph="HC/Vqq3ms" id="03CfS">וְ/אָשֵׁ֖ם</w>
+          <w lemma="c/5375" morph="HC/Vqq3ms" id="03RZe">וְ/נָשָׂ֥א</w>
+          <w lemma="5771" n="0" morph="HNcbsc/Sp3ms" id="03jDT">עֲוֺנֽ/וֹ</w><seg type="x-sof-pasuq">׃</seg>
+        </verse>
+        <verse osisID="Lev.5.18">
+          <w lemma="c/935" n="1.0.0.0" morph="HC/Vhq3ms" id="03euw">וְ֠/הֵבִיא</w>
+          <w lemma="352 a" morph="HNcmsa" id="03WXb">אַ֣יִל</w>
+          <w lemma="8549" morph="HAamsa" id="03KPQ">תָּמִ֧ים</w>
+          <w lemma="4480 a" morph="HR" id="03wNE">מִן</w><seg type="x-maqqef">־</seg><w lemma="d/6629" n="1.0.0" morph="HTd/Ncbsa" id="03rtc">הַ/צֹּ֛אן</w>
+          <w lemma="b/6187" morph="HR/Ncmsc/Sp2ms" id="03xpP">בְּ/עֶרְכְּ/ךָ֥</w>
+          <w lemma="l/817" n="1.0" morph="HR/Ncmsa" id="03yvH">לְ/אָשָׁ֖ם</w>
+          <w lemma="413" morph="HR" id="03456">אֶל</w><seg type="x-maqqef">־</seg><w lemma="d/3548" n="1" morph="HTd/Ncmsa" id="03neV">הַ/כֹּהֵ֑ן</w>
+          <w lemma="c/3722 a" morph="HC/Vpq3ms" id="03bEv">וְ/כִפֶּר֩</w>
+          <w lemma="5921 a" morph="HR/Sp3ms" id="03yWa">עָלָ֨י/ו</w>
+          <w lemma="d/3548" n="0.0.0.0" morph="HTd/Ncmsa" id="03PL3">הַ/כֹּהֵ֜ן</w>
+          <w lemma="5921 a" morph="HR" id="031SP">עַ֣ל</w>
+          <w lemma="7684" morph="HNcfsc/Sp3ms" id="03TZB">שִׁגְגָת֧/וֹ</w>
+          <w lemma="834 a" morph="HTr" id="03fd5">אֲשֶׁר</w><seg type="x-maqqef">־</seg><w lemma="7683" n="0.0.0" morph="HVqp3ms" id="03GYA">שָׁגָ֛ג</w>
+          <w lemma="c/1931" morph="HC/Pp3ms" id="03K5D">וְ/ה֥וּא</w>
+          <w lemma="3808" morph="HTn" id="037rm">לֹֽא</w><seg type="x-maqqef">־</seg><w lemma="3045" n="0.0" morph="HVqp3ms" id="03aFY">יָדַ֖ע</w>
+          <w lemma="c/5545" morph="HC/VNq3ms" id="03F4N">וְ/נִסְלַ֥ח</w>
+          <w lemma="l" n="0" morph="HR/Sp3ms" id="03Q12">לֽ/וֹ</w><seg type="x-sof-pasuq">׃</seg>
+        </verse>
+        <verse osisID="Lev.5.19">
+          <w lemma="817" n="1.0" morph="HNcmsa" id="03EF4">אָשָׁ֖ם</w>
+          <w lemma="1931" n="1" morph="HPp3ms" id="03pmF">ה֑וּא</w>
+          <w lemma="816" morph="HVqa" id="03124">אָשֹׁ֥ם</w>
+          <w lemma="816" n="0.0" morph="HVqp3ms" id="03rtz">אָשַׁ֖ם</w>
+          <w lemma="l/3068" n="0" morph="HR/Np" id="03H8n">לַ/יהוָֽה</w><seg type="x-sof-pasuq">׃</seg>
+          <seg type="x-pe">פ</seg>
+        </verse>
+        <verse osisID="Lev.5.20">
+          <note>KJV:Lev.6.1</note>
+          <w lemma="c/1696" morph="HC/Vpw3ms" id="03dV3">וַ/יְדַבֵּ֥ר</w>
+          <w lemma="3068" n="0.0" morph="HNp" id="03QKM">יְהוָ֖ה</w>
+          <w lemma="413" morph="HR" id="037pu">אֶל</w><seg type="x-maqqef">־</seg><w lemma="4872" morph="HNp" id="03dwS">מֹשֶׁ֥ה</w>
+          <w lemma="l/559" n="0" morph="HR/Vqc" id="03A8T">לֵּ/אמֹֽר</w><seg type="x-sof-pasuq">׃</seg>
+        </verse>
+        <verse osisID="Lev.5.21">
+          <note>KJV:Lev.6.2</note>
+          <w lemma="5315" n="1.1.0" morph="HNcbsa" id="03eKy">נֶ֚פֶשׁ</w>
+          <w lemma="3588 a" morph="HC" id="0399H">כִּ֣י</w>
+          <w lemma="2398" n="1.1" morph="HVqi3fs" id="03Eat">תֶחֱטָ֔א</w>
+          <w lemma="c/4603" morph="HC/Vqq3fs" id="03GJt">וּ/מָעֲלָ֥ה</w>
+          <w lemma="4604" n="1.0" morph="HNcmsa" id="03aUT">מַ֖עַל</w>
+          <w lemma="b/3068" n="1" morph="HR/Np" id="03thm">בַּ/יהוָ֑ה</w>
+          <w lemma="c/3584" morph="HC/Vpq3ms" id="03o4f">וְ/כִחֵ֨שׁ</w>
+          <w lemma="b/5997" n="0.1.1.0" morph="HR/Ncmsc/Sp3ms" id="03iaj">בַּ/עֲמִית֜/וֹ</w>
+          <w lemma="b/6487" n="0.1.1" morph="HR/Ncmsa" id="03BKq">בְּ/פִקָּד֗וֹן</w>
+          <w lemma="176 a" morph="HC" id="03zK3">אֽוֹ</w><seg type="x-maqqef">־</seg><w lemma="b/8667" morph="HR/Ncfsc" id="03rJJ">בִ/תְשׂ֤וּמֶת</w>
+          <w lemma="3027" n="0.1.0" morph="HNcbsa" id="03uEK">יָד֙</w>
+          <w lemma="176 a" morph="HC" id="0331Q">א֣וֹ</w>
+          <w lemma="b/1498" n="0.1" morph="HR/Ncmsa" id="038XT">בְ/גָזֵ֔ל</w>
+          <w lemma="176 a" n="0.0" morph="HC" id="03KRB">א֖וֹ</w>
+          <w lemma="6231" morph="HVqp3ms" id="03Vir">עָשַׁ֥ק</w>
+          <w lemma="853" morph="HTo" id="03Bi2">אֶת</w><seg type="x-maqqef">־</seg><w lemma="5997" n="0" morph="HNcmsc/Sp3ms" id="03DdX">עֲמִיתֽ/וֹ</w><seg type="x-sof-pasuq">׃</seg>
+        </verse>
+        <verse osisID="Lev.5.22">
+          <note>KJV:Lev.6.3</note>
+          <w lemma="176 a" morph="HC" id="03FaQ">אֽוֹ</w><seg type="x-maqqef">־</seg><w lemma="4672" morph="HVqp3ms" id="03MTx">מָצָ֧א</w>
+          <w lemma="9" n="1.0.0" morph="HNcfsa" id="03eeu">אֲבֵדָ֛ה</w>
+          <w lemma="c/3584" morph="HC/Vpq3ms" id="03u2K">וְ/כִ֥חֶשׁ</w>
+          <w lemma="b" n="1.0" morph="HR/Sp3fs" id="03Ji5">בָּ֖/הּ</w>
+          <w lemma="c/7650" morph="HC/VNq3ms" id="03sRx">וְ/נִשְׁבַּ֣ע</w>
+          <w lemma="5921 a" morph="HR" id="03oGS">עַל</w><seg type="x-maqqef">־</seg><w lemma="8267" n="1" morph="HNcmsa" id="03ojQ">שָׁ֑קֶר</w>
+          <w lemma="5921 a" morph="HR" id="038eL">עַל</w><seg type="x-maqqef">־</seg><w lemma="259" n="0.0.1" morph="HAcfsa" id="03JUj">אַחַ֗ת</w>
+          <w lemma="m/3605" n="0.0.0" morph="HR/Ncmsa" id="03Gmx">מִ/כֹּ֛ל</w>
+          <w lemma="834 a" morph="HTr" id="03zqp">אֲשֶׁר</w><seg type="x-maqqef">־</seg><w lemma="6213 a" morph="HVqi3ms" id="03Z4n">יַעֲשֶׂ֥ה</w>
+          <w lemma="d/120" n="0.0" morph="HTd/Ncmsa" id="03EBC">הָ/אָדָ֖ם</w>
+          <w lemma="l/2398" morph="HR/Vqc" id="03Qrj">לַ/חֲטֹ֥א</w>
+          <w lemma="b/2007" n="0" morph="HR/Pp3fp" id="03zcn">בָ/הֵֽנָּה</w><seg type="x-sof-pasuq">׃</seg>
+        </verse>
+        <verse osisID="Lev.5.23">
+          <note>KJV:Lev.6.4</note>
+          <w lemma="c/1961" n="1.3.0" morph="HC/Vqq3ms" id="03htk">וְ/הָיָה֮</w>
+          <w lemma="3588 a" morph="HC" id="03mPM">כִּֽי</w><seg type="x-maqqef">־</seg><w lemma="2398" morph="HVqi3ms" id="03rNM">יֶחֱטָ֣א</w>
+          <w lemma="c/816" n="1.3" morph="HC/Vqq3ms" id="03mxT">וְ/אָשֵׁם֒</w>
+          <w lemma="c/7725" morph="HC/Vhq3ms" id="03JFY">וְ/הֵשִׁ֨יב</w>
+          <w lemma="853" morph="HTo" id="03tNW">אֶת</w><seg type="x-maqqef">־</seg><w lemma="d/1500" n="1.2.1.0" morph="HTd/Ncfsa" id="03vVg">הַ/גְּזֵלָ֜ה</w>
+          <w lemma="834 a" morph="HTr" id="03GsN">אֲשֶׁ֣ר</w>
+          <w lemma="1497" n="1.2.1" morph="HVqp3ms" id="03ESe">גָּזָ֗ל</w>
+          <w lemma="176 a" morph="HC" id="032xq">א֤וֹ</w>
+          <w lemma="853" morph="HTo" id="03Gta">אֶת</w><seg type="x-maqqef">־</seg><w lemma="d/6233" n="1.2.0" morph="HTd/Ncmsa" id="03NA7">הָ/עֹ֨שֶׁק֙</w>
+          <w lemma="834 a" morph="HTr" id="039KR">אֲשֶׁ֣ר</w>
+          <w lemma="6231" n="1.2" morph="HVqp3ms" id="03R5N">עָשָׁ֔ק</w>
+          <w lemma="176 a" n="1.1.0" morph="HC" id="03Rom">א֚וֹ</w>
+          <w lemma="853" morph="HTo" id="03L7X">אֶת</w><seg type="x-maqqef">־</seg><w lemma="d/6487" n="1.1" morph="HTd/Ncmsa" id="03ZEr">הַ/פִּקָּד֔וֹן</w>
+          <w lemma="834 a" morph="HTr" id="03G6B">אֲשֶׁ֥ר</w>
+          <w lemma="6485" n="1.0" morph="HVHp3ms" id="03a5r">הָפְקַ֖ד</w>
+          <w lemma="854" n="1" morph="HR/Sp3ms" id="03CBu">אִתּ֑/וֹ</w>
+          <w lemma="176 a" morph="HC" id="03h7x">א֥וֹ</w>
+          <w lemma="853" morph="HTo" id="03vJb">אֶת</w><seg type="x-maqqef">־</seg><w lemma="d/9" n="0.0" morph="HTd/Ncfsa" id="03aNN">הָ/אֲבֵדָ֖ה</w>
+          <w lemma="834 a" morph="HTr" id="03kZd">אֲשֶׁ֥ר</w>
+          <w lemma="4672" n="0" morph="HVqp3ms" id="03p5b">מָצָֽא</w><seg type="x-sof-pasuq">׃</seg>
+        </verse>
+        <verse osisID="Lev.5.24">
+          <note>KJV:Lev.6.5</note>
+          <w lemma="176 a" n="1.2.0.1" morph="HC" id="03X2y">א֠וֹ</w>
+          <w lemma="m/3605" n="1.2.0.0" morph="HR/Ncmsa" id="03PMj">מִ/כֹּ֞ל</w>
+          <w lemma="834 a" morph="HTr" id="03ZCR">אֲשֶׁר</w><seg type="x-maqqef">־</seg><w lemma="7650" morph="HVNi3ms" id="03m4e">יִשָּׁבַ֣ע</w>
+          <w lemma="5921 a" n="1.2.0" morph="HR/Sp3ms" id="03PRD">עָלָי/ו֮</w>
+          <w lemma="l/8267" n="1.2" morph="HRd/Ncmsa" id="03kKo">לַ/שֶּׁקֶר֒</w>
+          <w lemma="c/7999 a" morph="HC/Vpq3ms" id="032fb">וְ/שִׁלַּ֤ם</w>
+          <w lemma="853" n="1.1.0" morph="HTo/Sp3ms" id="03NeN">אֹת/וֹ֙</w>
+          <w lemma="b/7218 a" n="1.1" morph="HR/Ncmsc/Sp3ms" id="035Jm">בְּ/רֹאשׁ֔/וֹ</w>
+          <w lemma="c/2549" n="1.0" morph="HC/Aobpc/Sp3ms" id="03GUj">וַ/חֲמִשִׁתָ֖י/ו</w>
+          <w lemma="3254" morph="HVhj3ms" id="03aUh">יֹסֵ֣ף</w>
+          <w lemma="5921 a" n="1" morph="HR/Sp3ms" id="03ik6">עָלָ֑י/ו</w>
+          <w lemma="l/834 a" morph="HR/Tr" id="03R15">לַ/אֲשֶׁ֨ר</w>
+          <w lemma="1931" morph="HPp3ms" id="03fmL">ה֥וּא</w>
+          <w lemma="l" n="0.0.0" morph="HR/Sp3ms" id="03Vez">ל֛/וֹ</w>
+          <w lemma="5414" n="0.0" morph="HVqi3ms/Sp3ms" id="035sh">יִתְּנֶ֖/נּוּ</w>
+          <w lemma="b/3117" morph="HR/Ncmsc" id="03Dmo">בְּ/י֥וֹם</w>
+          <w lemma="819" n="0" morph="HNcfsc/Sp3ms" id="03S76">אַשְׁמָתֽ/וֹ</w><seg type="x-sof-pasuq">׃</seg>
+        </verse>
+        <verse osisID="Lev.5.25">
+          <note>KJV:Lev.6.6</note>
+          <w lemma="c/853" morph="HC/To" id="033U9">וְ/אֶת</w><seg type="x-maqqef">־</seg><w lemma="817" morph="HNcmsc/Sp3ms" id="033iN">אֲשָׁמ֥/וֹ</w>
+          <w lemma="935" n="1.0" morph="HVhi3ms" id="035vj">יָבִ֖יא</w>
+          <w lemma="l/3068" n="1" morph="HR/Np" id="03iTL">לַ/יהוָ֑ה</w>
+          <w lemma="352 a" morph="HNcmsa" id="03Vwr">אַ֣יִל</w>
+          <w lemma="8549" morph="HAamsa" id="03Qra">תָּמִ֧ים</w>
+          <w lemma="4480 a" morph="HR" id="03aLf">מִן</w><seg type="x-maqqef">־</seg><w lemma="d/6629" n="0.0.0" morph="HTd/Ncbsa" id="03B4a">הַ/צֹּ֛אן</w>
+          <w lemma="b/6187" morph="HR/Ncmsc/Sp2ms" id="03KJD">בְּ/עֶרְכְּ/ךָ֥</w>
+          <w lemma="l/817" n="0.0" morph="HR/Ncmsa" id="03wfG">לְ/אָשָׁ֖ם</w>
+          <w lemma="413" morph="HR" id="03QVj">אֶל</w><seg type="x-maqqef">־</seg><w lemma="d/3548" n="0" morph="HTd/Ncmsa" id="03tLr">הַ/כֹּהֵֽן</w><seg type="x-sof-pasuq">׃</seg>
+        </verse>
+        <verse osisID="Lev.5.26">
+          <note>KJV:Lev.6.7</note>
+          <w lemma="c/3722 a" morph="HC/Vpq3ms" id="03xhW">וְ/כִפֶּ֨ר</w>
+          <w lemma="5921 a" morph="HR/Sp3ms" id="03UrB">עָלָ֧י/ו</w>
+          <w lemma="d/3548" n="1.0.0" morph="HTd/Ncmsa" id="03NGV">הַ/כֹּהֵ֛ן</w>
+          <w lemma="l/6440" morph="HR/Ncbpc" id="03GWv">לִ/פְנֵ֥י</w>
+          <w lemma="3068" n="1.0" morph="HNp" id="03Eei">יְהוָ֖ה</w>
+          <w lemma="c/5545" morph="HC/VNq3ms" id="03L97">וְ/נִסְלַ֣ח</w>
+          <w lemma="l" n="1" morph="HR/Sp3ms" id="03uSP">ל֑/וֹ</w>
+          <w lemma="5921 a" morph="HR" id="03vkL">עַל</w><seg type="x-maqqef">־</seg><w lemma="259" n="0.0.0" morph="HAcfsa" id="0364X">אַחַ֛ת</w>
+          <w lemma="m/3605" morph="HR/Ncmsa" id="03UXX">מִ/כֹּ֥ל</w>
+          <w lemma="834 a" morph="HTr" id="03mec">אֲשֶֽׁר</w><seg type="x-maqqef">־</seg><w lemma="6213 a" n="0.0" morph="HVqi3ms" id="03oQV">יַעֲשֶׂ֖ה</w>
+          <w lemma="l/819" morph="HR/Ncfsa" id="03NrV">לְ/אַשְׁמָ֥ה</w>
+          <w lemma="b" n="0" morph="HR/Sp3fs" id="03am3">בָֽ/הּ</w><seg type="x-sof-pasuq">׃</seg>
+          <seg type="x-pe">פ</seg>
+        </verse>
+      </chapter>
+<chapter osisID="Lev.6">
+        <verse osisID="Lev.6.1">
+          <note>KJV:Lev.6.8</note>
+          <w lemma="c/1696" morph="HC/Vpw3ms" id="03pwA">וַ/יְדַבֵּ֥ר</w>
+          <w lemma="3068" n="0.0" morph="HNp" id="03tJ1">יְהוָ֖ה</w>
+          <w lemma="413" morph="HR" id="03wT4">אֶל</w><seg type="x-maqqef">־</seg><w lemma="4872" morph="HNp" id="034QP">מֹשֶׁ֥ה</w>
+          <w lemma="l/559" n="0" morph="HR/Vqc" id="03esN">לֵּ/אמֹֽר</w><seg type="x-sof-pasuq">׃</seg>
+        </verse>
+        <verse osisID="Lev.6.2">
+          <note>KJV:Lev.6.9</note>
+          <w lemma="6680" morph="HVpv2ms" id="03tos">צַ֤ו</w>
+          <w lemma="853" morph="HTo" id="03YNQ">אֶֽת</w><seg type="x-maqqef">־</seg><w lemma="175" n="1.1.0" morph="HNp" id="03H41">אַהֲרֹן֙</w>
+          <w lemma="c/853" morph="HC/To" id="03uyq">וְ/אֶת</w><seg type="x-maqqef">־</seg><w lemma="1121 a" morph="HNcmpc/Sp3ms" id="03i8S">בָּנָ֣י/ו</w>
+          <w lemma="l/559" n="1.1" morph="HR/Vqc" id="036z9">לֵ/אמֹ֔ר</w>
+          <w lemma="2063" morph="HPdxfs" id="035Py">זֹ֥את</w>
+          <w lemma="8451" n="1.0" morph="HNcfsc" id="03AHL">תּוֹרַ֖ת</w>
+          <w lemma="d/5930 a" n="1" morph="HTd/Ncfsa" id="03xF2">הָ/עֹלָ֑ה</w>
+          <w lemma="1931" morph="HPp3fs" id="03rbR">הִ֣וא</w>
+          <w lemma="d/5930 a" n="0.1.0.0" morph="HTd/Ncfsa" id="03deN">הָ/עֹלָ֡ה</w>
+          <w lemma="5921 a" morph="HR" id="03m4c">עַל֩</w>
+          <w lemma="4169" morph="HNcfsa" id="03Lrp">מוֹקְדָ֨ה</w>
+          <w lemma="5921 a" morph="HR" id="03c4q">עַל</w><seg type="x-maqqef">־</seg><w lemma="d/4196" morph="HTd/Ncmsa" id="03xqq">הַ/מִּזְבֵּ֤חַ</w>
+          <w lemma="3605" morph="HNcmsc" id="03XdH">כָּל</w><seg type="x-maqqef">־</seg><w lemma="d/3915" n="0.1.0" morph="HTd/Ncmsa" id="03NvG">הַ/לַּ֨יְלָה֙</w>
+          <w lemma="5704" morph="HR" id="03vnB">עַד</w><seg type="x-maqqef">־</seg><w lemma="d/1242" n="0.1" morph="HTd/Ncmsa" id="03U2p">הַ/בֹּ֔קֶר</w>
+          <w lemma="c/784" morph="HC/Ncbsc" id="03SG8">וְ/אֵ֥שׁ</w>
+          <w lemma="d/4196" n="0.0" morph="HTd/Ncmsa" id="03kbN">הַ/מִּזְבֵּ֖חַ</w>
+          <w lemma="3344" morph="HVHi3fs" id="036mC">תּ֥וּקַד</w>
+          <w lemma="b" n="0" morph="HR/Sp3ms" id="03jug">בּֽ/וֹ</w><seg type="x-sof-pasuq">׃</seg>
+        </verse>
+        <verse osisID="Lev.6.3">
+          <note>KJV:Lev.6.10</note>
+          <w lemma="c/3847" morph="HC/Vqq3ms" id="03Vkq">וְ/לָבַ֨שׁ</w>
+          <w lemma="d/3548" n="1.1.1.0" morph="HTd/Ncmsa" id="03kRy">הַ/כֹּהֵ֜ן</w>
+          <w lemma="4055" morph="HNcmsc/Sp3ms" id="034Jr">מִדּ֣/וֹ</w>
+          <w lemma="906" n="1.1.1" morph="HNcmsa" id="03AJD">בַ֗ד</w>
+          <w lemma="c/4370" morph="HC/Ncmdc" id="03w7S">וּ/מִֽכְנְסֵי</w><seg type="x-maqqef">־</seg><w lemma="906" n="1.1.0" morph="HNcmsa" id="03bwc">בַד֮</w>
+          <w lemma="3847" morph="HVqi3ms" id="03tSL">יִלְבַּ֣שׁ</w>
+          <w lemma="5921 a" morph="HR" id="03HZZ">עַל</w><seg type="x-maqqef">־</seg><w lemma="1320" n="1.1" morph="HNcmsc/Sp3ms" id="03Bo3">בְּשָׂר/וֹ֒</w>
+          <w lemma="c/7311 a" morph="HC/Vhq3ms" id="03Mos">וְ/הֵרִ֣ים</w>
+          <w lemma="853" morph="HTo" id="03JJB">אֶת</w><seg type="x-maqqef">־</seg><w lemma="d/1880" n="1.0.1" morph="HTd/Ncmsa" id="03yAj">הַ/דֶּ֗שֶׁן</w>
+          <w lemma="834 a" morph="HTr" id="03Gon">אֲשֶׁ֨ר</w>
+          <w lemma="398" morph="HVqi3fs" id="03Fu4">תֹּאכַ֥ל</w>
+          <w lemma="d/784" n="1.0.0" morph="HTd/Ncbsa" id="03UxF">הָ/אֵ֛שׁ</w>
+          <w lemma="853" morph="HTo" id="03u5M">אֶת</w><seg type="x-maqqef">־</seg><w lemma="d/5930 a" n="1.0" morph="HTd/Ncfsa" id="03jQ2">הָ/עֹלָ֖ה</w>
+          <w lemma="5921 a" morph="HR" id="0326m">עַל</w><seg type="x-maqqef">־</seg><w lemma="d/4196" n="1" morph="HTd/Ncmsa" id="03pu5">הַ/מִּזְבֵּ֑חַ</w>
+          <w lemma="c/7760 a" n="0.1" morph="HC/Vqq3ms/Sp3ms" id="03eof">וְ/שָׂמ֕/וֹ</w>
+          <w lemma="681" n="0.0" morph="HR" id="034Th">אֵ֖צֶל</w>
+          <w lemma="d/4196" n="0" morph="HTd/Ncmsa" id="03x6W">הַ/מִּזְבֵּֽחַ</w><seg type="x-sof-pasuq">׃</seg>
+        </verse>
+        <verse osisID="Lev.6.4">
+          <note>KJV:Lev.6.11</note>
+          <w lemma="c/6584" n="1.1.0" morph="HC/Vqq3ms" id="03Dux">וּ/פָשַׁט֙</w>
+          <w lemma="853" morph="HTo" id="03txJ">אֶת</w><seg type="x-maqqef">־</seg><w lemma="899 b" n="1.1" morph="HNcmpc/Sp3ms" id="03pBm">בְּגָדָ֔י/ו</w>
+          <w lemma="c/3847" n="1.0" morph="HC/Vqq3ms" id="03HLf">וְ/לָבַ֖שׁ</w>
+          <w lemma="899 b" morph="HNcmpa" id="03gJx">בְּגָדִ֣ים</w>
+          <w lemma="312" n="1" morph="HAampa" id="03rPn">אֲחֵרִ֑ים</w>
+          <w lemma="c/3318" morph="HC/Vhq3ms" id="03BPG">וְ/הוֹצִ֤יא</w>
+          <w lemma="853" morph="HTo" id="03jZJ">אֶת</w><seg type="x-maqqef">־</seg><w lemma="d/1880" n="0.1.0" morph="HTd/Ncmsa" id="03xoW">הַ/דֶּ֨שֶׁן֙</w>
+          <w lemma="413" morph="HR" id="03ZXZ">אֶל</w><seg type="x-maqqef">־</seg><w lemma="m/2351" morph="HR/Ncmsa" id="03ybM">מִ/ח֣וּץ</w>
+          <w lemma="l/4264" n="0.1" morph="HRd/Ncbsa" id="03JT8">לַֽ/מַּחֲנֶ֔ה</w>
+          <w lemma="413" morph="HR" id="03T2X">אֶל</w><seg type="x-maqqef">־</seg><w lemma="4725" n="0.0" morph="HNcmsa" id="032GL">מָק֖וֹם</w>
+          <w lemma="2889" n="0" morph="HAamsa" id="03e2V">טָהֽוֹר</w><seg type="x-sof-pasuq">׃</seg>
+        </verse>
+        <verse osisID="Lev.6.5">
+          <note>KJV:Lev.6.12</note>
+          <w lemma="c/d/784" morph="HC/Td/Ncbsa" id="03dGs">וְ/הָ/אֵ֨שׁ</w>
+          <w lemma="5921 a" morph="HR" id="032Mh">עַל</w><seg type="x-maqqef">־</seg><w lemma="d/4196" morph="HTd/Ncmsa" id="03J1i">הַ/מִּזְבֵּ֤חַ</w>
+          <w lemma="3344" morph="HVHi3fs" id="03xua">תּֽוּקַד</w><seg type="x-maqqef">־</seg><w lemma="b" n="1.1.0" morph="HR/Sp3ms" id="037BX">בּ/וֹ֙</w>
+          <w lemma="3808" morph="HTn" id="03mim">לֹ֣א</w>
+          <w lemma="3518" n="1.1" morph="HVqi3fs" id="03Hbd">תִכְבֶּ֔ה</w>
+          <w lemma="c/1197 a" morph="HC/Vpq3ms" id="03SSi">וּ/בִעֵ֨ר</w>
+          <w lemma="5921 a" morph="HR/Sp3fs" id="03iS2">עָלֶ֧י/הָ</w>
+          <w lemma="d/3548" n="1.0.0" morph="HTd/Ncmsa" id="03Ua3">הַ/כֹּהֵ֛ן</w>
+          <w lemma="6086" n="1.0" morph="HNcmpa" id="03X8d">עֵצִ֖ים</w>
+          <w lemma="b/1242" morph="HRd/Ncmsa" id="03ASF">בַּ/בֹּ֣קֶר</w>
+          <w lemma="b/1242" n="1" morph="HRd/Ncmsa" id="03qNw">בַּ/בֹּ֑קֶר</w>
+          <w lemma="c/6186 a" morph="HC/Vqq3ms" id="033PW">וְ/עָרַ֤ךְ</w>
+          <w lemma="5921 a" n="0.1.0" morph="HR/Sp3fs" id="03ZDB">עָלֶ֨י/הָ֙</w>
+          <w lemma="d/5930 a" n="0.1" morph="HTd/Ncfsa" id="03Fr5">הָֽ/עֹלָ֔ה</w>
+          <w lemma="c/6999 a" morph="HC/Vhq3ms" id="0331V">וְ/הִקְטִ֥יר</w>
+          <w lemma="5921 a" n="0.0" morph="HR/Sp3fs" id="03iWv">עָלֶ֖י/הָ</w>
+          <w lemma="2459" morph="HNcmpc" id="03vzh">חֶלְבֵ֥י</w>
+          <w lemma="d/8002" n="0" morph="HTd/Ncmpa" id="03G27">הַ/שְּׁלָמִֽים</w><seg type="x-sof-pasuq">׃</seg>
+        </verse>
+        <verse osisID="Lev.6.6">
+          <note>KJV:Lev.6.13</note>
+          <w lemma="784" n="0.0.1" morph="HNcbsa" id="03Jbv">אֵ֗שׁ</w>
+          <w lemma="8548" n="0.0.0" morph="HNcmsa" id="03oWA">תָּמִ֛יד</w>
+          <w lemma="3344" morph="HVHi3fs" id="03ZK9">תּוּקַ֥ד</w>
+          <w lemma="5921 a" morph="HR" id="03yjm">עַל</w><seg type="x-maqqef">־</seg><w lemma="d/4196" n="0.0" morph="HTd/Ncmsa" id="03yxA">הַ/מִּזְבֵּ֖חַ</w>
+          <w lemma="3808" morph="HTn" id="037ug">לֹ֥א</w>
+          <w lemma="3518" n="0" morph="HVqi3fs" id="03PGz">תִכְבֶֽה</w><seg type="x-sof-pasuq">׃</seg>
+          <note n="1">BHS has been faithful to the Leningrad Codex where there might be a question of the validity of the form and we keep the same form as BHS. </note>
+          <seg type="x-samekh">ס</seg>
+        </verse>
+        <verse osisID="Lev.6.7">
+          <note>KJV:Lev.6.14</note>
+          <w lemma="c/2063" morph="HC/Pdxfs" id="03wpp">וְ/זֹ֥את</w>
+          <w lemma="8451" n="1.0" morph="HNcfsc" id="03PeV">תּוֹרַ֖ת</w>
+          <w lemma="d/4503" n="1" morph="HTd/Ncfsa" id="03zGh">הַ/מִּנְחָ֑ה</w>
+          <w lemma="7126" morph="HVha" id="038sY">הַקְרֵ֨ב</w>
+          <w lemma="853" morph="HTo/Sp3fs" id="03Jdo">אֹתָ֤/הּ</w>
+          <w lemma="1121 a" morph="HNcmpc" id="036E3">בְּנֵֽי</w><seg type="x-maqqef">־</seg><w lemma="175" n="0.1.0" morph="HNp" id="036P5">אַהֲרֹן֙</w>
+          <w lemma="l/6440" morph="HR/Ncbpc" id="03apQ">לִ/פְנֵ֣י</w>
+          <w lemma="3068" n="0.1" morph="HNp" id="03BqY">יְהוָ֔ה</w>
+          <w lemma="413" morph="HR" id="0349o">אֶל</w><seg type="x-maqqef">־</seg><w lemma="6440" n="0.0" morph="HNcbpc" id="03fF6">פְּנֵ֖י</w>
+          <w lemma="d/4196" n="0" morph="HTd/Ncmsa" id="0392K">הַ/מִּזְבֵּֽחַ</w><seg type="x-sof-pasuq">׃</seg>
+        </verse>
+        <verse osisID="Lev.6.8">
+          <note>KJV:Lev.6.15</note>
+          <w lemma="c/7311 a" morph="HC/Vhq3ms" id="03tGz">וְ/הֵרִ֨ים</w>
+          <w lemma="4480 a" n="1.2.1.0" morph="HR/Sp1cp" id="03YrC">מִמֶּ֜/נּוּ</w>
+          <w lemma="b/7062" n="1.2.1" morph="HR/Ncmsc/Sp3ms" id="03VrZ">בְּ/קֻמְצ֗/וֹ</w>
+          <w lemma="m/5560" morph="HR/Ncfsc" id="03C6S">מִ/סֹּ֤לֶת</w>
+          <w lemma="d/4503" n="1.2.0" morph="HTd/Ncfsa" id="03vxb">הַ/מִּנְחָה֙</w>
+          <w lemma="c/m/8081" n="1.2" morph="HC/R/Ncmsc/Sp3fs" id="03kjb">וּ/מִ/שַּׁמְנָ֔/הּ</w>
+          <w lemma="c/853" n="1.1.0" morph="HC/To" id="032Vu">וְ/אֵת֙</w>
+          <w lemma="3605" morph="HNcmsc" id="03L3Q">כָּל</w><seg type="x-maqqef">־</seg><w lemma="d/3828" n="1.1" morph="HTd/Ncfsa" id="03HGZ">הַ/לְּבֹנָ֔ה</w>
+          <w lemma="834 a" n="1.0" morph="HTr" id="0364C">אֲשֶׁ֖ר</w>
+          <w lemma="5921 a" morph="HR" id="036RY">עַל</w><seg type="x-maqqef">־</seg><w lemma="d/4503" n="1" morph="HTd/Ncfsa" id="03fA1">הַ/מִּנְחָ֑ה</w>
+          <w lemma="c/6999 a" morph="HC/Vhq3ms" id="03pXr">וְ/הִקְטִ֣יר</w>
+          <w lemma="d/4196" n="0.0.1" morph="HTd/Ncmsa" id="03WEX">הַ/מִּזְבֵּ֗חַ</w>
+          <w lemma="7381" morph="HNcmsc" id="03e9D">רֵ֧יחַ</w>
+          <w lemma="5207" n="0.0.0" morph="HNcmsa" id="03peZ">נִיחֹ֛חַ</w>
+          <w lemma="234" n="0.0" morph="HNcfsc/Sp3fs" id="03CNe">אַזְכָּרָתָ֖/הּ</w>
+          <w lemma="l/3068" n="0" morph="HR/Np" id="03nm5">לַ/יהוָֽה</w><seg type="x-sof-pasuq">׃</seg>
+        </verse>
+        <verse osisID="Lev.6.9">
+          <note>KJV:Lev.6.16</note>
+          <w lemma="c/d/3498" morph="HC/Td/VNrfsa" id="03orh">וְ/הַ/נּוֹתֶ֣רֶת</w>
+          <w lemma="4480 a" n="1.1" morph="HR/Sp3fs" id="03Acg">מִמֶּ֔/נָּה</w>
+          <w lemma="398" n="1.0" morph="HVqi3mp" id="03D85">יֹאכְל֖וּ</w>
+          <w lemma="175" morph="HNp" id="03BUn">אַהֲרֹ֣ן</w>
+          <w lemma="c/1121 a" n="1" morph="HC/Ncmpc/Sp3ms" id="03UF1">וּ/בָנָ֑י/ו</w>
+          <w lemma="4682" morph="HNcfpa" id="03zco">מַצּ֤וֹת</w>
+          <w lemma="398" n="0.1.0" morph="HVNi3fs" id="03GBT">תֵּֽאָכֵל֙</w>
+          <w lemma="b/4725" morph="HR/Ncmsa" id="03h66">בְּ/מָק֣וֹם</w>
+          <w lemma="6918" n="0.1" morph="HAamsa" id="036Dk">קָדֹ֔שׁ</w>
+          <w lemma="b/2691 a" morph="HR/Ncbsc" id="03r7r">בַּ/חֲצַ֥ר</w>
+          <w lemma="168" morph="HNcmsc" id="03oJg">אֹֽהֶל</w><seg type="x-maqqef">־</seg><w lemma="4150" n="0.0" morph="HNcmsa" id="03me1">מוֹעֵ֖ד</w>
+          <w lemma="398" n="0" morph="HVqi3mp/Sp3fs" id="03oxa">יֹאכְלֽוּ/הָ</w><seg type="x-sof-pasuq">׃</seg>
+        </verse>
+        <verse osisID="Lev.6.10">
+          <note>KJV:Lev.6.17</note>
+          <w lemma="3808" morph="HTn" id="03YiJ">לֹ֤א</w>
+          <w lemma="644" n="1.1.0" morph="HVNi3fs" id="03Ypk">תֵאָפֶה֙</w>
+          <w lemma="2557 a" n="1.1" morph="HNcmsa" id="03C33">חָמֵ֔ץ</w>
+          <w lemma="2506 a" n="1.0.0" morph="HNcmsc/Sp3mp" id="03W8V">חֶלְקָ֛/ם</w>
+          <w lemma="5414" morph="HVqp1cs" id="032Z4">נָתַ֥תִּי</w>
+          <w lemma="853" n="1.0" morph="HTo/Sp3fs" id="03uX2">אֹתָ֖/הּ</w>
+          <w lemma="m/801" n="1" morph="HR/Ncmpc/Sp1cs" id="03TPk">מֵ/אִשָּׁ֑/י</w>
+          <w lemma="6944" morph="HNcmsc" id="03hdw">קֹ֤דֶשׁ</w>
+          <w lemma="6944" n="0.1.0" morph="HNcmpa" id="03LaJ">קָֽדָשִׁים֙</w>
+          <w lemma="1931" n="0.1" morph="HPp3fs" id="03ZkJ">הִ֔וא</w>
+          <w lemma="k/2403 b" n="0.0" morph="HRd/Ncfsa" id="03rrP">כַּ/חַטָּ֖את</w>
+          <w lemma="c/k/817" n="0" morph="HC/Rd/Ncmsa" id="03fqW">וְ/כָ/אָשָֽׁם</w><seg type="x-sof-pasuq">׃</seg>
+        </verse>
+        <verse osisID="Lev.6.11">
+          <note>KJV:Lev.6.18</note>
+          <w lemma="3605" morph="HNcmsc" id="03sNS">כָּל</w><seg type="x-maqqef">־</seg><w lemma="2145" n="1.2.0.0" morph="HAamsa" id="03Rij">זָכָ֞ר</w>
+          <w lemma="b/1121 a" morph="HR/Ncmpc" id="03rq9">בִּ/בְנֵ֤י</w>
+          <w lemma="175" n="1.2.0" morph="HNp" id="032pQ">אַהֲרֹן֙</w>
+          <w lemma="398" n="1.2" morph="HVqi3ms/Sp3fs" id="03hDH">יֹֽאכֲלֶ֔/נָּה</w>
+          <w lemma="2706" morph="HNcmsc" id="03zCX">חָק</w><seg type="x-maqqef">־</seg><w lemma="5769" n="1.1.0" morph="HNcmsa" id="03BTq">עוֹלָם֙</w>
+          <w lemma="l/1755" n="1.1" morph="HR/Ncmpc/Sp2mp" id="03qmD">לְ/דֹרֹ֣תֵי/כֶ֔ם</w>
+          <w lemma="m/801" n="1.0" morph="HR/Ncmpc" id="03T54">מֵ/אִשֵּׁ֖י</w>
+          <w lemma="3068" n="1" morph="HNp" id="03KK7">יְהוָ֑ה</w>
+          <w lemma="3605" n="0.0.0" morph="HNcmsa" id="03xrB">כֹּ֛ל</w>
+          <w lemma="834 a" morph="HTr" id="032tb">אֲשֶׁר</w><seg type="x-maqqef">־</seg><w lemma="5060" morph="HVqi3ms" id="03AAU">יִגַּ֥ע</w>
+          <w lemma="b" n="0.0" morph="HR/Sp3mp" id="03fKo">בָּ/הֶ֖ם</w>
+          <w lemma="6942" n="0" morph="HVqi3ms" id="03hrP">יִקְדָּֽשׁ</w><seg type="x-sof-pasuq">׃</seg>
+          <seg type="x-pe">פ</seg>
+        </verse>
+        <verse osisID="Lev.6.12">
+          <note>KJV:Lev.6.19</note>
+          <w lemma="c/1696" morph="HC/Vpw3ms" id="03NXB">וַ/יְדַבֵּ֥ר</w>
+          <w lemma="3068" n="0.0" morph="HNp" id="03cv9">יְהוָ֖ה</w>
+          <w lemma="413" morph="HR" id="038HL">אֶל</w><seg type="x-maqqef">־</seg><w lemma="4872" morph="HNp" id="03sDr">מֹשֶׁ֥ה</w>
+          <w lemma="l/559" n="0" morph="HR/Vqc" id="03Xyc">לֵּ/אמֹֽר</w><seg type="x-sof-pasuq">׃</seg>
+        </verse>
+        <verse osisID="Lev.6.13">
+          <note>KJV:Lev.6.20</note>
+          <w lemma="2088" n="1.1.1.1" morph="HPdxms" id="03nYo">זֶ֡ה</w>
+          <w lemma="7133 a" morph="HNcmsc" id="03pow">קָרְבַּן֩</w>
+          <w lemma="175" morph="HNp" id="03j9W">אַהֲרֹ֨ן</w>
+          <w lemma="c/1121 a" n="1.1.1.0" morph="HC/Ncmpc/Sp3ms" id="03c3J">וּ/בָנָ֜י/ו</w>
+          <w lemma="834 a" morph="HTr" id="03a5b">אֲשֶׁר</w><seg type="x-maqqef">־</seg><w lemma="7126" morph="HVhi3mp" id="03wEY">יַקְרִ֣יבוּ</w>
+          <w lemma="l/3068" n="1.1.1" morph="HR/Np" id="03EQ4">לַֽ/יהוָ֗ה</w>
+          <w lemma="b/3117" n="1.1.0" morph="HR/Ncmsc" id="03avL">בְּ/יוֹם֙</w>
+          <w lemma="4886" morph="HVNc" id="037ej">הִמָּשַׁ֣ח</w>
+          <w lemma="853" n="1.1" morph="HTo/Sp3ms" id="03amD">אֹת֔/וֹ</w>
+          <w lemma="6224" morph="HAofsc" id="03VUr">עֲשִׂירִ֨ת</w>
+          <w lemma="d/374" morph="HTd/Ncfsa" id="03yB6">הָ/אֵפָ֥ה</w>
+          <w lemma="5560" n="1.0.0" morph="HNcfsa" id="03c5N">סֹ֛לֶת</w>
+          <w lemma="4503" n="1.0" morph="HNcfsa" id="03T55">מִנְחָ֖ה</w>
+          <w lemma="8548" n="1" morph="HNcmsa" id="03peT">תָּמִ֑יד</w>
+          <w lemma="4276" morph="HNcfsc/Sp3fs" id="03Ksj">מַחֲצִיתָ֣/הּ</w>
+          <w lemma="b/1242" n="0.1" morph="HRd/Ncmsa" id="03Z3e">בַּ/בֹּ֔קֶר</w>
+          <w lemma="c/4276" n="0.0" morph="HC/Ncfsc/Sp3fs" id="03Kzf">וּ/מַחֲצִיתָ֖/הּ</w>
+          <w lemma="b/6153" n="0" morph="HRd/Ncmsa" id="03orc">בָּ/עָֽרֶב</w><seg type="x-sof-pasuq">׃</seg>
+        </verse>
+        <verse osisID="Lev.6.14">
+          <note>KJV:Lev.6.21</note>
+          <w lemma="5921 a" morph="HR" id="0362Y">עַֽל</w><seg type="x-maqqef">־</seg><w lemma="4227" n="1.0.1" morph="HNcfsa" id="03k5t">מַחֲבַ֗ת</w>
+          <w lemma="b/8081" n="1.0.0" morph="HRd/Ncmsa" id="03KZM">בַּ/שֶּׁ֛מֶן</w>
+          <w lemma="6213 a" n="1.0" morph="HVNi3fs" id="03rez">תֵּעָשֶׂ֖ה</w>
+          <w lemma="7246" morph="HVHsfsa" id="03HUJ">מֻרְבֶּ֣כֶת</w>
+          <w lemma="935" n="1" morph="HVhi2ms/Sp3fs" id="03psq">תְּבִיאֶ֑/נָּה</w>
+          <w lemma="8601" n="0.1.0" morph="HNcmpc" id="03WRG">תֻּפִינֵי֙</w>
+          <w lemma="4503" morph="HNcfsc" id="03wbu">מִנְחַ֣ת</w>
+          <w lemma="6595 a" n="0.1" morph="HNcfpa" id="03Bav">פִּתִּ֔ים</w>
+          <w lemma="7126" morph="HVhi2ms" id="03GVi">תַּקְרִ֥יב</w>
+          <w lemma="7381" morph="HNcmsc" id="03Csn">רֵֽיחַ</w><seg type="x-maqqef">־</seg><w lemma="5207" n="0.0" morph="HNcmsa" id="03R9z">נִיחֹ֖חַ</w>
+          <w lemma="l/3068" n="0" morph="HR/Np" id="03tn3">לַ/יהוָֽה</w><seg type="x-sof-pasuq">׃</seg>
+        </verse>
+        <verse osisID="Lev.6.15">
+          <note>KJV:Lev.6.22</note>
+          <w lemma="c/d/3548" morph="HC/Td/Ncmsa" id="03uiF">וְ/הַ/כֹּהֵ֨ן</w>
+          <w lemma="d/4899" morph="HTd/Ncmsa" id="03hmQ">הַ/מָּשִׁ֧יחַ</w>
+          <w lemma="8478" n="1.0.0" morph="HR/Sp3ms" id="03pj9">תַּחְתָּ֛י/ו</w>
+          <w lemma="m/1121 a" n="1.0" morph="HR/Ncmpc/Sp3ms" id="03gza">מִ/בָּנָ֖י/ו</w>
+          <w lemma="6213 a" morph="HVqi3ms" id="03nh4">יַעֲשֶׂ֣ה</w>
+          <w lemma="853" n="1" morph="HTo/Sp3fs" id="03yip">אֹתָ֑/הּ</w>
+          <w lemma="2706" morph="HNcmsc" id="03yhX">חָק</w><seg type="x-maqqef">־</seg><w lemma="5769" n="0.1" morph="HNcmsa" id="03Rr8">עוֹלָ֕ם</w>
+          <w lemma="l/3068" n="0.0" morph="HR/Np" id="03q3q">לַ/יהוָ֖ה</w>
+          <w lemma="3632" morph="HAamsa" id="03zBj">כָּלִ֥יל</w>
+          <w lemma="6999 a" n="0" morph="HVHi3fs" id="03mM8">תָּקְטָֽר</w><seg type="x-sof-pasuq">׃</seg>
+        </verse>
+        <verse osisID="Lev.6.16">
+          <note>KJV:Lev.6.23</note>
+          <w lemma="c/3605" morph="HC/Ncmsc" id="03Boi">וְ/כָל</w><seg type="x-maqqef">־</seg><w lemma="4503" morph="HNcfsc" id="039tu">מִנְחַ֥ת</w>
+          <w lemma="3548" n="0.0.0" morph="HNcmsa" id="03cJ2">כֹּהֵ֛ן</w>
+          <w lemma="3632" morph="HAamsa" id="03qwa">כָּלִ֥יל</w>
+          <w lemma="1961" n="0.0" morph="HVqi3fs" id="03U6p">תִּהְיֶ֖ה</w>
+          <w lemma="3808" morph="HTn" id="03gi1">לֹ֥א</w>
+          <w lemma="398" n="0" morph="HVNi3fs" id="03zuP">תֵאָכֵֽל</w><seg type="x-sof-pasuq">׃</seg>
+          <seg type="x-pe">פ</seg>
+        </verse>
+        <verse osisID="Lev.6.17">
+          <note>KJV:Lev.6.24</note>
+          <w lemma="c/1696" morph="HC/Vpw3ms" id="03RH3">וַ/יְדַבֵּ֥ר</w>
+          <w lemma="3068" n="0.0" morph="HNp" id="03tap">יְהוָ֖ה</w>
+          <w lemma="413" morph="HR" id="03dpu">אֶל</w><seg type="x-maqqef">־</seg><w lemma="4872" morph="HNp" id="03bEm">מֹשֶׁ֥ה</w>
+          <w lemma="l/559" n="0" morph="HR/Vqc" id="03jsC">לֵּ/אמֹֽר</w><seg type="x-sof-pasuq">׃</seg>
+        </verse>
+        <verse osisID="Lev.6.18">
+          <note>KJV:Lev.6.25</note>
+          <w lemma="1696" morph="HVpv2ms" id="03VLV">דַּבֵּ֤ר</w>
+          <w lemma="413" morph="HR" id="03RYi">אֶֽל</w><seg type="x-maqqef">־</seg><w lemma="175" n="1.1.0" morph="HNp" id="03VMS">אַהֲרֹן֙</w>
+          <w lemma="c/413" morph="HC/R" id="03WwP">וְ/אֶל</w><seg type="x-maqqef">־</seg><w lemma="1121 a" morph="HNcmpc/Sp3ms" id="039hJ">בָּנָ֣י/ו</w>
+          <w lemma="l/559" n="1.1" morph="HR/Vqc" id="03wDc">לֵ/אמֹ֔ר</w>
+          <w lemma="2063" morph="HPdxfs" id="031ME">זֹ֥את</w>
+          <w lemma="8451" n="1.0" morph="HNcfsc" id="03bxs">תּוֹרַ֖ת</w>
+          <w lemma="d/2403 b" n="1" morph="HTd/Ncfsa" id="03Eya">הַֽ/חַטָּ֑את</w>
+          <w lemma="b/4725" n="0.1.0.1" morph="HR/Ncmsc" id="03bTU">בִּ/מְק֡וֹם</w>
+          <w lemma="834 a" morph="HTr" id="03Wzj">אֲשֶׁר֩</w>
+          <w lemma="7819 a" morph="HVNi3fs" id="03xVG">תִּשָּׁחֵ֨ט</w>
+          <w lemma="d/5930 a" n="0.1.0.0" morph="HTd/Ncfsa" id="03Ehm">הָ/עֹלָ֜ה</w>
+          <w lemma="7819 a" morph="HVNi3fs" id="03CAK">תִּשָּׁחֵ֤ט</w>
+          <w lemma="d/2403 b" n="0.1.0" morph="HTd/Ncfsa" id="03o3f">הַֽ/חַטָּאת֙</w>
+          <w lemma="l/6440" morph="HR/Ncbpc" id="03e88">לִ/פְנֵ֣י</w>
+          <w lemma="3068" n="0.1" morph="HNp" id="03f25">יְהוָ֔ה</w>
+          <w lemma="6944" morph="HNcmsc" id="03Hww">קֹ֥דֶשׁ</w>
+          <w lemma="6944" n="0.0" morph="HNcmpa" id="03TVz">קָֽדָשִׁ֖ים</w>
+          <w lemma="1931" n="0" morph="HPp3fs" id="03LRb">הִֽוא</w><seg type="x-sof-pasuq">׃</seg>
+        </verse>
+        <verse osisID="Lev.6.19">
+          <note>KJV:Lev.6.26</note>
+          <w lemma="d/3548" n="1.0.0" morph="HTd/Ncmsa" id="03HAt">הַ/כֹּהֵ֛ן</w>
+          <w lemma="d/2398" morph="HTd/Vprmsa" id="03nGv">הַֽ/מְחַטֵּ֥א</w>
+          <w lemma="853" n="1.0" morph="HTo/Sp3fs" id="03iiv">אֹתָ֖/הּ</w>
+          <w lemma="398" n="1" morph="HVqi3ms/Sp3fs" id="03CVL">יֹאכֲלֶ֑/נָּה</w>
+          <w lemma="b/4725" morph="HR/Ncmsa" id="039vz">בְּ/מָק֤וֹם</w>
+          <w lemma="6918" n="0.1.0" morph="HAamsa" id="03NTb">קָדֹשׁ֙</w>
+          <w lemma="398" n="0.1" morph="HVNi3fs" id="03cvb">תֵּֽאָכֵ֔ל</w>
+          <w lemma="b/2691 a" n="0.0" morph="HR/Ncbsc" id="03B7J">בַּ/חֲצַ֖ר</w>
+          <w lemma="168" morph="HNcmsc" id="03XBu">אֹ֥הֶל</w>
+          <w lemma="4150" n="0" morph="HNcmsa" id="03uMM">מוֹעֵֽד</w><seg type="x-sof-pasuq">׃</seg>
+        </verse>
+        <verse osisID="Lev.6.20">
+          <note>KJV:Lev.6.27</note>
+          <w lemma="3605" n="1.0.0" morph="HNcmsa" id="03XBy">כֹּ֛ל</w>
+          <w lemma="834 a" morph="HTr" id="03Gch">אֲשֶׁר</w><seg type="x-maqqef">־</seg><w lemma="5060" morph="HVqi3ms" id="03tZs">יִגַּ֥ע</w>
+          <w lemma="b/1320" n="1.0" morph="HR/Ncmsc/Sp3fs" id="03Sx5">בִּ/בְשָׂרָ֖/הּ</w>
+          <w lemma="6942" n="1" morph="HVqi3ms" id="03mYa">יִקְדָּ֑שׁ</w>
+          <w lemma="c/834 a" morph="HC/Tr" id="03Fc9">וַ/אֲשֶׁ֨ר</w>
+          <w lemma="5137 a" morph="HVqi3ms" id="0363V">יִזֶּ֤ה</w>
+          <w lemma="m/1818" n="0.2.0" morph="HR/Ncmsc/Sp3fs" id="03xVx">מִ/דָּמָ/הּ֙</w>
+          <w lemma="5921 a" morph="HR" id="03ZMa">עַל</w><seg type="x-maqqef">־</seg><w lemma="d/899 b" n="0.2" morph="HTd/Ncmsa" id="03K9n">הַ/בֶּ֔גֶד</w>
+          <w lemma="834 a" n="0.1.0" morph="HTr" id="03rsj">אֲשֶׁר֙</w>
+          <w lemma="5137 a" morph="HVqi3ms" id="03QzN">יִזֶּ֣ה</w>
+          <w lemma="5921 a" n="0.1" morph="HR/Sp3fs" id="03zQg">עָלֶ֔י/הָ</w>
+          <w lemma="3526" n="0.0" morph="HVpi2ms" id="03s54">תְּכַבֵּ֖ס</w>
+          <w lemma="b/4725" morph="HR/Ncmsa" id="03ZxQ">בְּ/מָק֥וֹם</w>
+          <w lemma="6918" n="0" morph="HAamsa" id="03mBQ">קָדֹֽשׁ</w><seg type="x-sof-pasuq">׃</seg>
+        </verse>
+        <verse osisID="Lev.6.21">
+          <note>KJV:Lev.6.28</note>
+          <w lemma="c/3627" morph="HC/Ncmsc" id="03kmu">וּ/כְלִי</w><seg type="x-maqqef">־</seg><w lemma="2789" n="1.0.0" morph="HNcmsa" id="03Rpd">חֶ֛רֶשׂ</w>
+          <w lemma="834 a" morph="HTr" id="032xG">אֲשֶׁ֥ר</w>
+          <w lemma="1310" morph="HVPi3fs" id="03ex2">תְּבֻשַּׁל</w><seg type="x-maqqef">־</seg><w lemma="b" n="1.0" morph="HR/Sp3ms" id="033VA">בּ֖/וֹ</w>
+          <w lemma="7665" n="1" morph="HVNi3ms" id="03XVR">יִשָּׁבֵ֑ר</w>
+          <w lemma="c/518 a" morph="HC/C" id="03Lx1">וְ/אִם</w><seg type="x-maqqef">־</seg><w lemma="b/3627" morph="HR/Ncmsc" id="037zA">בִּ/כְלִ֤י</w>
+          <w lemma="5178 a" n="0.1.0" morph="HNcfsa" id="03bE4">נְחֹ֨שֶׁת֙</w>
+          <w lemma="1310" n="0.1" morph="HVPp3fs" id="03qcU">בֻּשָּׁ֔לָה</w>
+          <w lemma="c/4838" morph="HC/VPq3ms" id="038e9">וּ/מֹרַ֥ק</w>
+          <w lemma="c/7857" n="0.0" morph="HC/VPq3ms" id="03iuc">וְ/שֻׁטַּ֖ף</w>
+          <w lemma="b/4325" n="0" morph="HRd/Ncmpa" id="034pW">בַּ/מָּֽיִם</w><seg type="x-sof-pasuq">׃</seg>
+        </verse>
+        <verse osisID="Lev.6.22">
+          <note>KJV:Lev.6.29</note>
+          <w lemma="3605" morph="HNcmsc" id="03tDy">כָּל</w><seg type="x-maqqef">־</seg><w lemma="2145" morph="HAamsa" id="03NLe">זָכָ֥ר</w>
+          <w lemma="b/3548" n="1.0" morph="HRd/Ncmpa" id="03GtD">בַּ/כֹּהֲנִ֖ים</w>
+          <w lemma="398" morph="HVqi3ms" id="03mwz">יֹאכַ֣ל</w>
+          <w lemma="853" n="1" morph="HTo/Sp3fs" id="03v4c">אֹתָ֑/הּ</w>
+          <w lemma="6944" morph="HNcmsc" id="03SkK">קֹ֥דֶשׁ</w>
+          <w lemma="6944" n="0.0" morph="HNcmpa" id="035xn">קָֽדָשִׁ֖ים</w>
+          <w lemma="1931" n="0" morph="HPp3fs" id="03U8y">הִֽוא</w><seg type="x-sof-pasuq">׃</seg>
+        </verse>
+        <verse osisID="Lev.6.23">
+          <note>KJV:Lev.6.30</note>
+          <w lemma="c/3605" morph="HC/Ncmsc" id="03G3b">וְ/כָל</w><seg type="x-maqqef">־</seg><w lemma="2403 b" n="1.0.0.1" morph="HNcfsa" id="03i4K">חַטָּ֡את</w>
+          <w lemma="834 a" morph="HTr" id="03Vhq">אֲשֶׁר֩</w>
+          <w lemma="935" morph="HVHi3ms" id="038w5">יוּבָ֨א</w>
+          <w lemma="m/1818" n="1.0.0.0" morph="HR/Ncmsc/Sp3fs" id="03XKu">מִ/דָּמָ֜/הּ</w>
+          <w lemma="413" morph="HR" id="03N3Z">אֶל</w><seg type="x-maqqef">־</seg><w lemma="168" morph="HNcmsc" id="0372P">אֹ֧הֶל</w>
+          <w lemma="4150" n="1.0.0" morph="HNcmsa" id="03u1j">מוֹעֵ֛ד</w>
+          <w lemma="l/3722 a" morph="HR/Vpc" id="03DBw">לְ/כַפֵּ֥ר</w>
+          <w lemma="b/6944" n="1.0" morph="HRd/Ncmsa" id="03KyH">בַּ/קֹּ֖דֶשׁ</w>
+          <w lemma="3808" morph="HTn" id="03sK9">לֹ֣א</w>
+          <w lemma="398" n="1" morph="HVNi3fs" id="03soG">תֵאָכֵ֑ל</w>
+          <w lemma="b/784" n="0.0" morph="HRd/Ncbsa" id="03Ggv">בָּ/אֵ֖שׁ</w>
+          <w lemma="8313" n="0" morph="HVNi3fs" id="03NRv">תִּשָּׂרֵֽף</w><seg type="x-sof-pasuq">׃</seg>
+          <seg type="x-pe">פ</seg>
+        </verse>
+      </chapter>
+</selection>

@@ -1,0 +1,23 @@
+{
+  "checkpoint": "070",
+  "sources": [
+    {
+      "path": "sources/leviticus-purification/OSHB-Leviticus-4-6.xml",
+      "sha256": "5bff61a0527d5ca5c9375ed153f4bdae2eaca96528f009a0ca292b3fa4a8060d",
+      "provenance": "OSHB openscriptures/morphhb wlc/Lev.xml Git blob 71dca6003694912dd283b5d4f7e98d0790a123f6; exact native chapter elements",
+      "license": "Hebrew public domain; OSHB markup CC BY 4.0; Daniel Owens and David Troidl."
+    },
+    {
+      "path": "sources/leviticus-purification/Swete-Leviticus-4-6.tsv",
+      "sha256": "4bacf885ea91fd8a86e176695cab6c282ec337aae8e4905bd8c230eb5b8e392b",
+      "provenance": "Swete 1909 fourth edition, BibleHub/Wong NES-Swete-1930, https://biblehub.com/sepd/leviticus/4.htm /5.htm /6.htm; English-adjusted labels; four editorial headings stripped",
+      "license": "Underlying public domain; digital transcription GPL v3.0 per source; attribute Eliran Wong."
+    },
+    {
+      "path": "sources/leviticus-purification/Nestle1904-Heb-reception.xml",
+      "sha256": "5295336f2c2f4738b1b2c6e02332aaa00b3adf433c38001e70193689655f285a",
+      "provenance": "biblicalhumanities/Nestle1904 Hebrews Git blob d2b8660eddee103fcb5db92f77a188986f8c68e6; exact ordered word elements",
+      "license": "Nestle 1904 public domain; preserve upstream attribution."
+    }
+  ]
+}

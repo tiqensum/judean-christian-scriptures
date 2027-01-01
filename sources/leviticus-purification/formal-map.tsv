@@ -1,0 +1,55 @@
+theorem	references
+priest_bull	4.3
+assembly_bull	4.14
+ruler_male_goat	4.23
+individual_female_goat	4.28
+individual_ewe	4.32
+roles_not_interchangeable	4.23 4.28
+blemish_excluded	4.3 4.23 4.28 4.32
+eligibility_requires_listed	4.3 4.14 4.23 4.28 4.32
+priest_inner	4.5 4.7
+assembly_inner	4.16 4.18
+ruler_outer	4.25
+individual_outer	4.30 4.34
+routes_distinct	4.7 4.25
+inner_seven	4.6 4.17
+outer_not_inner_sprinkle	4.25 4.30 4.34
+flock_if_affordable	5.6 5.7
+birds_if_flock_unaffordable	5.7
+flour_if_birds_unaffordable	5.11
+flour_requires_two_limits	5.7 5.11
+birds_own_blood	5.9
+flour_no_own_blood	5.11 5.12
+flour_atonement	5.13
+flour_forgiveness	5.13
+own_blood_not_universal_for_named_forgiveness	5.11 5.12 5.13
+flock_hebrew_clause_distinct	5.6
+birds_atonement_forgiveness	5.9 5.10
+flour_no_oil_incense	5.11
+flour_rejects_oil	5.11
+flour_rejects_incense	5.11
+flour_requires_both_absent	5.11
+birds_purification_first	5.7 5.8
+birds_ascending_second	5.7 5.10
+holy_repayment_priest	5.16
+neighbor_repayment_owner	5.24
+unknown_repayment_not_stated	5.17 5.18
+recipients_distinct	5.16 5.24
+restitution_ratio	5.16 5.24
+restitution_exceeds_principal	5.16 5.24
+holy_ram_not_enough	5.15 5.16
+neighbor_ram_not_enough	5.23 5.24 5.25
+neighbor_principal_not_enough	5.24
+neighbor_complete	5.23 5.24 5.25 5.26
+unknown_ram_listed	5.18
+restitution_not_substitute_for_ram	5.15 5.16 5.18 5.25
+ignorance_not_automatic_exculpation	5.17
+ordinary_grain_edible	6.9 6.10
+priest_grain_not_edible	6.16
+outer_purification_edible	6.19 6.22 6.23
+inner_purification_not_edible	6.23
+priest_and_ordinary_grain_distinct	6.9 6.16
+inner_outer_consumption_distinct	6.19 6.23
+clay_broken	6.21
+bronze_scoured_rinsed	6.21
+vessels_treatment_distinct	6.21

@@ -1,0 +1,1141 @@
+{
+  "checkpoint": "070",
+  "base_checkpoint": "069",
+  "date": "2026-12-31",
+  "runtime": "L-Tunnell WSL",
+  "lean_version": "4.36.0",
+  "project_version": "0.88.0",
+  "proof_status": "PASS",
+  "build_jobs": 754,
+  "audited_declarations": 49720,
+  "regression_files_passed": 110,
+  "new_theorem_declarations": 54,
+  "module_sha256": "ade2768556a32723f36775ac51889d3e746846948fbe1e0203b755c1d899d1a7",
+  "build_log_sha256": "685fcdc9d7ae2408c5f9211c9e18e1bd846b7a5c3d34633219185971849e97bc",
+  "audit_log_sha256": "e675ecb0bdf0aba9119fc7e93c62ba8b881678d28d508138bf0c1d0bede9ee07",
+  "regression_log_sha256": "79238c8d64a5fe88ed7519ff0d1b7667ff9a0b1597315e5d51a455b5588c4ed2",
+  "formal_mapping": [
+    {
+      "theorem": "priest_bull",
+      "source_references": [
+        "Lev.4.3"
+      ],
+      "witnesses": [
+        {
+          "reference": "Lev.4.3",
+          "swete_displayed": "4.3",
+          "hebrew_sha256": "36d3b4908258155174eef9c87a68cb8c0e8c85f818a6cda5fbd0b0008e4fb278",
+          "swete_sha256": "7b5db995231cf3362f0bbb916dafb01937a61d809c5b232ba4477db2bff1642e"
+        }
+      ],
+      "scope": "Named procedural model; no universal inference beyond stated cases. Absence from procedure means not specified, not universal prohibition."
+    },
+    {
+      "theorem": "assembly_bull",
+      "source_references": [
+        "Lev.4.14"
+      ],
+      "witnesses": [
+        {
+          "reference": "Lev.4.14",
+          "swete_displayed": "4.14",
+          "hebrew_sha256": "d3643a87b1d01411078af8663fedc2e956a974284168b69f6817083c8259716e",
+          "swete_sha256": "a6f6b0ec75e9ce8bdb5ff6e8a98680e19a58a4db4c061124c5cc5fd7aca26656"
+        }
+      ],
+      "scope": "Named procedural model; no universal inference beyond stated cases. Absence from procedure means not specified, not universal prohibition."
+    },
+    {
+      "theorem": "ruler_male_goat",
+      "source_references": [
+        "Lev.4.23"
+      ],
+      "witnesses": [
+        {
+          "reference": "Lev.4.23",
+          "swete_displayed": "4.23",
+          "hebrew_sha256": "5d039410bcd39a966a1692e9518fb50dcfb57388b44e08d54a309e8861a482cc",
+          "swete_sha256": "8b63b0cf69b824aed0acbf537ac9d0a752eb9b41214230d814c107b73090fbdc"
+        }
+      ],
+      "scope": "Named procedural model; no universal inference beyond stated cases. Absence from procedure means not specified, not universal prohibition."
+    },
+    {
+      "theorem": "individual_female_goat",
+      "source_references": [
+        "Lev.4.28"
+      ],
+      "witnesses": [
+        {
+          "reference": "Lev.4.28",
+          "swete_displayed": "4.28",
+          "hebrew_sha256": "cb1c60206c17454ccb6aa9b4657e876a234dad2db14713856d4131484a9b29c0",
+          "swete_sha256": "4aa963ee2804316c3eb95f73e9d74c63df1a054c4aaa847bace603c8ee915d85"
+        }
+      ],
+      "scope": "Named procedural model; no universal inference beyond stated cases. Absence from procedure means not specified, not universal prohibition."
+    },
+    {
+      "theorem": "individual_ewe",
+      "source_references": [
+        "Lev.4.32"
+      ],
+      "witnesses": [
+        {
+          "reference": "Lev.4.32",
+          "swete_displayed": "4.32",
+          "hebrew_sha256": "c9b7094be4c313ba8efd1e334281373171b02302bba0c4d7fa8229bf340f770e",
+          "swete_sha256": "56ee39d755bb6dbf787ff8e0b315279350b90800d3a5dc92f483c31cec63f18c"
+        }
+      ],
+      "scope": "Named procedural model; no universal inference beyond stated cases. Absence from procedure means not specified, not universal prohibition."
+    },
+    {
+      "theorem": "roles_not_interchangeable",
+      "source_references": [
+        "Lev.4.23",
+        "Lev.4.28"
+      ],
+      "witnesses": [
+        {
+          "reference": "Lev.4.23",
+          "swete_displayed": "4.23",
+          "hebrew_sha256": "5d039410bcd39a966a1692e9518fb50dcfb57388b44e08d54a309e8861a482cc",
+          "swete_sha256": "8b63b0cf69b824aed0acbf537ac9d0a752eb9b41214230d814c107b73090fbdc"
+        },
+        {
+          "reference": "Lev.4.28",
+          "swete_displayed": "4.28",
+          "hebrew_sha256": "cb1c60206c17454ccb6aa9b4657e876a234dad2db14713856d4131484a9b29c0",
+          "swete_sha256": "4aa963ee2804316c3eb95f73e9d74c63df1a054c4aaa847bace603c8ee915d85"
+        }
+      ],
+      "scope": "Named procedural model; no universal inference beyond stated cases. Absence from procedure means not specified, not universal prohibition."
+    },
+    {
+      "theorem": "blemish_excluded",
+      "source_references": [
+        "Lev.4.3",
+        "Lev.4.23",
+        "Lev.4.28",
+        "Lev.4.32"
+      ],
+      "witnesses": [
+        {
+          "reference": "Lev.4.3",
+          "swete_displayed": "4.3",
+          "hebrew_sha256": "36d3b4908258155174eef9c87a68cb8c0e8c85f818a6cda5fbd0b0008e4fb278",
+          "swete_sha256": "7b5db995231cf3362f0bbb916dafb01937a61d809c5b232ba4477db2bff1642e"
+        },
+        {
+          "reference": "Lev.4.23",
+          "swete_displayed": "4.23",
+          "hebrew_sha256": "5d039410bcd39a966a1692e9518fb50dcfb57388b44e08d54a309e8861a482cc",
+          "swete_sha256": "8b63b0cf69b824aed0acbf537ac9d0a752eb9b41214230d814c107b73090fbdc"
+        },
+        {
+          "reference": "Lev.4.28",
+          "swete_displayed": "4.28",
+          "hebrew_sha256": "cb1c60206c17454ccb6aa9b4657e876a234dad2db14713856d4131484a9b29c0",
+          "swete_sha256": "4aa963ee2804316c3eb95f73e9d74c63df1a054c4aaa847bace603c8ee915d85"
+        },
+        {
+          "reference": "Lev.4.32",
+          "swete_displayed": "4.32",
+          "hebrew_sha256": "c9b7094be4c313ba8efd1e334281373171b02302bba0c4d7fa8229bf340f770e",
+          "swete_sha256": "56ee39d755bb6dbf787ff8e0b315279350b90800d3a5dc92f483c31cec63f18c"
+        }
+      ],
+      "scope": "Named procedural model; no universal inference beyond stated cases. Absence from procedure means not specified, not universal prohibition."
+    },
+    {
+      "theorem": "eligibility_requires_listed",
+      "source_references": [
+        "Lev.4.3",
+        "Lev.4.14",
+        "Lev.4.23",
+        "Lev.4.28",
+        "Lev.4.32"
+      ],
+      "witnesses": [
+        {
+          "reference": "Lev.4.3",
+          "swete_displayed": "4.3",
+          "hebrew_sha256": "36d3b4908258155174eef9c87a68cb8c0e8c85f818a6cda5fbd0b0008e4fb278",
+          "swete_sha256": "7b5db995231cf3362f0bbb916dafb01937a61d809c5b232ba4477db2bff1642e"
+        },
+        {
+          "reference": "Lev.4.14",
+          "swete_displayed": "4.14",
+          "hebrew_sha256": "d3643a87b1d01411078af8663fedc2e956a974284168b69f6817083c8259716e",
+          "swete_sha256": "a6f6b0ec75e9ce8bdb5ff6e8a98680e19a58a4db4c061124c5cc5fd7aca26656"
+        },
+        {
+          "reference": "Lev.4.23",
+          "swete_displayed": "4.23",
+          "hebrew_sha256": "5d039410bcd39a966a1692e9518fb50dcfb57388b44e08d54a309e8861a482cc",
+          "swete_sha256": "8b63b0cf69b824aed0acbf537ac9d0a752eb9b41214230d814c107b73090fbdc"
+        },
+        {
+          "reference": "Lev.4.28",
+          "swete_displayed": "4.28",
+          "hebrew_sha256": "cb1c60206c17454ccb6aa9b4657e876a234dad2db14713856d4131484a9b29c0",
+          "swete_sha256": "4aa963ee2804316c3eb95f73e9d74c63df1a054c4aaa847bace603c8ee915d85"
+        },
+        {
+          "reference": "Lev.4.32",
+          "swete_displayed": "4.32",
+          "hebrew_sha256": "c9b7094be4c313ba8efd1e334281373171b02302bba0c4d7fa8229bf340f770e",
+          "swete_sha256": "56ee39d755bb6dbf787ff8e0b315279350b90800d3a5dc92f483c31cec63f18c"
+        }
+      ],
+      "scope": "Named procedural model; no universal inference beyond stated cases. Absence from procedure means not specified, not universal prohibition."
+    },
+    {
+      "theorem": "priest_inner",
+      "source_references": [
+        "Lev.4.5",
+        "Lev.4.7"
+      ],
+      "witnesses": [
+        {
+          "reference": "Lev.4.5",
+          "swete_displayed": "4.5",
+          "hebrew_sha256": "9c51b6959faaba2bedf8bac6e8b662b37d8d320a2bcfbba752624edcec349ad1",
+          "swete_sha256": "7de4cd840a783904469233f9fe591e6e2c45a1431b442756975b1ec230a1d2ca"
+        },
+        {
+          "reference": "Lev.4.7",
+          "swete_displayed": "4.7",
+          "hebrew_sha256": "db3eb46ce6dbb3b1e058b7be7b70bb8c907d70258ad2ccb663d3f605937e5617",
+          "swete_sha256": "6b0c8660f9441c19c9fb4131752617fa891082bbf9e419c11ba4cd06759c33ef"
+        }
+      ],
+      "scope": "Named procedural model; no universal inference beyond stated cases. Absence from procedure means not specified, not universal prohibition."
+    },
+    {
+      "theorem": "assembly_inner",
+      "source_references": [
+        "Lev.4.16",
+        "Lev.4.18"
+      ],
+      "witnesses": [
+        {
+          "reference": "Lev.4.16",
+          "swete_displayed": "4.16",
+          "hebrew_sha256": "cea78e11064a1ebc84ff3a412150aa80ecc369da8ebd53455c059161343849c8",
+          "swete_sha256": "6ee450f55764ecaa4ea73b51d338da2520db1a475b91ddd9578794a86336944f"
+        },
+        {
+          "reference": "Lev.4.18",
+          "swete_displayed": "4.18",
+          "hebrew_sha256": "07a660c1f6e2052f2d216dea95068065b99df014d925d7dcc21641ebca75d654",
+          "swete_sha256": "22166486460546106cbed74376a4f4f2e307020853615cd53bb3453140f9ffec"
+        }
+      ],
+      "scope": "Named procedural model; no universal inference beyond stated cases. Absence from procedure means not specified, not universal prohibition."
+    },
+    {
+      "theorem": "ruler_outer",
+      "source_references": [
+        "Lev.4.25"
+      ],
+      "witnesses": [
+        {
+          "reference": "Lev.4.25",
+          "swete_displayed": "4.25",
+          "hebrew_sha256": "c00b3aae96dcb7adb095cf1fd9104777b206c3566f02c90da01fc37bc906eeac",
+          "swete_sha256": "23605edcbc90f4a5913248f1736ae8b6dc84ac1188fc1a199143920392b4c7dd"
+        }
+      ],
+      "scope": "Named procedural model; no universal inference beyond stated cases. Absence from procedure means not specified, not universal prohibition."
+    },
+    {
+      "theorem": "individual_outer",
+      "source_references": [
+        "Lev.4.30",
+        "Lev.4.34"
+      ],
+      "witnesses": [
+        {
+          "reference": "Lev.4.30",
+          "swete_displayed": "4.30",
+          "hebrew_sha256": "655f443c8f6545dd3f079bcbc5a0bb2e81637ec9e65d3715ebab006903514ad2",
+          "swete_sha256": "660ec39b066b1c299e461f81298efb184416068ade9619e507e8afae851846ae"
+        },
+        {
+          "reference": "Lev.4.34",
+          "swete_displayed": "4.34",
+          "hebrew_sha256": "1eb12c31679b8520d693e1dd822a9001d86d42f03c6a0f160d324a5da2d2b31c",
+          "swete_sha256": "2b0ea511e3dcc689ec5709759f5d4e6bbf4044dd229de453f998d8f4313d798a"
+        }
+      ],
+      "scope": "Named procedural model; no universal inference beyond stated cases. Absence from procedure means not specified, not universal prohibition."
+    },
+    {
+      "theorem": "routes_distinct",
+      "source_references": [
+        "Lev.4.7",
+        "Lev.4.25"
+      ],
+      "witnesses": [
+        {
+          "reference": "Lev.4.7",
+          "swete_displayed": "4.7",
+          "hebrew_sha256": "db3eb46ce6dbb3b1e058b7be7b70bb8c907d70258ad2ccb663d3f605937e5617",
+          "swete_sha256": "6b0c8660f9441c19c9fb4131752617fa891082bbf9e419c11ba4cd06759c33ef"
+        },
+        {
+          "reference": "Lev.4.25",
+          "swete_displayed": "4.25",
+          "hebrew_sha256": "c00b3aae96dcb7adb095cf1fd9104777b206c3566f02c90da01fc37bc906eeac",
+          "swete_sha256": "23605edcbc90f4a5913248f1736ae8b6dc84ac1188fc1a199143920392b4c7dd"
+        }
+      ],
+      "scope": "Named procedural model; no universal inference beyond stated cases. Absence from procedure means not specified, not universal prohibition."
+    },
+    {
+      "theorem": "inner_seven",
+      "source_references": [
+        "Lev.4.6",
+        "Lev.4.17"
+      ],
+      "witnesses": [
+        {
+          "reference": "Lev.4.6",
+          "swete_displayed": "4.6",
+          "hebrew_sha256": "2414fe049d28af80cb8701e2e417f00dbb807bf91b54265cd1e6d42be4b8ebea",
+          "swete_sha256": "d64c0e07c7775101dbab839bdcfa8f7c7dc6937270cc3a8f9417026125e42328"
+        },
+        {
+          "reference": "Lev.4.17",
+          "swete_displayed": "4.17",
+          "hebrew_sha256": "7e5966a312be1675f2b84b759c92ecc4a8130921784defe9b781e97200f81bd4",
+          "swete_sha256": "c8732c181f9c4ba937a424d0c9d1249aba1d4b1b7aab5d0187bc354f9af3d872"
+        }
+      ],
+      "scope": "Named procedural model; no universal inference beyond stated cases. Absence from procedure means not specified, not universal prohibition."
+    },
+    {
+      "theorem": "outer_not_inner_sprinkle",
+      "source_references": [
+        "Lev.4.25",
+        "Lev.4.30",
+        "Lev.4.34"
+      ],
+      "witnesses": [
+        {
+          "reference": "Lev.4.25",
+          "swete_displayed": "4.25",
+          "hebrew_sha256": "c00b3aae96dcb7adb095cf1fd9104777b206c3566f02c90da01fc37bc906eeac",
+          "swete_sha256": "23605edcbc90f4a5913248f1736ae8b6dc84ac1188fc1a199143920392b4c7dd"
+        },
+        {
+          "reference": "Lev.4.30",
+          "swete_displayed": "4.30",
+          "hebrew_sha256": "655f443c8f6545dd3f079bcbc5a0bb2e81637ec9e65d3715ebab006903514ad2",
+          "swete_sha256": "660ec39b066b1c299e461f81298efb184416068ade9619e507e8afae851846ae"
+        },
+        {
+          "reference": "Lev.4.34",
+          "swete_displayed": "4.34",
+          "hebrew_sha256": "1eb12c31679b8520d693e1dd822a9001d86d42f03c6a0f160d324a5da2d2b31c",
+          "swete_sha256": "2b0ea511e3dcc689ec5709759f5d4e6bbf4044dd229de453f998d8f4313d798a"
+        }
+      ],
+      "scope": "Named procedural model; no universal inference beyond stated cases. Absence from procedure means not specified, not universal prohibition."
+    },
+    {
+      "theorem": "flock_if_affordable",
+      "source_references": [
+        "Lev.5.6",
+        "Lev.5.7"
+      ],
+      "witnesses": [
+        {
+          "reference": "Lev.5.6",
+          "swete_displayed": "5.6",
+          "hebrew_sha256": "8809e51896d01023eefdf3f7251e14d740d2e14b207aff527744b5ead5750f75",
+          "swete_sha256": "2275b32642d04dc064c7a4de314fdf12ed679bbbb441e325e2778d5f4ee33e70"
+        },
+        {
+          "reference": "Lev.5.7",
+          "swete_displayed": "5.7",
+          "hebrew_sha256": "26796bd050fae9c455ce12133e805095b56ad067cd94efd262e7492b8457fc43",
+          "swete_sha256": "90768349e93a8ac49d794c4a3467195b79901982d770f00628f4f02bdb446237"
+        }
+      ],
+      "scope": "Named procedural model; no universal inference beyond stated cases. Absence from procedure means not specified, not universal prohibition."
+    },
+    {
+      "theorem": "birds_if_flock_unaffordable",
+      "source_references": [
+        "Lev.5.7"
+      ],
+      "witnesses": [
+        {
+          "reference": "Lev.5.7",
+          "swete_displayed": "5.7",
+          "hebrew_sha256": "26796bd050fae9c455ce12133e805095b56ad067cd94efd262e7492b8457fc43",
+          "swete_sha256": "90768349e93a8ac49d794c4a3467195b79901982d770f00628f4f02bdb446237"
+        }
+      ],
+      "scope": "Named procedural model; no universal inference beyond stated cases. Absence from procedure means not specified, not universal prohibition."
+    },
+    {
+      "theorem": "flour_if_birds_unaffordable",
+      "source_references": [
+        "Lev.5.11"
+      ],
+      "witnesses": [
+        {
+          "reference": "Lev.5.11",
+          "swete_displayed": "5.11",
+          "hebrew_sha256": "810bfbf62efdf2f246b0cf618fcac53a446d063fd94abf278cabb6bf943afecf",
+          "swete_sha256": "c914b595737dd3f2c6d6142391fc49a4ef8e1bf9e76f73e5e2692e74ec38190e"
+        }
+      ],
+      "scope": "Named procedural model; no universal inference beyond stated cases. Absence from procedure means not specified, not universal prohibition."
+    },
+    {
+      "theorem": "flour_requires_two_limits",
+      "source_references": [
+        "Lev.5.7",
+        "Lev.5.11"
+      ],
+      "witnesses": [
+        {
+          "reference": "Lev.5.7",
+          "swete_displayed": "5.7",
+          "hebrew_sha256": "26796bd050fae9c455ce12133e805095b56ad067cd94efd262e7492b8457fc43",
+          "swete_sha256": "90768349e93a8ac49d794c4a3467195b79901982d770f00628f4f02bdb446237"
+        },
+        {
+          "reference": "Lev.5.11",
+          "swete_displayed": "5.11",
+          "hebrew_sha256": "810bfbf62efdf2f246b0cf618fcac53a446d063fd94abf278cabb6bf943afecf",
+          "swete_sha256": "c914b595737dd3f2c6d6142391fc49a4ef8e1bf9e76f73e5e2692e74ec38190e"
+        }
+      ],
+      "scope": "Named procedural model; no universal inference beyond stated cases. Absence from procedure means not specified, not universal prohibition."
+    },
+    {
+      "theorem": "birds_own_blood",
+      "source_references": [
+        "Lev.5.9"
+      ],
+      "witnesses": [
+        {
+          "reference": "Lev.5.9",
+          "swete_displayed": "5.9",
+          "hebrew_sha256": "ef55dd44bcc77d237c64a1bac1b87a7e5b4924b676f01d73e2aa3dd24ef4dcb9",
+          "swete_sha256": "59b5a0f6793b789b1f0549c2e9e94497f350c70dab93632803906582016e1f72"
+        }
+      ],
+      "scope": "Named procedural model; no universal inference beyond stated cases. Absence from procedure means not specified, not universal prohibition."
+    },
+    {
+      "theorem": "flour_no_own_blood",
+      "source_references": [
+        "Lev.5.11",
+        "Lev.5.12"
+      ],
+      "witnesses": [
+        {
+          "reference": "Lev.5.11",
+          "swete_displayed": "5.11",
+          "hebrew_sha256": "810bfbf62efdf2f246b0cf618fcac53a446d063fd94abf278cabb6bf943afecf",
+          "swete_sha256": "c914b595737dd3f2c6d6142391fc49a4ef8e1bf9e76f73e5e2692e74ec38190e"
+        },
+        {
+          "reference": "Lev.5.12",
+          "swete_displayed": "5.12",
+          "hebrew_sha256": "2d1563c5c2845acea7b1adb3bdfd91ad9f9888377f99f7aa303000dba55007db",
+          "swete_sha256": "deecfc5d3951147cbdc9c45cabfed1c9fb6b172922a21bb46669c1dc6858ba09"
+        }
+      ],
+      "scope": "Named procedural model; no universal inference beyond stated cases. Absence from procedure means not specified, not universal prohibition."
+    },
+    {
+      "theorem": "flour_atonement",
+      "source_references": [
+        "Lev.5.13"
+      ],
+      "witnesses": [
+        {
+          "reference": "Lev.5.13",
+          "swete_displayed": "5.13",
+          "hebrew_sha256": "72229214826f6bfa9731b303669e75ce0a07a48be6e45750437ef7e2687f4ca1",
+          "swete_sha256": "d9c6718bc741d3b498650afb14762c566387528b4719b7a08815beef62c53067"
+        }
+      ],
+      "scope": "Named procedural model; no universal inference beyond stated cases. Absence from procedure means not specified, not universal prohibition."
+    },
+    {
+      "theorem": "flour_forgiveness",
+      "source_references": [
+        "Lev.5.13"
+      ],
+      "witnesses": [
+        {
+          "reference": "Lev.5.13",
+          "swete_displayed": "5.13",
+          "hebrew_sha256": "72229214826f6bfa9731b303669e75ce0a07a48be6e45750437ef7e2687f4ca1",
+          "swete_sha256": "d9c6718bc741d3b498650afb14762c566387528b4719b7a08815beef62c53067"
+        }
+      ],
+      "scope": "Named procedural model; no universal inference beyond stated cases. Absence from procedure means not specified, not universal prohibition."
+    },
+    {
+      "theorem": "own_blood_not_universal_for_named_forgiveness",
+      "source_references": [
+        "Lev.5.11",
+        "Lev.5.12",
+        "Lev.5.13"
+      ],
+      "witnesses": [
+        {
+          "reference": "Lev.5.11",
+          "swete_displayed": "5.11",
+          "hebrew_sha256": "810bfbf62efdf2f246b0cf618fcac53a446d063fd94abf278cabb6bf943afecf",
+          "swete_sha256": "c914b595737dd3f2c6d6142391fc49a4ef8e1bf9e76f73e5e2692e74ec38190e"
+        },
+        {
+          "reference": "Lev.5.12",
+          "swete_displayed": "5.12",
+          "hebrew_sha256": "2d1563c5c2845acea7b1adb3bdfd91ad9f9888377f99f7aa303000dba55007db",
+          "swete_sha256": "deecfc5d3951147cbdc9c45cabfed1c9fb6b172922a21bb46669c1dc6858ba09"
+        },
+        {
+          "reference": "Lev.5.13",
+          "swete_displayed": "5.13",
+          "hebrew_sha256": "72229214826f6bfa9731b303669e75ce0a07a48be6e45750437ef7e2687f4ca1",
+          "swete_sha256": "d9c6718bc741d3b498650afb14762c566387528b4719b7a08815beef62c53067"
+        }
+      ],
+      "scope": "Named procedural model; no universal inference beyond stated cases. Absence from procedure means not specified, not universal prohibition."
+    },
+    {
+      "theorem": "flock_hebrew_clause_distinct",
+      "source_references": [
+        "Lev.5.6"
+      ],
+      "witnesses": [
+        {
+          "reference": "Lev.5.6",
+          "swete_displayed": "5.6",
+          "hebrew_sha256": "8809e51896d01023eefdf3f7251e14d740d2e14b207aff527744b5ead5750f75",
+          "swete_sha256": "2275b32642d04dc064c7a4de314fdf12ed679bbbb441e325e2778d5f4ee33e70"
+        }
+      ],
+      "scope": "Named procedural model; no universal inference beyond stated cases. Absence from procedure means not specified, not universal prohibition."
+    },
+    {
+      "theorem": "birds_atonement_forgiveness",
+      "source_references": [
+        "Lev.5.9",
+        "Lev.5.10"
+      ],
+      "witnesses": [
+        {
+          "reference": "Lev.5.9",
+          "swete_displayed": "5.9",
+          "hebrew_sha256": "ef55dd44bcc77d237c64a1bac1b87a7e5b4924b676f01d73e2aa3dd24ef4dcb9",
+          "swete_sha256": "59b5a0f6793b789b1f0549c2e9e94497f350c70dab93632803906582016e1f72"
+        },
+        {
+          "reference": "Lev.5.10",
+          "swete_displayed": "5.10",
+          "hebrew_sha256": "d5c3517d0e8f75b339f5f30f92b24ec25a1f0b48ad0f1c95ebc264a1f787e84d",
+          "swete_sha256": "4f1d5f3b0538e36f5fade82bc7a2252d82e68fcb27d2d3218c31bd2c30da61e9"
+        }
+      ],
+      "scope": "Named procedural model; no universal inference beyond stated cases. Absence from procedure means not specified, not universal prohibition."
+    },
+    {
+      "theorem": "flour_no_oil_incense",
+      "source_references": [
+        "Lev.5.11"
+      ],
+      "witnesses": [
+        {
+          "reference": "Lev.5.11",
+          "swete_displayed": "5.11",
+          "hebrew_sha256": "810bfbf62efdf2f246b0cf618fcac53a446d063fd94abf278cabb6bf943afecf",
+          "swete_sha256": "c914b595737dd3f2c6d6142391fc49a4ef8e1bf9e76f73e5e2692e74ec38190e"
+        }
+      ],
+      "scope": "Named procedural model; no universal inference beyond stated cases. Absence from procedure means not specified, not universal prohibition."
+    },
+    {
+      "theorem": "flour_rejects_oil",
+      "source_references": [
+        "Lev.5.11"
+      ],
+      "witnesses": [
+        {
+          "reference": "Lev.5.11",
+          "swete_displayed": "5.11",
+          "hebrew_sha256": "810bfbf62efdf2f246b0cf618fcac53a446d063fd94abf278cabb6bf943afecf",
+          "swete_sha256": "c914b595737dd3f2c6d6142391fc49a4ef8e1bf9e76f73e5e2692e74ec38190e"
+        }
+      ],
+      "scope": "Named procedural model; no universal inference beyond stated cases. Absence from procedure means not specified, not universal prohibition."
+    },
+    {
+      "theorem": "flour_rejects_incense",
+      "source_references": [
+        "Lev.5.11"
+      ],
+      "witnesses": [
+        {
+          "reference": "Lev.5.11",
+          "swete_displayed": "5.11",
+          "hebrew_sha256": "810bfbf62efdf2f246b0cf618fcac53a446d063fd94abf278cabb6bf943afecf",
+          "swete_sha256": "c914b595737dd3f2c6d6142391fc49a4ef8e1bf9e76f73e5e2692e74ec38190e"
+        }
+      ],
+      "scope": "Named procedural model; no universal inference beyond stated cases. Absence from procedure means not specified, not universal prohibition."
+    },
+    {
+      "theorem": "flour_requires_both_absent",
+      "source_references": [
+        "Lev.5.11"
+      ],
+      "witnesses": [
+        {
+          "reference": "Lev.5.11",
+          "swete_displayed": "5.11",
+          "hebrew_sha256": "810bfbf62efdf2f246b0cf618fcac53a446d063fd94abf278cabb6bf943afecf",
+          "swete_sha256": "c914b595737dd3f2c6d6142391fc49a4ef8e1bf9e76f73e5e2692e74ec38190e"
+        }
+      ],
+      "scope": "Named procedural model; no universal inference beyond stated cases. Absence from procedure means not specified, not universal prohibition."
+    },
+    {
+      "theorem": "birds_purification_first",
+      "source_references": [
+        "Lev.5.7",
+        "Lev.5.8"
+      ],
+      "witnesses": [
+        {
+          "reference": "Lev.5.7",
+          "swete_displayed": "5.7",
+          "hebrew_sha256": "26796bd050fae9c455ce12133e805095b56ad067cd94efd262e7492b8457fc43",
+          "swete_sha256": "90768349e93a8ac49d794c4a3467195b79901982d770f00628f4f02bdb446237"
+        },
+        {
+          "reference": "Lev.5.8",
+          "swete_displayed": "5.8",
+          "hebrew_sha256": "b5bc5f78d5695ad060cb7a6ec6dea7c274e88765344bdb613c22129adee5a7bf",
+          "swete_sha256": "f37cfc57020ae4723ef53070e43a0924b377cea88ba0c2e821fe2ea5ae465f66"
+        }
+      ],
+      "scope": "Named procedural model; no universal inference beyond stated cases. Absence from procedure means not specified, not universal prohibition."
+    },
+    {
+      "theorem": "birds_ascending_second",
+      "source_references": [
+        "Lev.5.7",
+        "Lev.5.10"
+      ],
+      "witnesses": [
+        {
+          "reference": "Lev.5.7",
+          "swete_displayed": "5.7",
+          "hebrew_sha256": "26796bd050fae9c455ce12133e805095b56ad067cd94efd262e7492b8457fc43",
+          "swete_sha256": "90768349e93a8ac49d794c4a3467195b79901982d770f00628f4f02bdb446237"
+        },
+        {
+          "reference": "Lev.5.10",
+          "swete_displayed": "5.10",
+          "hebrew_sha256": "d5c3517d0e8f75b339f5f30f92b24ec25a1f0b48ad0f1c95ebc264a1f787e84d",
+          "swete_sha256": "4f1d5f3b0538e36f5fade82bc7a2252d82e68fcb27d2d3218c31bd2c30da61e9"
+        }
+      ],
+      "scope": "Named procedural model; no universal inference beyond stated cases. Absence from procedure means not specified, not universal prohibition."
+    },
+    {
+      "theorem": "holy_repayment_priest",
+      "source_references": [
+        "Lev.5.16"
+      ],
+      "witnesses": [
+        {
+          "reference": "Lev.5.16",
+          "swete_displayed": "5.16",
+          "hebrew_sha256": "89ebec3d655e883b75a59a78c0ca02466b2f112ca28cc630ad5979759a27b172",
+          "swete_sha256": "61698dc512b511f653b551636f11c3dcc46320ece04da0666eac65fde9829ade"
+        }
+      ],
+      "scope": "Named procedural model; no universal inference beyond stated cases. Absence from procedure means not specified, not universal prohibition."
+    },
+    {
+      "theorem": "neighbor_repayment_owner",
+      "source_references": [
+        "Lev.5.24"
+      ],
+      "witnesses": [
+        {
+          "reference": "Lev.5.24",
+          "swete_displayed": "6.5",
+          "hebrew_sha256": "ec9d95c8a2c667d4c6e1d86b38292c9ffd3e17e8d483e588440108e325af9b7e",
+          "swete_sha256": "2c53bd9f1baa9c689c22aa0fd5c2944155079da1bddbb9987fff2ea91ba4162f"
+        }
+      ],
+      "scope": "Named procedural model; no universal inference beyond stated cases. Absence from procedure means not specified, not universal prohibition."
+    },
+    {
+      "theorem": "unknown_repayment_not_stated",
+      "source_references": [
+        "Lev.5.17",
+        "Lev.5.18"
+      ],
+      "witnesses": [
+        {
+          "reference": "Lev.5.17",
+          "swete_displayed": "5.17",
+          "hebrew_sha256": "f5a53f51e5093c97824c99129befc176136373c616e8a5dd0e68ca8a3d6c6731",
+          "swete_sha256": "cd6a6dc2961678b7f3e453e3d8cad8260353ec3df30d94dcdd0dabd0b76aefdb"
+        },
+        {
+          "reference": "Lev.5.18",
+          "swete_displayed": "5.18",
+          "hebrew_sha256": "a8dab9cc199a396d0a86fa461b49726cb981e019c20023d8b76a961042821245",
+          "swete_sha256": "96e00c4a077c22b1393ee33d61f0f2c933d88b59130f6c3221c5bfd38b4bd279"
+        }
+      ],
+      "scope": "Named procedural model; no universal inference beyond stated cases. Absence from procedure means not specified, not universal prohibition."
+    },
+    {
+      "theorem": "recipients_distinct",
+      "source_references": [
+        "Lev.5.16",
+        "Lev.5.24"
+      ],
+      "witnesses": [
+        {
+          "reference": "Lev.5.16",
+          "swete_displayed": "5.16",
+          "hebrew_sha256": "89ebec3d655e883b75a59a78c0ca02466b2f112ca28cc630ad5979759a27b172",
+          "swete_sha256": "61698dc512b511f653b551636f11c3dcc46320ece04da0666eac65fde9829ade"
+        },
+        {
+          "reference": "Lev.5.24",
+          "swete_displayed": "6.5",
+          "hebrew_sha256": "ec9d95c8a2c667d4c6e1d86b38292c9ffd3e17e8d483e588440108e325af9b7e",
+          "swete_sha256": "2c53bd9f1baa9c689c22aa0fd5c2944155079da1bddbb9987fff2ea91ba4162f"
+        }
+      ],
+      "scope": "Named procedural model; no universal inference beyond stated cases. Absence from procedure means not specified, not universal prohibition."
+    },
+    {
+      "theorem": "restitution_ratio",
+      "source_references": [
+        "Lev.5.16",
+        "Lev.5.24"
+      ],
+      "witnesses": [
+        {
+          "reference": "Lev.5.16",
+          "swete_displayed": "5.16",
+          "hebrew_sha256": "89ebec3d655e883b75a59a78c0ca02466b2f112ca28cc630ad5979759a27b172",
+          "swete_sha256": "61698dc512b511f653b551636f11c3dcc46320ece04da0666eac65fde9829ade"
+        },
+        {
+          "reference": "Lev.5.24",
+          "swete_displayed": "6.5",
+          "hebrew_sha256": "ec9d95c8a2c667d4c6e1d86b38292c9ffd3e17e8d483e588440108e325af9b7e",
+          "swete_sha256": "2c53bd9f1baa9c689c22aa0fd5c2944155079da1bddbb9987fff2ea91ba4162f"
+        }
+      ],
+      "scope": "Named procedural model; no universal inference beyond stated cases. Absence from procedure means not specified, not universal prohibition."
+    },
+    {
+      "theorem": "restitution_exceeds_principal",
+      "source_references": [
+        "Lev.5.16",
+        "Lev.5.24"
+      ],
+      "witnesses": [
+        {
+          "reference": "Lev.5.16",
+          "swete_displayed": "5.16",
+          "hebrew_sha256": "89ebec3d655e883b75a59a78c0ca02466b2f112ca28cc630ad5979759a27b172",
+          "swete_sha256": "61698dc512b511f653b551636f11c3dcc46320ece04da0666eac65fde9829ade"
+        },
+        {
+          "reference": "Lev.5.24",
+          "swete_displayed": "6.5",
+          "hebrew_sha256": "ec9d95c8a2c667d4c6e1d86b38292c9ffd3e17e8d483e588440108e325af9b7e",
+          "swete_sha256": "2c53bd9f1baa9c689c22aa0fd5c2944155079da1bddbb9987fff2ea91ba4162f"
+        }
+      ],
+      "scope": "Named procedural model; no universal inference beyond stated cases. Absence from procedure means not specified, not universal prohibition."
+    },
+    {
+      "theorem": "holy_ram_not_enough",
+      "source_references": [
+        "Lev.5.15",
+        "Lev.5.16"
+      ],
+      "witnesses": [
+        {
+          "reference": "Lev.5.15",
+          "swete_displayed": "5.15",
+          "hebrew_sha256": "82f8774456b6a77936ae469e68f24d6a7a1c2523bdec4be68d7a4828395d873d",
+          "swete_sha256": "348e9e5aa30cdcf6b10d6e6effd315e04b174d97a26dca7b8472a93b15eff3b8"
+        },
+        {
+          "reference": "Lev.5.16",
+          "swete_displayed": "5.16",
+          "hebrew_sha256": "89ebec3d655e883b75a59a78c0ca02466b2f112ca28cc630ad5979759a27b172",
+          "swete_sha256": "61698dc512b511f653b551636f11c3dcc46320ece04da0666eac65fde9829ade"
+        }
+      ],
+      "scope": "Named procedural model; no universal inference beyond stated cases. Absence from procedure means not specified, not universal prohibition."
+    },
+    {
+      "theorem": "neighbor_ram_not_enough",
+      "source_references": [
+        "Lev.5.23",
+        "Lev.5.24",
+        "Lev.5.25"
+      ],
+      "witnesses": [
+        {
+          "reference": "Lev.5.23",
+          "swete_displayed": "6.4",
+          "hebrew_sha256": "d8e159af940b58847956fb40b865e9f2339dd47125a4216d051437904e4a7676",
+          "swete_sha256": "60c766afad44cfe402d2df11a96658208adc256bda3c10a4d43e76acd4a03d6f"
+        },
+        {
+          "reference": "Lev.5.24",
+          "swete_displayed": "6.5",
+          "hebrew_sha256": "ec9d95c8a2c667d4c6e1d86b38292c9ffd3e17e8d483e588440108e325af9b7e",
+          "swete_sha256": "2c53bd9f1baa9c689c22aa0fd5c2944155079da1bddbb9987fff2ea91ba4162f"
+        },
+        {
+          "reference": "Lev.5.25",
+          "swete_displayed": "6.6",
+          "hebrew_sha256": "8b1d2c90664a7b08a3b3e336d94b09e0c1ceb78df18990b6ed44307008997b80",
+          "swete_sha256": "9b56f519138c1f34f125f68968245e312d3438d0ccaa384fae0c20dded5b7030"
+        }
+      ],
+      "scope": "Named procedural model; no universal inference beyond stated cases. Absence from procedure means not specified, not universal prohibition."
+    },
+    {
+      "theorem": "neighbor_principal_not_enough",
+      "source_references": [
+        "Lev.5.24"
+      ],
+      "witnesses": [
+        {
+          "reference": "Lev.5.24",
+          "swete_displayed": "6.5",
+          "hebrew_sha256": "ec9d95c8a2c667d4c6e1d86b38292c9ffd3e17e8d483e588440108e325af9b7e",
+          "swete_sha256": "2c53bd9f1baa9c689c22aa0fd5c2944155079da1bddbb9987fff2ea91ba4162f"
+        }
+      ],
+      "scope": "Named procedural model; no universal inference beyond stated cases. Absence from procedure means not specified, not universal prohibition."
+    },
+    {
+      "theorem": "neighbor_complete",
+      "source_references": [
+        "Lev.5.23",
+        "Lev.5.24",
+        "Lev.5.25",
+        "Lev.5.26"
+      ],
+      "witnesses": [
+        {
+          "reference": "Lev.5.23",
+          "swete_displayed": "6.4",
+          "hebrew_sha256": "d8e159af940b58847956fb40b865e9f2339dd47125a4216d051437904e4a7676",
+          "swete_sha256": "60c766afad44cfe402d2df11a96658208adc256bda3c10a4d43e76acd4a03d6f"
+        },
+        {
+          "reference": "Lev.5.24",
+          "swete_displayed": "6.5",
+          "hebrew_sha256": "ec9d95c8a2c667d4c6e1d86b38292c9ffd3e17e8d483e588440108e325af9b7e",
+          "swete_sha256": "2c53bd9f1baa9c689c22aa0fd5c2944155079da1bddbb9987fff2ea91ba4162f"
+        },
+        {
+          "reference": "Lev.5.25",
+          "swete_displayed": "6.6",
+          "hebrew_sha256": "8b1d2c90664a7b08a3b3e336d94b09e0c1ceb78df18990b6ed44307008997b80",
+          "swete_sha256": "9b56f519138c1f34f125f68968245e312d3438d0ccaa384fae0c20dded5b7030"
+        },
+        {
+          "reference": "Lev.5.26",
+          "swete_displayed": "6.7",
+          "hebrew_sha256": "656d703bf5b5d19cdf002bccf9313f4c9fb84e5bf42c2a3c3b5285bec55c83b6",
+          "swete_sha256": "14ad6da344b4890c0b9834549e9147604f1988f0a494510d546b22c5d32ff09f"
+        }
+      ],
+      "scope": "Named procedural model; no universal inference beyond stated cases. Absence from procedure means not specified, not universal prohibition."
+    },
+    {
+      "theorem": "unknown_ram_listed",
+      "source_references": [
+        "Lev.5.18"
+      ],
+      "witnesses": [
+        {
+          "reference": "Lev.5.18",
+          "swete_displayed": "5.18",
+          "hebrew_sha256": "a8dab9cc199a396d0a86fa461b49726cb981e019c20023d8b76a961042821245",
+          "swete_sha256": "96e00c4a077c22b1393ee33d61f0f2c933d88b59130f6c3221c5bfd38b4bd279"
+        }
+      ],
+      "scope": "Named procedural model; no universal inference beyond stated cases. Absence from procedure means not specified, not universal prohibition."
+    },
+    {
+      "theorem": "restitution_not_substitute_for_ram",
+      "source_references": [
+        "Lev.5.15",
+        "Lev.5.16",
+        "Lev.5.18",
+        "Lev.5.25"
+      ],
+      "witnesses": [
+        {
+          "reference": "Lev.5.15",
+          "swete_displayed": "5.15",
+          "hebrew_sha256": "82f8774456b6a77936ae469e68f24d6a7a1c2523bdec4be68d7a4828395d873d",
+          "swete_sha256": "348e9e5aa30cdcf6b10d6e6effd315e04b174d97a26dca7b8472a93b15eff3b8"
+        },
+        {
+          "reference": "Lev.5.16",
+          "swete_displayed": "5.16",
+          "hebrew_sha256": "89ebec3d655e883b75a59a78c0ca02466b2f112ca28cc630ad5979759a27b172",
+          "swete_sha256": "61698dc512b511f653b551636f11c3dcc46320ece04da0666eac65fde9829ade"
+        },
+        {
+          "reference": "Lev.5.18",
+          "swete_displayed": "5.18",
+          "hebrew_sha256": "a8dab9cc199a396d0a86fa461b49726cb981e019c20023d8b76a961042821245",
+          "swete_sha256": "96e00c4a077c22b1393ee33d61f0f2c933d88b59130f6c3221c5bfd38b4bd279"
+        },
+        {
+          "reference": "Lev.5.25",
+          "swete_displayed": "6.6",
+          "hebrew_sha256": "8b1d2c90664a7b08a3b3e336d94b09e0c1ceb78df18990b6ed44307008997b80",
+          "swete_sha256": "9b56f519138c1f34f125f68968245e312d3438d0ccaa384fae0c20dded5b7030"
+        }
+      ],
+      "scope": "Named procedural model; no universal inference beyond stated cases. Absence from procedure means not specified, not universal prohibition."
+    },
+    {
+      "theorem": "ignorance_not_automatic_exculpation",
+      "source_references": [
+        "Lev.5.17"
+      ],
+      "witnesses": [
+        {
+          "reference": "Lev.5.17",
+          "swete_displayed": "5.17",
+          "hebrew_sha256": "f5a53f51e5093c97824c99129befc176136373c616e8a5dd0e68ca8a3d6c6731",
+          "swete_sha256": "cd6a6dc2961678b7f3e453e3d8cad8260353ec3df30d94dcdd0dabd0b76aefdb"
+        }
+      ],
+      "scope": "Named procedural model; no universal inference beyond stated cases. Absence from procedure means not specified, not universal prohibition."
+    },
+    {
+      "theorem": "ordinary_grain_edible",
+      "source_references": [
+        "Lev.6.9",
+        "Lev.6.10"
+      ],
+      "witnesses": [
+        {
+          "reference": "Lev.6.9",
+          "swete_displayed": "6.16",
+          "hebrew_sha256": "155246a3735d9d4365ac84a0f553ad933d50d722f0dc14c97cafd2053898a5f1",
+          "swete_sha256": "1d0a647111d4665b73391bdb462657390125d55e7cb5d0f30164082ad815b965"
+        },
+        {
+          "reference": "Lev.6.10",
+          "swete_displayed": "6.17",
+          "hebrew_sha256": "bf4c04493c10afbe3ee78a34a316c5027ebfacf4dbaa7450c055d04429155029",
+          "swete_sha256": "b182b469a655d5b5ae068cc20e9d77838fc95bd31d7d3592ccfb545b8ca459f0"
+        }
+      ],
+      "scope": "Named procedural model; no universal inference beyond stated cases. Absence from procedure means not specified, not universal prohibition."
+    },
+    {
+      "theorem": "priest_grain_not_edible",
+      "source_references": [
+        "Lev.6.16"
+      ],
+      "witnesses": [
+        {
+          "reference": "Lev.6.16",
+          "swete_displayed": "6.23",
+          "hebrew_sha256": "da5816a2dbbd9962f5ad69e8fc82dbb77d51111c68d6cb08be6c9a2492018b9b",
+          "swete_sha256": "d45cdc76d1613896f49a3bf374db24afb2919e3c984badeca35c6af5a2fc38e0"
+        }
+      ],
+      "scope": "Named procedural model; no universal inference beyond stated cases. Absence from procedure means not specified, not universal prohibition."
+    },
+    {
+      "theorem": "outer_purification_edible",
+      "source_references": [
+        "Lev.6.19",
+        "Lev.6.22",
+        "Lev.6.23"
+      ],
+      "witnesses": [
+        {
+          "reference": "Lev.6.19",
+          "swete_displayed": "6.26",
+          "hebrew_sha256": "ffffc3ced5696f2f8ff603aba10ed3f16833feafa877de66da03cae076cc2eda",
+          "swete_sha256": "7cdd3e22b011846b5528c0f552726abc6fd5810e7fbd9b09dc3c9dc9326b1891"
+        },
+        {
+          "reference": "Lev.6.22",
+          "swete_displayed": "6.29",
+          "hebrew_sha256": "eda11af107c9538eb64c36115786dd6d599f08cfeb34fbe19fef280ee03568be",
+          "swete_sha256": "762f314924ff428e118b9e4aa4a56faeefca56b61a84e1047cb9aca082a816e9"
+        },
+        {
+          "reference": "Lev.6.23",
+          "swete_displayed": "6.30",
+          "hebrew_sha256": "d83350bdcd2f5bbfcf0e9435b56e755029bcafe2ac666256f3eaf625145d6ad8",
+          "swete_sha256": "17c669b6d72c3111a67368e3402431a56185745cc5bc14422b9840e55aa55929"
+        }
+      ],
+      "scope": "Named procedural model; no universal inference beyond stated cases. Absence from procedure means not specified, not universal prohibition."
+    },
+    {
+      "theorem": "inner_purification_not_edible",
+      "source_references": [
+        "Lev.6.23"
+      ],
+      "witnesses": [
+        {
+          "reference": "Lev.6.23",
+          "swete_displayed": "6.30",
+          "hebrew_sha256": "d83350bdcd2f5bbfcf0e9435b56e755029bcafe2ac666256f3eaf625145d6ad8",
+          "swete_sha256": "17c669b6d72c3111a67368e3402431a56185745cc5bc14422b9840e55aa55929"
+        }
+      ],
+      "scope": "Named procedural model; no universal inference beyond stated cases. Absence from procedure means not specified, not universal prohibition."
+    },
+    {
+      "theorem": "priest_and_ordinary_grain_distinct",
+      "source_references": [
+        "Lev.6.9",
+        "Lev.6.16"
+      ],
+      "witnesses": [
+        {
+          "reference": "Lev.6.9",
+          "swete_displayed": "6.16",
+          "hebrew_sha256": "155246a3735d9d4365ac84a0f553ad933d50d722f0dc14c97cafd2053898a5f1",
+          "swete_sha256": "1d0a647111d4665b73391bdb462657390125d55e7cb5d0f30164082ad815b965"
+        },
+        {
+          "reference": "Lev.6.16",
+          "swete_displayed": "6.23",
+          "hebrew_sha256": "da5816a2dbbd9962f5ad69e8fc82dbb77d51111c68d6cb08be6c9a2492018b9b",
+          "swete_sha256": "d45cdc76d1613896f49a3bf374db24afb2919e3c984badeca35c6af5a2fc38e0"
+        }
+      ],
+      "scope": "Named procedural model; no universal inference beyond stated cases. Absence from procedure means not specified, not universal prohibition."
+    },
+    {
+      "theorem": "inner_outer_consumption_distinct",
+      "source_references": [
+        "Lev.6.19",
+        "Lev.6.23"
+      ],
+      "witnesses": [
+        {
+          "reference": "Lev.6.19",
+          "swete_displayed": "6.26",
+          "hebrew_sha256": "ffffc3ced5696f2f8ff603aba10ed3f16833feafa877de66da03cae076cc2eda",
+          "swete_sha256": "7cdd3e22b011846b5528c0f552726abc6fd5810e7fbd9b09dc3c9dc9326b1891"
+        },
+        {
+          "reference": "Lev.6.23",
+          "swete_displayed": "6.30",
+          "hebrew_sha256": "d83350bdcd2f5bbfcf0e9435b56e755029bcafe2ac666256f3eaf625145d6ad8",
+          "swete_sha256": "17c669b6d72c3111a67368e3402431a56185745cc5bc14422b9840e55aa55929"
+        }
+      ],
+      "scope": "Named procedural model; no universal inference beyond stated cases. Absence from procedure means not specified, not universal prohibition."
+    },
+    {
+      "theorem": "clay_broken",
+      "source_references": [
+        "Lev.6.21"
+      ],
+      "witnesses": [
+        {
+          "reference": "Lev.6.21",
+          "swete_displayed": "6.28",
+          "hebrew_sha256": "5d6ccaa160878d4fadf17986a3f539f4582a76e0706d30ac542a0f07bff0bc81",
+          "swete_sha256": "796e1fa58f690a6bdabe7d98e7b204df2c7a37552aa84cd039f57d9247363301"
+        }
+      ],
+      "scope": "Named procedural model; no universal inference beyond stated cases. Absence from procedure means not specified, not universal prohibition."
+    },
+    {
+      "theorem": "bronze_scoured_rinsed",
+      "source_references": [
+        "Lev.6.21"
+      ],
+      "witnesses": [
+        {
+          "reference": "Lev.6.21",
+          "swete_displayed": "6.28",
+          "hebrew_sha256": "5d6ccaa160878d4fadf17986a3f539f4582a76e0706d30ac542a0f07bff0bc81",
+          "swete_sha256": "796e1fa58f690a6bdabe7d98e7b204df2c7a37552aa84cd039f57d9247363301"
+        }
+      ],
+      "scope": "Named procedural model; no universal inference beyond stated cases. Absence from procedure means not specified, not universal prohibition."
+    },
+    {
+      "theorem": "vessels_treatment_distinct",
+      "source_references": [
+        "Lev.6.21"
+      ],
+      "witnesses": [
+        {
+          "reference": "Lev.6.21",
+          "swete_displayed": "6.28",
+          "hebrew_sha256": "5d6ccaa160878d4fadf17986a3f539f4582a76e0706d30ac542a0f07bff0bc81",
+          "swete_sha256": "796e1fa58f690a6bdabe7d98e7b204df2c7a37552aa84cd039f57d9247363301"
+        }
+      ],
+      "scope": "Named procedural model; no universal inference beyond stated cases. Absence from procedure means not specified, not universal prohibition."
+    }
+  ],
+  "jcs": {
+    "status": "PASS",
+    "tests_passed": 565,
+    "new_tests": 34,
+    "test_log_sha256": "027aace62cb5aee61b1c2dc506815f71bd8e5038480107fc1791bcfa97e7e46c",
+    "metrics": {
+      "draft_verses": 84,
+      "hebrew_rows": 84,
+      "greek_rows": 84,
+      "paired_rows": 84,
+      "bounded_open": 18,
+      "hebrew_word_elements": 1275,
+      "source_controls": 88,
+      "formal_theorems": 54,
+      "nt_reception_verses": 14
+    },
+    "artifacts": {
+      "evidence/leviticus-purification.json": "8fbf15f4a97e0f57199f72b8dc06a25e96c40b0fdea2c1f89935fc5ea3ff702c",
+      "translation/leviticus-04-06-candidate.md": "063864f28056ce459866cb8e8787581315dea1c56456280021012597762714fd",
+      "sources/leviticus-purification/registry.json": "af0ce0f00b8355b9a01e28348071551152a2e16f71a5fd51453f2e1bd169d64e"
+    },
+    "human_approved": 0
+  },
+  "isabelle": "separate thread",
+  "scope": "Full cumulative kernel and JCS regression pass; exact source and mapping; named procedural models, not proof of universal theology."
+}
