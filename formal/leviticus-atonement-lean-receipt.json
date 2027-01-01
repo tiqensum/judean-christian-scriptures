@@ -1,0 +1,28 @@
+{
+  "checkpoint": "074",
+  "base_checkpoint": "073",
+  "version": "0.92.0",
+  "runtime": "L-Tunnell WSL Ubuntu Lean 4.36.0",
+  "source_module": "ScriptureLean/Studies/Leviticus/AtonementBloodLife.lean",
+  "module_sha256": "d5c6cd14561b201138ec7063f8c039c5e66533524dfba5393ee047be03fe401b",
+  "formal_copy_sha256": "d5c6cd14561b201138ec7063f8c039c5e66533524dfba5393ee047be03fe401b",
+  "focused": "PASS",
+  "cumulative_build": "PASS",
+  "build_jobs": 762,
+  "compiled_declarations_audited": 51184,
+  "release_audit": "PASS; no project-declared axioms or sorry found",
+  "regression_files": 110,
+  "regression": "PASS; output byte-identical to checkpoint 073",
+  "jcs_tests": 639,
+  "jcs_tests_status": "PASS",
+  "new_scoped_theorems": 55,
+  "log_sha256": {
+    "focused074.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "build074.log": "d4a786081ba1732373648162e755a1221df4ae9729c3816a20b61ff8a62451db",
+    "audit074.log": "c5bca46116b5dce19e66649325cd930002ced90c283aba16e3d296606b55fe4c",
+    "regression074.log": "79238c8d64a5fe88ed7519ff0d1b7667ff9a0b1597315e5d51a455b5588c4ed2"
+  },
+  "jcs_log_sha256": "fe758ec95d53c6ef4907fbfe7c6ebf1433173dcd73961b8dcac59c3afc421200",
+  "isabelle": "separate modular stream; unchanged",
+  "translation_release": "BLOCKED"
+}

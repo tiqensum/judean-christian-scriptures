@@ -1,0 +1,26 @@
+{
+  "checkpoint": "074",
+  "sources": [
+    {
+      "path": "sources/leviticus-atonement/OSHB-Leviticus-16-18.xml",
+      "sha256": "021aa283c67d1f5e4905706670f4143718c3f680677b731a91f4ced7af53ee0b",
+      "provenance": "OSHB openscriptures/morphhb wlc/Lev.xml Git blob 71dca6003694912dd283b5d4f7e98d0790a123f6; exact selected chapter elements; Hebrew public domain; OSHB markup CC BY 4.0; Daniel Owens and David Troidl."
+    },
+    {
+      "path": "sources/leviticus-atonement/Swete-Leviticus-16-18.tsv",
+      "sha256": "1e725dd5043b6371019be6113b4e68a76dd71fe7a88c48f59fad9a8294a7fe30",
+      "provenance": "Swete 1909 fourth edition via BibleHub/Wong NES-Swete-1930, https://biblehub.com/sepd/leviticus/16.htm, 17.htm, 18.htm; displayed labels; stripped headings and HTML; underlying public domain; digital transcription GPL v3.0; Eliran Wong."
+    },
+    {
+      "path": "sources/leviticus-atonement/Nestle1904-atonement-reception.xml",
+      "sha256": "820c23dce47360fb4887301a0c17982ec056934204b45bcf3cbbc6a3258afe2e",
+      "provenance": "biblicalhumanities/Nestle1904 commit 713f28a3b7d4d66132f5aa809fa223fe79762e5d; exact ordered word elements; Nestle 1904 public domain.",
+      "parents": {
+        "xml/19-hebrews.xml": "d2b8660eddee103fcb5db92f77a188986f8c68e6",
+        "xml/06-romans.xml": "dc214b6fa689ffeda7376775fa15d7394aab76b5",
+        "xml/09-galatians.xml": "0450f4684782d4d7d41132644107643da7052a98",
+        "xml/05-acts.xml": "cabe645b749a59b747bafef3a68d8380ed4d3744"
+      }
+    }
+  ]
+}

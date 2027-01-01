@@ -1,0 +1,56 @@
+theorem	references
+yhwh_goat_slaughtered	16.8 16.9 16.15
+azazel_goat_alive_sent	16.8 16.10 16.21 16.22
+complementary_lots_distinct	16.8 16.9 16.10
+priest_bull_first	16.6 16.11
+incense_precedes_bull_blood	16.12 16.13 16.14
+bull_blood_precedes_goat_blood	16.14 16.15
+goat_blood_precedes_sanctuary_tent	16.15 16.16 16.17
+sanctuary_tent_precede_altar	16.16 16.18 16.19
+altar_precedes_live_presentation	16.18 16.19 16.20
+presentation_precedes_confession	16.20 16.21
+confession_precedes_dispatch	16.21 16.22
+dispatch_precedes_burnt_offerings	16.22 16.23 16.24
+no_further_modeled_stage	16.24 16.25 16.26 16.27 16.28
+every_step_advances	16.11 16.12 16.13 16.14 16.15 16.16 16.17 16.18 16.19 16.20 16.21 16.22 16.24
+every_step_preserves_completed_targets	16.6 16.11 16.16 16.17 16.18 16.19 16.20 16.24 16.33
+live_presentation_requires_altar_immediately	16.18 16.19 16.20
+dispatch_requires_confession_immediately	16.20 16.21 16.22
+altar_not_person	16.18 16.33
+sanctuary_not_priest	16.16 16.33
+at_altar_three_facility_targets	16.16 16.18 16.19 16.20
+all_targets_at_modeled_completion	16.33
+entry_rejects_unappointed	16.2 16.29 16.34
+entry_rejects_unauthorized	16.2 16.32
+entry_rejects_missing_linen	16.4 16.32
+entry_gate_all_three	16.2 16.4 16.29 16.32 16.34
+incense_cover_distinct_from_entry	16.2 16.4 16.12 16.13
+no_other_person_during_inner_rite	16.17
+no_other_person_satisfies_exclusion	16.17
+native_tenth_seventh	16.29
+sojourner_tenth_seventh	16.29
+annual_obligation_scope_equal	16.29
+annual_other_day_not_this_appointment	16.29 16.34
+hebrew_life_in_blood	17.11
+swete_life_is_blood	17.11
+life_reading_difference	17.11
+hebrew_by_life_candidate	17.11
+swete_in_place_of_life	17.11
+blood_phrase_difference	17.11
+altar_blood_given_permitted	17.11
+food_blood_prohibited	17.10 17.12
+hunted_blood_drain_cover	17.13
+permitted_altar_not_food	17.10 17.11 17.12
+resident_blood_prohibition_equal	17.10 17.12
+carcass_wash_bathe_evening	17.15
+carcass_wait_until_evening	17.15
+carcass_omission_bears_own_iniquity	17.16
+carcass_partial_compliance_unresolved	17.16
+specified_act_native_cutoff	18.26 18.29
+specified_act_sojourner_cutoff	18.26 18.29
+cutoff_independent_of_residency	18.26 18.29
+no_cutoff_inferred_from_unspecified_act	18.29
+predecessor_land_defilement_warning	18.24 18.25 18.27
+israel_land_defilement_warning	18.26 18.28
+israel_no_exemption	18.24 18.25 18.28
+life_in_observed_statutes	18.5
