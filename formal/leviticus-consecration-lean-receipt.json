@@ -1,0 +1,28 @@
+{
+  "checkpoint": "071",
+  "base_checkpoint": "070",
+  "version": "0.89.0",
+  "runtime": "L-Tunnell WSL Ubuntu Lean 4.36.0",
+  "source_module": "ScriptureLean/Studies/Leviticus/ConsecrationPresence.lean",
+  "module_sha256": "673be093b9a0e5b091697385ff9e8534c7b8137d05538c761628b8371a89280c",
+  "formal_copy_sha256": "673be093b9a0e5b091697385ff9e8534c7b8137d05538c761628b8371a89280c",
+  "focused": "PASS",
+  "cumulative_build": "PASS",
+  "build_jobs": 756,
+  "compiled_declarations_audited": 50032,
+  "release_audit": "PASS; no project-declared axioms or sorry found",
+  "regression_files": 110,
+  "regression": "PASS; output byte-identical to checkpoint 070",
+  "jcs_tests": 579,
+  "jcs_tests_status": "PASS",
+  "new_scoped_theorems": 40,
+  "log_sha256": {
+    "focused071.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "build071.log": "14da499ef22726641e239aa5fe966190a3d17aa3deb2c0863eb100bc15218136",
+    "audit071.log": "b7212835b53e9f42abdded686e44005feb00d8720fbfa0e13a6c2f92312584a0",
+    "regression071.log": "79238c8d64a5fe88ed7519ff0d1b7667ff9a0b1597315e5d51a455b5588c4ed2"
+  },
+  "jcs_log_sha256": "4ec145889616897883a7f79322eb674625bfa81befdf7fed163192cf7640f7c4",
+  "isabelle": "separate modular stream; unchanged",
+  "translation_release": "BLOCKED"
+}

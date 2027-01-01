@@ -1,0 +1,20 @@
+{
+  "checkpoint": "071",
+  "sources": [
+    {
+      "path": "sources/leviticus-consecration/OSHB-Leviticus-7-9.xml",
+      "sha256": "509f001d9213d078bde588dbb64cf0aba6462d22bb81a51936bbee55f3263f72",
+      "provenance": "OSHB openscriptures/morphhb wlc/Lev.xml Git blob 71dca6003694912dd283b5d4f7e98d0790a123f6, exact chapter elements extracted; Hebrew public domain; OSHB markup CC BY 4.0; Daniel Owens and David Troidl."
+    },
+    {
+      "path": "sources/leviticus-consecration/Swete-Leviticus-7-9.tsv",
+      "sha256": "4c46ca6c928894d688ea0143d595ae168db499778f9cb597ad162029c7161773",
+      "provenance": "Swete 1909 fourth edition via BibleHub/Wong NES-Swete-1930, https://biblehub.com/sepd/leviticus/7.htm, 8.htm, 9.htm; displayed English-adjusted labels; editorial headings and HTML stripped; underlying public domain; digital transcription GPL v3.0 per source; attribute Eliran Wong."
+    },
+    {
+      "path": "sources/exodus-priesthood/Nestle1904-Heb7-tokens.tsv",
+      "sha256": "0f4ccee68fd027476593abdfac62f73019d737b285672e8e0325c146b9feb6a8",
+      "provenance": "Reused pinned checkpoint 065 Nestle 1904 word rows; exact source identity as existing registry; not independent corroboration."
+    }
+  ]
+}

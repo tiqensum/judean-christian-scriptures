@@ -1,0 +1,41 @@
+theorem	references
+thanksgiving_day_zero	7.15
+thanksgiving_next_day_not_allowed	7.15
+vow_next_day_allowed	7.16
+freewill_next_day_allowed	7.16
+third_day_thanksgiving_not_allowed	7.15 7.17 7.18
+third_day_vow_not_allowed	7.16 7.17 7.18
+third_day_freewill_not_allowed	7.16 7.17 7.18
+clean_food_required	7.19
+clean_eater_required	7.19 7.20
+time_permission_not_sufficient	7.16 7.19
+clean_food_not_sufficient	7.19 7.20
+third_day_not_credited	7.18
+third_day_eater_liability	7.18
+offerer_and_eater_evaluations_distinct	7.18
+prepared_grain_assignment	7.9
+mixed_grain_assignment	7.10
+skin_assignment	7.8
+breast_assignment	7.31 7.34
+limb_assignment	7.32 7.33
+installation_breast_assignment	8.29
+installation_not_general_breast	7.31 8.29
+carcass_fat_work_allowed	7.24
+carcass_fat_food_not_allowed	7.24
+altar_is_distinct_from_priest	8.12 8.15 8.34
+altar_is_not_a_person	8.15
+named_priest_is_person	8.12 8.34
+hebrew_first_people	9.7
+swete_first_household	9.7
+first_beneficiary_difference	9.7
+later_people_shared	9.7
+installation_seven_days	8.33 8.35
+inaugural_eighth_day	9.1
+installation_precedes_inauguration	8.33 9.1
+own_before_people	9.7 9.8 9.15
+people_before_blessing	9.15 9.22
+blessing_before_entry	9.22 9.23
+entry_before_exit	9.23
+exit_before_glory	9.23
+glory_before_fire_response	9.23 9.24
+entry_is_not_public_glory	9.23
