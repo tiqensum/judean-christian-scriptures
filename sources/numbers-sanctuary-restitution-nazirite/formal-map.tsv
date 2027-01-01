@@ -1,0 +1,60 @@
+theorem	references
+age_hebrew_lower	4.3 4.23 4.30 4.35 4.39 4.43 4.47
+age_swete_lower	4.3 4.23 4.30 4.35 4.39 4.43 4.47
+age_twenty_five_diverges	4.3
+age_thirty_both	4.3
+age_fifty_both	4.3
+age_fifty_one_neither	4.3
+swete_age_contains_hebrew	4.3 4.23 4.30
+service_hebrew_sum	4.36 4.40 4.44 4.48
+service_swete_sum	4.36 4.40 4.44 4.48
+service_swete_mismatch	4.36 4.40 4.44 4.48
+service_swete_gap	4.36 4.40 4.44 4.48
+service_kohath_count_differs	4.36
+same_aggregate_not_same_components	4.36 4.40 4.44 4.48
+census_not_transport_count	4.47 4.48
+covered_not_sufficient_without_assignment	4.15 4.19
+assignment_not_sufficient_without_cover	4.15 4.19
+covered_assigned_gate	4.15 4.19
+transport_requires_both	4.15 4.19
+covering_not_carrying	4.5 4.15
+textiles_not_framework	4.25 4.31
+gershon_ithamar	4.28
+merari_ithamar	4.33
+outer_altar_action_differs	4.13
+basin_addition	4.14
+removal_scope_same	5.2 5.3
+corpse_case_named	5.2 5.3
+other_case_not_asserted	5.2
+direct_recipient_if_available	5.7
+kin_when_person_unavailable	5.8
+priest_when_no_person_or_kin	5.8
+reparation_fifth_agrees	5.7
+confession_alone_not_complete	5.7 5.8
+payment_not_ram_substitute	5.7 5.8
+ram_not_payment_substitute	5.7 5.8
+complete_named_elements	5.7 5.8
+both_conditions_same_referral	5.14
+jealousy_does_not_entail_defilement	5.14
+described_conditions_differ	5.27 5.28
+water_mentioned_before_offering_verse	5.24
+water_mentioned_after_memorial_verse	5.26
+water_mention_not_single_row	5.24 5.26 5.27
+vow_entry_both	6.2
+wine_active_prohibited	6.3
+days_completed_not_yet_wine	6.5 6.13 6.20
+wine_after_rite	6.20
+razor_active_prohibited	6.5
+corpse_approach_active_prohibited	6.6
+close_family_no_exception	6.7
+sudden_death_interrupts	6.9
+shaving_earlier_than_birds	6.9 6.10
+defilement_resets_prior_days	6.12
+no_defilement_preserves_credit	6.5 6.12
+interruption_not_completion	6.10 6.11 6.12 6.14 6.17
+reparation_named_at_interruption	6.12
+well_being_named_at_completion	6.14 6.17
+reparation_not_named_in_completion_list	6.14 6.17
+blessing_speakers_aaron_sons	6.23
+blessing_giver_yhwh	6.27
+blessing_speech_not_giver_identity	6.23 6.27

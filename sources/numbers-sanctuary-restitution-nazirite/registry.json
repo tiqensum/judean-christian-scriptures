@@ -1,0 +1,27 @@
+{
+  "checkpoint": "079",
+  "sources": [
+    {
+      "path": "sources/numbers-sanctuary-restitution-nazirite/OSHB-Numbers-4-6.xml",
+      "sha256": "cc9615f1f8fd71bed59daf660c5d0246d349eabdc048dc34bc0d68cd4d40d1e2",
+      "provenance": "OSHB openscriptures/morphhb commit db6c5c9b46b8f39346f10915ddb1a70dcd429901 wlc/Num.xml Git blob 15339e5a99c7900cf37810f8d6d7f18c59ad0aa0; selected chapter elements; Hebrew public domain; OSHB markup CC BY 4.0; Daniel Owens and David Troidl."
+    },
+    {
+      "path": "sources/numbers-sanctuary-restitution-nazirite/Swete-Numbers-4-6.tsv",
+      "sha256": "c9b5d4e3584cbb97222cc0334ebf64e48de2ad16195ecce700ba36a1221beedb",
+      "provenance": "Swete 1909 fourth edition via BibleHub/Wong NES-Swete-1930, https://biblehub.com/sepd/numbers/4.htm, 5.htm, 6.htm; displayed labels; stripped headings and HTML; underlying public domain; digital transcription GPL v3.0; Eliran Wong."
+    },
+    {
+      "path": "sources/numbers-sanctuary-restitution-nazirite/Nestle1904-sanctuary-restitution-nazirite-reception.xml",
+      "sha256": "659c62c0e98b7641e011bb1a67b152225fe86d4b8a418b2fde2c20eae6621b84",
+      "provenance": "biblicalhumanities/Nestle1904 commit 713f28a3b7d4d66132f5aa809fa223fe79762e5d; exact ordered word elements; Nestle 1904 public domain.",
+      "parents": {
+        "xml/03-luke.xml": "e3691b4f82e4d64d5e02a8847de119862184010a",
+        "xml/05-acts.xml": "cabe645b749a59b747bafef3a68d8380ed4d3744",
+        "xml/19-hebrews.xml": "d2b8660eddee103fcb5db92f77a188986f8c68e6",
+        "xml/09-galatians.xml": "0450f4684782d4d7d41132644107643da7052a98",
+        "xml/20-james.xml": "dcd9632e65dc40ba244f5b2fbf3c142af94d0082"
+      }
+    }
+  ]
+}

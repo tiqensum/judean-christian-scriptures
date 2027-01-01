@@ -1,0 +1,29 @@
+{
+  "checkpoint": "079",
+  "base_checkpoint": "078",
+  "version": "0.97.0",
+  "runtime": "L-Tunnell WSL Ubuntu Lean 4.36.0",
+  "source_module": "ScriptureLean/Studies/Numbers/SanctuaryRestitutionNazirite.lean",
+  "module_sha256": "9f5c8aa980706f8fcac2c7b677f68426205cb733c5330c4597c095c6b3f8778f",
+  "formal_copy_sha256": "9f5c8aa980706f8fcac2c7b677f68426205cb733c5330c4597c095c6b3f8778f",
+  "focused": "PASS",
+  "cumulative_build": "PASS",
+  "build_jobs": 774,
+  "compiled_declarations_audited": 53634,
+  "release_audit": "PASS; no project-declared axioms or sorry found",
+  "regression_files": 110,
+  "regression": "PASS; output byte-identical to checkpoint 078",
+  "jcs_tests": 771,
+  "jcs_tests_status": "PASS",
+  "new_scoped_theorems": 59,
+  "log_sha256": {
+    "focused079.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "build079.log": "00c2cdefa25434fea2e75231944450496c9d96a4e20791da7fd62d8b0e0ffaf3",
+    "audit079.log": "78b274a352416bbe1b9394721c268f6aedb0191ed01fdd700454e2376801637f",
+    "regression079.log": "79238c8d64a5fe88ed7519ff0d1b7667ff9a0b1597315e5d51a455b5588c4ed2"
+  },
+  "jcs_log_sha256": "36cac92bb85bbe8700efe4a84df35421767857704a620ce9228b4cb7caca20e2",
+  "ledger_sha256": "46833945b3c4011fed75be5bf80b3e017336853207dd436feaa1a9387f3119b1",
+  "isabelle": "separate modular stream; unchanged",
+  "translation_release": "BLOCKED"
+}
