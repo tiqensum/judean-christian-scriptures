@@ -1,0 +1,26 @@
+{
+  "checkpoint": "072",
+  "sources": [
+    {
+      "path": "sources/leviticus-holiness/OSHB-Leviticus-10-12.xml",
+      "sha256": "4ab201fa64d74893ffea6ff50f920f5fb397ec0e0cf340ad90f88e09265fbd55",
+      "provenance": "OSHB openscriptures/morphhb wlc/Lev.xml Git blob 71dca6003694912dd283b5d4f7e98d0790a123f6, exact chapter elements extracted; Hebrew public domain; OSHB markup CC BY 4.0; Daniel Owens and David Troidl."
+    },
+    {
+      "path": "sources/leviticus-holiness/Swete-Leviticus-10-12.tsv",
+      "sha256": "05d092181f5e76568eda112192bee851a8a4e1c1e0ca4a8f3a2b9e904f3c35de",
+      "provenance": "Swete 1909 fourth edition via BibleHub/Wong NES-Swete-1930, https://biblehub.com/sepd/leviticus/10.htm, 11.htm, 12.htm; displayed English-adjusted labels; editorial headings and HTML stripped; underlying public domain; digital transcription GPL v3.0; attribute Eliran Wong."
+    },
+    {
+      "path": "sources/leviticus-holiness/Nestle1904-holiness-reception.xml",
+      "sha256": "02fd1231423fbfe1a26ba5986fba653c96943ba7de699bc553efe4261a8112cf",
+      "provenance": "biblicalhumanities/Nestle1904 commit 713f28a3b7d4d66132f5aa809fa223fe79762e5d; exact ordered word elements; Nestle 1904 public domain; preserve source attribution.",
+      "parents": {
+        "xml/03-luke.xml": "e3691b4f82e4d64d5e02a8847de119862184010a",
+        "xml/05-acts.xml": "cabe645b749a59b747bafef3a68d8380ed4d3744",
+        "xml/21-1peter.xml": "a57519bf249e9404befb53fe6a45067d5de2dc16",
+        "xml/02-mark.xml": "89e8b868f1adac0cf9baaed1deac506a9d254e94"
+      }
+    }
+  ]
+}

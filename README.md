@@ -4,11 +4,11 @@ An independent Tiqen open-source project investigating the Hebrew and Aramaic Sc
 
 This is an inquiry, not a creed or a conclusion. No religious institution, denomination, established theology, commentator, or later doctrinal tradition governs translation. No endorsement is claimed.
 
-## Current state — v0.17 working branch
+## Current state — v0.18 working branch
 - Complete Genesis source: 50 chapters, 1,533 verses, Westminster Leningrad Codex via Open Scriptures Hebrew Bible (OSHB).
 - Original Genesis source bytes and morphology preserved; Git blob and SHA-256 checks verified.
 - Exodus 1–40 (complete book): 1,213 Hebrew-primary drafts; 1,161 distinct primary Hebrew/Swete pairs, 52 without a separate primary pairing (including nine explicitly grouped continuations in 37–40), and four supplemental native rows. Native verse order, split and grouped rows, and edition differences are retained in chapter ledgers. Whole-book reconciliation: both full parent corpus hashes restored, 17 proposed revised verses (18 reversible operations), 423 bounded-open decisions retained.
-- Leviticus 1–6: 134 Hebrew-primary candidates, 134 paired Swete displayed labels, 1,976 annotated Hebrew word elements. Leviticus 7–9 adds 98 candidates, 98 paired displayed Swete rows and 1,368 annotated Hebrew word elements. Total draft coverage: 2,978 verses (Genesis 1–50 + Exodus 1–40 + Leviticus 1–9).
+- Leviticus 1–6: 134 Hebrew-primary candidates, 134 paired Swete displayed labels, 1,976 annotated Hebrew word elements. Leviticus 7–9 adds 98 candidates, 98 paired displayed Swete rows and 1,368 annotated Hebrew word elements. Leviticus 10–12 adds 75 candidates, 75 paired displayed Swete rows and 1,037 annotated Hebrew word elements. Total draft coverage: 3,053 verses (Genesis 1–50 + Exodus 1–40 + Leviticus 1–12).
 - Genesis 1–50 (all 1,533 verses): preliminary English candidates, verse-level source anchors, and selected ambiguity records. No verse is human approved. This is full-book draft coverage, not a finished translation.
 - A SILO-inspired evidence-governance adapter implements an inspectable model → probe → repair → verify loop. It is a project-specific implementation, not a release of the SILO core.
 - 13 reproducible Genesis-wide lexical probes establish exact occurrence locators, not semantic conclusions.
@@ -379,3 +379,8 @@ Provisional land, selection, succession and birthright overlay: 121 verses revie
 ## Checkpoint 071 — Leviticus 7–9: offering dispositions, installation and glory
 
 98 drafts, 98 paired Hebrew/Swete displayed rows, 35 bounded-open readings, 44 exact bilingual controls, 40 scoped Lean theorems and three reused exact Hebrews 7 reception verses. Thanksgiving versus vow/freewill windows, distinct eater/offerer evaluation, designated portions, altar versus priest atonement, seven-day hand-filling and eighth-day service, Hebrew/Swete first beneficiary difference at 9:7, and public glory distinct from priestly entry. Lean v0.89.0 cumulative PASS (756 jobs, 50,032 audited declarations, 110 regression files); 579 JCS tests PASS. [Semantic review](docs/LEVITICUS_CONSECRATION_PRESENCE.md), [candidate](translation/leviticus-07-09-candidate.md), [ledger](evidence/leviticus-consecration.json), [Lean receipt](formal/leviticus-consecration-lean-receipt.json). Isabelle unchanged in this stream. Next: Leviticus 10–12.
+
+
+## Checkpoint 072 — Leviticus 10–12: authorized service, holiness and purification
+
+75 drafts, 75 paired Hebrew/Swete displayed rows, 27 bounded-open readings, 56 exact bilingual controls, one native written/read variant and one other OSHB note, 53 scoped Lean theorems and 11 exact new Nestle 1904 reception verses. Distinguish authorization, sacred/common and clean/unclean, priestly portions and contextual adjudication, food criteria, contact/carrying and material-specific dispositions, temporary postpartum status and access, means-specific offering and named purification result. Preserve Hebrew/Swete clean versus holy place at 10:14 and purification versus unclean blood at 12:4–5; 11:21 Ketiv and Qere. Lean v0.90.0 cumulative PASS (758 jobs, 50,453 audited declarations, 110 regression files); 597 JCS tests PASS. [Semantic review](docs/LEVITICUS_HOLINESS_DISTINCTION.md), [candidate](translation/leviticus-10-12-candidate.md), [ledger](evidence/leviticus-holiness.json), [Lean receipt](formal/leviticus-holiness-lean-receipt.json). Isabelle unchanged in this stream. Next: Leviticus 13–15.

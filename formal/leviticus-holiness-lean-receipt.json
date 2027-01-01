@@ -1,0 +1,28 @@
+{
+  "checkpoint": "072",
+  "base_checkpoint": "071",
+  "version": "0.90.0",
+  "runtime": "L-Tunnell WSL Ubuntu Lean 4.36.0",
+  "source_module": "ScriptureLean/Studies/Leviticus/HolinessDistinction.lean",
+  "module_sha256": "d9927f918cfea8b98fdf97cb8211202a74427ea5798e1be6b19223eff92f1064",
+  "formal_copy_sha256": "d9927f918cfea8b98fdf97cb8211202a74427ea5798e1be6b19223eff92f1064",
+  "focused": "PASS",
+  "cumulative_build": "PASS",
+  "build_jobs": 758,
+  "compiled_declarations_audited": 50453,
+  "release_audit": "PASS; no project-declared axioms or sorry found",
+  "regression_files": 110,
+  "regression": "PASS; output byte-identical to checkpoint 071",
+  "jcs_tests": 597,
+  "jcs_tests_status": "PASS",
+  "new_scoped_theorems": 53,
+  "log_sha256": {
+    "focused072.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "build072.log": "90b89a1b046536009fd9dbf11fa03ee23507ef4e6dea4dcd25495ee4e283548b",
+    "audit072.log": "4c51841aa04cdb056f075c0f1cb51151af88f7dee5b4dfc2d7180f199aa3c68c",
+    "regression072.log": "79238c8d64a5fe88ed7519ff0d1b7667ff9a0b1597315e5d51a455b5588c4ed2"
+  },
+  "jcs_log_sha256": "552a0afc97866301ca04aaec34c85378f2d1c060aff1dee70e45877aef3e0106",
+  "isabelle": "separate modular stream; unchanged",
+  "translation_release": "BLOCKED"
+}
