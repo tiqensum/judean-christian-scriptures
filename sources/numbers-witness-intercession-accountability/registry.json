@@ -1,0 +1,25 @@
+{
+  "checkpoint": "082",
+  "sources": [
+    {
+      "path": "sources/numbers-witness-intercession-accountability/OSHB-Numbers-13-15.xml",
+      "sha256": "758189cf87245c499b17370935e4aeb701919779b6ff2d2934205f0d1ae4f8ca",
+      "provenance": "OSHB openscriptures/morphhb commit db6c5c9b46b8f39346f10915ddb1a70dcd429901 wlc/Num.xml Git blob 15339e5a99c7900cf37810f8d6d7f18c59ad0aa0; selected chapter elements; Hebrew public domain; OSHB markup CC BY 4.0; Daniel Owens and David Troidl."
+    },
+    {
+      "path": "sources/numbers-witness-intercession-accountability/Swete-Numbers-13-15.tsv",
+      "sha256": "e700421668c8a28a075f98d6bcc8654a458f893ad5eefbbe91c675acb3fedc19",
+      "provenance": "Swete 1909 fourth edition via BibleHub/Wong NES-Swete-1930, https://biblehub.com/sepd/numbers/13.htm, 14.htm, 15.htm; displayed labels; stripped headings and HTML; underlying public domain; digital transcription GPL v3.0; Eliran Wong."
+    },
+    {
+      "path": "sources/numbers-witness-intercession-accountability/Nestle1904-witness-intercession-accountability-reception.xml",
+      "sha256": "18d480fb46238fa25d05a1eccca3523b4f17a11d4d555663db890f4fd59df8da",
+      "provenance": "biblicalhumanities/Nestle1904 commit 713f28a3b7d4d66132f5aa809fa223fe79762e5d; exact ordered word elements; Nestle 1904 public domain.",
+      "parents": {
+        "xml/01-matthew.xml": "06088037280bbaa43359d063424e735e6c13787c",
+        "xml/07-1corinthians.xml": "fc48dc627d5faaae96e552805887fd1652950271",
+        "xml/19-hebrews.xml": "d2b8660eddee103fcb5db92f77a188986f8c68e6"
+      }
+    }
+  ]
+}

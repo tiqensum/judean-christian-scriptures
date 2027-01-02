@@ -1,0 +1,30 @@
+{
+  "checkpoint": "082",
+  "base_checkpoint": "081",
+  "version": "0.100.0",
+  "runtime": "L-Tunnell WSL Ubuntu Lean 4.36.0",
+  "source_module": "ScriptureLean/Studies/Numbers/WitnessIntercessionAccountability.lean",
+  "module_sha256": "89d12ace81545c73ead10983aa0a4be6402719259344f3f355d960c0f61a2a53",
+  "formal_copy_sha256": "89d12ace81545c73ead10983aa0a4be6402719259344f3f355d960c0f61a2a53",
+  "focused": "PASS",
+  "focused_warning": "Unused admitted parameter in namedAscentGate; intentionally independent of admission, one lint warning, no error.",
+  "cumulative_build": "PASS",
+  "build_jobs": 780,
+  "compiled_declarations_audited": 54773,
+  "release_audit": "PASS; no project-declared axioms or sorry found",
+  "regression_files": 110,
+  "regression": "PASS; output byte-identical to checkpoint 081",
+  "jcs_tests": 870,
+  "jcs_tests_status": "PASS",
+  "new_scoped_theorems": 56,
+  "log_sha256": {
+    "focused082.log": "f432ae74627018886bf194901db11bb7df51b6446e91cb4a01cc6286d98728af",
+    "build082.log": "8907bfac79b61960dfbcef523631c0fad5daa50795915db6d6d0656995e96782",
+    "audit082.log": "892455455e6889f1efa7cc723dc2d32d5366734b8393edc8c9a30af68ead0063",
+    "regression082.log": "79238c8d64a5fe88ed7519ff0d1b7667ff9a0b1597315e5d51a455b5588c4ed2"
+  },
+  "jcs_log_sha256": "006b65fcaf4f1b3fd5408077291e52a3a491f8fb86b8920df0870b609b4671eb",
+  "ledger_sha256": "2bb64db49387631da56bfa210ed31bdfe4b0f1090ac77782f7e83522faeaf9ce",
+  "isabelle": "separate modular stream; unchanged",
+  "translation_release": "BLOCKED"
+}

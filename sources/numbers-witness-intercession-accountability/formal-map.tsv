@@ -1,0 +1,57 @@
+theorem	references
+twelve_spies	13.2 13.4 13.5 13.6 13.7 13.8 13.9 13.10 13.11 13.12 13.13 13.14 13.15
+spy_tribes_unique	13.2 13.4 13.5 13.6 13.7 13.8 13.9 13.10 13.11 13.12 13.13 13.14 13.15
+spy_tribes_same_set	13.2 13.4 13.5 13.6 13.7 13.8 13.9 13.10 13.11 13.12 13.13 13.14 13.15
+levi_not_listed	13.2 13.4 13.5 13.6 13.7 13.8 13.9 13.10 13.11 13.12 13.13 13.14 13.15
+strength_requested	13.18 13.19 13.20
+fruit_requested	13.18 13.19 13.20
+shared_report_observations	13.26 13.27 13.28 13.30 13.31 14.7 14.8 14.9
+opposed_feasibility	13.26 13.27 13.28 13.30 13.31 14.7 14.8 14.9
+observations_do_not_determine_feasibility	13.26 13.27 13.28 13.30 13.31 14.7 14.8 14.9
+no_deterministic_observation_only_feasibility	13.26 13.27 13.28 13.30 13.31 14.7 14.8 14.9
+anak_clause_witness_differs	13.32 13.33
+own_eyes_witness_differs	13.32 13.33
+same_simile_distinct_perspective	13.32 13.33
+two_named_faithful	13.6 13.8 13.30 13.31 14.6 14.36 14.37 14.38
+ten_other_representatives	13.6 13.8 13.30 13.31 14.6 14.36 14.37 14.38
+group_partition_count	13.6 13.8 13.30 13.31 14.6 14.36 14.37 14.38
+numerical_majority_other	13.6 13.8 13.30 13.31 14.6 14.36 14.37 14.38
+judah_faithful_named	13.6 13.8 13.30 13.31 14.6 14.36 14.37 14.38
+ephraim_faithful_named	13.6 13.8 13.30 13.31 14.6 14.36 14.37 14.38
+pardon_explicit	14.12 14.19 14.20 14.23 14.29 14.30 14.31
+continued_entry_consequence	14.12 14.19 14.20 14.23 14.29 14.30 14.31
+pardon_with_consequence	14.12 14.19 14.20 14.23 14.29 14.30 14.31
+pardon_not_total_annihilation	14.12 14.19 14.20 14.23 14.29 14.30 14.31
+no_entailment_pardon_erases_entry_consequence	14.12 14.19 14.20 14.23 14.29 14.30 14.31
+children_distinguished	14.12 14.19 14.20 14.23 14.29 14.30 14.31
+named_20_counted_complainer	14.29 14.30 14.31
+named_19_outside_gate	14.29 14.30 14.31
+count_alone_insufficient	14.29 14.30 14.31
+named_exception	14.29 14.30 14.31
+denial_requires_conditions	14.29 14.30 14.31
+forty_days_forty_years	13.25 14.34
+mapping_one_year_per_day	13.25 14.34
+admission_without_authorization	14.25 14.40 14.41 14.42 14.44
+gate_independent_of_admission	14.25 14.40 14.41 14.42 14.44
+authorization_necessary	14.25 14.40 14.41 14.42 14.44
+lamb_quarter_hin	15.4 15.5 15.6 15.7 15.9 15.10 15.11 15.12 15.13 15.14 15.15 15.16
+ram_third_hin	15.4 15.5 15.6 15.7 15.9 15.10 15.11 15.12 15.13 15.14 15.15 15.16
+bull_half_hin	15.4 15.5 15.6 15.7 15.9 15.10 15.11 15.12 15.13 15.14 15.15 15.16
+lamb_flour_tenth	15.4 15.5 15.6 15.7 15.9 15.10 15.11 15.12 15.13 15.14 15.15 15.16
+ram_flour_two_tenths	15.4 15.5 15.6 15.7 15.9 15.10 15.11 15.12 15.13 15.14 15.15 15.16
+bull_flour_three_tenths	15.4 15.5 15.6 15.7 15.9 15.10 15.11 15.12 15.13 15.14 15.15 15.16
+bull_wine_hebrew	15.4 15.5 15.6 15.7 15.9 15.10 15.11 15.12 15.13 15.14 15.15 15.16
+bull_wine_swete_omitted	15.4 15.5 15.6 15.7 15.9 15.10 15.11 15.12 15.13 15.14 15.15 15.16
+no_supplied_wine_swete	15.4 15.5 15.6 15.7 15.9 15.10 15.11 15.12 15.13 15.14 15.15 15.16
+individual_quantity_scales	15.4 15.5 15.6 15.7 15.9 15.10 15.11 15.12 15.13 15.14 15.15 15.16
+same_offering_rule	15.4 15.5 15.6 15.7 15.9 15.10 15.11 15.12 15.13 15.14 15.15 15.16
+collective_error_distinct	15.24 15.25 15.26 15.27 15.28 15.29 15.30 15.31
+high_handed_distinct	15.24 15.25 15.26 15.27 15.28 15.29 15.30 15.31
+same_named_remedy	15.24 15.25 15.26 15.27 15.28 15.29 15.30 15.31
+individual_pardon_clause_divergence	15.24 15.25 15.26 15.27 15.28 15.29 15.30 15.31
+detention_before_ruling	15.32 15.33 15.34 15.35 15.36
+ruling_after_command	15.32 15.33 15.34 15.35 15.36
+outside_35_difference	15.32 15.33 15.34 15.35 15.36
+outside_36_agreement	15.32 15.33 15.34 15.35 15.36
+see_before_remember	15.38 15.39 15.40
+remember_before_do	15.38 15.39 15.40
