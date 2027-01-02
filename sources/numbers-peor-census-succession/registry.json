@@ -1,0 +1,28 @@
+{
+  "checkpoint": "086",
+  "sources": [
+    {
+      "path": "sources/numbers-peor-census-succession/OSHB-Numbers-25-27.xml",
+      "sha256": "57121baf365af9dbefca5d7d0f0e4ae74e7c5b4dcbdc82ab75bb0ffa62a7b6c8",
+      "provenance": "OSHB openscriptures/morphhb commit db6c5c9b46b8f39346f10915ddb1a70dcd429901 wlc/Num.xml Git blob 15339e5a99c7900cf37810f8d6d7f18c59ad0aa0; selected chapter elements; Hebrew public domain; OSHB markup CC BY 4.0; Daniel Owens and David Troidl."
+    },
+    {
+      "path": "sources/numbers-peor-census-succession/Swete-Numbers-25-27.tsv",
+      "sha256": "b0d3dc227351a02cc2bc5d58597798f219b5198b91caa2011077458d20451526",
+      "provenance": "Swete 1909 fourth edition via BibleHub/Wong NES-Swete-1930, https://biblehub.com/sepd/numbers/25.htm, 26.htm, 27.htm; displayed labels; stripped headings and HTML; underlying public domain; digital transcription GPL v3.0; Eliran Wong."
+    },
+    {
+      "path": "sources/numbers-peor-census-succession/Nestle1904-peor-census-succession-reception.xml",
+      "sha256": "fa9af74214273b172330b42b7fd8599aa310dc38f902f07fed0826db55a765d9",
+      "provenance": "biblicalhumanities/Nestle1904 commit 713f28a3b7d4d66132f5aa809fa223fe79762e5d; exact ordered word elements; Nestle 1904 public domain.",
+      "parents": {
+        "xml/01-matthew.xml": "06088037280bbaa43359d063424e735e6c13787c",
+        "xml/02-mark.xml": "89e8b868f1adac0cf9baaed1deac506a9d254e94",
+        "xml/04-john.xml": "493035c724ab2df8c14aaf962d62161524c7460b",
+        "xml/07-1corinthians.xml": "fc48dc627d5faaae96e552805887fd1652950271",
+        "xml/19-hebrews.xml": "d2b8660eddee103fcb5db92f77a188986f8c68e6",
+        "xml/27-revelation.xml": "0158878c8b1a32b5241139af685f4dd1eac8130b"
+      }
+    }
+  ]
+}
