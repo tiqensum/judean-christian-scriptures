@@ -1,0 +1,63 @@
+theorem	references
+six_wagons	7.3 7.5 7.7 7.8 7.9
+twelve_oxen	7.3 7.5 7.7 7.8 7.9
+two_oxen_per_wagon	7.3 7.5 7.7 7.8 7.9
+one_wagon_per_two_leaders	7.3 7.5 7.7 7.8 7.9
+kohath_no_wagon	7.3 7.5 7.7 7.8 7.9
+kohath_no_oxen	7.3 7.5 7.7 7.8 7.9
+merari_twice_gershon	7.3 7.5 7.7 7.8 7.9
+holy_transport_distinct	7.3 7.5 7.7 7.8 7.9
+dedication_days_distinct	7.11 7.12 7.18 7.24 7.30 7.36 7.42 7.48 7.54 7.60 7.66 7.72 7.78
+dedication_day_range	7.11 7.12 7.18 7.24 7.30 7.36 7.42 7.48 7.54 7.60 7.66 7.72 7.78
+judah_first	7.11 7.12 7.18 7.24 7.30 7.36 7.42 7.48 7.54 7.60 7.66 7.72 7.78
+naphtali_last	7.11 7.12 7.18 7.24 7.30 7.36 7.42 7.48 7.54 7.60 7.66 7.72 7.78
+hebrew_same_item_quantity	7.13 7.14 7.15 7.16 7.17 7.19 7.20 7.21 7.22 7.23 7.25 7.26 7.27 7.28 7.29 7.31 7.32 7.33 7.34 7.35 7.37 7.38 7.39 7.40 7.41 7.43 7.44 7.45 7.46 7.47 7.49 7.50 7.51 7.52 7.53 7.55 7.56 7.57 7.58 7.59 7.61 7.62 7.63 7.64 7.65 7.67 7.68 7.69 7.70 7.71 7.73 7.74 7.75 7.76 7.77 7.79 7.80 7.81 7.82 7.83
+dishes_total	7.13 7.19 7.25 7.31 7.37 7.43 7.49 7.55 7.61 7.67 7.73 7.79 7.85 7.84
+basins_total	7.13 7.19 7.25 7.31 7.37 7.43 7.49 7.55 7.61 7.67 7.73 7.79 7.85 7.84
+spoons_total	7.14 7.20 7.26 7.32 7.38 7.44 7.50 7.56 7.62 7.68 7.74 7.80 7.86 7.84
+silver_total	7.13 7.19 7.25 7.31 7.37 7.43 7.49 7.55 7.61 7.67 7.73 7.79 7.85
+gold_total	7.14 7.20 7.26 7.32 7.38 7.44 7.50 7.56 7.62 7.68 7.74 7.80 7.86
+ascending_bulls	7.15 7.21 7.27 7.33 7.39 7.45 7.51 7.57 7.63 7.69 7.75 7.81 7.87
+ascending_rams	7.15 7.21 7.27 7.33 7.39 7.45 7.51 7.57 7.63 7.69 7.75 7.81 7.87
+ascending_lambs	7.15 7.21 7.27 7.33 7.39 7.45 7.51 7.57 7.63 7.69 7.75 7.81 7.87
+purification_goats	7.16 7.22 7.28 7.34 7.40 7.46 7.52 7.58 7.64 7.70 7.76 7.82 7.87
+wellbeing_bulls	7.17 7.23 7.29 7.35 7.41 7.47 7.53 7.59 7.65 7.71 7.77 7.83 7.88
+wellbeing_rams	7.17 7.23 7.29 7.35 7.41 7.47 7.53 7.59 7.65 7.71 7.77 7.83 7.88
+wellbeing_goats	7.17 7.23 7.29 7.35 7.41 7.47 7.53 7.59 7.65 7.71 7.77 7.83 7.88
+wellbeing_lambs	7.17 7.23 7.29 7.35 7.41 7.47 7.53 7.59 7.65 7.71 7.77 7.83 7.88
+swete_zebulun_goats_omitted	7.29 7.41 7.88 7.17 7.23 7.35 7.47 7.53 7.59 7.65 7.71 7.77 7.83
+swete_simeon_goats_omitted	7.29 7.41 7.88 7.17 7.23 7.35 7.47 7.53 7.59 7.65 7.71 7.77 7.83
+swete_explicit_goat_sum	7.29 7.41 7.88 7.17 7.23 7.35 7.47 7.53 7.59 7.65 7.71 7.77 7.83
+swete_goat_stated_total_mismatch	7.29 7.41 7.88 7.17 7.23 7.35 7.47 7.53 7.59 7.65 7.71 7.77 7.83
+swete_goat_gap	7.29 7.41 7.88 7.17 7.23 7.35 7.47 7.53 7.59 7.65 7.71 7.77 7.83
+cleansing_before_service	8.6 8.7 8.10 8.11 8.12 8.15 8.21 8.22
+hands_before_service	8.6 8.7 8.10 8.11 8.12 8.15 8.21 8.22
+offerings_before_service	8.6 8.7 8.10 8.11 8.12 8.15 8.21 8.22
+presentation_distinct_from_bull_offerings	8.6 8.7 8.10 8.11 8.12 8.15 8.21 8.22
+chapter8_age24	8.24 8.25 8.26
+chapter8_age25	8.24 8.25 8.26
+chapter8_age49	8.24 8.25 8.26
+chapter8_age50	8.24 8.25 8.26
+chapter8_age50_charge	8.24 8.25 8.26
+not_both_labor_and_retired	8.24 8.25 8.26
+age25_hebrew_census_distinct	8.24 8.25 8.26
+age25_swete_census_overlap	8.24 8.25 8.26
+age50_census_not_labor	8.24 8.25 8.26
+age30_overlap	8.24 8.25 8.26
+ordinary_appointment	9.3 9.6 9.10 9.11
+corpse_exception	9.3 9.6 9.10 9.11
+distance_exception	9.3 9.6 9.10 9.11
+both_exception	9.3 9.6 9.10 9.11
+no_named_exception_without_either	9.3 9.6 9.10 9.11
+appointment_day_same	9.3 9.6 9.10 9.11
+unexcused_omission	9.10 9.13
+observance_not_omission	9.10 9.13
+corpse_not_named_failure	9.10 9.13
+distant_not_named_failure	9.10 9.13
+failure_requires_no_impediments	9.10 9.13
+same_passover_rule	9.11 9.12 9.14
+cloud_rests_camp	9.17 9.18 9.19 9.20 9.21 9.22 9.23
+cloud_lifted_depart	9.17 9.18 9.19 9.20 9.21 9.22 9.23
+duration_invariance	9.17 9.18 9.19 9.20 9.21 9.22 9.23
+departure_requires_lifted	9.17 9.18 9.19 9.20 9.21 9.22 9.23
+same_duration_opposite_actions	9.17 9.18 9.19 9.20 9.21 9.22 9.23

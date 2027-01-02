@@ -1,0 +1,25 @@
+{
+  "checkpoint": "080",
+  "sources": [
+    {
+      "path": "sources/numbers-dedication-consecration-guidance/OSHB-Numbers-7-9.xml",
+      "sha256": "918e031762a06cb5af7c13087ac10132de973797d72134afa6d2467c72b6fe40",
+      "provenance": "OSHB openscriptures/morphhb commit db6c5c9b46b8f39346f10915ddb1a70dcd429901 wlc/Num.xml Git blob 15339e5a99c7900cf37810f8d6d7f18c59ad0aa0; selected chapter elements; Hebrew public domain; OSHB markup CC BY 4.0; Daniel Owens and David Troidl."
+    },
+    {
+      "path": "sources/numbers-dedication-consecration-guidance/Swete-Numbers-7-9.tsv",
+      "sha256": "923213d1d428d1d4103bab1d74873106f9392817e50e4ec7c6b110fe2ea4ee3e",
+      "provenance": "Swete 1909 fourth edition via BibleHub/Wong NES-Swete-1930, https://biblehub.com/sepd/numbers/7.htm, 8.htm, 9.htm; displayed labels; stripped headings and HTML; underlying public domain; digital transcription GPL v3.0; Eliran Wong."
+    },
+    {
+      "path": "sources/numbers-dedication-consecration-guidance/Nestle1904-dedication-consecration-guidance-reception.xml",
+      "sha256": "5845e9bc07b7048279f28dcb75e2e5a33314007be6bb78b99aa2d7430339513a",
+      "provenance": "biblicalhumanities/Nestle1904 commit 713f28a3b7d4d66132f5aa809fa223fe79762e5d; exact ordered word elements; Nestle 1904 public domain.",
+      "parents": {
+        "xml/03-luke.xml": "e3691b4f82e4d64d5e02a8847de119862184010a",
+        "xml/07-1corinthians.xml": "fc48dc627d5faaae96e552805887fd1652950271",
+        "xml/19-hebrews.xml": "d2b8660eddee103fcb5db92f77a188986f8c68e6"
+      }
+    }
+  ]
+}
