@@ -1,0 +1,49 @@
+theorem	references
+collector_initial_clean	19.7 19.8 19.9 19.10
+collector_becomes_unclean	19.7 19.8 19.9 19.10
+clean_preparation_not_persistent_clean	19.7 19.8 19.9 19.10
+ash_agents_wash_clothes	19.7 19.8 19.9 19.10
+ash_agents_until_evening	19.7 19.8 19.9 19.10
+priest_body_wash	19.7 19.8 19.9 19.10
+burner_body_wash	19.7 19.8 19.9 19.10
+collector_body_wash_not_reported	19.7 19.8 19.9 19.10
+corpse_seven_days	19.11 19.14 19.16 19.21 19.22
+bone_seven_days	19.11 19.14 19.16 19.21 19.22
+grave_seven_days	19.11 19.14 19.16 19.21 19.22
+tent_seven_days	19.11 19.14 19.16 19.21 19.22
+secondary_evening	19.11 19.14 19.16 19.21 19.22
+water_contact_evening	19.11 19.14 19.16 19.21 19.22
+exposure_durations_not_uniform	19.11 19.14 19.16 19.21 19.22
+open_unbound_rule	19.15
+bound_not_named_open_rule	19.15
+all_named_conditions	19.12 19.19 19.20
+missing_day_three	19.12 19.19 19.20
+missing_day_seven	19.12 19.19 19.20
+missing_wash	19.12 19.19 19.20
+missing_bathe	19.12 19.19 19.20
+before_evening	19.12 19.19 19.20
+successful_gate_requires_days	19.12 19.19 19.20
+same_named_statute	19.10
+horeb_strike_command	20.8 20.9 20.10 20.11 20.12
+meribah_speak_command	20.8 20.9 20.10 20.11 20.12
+different_commands	20.8 20.9 20.10 20.11 20.12
+same_reported_action	20.8 20.9 20.10 20.11 20.12
+horeb_action_matches	20.8 20.9 20.10 20.11 20.12
+meribah_action_mismatch	20.8 20.9 20.10 20.11 20.12
+both_produced_water	20.8 20.9 20.10 20.11 20.12
+output_not_compliance	20.8 20.9 20.10 20.11 20.12
+no_water_only_compliance	20.8 20.9 20.10 20.11 20.12
+moses_entry_denied	20.12 20.24
+aaron_entry_denied	20.12 20.24
+eleazar_not_named_in_denial	20.12 20.24
+garments_before	20.25 20.26 20.27 20.28
+garments_after	20.25 20.26 20.27 20.28
+named_holder_changes	20.25 20.26 20.27 20.28
+both_requests	20.17 20.18 20.21 21.22 21.23 21.24
+both_refusals	20.17 20.18 20.21 21.22 21.23 21.24
+distinct_responses	20.17 20.18 20.21 21.22 21.23 21.24
+bitten_and_look	21.6 21.7 21.8 21.9
+bitten_without_look_not_named	21.6 21.7 21.8 21.9
+unbitten_not_named	21.6 21.7 21.8 21.9
+named_promise_requires_look	21.6 21.7 21.8 21.9
+reception_condition_distinct	21.6 21.7 21.8 21.9

@@ -1,0 +1,25 @@
+{
+  "checkpoint": "084",
+  "sources": [
+    {
+      "path": "sources/numbers-purification-meribah-serpent/OSHB-Numbers-19-21.xml",
+      "sha256": "921bf7d528bfa63c242424645d32a731a43d15fd778c87fd63fd21cc247a0d0f",
+      "provenance": "OSHB openscriptures/morphhb commit db6c5c9b46b8f39346f10915ddb1a70dcd429901 wlc/Num.xml Git blob 15339e5a99c7900cf37810f8d6d7f18c59ad0aa0; selected chapter elements; Hebrew public domain; OSHB markup CC BY 4.0; Daniel Owens and David Troidl."
+    },
+    {
+      "path": "sources/numbers-purification-meribah-serpent/Swete-Numbers-19-21.tsv",
+      "sha256": "b597d5aa5f0e7f3d6ed7410c8d460f88bb72dc455965e0490fba19b5fac9d124",
+      "provenance": "Swete 1909 fourth edition via BibleHub/Wong NES-Swete-1930, https://biblehub.com/sepd/numbers/19.htm, 20.htm, 21.htm; displayed labels; stripped headings and HTML; underlying public domain; digital transcription GPL v3.0; Eliran Wong."
+    },
+    {
+      "path": "sources/numbers-purification-meribah-serpent/Nestle1904-purification-meribah-serpent-reception.xml",
+      "sha256": "92322d9ef8980728f3056511211f67734963db17036f1d0ee87ba3bf9c33437f",
+      "provenance": "biblicalhumanities/Nestle1904 commit 713f28a3b7d4d66132f5aa809fa223fe79762e5d; exact ordered word elements; Nestle 1904 public domain.",
+      "parents": {
+        "xml/04-john.xml": "493035c724ab2df8c14aaf962d62161524c7460b",
+        "xml/07-1corinthians.xml": "fc48dc627d5faaae96e552805887fd1652950271",
+        "xml/19-hebrews.xml": "d2b8660eddee103fcb5db92f77a188986f8c68e6"
+      }
+    }
+  ]
+}

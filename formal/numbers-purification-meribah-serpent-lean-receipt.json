@@ -1,0 +1,30 @@
+{
+  "checkpoint": "084",
+  "base_checkpoint": "083",
+  "version": "0.102.0",
+  "runtime": "L-Tunnell WSL Ubuntu Lean 4.36.0",
+  "source_module": "ScriptureLean/Studies/Numbers/PurificationMeribahSerpent.lean",
+  "module_sha256": "a9ce2bf3f4d30017db8e2de84e463207db8bd7d4cc3728c54277d0248127aa6d",
+  "formal_copy_sha256": "a9ce2bf3f4d30017db8e2de84e463207db8bd7d4cc3728c54277d0248127aa6d",
+  "focused": "PASS",
+  "focused_warning": null,
+  "cumulative_build": "PASS",
+  "build_jobs": 784,
+  "compiled_declarations_audited": 55368,
+  "release_audit": "PASS; no project-declared axioms or sorry found",
+  "regression_files": 110,
+  "regression": "PASS; output byte-identical to checkpoint 083",
+  "jcs_tests": 940,
+  "jcs_tests_status": "PASS",
+  "new_scoped_theorems": 48,
+  "log_sha256": {
+    "focused084.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "build084.log": "3f5ee1ece246dea6770bb0315e2969a1fa0a54a755d837c109229dcd85cc176e",
+    "audit084.log": "c7b3f9d6af073a5b6a48e1d0973b4c7fbe849a8a7327639a98c9cc6714f0793e",
+    "regression084.log": "79238c8d64a5fe88ed7519ff0d1b7667ff9a0b1597315e5d51a455b5588c4ed2"
+  },
+  "jcs_log_sha256": "0df6fe50a904923bbec26ea3c75d576061e6789e42ccbc606c093e15dfe9e43d",
+  "ledger_sha256": "7db7b764aa56d1fbd0cabf4acfbf3b65b018dda14239e22d98b92e3ec95050aa",
+  "isabelle": "separate modular stream; unchanged",
+  "translation_release": "BLOCKED"
+}
