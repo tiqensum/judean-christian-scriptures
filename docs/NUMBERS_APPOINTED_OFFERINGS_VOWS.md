@@ -1,0 +1,17 @@
+# Numbers 28–30 — Appointed offerings and vows
+Checkpoint 087 · Hebrew-primary candidates · release blocked pending human review.
+
+## Native alignment and reconciliation
+Both witnesses contain 87 rows. Hebrew 30:1 maps to Swete 29:40; Hebrew 30:2–17 maps to Swete 30:1–16. Preserve native labels and OSHB alternate-numbering notes. Retain 23 bounded-open rows and 101 exact bilingual source controls. Swete Greek alphabetic numerals are parsed as displayed, not silently replaced.
+
+## Additive calendar and quantities
+Numbers 28:3–8 reiterates Exod.29:38–42's daily pair, morning and evening. The additional Sabbath pair, monthly offerings, feast offerings and other layers are distinguished. The signal day is explicitly in addition to monthly and daily offerings (29:6); the atonement day has its own goat besides the sin offering of atonements and the continual offering (29:11), compare Lev.16. For the seven-day feast, named bulls descend 13,12,11,10,9,8,7; alongside 14 rams, 98 lambs and 7 goats in aggregate. Day eight adds 1 bull, 1 ram, 7 lambs and 1 goat. Festival extras total 71 bulls, 15 rams, 105 lambs, 8 goats across eight days. On projected rates, grain is 336 tenths of an ephah for seven days, 348 for eight; wine-rate arithmetic gives 770 and 801 twelfths of a hin, conditional on applying the named rates in Num.15 and 28:14. The Lean daily_wine equality is an abstract arithmetic rate projection only; 28:7 actually names shekhar (strong drink), not yayin (wine). No full-year calendar, unnamed coincidence or additional total is inferred. Firstfruits date has no fixed month-day in 28:26; retain Lev.23:15–16 counting witness. Passover first month day 14; feast start day 15; seventh month signal day 1, atonement day 10, feast day 15; eighth assembly date calculated day 22.
+
+## Vows, timing, and semantic continuity
+Numbers 30 distinguishes vow (neder), oath and binding on nephesh; spoken word is not to be profaned. Under the named household cases, hearing-day silence establishes, timely restraint/annulment prevents standing, later husband's annulment has a liability report. Model late annulment as a distinct outcome without deciding retroactive validity, and do not invent a late-daughter rule. Widow and divorced woman's obligations stand in the text. Hebrew 30:16 names her iniquity; Swete 30:15 says his sin. Preserve both. Hebrew yislach (forgive) at 30:6,9,13 corresponds to Greek cleanse, compare earlier kipper/forgiveness passages with no equivalence imposed. Verse 29:7 and 30:14 use afflicting nephesh, linked to Lev.16:29; 23:27; lexical continuity without an inferred ontology. Vows in 29:39 are distinct from voluntary offerings and appointed worship; compare Nazirite vow in Num.6. Scope of the ancient statute is explicit in 30:17; no present-law conclusion.
+
+## New Testament reception
+Preserve 21 exact Nestle 1904 word-token selections: 1Cor.5:7–8, Acts 2:1, John 7:2,37–39, Heb.9:6–7 and 10:1,3–4,11–12,14, Matt.5:33–37 and Jas.5:12. Compare feast, repeated service, atonement, speech and oath themes within each audience; do not force identical obligations or definitions.
+
+## Verification
+45 scoped Lean theorems; source-mapped arithmetic and finite witness models only. Lean v0.105.0, 790 jobs, 56,147 audited declarations, focused module warning-free, 110 earlier regression files identical. Translation remains blocked until human review. Isabelle remains separate.

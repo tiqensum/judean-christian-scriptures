@@ -1,0 +1,28 @@
+{
+  "checkpoint": "087",
+  "sources": [
+    {
+      "path": "sources/numbers-appointed-offerings-vows/OSHB-Numbers-28-30.xml",
+      "sha256": "f05ebf4287a86ff6f667c86e0c7a857e40e4e1b25b2c119c55abe341611321fb",
+      "provenance": "OSHB openscriptures/morphhb commit db6c5c9b46b8f39346f10915ddb1a70dcd429901 wlc/Num.xml Git blob 15339e5a99c7900cf37810f8d6d7f18c59ad0aa0; selected chapter elements; Hebrew public domain; OSHB markup CC BY 4.0; Daniel Owens and David Troidl."
+    },
+    {
+      "path": "sources/numbers-appointed-offerings-vows/Swete-Numbers-28-30.tsv",
+      "sha256": "936c1795705f5494a6a9ea544ec3a03227bb28460665b7c64aa36e53f5a2fcc8",
+      "provenance": "Swete 1909 fourth edition via BibleHub/Wong NES-Swete-1930, https://biblehub.com/sepd/numbers/28.htm, 29.htm, 30.htm; displayed labels; stripped headings and HTML; underlying public domain; digital transcription GPL v3.0; Eliran Wong."
+    },
+    {
+      "path": "sources/numbers-appointed-offerings-vows/Nestle1904-appointed-offerings-vows-reception.xml",
+      "sha256": "9571978175def7bc298d0d7528cf463020fc3612da2386e5b36bb824bb6a3ddf",
+      "provenance": "biblicalhumanities/Nestle1904 commit 713f28a3b7d4d66132f5aa809fa223fe79762e5d; ordered word elements; Nestle 1904 public domain.",
+      "parents": {
+        "xml/01-matthew.xml": "06088037280bbaa43359d063424e735e6c13787c",
+        "xml/04-john.xml": "493035c724ab2df8c14aaf962d62161524c7460b",
+        "xml/05-acts.xml": "cabe645b749a59b747bafef3a68d8380ed4d3744",
+        "xml/07-1corinthians.xml": "fc48dc627d5faaae96e552805887fd1652950271",
+        "xml/19-hebrews.xml": "d2b8660eddee103fcb5db92f77a188986f8c68e6",
+        "xml/20-james.xml": "dcd9632e65dc40ba244f5b2fbf3c142af94d0082"
+      }
+    }
+  ]
+}
