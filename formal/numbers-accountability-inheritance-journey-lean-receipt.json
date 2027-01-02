@@ -1,0 +1,30 @@
+{
+  "checkpoint": "088",
+  "base_checkpoint": "087",
+  "version": "0.106.0",
+  "runtime": "L-Tunnell WSL Ubuntu Lean 4.36.0",
+  "source_module": "ScriptureLean/Studies/Numbers/AccountabilityInheritanceJourney.lean",
+  "module_sha256": "65e42b5e94cfc2d1c760586778dc177e4df266d3993fa0c1a3321c736ff20f40",
+  "formal_copy_sha256": "65e42b5e94cfc2d1c760586778dc177e4df266d3993fa0c1a3321c736ff20f40",
+  "focused": "PASS",
+  "focused_warning": null,
+  "cumulative_build": "PASS",
+  "build_jobs": 792,
+  "compiled_declarations_audited": 56332,
+  "release_audit": "PASS; no project-declared axioms or sorry found",
+  "regression_files": 110,
+  "regression": "PASS; output byte-identical to checkpoint 087",
+  "jcs_tests": 1110,
+  "jcs_tests_status": "PASS",
+  "new_scoped_theorems": 46,
+  "log_sha256": {
+    "focused088.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "build088.log": "952e65d952bc2b8246566d673e85a58524604f6d19bf3f477137de8ba328cfc1",
+    "audit088.log": "7081241256d0857597b5177be5472b7ae0d860183e2f43440d74493ff5106dde",
+    "regression088.log": "79238c8d64a5fe88ed7519ff0d1b7667ff9a0b1597315e5d51a455b5588c4ed2"
+  },
+  "jcs_log_sha256": "daebca06c2d317a476965eb21872749a2afa2fec604a4ca0e903620ad0f093b1",
+  "ledger_sha256": "60f7552f0f08cf87f2db7b8bf0403748871bfe456febb094b51b2c6fad1a312a",
+  "isabelle": "separate modular stream; unchanged",
+  "translation_release": "BLOCKED"
+}

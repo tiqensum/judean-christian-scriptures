@@ -1,0 +1,29 @@
+{
+  "checkpoint": "088",
+  "sources": [
+    {
+      "path": "sources/numbers-accountability-inheritance-journey/OSHB-Numbers-31-33.xml",
+      "sha256": "cfc04ef5b5008fb149f9cca179192571d2c76baa80e7bb2a368e57b7b85721c8",
+      "provenance": "OSHB openscriptures/morphhb commit db6c5c9b46b8f39346f10915ddb1a70dcd429901 wlc/Num.xml Git blob 15339e5a99c7900cf37810f8d6d7f18c59ad0aa0; selected chapter elements; Hebrew public domain; OSHB markup CC BY 4.0; Daniel Owens and David Troidl."
+    },
+    {
+      "path": "sources/numbers-accountability-inheritance-journey/Swete-Numbers-31-33.tsv",
+      "sha256": "015664642b7060ac53e0272fa5b8fa93ab22142b9ee3dce33b236a815a14a967",
+      "provenance": "Swete 1909 fourth edition via BibleHub/Wong NES-Swete-1930, https://biblehub.com/sepd/numbers/31.htm, 32.htm, 33.htm; displayed labels; stripped headings and HTML; underlying public domain; digital transcription GPL v3.0; Eliran Wong."
+    },
+    {
+      "path": "sources/numbers-accountability-inheritance-journey/Nestle1904-accountability-inheritance-journey-reception.xml",
+      "sha256": "5f92867e4297bdb9cfba30dd5650ba1cbc5ea95aab87df47bf734528bb30a4a4",
+      "provenance": "biblicalhumanities/Nestle1904 commit 713f28a3b7d4d66132f5aa809fa223fe79762e5d; ordered word elements; Nestle 1904 public domain.",
+      "parents": {
+        "xml/01-matthew.xml": "06088037280bbaa43359d063424e735e6c13787c",
+        "xml/07-1corinthians.xml": "fc48dc627d5faaae96e552805887fd1652950271",
+        "xml/19-hebrews.xml": "d2b8660eddee103fcb5db92f77a188986f8c68e6",
+        "xml/20-james.xml": "dcd9632e65dc40ba244f5b2fbf3c142af94d0082",
+        "xml/22-2peter.xml": "b3c70ad93a724f4431234d9f6fbb00a34de97c28",
+        "xml/26-jude.xml": "a341919d9a0d240555843a0b11f1583984c9bbf3",
+        "xml/27-revelation.xml": "0158878c8b1a32b5241139af685f4dd1eac8130b"
+      }
+    }
+  ]
+}
