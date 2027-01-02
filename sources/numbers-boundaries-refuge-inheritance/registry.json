@@ -1,0 +1,29 @@
+{
+  "checkpoint": "089",
+  "sources": [
+    {
+      "path": "sources/numbers-boundaries-refuge-inheritance/OSHB-Numbers-34-36.xml",
+      "sha256": "dd1b60e292f6f4852338eafa8b0c4f31e8c6f131b54dec5d344f448d56470001",
+      "provenance": "OSHB openscriptures/morphhb commit db6c5c9b46b8f39346f10915ddb1a70dcd429901 wlc/Num.xml Git blob 15339e5a99c7900cf37810f8d6d7f18c59ad0aa0; selected chapter elements; Hebrew public domain; OSHB markup CC BY 4.0; Daniel Owens and David Troidl."
+    },
+    {
+      "path": "sources/numbers-boundaries-refuge-inheritance/Swete-Numbers-34-36.tsv",
+      "sha256": "6926daaa1206af09547398c25d2d0c323d3f0778b9b72f9ca941c5047d08e6ed",
+      "provenance": "Swete 1909 fourth edition via BibleHub/Wong NES-Swete-1930, https://biblehub.com/sepd/numbers/34.htm, 35.htm, 36.htm; displayed labels; stripped headings and HTML; underlying public domain; digital transcription GPL v3.0; Eliran Wong."
+    },
+    {
+      "path": "sources/numbers-boundaries-refuge-inheritance/Nestle1904-boundaries-refuge-inheritance-reception.xml",
+      "sha256": "24eb9eea5b9778fc740fb341f00e4d2bbd3d542a756ce38195238820f35698fa",
+      "provenance": "biblicalhumanities/Nestle1904 commit 713f28a3b7d4d66132f5aa809fa223fe79762e5d; ordered word elements; Nestle 1904 public domain.",
+      "parents": {
+        "xml/01-matthew.xml": "06088037280bbaa43359d063424e735e6c13787c",
+        "xml/04-john.xml": "493035c724ab2df8c14aaf962d62161524c7460b",
+        "xml/05-acts.xml": "cabe645b749a59b747bafef3a68d8380ed4d3744",
+        "xml/08-2corinthians.xml": "d5eed8e4a5b963076bba3bc8632160c25a8b4f45",
+        "xml/09-galatians.xml": "0450f4684782d4d7d41132644107643da7052a98",
+        "xml/15-1timothy.xml": "eec404995bfaed32ccdff553559354fdab59b4e4",
+        "xml/19-hebrews.xml": "d2b8660eddee103fcb5db92f77a188986f8c68e6"
+      }
+    }
+  ]
+}
