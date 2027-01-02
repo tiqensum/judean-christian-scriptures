@@ -1,0 +1,44 @@
+theorem	references
+first_travel_refused	22.12 22.20 22.21 22.22 22.35
+conditional_second_answer	22.12 22.20 22.21 22.22 22.35
+messenger_travel_instruction	22.12 22.20 22.21 22.22 22.35
+initial_and_later_directive_distinct	22.12 22.20 22.21 22.22 22.35
+second_word_constraint	22.12 22.20 22.21 22.22 22.35
+messenger_word_constraint	22.12 22.20 22.21 22.22 22.35
+no_named_curse_permission	22.12 22.20 22.21 22.22 22.35
+permission_and_reported_anger	22.12 22.20 22.21 22.22 22.35
+donkey_first_sees	22.23 22.25 22.27 22.28 22.30 22.31 22.32 22.33 22.34
+donkey_second_sees	22.23 22.25 22.27 22.28 22.30 22.31 22.32 22.33 22.34
+donkey_third_sees	22.23 22.25 22.27 22.28 22.30 22.31 22.32 22.33 22.34
+balaam_first_not_reported_sees	22.23 22.25 22.27 22.28 22.30 22.31 22.32 22.33 22.34
+reports_same_encounter_differ	22.23 22.25 22.27 22.28 22.30 22.31 22.32 22.33 22.34
+no_encounter_only_sight	22.23 22.25 22.27 22.28 22.30 22.31 22.32 22.33 22.34
+balaam_later_sees	22.23 22.25 22.27 22.28 22.30 22.31 22.32 22.33 22.34
+balaam_sight_changes	22.23 22.25 22.27 22.28 22.30 22.31 22.32 22.33 22.34
+three_strikes_reported	22.23 22.25 22.27 22.28 22.30 22.31 22.32 22.33 22.34
+responses_distinct	22.23 22.25 22.27 22.28 22.30 22.31 22.32 22.33 22.34
+prior_habit_denied	22.23 22.25 22.27 22.28 22.30 22.31 22.32 22.33 22.34
+ignorance_explicit	22.23 22.25 22.27 22.28 22.30 22.31 22.32 22.33 22.34
+opposing_function_present	22.22 22.32 22.35
+directing_function_present	22.22 22.32 22.35
+first_blessing	23.7 23.8 23.11 23.19 23.20 23.25 24.1 24.9 24.10
+second_blessing	23.7 23.8 23.11 23.19 23.20 23.25 24.1 24.9 24.10
+third_blessing	23.7 23.8 23.11 23.19 23.20 23.25 24.1 24.9 24.10
+no_curse_reported	23.7 23.8 23.11 23.19 23.20 23.25 24.1 24.9 24.10
+three_named_blessings	23.7 23.8 23.11 23.19 23.20 23.25 24.1 24.9 24.10
+named_altar_count	23.1 23.2 23.14 23.29 23.30
+named_bull_count	23.1 23.2 23.14 23.29 23.30
+named_ram_count	23.1 23.2 23.14 23.29 23.30
+three_rounds_altar_count	23.1 23.2 23.14 23.29 23.30
+spirit_first_witness_difference	23.6 24.2
+spirit_third_both	23.6 24.2
+third_omens_abandoned	23.3 23.15 23.16 24.1 24.2 24.10
+same_blessing_different_omen_reports	23.3 23.15 23.16 24.1 24.2 24.10
+reward_not_word_override	22.17 22.18 22.20 22.35 22.38 23.12 24.11 24.13
+matching_word_licensed	22.17 22.18 22.20 22.35 22.38 23.12 24.11 24.13
+contrary_word_not_licensed	22.17 22.18 22.20 22.35 22.38 23.12 24.11 24.13
+offer_independent_license	22.17 22.18 22.20 22.35 22.38 23.12 24.11 24.13
+patron_mismatch	23.7 23.8 23.11 23.19 23.20 23.25 24.1 24.9 24.10
+king_name_witness_difference	24.7 24.17
+ruler_term_witness_difference	24.7 24.17
+star_shared_but_ruler_term_differs	24.7 24.17

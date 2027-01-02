@@ -1,0 +1,30 @@
+{
+  "checkpoint": "085",
+  "base_checkpoint": "084",
+  "version": "0.103.0",
+  "runtime": "L-Tunnell WSL Ubuntu Lean 4.36.0",
+  "source_module": "ScriptureLean/Studies/Numbers/BalaamBlessingOracles.lean",
+  "module_sha256": "cbde8da74eaa3f5428e57922fdb0fa262165307b4ea2fd49b924253c6f5009c1",
+  "formal_copy_sha256": "cbde8da74eaa3f5428e57922fdb0fa262165307b4ea2fd49b924253c6f5009c1",
+  "focused": "PASS",
+  "focused_warning": null,
+  "cumulative_build": "PASS",
+  "build_jobs": 786,
+  "compiled_declarations_audited": 55756,
+  "release_audit": "PASS; no project-declared axioms or sorry found",
+  "regression_files": 110,
+  "regression": "PASS; output byte-identical to checkpoint 084",
+  "jcs_tests": 980,
+  "jcs_tests_status": "PASS",
+  "new_scoped_theorems": 43,
+  "log_sha256": {
+    "focused085.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "build085.log": "a4bc39f2da9d2d9704b2d6ea2a626e6424b7500892a395c3e7cb5f2e5f582993",
+    "audit085.log": "e5a141fc6a553c6c7299558f2d862b293b1d662f697f3d0fbdf0b2f632251a70",
+    "regression085.log": "79238c8d64a5fe88ed7519ff0d1b7667ff9a0b1597315e5d51a455b5588c4ed2"
+  },
+  "jcs_log_sha256": "3bc4ffbca23fded567f7908529b5a608baad6659f8f8b4a2281f3a5a5d516592",
+  "ledger_sha256": "d162afb97ab8905180e0889aab0eb6af5f8b9bc9a6b155a9a05923aec3a31050",
+  "isabelle": "separate modular stream; unchanged",
+  "translation_release": "BLOCKED"
+}

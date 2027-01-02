@@ -1,0 +1,26 @@
+{
+  "checkpoint": "085",
+  "sources": [
+    {
+      "path": "sources/numbers-balaam-blessing-oracles/OSHB-Numbers-22-24.xml",
+      "sha256": "fe81ce4efcc8baa3b343a631fb4dc598bd75feeab864c0e5550c08cf3c7a1fb8",
+      "provenance": "OSHB openscriptures/morphhb commit db6c5c9b46b8f39346f10915ddb1a70dcd429901 wlc/Num.xml Git blob 15339e5a99c7900cf37810f8d6d7f18c59ad0aa0; selected chapter elements; Hebrew public domain; OSHB markup CC BY 4.0; Daniel Owens and David Troidl."
+    },
+    {
+      "path": "sources/numbers-balaam-blessing-oracles/Swete-Numbers-22-24.tsv",
+      "sha256": "b7f4948385df7aa618b6d7d92ae1825c1af09ea071bd205d703b6e5887b099c2",
+      "provenance": "Swete 1909 fourth edition via BibleHub/Wong NES-Swete-1930, https://biblehub.com/sepd/numbers/22.htm, 23.htm, 24.htm; displayed labels; stripped headings and HTML; underlying public domain; digital transcription GPL v3.0; Eliran Wong."
+    },
+    {
+      "path": "sources/numbers-balaam-blessing-oracles/Nestle1904-balaam-blessing-oracles-reception.xml",
+      "sha256": "d051dae06b3a2ff51bbeb6f489947d24ed7200c87c99ac0ac90c3d80a483824f",
+      "provenance": "biblicalhumanities/Nestle1904 commit 713f28a3b7d4d66132f5aa809fa223fe79762e5d; exact ordered word elements; Nestle 1904 public domain.",
+      "parents": {
+        "xml/01-matthew.xml": "06088037280bbaa43359d063424e735e6c13787c",
+        "xml/22-2peter.xml": "b3c70ad93a724f4431234d9f6fbb00a34de97c28",
+        "xml/26-jude.xml": "a341919d9a0d240555843a0b11f1583984c9bbf3",
+        "xml/27-revelation.xml": "0158878c8b1a32b5241139af685f4dd1eac8130b"
+      }
+    }
+  ]
+}
