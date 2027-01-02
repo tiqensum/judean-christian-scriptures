@@ -1,0 +1,30 @@
+{
+  "checkpoint": "083",
+  "base_checkpoint": "082",
+  "version": "0.101.0",
+  "runtime": "L-Tunnell WSL Ubuntu Lean 4.36.0",
+  "source_module": "ScriptureLean/Studies/Numbers/AuthorityMediationInheritance.lean",
+  "module_sha256": "c5b22214646194dc878e8dc127c7ce7e7d21e5bb9f6682f106c0c729509a8c0a",
+  "formal_copy_sha256": "c5b22214646194dc878e8dc127c7ce7e7d21e5bb9f6682f106c0c729509a8c0a",
+  "focused": "PASS",
+  "focused_warning": null,
+  "cumulative_build": "PASS",
+  "build_jobs": 782,
+  "compiled_declarations_audited": 55008,
+  "release_audit": "PASS; no project-declared axioms or sorry found",
+  "regression_files": 110,
+  "regression": "PASS; output byte-identical to checkpoint 082",
+  "jcs_tests": 904,
+  "jcs_tests_status": "PASS",
+  "new_scoped_theorems": 45,
+  "log_sha256": {
+    "focused083.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "build083.log": "00bbf36b55e5788500f564bc8ecc7c2efdf48b580349b4464e0fe084e674b222",
+    "audit083.log": "8d201500cd84037ed9e8b7c396d5198571cfb3d0801000d54ed55271449e73a8",
+    "regression083.log": "79238c8d64a5fe88ed7519ff0d1b7667ff9a0b1597315e5d51a455b5588c4ed2"
+  },
+  "jcs_log_sha256": "e614dfc36294277fea0548131cc7824e1e68efea17ec6eb50f552e545b149d52",
+  "ledger_sha256": "7c9be12e6f2f86335e86278f0ae2a76422f1b188c8fc805a65c830296f9ffa82",
+  "isabelle": "separate modular stream; unchanged",
+  "translation_release": "BLOCKED"
+}

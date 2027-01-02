@@ -1,0 +1,26 @@
+{
+  "checkpoint": "083",
+  "sources": [
+    {
+      "path": "sources/numbers-authority-mediation-inheritance/OSHB-Numbers-16-18.xml",
+      "sha256": "f04eabbe21a97ae99d0f5dd083772ec425eacac39f63f252930ed68df931814c",
+      "provenance": "OSHB openscriptures/morphhb commit db6c5c9b46b8f39346f10915ddb1a70dcd429901 wlc/Num.xml Git blob 15339e5a99c7900cf37810f8d6d7f18c59ad0aa0; selected chapter elements; Hebrew public domain; OSHB markup CC BY 4.0; Daniel Owens and David Troidl."
+    },
+    {
+      "path": "sources/numbers-authority-mediation-inheritance/Swete-Numbers-16-18.tsv",
+      "sha256": "2a55589e410b311257a269f9f283a2b20025112b05455de840fd7b312bc0735d",
+      "provenance": "Swete 1909 fourth edition via BibleHub/Wong NES-Swete-1930, https://biblehub.com/sepd/numbers/16.htm, 17.htm, 18.htm; displayed labels; stripped headings and HTML; underlying public domain; digital transcription GPL v3.0; Eliran Wong."
+    },
+    {
+      "path": "sources/numbers-authority-mediation-inheritance/Nestle1904-authority-mediation-inheritance-reception.xml",
+      "sha256": "17a5777fef3fd94a2456ec53ee6c689cb5dde1053a916b5b8b2540edff290974",
+      "provenance": "biblicalhumanities/Nestle1904 commit 713f28a3b7d4d66132f5aa809fa223fe79762e5d; exact ordered word elements; Nestle 1904 public domain.",
+      "parents": {
+        "xml/07-1corinthians.xml": "fc48dc627d5faaae96e552805887fd1652950271",
+        "xml/16-2timothy.xml": "b0dc4a5b98901d2e014c736e9c2c395877de073c",
+        "xml/19-hebrews.xml": "d2b8660eddee103fcb5db92f77a188986f8c68e6",
+        "xml/26-jude.xml": "a341919d9a0d240555843a0b11f1583984c9bbf3"
+      }
+    }
+  ]
+}
