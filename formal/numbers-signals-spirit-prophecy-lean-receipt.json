@@ -1,0 +1,29 @@
+{
+  "checkpoint": "081",
+  "base_checkpoint": "080",
+  "version": "0.99.0",
+  "runtime": "L-Tunnell WSL Ubuntu Lean 4.36.0",
+  "source_module": "ScriptureLean/Studies/Numbers/SignalsSpiritProphecy.lean",
+  "module_sha256": "16fc8db5cd37f27949328850e2b58acffa0e89d585972ccf0e50cc7048ab6c77",
+  "formal_copy_sha256": "16fc8db5cd37f27949328850e2b58acffa0e89d585972ccf0e50cc7048ab6c77",
+  "focused": "PASS",
+  "cumulative_build": "PASS",
+  "build_jobs": 778,
+  "compiled_declarations_audited": 54390,
+  "release_audit": "PASS; no project-declared axioms or sorry found",
+  "regression_files": 110,
+  "regression": "PASS; output byte-identical to checkpoint 080",
+  "jcs_tests": 834,
+  "jcs_tests_status": "PASS",
+  "new_scoped_theorems": 48,
+  "log_sha256": {
+    "focused081.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "build081.log": "60bec8a1d9db2058634e970b5ed27bac008a7c59818606ae08a31d5a8ee9d3e5",
+    "audit081.log": "219a496e665800f524ba1140f4b9fe08a24ffb27bbd82bd74b445f6550437e0f",
+    "regression081.log": "79238c8d64a5fe88ed7519ff0d1b7667ff9a0b1597315e5d51a455b5588c4ed2"
+  },
+  "jcs_log_sha256": "11dde2f81aa225625008676e15ed0cb5df1b29e759957b8841ab69e9cd0ad858",
+  "ledger_sha256": "375ba49a59133e97ecea0c45c2fc6d500107d3e7f6cd65abbe2e318fd957a253",
+  "isabelle": "separate modular stream; unchanged",
+  "translation_release": "BLOCKED"
+}

@@ -1,0 +1,26 @@
+{
+  "checkpoint": "081",
+  "sources": [
+    {
+      "path": "sources/numbers-signals-spirit-prophecy/OSHB-Numbers-10-12.xml",
+      "sha256": "388a84b3980700d851d75459b49f4f989727a7223b6480b5565816afb8576b62",
+      "provenance": "OSHB openscriptures/morphhb commit db6c5c9b46b8f39346f10915ddb1a70dcd429901 wlc/Num.xml Git blob 15339e5a99c7900cf37810f8d6d7f18c59ad0aa0; selected chapter elements; Hebrew public domain; OSHB markup CC BY 4.0; Daniel Owens and David Troidl."
+    },
+    {
+      "path": "sources/numbers-signals-spirit-prophecy/Swete-Numbers-10-12.tsv",
+      "sha256": "e139cacf0e99c5094be252185df7610c5f7a9e8a05512bbf734c350cdf0246c6",
+      "provenance": "Swete 1909 fourth edition via BibleHub/Wong NES-Swete-1930, https://biblehub.com/sepd/numbers/10.htm, 11.htm, 12.htm; displayed labels; stripped headings and HTML; underlying public domain; digital transcription GPL v3.0; Eliran Wong."
+    },
+    {
+      "path": "sources/numbers-signals-spirit-prophecy/Nestle1904-signals-spirit-prophecy-reception.xml",
+      "sha256": "4ba5df08d771b709267c1ec5eca1bd194c3b80d3eee3086ec7a02b830a6fb307",
+      "provenance": "biblicalhumanities/Nestle1904 commit 713f28a3b7d4d66132f5aa809fa223fe79762e5d; exact ordered word elements; Nestle 1904 public domain.",
+      "parents": {
+        "xml/02-mark.xml": "89e8b868f1adac0cf9baaed1deac506a9d254e94",
+        "xml/05-acts.xml": "cabe645b749a59b747bafef3a68d8380ed4d3744",
+        "xml/07-1corinthians.xml": "fc48dc627d5faaae96e552805887fd1652950271",
+        "xml/19-hebrews.xml": "d2b8660eddee103fcb5db92f77a188986f8c68e6"
+      }
+    }
+  ]
+}
